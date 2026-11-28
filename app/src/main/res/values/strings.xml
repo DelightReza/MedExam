@@ -1,39 +1,149 @@
 <resources>
     <string name="app_name">MedExam</string>
-    <string name="nav_home">Home</string>
-    <string name="nav_qbank">QBank</string>
-    <string name="nav_pyps">PYPs</string>
-    <string name="nav_custom">Custom</string>
-    <string name="nav_stats">Stats</string>
-    <string name="action_quick_practice">Quick Practice</string>
-    <string name="action_resume">Resume</string>
-    <string name="action_start_paper">Start Paper</string>
-    <string name="action_create_module">Create &amp; Start Module</string>
-    <string name="action_saved_presets">Saved Presets</string>
-    <string name="action_reset_all">Reset All</string>
-    <string name="action_clear_mistakes">Clear Mistakes Now</string>
-    <string name="action_quiz_filtered_images">Quiz Filtered Images</string>
-    <string name="action_submit_test">Submit Test</string>
-    <string name="action_check_updates">Check for Updates</string>
-    <string name="title_qbank">QBank</string>
-    <string name="title_pyp_hub">Previous Year Papers</string>
-    <string name="title_custom_module">Custom Module</string>
-    <string name="title_filter_questions">Filter Questions</string>
-    <string name="title_mistake_notebook">Mistake Notebook</string>
-    <string name="title_image_bank">Image Bank</string>
-    <string name="title_flashcards">Spaced Flashcards</string>
-    <string name="title_bookmarks">Bookmarks</string>
-    <string name="title_analytics">Analytics</string>
-    <string name="title_profile_sync">Profile &amp; Sync Center</string>
-    <string name="msg_mistake_cleared">Cleared from Mistake Notebook!</string>
-    <string name="cd_search">Search questions and topics</string>
-    <string name="cd_sync_status">Offline library sync status and settings</string>
-    <string name="cd_filter">Open global question filters</string>
-    <string name="cd_close">Close session</string>
-    <string name="cd_bookmark">Toggle bookmark</string>
-    <string name="cd_palette">Open question palette</string>
-    <string name="cd_font_size">Adjust vignette reading font size</string>
-    <string name="cd_more_options">More session options</string>
-    <string name="cd_zoom_image">Open full-screen radiology lightbox</string>
-    <string name="cd_audio_explanation">Listen to explanation audio</string>
+
+    <!-- Home Screen -->
+    <string name="home_select_exam">Select Exam</string>
+    <string name="home_practice_modes">Practice Modes</string>
+    <string name="home_subjects">Subjects</string>
+    <string name="home_quick_actions">Quick Actions</string>
+
+    <!-- Practice Screen -->
+    <string name="practice_title">Practice</string>
+    <string name="practice_modes">Practice Modes</string>
+    <string name="practice_by_subject">By Subject</string>
+    <string name="practice_recent_sessions">Recent Sessions</string>
+    <string name="practice_no_sessions">No recent sessions. Start practicing!</string>
+    <string name="practice_start_session">Start Session</string>
+    <string name="practice_resume_session">Resume Session</string>
+    <string name="practice_abandon_session">Abandon Session</string>
+
+    <!-- Mock Test Screen -->
+    <string name="mocktest_title">Mock Tests</string>
+    <string name="mocktest_custom_mock">Build Custom Mock</string>
+    <string name="mocktest_create_custom">Create your own mock test with custom settings</string>
+    <string name="mocktest_official">Official</string>
+    <string name="mocktest_no_attempts">No attempts yet. Take a mock test!</string>
+
+    <!-- Progress Screen -->
+    <string name="progress_title">Progress</string>
+    <string name="progress_overview">Overview</string>
+    <string name="progress_subjects">Subjects</string>
+    <string name="progress_exams">Exams</string>
+    <string name="progress_calendar">Calendar</string>
+    <string name="progress_achievements">Achievements</string>
+    <string name="progress_weekly_progress">Weekly Progress</string>
+    <string name="progress_weak_areas">Weak Areas</string>
+    <string name="progress_no_weak_areas">No weak areas identified yet. Keep practicing!</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_practice">Practice</string>
+    <string name="settings_mock_tests">Mock Tests</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_privacy">Privacy & Data</string>
+    <string name="settings_data_management">Data Management</string>
+    <string name="settings_about">About</string>
+
+    <!-- Theme -->
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+
+    <!-- Practice Settings -->
+    <string name="settings_show_explanation">Show Explanation Immediately</string>
+    <string name="settings_show_explanation_desc">Show explanation right after answering</string>
+    <string name="settings_show_confidence">Show Confidence Indicator</string>
+    <string name="settings_show_confidence_desc">Rate your confidence for each answer</string>
+    <string name="settings_haptics">Haptic Feedback</string>
+    <string name="settings_haptics_desc">Vibrate on interactions</string>
+    <string name="settings_sound">Sound Effects</string>
+    <string name="settings_sound_desc">Play sounds for correct/incorrect answers</string>
+    <string name="settings_auto_advance">Auto Advance</string>
+    <string name="settings_auto_advance_desc">Automatically move to next question</string>
+
+    <!-- Mock Test Settings -->
+    <string name="settings_show_timer">Show Timer</string>
+    <string name="settings_show_timer_desc">Display countdown timer during mock tests</string>
+    <string name="settings_warn_time">Warning Time</string>
+    <string name="settings_auto_submit">Auto Submit</string>
+    <string name="settings_auto_submit_desc">Automatically submit when time runs out</string>
+
+    <!-- Display Settings -->
+    <string name="settings_night_mode">Night Mode</string>
+    <string name="settings_night_mode_desc">Use dark theme for reading</string>
+    <string name="settings_question_text_size">Question Text Size</string>
+    <string name="settings_option_text_size">Option Text Size</string>
+
+    <!-- Notifications -->
+    <string name="settings_daily_reminder">Daily Reminder</string>
+    <string name="settings_daily_reminder_desc">Get reminded to study daily</string>
+    <string name="settings_streak_reminder">Streak Reminder</string>
+    <string name="settings_streak_reminder_desc">Notify when streak is about to break</string>
+    <string name="settings_weekly_report">Weekly Report</string>
+    <string name="settings_weekly_report_desc">Receive weekly progress summary</string>
+
+    <!-- Privacy -->
+    <string name="settings_analytics">Analytics</string>
+    <string name="settings_analytics_desc">Help improve the app with usage data</string>
+    <string name="settings_crash_reporting">Crash Reporting</string>
+    <string name="settings_crash_reporting_desc">Automatically send crash reports</string>
+
+    <!-- Data Management -->
+    <string name="settings_export_data">Export Data</string>
+    <string name="settings_export_data_desc">Backup your progress and settings</string>
+    <string name="settings_import_data">Import Data</string>
+    <string name="settings_import_data_desc">Restore from a backup file</string>
+    <string name="settings_clear_data">Clear All Data</string>
+    <string name="settings_clear_data_desc">Reset app to initial state</string>
+
+    <!-- About -->
+    <string name="about_app_name">MedExam</string>
+    <string name="about_version">Version 1.0.0</string>
+    <string name="about_description">Medical PG Exam Preparation</string>
+    <string name="about_privacy_policy">Privacy Policy</string>
+    <string name="about_terms">Terms of Service</string>
+    <string name="about_licenses">Open Source Licenses</string>
+
+    <!-- Question Screen -->
+    <string name="question_show_explanation">Show Explanation</string>
+    <string name="question_hide_explanation">Hide Explanation</string>
+    <string name="question_next">Next</string>
+    <string name="question_previous">Previous</string>
+    <string name="question_submit">Submit</string>
+    <string name="question_bookmark">Bookmark</string>
+    <string name="question_mark_review">Mark for Review</string>
+    <string name="question_confidence_low">Low</string>
+    <string name="question_confidence_medium">Medium</string>
+    <string name="question_confidence_high">High</string>
+
+    <!-- Result Screen -->
+    <string name="result_score">Score</string>
+    <string name="result_accuracy">Accuracy</string>
+    <string name="result_time">Time Spent</string>
+    <string name="result_correct">Correct</string>
+    <string name="result_incorrect">Incorrect</string>
+    <string name="result_skipped">Skipped</string>
+    <string name="result_view_details">View Details</string>
+    <string name="result_retry">Retry</string>
+
+    <!-- Achievements -->
+    <string name="achievement_first_steps">First Steps</string>
+    <string name="achievement_first_steps_desc">Answer your first question</string>
+    <string name="achievement_week_warrior">Week Warrior</string>
+    <string name="achievement_week_warrior_desc">Maintain a 7-day streak</string>
+    <string name="achievement_monthly_master">Monthly Master</string>
+    <string name="achievement_monthly_master_desc">Maintain a 30-day streak</string>
+    <string name="achievement_sharp_shooter">Sharp Shooter</string>
+    <string name="achievement_sharp_shooter_desc">Achieve 80% accuracy over 100 questions</string>
+    <string name="achievement_question_crusher">Question Crusher</string>
+    <string name="achievement_question_crusher_desc">Attempt 1000 questions</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="error_not_found">Not found</string>
+    <string name="error_permission_denied">Permission denied</string>
 </resources>
