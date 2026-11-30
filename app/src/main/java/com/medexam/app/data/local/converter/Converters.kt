@@ -1,10 +1,19 @@
 package com.medexam.app.data.local.converter
 
 import androidx.room.TypeConverter
+import com.medexam.app.data.local.entity.AchievementEntity
+import com.medexam.app.data.local.entity.DailyStatEntity
+import com.medexam.app.data.local.entity.ExamProgressEntity
+import com.medexam.app.data.local.entity.SubjectProgressEntity
+import com.medexam.app.data.local.entity.TimeAnalysisEntity
+import com.medexam.app.data.local.entity.TopicProgressEntity
 import com.medexam.app.domain.model.Difficulty
+import com.medexam.app.domain.model.DifficultyStats
 import com.medexam.app.domain.model.Option
 import com.medexam.app.domain.model.QuestionFilter
 import com.medexam.app.domain.model.SubjectCategory
+import com.medexam.app.domain.model.SubjectStats
+import com.medexam.app.domain.model.TopicStats
 import com.medexam.app.domain.model.UserAnswer
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
@@ -75,89 +84,89 @@ class Converters {
     }
 
     @TypeConverter
-    fun fromSubjectProgressMap(value: String?): Map<String, com.medexam.app.data.local.entity.ProgressEntity.SubjectProgressEntity> {
-        return value?.let { json.decodeFromString<Map<String, com.medexam.app.data.local.entity.ProgressEntity.SubjectProgressEntity>>(it) } ?: emptyMap()
+    fun fromSubjectProgressMap(value: String?): Map<String, SubjectProgressEntity> {
+        return value?.let { json.decodeFromString<Map<String, SubjectProgressEntity>>(it) } ?: emptyMap()
     }
 
     @TypeConverter
-    fun toSubjectProgressMap(map: Map<String, com.medexam.app.data.local.entity.ProgressEntity.SubjectProgressEntity>): String {
+    fun toSubjectProgressMap(map: Map<String, SubjectProgressEntity>): String {
         return json.encodeToString(map)
     }
 
     @TypeConverter
-    fun fromTopicProgressMap(value: String?): Map<String, com.medexam.app.data.local.entity.ProgressEntity.TopicProgressEntity> {
-        return value?.let { json.decodeFromString<Map<String, com.medexam.app.data.local.entity.ProgressEntity.TopicProgressEntity>>(it) } ?: emptyMap()
+    fun fromTopicProgressMap(value: String?): Map<String, TopicProgressEntity> {
+        return value?.let { json.decodeFromString<Map<String, TopicProgressEntity>>(it) } ?: emptyMap()
     }
 
     @TypeConverter
-    fun toTopicProgressMap(map: Map<String, com.medexam.app.data.local.entity.ProgressEntity.TopicProgressEntity>): String {
+    fun toTopicProgressMap(map: Map<String, TopicProgressEntity>): String {
         return json.encodeToString(map)
     }
 
     @TypeConverter
-    fun fromExamProgressMap(value: String?): Map<String, com.medexam.app.data.local.entity.ProgressEntity.ExamProgressEntity> {
-        return value?.let { json.decodeFromString<Map<String, com.medexam.app.data.local.entity.ProgressEntity.ExamProgressEntity>>(it) } ?: emptyMap()
+    fun fromExamProgressMap(value: String?): Map<String, ExamProgressEntity> {
+        return value?.let { json.decodeFromString<Map<String, ExamProgressEntity>>(it) } ?: emptyMap()
     }
 
     @TypeConverter
-    fun toExamProgressMap(map: Map<String, com.medexam.app.data.local.entity.ProgressEntity.ExamProgressEntity>): String {
+    fun toExamProgressMap(map: Map<String, ExamProgressEntity>): String {
         return json.encodeToString(map)
     }
 
     @TypeConverter
-    fun fromDailyStatList(value: String?): List<com.medexam.app.data.local.entity.ProgressEntity.DailyStatEntity> {
-        return value?.let { json.decodeFromString<List<com.medexam.app.data.local.entity.ProgressEntity.DailyStatEntity>>(it) } ?: emptyList()
+    fun fromDailyStatList(value: String?): List<DailyStatEntity> {
+        return value?.let { json.decodeFromString<List<DailyStatEntity>>(it) } ?: emptyList()
     }
 
     @TypeConverter
-    fun toDailyStatList(list: List<com.medexam.app.data.local.entity.ProgressEntity.DailyStatEntity>): String {
+    fun toDailyStatList(list: List<DailyStatEntity>): String {
         return json.encodeToString(list)
     }
 
     @TypeConverter
-    fun fromAchievementList(value: String?): List<com.medexam.app.data.local.entity.ProgressEntity.AchievementEntity> {
-        return value?.let { json.decodeFromString<List<com.medexam.app.data.local.entity.ProgressEntity.AchievementEntity>>(it) } ?: emptyList()
+    fun fromAchievementList(value: String?): List<AchievementEntity> {
+        return value?.let { json.decodeFromString<List<AchievementEntity>>(it) } ?: emptyList()
     }
 
     @TypeConverter
-    fun toAchievementList(list: List<com.medexam.app.data.local.entity.ProgressEntity.AchievementEntity>): String {
+    fun toAchievementList(list: List<AchievementEntity>): String {
         return json.encodeToString(list)
     }
 
     @TypeConverter
-    fun fromSubjectStatsMap(value: String?): Map<String, com.medexam.app.data.local.entity.SessionResultEntity.SubjectStats> {
-        return value?.let { json.decodeFromString<Map<String, com.medexam.app.data.local.entity.SessionResultEntity.SubjectStats>>(it) } ?: emptyMap()
+    fun fromSubjectStatsMap(value: String?): Map<String, SubjectStats> {
+        return value?.let { json.decodeFromString<Map<String, SubjectStats>>(it) } ?: emptyMap()
     }
 
     @TypeConverter
-    fun toSubjectStatsMap(map: Map<String, com.medexam.app.data.local.entity.SessionResultEntity.SubjectStats>): String {
+    fun toSubjectStatsMap(map: Map<String, SubjectStats>): String {
         return json.encodeToString(map)
     }
 
     @TypeConverter
-    fun fromTopicStatsMap(value: String?): Map<String, com.medexam.app.data.local.entity.SessionResultEntity.TopicStats> {
-        return value?.let { json.decodeFromString<Map<String, com.medexam.app.data.local.entity.SessionResultEntity.TopicStats>>(it) } ?: emptyMap()
+    fun fromTopicStatsMap(value: String?): Map<String, TopicStats> {
+        return value?.let { json.decodeFromString<Map<String, TopicStats>>(it) } ?: emptyMap()
     }
 
     @TypeConverter
-    fun toTopicStatsMap(map: Map<String, com.medexam.app.data.local.entity.SessionResultEntity.TopicStats>): String {
+    fun toTopicStatsMap(map: Map<String, TopicStats>): String {
         return json.encodeToString(map)
     }
 
     @TypeConverter
-    fun fromDifficultyStatsMap(value: String?): Map<Difficulty, com.medexam.app.data.local.entity.SessionResultEntity.DifficultyStats> {
-        return value?.let { json.decodeFromString<Map<Difficulty, com.medexam.app.data.local.entity.SessionResultEntity.DifficultyStats>>(it) } ?: emptyMap()
+    fun fromDifficultyStatsMap(value: String?): Map<Difficulty, DifficultyStats> {
+        return value?.let { json.decodeFromString<Map<Difficulty, DifficultyStats>>(it) } ?: emptyMap()
     }
 
     @TypeConverter
-    fun toDifficultyStatsMap(map: Map<Difficulty, com.medexam.app.data.local.entity.SessionResultEntity.DifficultyStats>): String {
+    fun toDifficultyStatsMap(map: Map<Difficulty, DifficultyStats>): String {
         return json.encodeToString(map)
     }
 
     @TypeConverter
-    fun fromTimeAnalysis(value: String?): com.medexam.app.data.local.entity.MockTestEntity.TimeAnalysisEntity {
-        return value?.let { json.decodeFromString<com.medexam.app.data.local.entity.MockTestEntity.TimeAnalysisEntity>(it) }
-            ?: com.medexam.app.data.local.entity.MockTestEntity.TimeAnalysisEntity(
+    fun fromTimeAnalysis(value: String?): TimeAnalysisEntity {
+        return value?.let { json.decodeFromString<TimeAnalysisEntity>(it) }
+            ?: TimeAnalysisEntity(
                 attemptId = "",
                 averageTimePerQuestionMs = 0,
                 fastestQuestionMs = 0,
@@ -171,7 +180,17 @@ class Converters {
     }
 
     @TypeConverter
-    fun toTimeAnalysis(analysis: com.medexam.app.data.local.entity.MockTestEntity.TimeAnalysisEntity): String {
+    fun toTimeAnalysis(analysis: TimeAnalysisEntity): String {
         return json.encodeToString(analysis)
+    }
+
+    @TypeConverter
+    fun fromStringIntMap(value: String?): Map<String, Int> {
+        return value?.let { json.decodeFromString<Map<String, Int>>(it) } ?: emptyMap()
+    }
+
+    @TypeConverter
+    fun toStringIntMap(map: Map<String, Int>): String {
+        return json.encodeToString(map)
     }
 }

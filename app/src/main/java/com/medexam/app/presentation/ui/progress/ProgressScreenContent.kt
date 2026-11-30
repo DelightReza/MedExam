@@ -1,134 +1,45 @@
 package com.medexam.app.presentation.ui.progress
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.GridItem
+import androidx.compose.foundation.layout.LazyColumn
+import androidx.compose.foundation.layout.Modifier
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.TextAlign
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.medexam.app.domain.model.SubjectCategory
 import com.medexam.app.ui.theme.MedExamTheme
 
 @Composable
-fun ProgressScreenContent(
-    viewModel: ProgressViewModel,
-    onNavigate: (String) -> Unit
-) {
-    val scaffoldPadding = androidx.compose.material3.WindowInsets.scaffoldPadding()
-    val selectedTab by androidx.compose.runtime.mutableStateOf(ProgressViewModel.ProgressTab.OVERVIEW)
-
-    androidx.compose.material3.Scaffold(
-        modifier = Modifier.fillMaxSize(),
-        topBar = {
-            TopAppBar(
-                title = { Text("Progress", fontWeight = FontWeight.Bold) },
-                colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MedExamTheme.colorScheme.surfaceContainer
-                )
-            )
-        },
-        content = { innerPadding ->
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(innerPadding)
-                    .padding(scaffoldPadding)
-            ) {
-                Column(
-                    modifier = Modifier.fillMaxSize(),
-                    horizontalAlignment = Alignment.CenterHorizontally
-                ) {
-                    // Tab Row
-                    TabRow(
-                        selectedTab = selectedTab,
-                        onTabSelected = { viewModel.onTabSelected(it) }
-                    )
-
-                    // Tab Content
-                    androidx.compose.foundation.layout.Spacer(modifier = androidx.compose.foundation.layout.padding(16.dp))
-
-                    when (selectedTab) {
-                        ProgressViewModel.ProgressTab.OVERVIEW -> OverviewTab()
-                        ProgressViewModel.ProgressTab.SUBJECTS -> SubjectsTab()
-                        ProgressViewModel.ProgressTab.EXAMS -> ExamsTab()
-                        ProgressViewModel.ProgressTab.CALENDAR -> CalendarTab()
-                        ProgressViewModel.ProgressTab.ACHIEVEMENTS -> AchievementsTab()
-                    }
-                }
-            }
-        }
-    )
-}
-
-@Composable
-fun TabRow(
-    selectedTab: ProgressViewModel.ProgressTab,
-    onTabSelected: (ProgressViewModel.ProgressTab) -> Unit
-) {
-    val tabs = listOf(
-        ProgressViewModel.ProgressTab.OVERVIEW to "Overview",
-        ProgressViewModel.ProgressTab.SUBJECTS to "Subjects",
-        ProgressViewModel.ProgressTab.EXAMS to "Exams",
-        ProgressViewModel.ProgressTab.CALENDAR to "Calendar",
-        ProgressViewModel.ProgressTab.ACHIEVEMENTS to "Achievements"
-    )
-
-    androidx.compose.foundation.lazy.LazyRow(
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp)
-    ) {
-        items(tabs) { (tab, label) ->
-            item {
-                val isSelected = tab == selectedTab
-                Card(
-                    modifier = Modifier
-                        .fillMaxHeight()
-                        .padding(vertical = 8.dp),
-                    onClick = { onTabSelected(tab) },
-                    elevation = CardDefaults.cardElevation(
-                        defaultElevation = if (isSelected) 4.dp else 1.dp
-                    ),
-                    colors = CardDefaults.cardColors(
-                        containerColor = if (isSelected) MedExamTheme.colorScheme.primaryContainer else MedExamTheme.colorScheme.surfaceVariant
-                    )
-                ) {
-                    Text(
-                        text = label,
-                        style = MedExamTheme.typography.labelLarge,
-                        color = if (isSelected) MedExamTheme.colorScheme.onPrimaryContainer else MedExamTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp)
-                    )
-                }
-            }
-        }
-    }
-}
-
-@Composable
-fun OverviewTab() {
+fun ProgressScreenContent() {
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp),
+        contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
         item {
-            StatsGridCard()
+            StatsGrid()
         }
         item {
             WeeklyProgressCard()
@@ -136,41 +47,45 @@ fun OverviewTab() {
         item {
             WeakAreasCard()
         }
-    }
-}
-
-@Composable
-fun StatsGridCard() {
-    Card(
-        modifier = Modifier.fillMaxWidth(),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
-    ) {
-        androidx.compose.foundation.layout.GridCells.Fixed(2).let { cells ->
-            androidx.compose.foundation.layout.GridLayout(
-                cells = cells,
-                modifier = Modifier.padding(16.dp),
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
-            ) {
-                androidx.compose.foundation.layout.GridItem {
-                    StatCard("Total Questions", "0", "ic_question", MedExamTheme.colorScheme.primary)
-                }
-                androidx.compose.foundation.layout.GridItem {
-                    StatCard("Accuracy", "0%", "ic_accuracy", MedExamTheme.colorScheme.secondary)
-                }
-                androidx.compose.foundation.layout.GridItem {
-                    StatCard("Study Time", "0h", "ic_time", MedExamTheme.colorScheme.tertiary)
-                }
-                androidx.compose.foundation.layout.GridItem {
-                    StatCard("Streak", "0 days", "ic_streak", MedExamTheme.colorScheme.error)
-                }
-            }
+        item {
+            SubjectProgressCard()
+        }
+        item {
+            ExamsCard()
+        }
+        item {
+            CalendarCard()
+        }
+        item {
+            AchievementsCard()
         }
     }
 }
 
 @Composable
-fun StatCard(title: String, value: String, icon: String, color: Color) {
+fun StatsGrid() {
+    androidx.compose.foundation.layout.GridRow(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        GridItem {
+            StatCard("Questions", "0", MedExamTheme.colorScheme.primary)
+        }
+        GridItem {
+            StatCard("Accuracy", "0%", MedExamTheme.colorScheme.tertiary)
+        }
+        GridItem {
+            StatCard("Study Time", "0h", MedExamTheme.colorScheme.secondary)
+        }
+        GridItem {
+            StatCard("Streak", "0 days", MedExamTheme.colorScheme.error)
+        }
+    }
+}
+
+@Composable
+fun StatCard(title: String, value: String, color: Color) {
     Card(
         modifier = Modifier.fillMaxSize(),
         elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
@@ -181,12 +96,13 @@ fun StatCard(title: String, value: String, icon: String, color: Color) {
                 .padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            androidx.compose.material3.Icon(
-                painterResource(id = androidx.compose.ui.res.drawableResourceId(icon)),
-                contentDescription = null,
-                tint = color
-            )
-            androidx.compose.foundation.layout.Spacer(modifier = androidx.compose.foundation.layout.padding(8.dp))
+            Box(
+                modifier = androidx.compose.foundation.layout.size(48.dp)
+                    .background(color, CircleShape),
+                contentAlignment = Alignment.Center
+            ) {
+            }
+            Spacer(modifier = padding(8.dp))
             Text(value, style = MedExamTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = color)
             Text(title, style = MedExamTheme.typography.bodySmall, color = MedExamTheme.colorScheme.onSurfaceVariant)
         }
@@ -201,7 +117,7 @@ fun WeeklyProgressCard() {
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text("Weekly Progress", style = MedExamTheme.typography.titleMedium)
-            androidx.compose.foundation.layout.Spacer(modifier = androidx.compose.foundation.layout.padding(16.dp))
+            Spacer(modifier = padding(16.dp))
 
             // Placeholder chart
             Box(
@@ -224,105 +140,154 @@ fun WeakAreasCard() {
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween
-            ) {
-                Text("Weak Areas", style = MedExamTheme.typography.titleMedium)
-                Text("View all", style = MedExamTheme.typography.bodyMedium, color = MedExamTheme.colorScheme.primary)
-            }
-            androidx.compose.foundation.layout.Spacer(modifier = androidx.compose.foundation.layout.padding(8.dp))
+            Text("Weak Areas", style = MedExamTheme.typography.titleMedium)
+            Spacer(modifier = padding(16.dp))
 
-            Text("No weak areas identified yet. Keep practicing!", style = MedExamTheme.typography.bodyMedium, color = MedExamTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(vertical = 16.dp))
+            Column(modifier = Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                WeakAreaRow("Anatomy", 45)
+                WeakAreaRow("Physiology", 52)
+                WeakAreaRow("Biochemistry", 38)
+                WeakAreaRow("Pathology", 41)
+                WeakAreaRow("Pharmacology", 47)
+            }
         }
     }
 }
 
 @Composable
-fun SubjectsTab() {
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+fun WeakAreaRow(subject: String, accuracy: Int) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(vertical = 8.dp),
+        horizontalArrangement = Arrangement.SpaceBetween
     ) {
-        items(SubjectCategory.allCategories) { subject ->
-            item {
-                SubjectProgressCard(subject = subject)
+        Text(subject, style = MedExamTheme.typography.bodyMedium)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text("$accuracy%", style = MedExamTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
+            Box(
+                modifier = Modifier
+                    .width(100.dp)
+                    .height(8.dp)
+                    .background(MedExamTheme.colorScheme.surfaceVariant)
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxHeight()
+                        .width((accuracy / 100f) * 100.dp)
+                        .background(
+                            if (accuracy < 50) MedExamTheme.colorScheme.error
+                            else if (accuracy < 70) MedExamTheme.colorScheme.tertiary
+                            else MedExamTheme.colorScheme.primary
+                        )
+                )
             }
         }
     }
 }
 
 @Composable
-fun SubjectProgressCard(subject: SubjectCategory) {
+fun SubjectProgressCard() {
     Card(
         modifier = Modifier.fillMaxWidth(),
-        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text("Subject Progress", style = MedExamTheme.typography.titleMedium)
+            Spacer(modifier = padding(16.dp))
+
+            LazyColumn(
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                items(listOf(
+                    SubjectProgressItem("Anatomy", 120, 500, 0xFFE57373),
+                    SubjectProgressItem("Physiology", 85, 400, 0xFF81C784),
+                    SubjectProgressItem("Biochemistry", 210, 450, 0xFF64B5F6),
+                    SubjectProgressItem("Pathology", 60, 600, 0xFFBA68C8),
+                    SubjectProgressItem("Pharmacology", 180, 550, 0xFFFFB74D),
+                    SubjectProgressItem("Microbiology", 95, 350, 0xFF4DB6AC),
+                    SubjectProgressItem("Forensic Medicine", 30, 200, 0xFFA1887F),
+                    SubjectProgressItem("Community Medicine", 150, 500, 0xFF90A4AE),
+                    SubjectProgressItem("General Medicine", 200, 800, 0xFFE57373),
+                    SubjectProgressItem("Pediatrics", 110, 400, 0xFF81C784),
+                    SubjectProgressItem("Dermatology", 40, 150, 0xFF64B5F6),
+                    SubjectProgressItem("Psychiatry", 55, 250, 0xFFBA68C8),
+                    SubjectProgressItem("Radiology", 25, 100, 0xFFFFB74D),
+                    SubjectProgressItem("Radiotherapy", 15, 80, 0xFF4DB6AC),
+                    SubjectProgressItem("General Surgery", 140, 500, 0xFFE57373),
+                    SubjectProgressItem("Orthopedics", 75, 300, 0xFF81C784),
+                    SubjectProgressItem("Ophthalmology", 45, 200, 0xFF64B5F6),
+                    SubjectProgressItem("ENT", 35, 180, 0xFFBA68C8),
+                    SubjectProgressItem("Anesthesiology", 20, 120, 0xFFFFB74D),
+                    SubjectProgressItem("Obstetrics & Gynecology", 160, 600, 0xFFEC407A)
+                )) { item ->
+                    item()
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun SubjectProgressItem(name: String, completed: Int, total: Int, color: Int) {
+    val progress = if (total > 0) completed.toFloat() / total else 0f
+    val progressPercent = (progress * 100).toInt()
+    Column(
+        modifier = Modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(4.dp)
     ) {
         Row(
-            modifier = Modifier.padding(16.dp),
-            horizontalArrangement = Arrangement.spacedBy(16.dp),
-            verticalAlignment = Alignment.CenterVertically
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text(name, style = MedExamTheme.typography.bodyMedium)
+            Text("$completed/$total ($progressPercent%)", style = MedExamTheme.typography.bodySmall, color = MedExamTheme.colorScheme.onSurfaceVariant)
+        }
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(6.dp)
+                .background(MedExamTheme.colorScheme.surfaceVariant)
         ) {
             Box(
-                modifier = androidx.compose.foundation.layout.size(48.dp),
-                contentAlignment = Alignment.Center
-            ) {
-                androidx.compose.material3.Icon(
-                    painterResource(id = androidx.compose.ui.res.drawableResourceId(subject.iconName)),
-                    contentDescription = null,
-                    tint = Color(subject.color)
-                )
+                modifier = Modifier
+                    .fillMaxHeight()
+                    .width(progress * 100.dp)
+                    .background(Color(color))
             )
-            Column {
-                Text(subject.displayName, style = MedExamTheme.typography.titleMedium)
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(16.dp)
-                ) {
-                    Text("0/0 questions", style = MedExamTheme.typography.bodySmall, color = MedExamTheme.colorScheme.onSurfaceVariant)
-                    Text("0% accuracy", style = MedExamTheme.typography.bodySmall, color = MedExamTheme.colorScheme.onSurfaceVariant)
-                }
-            }
         }
     }
 }
 
 @Composable
-fun ExamsTab() {
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
-    ) {
-        item {
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
-            ) {
-                Column(modifier = Modifier.padding(16.dp)) {
-                    Text("Exam Progress", style = MedExamTheme.typography.titleMedium)
-                    androidx.compose.foundation.layout.Spacer(modifier = androidx.compose.foundation.layout.padding(16.dp))
-                    Text("Exam-wise progress tracking coming soon", style = MedExamTheme.typography.bodyMedium, color = MedExamTheme.colorScheme.onSurfaceVariant, modifier = Modifier.fillMaxWidth().padding(vertical = 24.dp), textAlign = androidx.compose.ui.text.TextAlign.Center)
-                }
-            }
-        }
-    }
-}
-
-@Composable
-fun CalendarTab() {
+fun ExamsCard() {
     Card(
-        modifier = Modifier.fillMaxWidth().fillMaxSize(),
+        modifier = Modifier.fillMaxWidth(),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text("Exam Progress", style = MedExamTheme.typography.titleMedium)
+            Spacer(modifier = padding(16.dp))
+            Text("Exam-wise progress tracking coming soon", style = MedExamTheme.typography.bodyMedium, color = MedExamTheme.colorScheme.onSurfaceVariant, modifier = Modifier.fillMaxWidth().padding(vertical = 24.dp), textAlign = TextAlign.Center)
+        }
+    }
+}
+
+@Composable
+fun CalendarCard() {
+    Card(
+        modifier = Modifier.fillMaxWidth().height(300.dp),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text("Study Calendar", style = MedExamTheme.typography.titleMedium)
-            androidx.compose.foundation.layout.Spacer(modifier = androidx.compose.foundation.layout.padding(16.dp))
+            Spacer(modifier = padding(16.dp))
 
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(300.dp)
+                    .fillMaxSize()
                     .background(MedExamTheme.colorScheme.surfaceVariant),
                 contentAlignment = Alignment.Center
             ) {
@@ -333,48 +298,60 @@ fun CalendarTab() {
 }
 
 @Composable
-fun AchievementsTab() {
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+fun AchievementsCard() {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
-        items(listOf(
-            AchievementItem("First Steps", "Answer your first question", "ic_first_steps", true),
-            AchievementItem("Week Warrior", "Maintain a 7-day streak", "ic_streak_7", false),
-            AchievementItem("Monthly Master", "Maintain a 30-day streak", "ic_streak_30", false),
-            AchievementItem("Sharp Shooter", "Achieve 80% accuracy over 100 questions", "ic_accuracy_80", false),
-            AchievementItem("Question Crusher", "Attempt 1000 questions", "ic_volume_1000", false)
-        )) { achievement ->
-            item {
-                Card(
-                    modifier = Modifier.fillMaxWidth(),
-                    elevation = CardDefaults.cardElevation(defaultElevation = if (achievement.unlocked) 2.dp else 1.dp),
-                    colors = CardDefaults.cardColors(
-                        containerColor = if (achievement.unlocked) MedExamTheme.colorScheme.primaryContainer else MedExamTheme.colorScheme.surfaceVariant
-                    )
-                ) {
-                    Row(
-                        modifier = Modifier.padding(16.dp),
-                        horizontalArrangement = Arrangement.spacedBy(16.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Box(
-                            modifier = androidx.compose.foundation.layout.size(48.dp),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            androidx.compose.material3.Icon(
-                                painterResource(id = androidx.compose.ui.res.drawableResourceId(achievement.icon)),
-                                contentDescription = null,
-                                tint = if (achievement.unlocked) MedExamTheme.colorScheme.onPrimaryContainer else MedExamTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                        Column {
-                            Text(achievement.title, style = MedExamTheme.typography.titleMedium, color = if (achievement.unlocked) MedExamTheme.colorScheme.onPrimaryContainer else MedExamTheme.colorScheme.onSurface)
-                            Text(achievement.description, style = MedExamTheme.typography.bodySmall, color = if (achievement.unlocked) MedExamTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.8f) else MedExamTheme.colorScheme.onSurfaceVariant)
-                        }
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text("Achievements", style = MedExamTheme.typography.titleMedium)
+            Spacer(modifier = padding(16.dp))
+
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+                contentPadding = PaddingValues(0.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                items(listOf(
+                    AchievementItem("First Steps", "Answer your first question", true),
+                    AchievementItem("Week Warrior", "Maintain a 7-day streak", false),
+                    AchievementItem("Monthly Master", "Maintain a 30-day streak", false),
+                    AchievementItem("Sharp Shooter", "Achieve 80% accuracy over 100 questions", false),
+                    AchievementItem("Question Crusher", "Attempt 1000 questions", false)
+                )) { achievement ->
+                    item {
+                        AchievementRow(achievement)
                     }
                 }
+            }
+        }
+    }
+}
+
+@Composable
+fun AchievementRow(achievement: AchievementItem) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        elevation = CardDefaults.cardElevation(defaultElevation = if (achievement.unlocked) 2.dp else 1.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = if (achievement.unlocked) MedExamTheme.colorScheme.primaryContainer else MedExamTheme.colorScheme.surfaceVariant
+        )
+    ) {
+        Row(
+            modifier = Modifier.padding(16.dp),
+            horizontalArrangement = Arrangement.spacedBy(16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Box(
+                modifier = androidx.compose.foundation.layout.size(48.dp)
+                    .background(if (achievement.unlocked) MedExamTheme.colorScheme.primary else MedExamTheme.colorScheme.surfaceVariant, CircleShape),
+                contentAlignment = Alignment.Center
+            ) {
+                // Placeholder for icon
+            }
+            Column {
+                Text(achievement.title, style = MedExamTheme.typography.titleMedium, color = if (achievement.unlocked) MedExamTheme.colorScheme.onPrimaryContainer else MedExamTheme.colorScheme.onSurface)
+                Text(achievement.description, style = MedExamTheme.typography.bodySmall, color = if (achievement.unlocked) MedExamTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.8f) else MedExamTheme.colorScheme.onSurfaceVariant)
             }
         }
     }
@@ -383,6 +360,5 @@ fun AchievementsTab() {
 data class AchievementItem(
     val title: String,
     val description: String,
-    val icon: String,
     val unlocked: Boolean
 )

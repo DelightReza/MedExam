@@ -5,13 +5,16 @@ import androidx.room.PrimaryKey
 import androidx.room.TypeConverters
 import com.medexam.app.data.local.converter.Converters
 import com.medexam.app.domain.model.Difficulty
+import com.medexam.app.domain.model.DifficultyStats
 import com.medexam.app.domain.model.MockTest
 import com.medexam.app.domain.model.MockTestAttempt
 import com.medexam.app.domain.model.MockTestConfig
 import com.medexam.app.domain.model.MockTestResult
 import com.medexam.app.domain.model.MockTestState
 import com.medexam.app.domain.model.MockTestType
+import com.medexam.app.domain.model.SubjectStats
 import com.medexam.app.domain.model.TimeAnalysis
+import com.medexam.app.domain.model.TopicStats
 import com.medexam.app.domain.model.UserAnswer
 
 @Entity(tableName = "mock_tests")
@@ -131,9 +134,9 @@ data class MockTestResultEntity(
     val percentage: Float,
     val percentile: Float?,
     val timeSpentMs: Long,
-    @TypeConverters(Converters::class) val subjectBreakdown: Map<String, com.medexam.app.data.local.entity.SessionResultEntity.SubjectStats>,
-    @TypeConverters(Converters::class) val topicBreakdown: Map<String, com.medexam.app.data.local.entity.SessionResultEntity.TopicStats>,
-    @TypeConverters(Converters::class) val difficultyBreakdown: Map<Difficulty, com.medexam.app.data.local.entity.SessionResultEntity.DifficultyStats>,
+    @TypeConverters(Converters::class) val subjectBreakdown: Map<String, SubjectStats>,
+    @TypeConverters(Converters::class) val topicBreakdown: Map<String, TopicStats>,
+    @TypeConverters(Converters::class) val difficultyBreakdown: Map<Difficulty, DifficultyStats>,
     @TypeConverters(Converters::class) val timeAnalysis: TimeAnalysisEntity,
     val completedAt: Long
 ) {
@@ -150,9 +153,9 @@ data class MockTestResultEntity(
             percentage = percentage,
             percentile = percentile,
             timeSpentMs = timeSpentMs,
-            subjectBreakdown = subjectBreakdown.mapValues { it.value.toDomain() },
-            topicBreakdown = topicBreakdown.mapValues { it.value.toDomain() },
-            difficultyBreakdown = difficultyBreakdown.mapValues { it.value.toDomain() },
+            subjectBreakdown = subjectBreakdown,
+            topicBreakdown = topicBreakdown,
+            difficultyBreakdown = difficultyBreakdown,
             timeAnalysis = timeAnalysis.toDomain(),
             completedAt = completedAt
         )
@@ -172,9 +175,9 @@ data class MockTestResultEntity(
                 percentage = result.percentage,
                 percentile = result.percentile,
                 timeSpentMs = result.timeSpentMs,
-                subjectBreakdown = result.subjectBreakdown.mapValues { it.key to com.medexam.app.data.local.entity.SessionResultEntity.SubjectStats.fromDomain(it.value) },
-                topicBreakdown = result.topicBreakdown.mapValues { it.key to com.medexam.app.data.local.entity.SessionResultEntity.TopicStats.fromDomain(it.value) },
-                difficultyBreakdown = result.difficultyBreakdown.mapValues { it.key to com.medexam.app.data.local.entity.SessionResultEntity.DifficultyStats.fromDomain(it.value) },
+                subjectBreakdown = result.subjectBreakdown,
+                topicBreakdown = result.topicBreakdown,
+                difficultyBreakdown = result.difficultyBreakdown,
                 timeAnalysis = TimeAnalysisEntity.fromDomain(result.timeAnalysis),
                 completedAt = result.completedAt
             )

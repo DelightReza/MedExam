@@ -65,7 +65,7 @@ class PyqHtmlParser {
         return jsonStr
             .replace(Pattern.compile("(\\w+):"), "\"$1\":")  // Unquoted keys
             .replace("'", "\"")  // Single quotes to double
-            .replace(Pattern.compile(",(\\s*[}\\])")), "$1")  // Trailing commas
+            .replace(Pattern.compile(",(\\s*[}\\])"), "$1")  // Trailing commas
     }
 
     /** Convert raw question to PyqQuestion */

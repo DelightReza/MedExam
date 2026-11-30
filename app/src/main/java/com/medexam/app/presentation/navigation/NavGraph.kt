@@ -1,5 +1,7 @@
 package com.medexam.app.presentation.navigation
 
+import androidx.compose.runtime.Composable
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.navHost
@@ -11,8 +13,6 @@ import com.medexam.app.presentation.ui.progress.ProgressScreen
 import com.medexam.app.presentation.ui.question.QuestionDetailScreen
 import com.medexam.app.presentation.ui.settings.SettingsScreen
 import dagger.hilt.android.AndroidEntryPoint
-import dagger.hilt.android.EntryPointAccessors
-import dagger.hilt.navigation.compose.hiltViewModel
 
 @AndroidEntryPoint
 class MainActivity : androidx.activity.ComponentActivity() {
@@ -78,10 +78,10 @@ class MainActivity : androidx.activity.ComponentActivity() {
     }
 }
 
-// Screen composables with Hilt ViewModel injection
+// Screen composables with Hilt ViewModel injection using standard viewModel()
 @Composable
 fun HomeScreen(navController: androidx.navigation.NavController) {
-    val viewModel: HomeViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.home.HomeViewModel = viewModel()
     HomeScreenContent(viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -89,7 +89,7 @@ fun HomeScreen(navController: androidx.navigation.NavController) {
 
 @Composable
 fun PracticeScreen(navController: androidx.navigation.NavController) {
-    val viewModel: PracticeViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.practice.PracticeViewModel = viewModel()
     PracticeScreenContent(viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -97,7 +97,7 @@ fun PracticeScreen(navController: androidx.navigation.NavController) {
 
 @Composable
 fun MockTestScreen(navController: androidx.navigation.NavController) {
-    val viewModel: MockTestViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.mocktest.MockTestViewModel = viewModel()
     MockTestScreenContent(viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -105,7 +105,7 @@ fun MockTestScreen(navController: androidx.navigation.NavController) {
 
 @Composable
 fun ProgressScreen(navController: androidx.navigation.NavController) {
-    val viewModel: ProgressViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.progress.ProgressViewModel = viewModel()
     ProgressScreenContent(viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -113,7 +113,7 @@ fun ProgressScreen(navController: androidx.navigation.NavController) {
 
 @Composable
 fun SettingsScreen(navController: androidx.navigation.NavController) {
-    val viewModel: SettingsViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.settings.SettingsViewModel = viewModel()
     SettingsScreenContent(viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -121,7 +121,7 @@ fun SettingsScreen(navController: androidx.navigation.NavController) {
 
 @Composable
 fun QuestionDetailScreen(questionId: String, navController: androidx.navigation.NavController) {
-    val viewModel: QuestionDetailViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.question.QuestionDetailViewModel = viewModel()
     QuestionDetailScreenContent(questionId = questionId, viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -129,7 +129,7 @@ fun QuestionDetailScreen(questionId: String, navController: androidx.navigation.
 
 @Composable
 fun PracticeSessionScreen(sessionId: String, navController: androidx.navigation.NavController) {
-    val viewModel: PracticeViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.practice.PracticeViewModel = viewModel()
     PracticeSessionScreenContent(sessionId = sessionId, viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -137,7 +137,7 @@ fun PracticeSessionScreen(sessionId: String, navController: androidx.navigation.
 
 @Composable
 fun MockTestAttemptScreen(attemptId: String, navController: androidx.navigation.NavController) {
-    val viewModel: MockTestViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.mocktest.MockTestViewModel = viewModel()
     MockTestAttemptScreenContent(attemptId = attemptId, viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -145,7 +145,7 @@ fun MockTestAttemptScreen(attemptId: String, navController: androidx.navigation.
 
 @Composable
 fun SessionResultScreen(sessionId: String, navController: androidx.navigation.NavController) {
-    val viewModel: ResultViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.results.ResultViewModel = viewModel()
     SessionResultScreenContent(sessionId = sessionId, viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
@@ -153,7 +153,7 @@ fun SessionResultScreen(sessionId: String, navController: androidx.navigation.Na
 
 @Composable
 fun MockTestResultScreen(attemptId: String, navController: androidx.navigation.NavController) {
-    val viewModel: ResultViewModel = hiltViewModel()
+    val viewModel: com.medexam.app.presentation.ui.results.ResultViewModel = viewModel()
     MockTestResultScreenContent(attemptId = attemptId, viewModel = viewModel, onNavigate = { route ->
         navController.navigate(route)
     })
