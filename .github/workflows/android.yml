@@ -1,0 +1,109 @@
+name: Build & Release Signed APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      create_release:
+        description: 'Create GitHub Release'
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Extract Version from Gradle
+      id: extract_version
+      run: |
+        VERSION_NAME=$(grep 'versionName' app/build.gradle.kts | awk -F'"' '{print $2}')
+        echo "Detected Version: $VERSION_NAME"
+        echo "APP_VERSION=$VERSION_NAME" >> $GITHUB_ENV
+
+    - uses: actions/setup-java@v4
+      with:
+        java-version: '21'
+        distribution: 'temurin'
+
+    - name: Accept Android SDK Licenses
+      run: |
+        SDKMANAGER="${ANDROID_HOME:-$ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager"
+        if [ -x "$SDKMANAGER" ]; then
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+        fi
+
+    - name: Setup Gradle
+      uses: gradle/actions/setup-gradle@v4
+      with:
+        gradle-version: '9.3.1'
+
+    - name: Decode Keystore
+      env:
+        ENCODED_STRING: ${{ secrets.KEYSTORE_BASE64 }}
+        KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+      run: |
+        echo "$ENCODED_STRING" | tr -d '\n\r ' | base64 -d > my-upload-key.jks
+        if [ -n "$KEY_ALIAS" ] && [ "$KEY_ALIAS" != "upload" ]; then
+          keytool -changealias \
+            -keystore my-upload-key.jks \
+            -alias "$KEY_ALIAS" \
+            -destalias upload \
+            -storepass "$KEYSTORE_PASSWORD" \
+            -keypass "$KEY_PASSWORD"
+        fi
+
+    - name: Build Signed Release APK
+      env:
+        KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
+        STORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+      run: gradle assembleRelease --no-daemon --stacktrace
+
+    - name: Clean up Keystore
+      if: always()
+      run: rm -f my-upload-key.jks
+
+    - name: Rename APK
+      run: |
+        mv app/build/outputs/apk/release/app-release.apk app/build/outputs/apk/release/MedExam-v${{ env.APP_VERSION }}.apk
+
+    # --- DELETE OLD RELEASE ---
+    - name: Delete Existing Release
+      if: ${{ github.event_name == 'workflow_dispatch' && inputs.create_release == true }}
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        TAG_NAME="v${{ env.APP_VERSION }}"
+        echo "Attempting to delete release and tag: $TAG_NAME"
+        gh release delete "$TAG_NAME" --cleanup-tag --yes || true
+        # Wait a moment to ensure GitHub processes the deletion
+        sleep 5
+
+    # --- CREATE NEW RELEASE ---
+    - name: Create GitHub Release
+      if: ${{ github.event_name == 'workflow_dispatch' && inputs.create_release == true }}
+      uses: softprops/action-gh-release@v2
+      with:
+        tag_name: v${{ env.APP_VERSION }}
+        name: Release v${{ env.APP_VERSION }}
+        files: app/build/outputs/apk/release/MedExam-v${{ env.APP_VERSION }}.apk
+        draft: false
+        prerelease: true
+        generate_release_notes: false
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    # --- ARTIFACT UPLOAD ---
+    - name: Upload APK to Actions Tab
+      uses: actions/upload-artifact@v4
+      with:
+        name: MedExam-v${{ env.APP_VERSION }}
+        path: app/build/outputs/apk/release/MedExam-v${{ env.APP_VERSION }}.apk
