@@ -419,6 +419,7 @@ class MedExamRepository(
     suspend fun setDailyGoal(goal: Int) = prefsRepo.setDailyGoal(goal)
     suspend fun setHapticsEnabled(enabled: Boolean) = prefsRepo.setHapticsEnabled(enabled)
     suspend fun setSoundEnabled(enabled: Boolean) = prefsRepo.setSoundEnabled(enabled)
+    suspend fun setEnablePrereleaseUpdates(enabled: Boolean) = prefsRepo.setEnablePrereleaseUpdates(enabled)
     suspend fun setGitHubRepoConfig(owner: String, repo: String, branch: String) =
         prefsRepo.setGitHubRepoConfig(owner, repo, branch)
 

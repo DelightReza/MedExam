@@ -32,6 +32,7 @@ class PreferencesRepository(private val context: Context) {
         val GITHUB_BRANCH = stringPreferencesKey("github_branch")
         val LIBRARY_VERSION = stringPreferencesKey("library_version")
         val LAST_SYNCED = stringPreferencesKey("last_synced_label")
+        val ENABLE_PRERELEASE_UPDATES = booleanPreferencesKey("enable_prerelease_updates")
     }
 
     val preferencesFlow: Flow<UserPreferences> = context.medExamDataStore.data.map { prefs ->
@@ -52,7 +53,8 @@ class PreferencesRepository(private val context: Context) {
             githubRepo = prefs[Keys.GITHUB_REPO] ?: "MedExam",
             githubBranch = prefs[Keys.GITHUB_BRANCH] ?: "main",
             libraryVersion = prefs[Keys.LIBRARY_VERSION] ?: "Not synced",
-            lastSyncedLabel = prefs[Keys.LAST_SYNCED] ?: "Not synced yet"
+            lastSyncedLabel = prefs[Keys.LAST_SYNCED] ?: "Not synced yet",
+            enablePrereleaseUpdates = prefs[Keys.ENABLE_PRERELEASE_UPDATES] ?: false
         )
     }
 
@@ -97,5 +99,9 @@ class PreferencesRepository(private val context: Context) {
             it[Keys.LIBRARY_VERSION] = version
             it[Keys.LAST_SYNCED] = label
         }
+    }
+
+    suspend fun setEnablePrereleaseUpdates(enabled: Boolean) {
+        context.medExamDataStore.edit { it[Keys.ENABLE_PRERELEASE_UPDATES] = enabled }
     }
 }

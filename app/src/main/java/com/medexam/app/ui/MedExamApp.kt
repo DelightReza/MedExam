@@ -1,5 +1,9 @@
 package com.medexam.app.ui
 
+import android.content.Intent
+import android.net.Uri
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.*
@@ -8,6 +12,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -17,6 +22,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.medexam.app.ui.components.AppUpdateDialog
 import com.medexam.app.ui.components.GlobalFilterModalBottomSheet
 import com.medexam.app.ui.screens.*
 import com.medexam.app.ui.theme.MedExamTheme
@@ -56,8 +62,15 @@ fun MedExamApp(
     viewModel: MedExamViewModel = viewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val context = LocalContext.current
     val navController = rememberNavController()
     val snackbarHostState = remember { SnackbarHostState() }
+
+    val installPermissionLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.StartActivityForResult()
+    ) {
+        viewModel.onInstallPermissionReturned()
+    }
 
     var showGlobalFilterSheet by remember { mutableStateOf(false) }
     var selectedQBankSubjectId by remember { mutableStateOf<String?>(null) }
@@ -439,6 +452,17 @@ fun MedExamApp(
                                     onCheckUpdates = {
                                         viewModel.syncFromGitHub(silentOnError = false)
                                     },
+                                    onCheckOrOpenAppUpdate = {
+                                        viewModel.openUpdateDialog()
+                                    },
+                                    onTogglePrereleaseUpdates = viewModel::setEnablePrereleaseUpdates,
+                                    onShareAppLink = {
+                                        runCatching {
+                                            context.startActivity(viewModel.createShareReleaseIntent())
+                                        }.onFailure {
+                                            viewModel.emitSnackbar("Unable to open share sheet")
+                                        }
+                                    },
                                     onResetStatistics = viewModel::resetAllStatistics
                                 )
                             }
@@ -464,6 +488,42 @@ fun MedExamApp(
                         )
                     },
                     onDismiss = { showGlobalFilterSheet = false }
+                )
+            }
+
+            // Automatic / Manual GitHub Release In-App Update Popup
+            if (uiState.showUpdateDialog) {
+                AppUpdateDialog(
+                    updateStatus = uiState.appUpdateStatus,
+                    onStartDownload = viewModel::startApkDownload,
+                    onCancelDownload = viewModel::cancelApkDownload,
+                    onRequestInstallPermission = {
+                        runCatching {
+                            installPermissionLauncher.launch(viewModel.createInstallPermissionIntent())
+                        }.onFailure {
+                            viewModel.emitSnackbar("Open Android Settings to allow installing unknown apps")
+                        }
+                    },
+                    onTriggerInstall = viewModel::triggerInstallDownloadedApk,
+                    onOpenInBrowser = { url ->
+                        runCatching {
+                            context.startActivity(
+                                Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
+                                    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                                }
+                            )
+                        }.onFailure {
+                            viewModel.emitSnackbar("Unable to open release link")
+                        }
+                    },
+                    onShareRelease = { rel ->
+                        runCatching {
+                            context.startActivity(viewModel.createShareReleaseIntent(rel))
+                        }.onFailure {
+                            viewModel.emitSnackbar("Unable to open share sheet")
+                        }
+                    },
+                    onDismiss = viewModel::dismissUpdateDialog
                 )
             }
         }

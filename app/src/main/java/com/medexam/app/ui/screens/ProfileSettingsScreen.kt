@@ -15,7 +15,9 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.medexam.app.BuildConfig
 import com.medexam.app.R
+import com.medexam.app.data.remote.AppUpdateStatus
 import com.medexam.app.domain.ExamType
 import com.medexam.app.domain.FontSizeScale
 import com.medexam.app.domain.SyncStatus
@@ -36,10 +38,16 @@ fun ProfileSettingsScreen(
     onToggleHaptics: (Boolean) -> Unit,
     onToggleSound: (Boolean) -> Unit,
     onCheckUpdates: () -> Unit,
+    onCheckOrOpenAppUpdate: () -> Unit,
+    onTogglePrereleaseUpdates: (Boolean) -> Unit,
+    onShareAppLink: () -> Unit,
     onResetStatistics: () -> Unit
 ) {
     val prefs = uiState.preferences
     val isCheckingUpdates = uiState.syncStatus is SyncStatus.Syncing
+    val appUpdateStatus = uiState.appUpdateStatus
+    val isCheckingAppUpdate = appUpdateStatus is AppUpdateStatus.Checking ||
+        appUpdateStatus is AppUpdateStatus.Downloading
     var showResetDialog by remember { mutableStateOf(false) }
 
     Scaffold(
@@ -239,13 +247,128 @@ fun ProfileSettingsScreen(
                 }
             }
 
-            // 3. Study Data Section
+            // 3. App Updates & Study Data Section
             item {
                 Card(
                     shape = RoundedCornerShape(16.dp),
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
                 ) {
                     Column(modifier = Modifier.fillMaxWidth()) {
+                        val updateSubtext = when (appUpdateStatus) {
+                            is AppUpdateStatus.Checking -> "Checking GitHub Releases..."
+                            is AppUpdateStatus.Downloading -> "Downloading ${appUpdateStatus.release.tagName}..."
+                            is AppUpdateStatus.UpdateAvailable -> if (appUpdateStatus.release.isPrerelease) {
+                                "New pre-release ${appUpdateStatus.release.tagName} available"
+                            } else {
+                                "New version ${appUpdateStatus.release.tagName} available"
+                            }
+                            is AppUpdateStatus.PermissionRequired -> "Permission needed to install ${appUpdateStatus.release.tagName}"
+                            is AppUpdateStatus.ReadyToInstall -> "${appUpdateStatus.release.tagName} ready to install"
+                            is AppUpdateStatus.UpToDate -> if (prefs.enablePrereleaseUpdates) {
+                                "v${BuildConfig.VERSION_NAME} · Up to date (Pre-releases on)"
+                            } else {
+                                "v${BuildConfig.VERSION_NAME} · Up to date"
+                            }
+                            else -> "Current version v${BuildConfig.VERSION_NAME}"
+                        }
+                        ListItem(
+                            headlineContent = { Text("App Updates") },
+                            supportingContent = {
+                                Text(
+                                    text = updateSubtext,
+                                    color = if (uiState.isUpdateAvailable) {
+                                        MaterialTheme.colorScheme.primary
+                                    } else {
+                                        MaterialTheme.colorScheme.onSurfaceVariant
+                                    }
+                                )
+                            },
+                            leadingContent = {
+                                Icon(
+                                    imageVector = Icons.Rounded.SystemUpdate,
+                                    contentDescription = null,
+                                    tint = if (uiState.isUpdateAvailable) {
+                                        MaterialTheme.colorScheme.primary
+                                    } else {
+                                        LocalContentColor.current
+                                    }
+                                )
+                            },
+                            trailingContent = {
+                                if (isCheckingAppUpdate) {
+                                    CircularProgressIndicator(
+                                        modifier = Modifier.size(20.dp),
+                                        strokeWidth = 2.dp
+                                    )
+                                } else if (uiState.isUpdateAvailable) {
+                                    FilledTonalButton(
+                                        onClick = onCheckOrOpenAppUpdate,
+                                        modifier = Modifier.testTag("check_app_update_button")
+                                    ) {
+                                        Text("Update")
+                                    }
+                                } else {
+                                    TextButton(
+                                        onClick = onCheckOrOpenAppUpdate,
+                                        modifier = Modifier.testTag("check_app_update_button")
+                                    ) {
+                                        Text("Check")
+                                    }
+                                }
+                            },
+                            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                        )
+                        HorizontalDivider(modifier = Modifier.padding(horizontal = 16.dp))
+                        ListItem(
+                            headlineContent = { Text("Install Pre-Releases") },
+                            supportingContent = {
+                                Text("Check test builds via APK SHA-256 or build date instead of version number")
+                            },
+                            leadingContent = {
+                                Icon(
+                                    imageVector = Icons.Rounded.Science,
+                                    contentDescription = null,
+                                    tint = if (prefs.enablePrereleaseUpdates) {
+                                        MaterialTheme.colorScheme.primary
+                                    } else {
+                                        LocalContentColor.current
+                                    }
+                                )
+                            },
+                            trailingContent = {
+                                Switch(
+                                    checked = prefs.enablePrereleaseUpdates,
+                                    onCheckedChange = onTogglePrereleaseUpdates,
+                                    thumbContent = if (prefs.enablePrereleaseUpdates) {
+                                        {
+                                            Icon(
+                                                imageVector = Icons.Rounded.Check,
+                                                contentDescription = null,
+                                                modifier = Modifier.size(SwitchDefaults.IconSize)
+                                            )
+                                        }
+                                    } else null,
+                                    modifier = Modifier.testTag("enable_prerelease_switch")
+                                )
+                            },
+                            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                        )
+                        HorizontalDivider(modifier = Modifier.padding(horizontal = 16.dp))
+                        ListItem(
+                            headlineContent = { Text("Share MedExam") },
+                            supportingContent = { Text("Share latest release download link with friends") },
+                            leadingContent = { Icon(Icons.Rounded.Share, contentDescription = null) },
+                            trailingContent = {
+                                TextButton(
+                                    onClick = onShareAppLink,
+                                    modifier = Modifier.testTag("share_app_link_button")
+                                ) {
+                                    Text("Share")
+                                }
+                            },
+                            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                        )
+                        HorizontalDivider(modifier = Modifier.padding(horizontal = 16.dp))
                         ListItem(
                             headlineContent = { Text("Question Bank Updates") },
                             supportingContent = {

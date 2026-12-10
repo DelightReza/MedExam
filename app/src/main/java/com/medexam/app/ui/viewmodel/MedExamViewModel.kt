@@ -1,16 +1,23 @@
 package com.medexam.app.ui.viewmodel
 
 import android.app.Application
+import android.content.Intent
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import com.medexam.app.BuildConfig
 import com.medexam.app.data.MedExamRepository
 import com.medexam.app.data.local.*
+import com.medexam.app.data.remote.AppReleaseInfo
+import com.medexam.app.data.remote.AppUpdateStatus
+import com.medexam.app.data.remote.AppUpdaterService
 import com.medexam.app.data.seed.MedicalSubjectsData
 import com.medexam.app.domain.*
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
+import java.io.File
 import java.util.Locale
 import kotlin.math.max
 import kotlin.math.roundToInt
@@ -57,13 +64,32 @@ data class MedExamUiState(
     val customConfig: CustomModuleConfig = CustomModuleConfig(),
     val activeSession: ActiveSessionState? = null,
     val lastCompletedSession: ActiveSessionState? = null,
-    val snackbarMessage: String? = null
+    val snackbarMessage: String? = null,
+    val appUpdateStatus: AppUpdateStatus = AppUpdateStatus.Idle,
+    val showUpdateDialog: Boolean = false
 ) {
     val questionById: Map<String, Question>
         get() = questions.associateBy { it.id }
 
     val bookmarkedQuestionIds: Set<String>
         get() = bookmarkEntries.map { it.questionId }.toSet()
+
+    val availableRelease: AppReleaseInfo?
+        get() = when (val s = appUpdateStatus) {
+            is AppUpdateStatus.UpdateAvailable -> s.release
+            is AppUpdateStatus.Downloading -> s.release
+            is AppUpdateStatus.PermissionRequired -> s.release
+            is AppUpdateStatus.ReadyToInstall -> s.release
+            is AppUpdateStatus.Error -> s.release
+            is AppUpdateStatus.UpToDate -> s.latestRelease
+            else -> null
+        }
+
+    val isUpdateAvailable: Boolean
+        get() = appUpdateStatus is AppUpdateStatus.UpdateAvailable ||
+            appUpdateStatus is AppUpdateStatus.Downloading ||
+            appUpdateStatus is AppUpdateStatus.PermissionRequired ||
+            appUpdateStatus is AppUpdateStatus.ReadyToInstall
 }
 
 class MedExamViewModel(application: Application) : AndroidViewModel(application) {
@@ -71,6 +97,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     private val database = MedExamDatabase.getInstance(application)
     private val prefsRepo = PreferencesRepository(application)
     private val repository = MedExamRepository(database.medExamDao(), prefsRepo)
+    private val appUpdaterService = AppUpdaterService()
 
     private val _syncStatus = MutableStateFlow<SyncStatus>(SyncStatus.Idle)
     private val _globalFilter = MutableStateFlow(QuestionFilterState())
@@ -78,8 +105,11 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     private val _activeSession = MutableStateFlow<ActiveSessionState?>(null)
     private val _lastCompletedSession = MutableStateFlow<ActiveSessionState?>(null)
     private val _snackbarMessage = MutableStateFlow<String?>(null)
+    private val _appUpdateStatus = MutableStateFlow<AppUpdateStatus>(AppUpdateStatus.Idle)
+    private val _showUpdateDialog = MutableStateFlow(false)
 
     private var timerJob: Job? = null
+    private var updateDownloadJob: Job? = null
 
     init {
         viewModelScope.launch {
@@ -91,8 +121,18 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             }
             // Automatically check GitHub (DelightReza/MedExam) for latest PYQs & QBank updates
             syncFromGitHub(silentOnError = true)
+            // Silently check GitHub Releases for a newer app version and pop up if available
+            checkForAppUpdate(userInitiated = false)
         }
     }
+
+    private data class UiOverlaySnapshot(
+        val activeSession: ActiveSessionState?,
+        val lastCompleted: ActiveSessionState?,
+        val snackbarMessage: String?,
+        val appUpdateStatus: AppUpdateStatus,
+        val showUpdateDialog: Boolean
+    )
 
     private data class RemoteCacheSnapshot(
         val questions: List<Question>,
@@ -152,10 +192,19 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         userDbFlow,
         _globalFilter,
         _customConfig,
-        combine(_activeSession, _lastCompletedSession, _snackbarMessage) { act, last, msg ->
-            Triple(act, last, msg)
+        combine(
+            _activeSession,
+            _lastCompletedSession,
+            _snackbarMessage,
+            _appUpdateStatus,
+            _showUpdateDialog
+        ) { act, last, msg, updStatus, showUpd ->
+            UiOverlaySnapshot(act, last, msg, updStatus, showUpd)
         }
-    ) { cache, db, filter, customCfg, (activeSession, lastCompleted, snackMsg) ->
+    ) { cache, db, filter, customCfg, overlay ->
+        val activeSession = overlay.activeSession
+        val lastCompleted = overlay.lastCompleted
+        val snackMsg = overlay.snackbarMessage
         val questions = cache.questions
         val attemptsMap = db.attempts.associateBy { it.questionId }
         val now = System.currentTimeMillis()
@@ -250,7 +299,9 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             customConfig = customCfg,
             activeSession = activeSession,
             lastCompletedSession = lastCompleted,
-            snackbarMessage = snackMsg
+            snackbarMessage = snackMsg,
+            appUpdateStatus = overlay.appUpdateStatus,
+            showUpdateDialog = overlay.showUpdateDialog
         )
     }.stateIn(
         scope = viewModelScope,
@@ -1059,6 +1110,19 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     fun setHapticsEnabled(enabled: Boolean) { viewModelScope.launch { repository.setHapticsEnabled(enabled) } }
     fun setSoundEnabled(enabled: Boolean) { viewModelScope.launch { repository.setSoundEnabled(enabled) } }
 
+    fun setEnablePrereleaseUpdates(enabled: Boolean) {
+        viewModelScope.launch {
+            repository.setEnablePrereleaseUpdates(enabled)
+            if (enabled) {
+                emitSnackbar("Pre-release test builds enabled — checking GitHub Releases...")
+                checkForAppUpdate(userInitiated = true, includePrereleasesOverride = true)
+            } else {
+                emitSnackbar("Switched back to stable releases only")
+                checkForAppUpdate(userInitiated = false, includePrereleasesOverride = false)
+            }
+        }
+    }
+
     fun exportProgressJson(): String {
         val s = uiState.value
         return repository.exportProgressSummary(
@@ -1078,12 +1142,227 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    // --- In-App GitHub Releases Updater ---
+
+    fun checkForAppUpdate(
+        userInitiated: Boolean,
+        includePrereleasesOverride: Boolean? = null
+    ) {
+        if (_appUpdateStatus.value is AppUpdateStatus.Downloading) {
+            if (userInitiated) _showUpdateDialog.value = true
+            return
+        }
+        viewModelScope.launch {
+            val previous = _appUpdateStatus.value
+            if (userInitiated) {
+                _appUpdateStatus.value = AppUpdateStatus.Checking
+            }
+            val prefs = repository.preferencesFlow.first()
+            val includePrereleases = includePrereleasesOverride ?: prefs.enablePrereleaseUpdates
+            val result = appUpdaterService.fetchLatestRelease(
+                owner = prefs.githubOwner,
+                repo = prefs.githubRepo,
+                includePrereleases = includePrereleases
+            )
+            result.onSuccess { fetchResult ->
+                val release = fetchResult.selectedRelease
+                if (release != null) {
+                    val evaluation = appUpdaterService.evaluateUpdate(
+                        context = getApplication(),
+                        release = release,
+                        includePrereleases = includePrereleases
+                    )
+                    if (evaluation.isUpdateAvailable) {
+                        _appUpdateStatus.value = AppUpdateStatus.UpdateAvailable(
+                            release = release,
+                            matchReason = evaluation.matchReason
+                        )
+                        _showUpdateDialog.value = true
+                        return@onSuccess
+                    }
+                }
+                _appUpdateStatus.value = AppUpdateStatus.UpToDate(
+                    latestRelease = release,
+                    hasPrereleaseAvailable = fetchResult.hasPrereleaseAvailable
+                )
+                if (userInitiated) {
+                    val msg = when {
+                        !includePrereleases && fetchResult.hasPrereleaseAvailable ->
+                            "Stable v${BuildConfig.VERSION_NAME} is up to date (enable Pre-Releases for test builds)"
+                        includePrereleases ->
+                            "Your pre-release build is already up to date"
+                        else ->
+                            "MedExam v${BuildConfig.VERSION_NAME} is up to date"
+                    }
+                    emitSnackbar(msg)
+                }
+            }.onFailure { err ->
+                if (userInitiated) {
+                    _appUpdateStatus.value = previous
+                    emitSnackbar(err.message ?: "Unable to check for app updates")
+                }
+            }
+        }
+    }
+
+    fun openUpdateDialog() {
+        when (_appUpdateStatus.value) {
+            is AppUpdateStatus.UpdateAvailable,
+            is AppUpdateStatus.Downloading,
+            is AppUpdateStatus.PermissionRequired,
+            is AppUpdateStatus.ReadyToInstall -> _showUpdateDialog.value = true
+            is AppUpdateStatus.Error -> {
+                if ((_appUpdateStatus.value as AppUpdateStatus.Error).release != null) {
+                    _showUpdateDialog.value = true
+                } else {
+                    checkForAppUpdate(userInitiated = true)
+                }
+            }
+            else -> checkForAppUpdate(userInitiated = true)
+        }
+    }
+
+    fun dismissUpdateDialog() {
+        if (_appUpdateStatus.value !is AppUpdateStatus.Downloading) {
+            _showUpdateDialog.value = false
+        }
+    }
+
+    fun startApkDownload() {
+        val currentStatus = _appUpdateStatus.value
+        val release = uiState.value.availableRelease ?: return
+        val matchReason = when (currentStatus) {
+            is AppUpdateStatus.UpdateAvailable -> currentStatus.matchReason
+            is AppUpdateStatus.Error -> currentStatus.matchReason
+            is AppUpdateStatus.PermissionRequired -> currentStatus.matchReason
+            is AppUpdateStatus.ReadyToInstall -> currentStatus.matchReason
+            else -> null
+        }
+        if (updateDownloadJob?.isActive == true) return
+        updateDownloadJob = viewModelScope.launch {
+            _appUpdateStatus.value = AppUpdateStatus.Downloading(
+                release = release,
+                downloadedBytes = 0L,
+                totalBytes = release.apkSizeBytes,
+                matchReason = matchReason
+            )
+            try {
+                val downloadResult = appUpdaterService.downloadApk(
+                    context = getApplication(),
+                    release = release,
+                    onProgress = { downloaded, total ->
+                        _appUpdateStatus.value = AppUpdateStatus.Downloading(
+                            release = release,
+                            downloadedBytes = downloaded,
+                            totalBytes = total,
+                            matchReason = matchReason
+                        )
+                    }
+                )
+                downloadResult.onSuccess { apkFile ->
+                    proceedToInstall(release, apkFile, matchReason)
+                }.onFailure { err ->
+                    if (err is CancellationException) throw err
+                    _appUpdateStatus.value = AppUpdateStatus.Error(
+                        message = err.message ?: "Download failed. Please try again.",
+                        release = release,
+                        matchReason = matchReason
+                    )
+                }
+            } catch (_: CancellationException) {
+                _appUpdateStatus.value = AppUpdateStatus.UpdateAvailable(release, matchReason)
+            }
+        }
+    }
+
+    fun cancelApkDownload() {
+        updateDownloadJob?.cancel()
+        updateDownloadJob = null
+        val current = _appUpdateStatus.value
+        val matchReason = (current as? AppUpdateStatus.Downloading)?.matchReason
+        val release = uiState.value.availableRelease
+        if (release != null) {
+            _appUpdateStatus.value = AppUpdateStatus.UpdateAvailable(release, matchReason)
+        }
+    }
+
+    fun createInstallPermissionIntent(): Intent {
+        return appUpdaterService.createInstallPermissionIntent(getApplication())
+    }
+
+    fun onInstallPermissionReturned() {
+        val status = _appUpdateStatus.value
+        val (release, filePath, matchReason) = when (status) {
+            is AppUpdateStatus.PermissionRequired -> Triple(status.release, status.apkFilePath, status.matchReason)
+            is AppUpdateStatus.ReadyToInstall -> Triple(status.release, status.apkFilePath, status.matchReason)
+            else -> return
+        }
+        val apkFile = File(filePath)
+        if (!apkFile.exists()) {
+            _appUpdateStatus.value = AppUpdateStatus.UpdateAvailable(release, matchReason)
+            return
+        }
+        if (appUpdaterService.canRequestPackageInstalls(getApplication())) {
+            proceedToInstall(release, apkFile, matchReason)
+        } else {
+            emitSnackbar("Install permission is required to install updates")
+        }
+    }
+
+    fun triggerInstallDownloadedApk() {
+        val status = _appUpdateStatus.value
+        val (release, filePath, matchReason) = when (status) {
+            is AppUpdateStatus.ReadyToInstall -> Triple(status.release, status.apkFilePath, status.matchReason)
+            is AppUpdateStatus.PermissionRequired -> Triple(status.release, status.apkFilePath, status.matchReason)
+            else -> return
+        }
+        val apkFile = File(filePath)
+        if (!apkFile.exists()) {
+            _appUpdateStatus.value = AppUpdateStatus.UpdateAvailable(release, matchReason)
+            emitSnackbar("Update file expired. Please download again.")
+            return
+        }
+        proceedToInstall(release, apkFile, matchReason)
+    }
+
+    private fun proceedToInstall(release: AppReleaseInfo, apkFile: File, matchReason: String?) {
+        val ctx = getApplication<Application>()
+        if (!appUpdaterService.canRequestPackageInstalls(ctx)) {
+            _appUpdateStatus.value = AppUpdateStatus.PermissionRequired(
+                release = release,
+                apkFilePath = apkFile.absolutePath,
+                matchReason = matchReason
+            )
+            return
+        }
+        _appUpdateStatus.value = AppUpdateStatus.ReadyToInstall(
+            release = release,
+            apkFilePath = apkFile.absolutePath,
+            matchReason = matchReason
+        )
+        appUpdaterService.launchApkInstaller(ctx, apkFile).onFailure { err ->
+            _appUpdateStatus.value = AppUpdateStatus.Error(
+                message = err.message ?: "Unable to launch package installer.",
+                release = release,
+                matchReason = matchReason
+            )
+        }
+    }
+
+    fun createShareReleaseIntent(releaseOverride: AppReleaseInfo? = null): Intent {
+        val release = releaseOverride ?: uiState.value.availableRelease
+        val prefs = uiState.value.preferences
+        val fallbackUrl = "https://github.com/${prefs.githubOwner}/${prefs.githubRepo}/releases"
+        return appUpdaterService.createShareReleaseIntent(release, fallbackUrl)
+    }
+
     fun emitSnackbar(message: String) { _snackbarMessage.value = message }
     fun clearSnackbar() { _snackbarMessage.value = null }
 
     override fun onCleared() {
         super.onCleared()
         stopSessionTimer()
+        updateDownloadJob?.cancel()
     }
 }
 

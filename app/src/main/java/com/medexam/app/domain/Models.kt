@@ -357,7 +357,8 @@ data class UserPreferences(
     val githubRepo: String = "MedExam",
     val githubBranch: String = "main",
     val libraryVersion: String = "Not synced",
-    val lastSyncedLabel: String = "Not synced yet"
+    val lastSyncedLabel: String = "Not synced yet",
+    val enablePrereleaseUpdates: Boolean = false
 ) {
     val rawBaseUrl: String
         get() = "https://raw.githubusercontent.com/$githubOwner/$githubRepo/$githubBranch"
