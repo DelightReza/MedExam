@@ -94,6 +94,8 @@ jobs:
       with:
         tag_name: v${{ env.APP_VERSION }}
         name: Release v${{ env.APP_VERSION }}
+        body: |
+          > **Installation Note:** If Google Play Protect shows a "Harmful app blocked" or "May be harmful" warning during installation, tap **More details** > **Install anyway** (you can choose either **Send** or **Don't send** when asked to scan).
         files: app/build/outputs/apk/release/MedExam-v${{ env.APP_VERSION }}.apk
         draft: false
         prerelease: true

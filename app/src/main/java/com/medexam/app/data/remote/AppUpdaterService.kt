@@ -474,7 +474,9 @@ class AppUpdaterService {
             tagName = tagName,
             versionName = cleanVersion,
             title = title,
-            changelogMarkdown = body.ifBlank { "Bug fixes, content improvements, and performance optimizations." },
+            changelogMarkdown = body.ifBlank {
+                "> **Installation Note:** If Google Play Protect shows a \"Harmful app blocked\" or \"May be harmful\" warning during installation, tap **More details** > **Install anyway** (you can choose either **Send** or **Don't send** when asked to scan)."
+            },
             htmlUrl = htmlUrl,
             publishedAtLabel = formatMillisDate(effectiveTimestampMillis),
             publishedAtDateTimeLabel = formatMillisDateTime(effectiveTimestampMillis),
