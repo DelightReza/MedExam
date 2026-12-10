@@ -1,0 +1,52 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "physiology",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_PHYS_001",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "physiology",
+      "topicId": "phys_cvs",
+      "topicName": "Cardiovascular & Cardiac Cycle",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/physiology/qbank/QID_QB_PHYS_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PHYS_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "physiology",
+      "topicId": "phys_renal",
+      "topicName": "Renal & Acid-Base Physiology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/physiology/qbank/QID_QB_PHYS_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield"
+      ]
+    }
+  ]
+}

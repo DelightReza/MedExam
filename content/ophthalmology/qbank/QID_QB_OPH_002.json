@@ -1,0 +1,55 @@
+{
+  "qid": "QID_QB_OPH_002",
+  "sourceType": "QBANK",
+  "subjectId": "ophthalmology",
+  "topicId": "oph_retina",
+  "topicName": "Retina & Neuro-Ophthalmology",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "A 58-year-old man with 16 years of poorly controlled Type 2 diabetes undergoes dilated fundus examination showing dot-and-blot hemorrhages, hard exudates, cotton-wool spots, and fine abnormal new blood vessels sprouting on the optic disc (NVD). What is the earliest ophthalmoscopic sign of diabetic retinopathy, and which finding here defines Proliferative Diabetic Retinopathy (PDR)?",
+  "options": [
+    "Cotton-wool spots (earliest) — Hard exudates define PDR",
+    "Arteriovenous nicking (earliest) — Flame-shaped hemorrhages define PDR",
+    "Microaneurysms (earliest) — Neovascularization (NVD/NVE) defines PDR",
+    "Venous beading (earliest) — Dot-and-blot hemorrhages define PDR"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Pericyte loss weakens retinal capillary walls, making MICROANEURYSMS the earliest ophthalmoscopic sign of Non-Proliferative Diabetic Retinopathy (NPDR). Retinal ischemia drives VEGF secretion, and the hallmark defining Proliferative Diabetic Retinopathy (PDR) is NEOVASCULARIZATION at the disc (NVD) or elsewhere (NVE), treated with Panretinal Photocoagulation (PRP) and/or intravitreal anti-VEGF (Ranibizumab/Aflibercept).",
+  "distractorExclusions": [
+    "Cotton-wool spots represent nerve fiber layer microinfarcts (seen in severe NPDR and hypertensive retinopathy).",
+    "AV nicking and copper/silver wiring are features of Hypertensive Retinopathy (Keith-Wagener-Barker grading).",
+    "Venous beading and IRMA are part of the 4-2-1 rule defining SEVERE NPDR, not PDR."
+  ],
+  "pearl": {
+    "title": "Diabetic Retinopathy Grading & Treatment",
+    "mnemonic": "Earliest = Microaneurysms; PDR = Neovascularization (VEGF) -> PRP / Anti-VEGF; Macular Edema = Most common cause of vision loss",
+    "keyPoints": [
+      "4-2-1 Rule for Severe NPDR: Intraretinal hemorrhages in 4 quadrants, venous beading in 2 quadrants, OR IRMA in 1 quadrant.",
+      "Diabetic Macular Edema (DME) is the most common cause of visual impairment in Type 2 diabetes -> treated with intravitreal anti-VEGF."
+    ],
+    "comparisonRows": [
+      [
+        "NPDR (Earliest)",
+        "Microaneurysms -> Dot/blot hemorrhages -> Hard exudates"
+      ],
+      [
+        "PDR (Hallmark)",
+        "Neovascularization (NVD/NVE) -> Vitreous hemorrhage & tractional RD -> PRP + Anti-VEGF"
+      ]
+    ]
+  },
+  "referenceCitation": "Khurana Comprehensive Ophthalmology, 8th Ed. & Kanski's Clinical Ophthalmology",
+  "avgTimeSec": 38
+}

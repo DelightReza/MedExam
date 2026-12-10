@@ -1,0 +1,54 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "orthopedics",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_ORTHO_001",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "orthopedics",
+      "topicId": "ortho_trauma",
+      "topicName": "Fractures, Dislocations & Nerve Palsies",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/orthopedics/qbank/QID_QB_ORTHO_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_ORTHO_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "orthopedics",
+      "topicId": "ortho_trauma",
+      "topicName": "Fractures, Dislocations & Nerve Palsies",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/orthopedics/qbank/QID_QB_ORTHO_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#MostCommon",
+        "#Slides"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
+      ]
+    }
+  ]
+}

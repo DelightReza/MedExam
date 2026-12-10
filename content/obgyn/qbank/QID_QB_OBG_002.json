@@ -1,0 +1,55 @@
+{
+  "qid": "QID_QB_OBG_002",
+  "sourceType": "QBANK",
+  "subjectId": "obgyn",
+  "topicId": "obg_gyn",
+  "topicName": "Gynecologic Oncology & Contraception",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RecentUpdates"
+  ],
+  "stem": "A 28-year-old woman with BMI 31 kg/m², oligomenorrhea, facial hirsutism, and bilateral polycystic ovaries ('string of pearls' appearance on TVS) wishes to conceive. Lifestyle modification and weight loss have been initiated. According to current international guidelines, what is the FIRST-LINE pharmacological agent for ovulation induction in PCOS?",
+  "options": [
+    "Combined oral contraceptive pills",
+    "Letrozole (aromatase inhibitor)",
+    "Bromocriptine",
+    "Danazol"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Polycystic Ovary Syndrome (PCOS) is diagnosed by Rotterdam Criteria (>=2 of 3: oligo/anovulation, clinical/biochemical hyperandrogenism, polycystic ovaries on USG after excluding other causes). Current ACOG/ESHRE/ASRM guidelines recommend LETROZOLE (aromatase inhibitor) over Clomiphene citrate as the first-line pharmacologic agent for ovulation induction due to significantly higher live-birth rates and lower multiple-gestation risk.",
+  "distractorExclusions": [
+    "Combined oral contraceptives are first-line for menstrual regulation and hirsutism in women NOT seeking pregnancy, as they prevent ovulation.",
+    "Bromocriptine/Cabergoline treat hyperprolactinemia.",
+    "Danazol is an androgenic agent historically used for endometriosis and worsens hirsutism."
+  ],
+  "pearl": {
+    "title": "PCOS Rotterdam Criteria & Management",
+    "mnemonic": "Rotterdam 2 of 3: Oligo-anovulation, Hyperandrogenism, Polycystic Ovaries; Conception = Letrozole; Non-conception = COCPs",
+    "keyPoints": [
+      "Classic hormonal profile: Elevated LH:FSH ratio (>2:1), elevated free testosterone, low SHBG, insulin resistance.",
+      "Unopposed estrogen from chronic anovulation markedly increases risk of Endometrial Hyperplasia and Endometrial Carcinoma."
+    ],
+    "comparisonRows": [
+      [
+        "Desires Pregnancy",
+        "Weight loss + Letrozole (1st-line ovulation induction)"
+      ],
+      [
+        "Does NOT Desire Pregnancy",
+        "Combined OCPs (regularize cycles, suppress LH/androgens, protect endometrium)"
+      ]
+    ]
+  },
+  "referenceCitation": "Williams Gynecology, 4th Ed. & ESHRE/ASRM PCOS Guidelines",
+  "avgTimeSec": 38
+}

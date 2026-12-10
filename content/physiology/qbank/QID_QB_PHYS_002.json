@@ -1,0 +1,53 @@
+{
+  "qid": "QID_QB_PHYS_002",
+  "sourceType": "QBANK",
+  "subjectId": "physiology",
+  "topicId": "phys_renal",
+  "topicName": "Renal & Acid-Base Physiology",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic"
+  ],
+  "stem": "A patient with prolonged water deprivation has serum osmolality of 304 mOsm/kg and maximally concentrated urine (1,200 mOsm/kg). Binding of Arginine Vasopressin (ADH) to basolateral V2 receptors on principal cells of the collecting duct increases water reabsorption via which second messenger and apical channel?",
+  "options": [
+    "IP3/DAG — insertion of Aquaporin-1 channels",
+    "Gs / cAMP / Protein Kinase A — insertion of Aquaporin-2 channels",
+    "cGMP — activation of ENaC sodium channels",
+    "Tyrosine kinase — upregulation of Na+/K+-ATPase"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "ADH binds basolateral V2 receptors (Gs-coupled) on collecting duct principal cells, activating adenylyl cyclase -> cAMP -> Protein Kinase A (PKA), which phosphorylates intracellular vesicles containing Aquaporin-2 (AQP2) and inserts them into the luminal (apical) membrane. Water exits into the hyperosmolar medullary interstitium via constitutively expressed basolateral AQP3/AQP4.",
+  "distractorExclusions": [
+    "V1 receptors on vascular smooth muscle act via Gq (IP3/DAG) to cause vasoconstriction; AQP1 is constitutively present in the proximal tubule and thin descending limb (ADH-independent).",
+    "cGMP mediates ANP/BNP and Nitric Oxide signaling, which oppose ADH.",
+    "Tyrosine kinase signaling is used by insulin and growth factors, not ADH."
+  ],
+  "pearl": {
+    "title": "ADH Receptors & Diabetes Insipidus",
+    "mnemonic": "V1 = Vascular (Gq/IP3 -> vasoconstriction); V2 = Water-2 (Gs/cAMP -> AQP2 insertion)",
+    "keyPoints": [
+      "Desmopressin (DDAVP) is a selective V2 agonist -> treats Central Diabetes Insipidus, Nocturnal Enuresis, and mild Hemophilia A / vWD.",
+      "Lithium causes Nephrogenic Diabetes Insipidus by inhibiting cAMP-mediated AQP2 translocation."
+    ],
+    "comparisonRows": [
+      [
+        "Central DI",
+        "Low ADH -> Urine osmolality rises >50% after Desmopressin"
+      ],
+      [
+        "Nephrogenic DI",
+        "High ADH (V2/AQP2 defect) -> Minimal response to Desmopressin -> Treat with Thiazide/Amiloride"
+      ]
+    ]
+  },
+  "referenceCitation": "Ganong's Review of Medical Physiology, 26th Ed., Ch. 37",
+  "avgTimeSec": 40
+}

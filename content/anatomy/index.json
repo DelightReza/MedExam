@@ -1,0 +1,46 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "anatomy",
+  "totalPyqs": 4,
+  "totalQbank": 2,
+  "totalQuestions": 6,
+  "totalFlashcards": 2,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "years": [
+        2025
+      ],
+      "totalQuestions": 2,
+      "indexPath": "content/anatomy/fmge/index.json"
+    },
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "years": [
+        2023
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/anatomy/inicet/index.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "years": [
+        2025
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/anatomy/neetpg/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/anatomy/qbank/index.json"
+  },
+  "flashcards": {
+    "totalFlashcards": 2,
+    "indexPath": "content/anatomy/flashcards/index.json"
+  }
+}

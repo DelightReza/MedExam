@@ -1,0 +1,55 @@
+{
+  "qid": "QID_QB_SURG_002",
+  "sourceType": "QBANK",
+  "subjectId": "surgery",
+  "topicId": "surg_gi",
+  "topicName": "GIT, Hepatobiliary & Instruments",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#InvestigationOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 4-week-old firstborn male infant presents with progressive, forceful, NON-BILIOUS projectile vomiting immediately after feeds while remaining ravenously hungry. Examination reveals visible left-to-right epigastric peristalsis and a firm, mobile 'olive-shaped' mass in the right upper quadrant. What is the classic electrolyte derangement and definitive operation after fluid resuscitation?",
+  "options": [
+    "Hyperchloremic normal-anion-gap metabolic acidosis — Ladd's procedure",
+    "Hyperkalemic metabolic acidosis — Kasai portoenterostomy",
+    "Hyponatremic hyperkalemia — Duodenoduodenostomy",
+    "Hypochloremic, hypokalemic metabolic alkalosis — Ramstedt pyloromyotomy"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Infantile Hypertrophic Pyloric Stenosis (IHPS) classically affects firstborn males at 3–6 weeks (also linked to early Erythromycin exposure). Loss of gastric HCl produces HYPOCHLOREMIC, HYPOKALEMIC METABOLIC ALKALOSIS with paradoxical aciduria. Abdominal ultrasound is the investigation of choice (pyloric muscle thickness >=3 mm, canal length >=15 mm). Surgery is NOT an emergency — first correct dehydration/electrolytes, then perform Ramstedt longitudinal extramucosal pyloromyotomy.",
+  "distractorExclusions": [
+    "Ladd's procedure treats Intestinal Malrotation with midgut volvulus (which causes BILIOUS vomiting).",
+    "Kasai portoenterostomy treats Extrahepatic Biliary Atresia (direct hyperbilirubinemia, acholic stools).",
+    "Duodenoduodenostomy (Kimura diamond anastomosis) treats Duodenal Atresia ('double-bubble' sign, Down syndrome)."
+  ],
+  "pearl": {
+    "title": "Neonatal Vomiting Surgical Differentiator",
+    "mnemonic": "Non-bilious + Olive mass (3–6 wks) = Pyloric Stenosis (Ramstedt); Bilious + Double Bubble = Duodenal Atresia; Bilious + Corkscrew = Malrotation",
+    "keyPoints": [
+      "Paradoxical aciduria occurs in IHPS because severe volume depletion stimulates aldosterone, forcing distal renal H+ excretion to conserve Na+ and K+.",
+      "Ultrasonography 'target / doughnut sign' confirms IHPS without radiation."
+    ],
+    "comparisonRows": [
+      [
+        "Pyloric Stenosis",
+        "NON-BILIOUS projectile vomiting, 3–6 wks, hypochloremic hypokalemic alkalosis -> Ramstedt"
+      ],
+      [
+        "Duodenal Atresia",
+        "BILIOUS vomiting Day 1, Double-Bubble X-ray, Trisomy 21 -> Duodenoduodenostomy"
+      ]
+    ]
+  },
+  "referenceCitation": "Bailey & Love's Short Practice of Surgery, 28th Ed. & Sabiston",
+  "avgTimeSec": 36
+}

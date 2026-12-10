@@ -1,187 +1,171 @@
-# MedExam - Medical PG Exam Preparation App
+# MedExam — Medical PG Exam Preparation App
 
-A comprehensive Android app for FMGE, INI-CET, and NEET PG exam preparation with practice questions, mock tests, progress tracking, and spaced repetition.
+An offline-first Android application built with Kotlin, Jetpack Compose, and Material Design 3 for **FMGE**, **INI-CET**, and **NEET PG** exam preparation across all 19 medical subjects.
 
 ## Features
 
-### Core Features
-- **Practice Modes**: Subject-wise, Topic-wise, Exam-wise, Mixed, Bookmarks, Incorrect, Unattempted, Weak Areas
-- **Mock Tests**: Full-length, Previous Year Papers, Subject Mocks, Grand Tests, Custom Mock Builder
-- **Progress Tracking**: Detailed analytics, weak area identification, achievements, study streaks
-- **Spaced Repetition**: SRS-based review scheduling for long-term retention
-- **Offline-First**: All content cached locally via Room database
-- **GitHub Sync**: Dynamic content updates from GitHub repository
+- **19-Subject Question Bank & Exam Recalls**: Subject-wise, topic-wise, exam-wise, difficulty, and high-yield tag filtering (`#PYQ`, `#QBank`, `#DrugOfChoice`, `#InvestigationOfChoice`, `#MostCommon`, `#Slides`, `#Instruments`, `#RepeatTopic`).
+- **SBA & INI-CET MTF Formats**: Full support for Single Best Answer (with automatic option randomization per session) and INI-CET Multiple True/False questions with exam-accurate marking schemes.
+- **Exam Paper Simulator**: Timed and study modes for FMGE, INI-CET, and NEET PG recall papers with section timers and review navigation.
+- **Custom Module Builder**: Build custom practice sets filtered by exam, year range, subjects, difficulty, and high-yield tags, with saved presets.
+- **Active Revision Tools**: Mistake Notebook, Spaced-Repetition Flashcards (SM-2), Image Bank, and customizable Bookmark Folders.
+- **Cumulative Analytics**: Real-time cumulative accuracy, coverage, net score projections, subject-wise heatmap, and recent paper history.
+- **Offline-First + GitHub Sync**: All content is bundled directly inside APK assets for instant offline study and cached in Room SQLite, with one-tap updates from GitHub (`DelightReza/MedExam`).
+- **Material 3 Theming**: Clinical Teal palette, optional Material You dynamic color, Light / Dark / AMOLED themes, adjustable clinical vignette reading font size, and haptic feedback.
 
-### Content Structure
-```
+## Content Structure
+
+All study content lives in `/content/` (packaged into APK assets automatically via Gradle and fetched remotely from `raw.githubusercontent.com/DelightReza/MedExam/main/content/manifest.json`):
+
+```text
 content/
-├── pyqs/                    # Previous Year Questions (exam-specific)
-│   ├── fmge/                # FMGE questions by subject
-│   ├── inicet/              # INI-CET questions by subject
-│   ├── neetpg/              # NEET PG questions by subject
-│   ├── media/               # Shared media files
-│   └── index.json           # Master index
-├── qbank/                   # Question Bank (curated, non-exam-specific)
-│   ├── anatomy/
-│   ├── physiology/
-│   └── ...
-│   ├── media/
-│   └── index.json
-├── flashcards.json          # Flashcards
-├── papers.json              # Previous year paper metadata
-└── manifest.json            # Content manifest for sync
+├── manifest.json                         # Master manifest (versioning & paths)
+├── index.json                            # Root catalog indexing all 19 subjects & papers
+├── pyqs_index.json                       # Flat index of all exam-wise recall questions
+├── qbank_index.json                      # Flat index of all curated QBank questions
+├── flashcards_index.json                 # Flat index of all per-subject flashcards
+├── image_bank.json                       # Curated Image Bank metadata
+├── papers/                               # Exam-specific paper metadata
+│   ├── index.json                        # Papers catalog (exam counts, years, paths)
+│   ├── fmge.json
+│   ├── inicet.json
+│   └── neetpg.json
+└── {subject}/                            # 19 medical subjects (anatomy, medicine, ...)
+    ├── index.json                        # Subject catalog (exams, qbank, flashcards)
+    ├── fmge/
+    │   ├── index.json                    # Years available for FMGE in this subject
+    │   └── {year}/
+    │       ├── index.json                # All QIDs & media in this year folder
+    │       ├── QID_FMGE_*.json
+    │       └── media/
+    │           └── QIDMedia_*.jpg
+    ├── inicet/
+    │   ├── index.json
+    │   └── {year}/
+    │       ├── index.json
+    │       ├── QID_INI_*.json
+    │       └── media/
+    │           └── QIDMedia_*.jpg
+    ├── neetpg/
+    │   ├── index.json
+    │   └── {year}/
+    │       ├── index.json
+    │       ├── QID_NEET_*.json
+    │       └── media/
+    │           └── QIDMedia_*.jpg
+    ├── qbank/
+    │   ├── index.json                    # All QBank QIDs in this subject
+    │   ├── QID_QB_*.json
+    │   └── media/
+    └── flashcards/
+        ├── index.json                    # All flashcards in this subject
+        └── fc_*.json
 ```
 
-### Question JSON Format
-Each question is stored as an individual JSON file:
+### Adding Questions, Flashcards, or Papers
+
+1. Drop a new `QID_*.json`, `fc_*.json`, or paper entry into its matching subject/exam/year folder (and place any media in `media/QIDMedia_*.jpg`).
+2. Bump `"version"` in `content/manifest.json` so existing installations automatically refresh their offline cache on launch.
+3. Regenerate and validate all `index.json` files automatically:
+
+```bash
+python3 scripts/rebuild_indexes.py
+```
+
+### Question JSON Schema
+
 ```json
 {
-  "qid": "fmge_2024_jan_anatomy_001",
+  "qid": "QID_FMGE_2025_001",
+  "sourceType": "PYQ",
+  "subjectId": "medicine",
+  "topicId": "med_wilson",
+  "topicName": "Wilson's Disease & Hepatology",
   "exam": "FMGE",
-  "year": 2024,
-  "session": "JANUARY",
-  "subject": "ANATOMY",
-  "topic": "Neck Trauma",
-  "format": "SINGLE_BEST_ANSWER",
+  "year": 2025,
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "stem": "Clinical vignette...",
-  "options": [
-    {"id": "A", "text": "Option A", "explanation": "...", "isCorrect": true},
-    {"id": "B", "text": "Option B", "explanation": "...", "isCorrect": false}
-  ],
-  "correctOptionIds": ["A"],
-  "explanation": "Detailed explanation...",
-  "media": [
-    {"id": "qid_1", "type": "IMAGE", "url": "content/pyqs/media/fmge_2024_jan_anatomy_001_1.png", "caption": "X-ray", "modality": "RADIOLOGY"}
-  ],
-  "highYieldTags": ["#HighYield", "#Trauma"],
-  "repeatTags": ["Repeat: NEET PG 2023"]
+  "options": ["Option A", "Option B", "Option C", "Option D"],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Detailed explanation...",
+  "distractorExclusions": ["Why other options are incorrect..."],
+  "pearl": {
+    "title": "High-Yield Pearl",
+    "mnemonic": "...",
+    "keyPoints": ["..."],
+    "comparisonRows": [["Item", "Key Difference"]]
+  },
+  "highYieldTags": ["#PYQ", "#RepeatTopic"],
+  "repeatTags": ["FMGE Jan 2025", "NEET PG 2023"],
+  "referenceCitation": "Harrison's Principles of Internal Medicine",
+  "avgTimeSec": 45
 }
 ```
 
 ## Architecture
 
-### Clean Architecture Layers
+MedExam follows a clean MVVM architecture under package `com.medexam.app` with lightweight constructor injection:
+
+```text
+app/src/main/java/com/medexam/app/
+├── MainActivity.kt                       # Edge-to-edge host activity
+├── data/
+│   ├── MedExamRepository.kt              # Offline seeding, GitHub sync, user progress
+│   ├── local/
+│   │   ├── MedExamDatabase.kt            # Room SQLite database
+│   │   ├── MedExamDao.kt                 # Reactive Flow DAOs
+│   │   ├── MedExamEntities.kt            # Cached content & user study entities
+│   │   ├── CachedContentMapper.kt        # Entity <-> Domain mappers
+│   │   └── PreferencesRepository.kt      # Jetpack DataStore preferences
+│   ├── remote/
+│   │   └── GitHubContentService.kt       # Bundled asset & raw GitHub JSON loader
+│   └── seed/
+│       ├── MedicalSubjectsData.kt        # 19 medical subjects & topic catalog
+│       └── FlashcardsAndPapersData.kt    # Daily sprint templates
+├── domain/
+│   ├── Models.kt                         # Immutable domain models & exam schemes
+│   └── SpacedRepetitionEngine.kt         # SM-2 flashcard scheduling algorithm
+└── ui/
+    ├── MedExamApp.kt                     # Adaptive NavigationBar / NavigationRail shell
+    ├── viewmodel/MedExamViewModel.kt     # Unidirectional StateFlow UI state
+    ├── components/                       # ClinicalMedia, GlobalFilterSheet, Helpers
+    ├── screens/                          # Home, QBank, PypHub, Solver, Analytics, Revision, Settings
+    └── theme/                            # Material 3 Color, Typography, Shapes, Theme
 ```
-presentation/          # Compose UI, ViewModels, Navigation
-domain/                # Models, Repository Interfaces, Use Cases
-data/                  # Repository Implementations, Room DAOs, Entities, Parsers
-```
 
-### Dependency Injection
-- **Hilt** for DI across all layers
-- Modules: `DatabaseModule`, `RepositoryModule`, `UseCaseModule`
+### Tech Stack
+- **Language & UI**: Kotlin, Jetpack Compose, Material 3 (Adaptive `NavigationBar` / `NavigationRail`, Edge-to-Edge)
+- **Persistence**: Room SQLite (KSP) + Jetpack Preferences DataStore
+- **Networking & Images**: OkHttp + Coil Compose
+- **SDK Targets**: `minSdk 24`, `compileSdk 36`, `targetSdk 36`, Java 11 bytecode (JDK 21 toolchain)
 
-### Local Database
-- **Room** with 16 entities
-- TypeConverters for complex types
-- Flow-based observables
+## Building & Release
 
-### Content Sync
-- Fetches from `https://raw.githubusercontent.com/DelightReza/MedExam/main/content/manifest.json`
-- Downloads question packs, papers, flashcards, image bank
-- Auto-derives Image Bank entries from IBQ questions
-
-## Building
-
-### Prerequisites
-- Android Studio Koala or later
-- JDK 17+
-- Android SDK 34
-
-### Build Commands
+### Local Commands
 ```bash
-# Debug build
-./gradlew assembleDebug
+# Debug APK
+./gradlew :app:assembleDebug
 
-# Release build
-./gradlew assembleRelease
+# Release APK (requires keystore env vars or signing config)
+./gradlew :app:assembleRelease
 
-# Run tests
-./gradlew test
-
-# Run lint
-./gradlew lint
+# Release vital lint verification
+./gradlew :app:lintVitalRelease
 ```
 
-## Project Structure
+### GitHub Actions CI/CD
+- **`.github/workflows/android.yml`**: Builds signed release APKs (`MedExam-v<versionName>.apk`) on manual `workflow_dispatch` (with optional GitHub Release creation) using repository secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, and `KEY_PASSWORD`.
+- **`.github/workflows/rebuild-indexes.yml`**: Manually runs `scripts/rebuild_indexes.py` on `workflow_dispatch` (with optional manifest version bump), validates all content pointers, and commits/pushes updated `index.json` and `manifest.json` files.
 
-```
-MedExam/
-├── app/
-│   ├── src/main/
-│   │   ├── java/com/medexam/app/
-│   │   │   ├── data/
-│   │   │   │   ├── local/          # Room DAOs, Entities, Repository Impl
-│   │   │   │   ├── parser/         # HTML to JSON parser
-│   │   │   │   └── remote/         # GitHub content sync
-│   │   │   ├── domain/
-│   │   │   │   ├── model/          # Domain models
-│   │   │   │   ├── repository/     # Repository interfaces
-│   │   │   │   └── usecase/        # Use cases
-│   │   │   ├── di/                 # Hilt modules
-│   │   │   ├── presentation/
-│   │   │   │   ├── navigation/     # NavGraph
-│   │   │   │   ├── ui/             # Compose screens
-│   │   │   │   └── viewmodel/      # ViewModels
-│   │   │   └── MedExamApplication.kt
-│   │   ├── res/
-│   │   │   ├── values/             # Strings, Colors, Themes
-│   │   │   ├── xml/                # Backup, Data extraction rules
-│   │   │   └── drawable/           # Icons
-│   │   └── AndroidManifest.xml
-│   ├── build.gradle.kts
-│   └── proguard-rules.pro
-├── gradle/
-│   ├── libs.versions.toml          # Version catalog
-│   └── wrapper/
-├── build.gradle.kts
-├── settings.gradle.kts
-├── gradle.properties
-└── README.md
-```
+## Disclaimer
 
-## Key Classes
+MedExam is an independent, unofficial educational study application and is **not affiliated with, endorsed by, or connected to NBEMS (National Board of Examinations in Medical Sciences), AIIMS, NMC, or any examination conducting authority**.
 
-### Domain Models
-- `ExamType`: FMGE, INI_CET, NEET_PG, AIIMS_PG, PGI_CHANDIGARH, JIPMER_PG
-- `SubjectCategory`: 19 medical subjects with categories
-- `Question` / `PyqQuestion` / `QBankQuestion`: Question models
-- `PracticeSession` / `SessionResult`: Practice tracking
-- `MockTest` / `MockTestAttempt` / `MockTestResult`: Mock test models
-- `UserProgress` / `SubjectProgress` / `ExamProgress`: Progress tracking
-- `WeakArea` / `Achievement` / `StudyPlan`: Advanced features
-
-### Repositories
-- `QuestionRepository`: Questions, exams, subjects, bookmarks
-- `PracticeRepository`: Session management, answers, results
-- `ProgressRepository`: User progress, stats, weak areas, achievements
-- `MockTestRepository`: Mock tests, attempts, results, custom generation
-- `SettingsRepository`: All app settings via DataStore
-
-## Customization
-
-### Adding New Subjects
-1. Add to `SubjectCategory` enum in `domain/model/Subject.kt`
-2. Add icon to drawable resources
-3. Update `SubjectIconsAndHelpers.kt` if needed
-
-### Adding New Question Formats
-1. Add to `QuestionFormat` enum
-2. Update UI components to handle new format
-3. Update parser to recognize new format
-
-### Changing Theme Colors
-Edit `ui/theme/MedExamTheme.kt` and `res/values/colors.xml`
+- **No Personal Recall or Unauthorized Extraction**: The authors and contributors of this project have **not** personally recalled, recorded, memorized, or leaked any confidential examination questions from any exam center.
+- **Publicly Sourced Educational Material**: All practice questions, clinical vignettes, explanations, and flashcards included in this repository are compiled strictly from publicly available internet educational resources, open study discussions, and standard medical textbooks. We do **not** claim ownership or copyright over any third-party examination items.
+- **Educational Purpose & Takedown Policy**: All material is provided solely for educational self-assessment and medical exam preparation. If any examination authority, publisher, or copyright holder believes any item should be attributed differently or removed, please open an issue or contact the repository maintainers for immediate removal.
 
 ## License
 
-MIT License - See LICENSE file for details.
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Run tests and lint
-5. Submit a pull request
+MIT License — See LICENSE file for details.

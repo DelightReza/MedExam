@@ -1,0 +1,38 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "biochemistry",
+  "totalPyqs": 3,
+  "totalQbank": 2,
+  "totalQuestions": 5,
+  "totalFlashcards": 1,
+  "exams": [
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "years": [
+        2025,
+        2024
+      ],
+      "totalQuestions": 2,
+      "indexPath": "content/biochemistry/inicet/index.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "years": [
+        2025
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/biochemistry/neetpg/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/biochemistry/qbank/index.json"
+  },
+  "flashcards": {
+    "totalFlashcards": 1,
+    "indexPath": "content/biochemistry/flashcards/index.json"
+  }
+}

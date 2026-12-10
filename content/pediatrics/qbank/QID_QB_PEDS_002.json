@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_PEDS_002",
+  "sourceType": "QBANK",
+  "subjectId": "pediatrics",
+  "topicId": "peds_neo",
+  "topicName": "Neonatology & Milestones",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "An 8-month-old cyanotic infant develops sudden episodes of severe hyperpnea and deepening cyanosis after crying ('tet spells') that improve dramatically when the mother holds the child in a knee-chest position. Chest X-ray demonstrates an upturned cardiac apex ('boot-shaped heart' / Coeur en Sabot) and oligemic lung fields. How does the knee-chest/squatting position abort a hypercyanotic spell?",
+  "options": [
+    "Decreases systemic vascular resistance to improve left ventricular emptying",
+    "Opens the ductus arteriosus via prostaglandin release",
+    "Increases systemic vascular resistance (SVR), reducing right-to-left shunting across the VSD and forcing more blood into the pulmonary artery",
+    "Increases infundibular right ventricular outflow tract spasm"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Tetralogy of Fallot (TOF — most common cyanotic CHD presenting beyond infancy) comprises RV outflow tract obstruction (pulmonary stenosis), malaligned VSD, overriding aorta, and RVH. During a 'tet spell', dynamic infundibular spasm worsens right-to-left shunting. Knee-chest position / squatting kinks femoral arteries and increases Systemic Vascular Resistance (SVR), raising left ventricular pressure to reverse the right-to-left shunt and push deoxygenated blood through the pulmonary valve.",
+  "distractorExclusions": [
+    "Decreasing SVR (e.g., vasodilators/crying/exercise) WORSENS right-to-left shunting and deepens cyanosis.",
+    "Prostaglandin E1 keeps the PDA open in neonates, not the mechanical knee-chest posture.",
+    "Infundibular spasm is the CAUSE of the tet spell (relieved by IV Beta-blockers like Propranolol and Morphine)."
+  ],
+  "pearl": {
+    "title": "Tetralogy of Fallot (PROVe) & Tet Spell Protocol",
+    "mnemonic": "PROVe: Pulmonary stenosis (determines severity!), RVH, Overriding aorta, VSD; Chest X-ray = Boot-shaped heart",
+    "keyPoints": [
+      "Acute Tet Spell management: Knee-chest position -> 100% O2 -> Morphine (calms hyperpnea/spasm) -> IV Fluids -> IV Propranolol -> IV Phenylephrine (raises SVR).",
+      "Most common cyanotic CHD at BIRTH (first week): Transposition of Great Arteries (TGA — 'egg on a string'); beyond infancy: TOF."
+    ],
+    "comparisonRows": [
+      [
+        "Tetralogy of Fallot",
+        "Boot-shaped heart (Coeur en Sabot), pulmonary oligemia"
+      ],
+      [
+        "TGA",
+        "Egg-on-a-string heart, pulmonary plethora, cyanosis at birth"
+      ],
+      [
+        "TAPVC (Supracardiac)",
+        "Snowman / Figure-of-8 cardiac silhouette"
+      ]
+    ]
+  },
+  "referenceCitation": "Nelson Textbook of Pediatrics, 21st Ed., Ch. 458",
+  "avgTimeSec": 42
+}

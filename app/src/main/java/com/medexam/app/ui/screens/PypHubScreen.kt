@@ -103,7 +103,7 @@ fun PypHubScreen(
                         )
                         Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                             Text(
-                                text = "${selectedExam.displayName} Official Pattern",
+                                text = "${selectedExam.displayName} Exam Pattern",
                                 style = MaterialTheme.typography.titleSmall
                             )
                             Text(

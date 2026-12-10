@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_RAD_002",
+  "sourceType": "QBANK",
+  "subjectId": "radiology",
+  "topicId": "rad_chest",
+  "topicName": "Chest, Neuro & Contrast Imaging",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#InvestigationOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 39-year-old woman presents with 2 years of progressive dysphagia to BOTH solids and liquids, regurgitation of undigested food, and mild weight loss. Barium swallow demonstrates a dilated, aperistaltic esophagus tapering smoothly at the gastroesophageal junction ('bird-beak' appearance). What is the gold standard diagnostic test and underlying pathophysiology?",
+  "options": [
+    "24-hour pH monitoring — Acid-induced peptic stricture",
+    "CT chest — Extrinsic vascular compression by aberrant right subclavian artery",
+    "High-resolution esophageal manometry — Degeneration of inhibitory Auerbach (myenteric) plexus neurons",
+    "Barium meal — Corkscrew hypercontractile esophageal rings"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Achalasia cardia is a primary esophageal motility disorder caused by loss of inhibitory (NO/VIP) ganglion cells in the myenteric (Auerbach's) plexus, resulting in impaired Lower Esophageal Sphincter (LES) relaxation and esophageal body aperistalsis. Barium swallow shows the classic 'bird-beak' sign, while High-Resolution Esophageal Manometry (HREM) is the gold standard diagnostic test (elevated Integrated Relaxation Pressure + absent peristalsis).",
+  "distractorExclusions": [
+    "24-hour pH monitoring is the gold standard for GERD.",
+    "Aberrant right subclavian artery causes dysphagia lusoria (posterior indentation on barium swallow).",
+    "Corkscrew/rosary-bead esophagus on barium swallow is classic for Diffuse Esophageal Spasm (DES), not Achalasia."
+  ],
+  "pearl": {
+    "title": "Esophageal Barium Swallow Classic Signs",
+    "mnemonic": "Bird-Beak = Achalasia (Manometry gold standard); Corkscrew = Diffuse Esophageal Spasm; Rat-Tail = Esophageal Carcinoma",
+    "keyPoints": [
+      "Always perform upper GI endoscopy in suspected achalasia (especially >50 yrs with rapid weight loss) to rule out Pseudoachalasia from GEJ malignancy.",
+      "Definitive treatments: Pneumatic balloon dilation, Laparoscopic Heller myotomy (+ Dor fundoplication), or POEM (Peroral Endoscopic Myotomy)."
+    ],
+    "comparisonRows": [
+      [
+        "Achalasia Cardia",
+        "Solids + liquids dysphagia, Bird-beak sign, Auerbach plexus loss -> HREM gold standard"
+      ],
+      [
+        "Diffuse Esophageal Spasm",
+        "Intermittent chest pain + dysphagia, Corkscrew esophagus on barium swallow"
+      ],
+      [
+        "Esophageal Carcinoma",
+        "Progressive solids -> liquids + rapid weight loss, Rat-tail / Apple-core irregular stricture"
+      ]
+    ]
+  },
+  "referenceCitation": "Sutton's Textbook of Radiology & Sabiston Textbook of Surgery",
+  "avgTimeSec": 40
+}

@@ -1,0 +1,60 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "anesthesia",
+  "exam": "INI_CET",
+  "examSlug": "inicet",
+  "year": 2024,
+  "sourceType": "PYQ",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_INI_2024_005",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2024,
+      "subjectId": "anesthesia",
+      "topicId": "anes_airway",
+      "topicName": "Airway Management & Inhalational Agents",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/anesthesia/inicet/2024/QID_INI_2024_005.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#Instruments",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET May 2024",
+        "NEET PG 2023",
+        "FMGE 2024"
+      ],
+      "imageUrl": "illustration://LARYNGOSCOPE_MACINTOSH"
+    },
+    {
+      "qid": "QID_INI_2024_018",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2024,
+      "subjectId": "anesthesia",
+      "topicId": "anes_airway",
+      "topicName": "Airway Management & Inhalational Agents",
+      "format": "ONE_LINER",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/anesthesia/inicet/2024/QID_INI_2024_018.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#MostCommon"
+      ],
+      "repeatTags": [
+        "INI-CET May 2024",
+        "NEET PG 2023",
+        "FMGE 2024"
+      ]
+    }
+  ]
+}

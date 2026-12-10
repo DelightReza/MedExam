@@ -1,0 +1,54 @@
+{
+  "qid": "QID_QB_PHAR_002",
+  "sourceType": "QBANK",
+  "subjectId": "pharmacology",
+  "topicId": "pharm_ans",
+  "topicName": "Autonomic & Cardiovascular Drugs",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "Seven days after starting unfractionated heparin (UFH) for deep vein thrombosis, a 59-year-old hospitalized woman's platelet count drops from 280,000/µL to 88,000/µL and she develops acute right-leg arterial thrombosis. Anti-PF4/heparin IgG antibodies are positive. What is the immediate next step in anticoagulation management?",
+  "options": [
+    "Switch from unfractionated heparin to low-molecular-weight heparin (Enoxaparin)",
+    "Discontinue all heparin products and start a direct thrombin inhibitor (Argatroban or Bivalirudin)",
+    "Start Warfarin immediately and transfuse platelets",
+    "Administer Protamine sulfate and continue prophylactic UFH"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Type II Heparin-Induced Thrombocytopenia (HIT) occurs 5–10 days after heparin exposure due to IgG antibodies targeting Heparin-Platelet Factor 4 (PF4) complexes, triggering platelet activation and paradoxical venous/arterial THROMBOSIS. Management requires IMMEDIATELY stopping ALL heparin (including LMWH and line flushes) and starting a non-heparin anticoagulant such as a direct thrombin inhibitor (Argatroban, Bivalirudin) or Fondaparinux.",
+  "distractorExclusions": [
+    "LMWH (Enoxaparin) cross-reacts with anti-PF4/heparin antibodies and is strictly contraindicated in HIT.",
+    "Starting Warfarin acutely before platelet recovery (>150,000/µL) rapidly depletes Protein C and causes Warfarin-induced skin necrosis / venous limb gangrene; platelet transfusions fuel further thrombosis.",
+    "Protamine sulfate reverses heparin bleeding, not immune-mediated HIT thrombosis."
+  ],
+  "pearl": {
+    "title": "HIT Type II (4Ts Score & Treatment)",
+    "mnemonic": "HIT = 5–10 days, >50% platelet drop, Anti-PF4 IgG -> Stop ALL Heparin + Start Argatroban/Bivalirudin/Fondaparinux",
+    "keyPoints": [
+      "Gold standard confirmatory test for HIT: Serotonin Release Assay (SRA); screening test: PF4-heparin ELISA.",
+      "Argatroban is hepatically cleared (preferred in renal failure); Bivalirudin/Fondaparinux rely on renal clearance."
+    ],
+    "comparisonRows": [
+      [
+        "HIT Type I",
+        "Non-immune, days 1–4, mild drop (>100k), self-limiting, no thrombosis"
+      ],
+      [
+        "HIT Type II",
+        "Immune (IgG anti-PF4), days 5–10, >50% drop, high thrombosis risk -> Direct thrombin inhibitor"
+      ]
+    ]
+  },
+  "referenceCitation": "Goodman & Gilman's Pharmacology, 14th Ed. & Harrison's 21st Ed.",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,53 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "pharmacology",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_PHAR_001",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "pharmacology",
+      "topicId": "pharm_antimic",
+      "topicName": "Antimicrobials & Chemotherapy",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pharmacology/qbank/QID_QB_PHAR_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PHAR_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "pharmacology",
+      "topicId": "pharm_ans",
+      "topicName": "Autonomic & Cardiovascular Drugs",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "HARD",
+      "hasMedia": false,
+      "jsonPath": "content/pharmacology/qbank/QID_QB_PHAR_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield"
+      ]
+    }
+  ]
+}

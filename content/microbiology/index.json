@@ -1,0 +1,42 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "microbiology",
+  "totalPyqs": 3,
+  "totalQbank": 2,
+  "totalQuestions": 5,
+  "totalFlashcards": 0,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "years": [
+        2023
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/microbiology/fmge/index.json"
+    },
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "years": [
+        2025
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/microbiology/inicet/index.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "years": [
+        2025
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/microbiology/neetpg/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/microbiology/qbank/index.json"
+  }
+}

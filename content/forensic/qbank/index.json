@@ -1,0 +1,54 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "forensic",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_FMT_001",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "forensic",
+      "topicId": "fmt_than",
+      "topicName": "Thanatology & Legal Sections",
+      "format": "ONE_LINER",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/forensic/qbank/QID_QB_FMT_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_FMT_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "forensic",
+      "topicId": "fmt_tox",
+      "topicName": "Toxicology & Antidotes",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/forensic/qbank/QID_QB_FMT_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    }
+  ]
+}

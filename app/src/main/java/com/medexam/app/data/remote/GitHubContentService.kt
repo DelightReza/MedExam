@@ -40,10 +40,12 @@ class GitHubContentService {
 
     /**
      * Loads the pre-packaged JSON content from APK assets (packaged directly from /content/)
-     * supporting both per-QID indexed files:
-     *   - content/pyqs/{subject}/{year}/QID_*.json (via content/pyqs/index.json)
-     *   - content/qbank/{subject}/QID_*.json (via content/qbank/index.json)
-     * and legacy bulk questionPacks in manifest.json.
+     * supporting:
+     *   - content/{subject}/{fmge,inicet,neetpg}/{year}/QID_*.json (via content/pyqs_index.json)
+     *   - content/{subject}/qbank/QID_*.json (via content/qbank_index.json)
+     *   - content/{subject}/flashcards/fc_*.json (via content/flashcards_index.json)
+     *   - content/papers/{fmge,inicet,neetpg}.json (via papersPaths in manifest.json)
+     * and legacy bulk packs if present.
      */
     suspend fun loadBundledContent(context: Context): Result<GitHubSyncBundle> = withContext(Dispatchers.IO) {
         runCatching {
@@ -56,8 +58,8 @@ class GitHubContentService {
 
             // 1. Load per-QID PYQ and QBank index files
             val indexSpecs = listOf(
-                manifest.optString("pyqsIndexPath").ifBlank { "content/pyqs/index.json" } to "PYQ",
-                manifest.optString("qbankIndexPath").ifBlank { "content/qbank/index.json" } to "QBANK"
+                manifest.optString("pyqsIndexPath").ifBlank { "content/pyqs_index.json" } to "PYQ",
+                manifest.optString("qbankIndexPath").ifBlank { "content/qbank_index.json" } to "QBANK"
             )
             for ((rawIndexPath, defaultSource) in indexSpecs) {
                 val assetIndexPath = stripContentPrefix(rawIndexPath)
@@ -96,15 +98,44 @@ class GitHubContentService {
 
             val dedupedQuestions = deduplicateQuestions(rawQuestions)
 
-            val papersPath = stripContentPrefix(manifest.optString("papersPath"))
-            val papers = if (papersPath.isNotBlank()) {
-                runCatching { parsePapersJson(readAssetString(context, papersPath)) }.getOrDefault(emptyList())
-            } else emptyList()
+            // 3. Load split exam papers via papersIndexPath (content/papers/index.json), papersPaths, or legacy papersPath
+            val paperFilePaths = LinkedHashSet<String>()
+            val papersIndexPath = stripContentPrefix(manifest.optString("papersIndexPath"))
+            if (papersIndexPath.isNotBlank()) {
+                runCatching { readAssetString(context, papersIndexPath) }
+                    .getOrNull()
+                    ?.let { paperFilePaths += parsePapersIndexPaths(it) }
+            }
+            paperFilePaths += extractManifestPaths(manifest, "papersPaths", "papersPath")
 
-            val flashcardsPath = stripContentPrefix(manifest.optString("flashcardsPath"))
-            val flashcards = if (flashcardsPath.isNotBlank()) {
-                runCatching { parseFlashcardsJson(readAssetString(context, flashcardsPath)) }.getOrDefault(emptyList())
-            } else emptyList()
+            val papers = mutableListOf<CachedPaperEntity>()
+            for (rawPaperPath in paperFilePaths) {
+                val assetPaperPath = stripContentPrefix(rawPaperPath)
+                if (assetPaperPath.isBlank()) continue
+                val paperText = runCatching { readAssetString(context, assetPaperPath) }.getOrNull() ?: continue
+                papers += parsePapersJson(paperText)
+            }
+
+            // 4. Load per-file flashcards via flashcardsIndexPath or legacy monolithic flashcardsPath
+            val flashcards = mutableListOf<FlashcardEntity>()
+            val fcIndexPath = stripContentPrefix(manifest.optString("flashcardsIndexPath"))
+            if (fcIndexPath.isNotBlank()) {
+                val fcIndexText = runCatching { readAssetString(context, fcIndexPath) }.getOrNull()
+                if (fcIndexText != null) {
+                    for (fcPath in parseFlashcardIndexPaths(fcIndexText)) {
+                        val assetFcPath = stripContentPrefix(fcPath)
+                        if (assetFcPath.isBlank()) continue
+                        val fcJson = runCatching { readAssetString(context, assetFcPath) }.getOrNull() ?: continue
+                        flashcards += parseFlashcardsJson(fcJson)
+                    }
+                }
+            }
+            val legacyFlashcardsPath = stripContentPrefix(manifest.optString("flashcardsPath"))
+            if (legacyFlashcardsPath.isNotBlank()) {
+                runCatching { readAssetString(context, legacyFlashcardsPath) }
+                    .getOrNull()
+                    ?.let { flashcards += parseFlashcardsJson(it) }
+            }
 
             val imageBankPath = stripContentPrefix(manifest.optString("imageBankPath"))
             val explicitImages = if (imageBankPath.isNotBlank()) {
@@ -199,15 +230,54 @@ class GitHubContentService {
 
             val dedupedQuestions = deduplicateQuestions(rawQuestions)
 
-            val papersPath = manifest.optString("papersPath").trimStart('/')
-            val papers = if (papersPath.isNotBlank()) {
-                runCatching { parsePapersJson(fetchRawString("$rawBase/$papersPath")) }.getOrDefault(emptyList())
-            } else emptyList()
+            val paperFilePaths = LinkedHashSet<String>()
+            val papersIndexPath = manifest.optString("papersIndexPath").trimStart('/')
+            if (papersIndexPath.isNotBlank()) {
+                runCatching { fetchRawString("$rawBase/$papersIndexPath") }
+                    .getOrNull()
+                    ?.let { paperFilePaths += parsePapersIndexPaths(it) }
+            }
+            paperFilePaths += extractManifestPaths(manifest, "papersPaths", "papersPath")
 
-            val flashcardsPath = manifest.optString("flashcardsPath").trimStart('/')
-            val flashcards = if (flashcardsPath.isNotBlank()) {
-                runCatching { parseFlashcardsJson(fetchRawString("$rawBase/$flashcardsPath")) }.getOrDefault(emptyList())
-            } else emptyList()
+            val papers = mutableListOf<CachedPaperEntity>()
+            for (rawPaperPath in paperFilePaths) {
+                val cleanPaperPath = rawPaperPath.trimStart('/')
+                if (cleanPaperPath.isBlank()) continue
+                val paperText = runCatching { fetchRawString("$rawBase/$cleanPaperPath") }.getOrNull() ?: continue
+                papers += parsePapersJson(paperText)
+            }
+
+            val flashcards = mutableListOf<FlashcardEntity>()
+            val fcIndexPath = manifest.optString("flashcardsIndexPath").trimStart('/')
+            if (fcIndexPath.isNotBlank()) {
+                val fcIndexText = runCatching { fetchRawString("$rawBase/$fcIndexPath") }.getOrNull()
+                if (fcIndexText != null) {
+                    val fcPaths = parseFlashcardIndexPaths(fcIndexText)
+                    if (fcPaths.isNotEmpty()) {
+                        val semaphore = Semaphore(permits = 8)
+                        val fetchedCards = coroutineScope {
+                            fcPaths.map { path ->
+                                async {
+                                    semaphore.withPermit {
+                                        val cleanFcPath = path.trimStart('/')
+                                        if (cleanFcPath.isBlank()) emptyList()
+                                        else runCatching {
+                                            parseFlashcardsJson(fetchRawString("$rawBase/$cleanFcPath"))
+                                        }.getOrDefault(emptyList())
+                                    }
+                                }
+                            }.awaitAll().flatten()
+                        }
+                        flashcards += fetchedCards
+                    }
+                }
+            }
+            val legacyFlashcardsPath = manifest.optString("flashcardsPath").trimStart('/')
+            if (legacyFlashcardsPath.isNotBlank()) {
+                runCatching { fetchRawString("$rawBase/$legacyFlashcardsPath") }
+                    .getOrNull()
+                    ?.let { flashcards += parseFlashcardsJson(it) }
+            }
 
             val imageBankPath = manifest.optString("imageBankPath").trimStart('/')
             val explicitImages = if (imageBankPath.isNotBlank()) {
@@ -224,6 +294,50 @@ class GitHubContentService {
                 flashcards = flashcards.distinctBy { it.cardId },
                 images = mergedImages
             )
+        }
+    }
+
+    private fun extractManifestPaths(
+        manifest: JSONObject,
+        arrayKey: String,
+        singleKey: String
+    ): List<String> {
+        val result = mutableListOf<String>()
+        val arr = manifest.optJSONArray(arrayKey)
+        if (arr != null) {
+            for (i in 0 until arr.length()) {
+                val p = arr.optString(i).trim()
+                if (p.isNotBlank()) result.add(p)
+            }
+        }
+        val single = manifest.optString(singleKey).trim()
+        if (single.isNotBlank() && single !in result) {
+            result.add(single)
+        }
+        return result
+    }
+
+    private fun parsePapersIndexPaths(rawIndexJson: String): List<String> {
+        val root = JSONObject(rawIndexJson.trim())
+        val arr = root.optJSONArray("exams") ?: root.optJSONArray("papers") ?: JSONArray()
+        return buildList {
+            for (i in 0 until arr.length()) {
+                val obj = arr.optJSONObject(i) ?: continue
+                val path = obj.optString("jsonPath").ifBlank { obj.optString("path") }.trim()
+                if (path.isNotBlank()) add(path)
+            }
+        }
+    }
+
+    private fun parseFlashcardIndexPaths(rawIndexJson: String): List<String> {
+        val root = JSONObject(rawIndexJson.trim())
+        val arr = root.optJSONArray("flashcards") ?: JSONArray()
+        return buildList {
+            for (i in 0 until arr.length()) {
+                val obj = arr.optJSONObject(i) ?: continue
+                val path = obj.optString("jsonPath").ifBlank { obj.optString("path") }.trim()
+                if (path.isNotBlank()) add(path)
+            }
         }
     }
 
@@ -512,7 +626,7 @@ class GitHubContentService {
                         examName = obj.optString("exam", "NEET_PG").uppercase().replace("-", "_").replace(" ", "_"),
                         title = obj.optString("title", "Previous Year Paper"),
                         year = obj.optInt("year", 2025),
-                        sessionLabel = obj.optString("sessionLabel", "Official Recall"),
+                        sessionLabel = obj.optString("sessionLabel", "Practice Recall"),
                         questionIdsJson = obj.optJSONArray("questionIds")?.toString() ?: "[]",
                         sectionMinutes = obj.optInt("sectionMinutes", 42),
                         cachedAtMillis = now
@@ -523,8 +637,18 @@ class GitHubContentService {
     }
 
     private fun parseFlashcardsJson(rawJson: String): List<FlashcardEntity> {
-        val root = JSONObject(rawJson)
-        val arr = root.optJSONArray("flashcards") ?: JSONArray()
+        val trimmed = rawJson.trim()
+        val arr: JSONArray = if (trimmed.startsWith("[")) {
+            JSONArray(trimmed)
+        } else {
+            val root = JSONObject(trimmed)
+            val embedded = root.optJSONArray("flashcards")
+            when {
+                embedded != null -> embedded
+                root.has("front") && root.has("back") -> JSONArray().put(root)
+                else -> JSONArray()
+            }
+        }
         val now = System.currentTimeMillis()
         return buildList {
             for (i in 0 until arr.length()) {
@@ -536,7 +660,7 @@ class GitHubContentService {
                 add(
                     FlashcardEntity(
                         cardId = id,
-                        subjectId = obj.optString("subjectId", "medicine"),
+                        subjectId = normalizeSubjectId(obj.optString("subjectId", "medicine")),
                         topic = obj.optString("topic", "High-Yield Revision"),
                         examTag = obj.optString("examTag", "PYQ Card"),
                         front = front,

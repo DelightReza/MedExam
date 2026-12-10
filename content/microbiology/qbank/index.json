@@ -1,0 +1,55 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "microbiology",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_MICR_001",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "microbiology",
+      "topicId": "micro_bact",
+      "topicName": "Systemic Bacteriology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/microbiology/qbank/QID_QB_MICR_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#MostCommon",
+        "#Slides"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "FMGE High-Yield",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_MICR_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "microbiology",
+      "topicId": "micro_bact",
+      "topicName": "Systemic Bacteriology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/microbiology/qbank/QID_QB_MICR_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Slides",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "pathology",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_PATH_001",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "pathology",
+      "topicId": "path_gen",
+      "topicName": "General Pathology & Neoplasia",
+      "format": "ONE_LINER",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/pathology/qbank/QID_QB_PATH_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Slides",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PATH_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "pathology",
+      "topicId": "path_heme",
+      "topicName": "Hematopathology & Lymphomas",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/pathology/qbank/QID_QB_PATH_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Slides",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    }
+  ]
+}

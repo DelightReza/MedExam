@@ -1,0 +1,38 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "pediatrics",
+  "totalPyqs": 3,
+  "totalQbank": 2,
+  "totalQuestions": 5,
+  "totalFlashcards": 1,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "years": [
+        2024,
+        2023
+      ],
+      "totalQuestions": 2,
+      "indexPath": "content/pediatrics/fmge/index.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "years": [
+        2024
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/pediatrics/neetpg/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/pediatrics/qbank/index.json"
+  },
+  "flashcards": {
+    "totalFlashcards": 1,
+    "indexPath": "content/pediatrics/flashcards/index.json"
+  }
+}

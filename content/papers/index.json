@@ -1,0 +1,57 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "totalPapers": 10,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "totalPapers": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "paperIds": [
+        "paper_fmge_2025_jan",
+        "paper_fmge_2024_jul",
+        "paper_fmge_2023_dec"
+      ],
+      "jsonPath": "content/papers/fmge.json"
+    },
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "totalPapers": 3,
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "paperIds": [
+        "paper_inicet_2025_may",
+        "paper_inicet_2024_nov",
+        "paper_inicet_2023_nov"
+      ],
+      "jsonPath": "content/papers/inicet.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "totalPapers": 4,
+      "years": [
+        2025,
+        2024,
+        2023,
+        2022
+      ],
+      "paperIds": [
+        "paper_neetpg_2025",
+        "paper_neetpg_2024",
+        "paper_neetpg_2023",
+        "paper_neetpg_2022"
+      ],
+      "jsonPath": "content/papers/neetpg.json"
+    }
+  ]
+}

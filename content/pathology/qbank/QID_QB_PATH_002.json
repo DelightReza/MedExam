@@ -1,0 +1,55 @@
+{
+  "qid": "QID_QB_PATH_002",
+  "sourceType": "QBANK",
+  "subjectId": "pathology",
+  "topicId": "path_heme",
+  "topicName": "Hematopathology & Lymphomas",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#Slides",
+    "#RepeatTopic"
+  ],
+  "stem": "A 9-year-old child with recurrent vaso-occlusive bone crises has a peripheral blood smear showing crescent-shaped red blood cells alongside basophilic nuclear remnants (Howell-Jolly bodies) inside erythrocytes. Which single-base amino acid substitution causes this hemoglobinopathy, and why are Howell-Jolly bodies present?",
+  "options": [
+    "Glutamate to Lysine at position 6 of beta-globin — bone marrow fibrosis",
+    "Valine to Glutamate at position 6 of alpha-globin — iron overload",
+    "Glycine to Arginine in collagen — splenic hypertrophy",
+    "Glutamate to Valine at position 6 of beta-globin — functional asplenia (autosplenectomy)"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Sickle Cell Disease (HbS) results from a missense point mutation substituting nonpolar Valine for hydrophilic Glutamic acid at codon 6 of the beta-globin chain (GAG -> GUG). Repeated splenic vaso-occlusive infarcts cause autosplenectomy (functional asplenia), preventing splenic pitting of nuclear remnants (Howell-Jolly bodies) and predisposing to encapsulated bacteria (S. pneumoniae, H. influenzae, N. meningitidis) and Salmonella osteomyelitis.",
+  "distractorExclusions": [
+    "Glutamate to Lysine at position 6 of beta-globin produces Hemoglobin C (target cells, intracellular HbC crystals).",
+    "Alpha-globin gene deletions cause Alpha-Thalassemia (Hb Barts / HbH), not HbS.",
+    "Glycine substitutions cause Osteogenesis Imperfecta (Type I collagen)."
+  ],
+  "pearl": {
+    "title": "Sickle Cell Disease High-Yield Facts",
+    "mnemonic": "HbS = Glu6Val (beta-globin); Hydroxyurea boosts HbF -> reduces crises; Osteomyelitis = Salmonella (most common) & S. aureus",
+    "keyPoints": [
+      "Parvovirus B19 infection in sickle cell children triggers Aplastic Crisis (sudden drop in Hb with LOW reticulocyte count).",
+      "Children require penicillin prophylaxis and pneumococcal/meningococcal/Hib vaccination due to functional asplenia."
+    ],
+    "comparisonRows": [
+      [
+        "HbS",
+        "Beta-globin codon 6: Glutamate -> Valine (polymerizes when deoxygenated)"
+      ],
+      [
+        "HbC",
+        "Beta-globin codon 6: Glutamate -> Lysine (HbC crystals, milder)"
+      ]
+    ]
+  },
+  "referenceCitation": "Robbins & Cotran Pathologic Basis of Disease, 10th Ed., Ch. 14",
+  "avgTimeSec": 38
+}

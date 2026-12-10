@@ -1,0 +1,38 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "dermatology",
+  "totalPyqs": 3,
+  "totalQbank": 2,
+  "totalQuestions": 5,
+  "totalFlashcards": 1,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "years": [
+        2023
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/dermatology/fmge/index.json"
+    },
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "years": [
+        2024,
+        2023
+      ],
+      "totalQuestions": 2,
+      "indexPath": "content/dermatology/inicet/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/dermatology/qbank/index.json"
+  },
+  "flashcards": {
+    "totalFlashcards": 1,
+    "indexPath": "content/dermatology/flashcards/index.json"
+  }
+}

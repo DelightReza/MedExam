@@ -1,0 +1,39 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "surgery",
+  "totalPyqs": 4,
+  "totalQbank": 2,
+  "totalQuestions": 6,
+  "totalFlashcards": 1,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "years": [
+        2024
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/surgery/fmge/index.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "years": [
+        2025,
+        2024,
+        2023
+      ],
+      "totalQuestions": 3,
+      "indexPath": "content/surgery/neetpg/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/surgery/qbank/index.json"
+  },
+  "flashcards": {
+    "totalFlashcards": 1,
+    "indexPath": "content/surgery/flashcards/index.json"
+  }
+}

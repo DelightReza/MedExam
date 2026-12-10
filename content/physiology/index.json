@@ -1,0 +1,47 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "physiology",
+  "totalPyqs": 4,
+  "totalQbank": 2,
+  "totalQuestions": 6,
+  "totalFlashcards": 1,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "years": [
+        2025
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/physiology/fmge/index.json"
+    },
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "years": [
+        2024
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/physiology/inicet/index.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "years": [
+        2025,
+        2022
+      ],
+      "totalQuestions": 2,
+      "indexPath": "content/physiology/neetpg/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/physiology/qbank/index.json"
+  },
+  "flashcards": {
+    "totalFlashcards": 1,
+    "indexPath": "content/physiology/flashcards/index.json"
+  }
+}

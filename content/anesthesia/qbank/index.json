@@ -1,0 +1,56 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "anesthesia",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_ANES_001",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "anesthesia",
+      "topicId": "anes_airway",
+      "topicName": "Airway Management & Inhalational Agents",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/anesthesia/qbank/QID_QB_ANES_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield",
+        "FMGE High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_ANES_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "anesthesia",
+      "topicId": "anes_airway",
+      "topicName": "Airway Management & Inhalational Agents",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/anesthesia/qbank/QID_QB_ANES_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "INI-CET High-Yield",
+        "NEET PG High-Yield"
+      ]
+    }
+  ]
+}

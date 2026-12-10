@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_ORTHO_002",
+  "sourceType": "QBANK",
+  "subjectId": "orthopedics",
+  "topicId": "ortho_trauma",
+  "topicName": "Fractures, Dislocations & Nerve Palsies",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MostCommon",
+    "#Slides"
+  ],
+  "stem": "A 15-year-old boy presents with progressive nocturnal knee pain and a warm swelling over the distal femoral metaphysis. Plain radiograph reveals an aggressive mixed osteolytic-osteoblastic metaphyseal lesion with periosteal elevation forming a triangular lip (Codman's triangle) and radiating 'sunburst' spicules. What is the diagnosis?",
+  "options": [
+    "Osteosarcoma",
+    "Ewing sarcoma",
+    "Giant cell tumor (Osteoclastoma)",
+    "Osteoid osteoma"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Osteosarcoma is the most common primary malignant bone tumor in adolescents (bimodal peak: teenagers & older adults with Paget's disease/radiation), classically arising in the METAPHYSIS around the knee (distal femur > proximal tibia). Radiographs demonstrate Codman's triangle and a Sunburst periosteal reaction, and histology confirms malignant pleomorphic osteoblasts producing lacy osteoid.",
+  "distractorExclusions": [
+    "Ewing sarcoma arises in the DIAPHYSIS of long bones/pelvis, shows 'onion-skin' lamellar periosteal reaction, t(11;22) EWS-FLI1, and small round blue cells.",
+    "Giant cell tumor occurs in skeletally mature adults (20–40 yrs) in the EPIPHYSIS with an eccentric 'soap-bubble' lytic appearance.",
+    "Osteoid osteoma is a benign cortical lesion (<2 cm radiolucent nidus with sclerotic rim) causing night pain dramatically relieved by Aspirin/NSAIDs."
+  ],
+  "pearl": {
+    "title": "Bone Tumor Location & X-Ray Cheat Sheet",
+    "mnemonic": "Epiphysis = GCT (Soap-bubble); Metaphysis = Osteosarcoma (Sunburst + Codman); Diaphysis = Ewing (Onion-skin, t(11;22))",
+    "keyPoints": [
+      "Osteosarcoma spreads hematogenously, most commonly to the LUNGS (cannonball metastases) -> CT chest is mandatory for staging.",
+      "Standard treatment: Neoadjuvant chemotherapy (MAP: Methotrexate, Doxorubicin, Cisplatin) -> Limb-salvage wide resection -> Adjuvant chemotherapy."
+    ],
+    "comparisonRows": [
+      [
+        "Osteosarcoma",
+        "Metaphysis (around knee), 10–20 yrs, Sunburst + Codman triangle"
+      ],
+      [
+        "Ewing Sarcoma",
+        "Diaphysis, 5–15 yrs, Onion-skinning, t(11;22), CD99+ / MIC2+"
+      ],
+      [
+        "Giant Cell Tumor",
+        "Epiphysis, 20–40 yrs, Soap-bubble appearance, multinucleated giant cells"
+      ]
+    ]
+  },
+  "referenceCitation": "Maheshwari Essential Orthopaedics, 7th Ed. & Robbins 10th Ed.",
+  "avgTimeSec": 35
+}

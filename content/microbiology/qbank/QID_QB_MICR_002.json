@@ -1,0 +1,58 @@
+{
+  "qid": "QID_QB_MICR_002",
+  "sourceType": "QBANK",
+  "subjectId": "microbiology",
+  "topicId": "micro_bact",
+  "topicName": "Systemic Bacteriology",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#Slides",
+    "#RepeatTopic"
+  ],
+  "stem": "During a flood outbreak, a 32-year-old man presents with profuse, painless, effortless 'rice-water' watery diarrhea and severe hypovolemic shock. Hanging-drop microscopy shows comma-shaped Gram-negative bacilli with rapid 'darting' motility, and stool culture yields yellow sucrose-fermenting colonies on TCBS agar. How does the exotoxin produce secretory diarrhea?",
+  "options": [
+    "Inhibits 60S ribosomal subunit via N-glycosidase activity",
+    "ADP-ribosylates elongation factor-2 (EF-2) halting protein synthesis",
+    "Permanently activates Gs alpha subunit via ADP-ribosylation, increasing intracellular cAMP",
+    "Cleaves SNARE proteins preventing neurotransmitter release"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Vibrio cholerae (halophilic, oxidase-positive, alkaline peptone water enrichment, yellow colonies on TCBS agar) secretes Cholera toxin (AB5 exotoxin). The A1 subunit ADP-ribosylates the Gs-alpha protein, locking adenylyl cyclase in an active state and raising intracellular cAMP -> massive Cl- secretion via CFTR and osmotic water efflux ('rice-water' diarrhea).",
+  "distractorExclusions": [
+    "Inhibition of 60S ribosome is the mechanism of Shiga toxin (Shigella dysenteriae) and Shiga-like toxin (EHEC O157:H7).",
+    "ADP-ribosylation of EF-2 is the mechanism of Diphtheria toxin and Pseudomonas exotoxin A.",
+    "Cleavage of SNARE proteins is the mechanism of Tetanus (tetanospasmin) and Botulinum toxins."
+  ],
+  "pearl": {
+    "title": "Vibrio cholerae Lab & Clinical Keys",
+    "mnemonic": "TCBS = Yellow (Sucrose+); Motility = Darting (Shooting star); Transport = VR / Cary-Blair; Toxin = Gs -> High cAMP",
+    "keyPoints": [
+      "Cornerstone of management is rapid fluid & electrolyte replacement (WHO low-osmolarity ORS or IV Ringer's Lactate); Doxycycline/Azithromycin shortens shedding.",
+      "El Tor biotype is Voges-Proskauer positive, polymyxin B resistant, and hemolyzes sheep RBCs."
+    ],
+    "comparisonRows": [
+      [
+        "Cholera toxin / ETEC LT",
+        "Activates Gs -> Increases cAMP -> Watery diarrhea"
+      ],
+      [
+        "ETEC ST toxin",
+        "Activates guanylyl cyclase -> Increases cGMP -> Watery diarrhea"
+      ],
+      [
+        "Pertussis toxin",
+        "Inhibits Gi -> Increases cAMP -> Whooping cough"
+      ]
+    ]
+  },
+  "referenceCitation": "Apurba Sastry Essentials of Medical Microbiology, 4th Ed.",
+  "avgTimeSec": 36
+}

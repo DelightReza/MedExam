@@ -1,0 +1,39 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "radiology",
+  "exam": "FMGE",
+  "examSlug": "fmge",
+  "year": 2024,
+  "sourceType": "PYQ",
+  "totalQuestions": 1,
+  "mediaFiles": [
+    "content/radiology/fmge/2024/media/QIDMedia_FMGE_2024_006_1.jpg"
+  ],
+  "questions": [
+    {
+      "qid": "QID_FMGE_2024_006",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2024,
+      "subjectId": "radiology",
+      "topicId": "rad_chest",
+      "topicName": "Chest, Neuro & Contrast Imaging",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/radiology/fmge/2024/QID_FMGE_2024_006.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#InvestigationOfChoice"
+      ],
+      "repeatTags": [
+        "FMGE Jul 2024",
+        "NEET PG 2024",
+        "INI-CET 2023"
+      ],
+      "imageUrl": "content/radiology/fmge/2024/media/QIDMedia_FMGE_2024_006_1.jpg"
+    }
+  ]
+}

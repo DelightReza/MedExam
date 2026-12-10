@@ -1,0 +1,55 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "biochemistry",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_BIOC_001",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "biochemistry",
+      "topicId": "bio_mol",
+      "topicName": "Molecular Biology & Genetics",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/biochemistry/qbank/QID_QB_BIOC_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "INI-CET High-Yield",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_BIOC_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "biochemistry",
+      "topicId": "bio_metab",
+      "topicName": "Inborn Errors & Enzymes",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/biochemistry/qbank/QID_QB_BIOC_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
+      ]
+    }
+  ]
+}

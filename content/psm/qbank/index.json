@@ -1,0 +1,56 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "psm",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_PSM_001",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "psm",
+      "topicId": "psm_prog",
+      "topicName": "National Health Programs & Vaccines",
+      "format": "ONE_LINER",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/psm/qbank/QID_QB_PSM_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic",
+        "#RecentUpdates"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PSM_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "psm",
+      "topicId": "psm_epi",
+      "topicName": "Epidemiology & Biostatistics",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/psm/qbank/QID_QB_PSM_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Calculations",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield",
+        "FMGE High-Yield"
+      ]
+    }
+  ]
+}

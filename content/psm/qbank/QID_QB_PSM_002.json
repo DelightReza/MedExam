@@ -1,0 +1,54 @@
+{
+  "qid": "QID_QB_PSM_002",
+  "sourceType": "QBANK",
+  "subjectId": "psm",
+  "topicId": "psm_epi",
+  "topicName": "Epidemiology & Biostatistics",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield",
+    "FMGE High-Yield"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#Calculations",
+    "#RepeatTopic"
+  ],
+  "stem": "A diagnostic rapid antigen test with fixed sensitivity of 90% and specificity of 95% is moved from a low-prevalence community screening camp (prevalence 2%) to a high-prevalence tertiary fever clinic (prevalence 40%). Which test metric will INCREASE dramatically?",
+  "options": [
+    "Sensitivity",
+    "Specificity",
+    "Negative Predictive Value (NPV)",
+    "Positive Predictive Value (PPV)"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Sensitivity and Specificity are intrinsic properties of a test and do NOT change with disease prevalence. Predictive values depend heavily on prevalence: as prevalence INCREASES, Positive Predictive Value (PPV) INCREASES and Negative Predictive Value (NPV) DECREASES.",
+  "distractorExclusions": [
+    "Sensitivity [TP/(TP+FN)] and Specificity [TN/(TN+FP)] remain invariant when prevalence changes.",
+    "Negative Predictive Value (NPV) DECREASES (does not increase) when disease prevalence rises, because false negatives rise relative to true negatives."
+  ],
+  "pearl": {
+    "title": "Screening Test Metrics & Prevalence Rules",
+    "mnemonic": "Prevalence UP -> PPV UP, NPV DOWN; Sensitivity & Specificity = Intrinsic (Unchanged)",
+    "keyPoints": [
+      "SnNout: High SENSITIVITY rules OUT disease when negative (best for initial screening).",
+      "SpPin: High SPECIFICITY rules IN disease when positive (best for confirmatory testing)."
+    ],
+    "comparisonRows": [
+      [
+        "Prevalence Increases",
+        "PPV Increases, NPV Decreases (Sens & Spec unchanged)"
+      ],
+      [
+        "Lowering Cutoff Threshold",
+        "Sensitivity Increases (fewer FN), Specificity Decreases (more FP)"
+      ]
+    ]
+  },
+  "referenceCitation": "Park's Textbook of Preventive and Social Medicine, 27th Ed., Ch. 4",
+  "avgTimeSec": 36
+}

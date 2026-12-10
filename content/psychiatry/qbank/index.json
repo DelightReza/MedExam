@@ -1,0 +1,55 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "psychiatry",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_PSYCH_001",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "psychiatry",
+      "topicId": "psych_mood",
+      "topicName": "Psychotic, Mood & Substance Disorders",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/psychiatry/qbank/QID_QB_PSYCH_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield",
+        "FMGE High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PSYCH_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "psychiatry",
+      "topicId": "psych_mood",
+      "topicName": "Psychotic, Mood & Substance Disorders",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/psychiatry/qbank/QID_QB_PSYCH_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
+      ]
+    }
+  ]
+}

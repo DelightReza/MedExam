@@ -1,0 +1,54 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "dermatology",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_DERM_001",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "dermatology",
+      "topicId": "derm_vesic",
+      "topicName": "Vesiculobullous & Targetoid Lesions",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/dermatology/qbank/QID_QB_DERM_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Slides",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_DERM_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "dermatology",
+      "topicId": "derm_vesic",
+      "topicName": "Vesiculobullous & Targetoid Lesions",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/dermatology/qbank/QID_QB_DERM_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield"
+      ]
+    }
+  ]
+}

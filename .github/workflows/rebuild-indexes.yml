@@ -1,0 +1,59 @@
+name: Rebuild Content Indexes
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump_version:
+        description: 'Auto-increment content manifest version (triggers app refresh)'
+        required: true
+        default: true
+        type: boolean
+      custom_version:
+        description: 'Optional custom version override (e.g. 2026.12.8)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild-indexes:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rebuild and Validate Content Indexes
+        env:
+          BUMP_VERSION: ${{ inputs.bump_version }}
+          CUSTOM_VERSION: ${{ inputs.custom_version }}
+        run: |
+          if [ -n "$CUSTOM_VERSION" ]; then
+            python3 scripts/rebuild_indexes.py --version "$CUSTOM_VERSION"
+          elif [ "$BUMP_VERSION" = "true" ]; then
+            python3 scripts/rebuild_indexes.py --bump-version
+          else
+            python3 scripts/rebuild_indexes.py
+          fi
+
+      - name: Commit and Push Updated Indexes
+        run: |
+          if [ -z "$(git status --porcelain content/)" ]; then
+            echo "No content index changes to commit."
+            exit 0
+          fi
+          VERSION=$(python3 -c "import json; print(json.load(open('content/manifest.json'))['version'])")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/
+          git commit -m "chore(content): rebuild content indexes (v${VERSION}) [skip ci]"
+          git push

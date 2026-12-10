@@ -1,0 +1,42 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "psychiatry",
+  "totalPyqs": 3,
+  "totalQbank": 2,
+  "totalQuestions": 5,
+  "totalFlashcards": 0,
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "years": [
+        2023
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/psychiatry/fmge/index.json"
+    },
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "years": [
+        2024
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/psychiatry/inicet/index.json"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "years": [
+        2023
+      ],
+      "totalQuestions": 1,
+      "indexPath": "content/psychiatry/neetpg/index.json"
+    }
+  ],
+  "qbank": {
+    "totalQuestions": 2,
+    "indexPath": "content/psychiatry/qbank/index.json"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "surgery",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_SURG_001",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "surgery",
+      "topicId": "surg_trauma",
+      "topicName": "ATLS Trauma & Thoracic Emergencies",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/surgery/qbank/QID_QB_SURG_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#InvestigationOfChoice"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_SURG_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "surgery",
+      "topicId": "surg_gi",
+      "topicName": "GIT, Hepatobiliary & Instruments",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/surgery/qbank/QID_QB_SURG_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#InvestigationOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
+      ]
+    }
+  ]
+}

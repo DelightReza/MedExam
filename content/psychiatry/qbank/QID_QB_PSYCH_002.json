@@ -1,0 +1,55 @@
+{
+  "qid": "QID_QB_PSYCH_002",
+  "sourceType": "QBANK",
+  "subjectId": "psychiatry",
+  "topicId": "psych_mood",
+  "topicName": "Psychotic, Mood & Substance Disorders",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 24-year-old software engineer is distressed by recurrent, intrusive thoughts that his hands are contaminated with deadly bacteria. He recognizes these thoughts as irrational (ego-dystonic) but feels compelled to wash his hands 40 times daily for >3 hours to temporarily relieve anxiety. What is the first-line pharmacotherapy and behavioral therapy of choice?",
+  "options": [
+    "Haloperidol + Psychoanalysis",
+    "High-dose SSRI (e.g., Fluoxetine/Fluvoxamine) + Exposure and Response Prevention (ERP)",
+    "Alprazolam + Flooding therapy",
+    "Lithium carbonate + Interpersonal therapy"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Obsessive-Compulsive Disorder (OCD) is characterized by recurrent ego-dystonic obsessions and anxiety-relieving compulsions (in contrast to ego-syntonic Obsessive-Compulsive Personality Disorder). First-line treatment combines Cognitive Behavioral Therapy using Exposure and Response Prevention (ERP) with high-dose Selective Serotonin Reuptake Inhibitors (SSRIs such as Fluoxetine, Fluvoxamine, or Sertraline) for 8–12 weeks.",
+  "distractorExclusions": [
+    "Antipsychotics are used only as augmentation in SSRI-refractory OCD, never as first-line monotherapy.",
+    "Benzodiazepines (Alprazolam) carry dependence risk and do not treat core OCD circuitry.",
+    "Lithium is a mood stabilizer for Bipolar disorder."
+  ],
+  "pearl": {
+    "title": "OCD vs OCPD & Treatment Hierarchy",
+    "mnemonic": "OCD = Ego-DYSTONIC (Distressed) -> SSRI + ERP; OCPD = Ego-SYNTONIC (Stubborn perfectionist)",
+    "keyPoints": [
+      "Clomipramine (serotonergic TCA) is highly effective for OCD but is second-line due to anticholinergic/cardiac side effects.",
+      "Neurocircuitry involved in OCD: Cortico-striato-thalamo-cortical (CSTC) loop (orbitofrontal cortex & caudate nucleus)."
+    ],
+    "comparisonRows": [
+      [
+        "OCD",
+        "Ego-dystonic intrusive obsessions/compulsions -> High-dose SSRI + ERP"
+      ],
+      [
+        "OCPD",
+        "Ego-syntonic rigid perfectionism & orderliness -> Psychotherapy"
+      ]
+    ]
+  },
+  "referenceCitation": "Kaplan & Sadock's Synopsis of Psychiatry, 12th Ed.",
+  "avgTimeSec": 34
+}

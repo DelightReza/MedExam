@@ -1,0 +1,54 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "ophthalmology",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_OPH_001",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "ophthalmology",
+      "topicId": "oph_glauc",
+      "topicName": "Glaucoma & Lens",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/ophthalmology/qbank/QID_QB_OPH_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_OPH_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "ophthalmology",
+      "topicId": "oph_retina",
+      "topicName": "Retina & Neuro-Ophthalmology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/ophthalmology/qbank/QID_QB_OPH_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#MostCommon",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    }
+  ]
+}

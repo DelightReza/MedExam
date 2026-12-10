@@ -1,0 +1,54 @@
+{
+  "version": "2026.12.7",
+  "updatedAt": "2026-12-10T03:41:52Z",
+  "subjectId": "anatomy",
+  "sourceType": "QBANK",
+  "totalQuestions": 2,
+  "mediaFiles": [],
+  "questions": [
+    {
+      "qid": "QID_QB_ANAT_001",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "anatomy",
+      "topicId": "anat_neuro",
+      "topicName": "Neuroanatomy & Cranial Nerves",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/anatomy/qbank/QID_QB_ANAT_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_ANAT_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "anatomy",
+      "topicId": "anat_embryo",
+      "topicName": "Embryology & Pharyngeal Arches",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/anatomy/qbank/QID_QB_ANAT_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "INI-CET High-Yield",
+        "FMGE High-Yield"
+      ]
+    }
+  ]
+}
