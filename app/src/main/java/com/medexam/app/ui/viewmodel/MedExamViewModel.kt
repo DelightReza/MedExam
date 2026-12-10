@@ -66,11 +66,9 @@ data class MedExamUiState(
     val lastCompletedSession: ActiveSessionState? = null,
     val snackbarMessage: String? = null,
     val appUpdateStatus: AppUpdateStatus = AppUpdateStatus.Idle,
-    val showUpdateDialog: Boolean = false
+    val showUpdateDialog: Boolean = false,
+    val questionById: Map<String, Question> = emptyMap()
 ) {
-    val questionById: Map<String, Question>
-        get() = questions.associateBy { it.id }
-
     val bookmarkedQuestionIds: Set<String>
         get() = bookmarkEntries.map { it.questionId }.toSet()
 
@@ -210,8 +208,10 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val now = System.currentTimeMillis()
         val dueCards = db.flashcards.filter { it.dueAtMillis <= now }
 
+        val questionsById = questions.associateBy { it.id }
+        val questionsBySubject = questions.groupBy { it.subjectId }
         val stats = MedicalSubjectsData.allSubjects.map { subject ->
-            val subjectQs = questions.filter { it.subjectId == subject.id }
+            val subjectQs = questionsBySubject[subject.id].orEmpty()
             val solved = subjectQs.count { attemptsMap.containsKey(it.id) }
             val correct = subjectQs.count { attemptsMap[it.id]?.isCorrect == true }
             val accuracy = if (solved > 0) ((correct * 100.0) / solved).roundToInt() else 0
@@ -301,7 +301,8 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             lastCompletedSession = lastCompleted,
             snackbarMessage = snackMsg,
             appUpdateStatus = overlay.appUpdateStatus,
-            showUpdateDialog = overlay.showUpdateDialog
+            showUpdateDialog = overlay.showUpdateDialog,
+            questionById = questionsById
         )
     }.stateIn(
         scope = viewModelScope,

@@ -26,7 +26,9 @@ interface MedExamDao {
     suspend fun replaceCachedQuestions(questions: List<CachedQuestionEntity>) {
         clearCachedQuestions()
         if (questions.isNotEmpty()) {
-            upsertCachedQuestions(questions)
+            questions.chunked(500).forEach { batch ->
+                upsertCachedQuestions(batch)
+            }
         }
     }
 

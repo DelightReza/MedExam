@@ -110,6 +110,7 @@ def main() -> None:
 
     all_pyq_entries = []
     all_qbank_entries = []
+    all_qbank_packs = []
     all_flashcard_entries = []
     subject_summaries = []
     index_files_written = 0
@@ -211,7 +212,7 @@ def main() -> None:
                 }
             )
 
-        # 2. QBank -> content/{subject}/qbank/index.json
+        # 2. QBank -> content/{subject}/qbank/index.json (supports both QID_*.json and bulk pack_*.json)
         qbank_dir = os.path.join(subj_root, "qbank")
         qbank_summary = None
         subj_qbank_total = 0
@@ -224,6 +225,29 @@ def main() -> None:
                 qb_entries.append(entry)
                 all_qbank_entries.append(entry)
 
+            pack_files = sorted(glob.glob(os.path.join(qbank_dir, "pack_*.json")))
+            subj_packs = []
+            subj_pack_q_total = 0
+            for pf in pack_files:
+                pdata = read_json(pf)
+                p_qs = pdata.get("questions", []) if isinstance(pdata, dict) else []
+                p_count = len(p_qs)
+                if p_count == 0:
+                    continue
+                pack_id = pdata.get("packId") or f"qbank_{subj}_{os.path.splitext(os.path.basename(pf))[0]}"
+                pack_entry = {
+                    "id": pack_id,
+                    "subjectId": subj,
+                    "sourceType": pdata.get("sourceType", "QBANK"),
+                    "source": pdata.get("source", "Open Medical Dataset"),
+                    "license": pdata.get("license", ""),
+                    "totalQuestions": p_count,
+                    "path": norm_path(pf),
+                }
+                subj_packs.append(pack_entry)
+                all_qbank_packs.append(pack_entry)
+                subj_pack_q_total += p_count
+
             media_dir = os.path.join(qbank_dir, "media")
             media_files = sorted(
                 norm_path(p)
@@ -231,6 +255,7 @@ def main() -> None:
                 if os.path.isfile(p) and not os.path.basename(p).startswith(".")
             )
 
+            subj_qbank_total = len(qb_entries) + subj_pack_q_total
             qb_index_path = norm_path(os.path.join(qbank_dir, "index.json"))
             write_json(
                 qb_index_path,
@@ -239,15 +264,18 @@ def main() -> None:
                     "updatedAt": updated_at,
                     "subjectId": subj,
                     "sourceType": "QBANK",
-                    "totalQuestions": len(qb_entries),
+                    "totalQuestions": subj_qbank_total,
+                    "individualQuestions": len(qb_entries),
+                    "packQuestions": subj_pack_q_total,
                     "mediaFiles": media_files,
+                    "packs": subj_packs,
                     "questions": qb_entries,
                 },
             )
             index_files_written += 1
-            subj_qbank_total = len(qb_entries)
             qbank_summary = {
                 "totalQuestions": subj_qbank_total,
+                "packCount": len(subj_packs),
                 "indexPath": qb_index_path,
             }
 
@@ -372,14 +400,21 @@ def main() -> None:
     )
     index_files_written += 1
 
+    total_pack_qbank = sum(p["totalQuestions"] for p in all_qbank_packs)
+    total_all_qbank = len(all_qbank_entries) + total_pack_qbank
+
     all_qbank_entries.sort(key=lambda e: (e["subjectId"], e["qid"]))
+    all_qbank_packs.sort(key=lambda p: (p["subjectId"], p["id"]))
     write_json(
         norm_path(os.path.join(CONTENT_DIR, "qbank_index.json")),
         {
             "version": version,
             "updatedAt": updated_at,
             "sourceType": "QBANK",
-            "totalQuestions": len(all_qbank_entries),
+            "totalQuestions": total_all_qbank,
+            "individualQuestions": len(all_qbank_entries),
+            "packQuestions": total_pack_qbank,
+            "packs": all_qbank_packs,
             "questions": all_qbank_entries,
         },
     )
@@ -405,10 +440,11 @@ def main() -> None:
             "updatedAt": updated_at,
             "totalSubjects": len(subject_summaries),
             "totalPyqs": len(all_pyq_entries),
-            "totalQbank": len(all_qbank_entries),
-            "totalQuestions": len(all_pyq_entries) + len(all_qbank_entries),
+            "totalQbank": total_all_qbank,
+            "totalQuestions": len(all_pyq_entries) + total_all_qbank,
             "totalFlashcards": len(all_flashcard_entries),
             "totalPapers": total_papers,
+            "totalPacks": len(all_qbank_packs),
             "pyqsIndexPath": "content/pyqs_index.json",
             "qbankIndexPath": "content/qbank_index.json",
             "flashcardsIndexPath": "content/flashcards_index.json",
@@ -419,7 +455,16 @@ def main() -> None:
     )
     index_files_written += 1
 
-    # 7. Update manifest.json
+    # 7. Update manifest.json (preserve any manually listed non-auto packs alongside discovered subject packs)
+    discovered_pack_paths = {p["path"] for p in all_qbank_packs}
+    preserved_extra_packs = [
+        p
+        for p in manifest.get("questionPacks", [])
+        if isinstance(p, dict)
+        and p.get("path") not in discovered_pack_paths
+        and p.get("path")
+        and os.path.exists(p["path"])
+    ]
     manifest.update(
         {
             "version": version,
@@ -431,13 +476,13 @@ def main() -> None:
             "flashcardsIndexPath": "content/flashcards_index.json",
             "papersIndexPath": papers_index_path,
             "papersPaths": paper_paths,
-            "questionPacks": manifest.get("questionPacks", []),
+            "questionPacks": all_qbank_packs + preserved_extra_packs,
             "imageBankPath": "content/image_bank.json",
         }
     )
     write_json(manifest_path, manifest)
 
-    # 8. Verify every indexPath & jsonPath exists on disk
+    # 8. Verify every indexPath, jsonPath & pack path exists on disk
     all_idx_files = sorted(glob.glob(os.path.join(CONTENT_DIR, "**", "*index.json"), recursive=True))
     broken = []
     for idx_file in all_idx_files:
@@ -446,12 +491,12 @@ def main() -> None:
             val = data.get(key)
             if isinstance(val, str) and val and not os.path.exists(val):
                 broken.append((idx_file, key, val))
-        for list_key in ("subjects", "exams", "years", "questions", "flashcards"):
+        for list_key in ("subjects", "exams", "years", "questions", "flashcards", "packs"):
             items = data.get(list_key)
             if isinstance(items, list):
                 for item in items:
                     if isinstance(item, dict):
-                        for pk in ("indexPath", "jsonPath"):
+                        for pk in ("indexPath", "jsonPath", "path"):
                             val = item.get(pk)
                             if isinstance(val, str) and val and not os.path.exists(val):
                                 broken.append((idx_file, pk, val))
@@ -467,7 +512,11 @@ def main() -> None:
         sys.exit(1)
 
     print(f"Rebuilt {index_files_written} index files cleanly (verified {len(all_idx_files)} index files on disk).")
-    print(f"Totals -> Subjects: {len(subject_summaries)}, PYQs: {len(all_pyq_entries)}, QBank: {len(all_qbank_entries)}, Flashcards: {len(all_flashcard_entries)}, Papers: {total_papers}")
+    print(
+        f"Totals -> Subjects: {len(subject_summaries)}, PYQs: {len(all_pyq_entries)}, "
+        f"QBank: {total_all_qbank} ({len(all_qbank_entries)} individual + {total_pack_qbank} in {len(all_qbank_packs)} packs), "
+        f"Total Qs: {len(all_pyq_entries) + total_all_qbank}, Flashcards: {len(all_flashcard_entries)}, Papers: {total_papers}"
+    )
 
 
 if __name__ == "__main__":

@@ -1,10 +1,23 @@
 {
-  "version": "2026.12.7",
-  "updatedAt": "2026-12-10T03:41:52Z",
+  "version": "2026.12.8",
+  "updatedAt": "2026-12-10T05:00:55Z",
   "subjectId": "psm",
   "sourceType": "QBANK",
-  "totalQuestions": 2,
+  "totalQuestions": 152,
+  "individualQuestions": 2,
+  "packQuestions": 150,
   "mediaFiles": [],
+  "packs": [
+    {
+      "id": "qbank_medmcqa_psm",
+      "subjectId": "psm",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/psm/qbank/pack_medmcqa.json"
+    }
+  ],
   "questions": [
     {
       "qid": "QID_QB_PSM_001",

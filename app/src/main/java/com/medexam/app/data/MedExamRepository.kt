@@ -106,8 +106,9 @@ class MedExamRepository(
         val isOlderOfflinePack = existingCount > 0 &&
             prefs.lastSyncedLabel.startsWith("Offline Pack") &&
             prefs.libraryVersion != bundle.version
+        val bundledHasMoreQuestions = bundle.questions.size > existingCount
 
-        if (existingCount > 0 && !isOlderOfflinePack) return null
+        if (existingCount > 0 && !isOlderOfflinePack && !bundledHasMoreQuestions) return null
 
         dao.replaceCachedQuestions(bundle.questions)
         if (bundle.papers.isNotEmpty()) {

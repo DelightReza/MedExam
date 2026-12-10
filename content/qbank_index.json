@@ -1,8 +1,183 @@
 {
-  "version": "2026.12.7",
-  "updatedAt": "2026-12-10T03:41:52Z",
+  "version": "2026.12.8",
+  "updatedAt": "2026-12-10T05:00:55Z",
   "sourceType": "QBANK",
-  "totalQuestions": 38,
+  "totalQuestions": 2888,
+  "individualQuestions": 38,
+  "packQuestions": 2850,
+  "packs": [
+    {
+      "id": "qbank_medmcqa_anatomy",
+      "subjectId": "anatomy",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/anatomy/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_anesthesia",
+      "subjectId": "anesthesia",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/anesthesia/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_biochemistry",
+      "subjectId": "biochemistry",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/biochemistry/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_dermatology",
+      "subjectId": "dermatology",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/dermatology/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_ent",
+      "subjectId": "ent",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/ent/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_forensic",
+      "subjectId": "forensic",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/forensic/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_medicine",
+      "subjectId": "medicine",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/medicine/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_microbiology",
+      "subjectId": "microbiology",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/microbiology/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_obgyn",
+      "subjectId": "obgyn",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/obgyn/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_ophthalmology",
+      "subjectId": "ophthalmology",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/ophthalmology/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_orthopedics",
+      "subjectId": "orthopedics",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/orthopedics/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_pathology",
+      "subjectId": "pathology",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/pathology/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_pediatrics",
+      "subjectId": "pediatrics",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/pediatrics/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_pharmacology",
+      "subjectId": "pharmacology",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/pharmacology/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_physiology",
+      "subjectId": "physiology",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/physiology/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_psm",
+      "subjectId": "psm",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/psm/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_psychiatry",
+      "subjectId": "psychiatry",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/psychiatry/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_radiology",
+      "subjectId": "radiology",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/radiology/qbank/pack_medmcqa.json"
+    },
+    {
+      "id": "qbank_medmcqa_surgery",
+      "subjectId": "surgery",
+      "sourceType": "QBANK",
+      "source": "MedMCQA (openlifescienceai/medmcqa)",
+      "license": "Apache-2.0",
+      "totalQuestions": 150,
+      "path": "content/surgery/qbank/pack_medmcqa.json"
+    }
+  ],
   "questions": [
     {
       "qid": "QID_QB_ANAT_001",

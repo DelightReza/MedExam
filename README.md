@@ -54,7 +54,8 @@ content/
     │       └── media/
     │           └── QIDMedia_*.jpg
     ├── qbank/
-    │   ├── index.json                    # All QBank QIDs in this subject
+    │   ├── index.json                    # All QBank QIDs & subject packs
+    │   ├── pack_medmcqa.json             # Curated MedMCQA (Apache-2.0) subject pack
     │   ├── QID_QB_*.json
     │   └── media/
     └── flashcards/
@@ -64,12 +65,12 @@ content/
 
 ### Adding Questions, Flashcards, or Papers
 
-1. Drop a new `QID_*.json`, `fc_*.json`, or paper entry into its matching subject/exam/year folder (and place any media in `media/QIDMedia_*.jpg`).
-2. Bump `"version"` in `content/manifest.json` so existing installations automatically refresh their offline cache on launch.
-3. Regenerate and validate all `index.json` files automatically:
+1. Drop a new `QID_*.json`, `pack_*.json`, `fc_*.json`, or paper entry into its matching subject/exam/year folder (and place any media in `media/QIDMedia_*.jpg`).
+2. To import or expand open-licensed **MedMCQA** (Apache-2.0) subject packs (e.g., 150 or more curated explained questions per subject):
 
 ```bash
-python3 scripts/rebuild_indexes.py
+python3 scripts/import_open_datasets.py --per-subject 150
+python3 scripts/rebuild_indexes.py --bump-version
 ```
 
 ### Question JSON Schema
@@ -163,9 +164,10 @@ app/src/main/java/com/medexam/app/
 MedExam is an independent, unofficial educational study application and is **not affiliated with, endorsed by, or connected to NBEMS (National Board of Examinations in Medical Sciences), AIIMS, NMC, or any examination conducting authority**.
 
 - **No Personal Recall or Unauthorized Extraction**: The authors and contributors of this project have **not** personally recalled, recorded, memorized, or leaked any confidential examination questions from any exam center.
-- **Publicly Sourced Educational Material**: All practice questions, clinical vignettes, explanations, and flashcards included in this repository are compiled strictly from publicly available internet educational resources, open study discussions, and standard medical textbooks. We do **not** claim ownership or copyright over any third-party examination items.
+- **Open-Licensed Datasets & Public Resources**: Subject QBank packs include curated, quality-filtered questions from the open-source **MedMCQA** dataset (`openlifescienceai/medmcqa`, licensed under the **Apache-2.0 License**, Pal et al., CHIL 2022) alongside publicly available internet educational resources and standard medical textbooks. We do **not** claim ownership or copyright over any third-party examination items.
 - **Educational Purpose & Takedown Policy**: All material is provided solely for educational self-assessment and medical exam preparation. If any examination authority, publisher, or copyright holder believes any item should be attributed differently or removed, please open an issue or contact the repository maintainers for immediate removal.
 
 ## License
 
-MIT License — See LICENSE file for details.
+MIT License for application source code — See LICENSE file for details.
+Open-dataset subject packs (`pack_medmcqa.json`) retain their upstream **Apache-2.0** license from MedMCQA.

@@ -210,22 +210,39 @@ class GitHubContentService {
                 rawQuestions += fetchedFromIndexes
             }
 
-            // 2. Also fetch any legacy bulk questionPacks if listed in manifest.json
+            // 2. Fetch bulk subject questionPacks concurrently (e.g., MedMCQA Apache-2.0 subject packs)
             val packs = manifest.optJSONArray("questionPacks") ?: JSONArray()
-            for (i in 0 until packs.length()) {
-                val pack = packs.optJSONObject(i) ?: continue
-                val packId = pack.optString("id", "pack_$i")
-                val packPath = pack.optString("path").trimStart('/')
-                val packSourceType = pack.optString("sourceType")
-                if (packPath.isNotBlank()) {
-                    val packText = runCatching { fetchRawString("$rawBase/$packPath") }.getOrNull() ?: continue
-                    rawQuestions += parseQuestionsJson(
-                        rawJson = packText,
-                        rawBase = rawBase,
-                        defaultPackId = packId,
-                        defaultSourceType = packSourceType
-                    )
+            val packSpecs = buildList {
+                for (i in 0 until packs.length()) {
+                    val pack = packs.optJSONObject(i) ?: continue
+                    val packId = pack.optString("id", "pack_$i")
+                    val packPath = pack.optString("path").trimStart('/')
+                    val packSourceType = pack.optString("sourceType")
+                    if (packPath.isNotBlank()) {
+                        add(Triple(packId, packPath, packSourceType))
+                    }
                 }
+            }
+            if (packSpecs.isNotEmpty()) {
+                val semaphore = Semaphore(permits = 8)
+                val fetchedPacks = coroutineScope {
+                    packSpecs.map { (packId, packPath, packSourceType) ->
+                        async {
+                            semaphore.withPermit {
+                                runCatching {
+                                    val packText = fetchRawString("$rawBase/$packPath")
+                                    parseQuestionsJson(
+                                        rawJson = packText,
+                                        rawBase = rawBase,
+                                        defaultPackId = packId,
+                                        defaultSourceType = packSourceType
+                                    )
+                                }.getOrDefault(emptyList())
+                            }
+                        }
+                    }.awaitAll().flatten()
+                }
+                rawQuestions += fetchedPacks
             }
 
             val dedupedQuestions = deduplicateQuestions(rawQuestions)
