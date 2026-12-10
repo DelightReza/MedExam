@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0046",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "general_anaesthesia",
+  "topicName": "General anaesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are hepatotoxic except",
+  "options": [
+    "Halothane",
+    "Chlorform",
+    "Methoxyflurane",
+    "Isoflurane"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Isoflurane is metabolized to trifluoroacetic acid. Although serum fluoride fluid levels may rise, nephrotoxicity is extremely unlikely, even in the presence of enzyme inducers. Prolonged sedation (>24 h at 0.1-0.6% isoflurane) of critically ill patients has resulted in elevated plasma fluoride levels (15-50 mmol/L) without evidence of kidney impairment. Similarly, up to 20 MAC-hours of isoflurane may lead to fluoride levels exceeding 50 mmol/L without detectable postoperative kidney dysfunction. Its limited oxidative metabolism also minimizes any possible risk of significant hepatic dysfunction. Total hepatic blood flow (hepatic aery and poal vein flow) may be reduced during isoflurane anesthesia. Hepatic oxygen supply is better-maintained with isoflurane than with halothane, however, because hepatic aery perfusion is preserved.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anaesthesia",
+    "keyPoints": [
+      "Isoflurane is metabolized to trifluoroacetic acid.",
+      "Although serum fluoride fluid levels may rise, nephrotoxicity is extremely unlikely, even in the presence of enzyme inducers.",
+      "Prolonged sedation (>24 h at 0.1-0.6% isoflurane) of critically ill patients has resulted in elevated plasma fluoride levels (15-50 mmol/L) without evidence of kidney impairment."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

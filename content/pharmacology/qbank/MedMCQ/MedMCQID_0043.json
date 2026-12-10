@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0043",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pharmacology",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A patient is of warfarin therapy. All of the following drugs increase the risk of bleeding with warfarin except?",
+  "options": [
+    "Isoniazid",
+    "Amiodarone",
+    "Carbamazepine",
+    "Cimetidine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Warfarin (anti-coagulant) is metabolized by microsomal enzymes. So, enzyme inducer decreases its effects whereas enzyme inhibitors lead to its toxicity. Enzyme inhibitors include valproate, ketoconazole, cimetidine, ciprofloxacin, erythromycin, isoniazid, amiodarone etc. These can increase the risk of bleeding with warfarin. Carbamazepine is an enzyme inducer, it decrease the effect of warfarin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "Warfarin (anti-coagulant) is metabolized by microsomal enzymes.",
+      "So, enzyme inducer decreases its effects whereas enzyme inhibitors lead to its toxicity.",
+      "Enzyme inhibitors include valproate, ketoconazole, cimetidine, ciprofloxacin, erythromycin, isoniazid, amiodarone etc."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0007",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pharmacology",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Acetazolamide is given to a patient of angle closure glaucoma. It is a non-competitive inhibitor of carbonic anhydrase enzyme. Which of the following should be the effect of this drug?",
+  "options": [
+    "Decrease in Vmax",
+    "Decrease in Km",
+    "Increase in both Km and Vmax",
+    "No change in Vmax"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "* Enzyme inhibition is of 3 types: Type of inhibition Km Vmax Competitive inhibition Increases No change Non competitive inhibition No change Decreases Uncompetitive inhibition Decreases Decreases * In question non competitive inhibitor is given, so answer is decrease in Vmax.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "Key answer: Decrease in Vmax"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

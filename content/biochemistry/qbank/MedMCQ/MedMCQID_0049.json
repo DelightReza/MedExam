@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0049",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Klenow fragment lacks the activity of?",
+  "options": [
+    "3'-5' exonuclease",
+    "5'-3' exonuclease",
+    "5'-3' DNA polymerase",
+    "3'-5' DNA polymerase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "5'-3' exonucleaseDNA polymerase I is not the primary enzyme of replication; instead, it performs a host of clean-up functions during replication, recombination, and repair.When the 5'-3' exonuclease domain is removed, the remaining fragment (Mr 68,000), the large fragment or Klenow fragment, retains the polymerization and proofreading activities.Klenow fragment is a large protein fragment produced when DNA polymerase I from E. coli is enzymatically cleaved by the protease subtilisin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "coli is enzymatically cleaved by the protease subtilisin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

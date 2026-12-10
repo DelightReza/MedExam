@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0143",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "neoplasia",
+  "topicName": "Neoplasia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Tumor suppressor gene p53 prevents carcinoma by?",
+  "options": [
+    "DNA repair",
+    "Cell cycle arrest",
+    "Apoptosis induction",
+    "All of the above"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "All of the above * p53 gene is located on chromosome 17 & acts as molecular policeman that prevents the propagation of genetically damage cell. p53 gene product, i.e. p53 protein is a DNA binding protein in the nucleus, when called into action, it controls the transcription of several other genes.* When there is DNA damage due to irradiation, UV light or mutagenic chemicals, there is rapid increase in p53 levels.* p53 causes :-a) Cell cycle arrest: p-53 induces transcription of p21, a CDK inhibitor. p21 inhibit cyclin DCDK- 4 complex and there is arrest of cell cycle late in G1 phase. This allow time for DNA repair.b) DNA repair: p-53 also helps in DNA repair directly by inducing transcription of GADD 45 (growth arrest and DNA damage).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neoplasia",
+    "keyPoints": [
+      "All of the above * p53 gene is located on chromosome 17 & acts as molecular policeman that prevents the propagation of genetically damage cell.",
+      "p21 inhibit cyclin DCDK- 4 complex and there is arrest of cell cycle late in G1 phase.",
+      "This allow time for DNA repair.b) DNA repair: p-53 also helps in DNA repair directly by inducing transcription of GADD 45 (growth arrest and DNA damage)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

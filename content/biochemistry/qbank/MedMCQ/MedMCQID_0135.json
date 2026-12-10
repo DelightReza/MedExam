@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0135",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which amino acid migrates fastest on paper chromatography on methylcellulose medium?",
+  "options": [
+    "Aspartic acid",
+    "Valine",
+    "Lysine",
+    "Glycine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Chromatography paper contains about 15-20% water, held to the paper fibers. This water acts as the stationary phase in paper chromatography. Amino acids are separated according to their solubility in the water and in an organic solvent (the mobile phase) moving up the paper. The most non-polar amino acids migrate the farthest, due to their greater solubility in the organic solvent. Paper also acts as an adsorbent, having an affinity for polar groups. Among the given options, Glycine and Valine are non-polar amino acids (hydrophobic). Aspartic acid and Lysine are polar amino acids. Valine is more non-polar than glycine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Chromatography paper contains about 15-20% water, held to the paper fibers.",
+      "This water acts as the stationary phase in paper chromatography.",
+      "Amino acids are separated according to their solubility in the water and in an organic solvent (the mobile phase) moving up the paper."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

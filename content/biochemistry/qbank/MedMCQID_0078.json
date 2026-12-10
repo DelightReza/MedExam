@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0078",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hepcidin decreases iron absorption by inhibition of -",
+  "options": [
+    "Hephaestin",
+    "Ferropoin",
+    "Divalent metal ion transpoer",
+    "Transferrin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": ". FerropoinIron leaves the mucosal cell a transpo protein ferropoin, but only if there is free transferrin in plasma to bind to. Once transferrin is saturated with iron, any that has accumulated in the mucosal cells is lost when the cells are shed. Expression of the ferropoin gene is downregulated by hepcidin, a peptide secreted by the liver when body iron reserves are adequate. In response to hypoxia, anemia, or hemorrhage, the synthesis of hepcidin is reduced, leading to increased synthesis of ferropoin and increased iron absorption. As a result of this mucosal barrier, only ~10% of dietary iron is absorbed, and only 1 to 5% from many plant foods.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "FerropoinIron leaves the mucosal cell a transpo protein ferropoin, but only if there is free transferrin in plasma to bind to.",
+      "Once transferrin is saturated with iron, any that has accumulated in the mucosal cells is lost when the cells are shed.",
+      "Expression of the ferropoin gene is downregulated by hepcidin, a peptide secreted by the liver when body iron reserves are adequate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0056",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "what does not occur in 5'- 3'direction?",
+  "options": [
+    "DNA repair",
+    "DNA replication",
+    "RNA editing",
+    "Transcription"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "RNA editingIn rna editing editosome can edit only in 3- 5 direction, along with primary rna transcript.DNA replication goes in the 5' to 3' direction because DNA polymerase acts on the 3'-OH of the existing strand for adding free nucleotides.In transcription the complementary RNA is created in the opposite direction, in the 5' - 3' direction, matching the sequence of the sense strand with the exception of switching uracil for thymine.When the strand containing the mis-match is identified, an endonuclease nicks the strand and the mis-matched nucleotide(s) is/are removed by an exonuclease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Key answer: RNA editing"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

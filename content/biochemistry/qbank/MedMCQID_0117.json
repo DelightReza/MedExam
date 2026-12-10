@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0117",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A mutation that results in a value replacement for glutamic acid at position 6 of the B chain of hemoglobin 5 hinders normal hemoglobin function and results in sickle-cell anemia when the patient is homozygous for this mutation. This is an example of which of the following types of mutation?",
+  "options": [
+    "Deletion",
+    "Frameshift",
+    "Inseion",
+    "Missense"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Missense mutations are those in which a single base change (point mutation) results in a codon that encodes for a different amino acid residue. The effects of these types of mutations can range from very minor or even undetectable to major, depending on the impoance of the altered residue to protein folding and function. Nonsense mutations are also point mutations in which the affected codon is altered to a stop (nonsense) codon, resulting hi a truncated protein. Frame shift mutations are due to one or two base \"pair inseions or deletions such that the reading frame is altered. These mutations generally lead to truncated proteins as well, since in most protein coding regions the unused reading frames contain numerous stop codons.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Missense mutations are those in which a single base change (point mutation) results in a codon that encodes for a different amino acid residue.",
+      "The effects of these types of mutations can range from very minor or even undetectable to major, depending on the impoance of the altered residue to protein folding and function.",
+      "Nonsense mutations are also point mutations in which the affected codon is altered to a stop (nonsense) codon, resulting hi a truncated protein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

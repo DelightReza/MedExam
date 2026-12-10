@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0043",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Weber-Fechner law related to:",
+  "options": [
+    "Number of nerve Fibers",
+    "Number of muscle Fibers",
+    "Number of stimulus",
+    "Intensity of stimulus"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Weber Fechner law: S = K x Log (I) S = sensory perception at coex K = constant (I) = intensity of stimulus at the periphery Perception felt about the intensity of stimulus changes with logarithmic scale of the actual intensity applied at the periphery. Related: Steven's power law S = K x (I)N Sensation felt is propoional to the nth power of intensity of stimulus applied i.e. perception changes as a power function of intensity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "Related: Steven's power law S = K x (I)N Sensation felt is propoional to the nth power of intensity of stimulus applied i.e.",
+      "perception changes as a power function of intensity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

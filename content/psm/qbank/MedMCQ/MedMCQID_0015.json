@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0015",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If the distribution of intra-ocular pressure (IOP) seen in 100 glaucoma patients has an average 30 mm with a SD of 1.0, what is the lower limit of the average IOP that can be expected 95% of times?",
+  "options": [
+    "26",
+    "28",
+    "32",
+    "259"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, Mean (μ) = 30 mm and SD (σ) = 1.0 mm Thus, 95% values are contained in the range of Mean ± 2 SD (µ ± 2σ) or 30 ± 2 (1) So, 95% values are contained in the range 30 – 2 mm and 30 + 2 mm OR between 28 and 30 mm.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: 28"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

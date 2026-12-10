@@ -34,7 +34,7 @@ abstract class MedExamDatabase : RoomDatabase() {
                     context.applicationContext,
                     MedExamDatabase::class.java,
                     "medexam_local.db"
-                ).fallbackToDestructiveMigration().build().also { INSTANCE = it }
+                ).fallbackToDestructiveMigration(dropAllTables = true).build().also { INSTANCE = it }
             }
         }
     }

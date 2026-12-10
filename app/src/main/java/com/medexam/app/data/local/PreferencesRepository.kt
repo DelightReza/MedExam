@@ -86,14 +86,6 @@ class PreferencesRepository(private val context: Context) {
         context.medExamDataStore.edit { it[Keys.SOUND] = enabled }
     }
 
-    suspend fun setGitHubRepoConfig(owner: String, repo: String, branch: String) {
-        context.medExamDataStore.edit {
-            it[Keys.GITHUB_OWNER] = owner.trim().ifBlank { "DelightReza" }
-            it[Keys.GITHUB_REPO] = repo.trim().ifBlank { "MedExam" }
-            it[Keys.GITHUB_BRANCH] = branch.trim().ifBlank { "main" }
-        }
-    }
-
     suspend fun updateSyncMetadata(version: String, label: String) {
         context.medExamDataStore.edit {
             it[Keys.LIBRARY_VERSION] = version

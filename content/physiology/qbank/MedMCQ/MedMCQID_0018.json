@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0018",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Considering the latent period of muscle twitch to be 10 ms, contraction time 40 ms and relaxation time 50 ms, what will be the tetanizing frequency for this muscle?",
+  "options": [
+    "25 Hz",
+    "50 Hz",
+    "100 Hz",
+    "75 Hz"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "25 HzStimulation frequency at which summation of contractions occurs -Determined by twitch duration of the paicular muscle under study.Example:If twitch duration = 10 ms.Frequencies less than 1/10 ms (100/s) - Cause discrete responses interrupted by complete relaxation.Frequencies greater than 100/s cause summation.Tetany:Continuous contraction of muscle fibers, without latent period & relaxation time.Hence tetanizing frequency depends only on contraction time, i.e. twitch duration.Twitch duration = 40 milliseconds = 0.04 secTetanizing frequency = 1/0.04 = 25 Hz",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "twitch duration.Twitch duration = 40 milliseconds = 0.04 secTetanizing frequency = 1/0.04 = 25 Hz"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

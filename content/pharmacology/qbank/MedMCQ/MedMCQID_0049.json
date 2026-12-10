@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0049",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pharmacology",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following hormone is/are under inhibitory control of hypyothalamus?",
+  "options": [
+    "Prolactin",
+    "Only Prolactin",
+    "Only Growth hormone",
+    "Both Prolactin and Growth hormone"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine. Somatostatin inhibits GH, ACTH, TSH. Dopamine inhibits prolactin. GH is under both stimulatory (GHRH) and inhibitory control (Somatostatin) Prolactin is only under inhibitory control (dopamine). Note: Read the question carefully; if they ask which hormones of anterior pituitary are under inhibitory control (as in this question), answer should be both prolactin and GH. However, if they ask the question, which hormone is ONLY under inhibitory control, then answer should be only prolactin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine.",
+      "Somatostatin inhibits GH, ACTH, TSH.",
+      "Dopamine inhibits prolactin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0146",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Oxaloacetate + Acetyl CoA ---> Citrate + CoASH. This reaction is:",
+  "options": [
+    "Reversible",
+    "Exothermic",
+    "Can be reversed by catalase",
+    "Competitive"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In citric acid cycle, the initial reaction between acetyl-CoA and oxaloacetate to form citrate is catalyzed by citrate synthase, which forms a carbon-carbon bond between the methyl carbon of acetyl-CoA and the carbonyl carbon of oxaloacetate. The thioester bond of the resultant citryl-CoA is hydrolyzed, releasing citrate and CoASH--an exothermic reaction. In the subsequent reactions, two molecules of CO2 are released and oxaloacetate is regenerated; hence oxaloacetate can be considered as playing a catalytic role. Ref: Bender D.A., Mayes P.A. (2011). Chapter 17. The Citric Acid Cycle: The Catabolism of Acetyl-CoA. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The thioester bond of the resultant citryl-CoA is hydrolyzed, releasing citrate and CoASH--an exothermic reaction.",
+      "In the subsequent reactions, two molecules of CO2 are released and oxaloacetate is regenerated; hence oxaloacetate can be considered as playing a catalytic role.",
+      "Ref: Bender D.A., Mayes P.A."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0192",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with bilirubin value of 8mg/dl and serum creatinine of 1.9 mg/dl is planned for surgery. What is the muscle relaxant of choice in this patient?",
+  "options": [
+    "Vecuronium",
+    "Pancuronium",
+    "Atracurium",
+    "Rocuronium"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Atracurium is the muscle relaxant of choice in patients with liver and renal failure because these drugs undergo extensive plasma degradation. Atracurium undergoes esterase degradation and spontaneous breakdown at physiologic pH and temperature called Hoffman elimination. Metabolism of atracurim yields a metabolite called laudanosine, a renally cleared excitatory amine that can induce seizures. Atracurium, cisatracurium and mivacurium are non depolarizing neuromuscular blockers which can be used in patients with hepatic and renal failure. Ref: Critical Care Medicine : The Essentials By John J. Marini, Ahur P. Wheeler, Page 314; Medical Toxicology By Richard C. Da, Page 586",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Atracurium is the muscle relaxant of choice in patients with liver and renal failure because these drugs undergo extensive plasma degradation.",
+      "Atracurium undergoes esterase degradation and spontaneous breakdown at physiologic pH and temperature called Hoffman elimination.",
+      "Metabolism of atracurim yields a metabolite called laudanosine, a renally cleared excitatory amine that can induce seizures."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

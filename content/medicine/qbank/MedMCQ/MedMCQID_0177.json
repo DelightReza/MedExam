@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0177",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "prophylaxis for Pneumocystis carinii is indicated in HIV positive patents When CD4 count is-",
+  "options": [
+    "<300 cells/mm3",
+    "< 200 cells / mm3",
+    "< 100 cells/mm3",
+    "< 50 cells / mm3"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Low CD4 count correlated with risk of PCP (p < 0.0001); 79% had CD4 counts less than 100/microl and 95% had CD4 counts less than 200/microl. Bacterial pneumonia has been linked to several HIV-related factors, including CD4 counts, having an uncontrolled viral load, and not being on antiretroviral therapy. HIV-positive people with a weak immune system, paicularly a CD4 count below 200 cells/mm3, are at greatest risk. Ref Harrison20th edition pg 1107",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Low CD4 count correlated with risk of PCP (p < 0.0001); 79% had CD4 counts less than 100/microl and 95% had CD4 counts less than 200/microl.",
+      "Bacterial pneumonia has been linked to several HIV-related factors, including CD4 counts, having an uncontrolled viral load, and not being on antiretroviral therapy.",
+      "HIV-positive people with a weak immune system, paicularly a CD4 count below 200 cells/mm3, are at greatest risk."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

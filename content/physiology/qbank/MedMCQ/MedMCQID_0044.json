@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0044",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calculate net filtration pressure with the following data: PGC = 42 mm Hg pGC = 12 mm Hg PBC= 16 mm Hg Assume that no proteins were filtered.",
+  "options": [
+    "34 mm Hg",
+    "Data not sufficient",
+    "14 mm Hg",
+    "28 mm Hg"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Force oring filtration = Glomerular capillary hydrostatic pressure(PGC = 42mm Hg) Forces opposing filtration = Plasma colloid oncotic pressure (pGC = 12 mm Hg) Bowman's capsule hydrostatic pressure (PSC = 16mm Hg) : Net = PsC + pGC = 12 + 16= 28mm Hg : NET FILTRATION PRESSURE = 42 - 28 mm Hg = 14mm Hg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "Key answer: 14 mm Hg"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

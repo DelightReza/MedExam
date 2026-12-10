@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_0128",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Integrity of the optic nerve is tested by except :",
+  "options": [
+    "Tangent Screen examination",
+    "VER",
+    "Perimetry",
+    "ERG"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Electroretinography (ERG) measures the electrical response of the retina to flashes of light, the flash electroretinogram, or to a reversing checkerboard stimulus, the pattern ERG (PERG).All other test in the option tests the integrity of optic nerve. Perimetry or Tangent Screen examination is used to examine the central and peripheral visual fields. Usually performed separately for each eye, it assesses the combined function of the retina, the optic nerve, and the intracranial visual pathway. The visual evoked response (VER) measures the electrical potential resulting from a visual stimulus. However, because it is measured by scalp electrodes placed over the occipital coex, the entire visual pathway from retina to coex must be intact in order to produce a normal electrical waveform reading. Ref : Chang D.F. (2011). Chapter 2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "Perimetry or Tangent Screen examination is used to examine the central and peripheral visual fields.",
+      "Usually performed separately for each eye, it assesses the combined function of the retina, the optic nerve, and the intracranial visual pathway.",
+      "The visual evoked response (VER) measures the electrical potential resulting from a visual stimulus."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

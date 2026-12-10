@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0150",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with cushinoid features presents with hemoptysis; he shows no response to dexamethasone suppression test; most likely diagnosis here is:",
+  "options": [
+    "Adrenal hyperplasia",
+    "Adrenal adenoma",
+    "Ca lung with ectopic ACTH production",
+    "Pituitary microadenoma"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is C (Ca lung with ectopic ACTH production); Lack of suppression to dexamethasone challenge (ACTH producing tumor) and presence of hemoptysis (Carcinoma lung) in a patient with Cushinoid features suggests a diagnosis of Carcinoma lung with ectopic ACTH secretion. As a method of diagnostic workup of any patient with suspected Cushings we screen the patient with plasma coisol levels at 8:00 a.m. in the morning. Those with increased coisol levels are subjected to a dexamethasone supression test. In the given question there is lack of suppression to dexamethasone challenge so option (d) is out. Out of the choices remaining the presence of hemoptysis points towards the diagnosis of carcinoma lung with ectopic ACTH.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "As a method of diagnostic workup of any patient with suspected Cushings we screen the patient with plasma coisol levels at 8:00 a.m.",
+      "Those with increased coisol levels are subjected to a dexamethasone supression test.",
+      "In the given question there is lack of suppression to dexamethasone challenge so option (d) is out."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

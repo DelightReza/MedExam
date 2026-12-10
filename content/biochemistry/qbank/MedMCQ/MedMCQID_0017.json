@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0017",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Best investigation for metabolic disorders is?",
+  "options": [
+    "Western blot",
+    "Tandem mass spectrometry",
+    "PCR",
+    "Gel electrophoresis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Most Powerful technique of screening of inborn error of metabolism is Tandem Mass Spectrometer. *TM Spectrometer combines two mass spectrometers. The first one is used to select a single (precursor) mass, which is characteristic of given analyte in the mixture. These selected ions are collided with neutral gas for activation. The second Mass Spectrometer is used to separate the fragment ions according to mass resulting in \"MS/MS\" or MS2 spectrum. Advantage is that large number of samples can be dealt with in a sho time.. *HPLC is used as a confirmatory test of the primary test by TMS. HPLC has limited capacity, so not a good screening method. * An alternative good screening method is Microfluorometry (MFL).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "Most Powerful technique of screening of inborn error of metabolism is Tandem Mass Spectrometer.",
+      "*TM Spectrometer combines two mass spectrometers.",
+      "The first one is used to select a single (precursor) mass, which is characteristic of given analyte in the mixture."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

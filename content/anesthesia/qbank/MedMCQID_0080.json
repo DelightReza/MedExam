@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0080",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All agents can be given for induction of anaesthesia in children except ?",
+  "options": [
+    "Halothane",
+    "Sevoflurane",
+    "Morphine",
+    "N2O"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Morphine is not an inducing agent. Sevoflurane is the agent of choice and is used in N2O + O2 gas mixture. Halothane is the second choice inducing agent.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Morphine is not an inducing agent.",
+      "Sevoflurane is the agent of choice and is used in N2O + O2 gas mixture.",
+      "Halothane is the second choice inducing agent."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

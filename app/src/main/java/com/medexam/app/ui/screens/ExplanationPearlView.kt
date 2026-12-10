@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.Label
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
@@ -406,7 +407,7 @@ fun ExplanationPearlView(
             AssistChip(
                 onClick = { showMistakeDialog = true },
                 label = { Text(qState.mistakeReason?.label ?: "Tag Mistake Reason") },
-                leadingIcon = { Icon(Icons.Rounded.Label, contentDescription = null, modifier = Modifier.size(16.dp)) },
+                leadingIcon = { Icon(Icons.AutoMirrored.Rounded.Label, contentDescription = null, modifier = Modifier.size(16.dp)) },
                 modifier = Modifier.testTag("tag_mistake_reason_chip")
             )
             AssistChip(

@@ -76,17 +76,11 @@ interface MedExamDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertAttempt(attempt: QuestionAttemptEntity)
 
-    @Insert(onConflict = OnConflictStrategy.REPLACE)
-    suspend fun upsertAttempts(attempts: List<QuestionAttemptEntity>)
-
     @Query("DELETE FROM question_attempts")
     suspend fun clearAllAttempts()
 
     @Query("SELECT * FROM flashcards ORDER BY dueAtMillis ASC")
     fun observeAllFlashcards(): Flow<List<FlashcardEntity>>
-
-    @Query("SELECT cardId FROM flashcards")
-    suspend fun getAllFlashcardIds(): List<String>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertFlashcard(card: FlashcardEntity)

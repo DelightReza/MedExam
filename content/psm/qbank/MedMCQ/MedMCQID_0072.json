@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0072",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is the best distribution to study the daily admission of head injury patients in a trauma care centre",
+  "options": [
+    "Normal distribution",
+    "Binomial distribution",
+    "Uniform distribution",
+    "Poisson distribution"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "POISSON DISTRIBUTION: Is a ‘discrete probability distribution’ that expresses the ‘probability of a number of events occurring in a fixed period of time’ (if these events occur with a known average rate and independently of the time since the last event) It can also be used for the number of events in other specified intervals such as distance, area or volume Is generally used to model the number of events occurring within a given time interval Is a discrete distribution which takes on the values X = 0, 1, 2, 3,…. In the given question, one has to study the daily admission of head injury patients in a trauma care centre, Since, it describes the no. of events in time (no. of head injury patients admitted per day, Therefore, it is a Poisson distribution.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In the given question, one has to study the daily admission of head injury patients in a trauma care centre, Since, it describes the no.",
+      "of head injury patients admitted per day, Therefore, it is a Poisson distribution."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

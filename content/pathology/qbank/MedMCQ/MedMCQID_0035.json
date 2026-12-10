@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0035",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a patient with Hepatitis B infection. Which one of the markers will be increased?",
+  "options": [
+    "HbsAg",
+    "HbcAg",
+    "Anti HbsAg IgG",
+    "Anti HbcAg IgG"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer- D. Anti HbcAg IgGBest marker for diagnosing acute hepatitis B is IgM anti-HBc as it is found only in the acute phase of hepatitis B (In chronic hepatitis IgG anti-HBc is found).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Anti HbcAg IgGBest marker for diagnosing acute hepatitis B is IgM anti-HBc as it is found only in the acute phase of hepatitis B (In chronic hepatitis IgG anti-HBc is found)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

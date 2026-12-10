@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_0009",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A screening test is used in same way in two similar populations, but the proportion of false positive results among those who test positive in population A is lower than among those who test positive in population B. What is the likely explanation for this finding?",
+  "options": [
+    "The prevalence of disease is higher in population A",
+    "The prevalence of disease is lower in population A",
+    "The specificity of the test is lower in population A",
+    "The specificity of the test is higher in population A"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Total population having the disease : ‘a + c’ (TP + FN) Total population not having the disease : ‘b + d’ (FP + TN) Total population: a + b + c + d = TP + FP + FN + TN PPV depends on sensitivity, specificity and prevalence of disease in the population. Now in this question, a screening test is used in same way in two similar populations; thereby the screening test will have similar sensitivity and specificity in both populations. PPV = a/ (a + (b) X 100, thus b (False Positive rate) is inversely proportional to PPV; and PPV is directly proportional to Prevalence of disease in a population. So, False Positive rate (FP rate) is inversely proportional to the prevalence of disease in the population.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Now in this question, a screening test is used in same way in two similar populations; thereby the screening test will have similar sensitivity and specificity in both populations.",
+      "PPV = a/ (a + (b) X 100, thus b (False Positive rate) is inversely proportional to PPV; and PPV is directly proportional to Prevalence of disease in a population.",
+      "So, False Positive rate (FP rate) is inversely proportional to the prevalence of disease in the population."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

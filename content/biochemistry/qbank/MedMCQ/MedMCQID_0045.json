@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0045",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is a primarily RNA based technique?",
+  "options": [
+    "Next generation sequencing",
+    "PCR",
+    "Sanger's technique",
+    "Western blotting"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "PCR is Reverse Transcriptase PCR, where staing material is RNA. It is used to make cDNA, which is amplified. Thus RNA can be amplified by this method and quantification of mRNA can also be done (see fig). Here we use Tth polymerase enzyme which has both reverse transcriptase and polymerase activity WITH REGARD TO OTHER OPTIONS: Western blot is to detect protein. Next generation sequencing & Sanger's technique are for DNA sequencing. ADDITIONAL EDGE: Used to detect RNA expression Sample here is RNA. This RNA is conveed to cDNA by enzyme reverse transcriptase. Tth polymerase (Thermus thermophilus HB-8) has Polymerase as well as reverse transcriptase activity when mixed with manganese ions and can thus be used for the amplification of RNA to cDNA. This polymerase is thermostable but does not has proofreading activity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "PCR is Reverse Transcriptase PCR, where staing material is RNA.",
+      "It is used to make cDNA, which is amplified.",
+      "Thus RNA can be amplified by this method and quantification of mRNA can also be done (see fig)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

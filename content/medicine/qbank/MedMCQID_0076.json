@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_0076",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Serology profile done for a patient is mentioned below. What is the likely cause of the abnormal findings:HbsAg-Non-reactiveHBV DNA-UndetectableHbeAg-Non-reactiveIgG Anti-HbC-Reactive",
+  "options": [
+    "Chronic hepatitis inactive state",
+    "Chronic hepatitis recovery state",
+    "Pre-core mutant infection",
+    "Window period"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Chronic hepatitis recovery stateFrom the given serology profile and table given below it is clear that the patient has had hepatitis B infection in the remote past or is a low-level Hepatitis B carrier.Commonly Encountered Serologic Patterns of Hepatitis B InfectionHBsAgAnti-HBsAnti-HBcHBeAgAnti-HBeInterpretation+-IgM+-Acute hepatitis B, high infectivity+-IgG+-Chronic hepatitis B, high infectivitydeg+-IgG-+Late acute or chronic hepatitis B, low infectivitydegHBeAg-negative ('precoremutant') hepatitis B (chronic or rarely acute)++++1-+1-HBsAg of one subtype and heterotypic anti-HBs (common)Process of seroconversion from HBsAg to anti-HBs (rare)--IgM+/-+/-Acute hepatitis BdegAnti-HBc `window'0--IgG-+/-Low-level hepatitis B carrierdegHepatitis B in remote pastdeg-+IgG-+/-Recovery from hepatitis Bdeg-+---Immunization with HBsAg (after vaccina…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Key answer: Chronic hepatitis recovery state"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

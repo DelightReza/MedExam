@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0009",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following does not require 5'capping?",
+  "options": [
+    "tRNA of alanine",
+    "mRNA for histone",
+    "U6 snRNA",
+    "siRNA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "tRNA of alanineSmall nuclear RNAs contain a unique 5'-caps. Sm-class snRNAs are found with 5'-trimethylguanosine caps, while Lsm-class snRNAs are found with S'-monomethyl phosphate caps.mRNAs do have a 7-methylguanylate cap, abbreted m7G.tRNAs and rRNAs don't require 5' capping. They have other modifications.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "tRNA of alanineSmall nuclear RNAs contain a unique 5'-caps.",
+      "They have other modifications."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

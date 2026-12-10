@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_0084",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are done to remove Confounding except",
+  "options": [
+    "Randomization",
+    "Random Selection",
+    "Matching",
+    "Blinding"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Confounding factor - related to both the exposure and the outcome It leads to mistaken outcomes in the study, which leads to error in the study. Endemic Goitre is usually found in high altitudes, showing thereby an association between the two. However, we know that the goiter is not because of altitude but because of environmental deficiency of Iodine. Methods used to control confounding: Methods used to control confounding: METHOD UTILITY IN CONTROLLING CONFOUNDING 1. Randomization Most ideal method 2. Restriction Limiting study to people who have paicular characteristics 3. Matching Mostly useful in case control studies 4. Stratification Useful for larger studies 5. Statistical Modeling When many confounding variables exist simultaneously 6. Blinding Bias is also a type of confounding",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "Confounding factor - related to both the exposure and the outcome It leads to mistaken outcomes in the study, which leads to error in the study.",
+      "Endemic Goitre is usually found in high altitudes, showing thereby an association between the two.",
+      "However, we know that the goiter is not because of altitude but because of environmental deficiency of Iodine."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

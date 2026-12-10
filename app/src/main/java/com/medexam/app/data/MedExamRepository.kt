@@ -1,6 +1,5 @@
 package com.medexam.app.data
 
-import android.content.Context
 import com.medexam.app.data.local.*
 import com.medexam.app.data.local.CachedContentMapper.toDomain
 import com.medexam.app.data.remote.GitHubContentService
@@ -92,66 +91,50 @@ class MedExamRepository(
         }
     }
 
+    suspend fun cachedQuestionCount(): Int = dao.countCachedQuestions()
+
     /**
-     * Seeds Room SQLite from the bundled /content JSON packs (packaged via Gradle assets)
-     * when the local cache is empty or running an older offline pack version, enabling instant
-     * offline study for FMGE, INI-CET & NEET PG without touching user study progress.
+     * Fetches manifest.json + question indexes/files + papers + flashcards + IBQs from GitHub
+     * and caches them locally in Room SQLite for offline study after sync.
      */
-    suspend fun seedBundledContentIfEmpty(context: Context): SyncStatus.Synced? {
-        val existingCount = dao.countCachedQuestions()
+    suspend fun syncFromGitHub(
+        onProgress: (String) -> Unit = {}
+    ): Result<SyncStatus.Synced> {
         val prefs = prefsRepo.preferencesFlow.first()
-        val bundle = gitHubService.loadBundledContent(context).getOrNull() ?: return null
-        if (bundle.questions.isEmpty()) return null
-
-        val isOlderOfflinePack = existingCount > 0 &&
-            prefs.lastSyncedLabel.startsWith("Offline Pack") &&
-            prefs.libraryVersion != bundle.version
-        val bundledHasMoreQuestions = bundle.questions.size > existingCount
-
-        if (existingCount > 0 && !isOlderOfflinePack && !bundledHasMoreQuestions) return null
-
-        dao.replaceCachedQuestions(bundle.questions)
-        if (bundle.papers.isNotEmpty()) {
-            dao.replaceCachedPapers(bundle.papers)
-        } else {
-            val autoPapers = synthesizePapersFromQuestions(bundle.questions)
-            if (autoPapers.isNotEmpty()) {
-                dao.replaceCachedPapers(autoPapers)
+        val existingCount = dao.countCachedQuestions()
+        if (existingCount > 0 && prefs.libraryVersion.isNotBlank() && prefs.libraryVersion != "Not synced") {
+            onProgress("Checking for content updates...")
+            val remoteVersion = gitHubService.fetchRemoteManifestVersion(
+                owner = prefs.githubOwner,
+                repo = prefs.githubRepo,
+                branch = prefs.githubBranch
+            ).getOrNull()
+            if (!remoteVersion.isNullOrBlank() && remoteVersion == prefs.libraryVersion) {
+                val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
+                val label = "Up to date · ${sdf.format(Date())}"
+                prefsRepo.updateSyncMetadata(remoteVersion, label)
+                return Result.success(
+                    SyncStatus.Synced(
+                        version = remoteVersion,
+                        questionCount = existingCount,
+                        label = label
+                    )
+                )
             }
         }
-        if (bundle.images.isNotEmpty()) {
-            dao.replaceCachedImages(bundle.images)
-        }
-        if (bundle.flashcards.isNotEmpty()) {
-            dao.insertNewFlashcardsIgnoreExisting(bundle.flashcards)
-        }
-
-        val label = "Offline Pack · v${bundle.version}"
-        prefsRepo.updateSyncMetadata(bundle.version, label)
-        return SyncStatus.Synced(
-            version = bundle.version,
-            questionCount = bundle.questions.size,
-            label = label
-        )
-    }
-
-    /**
-     * Fetches manifest.json + question packs + papers + flashcards + IBQs from GitHub
-     * and caches them locally in Room SQLite for offline study.
-     */
-    suspend fun syncFromGitHub(): Result<SyncStatus.Synced> {
-        val prefs = prefsRepo.preferencesFlow.first()
         val result = gitHubService.fetchRepositoryContent(
             owner = prefs.githubOwner,
             repo = prefs.githubRepo,
-            branch = prefs.githubBranch
+            branch = prefs.githubBranch,
+            onProgress = onProgress
         )
         return result.map { bundle ->
-            val existingCount = dao.countCachedQuestions()
+            val currentCount = dao.countCachedQuestions()
             val hasRemoteQuestions = bundle.questions.isNotEmpty()
 
+            onProgress("Saving ${bundle.questions.size} questions to device cache...")
             // Replace cached question/paper/image libraries only when remote has content or cache is empty
-            if (hasRemoteQuestions || existingCount == 0) {
+            if (hasRemoteQuestions || currentCount == 0) {
                 dao.replaceCachedQuestions(bundle.questions)
             }
             if (bundle.papers.isNotEmpty()) {
@@ -173,13 +156,7 @@ class MedExamRepository(
 
             val effectiveCount = if (hasRemoteQuestions) bundle.questions.size else existingCount
             val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
-            val label = if (hasRemoteQuestions) {
-                "Synced · ${sdf.format(Date())}"
-            } else if (existingCount > 0) {
-                "Offline Pack · $existingCount Qs"
-            } else {
-                "Synced · ${sdf.format(Date())}"
-            }
+            val label = "Synced · ${sdf.format(Date())}"
             if (hasRemoteQuestions || existingCount == 0) {
                 prefsRepo.updateSyncMetadata(bundle.version, label)
             }
@@ -192,42 +169,9 @@ class MedExamRepository(
         }
     }
 
-    /**
-     * Allows importing an extracted JSON pack directly into Room cache for instant local testing.
-     */
-    suspend fun importLocalQuestionsJson(rawJson: String): Result<Int> = runCatching {
-        val prefs = prefsRepo.preferencesFlow.first()
-        val parsed = gitHubService.parseQuestionsJson(rawJson, prefs.rawBaseUrl, "local_import")
-        require(parsed.isNotEmpty()) { "No valid questions found in JSON." }
-        dao.upsertCachedQuestions(parsed)
-
-        val autoPapers = synthesizePapersFromQuestions(parsed)
-        if (autoPapers.isNotEmpty()) {
-            dao.upsertCachedPapers(autoPapers)
-        }
-        val derivedImages = parsed.filter { !it.imageUrl.isNullOrBlank() }.map { q ->
-            CachedImageBankEntity(
-                id = "ibq_${q.id}",
-                title = q.topicName,
-                modalityName = q.imageModalityName ?: "RADIOLOGY",
-                subjectId = q.subjectId,
-                diagnosis = q.pearlTitle.ifBlank { q.topicName },
-                pearl = q.explanationSummary.take(240),
-                examTag = "${q.examName.replace('_', ' ')} ${q.year}",
-                imageUrl = q.imageUrl.orEmpty(),
-                caption = q.imageCaption ?: q.topicName,
-                linkedQuestionId = q.id
-            )
-        }
-        if (derivedImages.isNotEmpty()) {
-            dao.upsertCachedImages(derivedImages)
-        }
-        prefsRepo.updateSyncMetadata("Local Import", "Imported ${parsed.size} Qs")
-        parsed.size
-    }
-
     private fun synthesizePapersFromQuestions(questions: List<CachedQuestionEntity>): List<CachedPaperEntity> {
         return questions
+            .filter { it.year > 0 }
             .groupBy { it.examName to it.year }
             .map { (key, qs) ->
                 val (examName, year) = key
@@ -247,13 +191,6 @@ class MedExamRepository(
                 )
             }
             .sortedByDescending { it.year }
-    }
-
-    suspend fun clearLocalContentCache() {
-        dao.clearCachedQuestions()
-        dao.clearCachedPapers()
-        dao.clearCachedImages()
-        prefsRepo.updateSyncMetadata("Not synced", "Cache cleared")
     }
 
     suspend fun recordAnswer(
@@ -352,7 +289,7 @@ class MedExamRepository(
             cardId = "fc_q_${question.id}",
             subjectId = question.subjectId,
             topic = question.topicName,
-            examTag = "${question.exam.displayName} ${question.year}",
+            examTag = if (question.year > 0) "${question.exam.displayName} ${question.year}" else question.exam.displayName,
             front = question.stem.take(220) + if (question.stem.length > 220) "…" else "",
             back = if (question.format == QuestionFormat.MULTIPLE_TRUE_FALSE) {
                 question.mtfStatements.joinToString("\n") { (if (it.isTrue) "TRUE: " else "FALSE: ") + it.statement }
@@ -421,29 +358,4 @@ class MedExamRepository(
     suspend fun setHapticsEnabled(enabled: Boolean) = prefsRepo.setHapticsEnabled(enabled)
     suspend fun setSoundEnabled(enabled: Boolean) = prefsRepo.setSoundEnabled(enabled)
     suspend fun setEnablePrereleaseUpdates(enabled: Boolean) = prefsRepo.setEnablePrereleaseUpdates(enabled)
-    suspend fun setGitHubRepoConfig(owner: String, repo: String, branch: String) =
-        prefsRepo.setGitHubRepoConfig(owner, repo, branch)
-
-    fun exportProgressSummary(
-        cachedQuestionCount: Int,
-        attempts: List<QuestionAttemptEntity>,
-        flashcards: List<FlashcardEntity>,
-        history: List<TestHistoryEntity>
-    ): String {
-        val correct = attempts.count { it.isCorrect }
-        val activeMistakes = attempts.count { it.isMistakeActive }
-        return buildString {
-            appendLine("{")
-            appendLine("  \"app\": \"MedExam\",")
-            appendLine("  \"sourceRepo\": \"https://github.com/DelightReza/MedExam\",")
-            appendLine("  \"exportedAt\": ${System.currentTimeMillis()},")
-            appendLine("  \"cachedQuestions\": $cachedQuestionCount,")
-            appendLine("  \"totalQuestionsSolved\": ${attempts.size},")
-            appendLine("  \"totalCorrect\": $correct,")
-            appendLine("  \"activeMistakes\": $activeMistakes,")
-            appendLine("  \"flashcardsCount\": ${flashcards.size},")
-            appendLine("  \"completedTests\": ${history.size}")
-            appendLine("}")
-        }
-    }
 }

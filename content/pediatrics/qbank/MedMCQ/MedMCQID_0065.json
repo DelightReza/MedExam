@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_0065",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pediatrics",
+  "topicId": "pediatrics_high_yield",
+  "topicName": "Pediatrics High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Short child with low T4 and raised TSH and swelling of pituitary, what is the diangosis ?",
+  "options": [
+    "Primary hypothyrodism",
+    "Pituitary tumor",
+    "TSH Secreting pituitary adenoma",
+    "TSH resistance"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Normally, T4 and T3 exert negative feedback on TSH secretion by pituitary in two ways: Block the secretion of TSH by pituitary directly --> major action Block the secretion of TRH by hypothalamus (TRH stimulates the secretion of TSH by pituitary) In primary hypothyrodism, T4 and T3 are not produced or produced in low concentration by thyroid. This results in abolition of negative feedback on TSH secretion. Thus, there is elevated TSH and pituitary can become hyperplastic to produce more TSH. In pituitary cause of hypothyroidism (secondary hypothyroidism) both TSH and Thyroid hormone (T4, T3) are low as pituitary does not secrete TSH and TSH is the major stimulation for production of T4 and T3. About option d TSH resistance can also produce same picture i.e. raised TSH and low T4 with pituitary swelling.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pediatrics High-Yield",
+    "keyPoints": [
+      "This results in abolition of negative feedback on TSH secretion.",
+      "Thus, there is elevated TSH and pituitary can become hyperplastic to produce more TSH.",
+      "About option d TSH resistance can also produce same picture i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

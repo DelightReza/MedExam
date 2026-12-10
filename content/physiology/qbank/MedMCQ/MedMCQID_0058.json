@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0058",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Baroreceptor is which type of feedback?",
+  "options": [
+    "Negative feedback",
+    "Positive feedback",
+    "Both negative and positive",
+    "Feed forward control"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Feedforward mechanism comes into action even before the change has occurred In feedback mechanisms, change occurs in controlled variable & the change is fedback to controller & the controller then takes the action. In negative feedback, the controller does the opposite, the change is negated or error is minimized. In positive feedback mechanism, controller does the same in direction of error & error is amplified. If the BP is increased, baroreceptor acts in a way as to decrease it or vice- versa. Increased pressure in blood vessels containing baroreceptor causes increased impulse firing. Baroreceptor signal enters the nucleus tractus solitarius, inhibit the vasoconstrictor center of the medulla, excite the vagal center.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "In negative feedback, the controller does the opposite, the change is negated or error is minimized.",
+      "In positive feedback mechanism, controller does the same in direction of error & error is amplified.",
+      "If the BP is increased, baroreceptor acts in a way as to decrease it or vice- versa."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

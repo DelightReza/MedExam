@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0145",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "cardiac_output",
+  "topicName": "Cardiac Output",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year old patient underwent renal aery doppler which shows narrowing and turbulence in right renal aery. If radius of the aery is reduced by 1/3rd, resistance to blood flow in right kidney would have increased by:",
+  "options": [
+    "3 times",
+    "9 times",
+    "16 times",
+    "81 times"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "\"Fouh power law\" of radius ~ Blood flow varies directly and resistance inversely with the fouh power of the radius (r 4). If the radius is changed by a factor of 3 (reduced by 1/3rd), resistance would change by (34).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiac Output",
+    "keyPoints": [
+      "\"Fouh power law\" of radius ~ Blood flow varies directly and resistance inversely with the fouh power of the radius (r 4).",
+      "If the radius is changed by a factor of 3 (reduced by 1/3rd), resistance would change by (34)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

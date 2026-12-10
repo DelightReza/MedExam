@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0055",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "For testing the statistical significance of the difference in heights of school children -",
+  "options": [
+    "Student's t test",
+    "chi-square test",
+    "Paired 't' test",
+    "ANOVA"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Student’s t-test: – Paired Student’s t-test: Comparing means (± SD) in paired data (in same group of individuals before and after an intervention) Comparison of mean levels can be done by Paired Student’s t - test – Unpaired Student’s t-test: Comparing means (± SD) in two different group of individuals ANOVA test (F-test/F-ratio): Comparing means (+ SD) in more than two different group of individuals Chi-square test (c2-test): Comparing percentage, proportions & fractions in two or more different group of individuals In the given question, we have to test the statistical significance of the difference in heights of school children; thus mean heights of schools children in different classes/standards/schools will be done Thus, ANOVA test (F - test/ F -ratio) is most suitable.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: ANOVA"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

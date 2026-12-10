@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0054",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient requires 180 mg ceftriaxone. The l contains 500 mg/5ml of ceftriaxone. You have a 2 ml syringe with l0 divisions per ml. How many divisions in the 2 ml syringe will you fill to give 180 mg ceftriaxone?",
+  "options": [
+    "9",
+    "18",
+    "l0",
+    "12"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "18500 mg/ 5 ml means 100 mg/l ml. Since 100 mg is present in 1 ml, therefore, 180 mg of drug is present in 1.8 ml.Now it is clear that we must administer 1.8 ml of the above solution to administer the desired amount of drug.Last thing is to calculate the divisions to administer 1.8 ml.10 division per ml means each 0. 1 ml is equal to 1 division.Therefore, 1 .8 ml will be equal to l8 divisions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "18500 mg/ 5 ml means 100 mg/l ml.",
+      "1 ml is equal to 1 division.Therefore, 1 .8 ml will be equal to l8 divisions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

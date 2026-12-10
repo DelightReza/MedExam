@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0149",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is the cause of hemolysis in G6-PD deficiency?",
+  "options": [
+    "Hemoglobin defect",
+    "Oxidative stress",
+    "Membrane defect",
+    "Vitamin B12 deficiency"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Oxidative stress * Normally RBCs are protected from oxidant injury by reduced glutathione. Reduced glutathione is generated from oxidized glutathione and the reducing equivalent for this reaction is provided by NADPH. This NADPH is generated in HMP shunt by enzyme Glucose-6-phosphate dehydrogenase, while oxidizing glucose-6-phosphate.* If G6PD is deficient, NADPH production will be reduced that results in increased susceptibility of RBC to oxidative damage because of unavailability of reduced glutathione. So, whenever there is oxidant stress, e.g. by drugs, infection or foods, hemolysis occurs. G6PD deficiency causes episodic intravascular and extravascular hemolysis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Oxidative stress * Normally RBCs are protected from oxidant injury by reduced glutathione.",
+      "Reduced glutathione is generated from oxidized glutathione and the reducing equivalent for this reaction is provided by NADPH.",
+      "So, whenever there is oxidant stress, e.g."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

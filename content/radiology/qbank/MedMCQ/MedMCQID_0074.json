@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0074",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "cardiovascular_radiology",
+  "topicName": "Cardiovascular Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Red Color on color doppler suggests?",
+  "options": [
+    "Aerial Blood",
+    "Venous Blood",
+    "Flow towards the transducer",
+    "Flow Away from the transducer"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Color Doppler Imaging: Doppler imaging illustrates only the direction of flow, color coded mean velocities and the range of the mean velocities. Blood flowing towards the ultrasound transducer is conventionally depicted in a band of colors ranging from deep red (low velocity) to bright yellow (high velocity). Flow in direction away from the transducer is indicated by band of colors ranging progressively from deep blue (low velocity) to cyan (high velocity).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiovascular Radiology",
+    "keyPoints": [
+      "Color Doppler Imaging: Doppler imaging illustrates only the direction of flow, color coded mean velocities and the range of the mean velocities.",
+      "Blood flowing towards the ultrasound transducer is conventionally depicted in a band of colors ranging from deep red (low velocity) to bright yellow (high velocity).",
+      "Flow in direction away from the transducer is indicated by band of colors ranging progressively from deep blue (low velocity) to cyan (high velocity)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

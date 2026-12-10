@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0050",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pharmacology",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A hypeensive patient was on metoprolol treatment. Verapamil was added to the therapy of this patient. This can result in:-",
+  "options": [
+    "Atrial fibrillation",
+    "Bradycardia with AV block",
+    "Torsades de pointes",
+    "Tachycardia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Metoprolol (Cardioselective beta blocker) decrease hea rate and AV conduction. Verapamil and Diltiazem: CCB (calcium channel blocker): These also inhibits SA Node and AV Node, hence depress the hea. So, when verapamil (or Diltiazem) is combined with metoprolol, they both depress hea and lead to bradycardia with AV block. Other CCBs include dihydropyridines (like amlodipine etc). These dipines can be used with Metoprolol as they cause reflex tachycardia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2018",
+    "keyPoints": [
+      "Metoprolol (Cardioselective beta blocker) decrease hea rate and AV conduction.",
+      "Verapamil and Diltiazem: CCB (calcium channel blocker): These also inhibits SA Node and AV Node, hence depress the hea.",
+      "So, when verapamil (or Diltiazem) is combined with metoprolol, they both depress hea and lead to bradycardia with AV block."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

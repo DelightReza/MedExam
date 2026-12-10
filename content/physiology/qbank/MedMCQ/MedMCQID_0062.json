@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0062",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "X,Y,Z are the ee ions pet meaule..\\\\ and V=-30. If at resting membrane potential (RMP), when there is no net electro genic transfer, what is the value of Z?",
+  "options": [
+    "20",
+    "-20",
+    "80",
+    "-80"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "+80 Resting membrane potential (RMP) is the static state of a membrane, where the net transmembrane electric flux is zero. Non-electrogenic transfer at RMP means X+Y+Z = 0 . Since X = -50 and Y= -30, then Z must be +80 since (-80 +80 = 0)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "+80 Resting membrane potential (RMP) is the static state of a membrane, where the net transmembrane electric flux is zero.",
+      "Non-electrogenic transfer at RMP means X+Y+Z = 0 .",
+      "Since X = -50 and Y= -30, then Z must be +80 since (-80 +80 = 0)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0004",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following diseases is diagnosed with the help of the flowcytometry pattern?",
+  "options": [
+    "Bruton disease",
+    "Bare lymphocyte syndrome",
+    "Hyper IgM syndrome",
+    "Severe combined immunodeficiency disease"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Flow cytometry can rapidly and quantitatively measure several individual cell characteristics, but is mainly used to identify cellular antigens expressed by liquidtumors , those that arise from blood forming tissues. Hyper IgM syndrome - In this disorder the affected patients make IgM antibodies but are deficient in their ability to produce IgG, IgA and IgE antibodies. There is problem in Ig class switching. Approximately 70%of individuals with hyper lgM syndrome have the X linked form of the disease , caused by mutations in the gene coding CD40L located on Xq26. In remaining patients,the disease is inherited in an autosomal recessive pattern. Most of these patients have loss of function mutation involving either CD40 or enzyme called AID. So, B-cells can be detected by flowcytometryhaving low expression of CD40.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "Hyper IgM syndrome - In this disorder the affected patients make IgM antibodies but are deficient in their ability to produce IgG, IgA and IgE antibodies.",
+      "There is problem in Ig class switching.",
+      "Approximately 70%of individuals with hyper lgM syndrome have the X linked form of the disease , caused by mutations in the gene coding CD40L located on Xq26."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

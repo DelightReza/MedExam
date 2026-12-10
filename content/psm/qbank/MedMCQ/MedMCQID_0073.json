@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0073",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Height of group of 20 boys aged 10 years was 140 ± 13 cm and 20 girls of same age was 135 cm ± 7 cm. To test the statistical significance of difference in height, test applicable is -",
+  "options": [
+    "X2",
+    "Z",
+    "t",
+    "F"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Student’s t-test: – Paired Student’s t-test: Comparing means (± SD) in paired data (in same group of individuals before and after an intervention) – Unpaired Student’s t-test: Comparing means (± SD) in two different group of individuals – Z-test: Is a variant of student’s t-test which is used when sample size is > 30. In the given question, mean ± SD of 20 boys (140 ± 13 cm) and 20 girls (135 cm ± 7cm) of the same age are compared, Thus most appropriate statistical test of significance would be Unpaired Student’s t-test.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: t"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

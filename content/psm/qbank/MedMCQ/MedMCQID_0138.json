@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0138",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which test is used to compare kapian-meier survival curve-",
+  "options": [
+    "T-test",
+    "Chi-square test",
+    "Log rank test",
+    "Whitneys test"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Log rank test o The Kaplan-Meier estimator is an estimater for estimating the survival function from life time data. o A plot of the Kaplan-Meier estimate of the survival function is a series of horizontal steps of declining magnitude which, wrhen a large enough sample is taken, approaches the true survial function of that population. The value of the survival function between successive distinct sampled observations is assumed to be constant, o Different Kaplan-Meier curves can be compared by - The log rank test The cox proportional hazards test",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "Log rank test o The Kaplan-Meier estimator is an estimater for estimating the survival function from life time data."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

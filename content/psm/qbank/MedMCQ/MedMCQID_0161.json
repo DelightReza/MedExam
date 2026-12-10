@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_0161",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "False rejection of a true null hypothesis is due to?",
+  "options": [
+    "Type II error",
+    "Type I error",
+    "Beta error",
+    "Error of second kind"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Type I error Statistical errors Statistical errors are used to describe possible errors made in statistical decision. Before reading about the types of error you must know null hypothesis because these tests are related to null hypothesis. Null hypothesis says - Any kind of difference or significance you see in a set of data is due to chance and not significant that means there is no variation (difference) exists between variables. Null hypothesis testing (e.g., in Chisquare test) is used to make a decision about whether : - i) The data contradict the null hypothesis - That means there is true difference (which is significant) between variables and it is not due to chance. Or ii) The data approve the null hypothesis There is no difference between variables and the difference you see is due to chance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Type I error Statistical errors Statistical errors are used to describe possible errors made in statistical decision.",
+      "Before reading about the types of error you must know null hypothesis because these tests are related to null hypothesis.",
+      "Null hypothesis says - Any kind of difference or significance you see in a set of data is due to chance and not significant that means there is no variation (difference) exists between variables."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

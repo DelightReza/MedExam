@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0031",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following binds mRNA with ribosome in prokaryotes?",
+  "options": [
+    "tRNA",
+    "Shine Dalgarno sequence",
+    "7 methyl guanosine capping",
+    "Poly A tail"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Shine Dalgarno sequence Only in prokaryotes present at -10 position on mRNA, Rich in purines. SD sequence is complementary to 16 s rRNA, Their binding helps in binding of mRNA with ribosome during initiation of translation * In eukaryotic cells, ribosomes recognize most eukaryotic mRNAs by binding to the 7-methylguanosine cap at their 5' terminus.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "Shine Dalgarno sequence Only in prokaryotes present at -10 position on mRNA, Rich in purines."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0024",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "nuclear_medicine",
+  "topicName": "Nuclear medicine",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following device conves radioactive emissions to light for detection?",
+  "options": [
+    "Geiger counter",
+    "Photographic film",
+    "Scintillation counter",
+    "Radiotracer"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Scintillation counter: It measures ionizing radiation. The sensor, called a scintillator, consists of a transparent crystal, usually phosphor, plastic, or organic liquid that fluoresces when struck by ionizing radiation. A sensitive photomultiplier tube (PMT) measures the light from the crystal. The PMT is attached to an electronic amplifier and other electronic equipment to count and possibly quantify the amplitude of the signals produced by the photomultiplier. Geiger counter: Is a type of paicle detector that measures ionizing radiation. They detect the emission of nuclear radiation: alpha paicles, beta paicles or gamma rays. It detects radiation by ionization produced in a low pressure gas in a Geiger Muller tube.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nuclear medicine",
+    "keyPoints": [
+      "Scintillation counter: It measures ionizing radiation.",
+      "The sensor, called a scintillator, consists of a transparent crystal, usually phosphor, plastic, or organic liquid that fluoresces when struck by ionizing radiation.",
+      "A sensitive photomultiplier tube (PMT) measures the light from the crystal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

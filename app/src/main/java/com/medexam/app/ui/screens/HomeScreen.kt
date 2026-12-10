@@ -626,8 +626,13 @@ private fun StudyLibraryHeroCard(
                     style = MaterialTheme.typography.headlineSmall,
                     color = MaterialTheme.colorScheme.onPrimaryContainer
                 )
+                val statusDescription = when (syncStatus) {
+                    is SyncStatus.Syncing -> syncStatus.message
+                    is SyncStatus.Error -> syncStatus.message
+                    else -> "Download the latest PYQs and QBank questions directly from GitHub to start practicing."
+                }
                 Text(
-                    text = "Load previous year papers and high-yield QBank questions to begin your daily practice.",
+                    text = statusDescription,
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.82f)
                 )
@@ -662,7 +667,13 @@ private fun StudyLibraryHeroCard(
                 ) {
                     Icon(Icons.Rounded.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
                     Spacer(Modifier.width(6.dp))
-                    Text(if (isLoading) "Loading..." else "Check for Questions")
+                    Text(
+                        when {
+                            isLoading -> "Syncing..."
+                            syncStatus is SyncStatus.Error -> "Retry Sync"
+                            else -> "Check for Questions"
+                        }
+                    )
                 }
             }
         }
@@ -1041,7 +1052,7 @@ private fun HomeFullScreenSearchDialog(
                                             color = MaterialTheme.colorScheme.primaryContainer
                                         ) {
                                             Text(
-                                                text = "${q.exam.displayName} ${q.year}",
+                                                text = if (q.year > 0) "${q.exam.displayName} ${q.year}" else q.exam.displayName,
                                                 style = MaterialTheme.typography.labelSmall,
                                                 color = MaterialTheme.colorScheme.onPrimaryContainer,
                                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)

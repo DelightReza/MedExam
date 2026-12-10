@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0062",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the S.I. unit of effective dose?",
+  "options": [
+    "Becquerel",
+    "Sievert",
+    "Gray",
+    "Roentgen"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The effective dose (E) is used to estimate the risk in humans. It is hard to compare the risk from a dental exposure with, for example, the risk from a radiographic chest examination because different tissues with different radiosensitivities are exposed. The unit of effective dose is the Sv.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "The effective dose (E) is used to estimate the risk in humans.",
+      "It is hard to compare the risk from a dental exposure with, for example, the risk from a radiographic chest examination because different tissues with different radiosensitivities are exposed.",
+      "The unit of effective dose is the Sv."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

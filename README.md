@@ -10,19 +10,19 @@ An offline-first Android application built with Kotlin, Jetpack Compose, and Mat
 - **Custom Module Builder**: Build custom practice sets filtered by exam, year range, subjects, difficulty, and high-yield tags, with saved presets.
 - **Active Revision Tools**: Mistake Notebook, Spaced-Repetition Flashcards (SM-2), Image Bank, and customizable Bookmark Folders.
 - **Cumulative Analytics**: Real-time cumulative accuracy, coverage, net score projections, subject-wise heatmap, and recent paper history.
-- **Offline-First + GitHub Sync**: All content is bundled directly inside APK assets for instant offline study and cached in Room SQLite, with one-tap updates from GitHub (`DelightReza/MedExam`).
+- **Lightweight APK + Live GitHub JSON Sync**: Study content is not bundled in the APK (keeping APK size small). Questions, papers, and flashcards are fetched directly from GitHub JSON (`DelightReza/MedExam`) on app start and whenever you tap Check manually, then cached in Room SQLite for fast offline access.
 - **Material 3 Theming**: Clinical Teal palette, optional Material You dynamic color, Light / Dark / AMOLED themes, adjustable clinical vignette reading font size, and haptic feedback.
 
 ## Content Structure
 
-All study content lives in `/content/` (packaged into APK assets automatically via Gradle and fetched remotely from `raw.githubusercontent.com/DelightReza/MedExam/main/content/manifest.json`):
+All study content lives in `/content/` on GitHub (not packaged inside APK assets) and is fetched remotely from `raw.githubusercontent.com/DelightReza/MedExam/main/content/manifest.json` on app start and manual update checks:
 
 ```text
 content/
 ├── manifest.json                         # Master manifest (versioning & paths)
-├── index.json                            # Root catalog indexing all 19 subjects & papers
+├── index.json                            # Root catalog summary of all 19 subjects & papers
 ├── pyqs_index.json                       # Flat index of all exam-wise recall questions
-├── qbank_index.json                      # Flat index of all curated QBank questions
+├── qbank_index.json                      # Flat index of all curated QBank & MedMCQ questions
 ├── flashcards_index.json                 # Flat index of all per-subject flashcards
 ├── image_bank.json                       # Curated Image Bank metadata
 ├── papers/                               # Exam-specific paper metadata
@@ -31,45 +31,33 @@ content/
 │   ├── inicet.json
 │   └── neetpg.json
 └── {subject}/                            # 19 medical subjects (anatomy, medicine, ...)
-    ├── index.json                        # Subject catalog (exams, qbank, flashcards)
-    ├── fmge/
-    │   ├── index.json                    # Years available for FMGE in this subject
-    │   └── {year}/
-    │       ├── index.json                # All QIDs & media in this year folder
-    │       ├── QID_FMGE_*.json
-    │       └── media/
-    │           └── QIDMedia_*.jpg
-    ├── inicet/
-    │   ├── index.json
-    │   └── {year}/
-    │       ├── index.json
-    │       ├── QID_INI_*.json
-    │       └── media/
-    │           └── QIDMedia_*.jpg
-    ├── neetpg/
-    │   ├── index.json
-    │   └── {year}/
-    │       ├── index.json
-    │       ├── QID_NEET_*.json
-    │       └── media/
-    │           └── QIDMedia_*.jpg
+    ├── fmge/{year}/
+    │   ├── QID_FMGE_*.json
+    │   └── media/QIDMedia_*.jpg
+    ├── inicet/{year}/
+    │   ├── QID_INI_*.json
+    │   └── media/QIDMedia_*.jpg
+    ├── neetpg/{year}/
+    │   ├── QID_NEET_*.json
+    │   └── media/QIDMedia_*.jpg
     ├── qbank/
-    │   ├── index.json                    # All QBank QIDs & subject packs
-    │   ├── pack_medmcqa.json             # Curated MedMCQA (Apache-2.0) subject pack
     │   ├── QID_QB_*.json
-    │   └── media/
+    │   ├── media/QIDMedia_*.jpg
+    │   └── MedMCQ/                       # Open-licensed MedMCQA (Apache-2.0) collection
+    │       ├── metadata.json             # Collection source, license, counts & paths
+    │       ├── MedMCQID_*.json
+    │       └── media/MedMCQIDMedia_*.jpg
     └── flashcards/
-        ├── index.json                    # All flashcards in this subject
         └── fc_*.json
 ```
 
 ### Adding Questions, Flashcards, or Papers
 
-1. Drop a new `QID_*.json`, `pack_*.json`, `fc_*.json`, or paper entry into its matching subject/exam/year folder (and place any media in `media/QIDMedia_*.jpg`).
-2. To import or expand open-licensed **MedMCQA** (Apache-2.0) subject packs (e.g., 150 or more curated explained questions per subject):
+1. Drop a new `QID_*.json`, `MedMCQ/MedMCQID_*.json`, `fc_*.json`, or paper entry into its matching subject/exam/year folder (and place any media in `media/QIDMedia_*.jpg` or `MedMCQ/media/MedMCQIDMedia_*.jpg`).
+2. To import or expand open-licensed **MedMCQA** (Apache-2.0) questions into `content/{subject}/qbank/MedMCQ/` with `metadata.json` (pass `--per-subject 0` for no limit, or a custom count):
 
 ```bash
-python3 scripts/import_open_datasets.py --per-subject 150
+python3 scripts/import_open_datasets.py --per-subject 0
 python3 scripts/rebuild_indexes.py --bump-version
 ```
 
@@ -158,17 +146,17 @@ app/src/main/java/com/medexam/app/
 ### GitHub Actions CI/CD
 - **`.github/workflows/android.yml`**: Builds signed release APKs (`MedExam-v<versionName>.apk`) on manual `workflow_dispatch` (with optional GitHub Release creation) using repository secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, and `KEY_PASSWORD`.
 - **`.github/workflows/rebuild-indexes.yml`**: Manually runs `scripts/rebuild_indexes.py` on `workflow_dispatch` (with optional manifest version bump), validates all content pointers, and commits/pushes updated `index.json` and `manifest.json` files.
-- **`.github/workflows/import-open-datasets.yml`**: Manually runs `scripts/import_open_datasets.py` (with configurable `per_subject` count) followed by `scripts/rebuild_indexes.py`, then commits and pushes updated MedMCQA subject packs and indexes.
+- **`.github/workflows/import-open-datasets.yml`**: Manually runs `scripts/import_open_datasets.py` (supports `per_subject: 0` for unlimited or any custom limit, plus optional subject filter) followed by `scripts/rebuild_indexes.py`, then commits and pushes updated `MedMCQID_*.json` files and indexes.
 
 ## Disclaimer
 
 MedExam is an independent, unofficial educational study application and is **not affiliated with, endorsed by, or connected to NBEMS (National Board of Examinations in Medical Sciences), AIIMS, NMC, or any examination conducting authority**.
 
 - **No Personal Recall or Unauthorized Extraction**: The authors and contributors of this project have **not** personally recalled, recorded, memorized, or leaked any confidential examination questions from any exam center.
-- **Open-Licensed Datasets & Public Resources**: Subject QBank packs include curated, quality-filtered questions from the open-source **MedMCQA** dataset (`openlifescienceai/medmcqa`, licensed under the **Apache-2.0 License**, Pal et al., CHIL 2022) alongside publicly available internet educational resources and standard medical textbooks. We do **not** claim ownership or copyright over any third-party examination items.
+- **Open-Licensed Datasets & Public Resources**: Subject QBank folders include curated, quality-filtered questions (`MedMCQID_*.json`) from the open-source **MedMCQA** dataset (`openlifescienceai/medmcqa`, licensed under the **Apache-2.0 License**, Pal et al., CHIL 2022) alongside publicly available internet educational resources and standard medical textbooks. We do **not** claim ownership or copyright over any third-party examination items.
 - **Educational Purpose & Takedown Policy**: All material is provided solely for educational self-assessment and medical exam preparation. If any examination authority, publisher, or copyright holder believes any item should be attributed differently or removed, please open an issue or contact the repository maintainers for immediate removal.
 
 ## License
 
 MIT License for application source code — See LICENSE file for details.
-Open-dataset subject packs (`pack_medmcqa.json`) retain their upstream **Apache-2.0** license from MedMCQA.
+Imported open-dataset questions (`MedMCQID_*.json`) retain their upstream **Apache-2.0** license from MedMCQA.

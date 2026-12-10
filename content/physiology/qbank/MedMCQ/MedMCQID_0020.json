@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0020",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Absolute refractoriness of a neuron is due to?",
+  "options": [
+    "Closure of activated Na channels",
+    "Closure of inactivated Na channels",
+    "Hyperpolarization of CI channels",
+    "Opening of rectifier K + channels"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Absolute refractory period: The period during which 2nd action potential cannot be elicited, even with strong stimulus is called \"ABSOLUTE REFRACTORY PERIOD\". Reason for this restriction is that sholy after action potential is initiated, the sodium channels (or calcium channels / both) become inactivated & no amount of excitatory signal applied to these channels at this point will open inactivated gates. Only condition that will allow them to reopen is when membrane potential returns to or gets close to original resting membrane potential level.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2017",
+    "keyPoints": [
+      "Absolute refractory period: The period during which 2nd action potential cannot be elicited, even with strong stimulus is called \"ABSOLUTE REFRACTORY PERIOD\".",
+      "Only condition that will allow them to reopen is when membrane potential returns to or gets close to original resting membrane potential level."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

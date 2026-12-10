@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0124",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with palpitations. O/E the patient was conscious, pulse was fast with BP of 80/50 mmHg. He was subjected to Vagal maneuver and was given intravenous adenosine. The rhythm remains refractory to maximum dose of adenosine. What is the next step in management of this patient?",
+  "options": [
+    "Repeat adenosine",
+    "Amiodarone",
+    "Defibrillation",
+    "Cardioversion"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Question about Hemodynamic instability. Vagal maneuver and IV adenosine hints about PSVT/ AVN. And Pt. is refractory to Adenosine as max. dose is already given. So, next best step would be repeat adenosine according to new ACC guidelines, Only for those patients who are hemodynamically Stable > 90 mm Hg- brains tends to switch on auto regulation Question mentions about unstable patient therefore rules out repeat adenosine. Amiodarone -mainly used in treatment of broad complex VT - H/o AVN, narrow QRS complex Therefore rules out Amiodarone Defibrillation: Done for patient with ventricular fibrillation. It is basically a non-synchronized DC shock. It is given in: a. PVT Broad QRS b. Ventricular fibrillation Therefore, ruled out.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "Question about Hemodynamic instability.",
+      "Vagal maneuver and IV adenosine hints about PSVT/ AVN.",
+      "is refractory to Adenosine as max."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_0078",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pediatrics",
+  "topicId": "pediatrics_high_yield",
+  "topicName": "Pediatrics High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A 10 days old neonate is posted for pyloric stenosis in surgery. The investigation report shows a serum calcium level of 6 mg/dL. What information would you like to know before you supplement calcium to this neonate –",
+  "options": [
+    "Blood glucose",
+    "Serum protein",
+    "Serum bilirubin",
+    "Oxygen saturation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Normal calcium level is 8.9-10.1 mg/dl (total calcium). Slightly less than half of the total serum calcium exists in free or ionized form. Remainder is bound to protein (mostly albumin). ionized calcium is relevant for cell fuction. \"There are few clinical situations in which the total calcium is not an adequate surrogate for the ionized Ca++ concentration. The most common and severe problem is the presence of hypoalbuminemia\". Each 1 gin/di of albumin in the serum binds about 0.8 mg/dl of calcium. A low total calcium concentration may be normal in a patient with significant hypoalbuminemia. Now, it is clear from above that a low level of serum protein lowers the total plasma calcium but not the ionized calcium, So, before treating hypocalcemia, measure the serum protein level.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pediatrics High-Yield",
+    "keyPoints": [
+      "Normal calcium level is 8.9-10.1 mg/dl (total calcium).",
+      "Slightly less than half of the total serum calcium exists in free or ionized form.",
+      "Remainder is bound to protein (mostly albumin)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

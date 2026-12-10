@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0125",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient comes to ED with fever and headache. On examination he has neck stiffness. CSF analysis was done:- Parameter Finding Normal range Glucose (mg/dl) 55 50-80 Protein (g/L) 0.50 0.18-0.45 ICT (cmH2O) 35 5-20 WBC 25 (predominantly lymphocytes) <5 Most likely diagnosis is-",
+  "options": [
+    "TB",
+    "N. Gonorrhea",
+    "Cryptococcus",
+    "Coxsackie"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Elevated lymphocytes with normal protein & sugar point towards viral cause- Coxsackie infection Option A- TB meningitis should have >100 finding of proteins with low sugar. Option B- Sugar normal so bact. meningitis is ruled out as in bact. meningitis there is reduced (|) sugar. Option C- No information of AIDS, CD4 count less is not mentioned in the question and there should be normal CSF so ruled out.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2017",
+    "keyPoints": [
+      "Elevated lymphocytes with normal protein & sugar point towards viral cause- Coxsackie infection Option A- TB meningitis should have >100 finding of proteins with low sugar.",
+      "Option B- Sugar normal so bact.",
+      "meningitis is ruled out as in bact."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

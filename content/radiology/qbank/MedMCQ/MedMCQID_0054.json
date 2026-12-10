@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0054",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following facilitates comparison between different radiations?",
+  "options": [
+    "Rad",
+    "Rem",
+    "Quality factor exposure",
+    "Roentgen"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "EQUIVALENT (RADIATION-WEIGHTED) DOSE: The equivalent dose (HT) is used to compare the biologic effects of different types of radiation on a tissue or organ. Particulate types of radiation have a high LET and are more damaging to tissue than radiation with low LET, such as x rays. This relative biologic effectiveness of different types of radiation is called the radiation-weighting factor (WR). The unit of equivalent dose is the sievert (Sv). For diagnostic x-ray examinations, 1 Sv equals 1 Gy. The traditional unit of equivalent dose is the rem (roentgen equivalent man); 1 Sv equals 100 rem. Oral Radiology, Principles and Interpretation / Stuart C. White, Michael J. Pharoah - 7th ed - pg - 15",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "EQUIVALENT (RADIATION-WEIGHTED) DOSE: The equivalent dose (HT) is used to compare the biologic effects of different types of radiation on a tissue or organ.",
+      "Particulate types of radiation have a high LET and are more damaging to tissue than radiation with low LET, such as x rays.",
+      "This relative biologic effectiveness of different types of radiation is called the radiation-weighting factor (WR)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

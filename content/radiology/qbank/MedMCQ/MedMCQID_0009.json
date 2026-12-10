@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0009",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In intraoral radiograph, patient radiation is decreased by\nall except:",
+  "options": [
+    "High speed film",
+    "Intensifying screens",
+    "Lead apron",
+    "Decreasing kVp"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Kilovoltage: The optimal operating potential of dental X-ray units is between 60 and 70 kVp (ADA 2012). Although image diagnosis may be improved slightly with increased image contrast (low kVp) images, the patient dose is reduced with higher kVp exposures. Most intraoral machines use 60 to 70 kVp. The availability of constant-potential (fully rectified), high-frequency or direct current (DC) dental X-ray units have made possible the production of radiographs with lower kilovoltage and at reduced levels of radiation. The surface exposure required to produce a comparable radiographic density using a constant-potential unit is approximately 25% less than that of a conventional self-rectified unit operating at the same kilovoltage. At the present time, several manufacturers produce DC units.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Kilovoltage: The optimal operating potential of dental X-ray units is between 60 and 70 kVp (ADA 2012).",
+      "Although image diagnosis may be improved slightly with increased image contrast (low kVp) images, the patient dose is reduced with higher kVp exposures.",
+      "Most intraoral machines use 60 to 70 kVp."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

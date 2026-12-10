@@ -4,9 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       per_subject:
-        description: 'Curated MedMCQA questions per subject (recommended: 150-500, 0 = all)'
+        description: 'MedMCQA questions per subject (0 = all clean rows, or any limit e.g. 200, 500, 1000)'
         required: true
-        default: '150'
+        default: '0'
+        type: string
+      subjects:
+        description: 'Optional comma-separated subject IDs (e.g. medicine,surgery). Leave blank for all 19.'
+        required: false
+        default: ''
         type: string
       bump_version:
         description: 'Auto-increment content manifest version (triggers app refresh)'
@@ -14,7 +19,7 @@ on:
         default: true
         type: boolean
       custom_version:
-        description: 'Optional custom version override (e.g. 2026.12.9)'
+        description: 'Optional custom version override (e.g. 2026.12.10)'
         required: false
         default: ''
         type: string
@@ -37,15 +42,20 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Import Curated MedMCQA Subject Packs
+      - name: Import Pretty-Formatted MedMCQID Files
         env:
           PER_SUBJECT: ${{ inputs.per_subject }}
+          SUBJECTS: ${{ inputs.subjects }}
         run: |
           if ! [[ "$PER_SUBJECT" =~ ^[0-9]+$ ]]; then
             echo "Error: per_subject must be a non-negative integer (got '$PER_SUBJECT')."
             exit 1
           fi
-          python3 scripts/import_open_datasets.py --per-subject "$PER_SUBJECT"
+          if [ -n "$SUBJECTS" ]; then
+            python3 scripts/import_open_datasets.py --per-subject "$PER_SUBJECT" --subjects "$SUBJECTS"
+          else
+            python3 scripts/import_open_datasets.py --per-subject "$PER_SUBJECT"
+          fi
 
       - name: Rebuild and Validate Content Indexes
         env:
@@ -60,7 +70,7 @@ jobs:
             python3 scripts/rebuild_indexes.py
           fi
 
-      - name: Commit and Push Imported Packs & Indexes
+      - name: Commit and Push Imported Questions & Indexes
         env:
           PER_SUBJECT: ${{ inputs.per_subject }}
         run: |
@@ -70,8 +80,9 @@ jobs:
           fi
           VERSION=$(python3 -c "import json; print(json.load(open('content/manifest.json'))['version'])")
           TOTAL_QS=$(python3 -c "import json; print(json.load(open('content/index.json'))['totalQuestions'])")
+          LIMIT_LABEL=$([ "$PER_SUBJECT" = "0" ] && echo "unlimited" || echo "${PER_SUBJECT}/subject")
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/
-          git commit -m "chore(content): import MedMCQA packs (${PER_SUBJECT}/subject, ${TOTAL_QS} total Qs, v${VERSION}) [skip ci]"
+          git commit -m "chore(content): import MedMCQID questions (${LIMIT_LABEL}, ${TOTAL_QS} total Qs, v${VERSION}) [skip ci]"
           git push

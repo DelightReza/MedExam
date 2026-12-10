@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_0088",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "While doing emergency laparotomy for an intestinal obstruction, which organ will you first visualize to say whether it is small bowel or large bowel obstruction?",
+  "options": [
+    "Ileum",
+    "Sigmoid colon",
+    "Cecum",
+    "Rectum"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CecumCecum is always the first structure which should be seen in bowel obstruction. If it is dilated, then it suggests large bowel obstruction, where as if it is collapsed, then it is signifying small bowel obstruction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "CecumCecum is always the first structure which should be seen in bowel obstruction.",
+      "If it is dilated, then it suggests large bowel obstruction, where as if it is collapsed, then it is signifying small bowel obstruction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

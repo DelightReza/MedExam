@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0049",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Translocation seen in Ewing's sarcoma is:",
+  "options": [
+    "t(8,11)",
+    "t(11,22)",
+    "t(11,18)",
+    "t(14,18)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "t(11,22)Genetic exchange between chromosomes can cause cells to become cancerous. Most cases of Ewing's sarcoma (85%) are the result of a translocation between chromosomes 11 and 22, which fuses the EWS gene of chromosome 22 to the FLI1 gene of chromosome 11. Other translocations are at t(21;22) and t(7;22).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "t(11,22)Genetic exchange between chromosomes can cause cells to become cancerous.",
+      "Most cases of Ewing's sarcoma (85%) are the result of a translocation between chromosomes 11 and 22, which fuses the EWS gene of chromosome 22 to the FLI1 gene of chromosome 11.",
+      "Other translocations are at t(21;22) and t(7;22)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

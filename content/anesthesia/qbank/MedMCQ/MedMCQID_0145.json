@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0145",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "regional_anesthesia",
+  "topicName": "Regional Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the mode of action of local anesthetics?",
+  "options": [
+    "Prevents Na+ channel activation and the Na+ influx associated with membrane depolarization.",
+    "Change the voltage gated Na+ channel from conducting to non conducting",
+    "Destroys the Na+ channel",
+    "Close the Na+ channel"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Sodium channels are membrane bound proteins that are composed of one large and subunit through which Na ions pass, and one or two smaller b subunits. Voltage - gated Na channels exist in three stages - resting, open and inactivated local anesthetics bind a specific region of the & subunit and inhibit voltage - gated Na channels preventing channel activation and Na influx associated with membrane depolarization. Main mechanism of action of local anesthetics is through inhibition ofActivated, voltage-gated Na channel. Local anesthetics have a greater affinity for the channel in the open or inactivated state than in the resting state. Local anesthetic binding to open or inactivated channels, or both, is facilitated by depolarization.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Regional Anesthesia",
+    "keyPoints": [
+      "Sodium channels are membrane bound proteins that are composed of one large and subunit through which Na ions pass, and one or two smaller b subunits.",
+      "Main mechanism of action of local anesthetics is through inhibition ofActivated, voltage-gated Na channel.",
+      "Local anesthetics have a greater affinity for the channel in the open or inactivated state than in the resting state."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

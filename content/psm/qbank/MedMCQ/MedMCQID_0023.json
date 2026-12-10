@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0023",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A researcher said he has discovers a new drug which is effective in chronic hypeensives with a p value of < 0.10. Which of the following is true regarding the same?",
+  "options": [
+    "The test is 90% reproducible",
+    "90% of test results could have occurred by chance",
+    "Not more than 10% of the people benefitted by the drug could he due to chance",
+    "90% of patients will be benefitted by giving the drug"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer- C. Not more than 10% of the people benefitted by the drug could he due to chanceThe p (probability) value is used when we wish to see how likely is that a hypothesis is true, The hypothesis is usually that there is no difference between two treatments, known as \"null hypothesis'.The p value gives the probability of any observed difference having happened by chance.p:0.5 means that the probability of any observed difference having happened by chance is 0.5 in I or 50:50.Similarly, a p valae of <0.10 means that the probubility of it happening by chance is 10%.In the question, the probability that the drug affected the chronic hypeensives by chance is less than 1096. Hence, 90% ofthe subjects were benefitted by the drug.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Hence, 90% ofthe subjects were benefitted by the drug."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

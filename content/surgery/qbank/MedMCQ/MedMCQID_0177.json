@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0177",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "surgery",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An obese 50-year-old woman undergoes a laparoscopic cholecystectomy. In the recovery room she is found to be hypotensive and tachycardic. Her arterial blood gases reveal a pH of 7.29, partial pressure of oxygen of 60 kPa, and partial pressure of CO2 of 54 kPa. The most likely cause of this woman's problem is",
+  "options": [
+    "Acute pulmonary embolism",
+    "CO2 absorption from induced pneumoperitoneum",
+    "Alveolar hypoventilation",
+    "Pulmonary edema"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Because of the ease with which carbon dioxide diffuses across the alveolar membranes, the PaCO2 is a highly reliable indicator of alveolar ventilation. In this postoperative patient with respiratory acidosis and hypoxemia, the hypercarbia is diagnostic of alveolar hypoventilation. Acute hypoxemia can occur with pulmonary embolism, pulmonary edema, and significant atelectasis, but in all those situations the CO2 partial pressures should be normal or reduced as the patient hyperventilates to improve oxygenation. The absorption of gas from the peritoneal cavity may affect transiently the PaCO2 , but should have no effect on oxygenation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Because of the ease with which carbon dioxide diffuses across the alveolar membranes, the PaCO2 is a highly reliable indicator of alveolar ventilation.",
+      "In this postoperative patient with respiratory acidosis and hypoxemia, the hypercarbia is diagnostic of alveolar hypoventilation.",
+      "The absorption of gas from the peritoneal cavity may affect transiently the PaCO2 , but should have no effect on oxygenation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

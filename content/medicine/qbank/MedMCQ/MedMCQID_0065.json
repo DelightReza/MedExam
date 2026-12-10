@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0065",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient who is a known case of CKD has complaints of vomiting. His ABG repos are as follows: pH - 7.40, pCO2 - 40, HCO3 - 25. Na -145, chloride-100.",
+  "options": [
+    "Normal anion gap met acidosis",
+    "High anion gap met acidosis",
+    "No acid base abnormality",
+    "High anion gap metabolic acidosis with metabolic alkalosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "High anion gap metabolic acidosis with metabolic alkalosis Even though ABG looks completely normal - clinical history is the key here.CKD patients generally have high AG metabolic acidosis. On the background of that he has developed vomiting (which is an alkalotic state). Both opposing disorders have normalized the ABG. But the patient is actually having a double disorder.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "High anion gap metabolic acidosis with metabolic alkalosis Even though ABG looks completely normal - clinical history is the key here.CKD patients generally have high AG metabolic acidosis.",
+      "On the background of that he has developed vomiting (which is an alkalotic state).",
+      "Both opposing disorders have normalized the ABG."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

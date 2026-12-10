@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0043",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Statistical `Q' test is used for:",
+  "options": [
+    "Comparing the propoion of means of 2 groups",
+    "To determine outliars",
+    "To determine normality distribution",
+    "Comparing the propoion of means of more than 2 groups"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer- B. To determine outliarsDixon's Q test, or simply the Q test, is used for identification and rejection of outliers.In statistics, an outlier is an observation point that is distant from other observations.An outlier may be due to variability in the measurement or it may indicate experimental errorOutliers can occur by chance in any distribution, but they are often indicative either of measurement error or that the population has a heavy-tailed distribution.This test should be applied sparingly and never more than once to a single data set.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: To determine outliars"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

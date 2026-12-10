@@ -6,6 +6,10 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Assignment
+import androidx.compose.material.icons.automirrored.outlined.LibraryBooks
+import androidx.compose.material.icons.automirrored.rounded.Assignment
+import androidx.compose.material.icons.automirrored.rounded.LibraryBooks
 import androidx.compose.material.icons.outlined.*
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
@@ -51,8 +55,8 @@ private data class TopLevelDestination(
 
 private val topLevelDestinations = listOf(
     TopLevelDestination(MedExamRoutes.HOME, "Home", Icons.Rounded.Home, Icons.Outlined.Home),
-    TopLevelDestination(MedExamRoutes.QBANK, "QBank", Icons.Rounded.LibraryBooks, Icons.Outlined.LibraryBooks),
-    TopLevelDestination(MedExamRoutes.PYPS, "PYPs", Icons.Rounded.Assignment, Icons.Outlined.Assignment),
+    TopLevelDestination(MedExamRoutes.QBANK, "QBank", Icons.AutoMirrored.Rounded.LibraryBooks, Icons.AutoMirrored.Outlined.LibraryBooks),
+    TopLevelDestination(MedExamRoutes.PYPS, "PYPs", Icons.AutoMirrored.Rounded.Assignment, Icons.AutoMirrored.Outlined.Assignment),
     TopLevelDestination(MedExamRoutes.CUSTOM, "Custom", Icons.Rounded.Tune, Icons.Outlined.Tune),
     TopLevelDestination(MedExamRoutes.STATS, "Stats", Icons.Rounded.BarChart, Icons.Outlined.BarChart)
 )

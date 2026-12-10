@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0188",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Significant value of `p' is ?",
+  "options": [
+    "0.01",
+    "0.02",
+    "0.04",
+    "0.05"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "0.05 P is the probability that the difference seen between 2 samples occurs due to chance\". If p . .05 it is considered statistically significant. It means that There is 5% probability that the result could have been obtained by chance. or The investigator can be 95% sure that the result was not obtained by chance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "0.05 P is the probability that the difference seen between 2 samples occurs due to chance\".",
+      ".05 it is considered statistically significant.",
+      "It means that There is 5% probability that the result could have been obtained by chance."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

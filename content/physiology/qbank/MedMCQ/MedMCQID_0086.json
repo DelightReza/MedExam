@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0086",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A viral infection causes damage to both hippocampi in a patient. This damage would cause the patient to exhibit functional deficits in",
+  "options": [
+    "Recalling an old declarative memory",
+    "Recalling an old procedural memory",
+    "Forming a new sho-term memory",
+    "Forming a new long-term memory"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The hippocampus is crucial for the formation of long-term (declarative) memory. Without the hippocampus, sho-term memory is intact but the conversion to long-term does not take place.The retrieval of stored declarative memory does not require the hippocampus. The hippocampus is not needed for the retrieval of procedural memory.Ref: Guyton; 13th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "The hippocampus is crucial for the formation of long-term (declarative) memory.",
+      "Without the hippocampus, sho-term memory is intact but the conversion to long-term does not take place.The retrieval of stored declarative memory does not require the hippocampus.",
+      "The hippocampus is not needed for the retrieval of procedural memory.Ref: Guyton; 13th edition"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

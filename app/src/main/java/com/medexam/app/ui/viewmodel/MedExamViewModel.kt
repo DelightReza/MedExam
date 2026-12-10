@@ -108,16 +108,12 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
 
     private var timerJob: Job? = null
     private var updateDownloadJob: Job? = null
+    private var contentSyncJob: Job? = null
 
     init {
         viewModelScope.launch {
             repository.ensureDefaultFoldersAndPresets()
-            // Seed Room from bundled /content packs if local cache is empty for instant offline use
-            val seeded = repository.seedBundledContentIfEmpty(getApplication())
-            if (seeded != null) {
-                _syncStatus.value = seeded
-            }
-            // Automatically check GitHub (DelightReza/MedExam) for latest PYQs & QBank updates
+            // Always fetch question bank & papers from remote GitHub JSON on app start
             syncFromGitHub(silentOnError = true)
             // Silently check GitHub Releases for a newer app version and pop up if available
             checkForAppUpdate(userInitiated = false)
@@ -313,25 +309,39 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     // --- GitHub Sync & Local Cache Management ---
 
     fun syncFromGitHub(silentOnError: Boolean = false) {
-        viewModelScope.launch {
-            val previousStatus = _syncStatus.value
+        if (contentSyncJob?.isActive == true) {
             if (!silentOnError) {
-                _syncStatus.value = SyncStatus.Syncing("Checking for question updates...")
+                emitSnackbar("Already checking for question bank updates...")
             }
-            val result = repository.syncFromGitHub()
+            return
+        }
+        contentSyncJob = viewModelScope.launch {
+            val previousStatus = _syncStatus.value
+            val hasCachedQuestions = repository.cachedQuestionCount() > 0
+            if (!silentOnError || !hasCachedQuestions) {
+                _syncStatus.value = SyncStatus.Syncing(
+                    if (hasCachedQuestions) "Checking for question updates..."
+                    else "Downloading question bank from GitHub..."
+                )
+            }
+            val result = repository.syncFromGitHub { progressMessage ->
+                if (!silentOnError || !hasCachedQuestions || progressMessage.startsWith("Downloading")) {
+                    _syncStatus.value = SyncStatus.Syncing(progressMessage)
+                }
+            }
             result.onSuccess { synced ->
                 _syncStatus.value = synced
                 if (!silentOnError) {
                     emitSnackbar(
                         if (synced.questionCount > 0)
-                            "Question bank updated (${synced.questionCount} questions available)"
+                            "Question bank ready (${synced.questionCount} questions)"
                         else
                             "Your question bank is up to date"
                     )
                 }
             }.onFailure {
-                val message = "Unable to check for updates right now"
-                if (silentOnError && (previousStatus is SyncStatus.Synced || uiState.value.questions.isNotEmpty())) {
+                val message = "Unable to fetch questions right now. Check your internet connection."
+                if (silentOnError && (previousStatus is SyncStatus.Synced || hasCachedQuestions)) {
                     _syncStatus.value = previousStatus
                 } else {
                     _syncStatus.value = SyncStatus.Error(message)
@@ -340,34 +350,6 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
                     emitSnackbar(message)
                 }
             }
-        }
-    }
-
-    fun updateGitHubRepo(owner: String, repo: String, branch: String) {
-        viewModelScope.launch {
-            repository.setGitHubRepoConfig(owner, repo, branch)
-            syncFromGitHub(silentOnError = false)
-        }
-    }
-
-    fun importLocalQuestionsJson(rawJson: String) {
-        viewModelScope.launch {
-            repository.importLocalQuestionsJson(rawJson)
-                .onSuccess { count ->
-                    _syncStatus.value = SyncStatus.Synced("Local Import", count, "Imported $count Qs")
-                    emitSnackbar("Imported $count PYQs into offline Room cache")
-                }
-                .onFailure { err ->
-                    emitSnackbar("Import failed: ${err.message ?: "Invalid JSON format"}")
-                }
-        }
-    }
-
-    fun clearLocalContentCache() {
-        viewModelScope.launch {
-            repository.clearLocalContentCache()
-            _syncStatus.value = SyncStatus.Idle
-            emitSnackbar("Local PYQ cache cleared")
         }
     }
 
@@ -381,7 +363,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val filtered = state.questions.filter { q ->
             val attempt = state.attemptsByQuestionId[q.id]
             val matchesExam = filter.exams.isEmpty() || q.exam in filter.exams
-            val matchesYear = q.year in filter.minYear..filter.maxYear
+            val matchesYear = q.year <= 0 || q.year in filter.minYear..filter.maxYear
             val matchesSubject = filter.subjectIds.isEmpty() || q.subjectId in filter.subjectIds
             val matchesTopic = filter.topicIds.isEmpty() || q.topicId in filter.topicIds
             val matchesFormat = filter.formats.isEmpty() || q.format in filter.formats
@@ -1122,16 +1104,6 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
                 checkForAppUpdate(userInitiated = false, includePrereleasesOverride = false)
             }
         }
-    }
-
-    fun exportProgressJson(): String {
-        val s = uiState.value
-        return repository.exportProgressSummary(
-            cachedQuestionCount = s.questions.size,
-            attempts = s.attemptsByQuestionId.values.toList(),
-            flashcards = s.flashcards,
-            history = s.testHistory
-        )
     }
 
     fun resetAllStatistics() {

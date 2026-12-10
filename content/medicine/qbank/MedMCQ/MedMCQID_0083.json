@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_0083",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with ascending muscle weakness for 2 days. On examination, the limb is flaccid. What investigation should be done first?",
+  "options": [
+    "Serum potassium",
+    "Serum creatinine",
+    "Serum magnesium",
+    "Serum calcium"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Answer- A. Serum potassiumHypokalemia can cause flaccid ascending paralysis, which is a differential diagnosis for GBS. It can also cause periodic paralysis. Hypocalcemia and hypomagnesemia usually cause tetany and hypercalcemia won't cause ascending paralysis.A low serum potassium level during an attack, excluding secondary causes, establishes the diagnosis of Hypokalemic Periodic Paralysis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Serum potassiumHypokalemia can cause flaccid ascending paralysis, which is a differential diagnosis for GBS.",
+      "It can also cause periodic paralysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

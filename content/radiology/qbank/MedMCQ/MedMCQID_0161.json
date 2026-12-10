@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0161",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Slice of tissue X-rays is:",
+  "options": [
+    "Tomography",
+    "Mammography",
+    "Contrast studies",
+    "All of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A i.e. Tomography Hounsfield units (CT number) represent average linear attenuation coefficientQ. The Hounsfield scale is an arbitray one with air at-1000 and water at 0 units as fixed pointsQ. Fat which is less dense than water also has a negative value (- 20 to - 100 range). CT has been designated a high dose procedure as it exposes 50-500 times higher radiation doses than a conventional radiograph. Lead shielding or coating (1/16 inch) is most common way of protectionQ. Other protective agents include concrete (4-6 inch standard density i.e. 147 pounds/cubic foot), brick blocks and barium plaster. Narrow beam collimation, high spatial reconstruction algorhythm like bone algorhythm and small field of view improve spatial resolution of HRCTQ.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Tomography Hounsfield units (CT number) represent average linear attenuation coefficientQ.",
+      "The Hounsfield scale is an arbitray one with air at-1000 and water at 0 units as fixed pointsQ.",
+      "Fat which is less dense than water also has a negative value (- 20 to - 100 range)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

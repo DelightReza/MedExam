@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0007",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Child Pugh score put patients into three categories of Score A (<7), Score B (7-9) and Score C (10-15). The following is a type of which scale?",
+  "options": [
+    "Nominal",
+    "Ordinal",
+    "Quantitative",
+    "Continuous"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Child Pugh Score' divides the scores into 3 CATEGORIES, hence it is a CATEGORICAL scale. The variables are qualitative and arranged in an order of increasing severity, hence it is an example of ORDINAL scale. Other options: Nominal scale is also a type of categorical scale in which the variables are not arranged in any order. Metric scale is used for quantitative variables. Continuous is a type of variable and not a type of scale.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2017",
+    "keyPoints": [
+      "Child Pugh Score' divides the scores into 3 CATEGORIES, hence it is a CATEGORICAL scale.",
+      "The variables are qualitative and arranged in an order of increasing severity, hence it is an example of ORDINAL scale.",
+      "Other options: Nominal scale is also a type of categorical scale in which the variables are not arranged in any order."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

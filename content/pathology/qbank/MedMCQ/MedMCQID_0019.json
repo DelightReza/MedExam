@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0019",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "aiims_2020",
+  "topicName": "AIIMS 2020",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "APAF-1 is involved in the activation of which of the following casapses?",
+  "options": [
+    "Caspase 8",
+    "Caspase 9",
+    "Caspase 3",
+    "Caspase 10"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Cytochrome c is released from mitochondria during apoptosis. Once released into the cytosol, cytochrome c binds to a protein called APAF-1 (apoptosis-activating factor-1), forming a multimeric structure called the apoptosome. This complex binds to caspase-9, the critical initiator caspase of the mitochondrial pathway, and promotes its autocatalytic cleavage, generating catalytically active forms of the enzyme.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2020",
+    "keyPoints": [
+      "Cytochrome c is released from mitochondria during apoptosis.",
+      "Once released into the cytosol, cytochrome c binds to a protein called APAF-1 (apoptosis-activating factor-1), forming a multimeric structure called the apoptosome.",
+      "This complex binds to caspase-9, the critical initiator caspase of the mitochondrial pathway, and promotes its autocatalytic cleavage, generating catalytically active forms of the enzyme."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

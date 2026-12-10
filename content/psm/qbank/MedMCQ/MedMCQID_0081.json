@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0081",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Pick the right answer when 2 screening tests are done in series:",
+  "options": [
+    "Increased sensitivity and decreased specificity",
+    "Increased specificity and decreased sensitivity",
+    "Increased sensitivity and increased specificity",
+    "Decreased sensitivity and decreased specificity"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Increased specificity and decreased sensitivitySensitivity: Ability of a screening test to identify correctly all those who have the disease (Cases).Specificity: Ability of a screening test to identify correctly all those who don't have the disease (healthy).Positive predictive value (PPV): Ability of a screening test to identify correctly all those who have the disease, out of all those who test positive on a screening test.Negative predictive value (NPV): Ability of a screening test to identify correctly all those who don't have the disease, out of all those who test negative on a screening test.Screening tests used in the series: where the result of the first test determines whether to run the second test or not.Screening tests used in parallel: where the second test is independently performed regardless of what the first test result i…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Increased specificity and decreased sensitivity"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0183",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A histological section of the left ventricle of a deceased 28-year-old male shows classic contraction band necrosis of the myocardium. Biological specimens confirm the presence of cocaine and metabolites. Activity of which of the following enzymes was most likely increased in the patient's myocardial cells sholy prior to his death?",
+  "options": [
+    "Phosphoenolpyruvate carboxykinase",
+    "Phosphofructokinase-1",
+    "Pyruvate dehydrogenase",
+    "Succinate dehydrogenase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Cocaine causes contraction band necrosis by blocking the reuptake of norepinephrine, resulting in excessive vasoconstriction of coronary vessels, leading to ischemia and infarction of hea tissue. Under these pathological conditions, myocardial cells switch to anaerobic metabolism and therefore glycolysis becomes the sole source of ATP substrate-level phosphorylations by phosphoglycerate kinase and pyruvate kinase. Phosphofructokinase-1 (PFK-1) is the rate-limiting enzyme of glycolysis, and its activity would therefore be increased. Phosphoenolpyruvate carboxykinase is a regulatory enzyme in gluconeogenesis, which is induced by coisol, epinephrine, and glucagon. It functions in the hepatic synthesis of glucose when energy levels from beta-oxidation of fatty acids are adequate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Cocaine causes contraction band necrosis by blocking the reuptake of norepinephrine, resulting in excessive vasoconstriction of coronary vessels, leading to ischemia and infarction of hea tissue.",
+      "Phosphofructokinase-1 (PFK-1) is the rate-limiting enzyme of glycolysis, and its activity would therefore be increased.",
+      "Phosphoenolpyruvate carboxykinase is a regulatory enzyme in gluconeogenesis, which is induced by coisol, epinephrine, and glucagon."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

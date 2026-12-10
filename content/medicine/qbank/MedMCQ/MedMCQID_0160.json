@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0160",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "respiratory_failure",
+  "topicName": "Respiratory Failure",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are well recognised predisposing factors for adult respiratory distress syndrome, except:",
+  "options": [
+    "Multiple blood transfusions",
+    "Septicemia",
+    "Status asthmaticus",
+    "Toxic gas inhalation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Status asthmaticus is an example of type 2 respiratory failure while ARDS is type 1 respiratory failure. All other choices lead to cytokines release and damage the alveoli leading to ARDS.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory Failure",
+    "keyPoints": [
+      "Status asthmaticus is an example of type 2 respiratory failure while ARDS is type 1 respiratory failure.",
+      "All other choices lead to cytokines release and damage the alveoli leading to ARDS."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

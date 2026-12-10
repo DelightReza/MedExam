@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0183",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a family, the father has widely spaced eyes, increased facial hair and deafness. One of the three children has deafness with similar facial features. The mother is normal. Which one of the following is most likely pattern of inheritance in this case?",
+  "options": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X-linked dominant",
+    "X-linked recessive"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A i.e. Autosomal dominant (most likely) Waardenburg's Syndrome (WS) is a rare autosomal dominant syndrome characterized by pigmentary disturbances (skin, hair, iris), sensorineural hearing loss, and other developmental anomalies such as dystopia canthorum (widely spaced eyes) and blepharophimosis. The syndrome that closest matches the features provided in the question is Waardeburg syndrome type-I. This is inherited as an autosomal dominant fashion and hence is the answer of exclusion. As the question does not provide us with details as to the sex of the three children, a sex linked inheritance pattern cannot be worked out. Also the combined presentation of an affected father, unaffected mother and one affected child among three children is possible with both an autosomal dominant and an autosomal recessive inheritance pattern.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The syndrome that closest matches the features provided in the question is Waardeburg syndrome type-I.",
+      "This is inherited as an autosomal dominant fashion and hence is the answer of exclusion.",
+      "As the question does not provide us with details as to the sex of the three children, a sex linked inheritance pattern cannot be worked out."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

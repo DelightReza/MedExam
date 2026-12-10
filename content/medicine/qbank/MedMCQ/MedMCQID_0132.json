@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_0132",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ECG with \"mean\" axis of 90deg. In which lead there would be the maximum voltage of R wave?",
+  "options": [
+    "III",
+    "I",
+    "aVF",
+    "aVL"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "aVF90deg cardiac axis corresponds straight to lead aVF and hence as such maximum 'It' wave amplitude would be seen in that lead only.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "aVF90deg cardiac axis corresponds straight to lead aVF and hence as such maximum 'It' wave amplitude would be seen in that lead only."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

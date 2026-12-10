@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0062",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A person after consuming raw eggs presents with weakness, fatigue & hypoglycemia. Doctor gave him vitamin tablets. Which enzyme deficiency is causing hypoglycemia in this patient:",
+  "options": [
+    "Phosphoenol pyruvate carboxykinase",
+    "Pyruvate carboxylase",
+    "Glycogen phosphorylase",
+    "Glucose 6 phosphatase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Raw eggs contain protein Avidin - tightly binds to Biotin (vit B7) and is excreted along with biotin. Biotin is required for all carboxylases. All carboxylases require ATP also. So, enzyme affected is carboxylase which requires Biotin as coenzyme Pyruvate Carboxylase is the first enzyme of gluconeogenesis. Regarding other options: Glycogen Phosphorylase ROLE of Glycogenolysis Requires vitamin B6 (Pyridoxal phosphate0 No relation with glycogen phosphorylase and egg avidin Glucose 6 phosphatase A common enzyme in gluconeogenesis and glycogenolysis Deficiency leads to hypoglycemia and that is called Von Gierke's disease (Type 1 glycogen storage disease). - Von Gierke's disease is the most common glycogen storage disease, especially in children.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "Raw eggs contain protein Avidin - tightly binds to Biotin (vit B7) and is excreted along with biotin.",
+      "Biotin is required for all carboxylases.",
+      "All carboxylases require ATP also."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

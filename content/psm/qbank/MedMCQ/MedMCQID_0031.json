@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0031",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A new method of measuring Haemoglobin levels has been developed. Ten successive readings of a single sample are as follows: 9.4, 10.4, 9.6, 9.1, 10.8, 12.1, 10.1, 9.8, 9.2, 9.5. But the Haemoglobin measured by standard calorimetry was 10.2. Therefore the given method has",
+  "options": [
+    "Low validity, low reliability",
+    "High validity, low reliability",
+    "High validity, high reliability",
+    "Low validity, high reliability"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Reliability is precision (repeatability) and Validity is accuracy (close to true/actual value) In the given question, 10 successive readings are all different and they have a mean value of 9.4+10.4+9.6+9.1+10.8+12.1+10.1+9.8+9.2+9.5/10 = 10.0 Thus it has low reliability (non-consistent) and high validity (close to true/actual value of 10.2)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: High validity, low reliability"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

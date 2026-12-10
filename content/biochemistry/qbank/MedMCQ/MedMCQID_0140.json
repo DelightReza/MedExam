@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0140",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The content of base pair A in the DNA is 15%, what could be the amount of G in DNA according to Chargaff's base pair rule?",
+  "options": [
+    "15%",
+    "85%",
+    "35%",
+    "70%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Chargaff's rules state that DNA from any cell of all organisms should have a 1:1 ratio (base Pair Rule) of pyrimidine and purine bases and, more specifically, that the amount of guanine is equal to cytosine and the amount of adenine is equal to thymine. This pattern is found in both strands of the DNA. %A = %T and %G = %C and A + T + G + C = 100% In the question, A is 15%. According to Chargaff's rule, T will also be 15%. A+T=30 Therefore G+C=100-30=70 According to Chargaff's rule C=G, Therefore, C=70/2=35, Hence G=35%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "This pattern is found in both strands of the DNA.",
+      "%A = %T and %G = %C and A + T + G + C = 100% In the question, A is 15%.",
+      "According to Chargaff's rule, T will also be 15%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

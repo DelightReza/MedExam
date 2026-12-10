@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSYCHIATRY_0080",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psychiatry",
+  "topicId": "psychiatry_high_yield",
+  "topicName": "Psychiatry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When information memorized afterward is interfered by the information learned earlier, it is called :",
+  "options": [
+    "Retroactive inhibition",
+    "Proactive inhibition",
+    "Simple inhibition",
+    "Inhibition"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Earlier learning interferes with retrieval of new information → proactive interference. Newly acquired information interferes with the retrieval of previously learnt information → retroactive inhibition.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psychiatry High-Yield",
+    "keyPoints": [
+      "Earlier learning interferes with retrieval of new information → proactive interference.",
+      "Newly acquired information interferes with the retrieval of previously learnt information → retroactive inhibition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

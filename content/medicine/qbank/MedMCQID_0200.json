@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_0200",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "c_n_s",
+  "topicName": "C.N.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 25 year male presented with high grade fever, headache, neck stiffness, on examination found to have neck rigidity, kernig's sign positive, csf analysis showed neutrophilic predominance, low glucose and limulus amebocyte lysate assay was positive. Which of the following is the likely pathogen?",
+  "options": [
+    "Staphylococcus aureus",
+    "Streptococcus pneumonia",
+    "Neisseria meningitides",
+    "Listeria monocytogenes"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The Limulus amebocyte lysate assay is a rapid diagnostic test for the detection of gram-negative endotoxin in CSF and thus for making a diagnosis of gram-negative bacterial meningitis. The test has a specificity of 85-100% and a sensitivity approaching 100%. Thus, a positive Limulus amebocyte lysate assay occurs in viually all patients with gram-negative bacterial meningitis, but false positives may occur. Ref Harrison 20th edition page 1001",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.N.S",
+    "keyPoints": [
+      "The Limulus amebocyte lysate assay is a rapid diagnostic test for the detection of gram-negative endotoxin in CSF and thus for making a diagnosis of gram-negative bacterial meningitis.",
+      "The test has a specificity of 85-100% and a sensitivity approaching 100%.",
+      "Thus, a positive Limulus amebocyte lysate assay occurs in viually all patients with gram-negative bacterial meningitis, but false positives may occur."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

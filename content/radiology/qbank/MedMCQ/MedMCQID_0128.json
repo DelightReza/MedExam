@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0128",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 22 year old man presents with a solitary 2 cm space occupying lesion of mixed echogenicity in the right lobe of the liver on ultrasound examination. The rest of the liver is normal. Which of the following tests should be done next –",
+  "options": [
+    "Ultrasound guided biopsy of the lesion",
+    "Hepatic scintigraphy",
+    "Hepatic angiography",
+    "Contrast enhanced CT scan of the liver"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Lesion in right hepatic lobe with mixed echogenicity on USG suggests the diagnosis of hemangioma. MRI is the most accurate method of diagnosing liver hemangioma and is indicated when liver hemangioma is suspected on USG and the diameter of the lesion is smaller than 2.5 cm. However, MRI is not provided in the options. A second most accurate method of diagnosing liver hemangioma is SPECT RBC scintigraphy (hepatic scintigraphy). It is indicated to confirm the diagnosis when hemangioma is suspected on USG and the diameter of the lesion is greater than 2.5 cm. Suspected hemangioma on USG:- Lesion smaller than 2.5 cm in diameter → MRI Lesion greater than 2.5 cm in diameter → hepatic scintigraphy",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Lesion in right hepatic lobe with mixed echogenicity on USG suggests the diagnosis of hemangioma.",
+      "MRI is the most accurate method of diagnosing liver hemangioma and is indicated when liver hemangioma is suspected on USG and the diameter of the lesion is smaller than 2.5 cm.",
+      "However, MRI is not provided in the options."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

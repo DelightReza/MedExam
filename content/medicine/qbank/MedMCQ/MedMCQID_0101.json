@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0101",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Routine examination of a 17 years old asymptomatic boy reveals sho PR interval, and delta wave on ECG. The least effective measure for the boy would be:",
+  "options": [
+    "Hotter monitoring",
+    "Treadmill stress test",
+    "Beta blocker",
+    "Reassurance"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Tredmill stress testThis is a case of WPW syndrome. There is no use all treadmill test in these cases as results are often misleading.Holter monitoring would be indicated to detect the development of any arrythmias. Beta-blockers have also been used in asymptomatic cases only as a preventive therapy against the development of PSVT.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Tredmill stress testThis is a case of WPW syndrome.",
+      "There is no use all treadmill test in these cases as results are often misleading.Holter monitoring would be indicated to detect the development of any arrythmias.",
+      "Beta-blockers have also been used in asymptomatic cases only as a preventive therapy against the development of PSVT."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

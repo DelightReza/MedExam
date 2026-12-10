@@ -372,7 +372,12 @@ fun ProfileSettingsScreen(
                         ListItem(
                             headlineContent = { Text("Question Bank Updates") },
                             supportingContent = {
-                                Text("${uiState.questions.size} questions · ${uiState.papers.size} papers available")
+                                val contentStatusText = when (val status = uiState.syncStatus) {
+                                    is SyncStatus.Syncing -> status.message
+                                    is SyncStatus.Error -> status.message
+                                    else -> "${uiState.questions.size} questions · ${uiState.papers.size} papers · ${prefs.lastSyncedLabel}"
+                                }
+                                Text(contentStatusText)
                             },
                             leadingContent = { Icon(Icons.Rounded.Refresh, contentDescription = null) },
                             trailingContent = {

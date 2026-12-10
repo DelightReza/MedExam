@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0004",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The principal reason for placing an aluminium filter in\nthe primary beam of radiation is to:",
+  "options": [
+    "Reduce exposure time",
+    "Decrease development time of the films",
+    "Reduce radiation to the skin of the patient",
+    "Obtain greater definition of the images of teeth"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Although an x-ray beam consists of a continuous spectrum of x-ray photon energies, only photons with sufficient energy to penetrate through anatomic structures and reach the image receptor (digital or film) are useful for diagnostic radiology. Low-energy photons that cannot reach the receptor contribute to patient risk but do no offer any benefit. Consequently, it is desirable to remove these low-energy photons from the beam. This removal can be accomplished in part by placing a metallic disk (filter) in the beam path. A filter preferentially removes low-energy photons from the beam, while allowing high energy photons that are able to contribute to making an image to pass through. Ref: Oral Radiology, Principles and Interpretation / Stuart C. White, Michael J. Pharoah - 7th ed - pg - 10",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Low-energy photons that cannot reach the receptor contribute to patient risk but do no offer any benefit.",
+      "Consequently, it is desirable to remove these low-energy photons from the beam.",
+      "This removal can be accomplished in part by placing a metallic disk (filter) in the beam path."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

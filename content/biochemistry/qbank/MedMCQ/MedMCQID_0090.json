@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0090",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Restriction endonuclease cuts at",
+  "options": [
+    "AAGGAA",
+    "AAGAAG",
+    "AAGTTC",
+    "AAGCTT"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer-D. AAGCTT* AAGCTT is the only palindrome among the choices. Because the sequence of only one DNA strand is given, one must determine the base sequence of the complementary strand. To be a palindrome, both strands must have the* The vast majority of restriction endonucleases recognize palindromes, andsame sequence when read in the 5'-3' direction. Thus, the complement of 5'-AAGCTT-3' is also 5'-AAGCTT-3'.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "AAGCTT* AAGCTT is the only palindrome among the choices.",
+      "Because the sequence of only one DNA strand is given, one must determine the base sequence of the complementary strand.",
+      "To be a palindrome, both strands must have the* The vast majority of restriction endonucleases recognize palindromes, andsame sequence when read in the 5'-3' direction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

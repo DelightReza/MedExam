@@ -367,7 +367,8 @@ fun QuestionSolverScreen(
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
-                        MetadataPill("${question.exam.displayName} ${question.year}", MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
+                        val examPillText = if (question.year > 0) "${question.exam.displayName} ${question.year}" else question.exam.displayName
+                        MetadataPill(examPillText, MaterialTheme.colorScheme.primaryContainer, MaterialTheme.colorScheme.onPrimaryContainer)
                         if (sourceBadge != null) {
                             MetadataPill(sourceBadge, MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
                         }

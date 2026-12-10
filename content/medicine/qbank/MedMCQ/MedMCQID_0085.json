@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_0085",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient of CKD has presented with protracted vomiting. ABG shows pH = 7.40, pCO2 = 40 mm Hg, HCO3 = 25 mEq, Na=145 mEq/L, Chloride = 100 mEq/L, HCO3 = 24 mEq/L. What is the observation?",
+  "options": [
+    "Normal anion gap metabolic acidosis",
+    "High anion gap metabolic acidosis",
+    "No acid base abnormality",
+    "High anion gap metabolic acidosis and metabolic alkalosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "AG(Anion Gap)= Na+ - (Cl- + HCO3-) = 145-124 = 21 meq Normal 8-10meq Rules out option a. - CKD is condition where patient experiences impaired ability to excrete H+ - Vomiting contributes to metabolic alkalosis - Two processes simultaneously occurring So answer is High anion gap metabolic acidosis and metabolic alkalosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "AG(Anion Gap)= Na+ - (Cl- + HCO3-) = 145-124 = 21 meq Normal 8-10meq Rules out option a."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

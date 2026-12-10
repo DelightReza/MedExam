@@ -61,7 +61,6 @@ fun AppUpdateDialog(
         is AppUpdateStatus.PermissionRequired -> updateStatus.matchReason
         is AppUpdateStatus.ReadyToInstall -> updateStatus.matchReason
         is AppUpdateStatus.Error -> updateStatus.matchReason
-        else -> null
     }
 
     val isDownloading = updateStatus is AppUpdateStatus.Downloading

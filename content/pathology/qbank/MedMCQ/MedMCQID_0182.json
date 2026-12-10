@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0182",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "miscellaneous",
+  "topicName": "miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 22-year-old African American male wants to know if he has sickle cell trait. He has no previous history of the signs or symptoms of sickle cell anemia. What laboratory method or test can be used to detect the presence of hemoglobin S?",
+  "options": [
+    "Coombs' test",
+    "Osmotic fragility test",
+    "Metabisulfite test",
+    "Sucrose hemolysis test"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The metabisulfite test is used to detect the presence of hemoglobin S, but it does not differentiate the heterozygous sickle cell trait from the homozygous sickle cell disease. The test is based on the fact that erythrocytes with a large propoion of hemoglobin S sickle in solutions of low oxygen content. Metabisulfite is a reducing substance that enhances the process of deoxygenation. The osmotic fragility test is a diagnostic test for hereditary spherocytosis. Spherocytes lyse at a higher concentration of salt than do normal cells, thus causing an increased osmotic fragility. The direct antiglobulin test (DAT), or Coombs' test, is used to differentiate autoimmune hemolytic anemia (AIHA) due to the presence of anti-red cell antibodies from other forms of hemolytic anemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "miscellaneous",
+    "keyPoints": [
+      "The metabisulfite test is used to detect the presence of hemoglobin S, but it does not differentiate the heterozygous sickle cell trait from the homozygous sickle cell disease.",
+      "The test is based on the fact that erythrocytes with a large propoion of hemoglobin S sickle in solutions of low oxygen content.",
+      "Metabisulfite is a reducing substance that enhances the process of deoxygenation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

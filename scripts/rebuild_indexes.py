@@ -1,20 +1,18 @@
 #!/usr/bin/env python3
 """
-Rebuilds all hierarchical and master index.json files under content/:
-  - content/{subject}/{exam}/{year}/index.json
-  - content/{subject}/{exam}/index.json
-  - content/{subject}/qbank/index.json
-  - content/{subject}/flashcards/index.json
-  - content/{subject}/index.json
+Rebuilds ONLY the production index files under content/ (removing any redundant
+nested sub-folder index.json files):
   - content/papers/index.json
   - content/pyqs_index.json
   - content/qbank_index.json
   - content/flashcards_index.json
   - content/index.json
-  - content/manifest.json (updates metadata timestamp & preserves paths)
+  - content/manifest.json
+  - content/{subject}/qbank/MedMCQ/metadata.json (syncs counts & timestamps)
 
 Run from repository root:
     python3 scripts/rebuild_indexes.py
+    python3 scripts/rebuild_indexes.py --bump-version
 """
 from __future__ import annotations
 
@@ -24,6 +22,7 @@ import glob
 import json
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 CONTENT_DIR = "content"
 EXAM_SLUGS = ("fmge", "inicet", "neetpg")
@@ -33,6 +32,13 @@ EXAM_CODE_BY_SLUG = {
     "neetpg": "NEET_PG",
 }
 NON_SUBJECT_DIRS = {"papers"}
+ACTIVE_INDEX_FILES = {
+    "content/index.json",
+    "content/pyqs_index.json",
+    "content/qbank_index.json",
+    "content/flashcards_index.json",
+    "content/papers/index.json",
+}
 
 
 def write_json(path: str, payload: dict) -> None:
@@ -59,6 +65,13 @@ def bump_patch_version(ver: str) -> str:
     return f"{now.year}.{now.month}.1"
 
 
+def discover_question_files(directory: str) -> list[str]:
+    files = glob.glob(os.path.join(directory, "QID_*.json")) + glob.glob(
+        os.path.join(directory, "MedMCQID_*.json")
+    )
+    return sorted(set(files))
+
+
 def make_question_entry(q_path: str, q: dict, default_source: str) -> dict:
     img_url = q.get("imageUrl", "")
     has_media = bool(img_url or q.get("format") == "IMAGE_BASED")
@@ -82,15 +95,22 @@ def make_question_entry(q_path: str, q: dict, default_source: str) -> dict:
     return entry
 
 
+def read_question_entries(files: list[str], default_source: str, pool: ThreadPoolExecutor) -> list[dict]:
+    if not files:
+        return []
+    payloads = list(pool.map(read_json, files))
+    return [make_question_entry(f, q, default_source) for f, q in zip(files, payloads)]
+
+
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Rebuild all MedExam content index.json files.")
+    parser = argparse.ArgumentParser(description="Rebuild MedExam production content index files.")
     parser.add_argument("--bump-version", action="store_true", help="Increment patch version in manifest.json")
     parser.add_argument("--version", type=str, default="", help="Explicit manifest version override")
     args = parser.parse_args()
 
     manifest_path = os.path.join(CONTENT_DIR, "manifest.json")
     manifest = read_json(manifest_path) if os.path.exists(manifest_path) else {}
-    current_version = manifest.get("version", "2026.12.7")
+    current_version = manifest.get("version", "2026.12.10")
     if args.version.strip():
         version = args.version.strip()
     elif args.bump_version:
@@ -99,7 +119,17 @@ def main() -> None:
         version = current_version
     updated_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    # Discover subject directories dynamically
+    io_pool = ThreadPoolExecutor(max_workers=32)
+
+    # 0. Remove any redundant nested sub-folder index.json files
+    existing_idx_files = [
+        norm_path(p) for p in glob.glob(os.path.join(CONTENT_DIR, "**", "*index.json"), recursive=True)
+    ]
+    redundant_idx = sorted(p for p in existing_idx_files if p not in ACTIVE_INDEX_FILES)
+    if redundant_idx:
+        list(io_pool.map(os.remove, redundant_idx))
+        print(f"Removed {len(redundant_idx)} redundant nested index.json files.")
+
     subject_dirs = sorted(
         name
         for name in os.listdir(CONTENT_DIR)
@@ -108,24 +138,24 @@ def main() -> None:
         and not name.startswith(".")
     )
 
-    all_pyq_entries = []
-    all_qbank_entries = []
-    all_qbank_packs = []
-    all_flashcard_entries = []
-    subject_summaries = []
-    index_files_written = 0
+    all_pyq_entries: list[dict] = []
+    all_qbank_entries: list[dict] = []
+    all_qbank_packs: list[dict] = []
+    all_flashcard_entries: list[dict] = []
+    subject_summaries: list[dict] = []
 
     for subj in subject_dirs:
         subj_root = os.path.join(CONTENT_DIR, subj)
-        exam_summaries = []
         subj_pyq_total = 0
+        subj_qbank_total = 0
+        subj_fc_total = 0
+        medmcq_meta_path: str | None = None
 
-        # 1. Exam -> Year -> QID_*.json
+        # 1. PYQs -> content/{subject}/{exam}/{year}/QID_*.json
         for exam_slug in EXAM_SLUGS:
             exam_dir = os.path.join(subj_root, exam_slug)
             if not os.path.isdir(exam_dir):
                 continue
-
             year_dirs = sorted(
                 (
                     d
@@ -135,100 +165,63 @@ def main() -> None:
                 key=lambda y: int(y),
                 reverse=True,
             )
-
-            year_summaries = []
-            exam_q_total = 0
-
             for year_str in year_dirs:
-                year_int = int(year_str)
                 year_dir = os.path.join(exam_dir, year_str)
-                q_files = sorted(glob.glob(os.path.join(year_dir, "QID_*.json")))
-                year_entries = []
-                for q_file in q_files:
-                    q = read_json(q_file)
-                    entry = make_question_entry(q_file, q, "PYQ")
-                    year_entries.append(entry)
-                    all_pyq_entries.append(entry)
+                q_files = discover_question_files(year_dir)
+                entries = read_question_entries(q_files, "PYQ", io_pool)
+                all_pyq_entries.extend(entries)
+                subj_pyq_total += len(entries)
 
-                media_dir = os.path.join(year_dir, "media")
-                media_files = sorted(
+        # 2. QBank -> content/{subject}/qbank/ (QID_*.json, collection subfolders like MedMCQ/, pack_*.json)
+        qbank_dir = os.path.join(subj_root, "qbank")
+        if os.path.isdir(qbank_dir):
+            qb_files = discover_question_files(qbank_dir)
+            qb_entries = read_question_entries(qb_files, "QBANK", io_pool)
+            all_qbank_entries.extend(qb_entries)
+            subj_qbank_total += len(qb_entries)
+
+            sub_dirs = sorted(
+                d
+                for d in os.listdir(qbank_dir)
+                if os.path.isdir(os.path.join(qbank_dir, d))
+                and d.lower() != "media"
+                and not d.startswith(".")
+            )
+            for sub_name in sub_dirs:
+                sub_dir = os.path.join(qbank_dir, sub_name)
+                sub_q_files = discover_question_files(sub_dir)
+                sub_entries = read_question_entries(sub_q_files, "QBANK", io_pool)
+                all_qbank_entries.extend(sub_entries)
+                subj_qbank_total += len(sub_entries)
+
+                sub_media_dir = os.path.join(sub_dir, "media")
+                sub_media_files = sorted(
                     norm_path(p)
-                    for p in glob.glob(os.path.join(media_dir, "*"))
+                    for p in glob.glob(os.path.join(sub_media_dir, "*"))
                     if os.path.isfile(p) and not os.path.basename(p).startswith(".")
                 )
+                sub_meta_path = norm_path(os.path.join(sub_dir, "metadata.json"))
+                if os.path.isfile(sub_meta_path):
+                    meta_obj = read_json(sub_meta_path)
+                    tagged_pyq_count = sum(
+                        1
+                        for e in sub_entries
+                        if e.get("year", 0) > 0
+                        and (
+                            any(t.lower() == "#pyq" for t in e.get("highYieldTags", []))
+                            or bool(e.get("repeatTags"))
+                        )
+                    )
+                    meta_obj["totalQuestions"] = len(sub_entries)
+                    meta_obj["taggedPyqCount"] = tagged_pyq_count
+                    meta_obj["mediaCount"] = len(sub_media_files)
+                    meta_obj["indexPath"] = "content/qbank_index.json"
+                    meta_obj["updatedAt"] = updated_at
+                    write_json(sub_meta_path, meta_obj)
+                    if sub_name == "MedMCQ":
+                        medmcq_meta_path = sub_meta_path
 
-                year_index_path = norm_path(os.path.join(year_dir, "index.json"))
-                write_json(
-                    year_index_path,
-                    {
-                        "version": version,
-                        "updatedAt": updated_at,
-                        "subjectId": subj,
-                        "exam": EXAM_CODE_BY_SLUG[exam_slug],
-                        "examSlug": exam_slug,
-                        "year": year_int,
-                        "sourceType": "PYQ",
-                        "totalQuestions": len(year_entries),
-                        "mediaFiles": media_files,
-                        "questions": year_entries,
-                    },
-                )
-                index_files_written += 1
-
-                exam_q_total += len(year_entries)
-                year_summaries.append(
-                    {
-                        "year": year_int,
-                        "totalQuestions": len(year_entries),
-                        "mediaCount": len(media_files),
-                        "indexPath": year_index_path,
-                    }
-                )
-
-            exam_index_path = norm_path(os.path.join(exam_dir, "index.json"))
-            write_json(
-                exam_index_path,
-                {
-                    "version": version,
-                    "updatedAt": updated_at,
-                    "subjectId": subj,
-                    "exam": EXAM_CODE_BY_SLUG[exam_slug],
-                    "examSlug": exam_slug,
-                    "sourceType": "PYQ",
-                    "totalQuestions": exam_q_total,
-                    "years": year_summaries,
-                },
-            )
-            index_files_written += 1
-
-            subj_pyq_total += exam_q_total
-            exam_summaries.append(
-                {
-                    "exam": EXAM_CODE_BY_SLUG[exam_slug],
-                    "slug": exam_slug,
-                    "years": [y["year"] for y in year_summaries],
-                    "totalQuestions": exam_q_total,
-                    "indexPath": exam_index_path,
-                }
-            )
-
-        # 2. QBank -> content/{subject}/qbank/index.json (supports both QID_*.json and bulk pack_*.json)
-        qbank_dir = os.path.join(subj_root, "qbank")
-        qbank_summary = None
-        subj_qbank_total = 0
-        if os.path.isdir(qbank_dir):
-            qb_files = sorted(glob.glob(os.path.join(qbank_dir, "QID_*.json")))
-            qb_entries = []
-            for qb_file in qb_files:
-                q = read_json(qb_file)
-                entry = make_question_entry(qb_file, q, "QBANK")
-                qb_entries.append(entry)
-                all_qbank_entries.append(entry)
-
-            pack_files = sorted(glob.glob(os.path.join(qbank_dir, "pack_*.json")))
-            subj_packs = []
-            subj_pack_q_total = 0
-            for pf in pack_files:
+            for pf in sorted(glob.glob(os.path.join(qbank_dir, "pack_*.json"))):
                 pdata = read_json(pf)
                 p_qs = pdata.get("questions", []) if isinstance(pdata, dict) else []
                 p_count = len(p_qs)
@@ -244,110 +237,39 @@ def main() -> None:
                     "totalQuestions": p_count,
                     "path": norm_path(pf),
                 }
-                subj_packs.append(pack_entry)
                 all_qbank_packs.append(pack_entry)
-                subj_pack_q_total += p_count
+                subj_qbank_total += p_count
 
-            media_dir = os.path.join(qbank_dir, "media")
-            media_files = sorted(
-                norm_path(p)
-                for p in glob.glob(os.path.join(media_dir, "*"))
-                if os.path.isfile(p) and not os.path.basename(p).startswith(".")
-            )
-
-            subj_qbank_total = len(qb_entries) + subj_pack_q_total
-            qb_index_path = norm_path(os.path.join(qbank_dir, "index.json"))
-            write_json(
-                qb_index_path,
-                {
-                    "version": version,
-                    "updatedAt": updated_at,
-                    "subjectId": subj,
-                    "sourceType": "QBANK",
-                    "totalQuestions": subj_qbank_total,
-                    "individualQuestions": len(qb_entries),
-                    "packQuestions": subj_pack_q_total,
-                    "mediaFiles": media_files,
-                    "packs": subj_packs,
-                    "questions": qb_entries,
-                },
-            )
-            index_files_written += 1
-            qbank_summary = {
-                "totalQuestions": subj_qbank_total,
-                "packCount": len(subj_packs),
-                "indexPath": qb_index_path,
-            }
-
-        # 3. Flashcards -> content/{subject}/flashcards/index.json
+        # 3. Flashcards -> content/{subject}/flashcards/fc_*.json
         fc_dir = os.path.join(subj_root, "flashcards")
-        fc_summary = None
-        subj_fc_total = 0
         if os.path.isdir(fc_dir):
             fc_files = sorted(glob.glob(os.path.join(fc_dir, "fc_*.json")))
-            fc_entries = []
-            for fc_file in fc_files:
-                fc = read_json(fc_file)
-                entry = {
-                    "id": fc["id"],
-                    "subjectId": fc["subjectId"],
-                    "topic": fc["topic"],
-                    "examTag": fc["examTag"],
-                    "jsonPath": norm_path(fc_file),
-                }
-                fc_entries.append(entry)
-                all_flashcard_entries.append(entry)
+            if fc_files:
+                fc_payloads = list(io_pool.map(read_json, fc_files))
+                for fc_file, fc in zip(fc_files, fc_payloads):
+                    all_flashcard_entries.append(
+                        {
+                            "id": fc["id"],
+                            "subjectId": fc["subjectId"],
+                            "topic": fc["topic"],
+                            "examTag": fc["examTag"],
+                            "jsonPath": norm_path(fc_file),
+                        }
+                    )
+                subj_fc_total = len(fc_files)
 
-            fc_index_path = norm_path(os.path.join(fc_dir, "index.json"))
-            write_json(
-                fc_index_path,
-                {
-                    "version": version,
-                    "updatedAt": updated_at,
-                    "subjectId": subj,
-                    "totalFlashcards": len(fc_entries),
-                    "flashcards": fc_entries,
-                },
-            )
-            index_files_written += 1
-            subj_fc_total = len(fc_entries)
-            fc_summary = {
-                "totalFlashcards": subj_fc_total,
-                "indexPath": fc_index_path,
-            }
-
-        # 4. Subject index -> content/{subject}/index.json
-        subj_index_path = norm_path(os.path.join(subj_root, "index.json"))
-        subj_payload = {
-            "version": version,
-            "updatedAt": updated_at,
+        subj_summary = {
             "subjectId": subj,
             "totalPyqs": subj_pyq_total,
             "totalQbank": subj_qbank_total,
             "totalQuestions": subj_pyq_total + subj_qbank_total,
             "totalFlashcards": subj_fc_total,
-            "exams": exam_summaries,
         }
-        if qbank_summary is not None:
-            subj_payload["qbank"] = qbank_summary
-        if fc_summary is not None:
-            subj_payload["flashcards"] = fc_summary
+        if medmcq_meta_path:
+            subj_summary["medMcqMetadataPath"] = medmcq_meta_path
+        subject_summaries.append(subj_summary)
 
-        write_json(subj_index_path, subj_payload)
-        index_files_written += 1
-
-        subject_summaries.append(
-            {
-                "subjectId": subj,
-                "totalPyqs": subj_pyq_total,
-                "totalQbank": subj_qbank_total,
-                "totalQuestions": subj_pyq_total + subj_qbank_total,
-                "totalFlashcards": subj_fc_total,
-                "indexPath": subj_index_path,
-            }
-        )
-
-    # 5. Papers index -> content/papers/index.json
+    # 4. Papers index -> content/papers/index.json
     papers_dir = os.path.join(CONTENT_DIR, "papers")
     paper_exam_entries = []
     paper_paths = []
@@ -384,9 +306,8 @@ def main() -> None:
             "exams": paper_exam_entries,
         },
     )
-    index_files_written += 1
 
-    # 6. Top-level fast indexes (pyqs_index.json, qbank_index.json, flashcards_index.json, index.json)
+    # 5. Top-level production indexes
     all_pyq_entries.sort(key=lambda e: (-e["year"], e["subjectId"], e["qid"]))
     write_json(
         norm_path(os.path.join(CONTENT_DIR, "pyqs_index.json")),
@@ -398,7 +319,6 @@ def main() -> None:
             "questions": all_pyq_entries,
         },
     )
-    index_files_written += 1
 
     total_pack_qbank = sum(p["totalQuestions"] for p in all_qbank_packs)
     total_all_qbank = len(all_qbank_entries) + total_pack_qbank
@@ -418,7 +338,6 @@ def main() -> None:
             "questions": all_qbank_entries,
         },
     )
-    index_files_written += 1
 
     all_flashcard_entries.sort(key=lambda e: (e["subjectId"], e["id"]))
     write_json(
@@ -430,7 +349,6 @@ def main() -> None:
             "flashcards": all_flashcard_entries,
         },
     )
-    index_files_written += 1
 
     root_index_path = norm_path(os.path.join(CONTENT_DIR, "index.json"))
     write_json(
@@ -453,9 +371,8 @@ def main() -> None:
             "subjects": subject_summaries,
         },
     )
-    index_files_written += 1
 
-    # 7. Update manifest.json (preserve any manually listed non-auto packs alongside discovered subject packs)
+    # 6. Update manifest.json
     discovered_pack_paths = {p["path"] for p in all_qbank_packs}
     preserved_extra_packs = [
         p
@@ -482,36 +399,54 @@ def main() -> None:
     )
     write_json(manifest_path, manifest)
 
-    # 8. Verify every indexPath, jsonPath & pack path exists on disk
+    # 7. Verify every pointer in all active index files + manifest.json exists on disk
     all_idx_files = sorted(glob.glob(os.path.join(CONTENT_DIR, "**", "*index.json"), recursive=True))
-    broken = []
-    for idx_file in all_idx_files:
-        data = read_json(idx_file)
-        for key in ("indexPath", "jsonPath", "pyqsIndexPath", "qbankIndexPath", "flashcardsIndexPath", "papersIndexPath", "imageBankPath"):
+    files_to_verify = sorted(set(all_idx_files + [manifest_path]))
+    idx_payloads = list(io_pool.map(read_json, files_to_verify))
+    paths_to_check: list[tuple[str, str, str]] = []
+    unique_paths: set[str] = set()
+    for idx_file, data in zip(files_to_verify, idx_payloads):
+        for key in (
+            "indexPath",
+            "rootIndexPath",
+            "metadataPath",
+            "medMcqMetadataPath",
+            "jsonPath",
+            "pyqsIndexPath",
+            "qbankIndexPath",
+            "flashcardsIndexPath",
+            "papersIndexPath",
+            "imageBankPath",
+        ):
             val = data.get(key)
-            if isinstance(val, str) and val and not os.path.exists(val):
-                broken.append((idx_file, key, val))
-        for list_key in ("subjects", "exams", "years", "questions", "flashcards", "packs"):
+            if isinstance(val, str) and val:
+                paths_to_check.append((idx_file, key, val))
+                unique_paths.add(val)
+        for p in data.get("papersPaths", []) or []:
+            if isinstance(p, str) and p:
+                paths_to_check.append((idx_file, "papersPaths", p))
+                unique_paths.add(p)
+        for list_key in ("subjects", "exams", "questions", "flashcards", "packs", "questionPacks"):
             items = data.get(list_key)
             if isinstance(items, list):
                 for item in items:
                     if isinstance(item, dict):
-                        for pk in ("indexPath", "jsonPath", "path"):
+                        for pk in ("indexPath", "metadataPath", "medMcqMetadataPath", "jsonPath", "path"):
                             val = item.get(pk)
-                            if isinstance(val, str) and val and not os.path.exists(val):
-                                broken.append((idx_file, pk, val))
-        for nested_key in ("qbank", "flashcards"):
-            val = data.get(nested_key)
-            if isinstance(val, dict):
-                ip = val.get("indexPath")
-                if ip and not os.path.exists(ip):
-                    broken.append((idx_file, f"{nested_key}.indexPath", ip))
+                            if isinstance(val, str) and val:
+                                paths_to_check.append((idx_file, pk, val))
+                                unique_paths.add(val)
 
+    unique_list = sorted(unique_paths)
+    exists_map = dict(zip(unique_list, io_pool.map(os.path.exists, unique_list)))
+    io_pool.shutdown(wait=True)
+
+    broken = [item for item in paths_to_check if not exists_map.get(item[2], False)]
     if broken:
         print("BROKEN INDEX POINTERS:", broken, file=sys.stderr)
         sys.exit(1)
 
-    print(f"Rebuilt {index_files_written} index files cleanly (verified {len(all_idx_files)} index files on disk).")
+    print(f"Rebuilt {len(all_idx_files)} production index files cleanly (verified {len(unique_list)} unique file pointers).")
     print(
         f"Totals -> Subjects: {len(subject_summaries)}, PYQs: {len(all_pyq_entries)}, "
         f"QBank: {total_all_qbank} ({len(all_qbank_entries)} individual + {total_pack_qbank} in {len(all_qbank_packs)} packs), "

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0088",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In CRISPR-Cas 9 system, which repair mechanism is used for genome editing?",
+  "options": [
+    "Non homologous end repair",
+    "Homologous repair",
+    "Mismatch repair",
+    "Nucleotide excision repair"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "* CRISPR-Cas-9 endonuclease system introduces double stranded breaks in DNA at the specific target site. Now cell tries to repair this double stranded breaks by two mechanism: 1. Non-homologous end repair 2. Homologous repair * Non-homologous repair mechanism is always a possibility as it does not require homologous DNA. * The homologous repair will only work if the DNA homologous to the cut DNA is present but homologous DNA is not always present or available. So, if both options are given, best option is Non-homologous repair.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "* CRISPR-Cas-9 endonuclease system introduces double stranded breaks in DNA at the specific target site.",
+      "Now cell tries to repair this double stranded breaks by two mechanism: 1.",
+      "Non-homologous end repair 2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

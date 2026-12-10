@@ -6,6 +6,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.Assignment
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -37,6 +39,62 @@ fun PypHubScreen(
     val papers = remember(selectedExam, sortDescending, uiState.papers) {
         val list = uiState.papers.filter { it.exam == selectedExam }
         if (sortDescending) list.sortedByDescending { it.year } else list.sortedBy { it.year }
+    }
+
+    val taggedMedMcqQuestions = remember(selectedExam, uiState.questions) {
+        val yearRegex = Regex("(19|20)\\d{2}")
+        uiState.questions.filter { q ->
+            val isMedMcq = q.id.startsWith("MedMCQID_", ignoreCase = true) ||
+                q.highYieldTags.any { it.equals("#MedMCQA", ignoreCase = true) }
+            val hasExplicitTagAndYear = q.year in 2000..2030 && (
+                q.highYieldTags.any { it.equals("#PYQ", ignoreCase = true) } ||
+                    q.repeatTags.any { tag -> yearRegex.containsMatchIn(tag) }
+                )
+            isMedMcq && hasExplicitTagAndYear && q.exam == selectedExam
+        }
+    }
+
+    val taggedMedMcqPapers = remember(selectedExam, sortDescending, taggedMedMcqQuestions) {
+        val grouped = taggedMedMcqQuestions.groupBy { it.year }
+        val sortedYears = if (sortDescending) {
+            grouped.keys.sortedDescending()
+        } else {
+            grouped.keys.sorted()
+        }
+        sortedYears.map { year ->
+            val qs = grouped[year].orEmpty()
+            val sampleTag = qs.firstNotNullOfOrNull { q -> q.repeatTags.firstOrNull() }
+            val titlePrefix = if (selectedExam == ExamType.INI_CET && sampleTag?.startsWith("AIIMS", ignoreCase = true) == true) {
+                "INI-CET / AIIMS"
+            } else {
+                selectedExam.displayName
+            }
+            PreviousYearPaper(
+                id = "medmcq_pyq_${selectedExam.name.lowercase()}_$year",
+                exam = selectedExam,
+                title = "$titlePrefix $year · MedMCQ",
+                year = year,
+                sessionLabel = "Exam-tagged MedMCQA recall · ${qs.size} Qs",
+                questionIds = qs.map { it.id },
+                sectionMinutes = (qs.size.coerceAtLeast(5) * 1).coerceIn(10, 45)
+            )
+        }
+    }
+
+    val combinedTaggedMedMcqPaper = remember(selectedExam, taggedMedMcqQuestions, taggedMedMcqPapers) {
+        if (taggedMedMcqPapers.size > 1) {
+            PreviousYearPaper(
+                id = "medmcq_pyq_${selectedExam.name.lowercase()}_all",
+                exam = selectedExam,
+                title = "All ${selectedExam.displayName} Tagged MedMCQs",
+                year = taggedMedMcqQuestions.maxOfOrNull { it.year } ?: 0,
+                sessionLabel = "${taggedMedMcqQuestions.size} exam-tagged questions across ${taggedMedMcqPapers.size} years",
+                questionIds = taggedMedMcqQuestions
+                    .sortedByDescending { it.year }
+                    .map { it.id },
+                sectionMinutes = (taggedMedMcqQuestions.size.coerceAtLeast(10)).coerceIn(15, 60)
+            )
+        } else null
     }
 
     Scaffold(
@@ -116,7 +174,7 @@ fun PypHubScreen(
             }
 
             // Paper Cards or Empty State
-            if (papers.isEmpty()) {
+            if (papers.isEmpty() && taggedMedMcqPapers.isEmpty()) {
                 item {
                     Card(
                         shape = RoundedCornerShape(24.dp),
@@ -133,7 +191,7 @@ fun PypHubScreen(
                             verticalArrangement = Arrangement.spacedBy(12.dp)
                         ) {
                             Icon(
-                                imageVector = Icons.Rounded.Assignment,
+                                imageVector = Icons.AutoMirrored.Rounded.Assignment,
                                 contentDescription = null,
                                 tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.size(44.dp)
@@ -176,6 +234,75 @@ fun PypHubScreen(
                         onClick = { paperForSheet = paper }
                     )
                 }
+
+                if (taggedMedMcqPapers.isNotEmpty()) {
+                    item(key = "medmcq_pyq_section_header") {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(top = if (papers.isNotEmpty()) 6.dp else 0.dp),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                Text(
+                                    text = "Exam-Tagged MedMCQ PYQs",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                Text(
+                                    text = "${taggedMedMcqQuestions.size} questions with verified ${selectedExam.displayName} & year tags",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            Surface(
+                                shape = RoundedCornerShape(8.dp),
+                                color = MaterialTheme.colorScheme.tertiaryContainer
+                            ) {
+                                Text(
+                                    text = "MedMCQA",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = MaterialTheme.colorScheme.onTertiaryContainer,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                                )
+                            }
+                        }
+                    }
+
+                    combinedTaggedMedMcqPaper?.let { allPaper ->
+                        item(key = allPaper.id) {
+                            val progress = uiState.paperProgressById[allPaper.id]
+                            PypPaperCard(
+                                paper = allPaper,
+                                statusLabel = when (progress?.status) {
+                                    "COMPLETED" -> progress.scoreDisplay.ifBlank { "Completed" }
+                                    "PAUSED" -> progress.scoreDisplay.ifBlank { "Paused" }
+                                    else -> "All Years"
+                                },
+                                statusType = progress?.status ?: "NOT_STARTED",
+                                sourceBadgeLabel = "MedMCQ PYQ",
+                                onClick = { paperForSheet = allPaper }
+                            )
+                        }
+                    }
+
+                    items(taggedMedMcqPapers, key = { it.id }) { paper ->
+                        val progress = uiState.paperProgressById[paper.id]
+                        PypPaperCard(
+                            paper = paper,
+                            statusLabel = when (progress?.status) {
+                                "COMPLETED" -> progress.scoreDisplay.ifBlank { "Completed" }
+                                "PAUSED" -> progress.scoreDisplay.ifBlank { "Paused" }
+                                else -> "Not Started"
+                            },
+                            statusType = progress?.status ?: "NOT_STARTED",
+                            sourceBadgeLabel = "MedMCQ PYQ",
+                            onClick = { paperForSheet = paper }
+                        )
+                    }
+                }
             }
         }
     }
@@ -197,6 +324,7 @@ private fun PypPaperCard(
     paper: PreviousYearPaper,
     statusLabel: String,
     statusType: String,
+    sourceBadgeLabel: String? = null,
     onClick: () -> Unit
 ) {
     val semantic = LocalMedExamColors.current
@@ -256,9 +384,15 @@ private fun PypPaperCard(
                 horizontalArrangement = Arrangement.spacedBy(14.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                LabelIconPair(Icons.Rounded.Quiz, "${paper.questionIds.size} Curated PYQs")
+                LabelIconPair(
+                    Icons.Rounded.Quiz,
+                    if (sourceBadgeLabel != null) "${paper.questionIds.size} Tagged Qs" else "${paper.questionIds.size} Curated PYQs"
+                )
                 LabelIconPair(Icons.Rounded.Timer, "${paper.sectionMinutes}m / Sec")
-                LabelIconPair(Icons.Rounded.LockClock, "CBT Ready")
+                LabelIconPair(
+                    if (sourceBadgeLabel != null) Icons.Rounded.Verified else Icons.Rounded.LockClock,
+                    sourceBadgeLabel ?: "CBT Ready"
+                )
             }
         }
     }
@@ -316,7 +450,7 @@ private fun PypModeSelectionBottomSheet(
             ModeRadioCard(
                 title = "Practice Mode",
                 description = "Instant explanations, high-yield pearls & PYT links, untimed, free navigation across all questions.",
-                icon = Icons.Rounded.MenuBook,
+                icon = Icons.AutoMirrored.Rounded.MenuBook,
                 selected = selectedMode == SessionMode.PRACTICE,
                 onClick = { selectedMode = SessionMode.PRACTICE },
                 testTag = "mode_radio_practice"

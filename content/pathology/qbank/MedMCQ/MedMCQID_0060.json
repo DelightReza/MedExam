@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0060",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "pathology",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is the best anticoagulant to send sample for serum electrolyte measurement?",
+  "options": [
+    "EDTA",
+    "Lithium heparin",
+    "Sodium fluoride",
+    "Citrate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "EDTA- it is an anticoagulant that is preferred when we want to look at the morphology or we want to do any of the blood counts. Sodium fluoride - it inhibits enolase enzyme thus inhibits glycolysis process , so it is used for glucose estimation . Citrate - 3.2%Trisodium citrate - it is used for the determining the value of ESR and is also used for doing any kind of coagulation study. All the three (sodium EDTA, sodium fluoride, trisodium citrate) above use sodium. therefore, if we use any of these chemicals for the purpose of Serum Electrolyte measurement, the value of sodium and other electrolytes are going to be altered. So WHO recommends that for the purpose of Serum Electrolyte measurement we use an anticoagulant Lithium Heparin. It doesn't cause any alterations in the serum electrolytes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2017",
+    "keyPoints": [
+      "EDTA- it is an anticoagulant that is preferred when we want to look at the morphology or we want to do any of the blood counts.",
+      "Sodium fluoride - it inhibits enolase enzyme thus inhibits glycolysis process , so it is used for glucose estimation .",
+      "Citrate - 3.2%Trisodium citrate - it is used for the determining the value of ESR and is also used for doing any kind of coagulation study."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,6 +1,5 @@
 package com.medexam.app.data.remote
 
-import android.content.Context
 import com.medexam.app.data.local.*
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
@@ -9,12 +8,14 @@ import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
+import okhttp3.ConnectionPool
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.IOException
 import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicInteger
 
 data class GitHubSyncBundle(
     val version: String,
@@ -34,132 +35,31 @@ private data class QuestionIndexPointer(
 class GitHubContentService {
 
     private val client: OkHttpClient = OkHttpClient.Builder()
+        .connectionPool(ConnectionPool(24, 5, TimeUnit.MINUTES))
         .connectTimeout(15, TimeUnit.SECONDS)
         .readTimeout(25, TimeUnit.SECONDS)
         .build()
 
-    /**
-     * Loads the pre-packaged JSON content from APK assets (packaged directly from /content/)
-     * supporting:
-     *   - content/{subject}/{fmge,inicet,neetpg}/{year}/QID_*.json (via content/pyqs_index.json)
-     *   - content/{subject}/qbank/QID_*.json (via content/qbank_index.json)
-     *   - content/{subject}/flashcards/fc_*.json (via content/flashcards_index.json)
-     *   - content/papers/{fmge,inicet,neetpg}.json (via papersPaths in manifest.json)
-     * and legacy bulk packs if present.
-     */
-    suspend fun loadBundledContent(context: Context): Result<GitHubSyncBundle> = withContext(Dispatchers.IO) {
+    suspend fun fetchRemoteManifestVersion(
+        owner: String,
+        repo: String,
+        branch: String
+    ): Result<String> = withContext(Dispatchers.IO) {
         runCatching {
-            val manifestText = readAssetString(context, "manifest.json")
-            val manifest = JSONObject(manifestText)
-            val version = manifest.optString("version", "1.0.0")
-            val updatedAt = manifest.optString("updatedAt", "")
-
-            val rawQuestions = mutableListOf<CachedQuestionEntity>()
-
-            // 1. Load per-QID PYQ and QBank index files
-            val indexSpecs = listOf(
-                manifest.optString("pyqsIndexPath").ifBlank { "content/pyqs_index.json" } to "PYQ",
-                manifest.optString("qbankIndexPath").ifBlank { "content/qbank_index.json" } to "QBANK"
-            )
-            for ((rawIndexPath, defaultSource) in indexSpecs) {
-                val assetIndexPath = stripContentPrefix(rawIndexPath)
-                val indexText = runCatching { readAssetString(context, assetIndexPath) }.getOrNull() ?: continue
-                val pointers = parseQuestionIndexPointers(indexText, defaultSource)
-                for (pointer in pointers) {
-                    val assetQuestionPath = stripContentPrefix(pointer.jsonPath)
-                    if (assetQuestionPath.isBlank()) continue
-                    val qJson = runCatching { readAssetString(context, assetQuestionPath) }.getOrNull() ?: continue
-                    rawQuestions += parseQuestionsJson(
-                        rawJson = qJson,
-                        rawBase = null,
-                        defaultPackId = pointer.packId,
-                        defaultSourceType = pointer.sourceType
-                    )
-                }
-            }
-
-            // 2. Also load any legacy bulk questionPacks if listed in manifest.json
-            val packs = manifest.optJSONArray("questionPacks") ?: JSONArray()
-            for (i in 0 until packs.length()) {
-                val pack = packs.optJSONObject(i) ?: continue
-                val packId = pack.optString("id", "pack_$i")
-                val packPath = stripContentPrefix(pack.optString("path"))
-                val packSourceType = pack.optString("sourceType")
-                if (packPath.isNotBlank()) {
-                    val packText = runCatching { readAssetString(context, packPath) }.getOrNull() ?: continue
-                    rawQuestions += parseQuestionsJson(
-                        rawJson = packText,
-                        rawBase = null,
-                        defaultPackId = packId,
-                        defaultSourceType = packSourceType
-                    )
-                }
-            }
-
-            val dedupedQuestions = deduplicateQuestions(rawQuestions)
-
-            // 3. Load split exam papers via papersIndexPath (content/papers/index.json), papersPaths, or legacy papersPath
-            val paperFilePaths = LinkedHashSet<String>()
-            val papersIndexPath = stripContentPrefix(manifest.optString("papersIndexPath"))
-            if (papersIndexPath.isNotBlank()) {
-                runCatching { readAssetString(context, papersIndexPath) }
-                    .getOrNull()
-                    ?.let { paperFilePaths += parsePapersIndexPaths(it) }
-            }
-            paperFilePaths += extractManifestPaths(manifest, "papersPaths", "papersPath")
-
-            val papers = mutableListOf<CachedPaperEntity>()
-            for (rawPaperPath in paperFilePaths) {
-                val assetPaperPath = stripContentPrefix(rawPaperPath)
-                if (assetPaperPath.isBlank()) continue
-                val paperText = runCatching { readAssetString(context, assetPaperPath) }.getOrNull() ?: continue
-                papers += parsePapersJson(paperText)
-            }
-
-            // 4. Load per-file flashcards via flashcardsIndexPath or legacy monolithic flashcardsPath
-            val flashcards = mutableListOf<FlashcardEntity>()
-            val fcIndexPath = stripContentPrefix(manifest.optString("flashcardsIndexPath"))
-            if (fcIndexPath.isNotBlank()) {
-                val fcIndexText = runCatching { readAssetString(context, fcIndexPath) }.getOrNull()
-                if (fcIndexText != null) {
-                    for (fcPath in parseFlashcardIndexPaths(fcIndexText)) {
-                        val assetFcPath = stripContentPrefix(fcPath)
-                        if (assetFcPath.isBlank()) continue
-                        val fcJson = runCatching { readAssetString(context, assetFcPath) }.getOrNull() ?: continue
-                        flashcards += parseFlashcardsJson(fcJson)
-                    }
-                }
-            }
-            val legacyFlashcardsPath = stripContentPrefix(manifest.optString("flashcardsPath"))
-            if (legacyFlashcardsPath.isNotBlank()) {
-                runCatching { readAssetString(context, legacyFlashcardsPath) }
-                    .getOrNull()
-                    ?.let { flashcards += parseFlashcardsJson(it) }
-            }
-
-            val imageBankPath = stripContentPrefix(manifest.optString("imageBankPath"))
-            val explicitImages = if (imageBankPath.isNotBlank()) {
-                runCatching { parseImageBankJson(readAssetString(context, imageBankPath), rawBase = null) }
-                    .getOrDefault(emptyList())
-            } else emptyList()
-
-            val mergedImages = mergeExplicitAndDerivedImages(explicitImages, dedupedQuestions)
-
-            GitHubSyncBundle(
-                version = version,
-                updatedAt = updatedAt,
-                questions = dedupedQuestions,
-                papers = papers.distinctBy { it.id },
-                flashcards = flashcards.distinctBy { it.cardId },
-                images = mergedImages
-            )
+            val cleanOwner = owner.trim().ifBlank { "DelightReza" }
+            val cleanRepo = repo.trim().ifBlank { "MedExam" }
+            val cleanBranch = branch.trim().ifBlank { "main" }
+            val rawBase = "https://raw.githubusercontent.com/$cleanOwner/$cleanRepo/$cleanBranch"
+            val manifestText = fetchRawString("$rawBase/content/manifest.json")
+            JSONObject(manifestText).optString("version", "").trim()
         }
     }
 
     suspend fun fetchRepositoryContent(
         owner: String,
         repo: String,
-        branch: String
+        branch: String,
+        onProgress: (String) -> Unit = {}
     ): Result<GitHubSyncBundle> = withContext(Dispatchers.IO) {
         runCatching {
             val cleanOwner = owner.trim().ifBlank { "DelightReza" }
@@ -167,6 +67,7 @@ class GitHubContentService {
             val cleanBranch = branch.trim().ifBlank { "main" }
             val rawBase = "https://raw.githubusercontent.com/$cleanOwner/$cleanRepo/$cleanBranch"
 
+            onProgress("Fetching content manifest...")
             val manifestText = fetchRawString("$rawBase/content/manifest.json")
             val manifest = JSONObject(manifestText)
             val version = manifest.optString("version", "1.0.0")
@@ -175,6 +76,7 @@ class GitHubContentService {
             val rawQuestions = mutableListOf<CachedQuestionEntity>()
 
             // 1. Fetch per-QID PYQ and QBank index files concurrently if present in manifest
+            onProgress("Loading question indexes...")
             val pointers = mutableListOf<QuestionIndexPointer>()
             val indexSpecs = listOf(
                 manifest.optString("pyqsIndexPath").trimStart('/') to "PYQ",
@@ -182,20 +84,23 @@ class GitHubContentService {
             )
             for ((indexPath, defaultSource) in indexSpecs) {
                 if (indexPath.isBlank()) continue
-                val indexText = runCatching { fetchRawString("$rawBase/$indexPath") }.getOrNull() ?: continue
+                val indexText = runCatching { fetchRawString("$rawBase/$indexPath", cacheKey = version) }.getOrNull() ?: continue
                 pointers += parseQuestionIndexPointers(indexText, defaultSource)
             }
 
             if (pointers.isNotEmpty()) {
-                val semaphore = Semaphore(permits = 8)
+                val totalPointers = pointers.size
+                val completed = AtomicInteger(0)
+                onProgress("Downloading questions (0 / $totalPointers)...")
+                val semaphore = Semaphore(permits = 24)
                 val fetchedFromIndexes = coroutineScope {
                     pointers.map { pointer ->
                         async {
                             semaphore.withPermit {
                                 val cleanPath = pointer.jsonPath.trimStart('/')
-                                if (cleanPath.isBlank()) emptyList()
+                                val parsed = if (cleanPath.isBlank()) emptyList()
                                 else runCatching {
-                                    val qJson = fetchRawString("$rawBase/$cleanPath")
+                                    val qJson = fetchRawString("$rawBase/$cleanPath", cacheKey = version)
                                     parseQuestionsJson(
                                         rawJson = qJson,
                                         rawBase = rawBase,
@@ -203,6 +108,11 @@ class GitHubContentService {
                                         defaultSourceType = pointer.sourceType
                                     )
                                 }.getOrDefault(emptyList())
+                                val done = completed.incrementAndGet()
+                                if (done % 50 == 0 || done == totalPointers) {
+                                    onProgress("Downloading questions ($done / $totalPointers)...")
+                                }
+                                parsed
                             }
                         }
                     }.awaitAll().flatten()
@@ -210,7 +120,7 @@ class GitHubContentService {
                 rawQuestions += fetchedFromIndexes
             }
 
-            // 2. Fetch bulk subject questionPacks concurrently (e.g., MedMCQA Apache-2.0 subject packs)
+            // 2. Fetch bulk subject questionPacks concurrently if any are listed in manifest.json
             val packs = manifest.optJSONArray("questionPacks") ?: JSONArray()
             val packSpecs = buildList {
                 for (i in 0 until packs.length()) {
@@ -224,13 +134,14 @@ class GitHubContentService {
                 }
             }
             if (packSpecs.isNotEmpty()) {
+                onProgress("Downloading question packs...")
                 val semaphore = Semaphore(permits = 8)
                 val fetchedPacks = coroutineScope {
                     packSpecs.map { (packId, packPath, packSourceType) ->
                         async {
                             semaphore.withPermit {
                                 runCatching {
-                                    val packText = fetchRawString("$rawBase/$packPath")
+                                    val packText = fetchRawString("$rawBase/$packPath", cacheKey = version)
                                     parseQuestionsJson(
                                         rawJson = packText,
                                         rawBase = rawBase,
@@ -247,10 +158,11 @@ class GitHubContentService {
 
             val dedupedQuestions = deduplicateQuestions(rawQuestions)
 
+            onProgress("Loading papers & flashcards...")
             val paperFilePaths = LinkedHashSet<String>()
             val papersIndexPath = manifest.optString("papersIndexPath").trimStart('/')
             if (papersIndexPath.isNotBlank()) {
-                runCatching { fetchRawString("$rawBase/$papersIndexPath") }
+                runCatching { fetchRawString("$rawBase/$papersIndexPath", cacheKey = version) }
                     .getOrNull()
                     ?.let { paperFilePaths += parsePapersIndexPaths(it) }
             }
@@ -260,18 +172,18 @@ class GitHubContentService {
             for (rawPaperPath in paperFilePaths) {
                 val cleanPaperPath = rawPaperPath.trimStart('/')
                 if (cleanPaperPath.isBlank()) continue
-                val paperText = runCatching { fetchRawString("$rawBase/$cleanPaperPath") }.getOrNull() ?: continue
+                val paperText = runCatching { fetchRawString("$rawBase/$cleanPaperPath", cacheKey = version) }.getOrNull() ?: continue
                 papers += parsePapersJson(paperText)
             }
 
             val flashcards = mutableListOf<FlashcardEntity>()
             val fcIndexPath = manifest.optString("flashcardsIndexPath").trimStart('/')
             if (fcIndexPath.isNotBlank()) {
-                val fcIndexText = runCatching { fetchRawString("$rawBase/$fcIndexPath") }.getOrNull()
+                val fcIndexText = runCatching { fetchRawString("$rawBase/$fcIndexPath", cacheKey = version) }.getOrNull()
                 if (fcIndexText != null) {
                     val fcPaths = parseFlashcardIndexPaths(fcIndexText)
                     if (fcPaths.isNotEmpty()) {
-                        val semaphore = Semaphore(permits = 8)
+                        val semaphore = Semaphore(permits = 12)
                         val fetchedCards = coroutineScope {
                             fcPaths.map { path ->
                                 async {
@@ -279,7 +191,7 @@ class GitHubContentService {
                                         val cleanFcPath = path.trimStart('/')
                                         if (cleanFcPath.isBlank()) emptyList()
                                         else runCatching {
-                                            parseFlashcardsJson(fetchRawString("$rawBase/$cleanFcPath"))
+                                            parseFlashcardsJson(fetchRawString("$rawBase/$cleanFcPath", cacheKey = version))
                                         }.getOrDefault(emptyList())
                                     }
                                 }
@@ -291,14 +203,14 @@ class GitHubContentService {
             }
             val legacyFlashcardsPath = manifest.optString("flashcardsPath").trimStart('/')
             if (legacyFlashcardsPath.isNotBlank()) {
-                runCatching { fetchRawString("$rawBase/$legacyFlashcardsPath") }
+                runCatching { fetchRawString("$rawBase/$legacyFlashcardsPath", cacheKey = version) }
                     .getOrNull()
                     ?.let { flashcards += parseFlashcardsJson(it) }
             }
 
             val imageBankPath = manifest.optString("imageBankPath").trimStart('/')
             val explicitImages = if (imageBankPath.isNotBlank()) {
-                runCatching { parseImageBankJson(fetchRawString("$rawBase/$imageBankPath"), rawBase) }.getOrDefault(emptyList())
+                runCatching { parseImageBankJson(fetchRawString("$rawBase/$imageBankPath", cacheKey = version), rawBase) }.getOrDefault(emptyList())
             } else emptyList()
 
             val mergedImages = mergeExplicitAndDerivedImages(explicitImages, dedupedQuestions)
@@ -383,14 +295,6 @@ class GitHubContentService {
         }
     }
 
-    private fun readAssetString(context: Context, assetPath: String): String {
-        return context.assets.open(assetPath).bufferedReader().use { it.readText() }
-    }
-
-    private fun stripContentPrefix(path: String): String {
-        return path.trim().trimStart('/').removePrefix("content/")
-    }
-
     private fun normalizeSubjectId(raw: String): String {
         return when (raw.trim().lowercase().replace(" ", "_").replace("-", "_")) {
             "general_medicine", "med" -> "medicine"
@@ -417,7 +321,7 @@ class GitHubContentService {
                 trimmed.startsWith("drawable://", ignoreCase = true) ||
                 trimmed.startsWith("illustration://", ignoreCase = true) -> trimmed
             !rawBase.isNullOrBlank() -> "$rawBase/${trimmed.trimStart('/')}"
-            else -> "file:///android_asset/${stripContentPrefix(trimmed)}"
+            else -> null
         }
     }
 
@@ -435,7 +339,7 @@ class GitHubContentService {
                     subjectId = q.subjectId,
                     diagnosis = q.pearlTitle.ifBlank { q.topicName },
                     pearl = q.explanationSummary.take(260),
-                    examTag = "${q.examName.replace('_', ' ')} ${q.year}",
+                    examTag = if (q.year > 0) "${q.examName.replace('_', ' ')} ${q.year}" else q.examName.replace('_', ' '),
                     imageUrl = q.imageUrl.orEmpty(),
                     caption = q.imageCaption ?: q.topicName,
                     linkedQuestionId = q.id
@@ -463,8 +367,12 @@ class GitHubContentService {
         return result
     }
 
-    private fun fetchRawString(url: String): String {
-        val cacheBustedUrl = "$url?ts=${System.currentTimeMillis() / 60_000L}"
+    private fun fetchRawString(url: String, cacheKey: String? = null): String {
+        val cacheBustedUrl = if (!cacheKey.isNullOrBlank()) {
+            "$url?v=$cacheKey"
+        } else {
+            "$url?ts=${System.currentTimeMillis() / 60_000L}"
+        }
         val request = Request.Builder()
             .url(cacheBustedUrl)
             .header("Accept", "application/json")
@@ -599,7 +507,7 @@ class GitHubContentService {
                         },
                         topicName = topicName,
                         examName = obj.optString("exam", "NEET_PG").uppercase().replace("-", "_").replace(" ", "_"),
-                        year = obj.optInt("year", 2025),
+                        year = obj.optInt("year", 0),
                         repeatTagsJson = obj.optJSONArray("repeatTags")?.toString() ?: "[]",
                         formatName = normalizedFormat,
                         difficultyName = obj.optString("difficulty", "MEDIUM").uppercase(),

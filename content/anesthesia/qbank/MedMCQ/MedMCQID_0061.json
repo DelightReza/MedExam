@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0061",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "muscle_relaxants",
+  "topicName": "Muscle relaxants",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Prolonged apnea may occur in patients with a genetically determined abnormal variant of cholinesterase following intravenous administration of",
+  "options": [
+    "Pancuronium",
+    "Tubocurarine",
+    "Atracurium",
+    "Succinylcholine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Both succinylcholine and mivacurium are completely and rapidly eliminated by plasma cholinesterase. Other nondepolarizing neuromuscular blockers, such as tubocurarine, pancuronium, and atracurium, are eliminated by renal or hepatic mechanisms or by spontaneous hydrolysis (atracurium). Patients with genetically determined atypical cholinesterase may be detected by measuring the inhibition of cholinesterase by dibucaine, a local anesthetic. Dibucaine inhibits the normal enzyme about 80%, but the abnormal variant is inhibited only 20%.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle relaxants",
+    "keyPoints": [
+      "Both succinylcholine and mivacurium are completely and rapidly eliminated by plasma cholinesterase.",
+      "Other nondepolarizing neuromuscular blockers, such as tubocurarine, pancuronium, and atracurium, are eliminated by renal or hepatic mechanisms or by spontaneous hydrolysis (atracurium).",
+      "Patients with genetically determined atypical cholinesterase may be detected by measuring the inhibition of cholinesterase by dibucaine, a local anesthetic."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

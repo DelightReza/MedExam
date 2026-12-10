@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0116",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 74-year-old man has a 5-hour elective operation for repair of an abdominal aoic aneurysm. He had a small myocardial infarction 3 years earlier. In the ICU on the first postoperative day, he is hypotensive and is receiving dobutamine by continuous infusion.select the best method of physiologic monitoring necessary for the patient.",
+  "options": [
+    "Central venous catheterization",
+    "Pulmonary aery catheterization",
+    "Blood-gas monitoring",
+    "Intracranial pressure monitoring"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This patient requires pulmonary aery catheter readings to allow his physicians to assess his volume status and need for ongoing inotropic suppo. Fuhermore, the patient continues to be hypotensive and requires fuher investigation as to the etiology that would subsequently dictate treatment (volume, afterload reduction, etc). Central venous monitoring alone does not allow the physician to assess cardiac function. Miller&;s anaesthesia 9th edition p578",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "This patient requires pulmonary aery catheter readings to allow his physicians to assess his volume status and need for ongoing inotropic suppo.",
+      "Fuhermore, the patient continues to be hypotensive and requires fuher investigation as to the etiology that would subsequently dictate treatment (volume, afterload reduction, etc).",
+      "Central venous monitoring alone does not allow the physician to assess cardiac function."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0071",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are true about CRISPR cas 9 Except",
+  "options": [
+    "gRNA ensures that the Cas9 enzyme cuts at the right point in the genome",
+    "NHEJ repair & HDR pathway",
+    "C9 enzyme is used in CRISPR gene editing",
+    "All of these"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer-D. All of theseCRISPR-Cas9 was adapted from a naturally occurring genome editing system that can generate double standard Breaks (DSBs).Cas9 is the enzyme that is used most often, other enzymes (for example Cpf1) can also be used- these enzymes can can repair by homologus repair system or by non-homologous end joining in the absence of DNA template.Two general repair pathways:The efficient but error-prone non-homologous end joining (NHEJ) pathwayThe less efficient but high-fidelity homology directed repair (HDR) pathway",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Key answer: All of these"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

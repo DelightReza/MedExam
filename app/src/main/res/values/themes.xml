@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Theme.MedExam" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:colorPrimary">@color/primary</item>
@@ -9,14 +10,5 @@
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">true</item>
-    </style>
-
-    <style name="Theme.MedExam.NoActionBar" parent="Theme.MedExam">
-        <item name="android:windowActionBar">false</item>
-        <item name="android:windowNoTitle">true</item>
-    </style>
-
-    <style name="Theme.MedExam.Fullscreen" parent="Theme.MedExam.NoActionBar">
-        <item name="android:windowFullscreen">true</item>
     </style>
 </resources>

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_0106",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A patient with suspected cardiac tamponade presents to the AIIMS emergency. You are asked to monitor BP of this patient. All the following precautions should be taken except:",
+  "options": [
+    "Patient should be asked to take deep breaths",
+    "The cuff pressure should be increased to 20 mm over systolic pressure",
+    "The cuff should be slowly deflated until the first Korotkoff sound is heard only during expiration",
+    "Pulses paradoxus may not be present"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The cuff should be slowly deflated until the first Korotkoff sound is heard only during expiration(Ref: Harrison 19/e p1621, 1446 18/e p1825; Ganong 25/e p517)The cuff is slowly deflated and the paradoxical pulse is recorded from the point when first Korotkoff sound is heard only during expiration to when it is heard in both expiration and inspiration.Pulsus paradoxus:Quantified using a blood pressure cuff and stethoscope (Korotkoff sounds), by measuring the variation of the systolic pressure during expiration and inspiration.Inflate cuff until no sounds (as is normally done when taking a BP) slowly decrease cuff pressure until systolic sounds are first heard during expiration but not during inspiration, (note this reading), slowly continue decreasing the cuff pressure until sounds are heard throughout the respiratory cycle, (inspiration…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Key answer: The cuff should be slowly deflated until the first Korotkoff sound is heard only during expiration"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

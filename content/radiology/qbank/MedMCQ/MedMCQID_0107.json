@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0107",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "ultrasonography_ct_and_mri",
+  "topicName": "Ultrasonography, CT, and MRI",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An absolute contraindication of MRI is:",
+  "options": [
+    "Automatic Cardioverter-defibrillators",
+    "Prosthetic cardiac valves",
+    "Insulin pump",
+    "Cochlear implants"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Automatic Cardioverter-defibrillators MR is considered among the safest imaging modalities for patients, even at very high field strengths, more than 3-4 tesla. But Ferromagnetic objects under magnetic field can be vulnerable to 4 adverse effects: Movement (causing structural injury), Current conduction (potentially causing electrical shock), Heating (possibly causing bum injury), and Artifact generation Serious injuries can be caused by attraction of ferromagnetic objects into the magnet, which would act as missiles if brought too close to the magnet. Ferromagnetic implants, such as aneurysm clips, may torque (turn or twist) due to the magnetic field, causing damage to vessels and even death. Metallic foreign bodies in the eye have moved and caused intraocular hemorrhage.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ultrasonography, CT, and MRI",
+    "keyPoints": [
+      "Automatic Cardioverter-defibrillators MR is considered among the safest imaging modalities for patients, even at very high field strengths, more than 3-4 tesla.",
+      "Ferromagnetic implants, such as aneurysm clips, may torque (turn or twist) due to the magnetic field, causing damage to vessels and even death.",
+      "Metallic foreign bodies in the eye have moved and caused intraocular hemorrhage."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

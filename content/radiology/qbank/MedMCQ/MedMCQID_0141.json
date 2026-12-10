@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0141",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "genitourinary_radiology",
+  "topicName": "Genitourinary radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Imaging modality employed in PI-RAD repoing scheme for prostate glands is all except:-",
+  "options": [
+    "MR spectroscopy",
+    "Dynamic contrast enhancement",
+    "Diffusion weighted MRI",
+    "T2W imaging"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "PI-RADS is for prostate lesions based on multi-parametric MRI. It includes:- T2 weighted imaging for transitional zone of prostate - Diffusion weighted imaging/ADC score for peripheral zone of prostate- Dynamic contrast enhancement PI-RADS PI-RADS 1 = Very low (clinically significant cancer highly unlikely) PI-RADS 2 = Low (clinically significant cancer unlikely) PI-RADS 3 = Intermediate (clinically significant cancer equivocal) PI-RADS 4 = High (clinically significant cancer likely) PI-RADS 5 = Very high (clinically significant cancer highly likely)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genitourinary radiology",
+    "keyPoints": [
+      "PI-RADS is for prostate lesions based on multi-parametric MRI."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

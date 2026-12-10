@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0069",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the skeletal muscle relaxant of choice in liver and renal disease ?",
+  "options": [
+    "Mivacurium",
+    "Atracurium",
+    "Gallium",
+    "Vecuronium"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Atracurium is degraded by both pH and temperature dependent Hofmann elimination (autolysis) and by ester hydrolysis; it therefore does not require a dosage adjustment in patients with renal or hepatic failure. However, acidosis and severe hypothermia decrease the rate of drug metabolism and should prompt dose reduction. Mivacurium is a sho-acting benzylisoquinoline with an onset of action comparable to atracurium but with one-third its duration of action, because of rapid hydrolysis by plasma pseudocholinesterase. However, patients with renal or hepatic insufficiency may have depressed pseudocholinesterase activity leading to delayed elimination. Vecuronium is an aminosteroid compound with an intermediate duration of action. It is hepatically metabolized to three active metabolites, all of which are eliminated by the kidney.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "However, acidosis and severe hypothermia decrease the rate of drug metabolism and should prompt dose reduction.",
+      "Mivacurium is a sho-acting benzylisoquinoline with an onset of action comparable to atracurium but with one-third its duration of action, because of rapid hydrolysis by plasma pseudocholinesterase.",
+      "However, patients with renal or hepatic insufficiency may have depressed pseudocholinesterase activity leading to delayed elimination."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

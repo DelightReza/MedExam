@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0044",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "How much population falls between median and median plus one standard deviation in a normal distribution ?",
+  "options": [
+    "0.34",
+    "0.68",
+    "0.17",
+    "0.47"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "NORMAL DISTRIBUTION Shape is bilaterally symmetrical Mean = Median = Mode (coincide) 50% of all values lie above Mean (or Median or Mode) Mean + 1SD cover 68% values (Mean + 1SD cover 34% values) Mean + 2SD cover 95% values (Mean + 2SD cover 47.5% values) Mean + 3SD cover 99% values (Mean + 3SD cover 49.5% values)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: 0.34"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_0173",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calculate the deficit for a 60 kg person,with Hb - 5 g/dl add 1000 mg for iron stores.",
+  "options": [
+    "1500",
+    "2500",
+    "3500",
+    "4000"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Iron deficit = Bodyweight(kg) x 2.3 x (15 - Hb) + 1000 = 60 x 2.3 x (15 - 5) + 1000 = 2380 (close to 2500)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Iron deficit = Bodyweight(kg) x 2.3 x (15 - Hb) + 1000 = 60 x 2.3 x (15 - 5) + 1000 = 2380 (close to 2500)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

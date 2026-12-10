@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0170",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A Poly A base sequence would be most likely found at the",
+  "options": [
+    "5' end of a prokaryotic messenger RNA (mRNA)",
+    "3' end of a prokaryotic mRNA",
+    "5' end of a eukaryotic mRNA",
+    "3' end of a eukaryotic mRNA"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The addition of a poly A tail to the 3' end is one of the post-transcriptional modifications that occurs in the processing of eukaryotic messenger RNA (mRNA). A cap consisting of a guanosine derivative is attached to the 5' end. Intervening sequences (introns) are removed by splicing. All of these processing events occur in the nucleus of eukaryotes. Prokaryotic mRNA undergoes none of these modifications.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The addition of a poly A tail to the 3' end is one of the post-transcriptional modifications that occurs in the processing of eukaryotic messenger RNA (mRNA).",
+      "A cap consisting of a guanosine derivative is attached to the 5' end.",
+      "Intervening sequences (introns) are removed by splicing."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -183,7 +183,7 @@ fun MistakeNotebookScreen(
                                         color = MaterialTheme.colorScheme.secondaryContainer
                                     ) {
                                         Text(
-                                            "$subj · ${question.exam.displayName} ${question.year}",
+                                            if (question.year > 0) "$subj · ${question.exam.displayName} ${question.year}" else "$subj · ${question.exam.displayName}",
                                             style = MaterialTheme.typography.labelSmall,
                                             modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
                                         )

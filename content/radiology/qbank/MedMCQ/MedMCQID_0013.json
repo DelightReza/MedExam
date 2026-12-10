@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0013",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Density of radiograph is affected by all, except:",
+  "options": [
+    "mA",
+    "kVp",
+    "Cone angulation",
+    "Thickness of object"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Images should have optimal density and contrast to facilitate interpretation. Although milliamperage (mA), peak kilovoltage (kVp), and exposure time are crucial parameters influencing density and contrast, faulty processing can adversely affect the quality of a properly exposed radiograph. White and Pharoah, 7th ed, pg-91",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Images should have optimal density and contrast to facilitate interpretation.",
+      "White and Pharoah, 7th ed, pg-91"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

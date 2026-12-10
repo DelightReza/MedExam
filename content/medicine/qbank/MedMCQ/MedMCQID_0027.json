@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0027",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "medicine",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50 year old tall thin smoker presents with dyspnoea and palpitations. ECG was done. Diagnosis:",
+  "options": [
+    "Atrial fibrillation",
+    "Multifocal atrial tachycardia",
+    "AV nodal re-entrant tachycardia",
+    "Monomorphic VT"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Question mentions - H/o smoker first thing that comes in mind is COPD & MC arrhythmia atrial fibrillation. We first see lead II on ECG RR approx. 1.5 and more towards left 2.5. HR=300/1.5=200/min Therefore, Patient suffers from tachycardia with variable RR interval. D/D Atrial fibrillation Multifocal atrial tachycardia P wave absent P wave present Variable RR interval Therefore ruled out P wave varying amplitual and answer is MAT. Trick to solve: First check if patient has tachycardia/bradycardia RR interval Narrow QRS suggests supraventricular tachycardia COPD is the reason for multifocal atrial tachycardia due to right ventricular strain causing RV enlargement causing right axis duration. Visible P wave variable amplitude RR interval changing Narrow QRS All point towards diagnosis of multifocal atrial tachycardia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "AIIMS 2019",
+    "keyPoints": [
+      "Question mentions - H/o smoker first thing that comes in mind is COPD & MC arrhythmia atrial fibrillation.",
+      "We first see lead II on ECG RR approx.",
+      "1.5 and more towards left 2.5."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

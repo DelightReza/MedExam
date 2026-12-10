@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0076",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What does forward scatter in flow cytometry used to assess?",
+  "options": [
+    "Cell death",
+    "Cell size",
+    "Cell granules",
+    "Cell fluorescence"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Cell sizeFlow cytometry:Technique for counting, examining & soing microscopic paicles suspended in a stream of fluid.Allows simultaneous multi-parametric analysis of physical and/or chemical characteristics of single cells flowing through an optical and/or electronic detection apparatus.Measures optical & fluorescence characteristics of single cells.Direction of light & interpretation:Direction of light scattered in forward Scatter (FS):For cell size.Liver cells will have more forward scatter (FS) than dead and apoptotic cellsDirection of light scattered in side scatter (SS):For density of cells (granularity, vacuoles & membrane size).Granulocytes/monocytes have more granularity or vacuoles a more side scattering (SS).(Ref Hematology: Clinical Principles and Applications/p456).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Key answer: Cell size"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

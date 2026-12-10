@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0180",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "subjectId": "anesthesia",
+  "topicId": "intravenous_anesthetic_agents",
+  "topicName": "Intravenous Anesthetic Agents",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following intravenous anaesthetic agent pharmacokinetic does not change on renal and hepatic dysfunction -",
+  "options": [
+    "Propofol",
+    "Thiopentone",
+    "Etomidate",
+    "Ketamine"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Propofol is metabolized by liver and kidney mainly. but its metabolism exceeds hepatic blood flow, thus having extrahepatic and renal route as well. in liver and kidney dysfuction its metabolism is not delayed making its use safe.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Intravenous Anesthetic Agents",
+    "keyPoints": [
+      "Propofol is metabolized by liver and kidney mainly.",
+      "but its metabolism exceeds hepatic blood flow, thus having extrahepatic and renal route as well.",
+      "in liver and kidney dysfuction its metabolism is not delayed making its use safe."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}
