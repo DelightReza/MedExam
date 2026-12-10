@@ -1,0 +1,77 @@
+name: Import Open Medical Datasets
+
+on:
+  workflow_dispatch:
+    inputs:
+      per_subject:
+        description: 'Curated MedMCQA questions per subject (recommended: 150-500, 0 = all)'
+        required: true
+        default: '150'
+        type: string
+      bump_version:
+        description: 'Auto-increment content manifest version (triggers app refresh)'
+        required: true
+        default: true
+        type: boolean
+      custom_version:
+        description: 'Optional custom version override (e.g. 2026.12.9)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  import-datasets:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Import Curated MedMCQA Subject Packs
+        env:
+          PER_SUBJECT: ${{ inputs.per_subject }}
+        run: |
+          if ! [[ "$PER_SUBJECT" =~ ^[0-9]+$ ]]; then
+            echo "Error: per_subject must be a non-negative integer (got '$PER_SUBJECT')."
+            exit 1
+          fi
+          python3 scripts/import_open_datasets.py --per-subject "$PER_SUBJECT"
+
+      - name: Rebuild and Validate Content Indexes
+        env:
+          BUMP_VERSION: ${{ inputs.bump_version }}
+          CUSTOM_VERSION: ${{ inputs.custom_version }}
+        run: |
+          if [ -n "$CUSTOM_VERSION" ]; then
+            python3 scripts/rebuild_indexes.py --version "$CUSTOM_VERSION"
+          elif [ "$BUMP_VERSION" = "true" ]; then
+            python3 scripts/rebuild_indexes.py --bump-version
+          else
+            python3 scripts/rebuild_indexes.py
+          fi
+
+      - name: Commit and Push Imported Packs & Indexes
+        env:
+          PER_SUBJECT: ${{ inputs.per_subject }}
+        run: |
+          if [ -z "$(git status --porcelain content/)" ]; then
+            echo "No dataset or index changes to commit."
+            exit 0
+          fi
+          VERSION=$(python3 -c "import json; print(json.load(open('content/manifest.json'))['version'])")
+          TOTAL_QS=$(python3 -c "import json; print(json.load(open('content/index.json'))['totalQuestions'])")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/
+          git commit -m "chore(content): import MedMCQA packs (${PER_SUBJECT}/subject, ${TOTAL_QS} total Qs, v${VERSION}) [skip ci]"
+          git push

@@ -158,6 +158,7 @@ app/src/main/java/com/medexam/app/
 ### GitHub Actions CI/CD
 - **`.github/workflows/android.yml`**: Builds signed release APKs (`MedExam-v<versionName>.apk`) on manual `workflow_dispatch` (with optional GitHub Release creation) using repository secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, and `KEY_PASSWORD`.
 - **`.github/workflows/rebuild-indexes.yml`**: Manually runs `scripts/rebuild_indexes.py` on `workflow_dispatch` (with optional manifest version bump), validates all content pointers, and commits/pushes updated `index.json` and `manifest.json` files.
+- **`.github/workflows/import-open-datasets.yml`**: Manually runs `scripts/import_open_datasets.py` (with configurable `per_subject` count) followed by `scripts/rebuild_indexes.py`, then commits and pushes updated MedMCQA subject packs and indexes.
 
 ## Disclaimer
 
