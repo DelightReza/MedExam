@@ -1,0 +1,54 @@
+{
+  "qid": "QID_QB_DERM_001",
+  "sourceType": "QBANK",
+  "subjectId": "dermatology",
+  "topicId": "derm_vesic",
+  "topicName": "Vesiculobullous & Targetoid Lesions",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#Slides",
+    "#RepeatTopic"
+  ],
+  "stem": "A 50-year-old woman presents with painful, non-healing oral mucosal erosions followed by flaccid cutaneous bullae that rupture easily with positive Nikolsky sign. Skin biopsy shows suprabasal acantholysis ('row of tombstones' appearance) and direct immunofluorescence reveals intercellular fish-net IgG deposition. Which antigen is primarily targeted?",
+  "options": [
+    "BP180 / BP230 hemidesmosomal antigens",
+    "Desmoglein-3 (and Desmoglein-1)",
+    "Epidermal transglutaminase (IgA)",
+    "Type VII collagen in anchoring fibrils"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Pemphigus vulgaris is mediated by IgG autoantibodies against desmosomal cadherins (Desmoglein-3 in mucosa; Desmoglein-1 & 3 in mucocutaneous disease), causing suprabasal intraepidermal split, 'tombstone' basal cells, positive Nikolsky sign, and fish-net intercellular IgG on DIF.",
+  "distractorExclusions": [
+    "BP180/BP230 hemidesmosome antibodies cause Bullous Pemphigoid: tense subepidermal bullae, NEGATIVE Nikolsky sign, linear BMZ IgG/C3, oral mucosa usually spared.",
+    "Epidermal transglutaminase IgA (granular papillary tips) causes Dermatitis Herpetiformis (associated with celiac disease).",
+    "Type VII collagen autoantibodies cause Epidermolysis Bullosa Acquisita."
+  ],
+  "pearl": {
+    "title": "Pemphigus Vulgaris vs Bullous Pemphigoid",
+    "mnemonic": "Vulgaris = Flaccid + Oral + Nikolsky (+) + Fish-net IgG (Desmoglein-3); Pemphigoid = Tense + Elderly + Nikolsky (−) + Linear BMZ",
+    "keyPoints": [
+      "First-line targeted biologic for moderate-to-severe Pemphigus Vulgaris: Rituximab (anti-CD20) + corticosteroids.",
+      "Tzanck smear in Pemphigus vulgaris shows acantholytic (Tzanck) cells."
+    ],
+    "comparisonRows": [
+      [
+        "Pemphigus Vulgaris",
+        "Suprabasal split, flaccid bullae, Nikolsky +, fish-net IgG"
+      ],
+      [
+        "Bullous Pemphigoid",
+        "Subepidermal split, tense bullae, Nikolsky −, linear BMZ IgG"
+      ]
+    ]
+  },
+  "referenceCitation": "Neena Khanna Illustrated Synopsis of Dermatology, 5th Ed.",
+  "avgTimeSec": 42
+}

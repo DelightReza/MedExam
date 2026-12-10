@@ -1,0 +1,57 @@
+{
+  "qid": "QID_QB_ORTHO_001",
+  "sourceType": "QBANK",
+  "subjectId": "orthopedics",
+  "topicId": "ortho_trauma",
+  "topicName": "Fractures, Dislocations & Nerve Palsies",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic"
+  ],
+  "stem": "A 24-year-old man sustains a forearm injury showing a fracture of the proximal third of the ulna accompanied by dislocation of the radial head at the proximal radioulnar joint. What is this eponymous fracture-dislocation called?",
+  "options": [
+    "Monteggia fracture-dislocation",
+    "Galeazzi fracture-dislocation",
+    "Colles fracture",
+    "Smith fracture"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Monteggia fracture-dislocation consists of a fracture of the proximal/upper third of the ulna with dislocation of the radial head (commonly injuring the Posterior Interosseous Nerve). Remember 'MUGR': Monteggia = Ulna fracture; Galeazzi = Radius fracture!",
+  "distractorExclusions": [
+    "Galeazzi fracture-dislocation is a fracture of the distal third of the radius with disruption/dislocation of the distal radioulnar joint (DRUJ).",
+    "Colles fracture is an extra-articular distal radius fracture with dorsal angulation ('dinner-fork' deformity).",
+    "Smith fracture ('reverse Colles') has volar angulation ('garden-spade' deformity)."
+  ],
+  "pearl": {
+    "title": "Forearm Fracture Eponyms (MUGR)",
+    "mnemonic": "MUGR = Monteggia (Ulna fx + Radial head dislocation), Galeazzi (Radius fx + DRUJ dislocation)",
+    "keyPoints": [
+      "Nerve injured in Monteggia fracture: Posterior Interosseous Nerve (finger drop WITHOUT wrist drop).",
+      "In adults, both Monteggia and Galeazzi fractures require ORIF (plate fixation) — called 'fractures of necessity'."
+    ],
+    "comparisonRows": [
+      [
+        "Monteggia",
+        "Proximal Ulna fx + Radial head dislocation (PIN injury)"
+      ],
+      [
+        "Galeazzi",
+        "Distal Radius fx + DRUJ dislocation"
+      ],
+      [
+        "Colles vs Smith",
+        "Dorsal tilt (Dinner fork) vs Volar tilt (Garden spade)"
+      ]
+    ]
+  },
+  "referenceCitation": "Maheshwari Essential Orthopaedics, 7th Ed.",
+  "avgTimeSec": 34
+}

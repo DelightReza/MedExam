@@ -1,0 +1,58 @@
+{
+  "qid": "QID_QB_BIOC_001",
+  "sourceType": "QBANK",
+  "subjectId": "biochemistry",
+  "topicId": "bio_mol",
+  "topicName": "Molecular Biology & Genetics",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "INI-CET High-Yield",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic"
+  ],
+  "stem": "A 6-year-old boy develops extreme photosensitivity, freckling over sun-exposed areas, dry scaly skin, and multiple early-onset basal cell and squamous cell carcinomas. Which DNA repair mechanism is defective in Xeroderma Pigmentosum?",
+  "options": [
+    "Non-Homologous End Joining (NHEJ)",
+    "Base Excision Repair (BER)",
+    "Nucleotide Excision Repair (NER)",
+    "DNA Mismatch Repair (MMR)"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "UV radiation induces bulky pyrimidine (thymine) dimers that distort the DNA helix. These are normally removed by Nucleotide Excision Repair (UV-specific endonuclease). Defects in NER cause Xeroderma Pigmentosum.",
+  "distractorExclusions": [
+    "Base Excision Repair fixes spontaneous deamination/depurination (single damaged bases via glycosylases).",
+    "Mismatch Repair defects (MLH1, MSH2, MSH6, PMS2) cause Lynch syndrome (HNPCC).",
+    "Non-Homologous End Joining / ATM defects cause Ataxia-Telangiectasia."
+  ],
+  "pearl": {
+    "title": "DNA Repair Defects — Exam Favorites",
+    "mnemonic": "XP = NER (Pyrimidine dimers); Lynch (HNPCC) = MMR; BRCA1/2 = Homologous Recombination",
+    "keyPoints": [
+      "NER repairs bulky helix-distorting lesions (UV dimers, cisplatin adducts) in G1 phase.",
+      "Lynch syndrome shows microsatellite instability (MSI-High)."
+    ],
+    "comparisonRows": [
+      [
+        "Xeroderma Pigmentosum",
+        "Nucleotide Excision Repair (NER)"
+      ],
+      [
+        "Lynch Syndrome (HNPCC)",
+        "Mismatch Repair (MMR)"
+      ],
+      [
+        "Ataxia-Telangiectasia",
+        "ATM / Double-strand break repair"
+      ]
+    ]
+  },
+  "referenceCitation": "Lippincott Illustrated Reviews: Biochemistry, 8th Ed.",
+  "avgTimeSec": 39
+}

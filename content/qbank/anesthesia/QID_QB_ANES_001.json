@@ -1,0 +1,54 @@
+{
+  "qid": "QID_QB_ANES_001",
+  "sourceType": "QBANK",
+  "subjectId": "anesthesia",
+  "topicId": "anes_airway",
+  "topicName": "Airway Management & Inhalational Agents",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "Ten minutes after induction of general anesthesia with Succinylcholine and Sevoflurane, a 16-year-old boy develops masseter muscle rigidity, rapidly rising end-tidal CO2 (ETCO2 78 mmHg), tachycardia, hyperkalemia, and a core temperature of 40.2°C. What is the specific pathophysiologic defect and life-saving antidote?",
+  "options": [
+    "Sodium channel blockade — IV 20% Lipid Emulsion",
+    "RYR1 (Ryanodine receptor) mutation — IV Dantrolene",
+    "Pseudocholinesterase deficiency — IV Neostigmine",
+    "GABA-A receptor hypersensitivity — IV Flumazenil"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Malignant Hyperthermia is an autosomal dominant defect of the skeletal muscle sarcoplasmic reticulum Ryanodine receptor (RYR1) triggered by volatile inhalational anesthetics (Halothane, Sevoflurane, Desflurane) and Succinylcholine. Uncontrolled Ca2+ release causes hypermetabolism—the earliest sensitive sign is an unexplained rise in ETCO2! Immediate IV Dantrolene (2.5 mg/kg) blocks RYR1 Ca2+ release.",
+  "distractorExclusions": [
+    "Pseudocholinesterase deficiency causes prolonged apnea after succinylcholine without hyperthermia or rising ETCO2 (dibucaine number).",
+    "20% IV Lipid Emulsion (Intralipid) is the specific rescue therapy for Local Anesthetic Systemic Toxicity (LAST, e.g., Bupivacaine cardiotoxicity)."
+  ],
+  "pearl": {
+    "title": "Malignant Hyperthermia vs LAST",
+    "mnemonic": "MH = Earliest sign ↑ETCO2 -> IV Dantrolene (RYR1 blocker); LAST (Bupivacaine) -> 20% IV Lipid Emulsion",
+    "keyPoints": [
+      "Earliest & most sensitive sign of Malignant Hyperthermia under anesthesia: Rapid unexplained rise in ETCO2 (hypercarbia) + masseter spasm.",
+      "Safe anesthetics in MH-susceptible patients: TIVA (Propofol), Ketamine, Etomidate, Nitrous oxide, Non-depolarizing muscle relaxants, Local anesthetics."
+    ],
+    "comparisonRows": [
+      [
+        "Malignant Hyperthermia",
+        "RYR1 defect · Triggers: Succinylcholine/Volatiles · Antidote: IV Dantrolene"
+      ],
+      [
+        "LAST (Bupivacaine)",
+        "Na+ channel block · Seizures/VF · Antidote: 20% IV Lipid Emulsion"
+      ]
+    ]
+  },
+  "referenceCitation": "Miller's Anesthesia, 9th Ed.",
+  "avgTimeSec": 41
+}

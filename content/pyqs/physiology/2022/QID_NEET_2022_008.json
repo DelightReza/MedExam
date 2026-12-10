@@ -1,0 +1,54 @@
+{
+  "qid": "QID_NEET_2022_008",
+  "sourceType": "PYQ",
+  "subjectId": "physiology",
+  "topicId": "phys_renal",
+  "topicName": "Renal & Acid-Base Physiology",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "repeatTags": [
+    "NEET PG 2022",
+    "INI-CET 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#Calculations",
+    "#RepeatTopic"
+  ],
+  "stem": "A 52-year-old man with chronic watery diarrhea presents with metabolic acidosis: pH 7.26, PaCO2 28 mmHg, HCO3− 12 mEq/L, Na+ 138 mEq/L, Cl− 116 mEq/L. Calculate the anion gap and identify the acid-base disorder.",
+  "options": [
+    "Anion gap 10 — Normal Anion Gap (Hyperchloremic) Metabolic Acidosis with appropriate respiratory compensation",
+    "Anion gap 22 — High Anion Gap Metabolic Acidosis",
+    "Anion gap 10 — Uncompensated Respiratory Acidosis",
+    "Anion gap 18 — Mixed Metabolic Acidosis and Respiratory Alkalosis"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Anion Gap = Na+ − (Cl− + HCO3−) = 138 − (116 + 12) = 10 mEq/L (Normal: 8–12 mEq/L). By Winter's formula, expected PaCO2 = (1.5 × 12) + 8 ± 2 = 26 ± 2 mmHg (24–28 mmHg). Measured PaCO2 of 28 mmHg reflects appropriate respiratory compensation for hyperchloremic normal anion gap metabolic acidosis from GI bicarbonate loss.",
+  "distractorExclusions": [
+    "High anion gap (>12) occurs in MUDPILES (DKA, lactic acidosis, uremia, salicylates, methanol/ethylene glycol).",
+    "Respiratory acidosis has elevated PaCO2 (>45 mmHg) and low pH.",
+    "Measured PaCO2 (28) sits right within Winter's expected range (24–28), so there is no concomitant primary respiratory disorder."
+  ],
+  "pearl": {
+    "title": "Anion Gap & Winter's Formula",
+    "mnemonic": "HARD-UPS for Normal AG (Hyperalimentation, Acetazolamide, RTA, Diarrhea, Ureterosigmoidostomy, Pancreatic fistula, Saline)",
+    "keyPoints": [
+      "Winter's formula: Expected PaCO2 = (1.5 × HCO3−) + 8 ± 2.",
+      "Albumin correction: Add 2.5 to calculated AG for every 1 g/dL drop in serum albumin below 4 g/dL."
+    ],
+    "comparisonRows": [
+      [
+        "Normal AG (8–12)",
+        "Diarrhea, RTA (Types 1, 2, 4), Acetazolamide"
+      ],
+      [
+        "High AG (>12)",
+        "MUDPILES / GOLDMARK (DKA, Lactate, Uremia, Toxins)"
+      ]
+    ]
+  },
+  "referenceCitation": "Harrison's Principles of Internal Medicine, 21st Ed., Ch. 55",
+  "avgTimeSec": 52
+}

@@ -1,0 +1,58 @@
+{
+  "qid": "QID_INI_2024_005",
+  "sourceType": "PYQ",
+  "subjectId": "anesthesia",
+  "topicId": "anes_airway",
+  "topicName": "Airway Management & Inhalational Agents",
+  "exam": "INI_CET",
+  "year": 2024,
+  "repeatTags": [
+    "INI-CET May 2024",
+    "NEET PG 2023",
+    "FMGE 2024"
+  ],
+  "format": "IMAGE_BASED",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#Instruments",
+    "#RepeatTopic"
+  ],
+  "stem": "Identify the airway instrument shown. While performing direct laryngoscopy with this curved blade in an adult patient, where should the tip of the blade be positioned to lift the epiglottis indirectly?",
+  "options": [
+    "Posterior surface of the epiglottis",
+    "Vallecula (glossoepiglottic fold)",
+    "Pyriform fossa",
+    "Cricoid cartilage"
+  ],
+  "correctOptionIndex": 1,
+  "imageUrl": "illustration://LARYNGOSCOPE_MACINTOSH",
+  "imageModality": "INSTRUMENTS",
+  "imageCaption": "Curved Macintosh laryngoscope blade used for adult direct laryngoscopy",
+  "explanationSummary": "The curved Macintosh blade tip is advanced into the vallecula (between the base of tongue and anterior surface of epiglottis) to apply tension on the hyoepiglottic ligament and indirectly elevate the epiglottis, exposing the glottic opening.",
+  "distractorExclusions": [
+    "The straight Miller blade is placed posterior to the epiglottis to lift it directly (preferred in infants due to floppy omega-shaped epiglottis).",
+    "Inserting into the pyriform fossa risks mucosal injury and superior laryngeal nerve damage.",
+    "Cricoid pressure (Sellick maneuver) is applied externally, not with the blade tip."
+  ],
+  "pearl": {
+    "title": "Macintosh vs Miller Laryngoscope Blades",
+    "mnemonic": "Macintosh = Curved -> Vallecula (Indirect lift); Miller = Straight -> Posterior epiglottis (Direct lift)",
+    "keyPoints": [
+      "Gold standard confirmation of endotracheal intubation: Waveform capnography (persistent ETCO2 trace).",
+      "Most common cause of laryngeal trauma during intubation: overly aggressive lifting/levering on upper incisors."
+    ],
+    "comparisonRows": [
+      [
+        "Macintosh Blade",
+        "Curved — tip in vallecula — adults"
+      ],
+      [
+        "Miller Blade",
+        "Straight — lifts epiglottis directly — infants/children"
+      ]
+    ]
+  },
+  "referenceCitation": "Miller's Anesthesia, 9th Ed. & Ajay Yadav Short Textbook of Anesthesia",
+  "avgTimeSec": 36
+}

@@ -1,0 +1,54 @@
+{
+  "qid": "QID_QB_RAD_001",
+  "sourceType": "QBANK",
+  "subjectId": "radiology",
+  "topicId": "rad_chest",
+  "topicName": "Chest, Neuro & Contrast Imaging",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#InvestigationOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 25-year-old man hit over the right temporal bone by a cricket ball loses consciousness briefly, recovers completely for 3 hours ('lucid interval'), and then rapidly deteriorates with a blown right pupil and left hemiparesis. Non-contrast CT head shows a hyperdense biconvex (lentiform) extra-axial collection that does NOT cross cranial suture lines. What is the most likely ruptured vessel?",
+  "options": [
+    "Anterior Communicating Artery aneurysm (Subarachnoid Hemorrhage)",
+    "Lenticulostriate Arteries (Intraparenchymal Hemorrhage)",
+    "Middle Meningeal Artery (Extradural Hematoma)",
+    "Cortical Bridging Veins (Subdural Hematoma)"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Extradural (Epidural) Hematoma classically follows pterion / temporal bone fracture lacerating the Middle Meningeal Artery. On NCCT head it appears as a hyperdense biconvex (lens-shaped) lesion bounded by periosteal dura at suture lines (does NOT cross sutures, CAN cross midline/falx).",
+  "distractorExclusions": [
+    "Bridging vein rupture causes Subdural Hematoma: crescentic (concave) lesion that CROSSES suture lines but does NOT cross dural reflections (falx/tentorium).",
+    "Anterior communicating artery aneurysm rupture causes Subarachnoid Hemorrhage (hyperdense blood in basal cisterns/Sylvian fissures, thunderclap headache)."
+  ],
+  "pearl": {
+    "title": "EDH vs SDH on Non-Contrast CT Head",
+    "mnemonic": "EDH = Biconvex (Lemon), MMA, Lucid interval, Stopped by Sutures; SDH = Crescent (Banana), Bridging veins, Crosses Sutures",
+    "keyPoints": [
+      "Initial investigation of choice for acute head trauma / suspected intracranial bleed: Non-Contrast CT (NCCT) Head.",
+      "Uncal herniation compresses ipsilateral CN III (blown pupil) and cerebral peduncle (contralateral hemiparesis)."
+    ],
+    "comparisonRows": [
+      [
+        "Epidural (EDH)",
+        "Biconvex (Lemon) · Middle Meningeal Artery · Does NOT cross sutures"
+      ],
+      [
+        "Subdural (SDH)",
+        "Crescentic (Banana) · Bridging Veins · Crosses sutures"
+      ]
+    ]
+  },
+  "referenceCitation": "Sutton's Textbook of Radiology & Imaging & Bailey & Love 28th Ed.",
+  "avgTimeSec": 36
+}

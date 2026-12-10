@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2024_001",
+  "sourceType": "PYQ",
+  "subjectId": "surgery",
+  "topicId": "surg_gi",
+  "topicName": "GIT, Hepatobiliary & Instruments",
+  "exam": "NEET_PG",
+  "year": 2024,
+  "repeatTags": [
+    "NEET PG 2024",
+    "INI-CET Nov 2023",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A 72-year-old woman with a history of chronic gallstones presents with bilious vomiting, colicky abdominal pain, and obstipation. Abdominal radiograph demonstrates dilated small bowel loops, air in the biliary tree (pneumobilia), and an ectopic calcified shadow in the right iliac fossa. What is this classic triad called and where is the most common site of impaction?",
+  "options": [
+    "Rigler's triad — Terminal ileum (ileocecal valve)",
+    "Saint's triad — Duodenal bulb (Bouveret syndrome)",
+    "Reynold's pentad — Mid-jejunum",
+    "Charcot's triad — Ampulla of Vater"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Gallstone ileus results from a cholecystoduodenal fistula allowing a large gallstone (>2.5 cm) to enter the bowel and cause mechanical obstruction—most commonly at the narrowest point, the terminal ileum / ileocecal valve. Its radiological hallmark is Rigler's triad: Pneumobilia + Small bowel obstruction + Ectopic gallstone.",
+  "distractorExclusions": [
+    "Charcot's triad (fever, jaundice, RUQ pain) defines acute ascending cholangitis.",
+    "Saint's triad is the association of gallstones, hiatal hernia, and colonic diverticulosis; Bouveret syndrome is gastric outlet obstruction from a stone impacted in the duodenum.",
+    "Reynold's pentad adds hypotension and altered mental status to Charcot's triad in suppurative cholangitis."
+  ],
+  "pearl": {
+    "title": "Biliary & GI Triads High-Yield Comparison",
+    "mnemonic": "Rigler's Triad = P-O-S (Pneumobilia, Obstruction, Stone ectopic)",
+    "keyPoints": [
+      "Management of gallstone ileus: Enterolithotomy (milk stone proximally to healthy bowel and extract) — avoid one-stage fistula repair in elderly high-risk patients.",
+      "Bouveret syndrome: Gallstone impacted in duodenum/pylorus causing gastric outlet obstruction."
+    ],
+    "comparisonRows": [
+      [
+        "Rigler's Triad",
+        "Pneumobilia + SBO + Ectopic gallstone (Gallstone ileus)"
+      ],
+      [
+        "Charcot's Triad",
+        "Fever + Jaundice + RUQ pain (Cholangitis)"
+      ],
+      [
+        "Saint's Triad",
+        "Cholelithiasis + Diverticulosis + Hiatal hernia"
+      ]
+    ]
+  },
+  "referenceCitation": "Bailey & Love's Short Practice of Surgery, 28th Ed.",
+  "avgTimeSec": 44
+}

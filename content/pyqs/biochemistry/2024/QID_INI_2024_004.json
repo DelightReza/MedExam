@@ -1,0 +1,63 @@
+{
+  "qid": "QID_INI_2024_004",
+  "sourceType": "PYQ",
+  "subjectId": "biochemistry",
+  "topicId": "bio_metab",
+  "topicName": "Inborn Errors & Enzymes",
+  "exam": "INI_CET",
+  "year": 2024,
+  "repeatTags": [
+    "INI-CET May 2024",
+    "NEET PG 2023",
+    "FMGE 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "A 5-month-old infant presents with severe fasting hypoglycemia, lactic acidosis, hyperuricemia, hyperlipidemia, and massive hepatomegaly with a 'doll-like' face. Administration of glucagon fails to increase blood glucose levels. Which enzyme is deficient?",
+  "options": [
+    "Acid alpha-1,4-glucosidase (acid maltase)",
+    "Debranching enzyme (alpha-1,6-glucosidase)",
+    "Muscle glycogen phosphorylase",
+    "Glucose-6-phosphatase"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Von Gierke disease (Glycogen Storage Disease Type Ia) is caused by Glucose-6-phosphatase deficiency. Because both glycogenolysis and gluconeogenesis require G6Pase to release free glucose from liver, patients suffer severe fasting hypoglycemia, lactic acidosis, hyperuricemia, hypertriglyceridemia, and renomegaly/hepatomegaly.",
+  "distractorExclusions": [
+    "Acid alpha-1,4-glucosidase deficiency causes Pompe disease (GSD Type II): cardiomegaly, macroglossia, hypotonia, NO hypoglycemia.",
+    "Debranching enzyme deficiency causes Cori disease (GSD Type III): milder fasting hypoglycemia with NORMAL blood lactate.",
+    "Muscle phosphorylase deficiency causes McArdle disease (GSD Type V): painful exercise cramps, myoglobinuria, second-wind phenomenon."
+  ],
+  "pearl": {
+    "title": "Glycogen Storage Diseases High-Yield Map",
+    "mnemonic": "Very Poor Carbohydrate Metabolism = Von Gierke (I), Pompe (II), Cori (III), McArdle (V)",
+    "keyPoints": [
+      "Von Gierke (I): Severe hypoglycemia + Lactic acidosis + Hyperuricemia + Hyperlipidemia; kidneys enlarged.",
+      "Pompe (II): Lysosomal enzyme defect ('Pompe trashes the Pump' -> fatal hypertrophic cardiomyopathy).",
+      "McArdle (V): Flat venous lactate curve on ischemic forearm exercise test."
+    ],
+    "comparisonRows": [
+      [
+        "Type I (Von Gierke)",
+        "Glucose-6-phosphatase — Hypoglycemia + Lactic acidosis"
+      ],
+      [
+        "Type II (Pompe)",
+        "Lysosomal acid maltase — Cardiomegaly + Hypotonia"
+      ],
+      [
+        "Type III (Cori)",
+        "Debranching enzyme — Milder, normal lactate"
+      ],
+      [
+        "Type V (McArdle)",
+        "Myophosphorylase — Exercise cramps + Second wind"
+      ]
+    ]
+  },
+  "referenceCitation": "Harper's Illustrated Biochemistry, 32nd Ed., Ch. 18",
+  "avgTimeSec": 46
+}

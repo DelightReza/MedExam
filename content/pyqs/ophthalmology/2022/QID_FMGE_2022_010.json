@@ -1,0 +1,58 @@
+{
+  "qid": "QID_FMGE_2022_010",
+  "sourceType": "PYQ",
+  "subjectId": "ophthalmology",
+  "topicId": "oph_retina",
+  "topicName": "Retina & Neuro-Ophthalmology",
+  "exam": "FMGE",
+  "year": 2022,
+  "repeatTags": [
+    "FMGE Dec 2022",
+    "NEET PG 2021",
+    "INI-CET 2021"
+  ],
+  "format": "IMAGE_BASED",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 66-year-old hypertensive male with atrial fibrillation develops sudden, painless, profound monocular vision loss in the right eye. Fundoscopy shows diffuse retinal pallor with a prominent cherry-red spot at the macula and cattle-trucking of retinal arterioles. What is the diagnosis?",
+  "options": [
+    "Central Retinal Artery Occlusion (CRAO)",
+    "Central Retinal Vein Occlusion (CRVO)",
+    "Rhegmatogenous Retinal Detachment",
+    "Non-arteritic Anterior Ischemic Optic Neuropathy"
+  ],
+  "correctOptionIndex": 0,
+  "imageUrl": "illustration://CHERRY_RED_SPOT_FUNDUS",
+  "imageModality": "OPHTHAL_ENT",
+  "imageCaption": "Fundus schematic demonstrating pale edematous retina with central foveal cherry-red spot",
+  "explanationSummary": "CRAO causes sudden painless profound vision loss with a relative afferent pupillary defect (RAPD), pale ischemic inner retina, box-carring (cattle-trucking) of blood column, and a cherry-red spot at the fovea (where thin retina allows underlying choroidal vasculature to shine through).",
+  "distractorExclusions": [
+    "CRVO shows 'blood and thunder' fundus (diffuse flame hemorrhages, dilated tortuous veins, optic disc edema).",
+    "Retinal detachment presents with photopsia, floaters, and a curtain descending over vision.",
+    "NAION presents with altitudinal visual field defect and sectorial optic disc swelling, not a cherry-red spot."
+  ],
+  "pearl": {
+    "title": "Cherry-Red Spot Differential & CRAO Management",
+    "mnemonic": "CRAO = Cherry Red Spot; CRVO = Blood & Thunder; Immediate ocular massage + acetazolamide",
+    "keyPoints": [
+      "Storage diseases with cherry-red spot: Tay-Sachs, Niemann-Pick, GM1 gangliosidosis, Gaucher, Metachromatic leukodystrophy.",
+      "Hollenhorst plaque (cholesterol embolus from carotid artery) is the commonest embolic cause of CRAO."
+    ],
+    "comparisonRows": [
+      [
+        "CRAO Fundus",
+        "Pale retina + Cherry-red spot + Cattle-trucking"
+      ],
+      [
+        "CRVO Fundus",
+        "Blood & thunder hemorrhages + Tortuous veins"
+      ]
+    ]
+  },
+  "referenceCitation": "Parsons' Diseases of the Eye, 23rd Ed.",
+  "avgTimeSec": 37
+}

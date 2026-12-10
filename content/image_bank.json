@@ -1,0 +1,100 @@
+{
+  "images": [
+    {
+      "id": "ibq_xray_pneumothorax",
+      "title": "Right Tension Pneumothorax",
+      "modality": "RADIOLOGY",
+      "subjectId": "radiology",
+      "diagnosis": "Tension Pneumothorax (ATLS Emergency)",
+      "pearl": "Hyperlucent hemithorax with visceral pleural line & contralateral mediastinal shift. Immediate needle decompression at 4th/5th ICS anterior/mid-axillary line (adults) followed by ICD.",
+      "examTag": "FMGE 2024 · NEET PG",
+      "imageUrl": "content/pyqs/radiology/2024/media/QIDMedis_FMGE_2024_006_1.jpg",
+      "caption": "Chest X-ray showing hyperlucent right hemithorax and mediastinal shift",
+      "linkedQuestionId": "QID_FMGE_2024_006"
+    },
+    {
+      "id": "ibq_ecg_stemi",
+      "title": "Acute Anterior Wall STEMI",
+      "modality": "ECG",
+      "subjectId": "medicine",
+      "diagnosis": "LAD Occlusion — Anterior Wall STEMI",
+      "pearl": "Convex ST-elevation in precordial leads V1–V4 with reciprocal inferior depression. Primary PCI within 90–120 min is preferred over fibrinolysis.",
+      "examTag": "INI-CET 2024 · NEET PG",
+      "imageUrl": "content/pyqs/medicine/2024/media/QIDMedis_INI_2024_002_1.jpg",
+      "caption": "12-lead ECG demonstrating marked ST elevation in V1–V4",
+      "linkedQuestionId": "QID_INI_2024_002"
+    },
+    {
+      "id": "ibq_path_hodgkin",
+      "title": "Classic Reed-Sternberg Cell",
+      "modality": "PATHOLOGY",
+      "subjectId": "pathology",
+      "diagnosis": "Classic Hodgkin Lymphoma (Owl-Eye RS Cell)",
+      "pearl": "Binucleated mirror-image giant cell with eosinophilic nucleoli. Immunophenotype: CD15+, CD30+, PAX5(weak)+, CD45−, CD20−.",
+      "examTag": "INI-CET 2025 · NEET PG",
+      "imageUrl": "content/pyqs/pathology/2025/media/QIDMedis_INI_2025_001_1.jpg",
+      "caption": "H&E lymph node showing classic binucleated Reed-Sternberg cell",
+      "linkedQuestionId": "QID_INI_2025_001"
+    },
+    {
+      "id": "ibq_derm_em",
+      "title": "Concentric Targetoid (Iris) Lesions",
+      "modality": "DERMATOLOGY",
+      "subjectId": "dermatology",
+      "diagnosis": "Erythema Multiforme Minor (HSV-1 #1 Trigger)",
+      "pearl": "Raised 3-zone concentric target lesions on palms, soles, and extensors with mucosal sparing. Most commonly triggered by Herpes Simplex Virus.",
+      "examTag": "INI-CET 2023 · FMGE",
+      "imageUrl": "content/pyqs/dermatology/2023/media/QIDMedis_INI_2023_008_1.jpg",
+      "caption": "Palmar three-zone target (iris) plaques characteristic of Erythema Multiforme",
+      "linkedQuestionId": "QID_INI_2023_008"
+    },
+    {
+      "id": "ibq_inst_macintosh",
+      "title": "Macintosh Curved Laryngoscope",
+      "modality": "INSTRUMENTS",
+      "subjectId": "anesthesia",
+      "diagnosis": "Macintosh Blade — Placed in Vallecula",
+      "pearl": "Curved blade tip sits in the vallecula to indirectly lift the epiglottis via the hyoepiglottic ligament (adult intubation). Straight Miller blade lifts epiglottis directly (infants).",
+      "examTag": "INI-CET 2024 · FMGE",
+      "imageUrl": "illustration://LARYNGOSCOPE_MACINTOSH",
+      "caption": "Curved Macintosh laryngoscope blade for adult airway management",
+      "linkedQuestionId": "QID_INI_2024_005"
+    },
+    {
+      "id": "ibq_inst_kocher",
+      "title": "Kocher's Toothed Artery Forceps",
+      "modality": "INSTRUMENTS",
+      "subjectId": "surgery",
+      "diagnosis": "Kocher's Hemostatic Forceps (1×2 Tip Tooth)",
+      "pearl": "Transverse jaw serrations with interlocking terminal tooth for tough fascia, thyroid pedicle, and obstetric ARM. Never use on bowel or nerves.",
+      "examTag": "NEET PG 2023 · FMGE",
+      "imageUrl": "illustration://KOCHERS_FORCEPS",
+      "caption": "Kocher's forceps with transverse serrations and single terminal interlocking tooth",
+      "linkedQuestionId": "QID_NEET_2023_005"
+    },
+    {
+      "id": "ibq_oph_crao",
+      "title": "Macular Cherry-Red Spot Fundus",
+      "modality": "OPHTHAL_ENT",
+      "subjectId": "ophthalmology",
+      "diagnosis": "Central Retinal Artery Occlusion (CRAO)",
+      "pearl": "Sudden painless monocular vision loss, RAPD, pale ischemic retina, cattle-trucking of arterioles, and foveal cherry-red spot.",
+      "examTag": "FMGE 2022 · NEET PG",
+      "imageUrl": "illustration://CHERRY_RED_SPOT_FUNDUS",
+      "caption": "Fundus schematic with pale ischemic retina and foveal cherry-red spot",
+      "linkedQuestionId": "QID_FMGE_2022_010"
+    },
+    {
+      "id": "ibq_ent_aom",
+      "title": "Bulging Hyperemic Tympanic Membrane",
+      "modality": "OPHTHAL_ENT",
+      "subjectId": "ent",
+      "diagnosis": "Acute Otitis Media (S. pneumoniae #1)",
+      "pearl": "Erythematous, opaque, bulging eardrum with lost cone of light and reduced pneumatic mobility. First-line drug: High-dose oral Amoxicillin.",
+      "examTag": "NEET PG 2024 · FMGE",
+      "imageUrl": "illustration://TYMPANIC_MEMBRANE_AOM",
+      "caption": "Otoscopy showing hyperemic bulging tympanic membrane in Acute Otitis Media",
+      "linkedQuestionId": "QID_NEET_2024_003"
+    }
+  ]
+}

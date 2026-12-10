@@ -1,0 +1,596 @@
+{
+  "version": "2026.12.4",
+  "updatedAt": "2026-12-09T17:24:00Z",
+  "sourceType": "PYQ",
+  "totalQuestions": 26,
+  "questions": [
+    {
+      "qid": "QID_FMGE_2025_002",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "anatomy",
+      "topicId": "anat_neuro",
+      "topicName": "Neuroanatomy & Cranial Nerves",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/anatomy/2025/QID_FMGE_2025_002.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#MostCommon"
+      ],
+      "repeatTags": [
+        "FMGE Jan 2025",
+        "FMGE Dec 2022",
+        "NEET PG 2021"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2025_001",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "medicine",
+      "topicId": "med_wilson",
+      "topicName": "Wilson's Disease & Hepatology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/medicine/2025/QID_FMGE_2025_001.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#DrugOfChoice"
+      ],
+      "repeatTags": [
+        "FMGE Jan 2025",
+        "NEET PG 2023",
+        "INI-CET May 2022"
+      ]
+    },
+    {
+      "qid": "QID_INI_2025_001",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "pathology",
+      "topicId": "path_heme",
+      "topicName": "Hematopathology & Lymphomas",
+      "format": "IMAGE_BASED",
+      "difficulty": "MEDIUM",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/pathology/2025/QID_INI_2025_001.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#Slides",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET May 2025",
+        "INI-CET Nov 2023",
+        "NEET PG 2022"
+      ]
+    },
+    {
+      "qid": "QID_INI_2024_005",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2024,
+      "subjectId": "anesthesia",
+      "topicId": "anes_airway",
+      "topicName": "Airway Management & Inhalational Agents",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/anesthesia/2024/QID_INI_2024_005.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#Instruments",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET May 2024",
+        "NEET PG 2023",
+        "FMGE 2024"
+      ]
+    },
+    {
+      "qid": "QID_INI_2024_004",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2024,
+      "subjectId": "biochemistry",
+      "topicId": "bio_metab",
+      "topicName": "Inborn Errors & Enzymes",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/biochemistry/2024/QID_INI_2024_004.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET May 2024",
+        "NEET PG 2023",
+        "FMGE 2022"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2024_003",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2024,
+      "subjectId": "ent",
+      "topicId": "ent_ear",
+      "topicName": "Otology & Hearing Disorders",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/ent/2024/QID_NEET_2024_003.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#MostCommon"
+      ],
+      "repeatTags": [
+        "NEET PG 2024",
+        "FMGE 2023",
+        "INI-CET 2022"
+      ]
+    },
+    {
+      "qid": "QID_INI_2024_002",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2024,
+      "subjectId": "medicine",
+      "topicId": "med_cardio",
+      "topicName": "Cardiology & Acute Coronary Syndromes",
+      "format": "IMAGE_BASED",
+      "difficulty": "MEDIUM",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/medicine/2024/QID_INI_2024_002.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#InvestigationOfChoice"
+      ],
+      "repeatTags": [
+        "INI-CET Nov 2024",
+        "NEET PG 2024",
+        "FMGE 2023"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2024_004",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2024,
+      "subjectId": "obgyn",
+      "topicId": "obg_obs",
+      "topicName": "High-Risk Obstetrics & Labor",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/obgyn/2024/QID_FMGE_2024_004.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE Jul 2024",
+        "FMGE Dec 2021",
+        "NEET PG 2023"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2024_002",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2024,
+      "subjectId": "orthopedics",
+      "topicId": "ortho_trauma",
+      "topicName": "Fractures, Dislocations & Nerve Palsies",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/orthopedics/2024/QID_NEET_2024_002.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#MostCommon",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG 2024",
+        "FMGE Jul 2024",
+        "INI-CET 2022"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2024_003",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2024,
+      "subjectId": "pharmacology",
+      "topicId": "pharm_antimic",
+      "topicName": "Antimicrobials & Chemotherapy",
+      "format": "ONE_LINER",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/pharmacology/2024/QID_FMGE_2024_003.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE Jul 2024",
+        "NEET PG 2022"
+      ]
+    },
+    {
+      "qid": "QID_INI_2024_003",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2024,
+      "subjectId": "physiology",
+      "topicId": "phys_cvs",
+      "topicName": "Cardiovascular & Cardiac Cycle",
+      "format": "MULTIPLE_TRUE_FALSE",
+      "difficulty": "HARD",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/physiology/2024/QID_INI_2024_003.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET Nov 2024",
+        "AIIMS Nov 2019"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2024_005",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2024,
+      "subjectId": "psm",
+      "topicId": "psm_epi",
+      "topicName": "Epidemiology & Biostatistics",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/psm/2024/QID_FMGE_2024_005.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#RecentUpdates"
+      ],
+      "repeatTags": [
+        "FMGE Jul 2024",
+        "FMGE Jan 2023",
+        "INI-CET 2022"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2024_006",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2024,
+      "subjectId": "radiology",
+      "topicId": "rad_chest",
+      "topicName": "Chest, Neuro & Contrast Imaging",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/radiology/2024/QID_FMGE_2024_006.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#InvestigationOfChoice"
+      ],
+      "repeatTags": [
+        "FMGE Jul 2024",
+        "NEET PG 2024",
+        "INI-CET 2023"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2024_001",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2024,
+      "subjectId": "surgery",
+      "topicId": "surg_gi",
+      "topicName": "GIT, Hepatobiliary & Instruments",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/surgery/2024/QID_NEET_2024_001.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#InvestigationOfChoice"
+      ],
+      "repeatTags": [
+        "NEET PG 2024",
+        "INI-CET Nov 2023",
+        "FMGE 2023"
+      ]
+    },
+    {
+      "qid": "QID_INI_2023_007",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2023,
+      "subjectId": "anatomy",
+      "topicId": "anat_embryo",
+      "topicName": "Embryology & Pharyngeal Arches",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/anatomy/2023/QID_INI_2023_007.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET Nov 2023",
+        "FMGE 2024",
+        "NEET PG 2022"
+      ]
+    },
+    {
+      "qid": "QID_INI_2023_008",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2023,
+      "subjectId": "dermatology",
+      "topicId": "derm_vesic",
+      "topicName": "Vesiculobullous & Targetoid Lesions",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/dermatology/2023/QID_INI_2023_008.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#MostCommon",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET May 2023",
+        "NEET PG 2023",
+        "FMGE 2023"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2023_007",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2023,
+      "subjectId": "forensic",
+      "topicId": "fmt_tox",
+      "topicName": "Toxicology & Antidotes",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/forensic/2023/QID_FMGE_2023_007.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE Dec 2023",
+        "FMGE Jun 2022",
+        "NEET PG 2021"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2023_008",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2023,
+      "subjectId": "microbiology",
+      "topicId": "micro_viro",
+      "topicName": "Virology, Mycology & Parasitology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/microbiology/2023/QID_FMGE_2023_008.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#MostCommon"
+      ],
+      "repeatTags": [
+        "FMGE Dec 2023",
+        "NEET PG 2022"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2023_006",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2023,
+      "subjectId": "obgyn",
+      "topicId": "obg_gyn",
+      "topicName": "Gynecologic Oncology & Contraception",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/obgyn/2023/QID_NEET_2023_006.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RecentUpdates",
+        "#InvestigationOfChoice"
+      ],
+      "repeatTags": [
+        "NEET PG 2023",
+        "INI-CET May 2023",
+        "FMGE 2023"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2023_009",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2023,
+      "subjectId": "pediatrics",
+      "topicId": "peds_nutr",
+      "topicName": "Nutrition & Pediatric Infections",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/pediatrics/2023/QID_FMGE_2023_009.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE Dec 2023",
+        "INI-CET 2022",
+        "NEET PG 2023"
+      ]
+    },
+    {
+      "qid": "QID_INI_2023_006",
+      "sourceType": "PYQ",
+      "exam": "INI_CET",
+      "year": 2023,
+      "subjectId": "pharmacology",
+      "topicId": "pharm_ans",
+      "topicName": "Autonomic & Cardiovascular Drugs",
+      "format": "MULTIPLE_TRUE_FALSE",
+      "difficulty": "HARD",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/pharmacology/2023/QID_INI_2023_006.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#DrugOfChoice"
+      ],
+      "repeatTags": [
+        "INI-CET Nov 2023",
+        "NEET PG 2022"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2023_004",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2023,
+      "subjectId": "psychiatry",
+      "topicId": "psych_mood",
+      "topicName": "Psychotic, Mood & Substance Disorders",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/psychiatry/2023/QID_NEET_2023_004.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG 2023",
+        "INI-CET 2024",
+        "FMGE 2023"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2023_005",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2023,
+      "subjectId": "surgery",
+      "topicId": "surg_gi",
+      "topicName": "GIT, Hepatobiliary & Instruments",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/surgery/2023/QID_NEET_2023_005.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#Instruments",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG 2023",
+        "FMGE 2024"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2022_007",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2022,
+      "subjectId": "medicine",
+      "topicId": "med_neuro",
+      "topicName": "Neurology & Endocrinology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/medicine/2022/QID_NEET_2022_007.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#DrugOfChoice"
+      ],
+      "repeatTags": [
+        "NEET PG 2022",
+        "FMGE 2023",
+        "INI-CET 2023"
+      ]
+    },
+    {
+      "qid": "QID_FMGE_2022_010",
+      "sourceType": "PYQ",
+      "exam": "FMGE",
+      "year": 2022,
+      "subjectId": "ophthalmology",
+      "topicId": "oph_retina",
+      "topicName": "Retina & Neuro-Ophthalmology",
+      "format": "IMAGE_BASED",
+      "difficulty": "EASY",
+      "hasMedia": true,
+      "jsonPath": "content/pyqs/ophthalmology/2022/QID_FMGE_2022_010.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#RepeatTopic",
+        "#MostCommon"
+      ],
+      "repeatTags": [
+        "FMGE Dec 2022",
+        "NEET PG 2021",
+        "INI-CET 2021"
+      ]
+    },
+    {
+      "qid": "QID_NEET_2022_008",
+      "sourceType": "PYQ",
+      "exam": "NEET_PG",
+      "year": 2022,
+      "subjectId": "physiology",
+      "topicId": "phys_renal",
+      "topicName": "Renal & Acid-Base Physiology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/pyqs/physiology/2022/QID_NEET_2022_008.json",
+      "highYieldTags": [
+        "#PYQ",
+        "#Calculations",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG 2022",
+        "INI-CET 2023"
+      ]
+    }
+  ]
+}

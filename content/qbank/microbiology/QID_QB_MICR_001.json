@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_MICR_001",
+  "sourceType": "QBANK",
+  "subjectId": "microbiology",
+  "topicId": "micro_bact",
+  "topicName": "Systemic Bacteriology",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "FMGE High-Yield",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MostCommon",
+    "#Slides"
+  ],
+  "stem": "A 6-year-old unvaccinated child presents with sore throat, low-grade fever, bull-neck cervical lymphadenopathy, and a firmly adherent grayish-white tonsillar pseudomembrane that bleeds on scraping. Albert staining of a throat swab demonstrates green bacilli with bluish-black metachromatic granules arranged in Chinese-letter patterns. What is the mechanism of action of the exotoxin produced?",
+  "options": [
+    "ADP-ribosylation of Elongation Factor-2 (EF-2) inhibiting protein synthesis",
+    "Inactivation of 60S ribosomal subunit (Shiga-like)",
+    "Cleavage of SNARE proteins blocking acetylcholine release",
+    "Activation of Gs protein increasing intracellular cAMP"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Corynebacterium diphtheriae produces diphtheria toxin (encoded by beta-prophage) which inactivates Elongation Factor-2 (EF-2) via ADP-ribosylation, halting protein synthesis and causing pseudomembrane formation, myocarditis, and palatal palsy. Pseudomonas aeruginosa Exotoxin A shares the exact same EF-2 mechanism.",
+  "distractorExclusions": [
+    "60S ribosome cleavage is the mechanism of Shiga toxin and EHEC Shiga-like toxin.",
+    "SNARE protein cleavage is caused by Botulinum and Tetanus toxins.",
+    "Gs activation increasing cAMP is the mechanism of Cholera toxin and ETEC heat-labile toxin."
+  ],
+  "pearl": {
+    "title": "Bacterial Exotoxin Mechanisms",
+    "mnemonic": "EF-2 Inactivators = Diphtheria + Pseudomonas Exotoxin A; Media = Loeffler's serum slope (fastest) & Potassium tellurite (selective)",
+    "keyPoints": [
+      "Elek's gel precipitation test demonstrates toxigenicity of C. diphtheriae.",
+      "Metachromatic (Babes-Ernst / Volutin) granules are polyphosphate storage granules."
+    ],
+    "comparisonRows": [
+      [
+        "Diphtheria & Pseudomonas ExoA",
+        "ADP-ribosylation of EF-2"
+      ],
+      [
+        "Cholera & ETEC LT",
+        "ADP-ribosylation of Gs -> ↑cAMP"
+      ],
+      [
+        "Pertussis Toxin",
+        "ADP-ribosylation of Gi -> ↑cAMP"
+      ]
+    ]
+  },
+  "referenceCitation": "Apurba Sastry Essentials of Medical Microbiology, 4th Ed.",
+  "avgTimeSec": 43
+}

@@ -1,0 +1,60 @@
+{
+  "qid": "QID_FMGE_2024_004",
+  "sourceType": "PYQ",
+  "subjectId": "obgyn",
+  "topicId": "obg_obs",
+  "topicName": "High-Risk Obstetrics & Labor",
+  "exam": "FMGE",
+  "year": 2024,
+  "repeatTags": [
+    "FMGE Jul 2024",
+    "FMGE Dec 2021",
+    "NEET PG 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 26-year-old primigravida at 36 weeks gestation with BP 170/110 mmHg and 3+ proteinuria develops a generalized tonic-clonic seizure in the labor room. After securing the airway, magnesium sulfate (Pritchard regimen) is initiated. What is the earliest clinical sign of magnesium toxicity that must be monitored before each maintenance dose?",
+  "options": [
+    "Urine output < 30 mL/hr",
+    "Cardiac arrest / QRS widening",
+    "Loss of deep tendon (patellar) reflexes",
+    "Respiratory rate < 12/min"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Loss of deep tendon reflexes (patellar/knee jerk) is the earliest clinical sign of magnesium sulfate toxicity (occurring at 8–10 mEq/L), preceding respiratory depression (12–15 mEq/L) and cardiac arrest (>25 mEq/L). The antidote is 10% IV Calcium Gluconate (10 mL slowly).",
+  "distractorExclusions": [
+    "Respiratory depression occurs later than loss of patellar reflexes; RR should be maintained >= 16/min.",
+    "Urine output <30 mL/hr is a prerequisite monitoring parameter because MgSO4 is renally excreted, not the first toxicity sign.",
+    "Cardiac arrest is a terminal late manifestation of extreme hypermagnesemia."
+  ],
+  "pearl": {
+    "title": "Pritchard Regimen & MgSO4 Toxicity Ladder",
+    "mnemonic": "4g IV + 10g IM loading (5g each buttock), then 5g IM q4h alternate buttocks",
+    "keyPoints": [
+      "Therapeutic serum Mg2+ level for eclampsia: 4–7 mEq/L.",
+      "Prerequisite checks before maintenance dose: Patellar reflex present, RR >= 16/min, Urine output >= 30 mL/hr.",
+      "Specific antidote: 10 mL of 10% Calcium Gluconate IV over 3 minutes."
+    ],
+    "comparisonRows": [
+      [
+        "4–7 mEq/L",
+        "Therapeutic range"
+      ],
+      [
+        "8–10 mEq/L",
+        "Loss of patellar reflex (earliest sign)"
+      ],
+      [
+        "12–15 mEq/L",
+        "Respiratory depression"
+      ]
+    ]
+  },
+  "referenceCitation": "Williams Obstetrics, 26th Ed., Ch. 40",
+  "avgTimeSec": 38
+}

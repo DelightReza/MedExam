@@ -1,0 +1,55 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Files for the ART/Dalvik VM
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+.kotlin/
+build/
+app/build/
+.build-outputs/
+
+# Local configuration & secrets
+local.properties
+.env
+.env.example
+.env.*
+metadata.json
+.aistudio/
+
+# Signing keystores (keep secrets out of Git)
+debug.keystore
+*.jks
+*.keystore
+
+# IntelliJ / Android Studio
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/misc.xml
+.idea/vcs.xml
+
+# External native build & captures
+.externalNativeBuild/
+.cxx/
+captures/
+
+# OS generated files
+.DS_Store
+Thumbs.db

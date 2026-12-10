@@ -1,0 +1,63 @@
+{
+  "qid": "QID_FMGE_2023_008",
+  "sourceType": "PYQ",
+  "subjectId": "microbiology",
+  "topicId": "micro_viro",
+  "topicName": "Virology, Mycology & Parasitology",
+  "exam": "FMGE",
+  "year": 2023,
+  "repeatTags": [
+    "FMGE Dec 2023",
+    "NEET PG 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 38-year-old healthcare worker has the following Hepatitis B serology panel: HBsAg negative, Anti-HBs positive, Anti-HBc IgG negative, HBeAg negative. How should this serological profile be interpreted?",
+  "options": [
+    "Chronic inactive Hepatitis B carrier state",
+    "Immunity due to Hepatitis B vaccination",
+    "Immunity due to resolved natural HBV infection",
+    "Window period of acute Hepatitis B infection"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Isolated Anti-HBs positivity with negative HBsAg and negative Anti-HBc indicates immunity acquired via recombinant Hepatitis B vaccine (which contains only HBsAg, not core antigen).",
+  "distractorExclusions": [
+    "Resolved natural HBV infection shows BOTH Anti-HBs positive AND Anti-HBc IgG positive.",
+    "Window period shows isolated Anti-HBc IgM positivity (HBsAg has disappeared before Anti-HBs rises).",
+    "Chronic HBV infection requires HBsAg persistence for >6 months with Anti-HBc IgG positive."
+  ],
+  "pearl": {
+    "title": "Hepatitis B Serology Interpretation Matrix",
+    "mnemonic": "Vaccinated = ONLY Anti-HBs; Natural Recovery = Anti-HBs + Anti-HBc IgG; Window = Anti-HBc IgM",
+    "keyPoints": [
+      "First marker to appear in acute HBV: HBsAg (even before symptoms).",
+      "Best marker of active viral replication and high infectivity: HBV DNA > HBeAg.",
+      "Protective Anti-HBs titer after vaccination: >= 10 mIU/mL."
+    ],
+    "comparisonRows": [
+      [
+        "Acute HBV",
+        "HBsAg (+), Anti-HBc IgM (+)"
+      ],
+      [
+        "Window Period",
+        "Only Anti-HBc IgM (+)"
+      ],
+      [
+        "Vaccinated",
+        "Only Anti-HBs (+)"
+      ],
+      [
+        "Recovered Natural",
+        "Anti-HBs (+) & Anti-HBc IgG (+)"
+      ]
+    ]
+  },
+  "referenceCitation": "Apurba Sastry Essentials of Medical Microbiology, 4th Ed.",
+  "avgTimeSec": 44
+}

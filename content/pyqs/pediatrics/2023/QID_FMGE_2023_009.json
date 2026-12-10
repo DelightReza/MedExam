@@ -1,0 +1,59 @@
+{
+  "qid": "QID_FMGE_2023_009",
+  "sourceType": "PYQ",
+  "subjectId": "pediatrics",
+  "topicId": "peds_nutr",
+  "topicName": "Nutrition & Pediatric Infections",
+  "exam": "FMGE",
+  "year": 2023,
+  "repeatTags": [
+    "FMGE Dec 2023",
+    "INI-CET 2022",
+    "NEET PG 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 3-year-old child presents with high-grade fever for 6 days, bilateral non-purulent conjunctival injection, strawberry tongue, erythematous desquamating palms and soles, and a solitary 2 cm cervical lymph node. What is the primary treatment to prevent coronary artery aneurysms?",
+  "options": [
+    "Acyclovir + supportive fluids",
+    "High-dose IV Immunoglobulin (IVIG) + Aspirin",
+    "IV Ceftriaxone + Vancomycin",
+    "Oral Prednisolone monotherapy"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Kawasaki disease (mucocutaneous lymph node syndrome) is a medium-vessel vasculitis diagnosed by fever >=5 days plus >=4 CRASH criteria. Administering IVIG (2 g/kg single infusion) within 10 days of fever onset along with aspirin reduces coronary artery aneurysm risk from ~25% down to <5%.",
+  "distractorExclusions": [
+    "Antibiotics do not treat Kawasaki vasculitis (though scarlet fever is a differential).",
+    "Steroids alone are not first-line and were historically associated with higher aneurysm rates without IVIG.",
+    "Acyclovir treats HSV/VZV infections, not Kawasaki disease."
+  ],
+  "pearl": {
+    "title": "Kawasaki Disease Criteria (CRASH & Burn)",
+    "mnemonic": "Fever >=5 days + Conjunctivitis (bilateral non-exudative), Rash, Adenopathy (>=1.5 cm cervical), Strawberry tongue/lips, Hands & feet edema/desquamation",
+    "keyPoints": [
+      "Kawasaki disease is the ONLY major pediatric febrile illness where aspirin is indicated despite Reye syndrome risk.",
+      "Echocardiography at baseline, 2 weeks, and 6–8 weeks monitors for coronary artery aneurysms."
+    ],
+    "comparisonRows": [
+      [
+        "Vessel Size",
+        "Medium-vessel vasculitis (coronaries)"
+      ],
+      [
+        "First-line Therapy",
+        "IVIG 2 g/kg + Aspirin (within 10 days)"
+      ],
+      [
+        "Key Complication",
+        "Coronary artery aneurysm & MI"
+      ]
+    ]
+  },
+  "referenceCitation": "Nelson Textbook of Pediatrics, 22nd Ed. & Ghai Essential Pediatrics",
+  "avgTimeSec": 41
+}

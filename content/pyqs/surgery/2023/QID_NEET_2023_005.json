@@ -1,0 +1,61 @@
+{
+  "qid": "QID_NEET_2023_005",
+  "sourceType": "PYQ",
+  "subjectId": "surgery",
+  "topicId": "surg_gi",
+  "topicName": "GIT, Hepatobiliary & Instruments",
+  "exam": "NEET_PG",
+  "year": 2023,
+  "repeatTags": [
+    "NEET PG 2023",
+    "FMGE 2024"
+  ],
+  "format": "IMAGE_BASED",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#Instruments",
+    "#RepeatTopic"
+  ],
+  "stem": "Identify the surgical hemostatic clamp shown, characterized by transverse serrations along the blades and a single interlocking tooth (1×2) at the tip. What is its classic obstetric and surgical utility?",
+  "options": [
+    "Kelly hemostat — suturing vascular anastomoses",
+    "Allis tissue forceps — holding delicate bowel mucosa",
+    "Kocher's artery forceps — grasping tough fibrous structures / artificial rupture of membranes",
+    "Babcock forceps — crushing bleeding mesenteric vessels"
+  ],
+  "correctOptionIndex": 2,
+  "imageUrl": "illustration://KOCHERS_FORCEPS",
+  "imageModality": "INSTRUMENTS",
+  "imageCaption": "Kocher's hemostatic forceps featuring transverse jaw serrations and an interlocking tooth at the tip",
+  "explanationSummary": "Kocher's forceps has transverse blade serrations with a prominent terminal tooth to securely grip tough, slippery structures (rectus sheath, thyroid pedicle, ribs, meniscus) and is classically used in obstetrics for artificial rupture of membranes (ARM). Because it is traumatic/toothed, it must NEVER be used on bowel, nerves, or major vessels.",
+  "distractorExclusions": [
+    "Allis forceps has multiple fine inward-pointing teeth for holding tough fascia/skin edges, NOT delicate bowel mucosa.",
+    "Babcock forceps is an ATRAUMATIC fenestrated clamp specifically designed to hold tubular organs (appendix, fallopian tube, ureter, bowel).",
+    "Kelly clamp has no teeth and only half-length transverse serrations."
+  ],
+  "pearl": {
+    "title": "Surgical Forceps Quick ID",
+    "mnemonic": "Kocher = Tooth at tip (Tough fascia / ARM); Babcock = Baby-gentle (Appendix / Fallopian tube / Bowel)",
+    "keyPoints": [
+      "Kocher's maneuver in surgery: Mobilization of the 2nd part of duodenum and head of pancreas.",
+      "Kocher's incision: Right subcostal incision for open cholecystectomy."
+    ],
+    "comparisonRows": [
+      [
+        "Kocher's Forceps",
+        "Traumatic, 1×2 tip tooth, tough fascia & ARM"
+      ],
+      [
+        "Babcock Forceps",
+        "Atraumatic fenestrated, appendix & fallopian tube"
+      ],
+      [
+        "Allis Forceps",
+        "Multiple fine teeth, fascia & skin edges"
+      ]
+    ]
+  },
+  "referenceCitation": "SRB's Manual of Surgery, 6th Ed. & Bailey & Love 28th Ed.",
+  "avgTimeSec": 35
+}

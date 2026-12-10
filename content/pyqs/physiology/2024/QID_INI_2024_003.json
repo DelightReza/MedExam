@@ -1,0 +1,64 @@
+{
+  "qid": "QID_INI_2024_003",
+  "sourceType": "PYQ",
+  "subjectId": "physiology",
+  "topicId": "phys_cvs",
+  "topicName": "Cardiovascular & Cardiac Cycle",
+  "exam": "INI_CET",
+  "year": 2024,
+  "repeatTags": [
+    "INI-CET Nov 2024",
+    "AIIMS Nov 2019"
+  ],
+  "format": "MULTIPLE_TRUE_FALSE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "Regarding the Jugular Venous Pulse (JVP) waveforms and their clinical abnormalities, evaluate each statement as True or False (INI-CET MTF pattern):",
+  "options": [],
+  "correctOptionIndex": 0,
+  "mtfStatements": [
+    {
+      "statement": "The 'a' wave is absent in atrial fibrillation due to loss of coordinated atrial contraction.",
+      "isTrue": true
+    },
+    {
+      "statement": "Cannon 'a' waves occur in complete (third-degree) AV heart block when the right atrium contracts against a closed tricuspid valve.",
+      "isTrue": true
+    },
+    {
+      "statement": "A prominent 'v' wave with obliteration of the 'x' descent (c-v wave) is characteristic of tricuspid stenosis.",
+      "isTrue": false
+    },
+    {
+      "statement": "Kussmaul's sign (paradoxical rise in JVP on inspiration) is classically seen in constrictive pericarditis and right ventricular infarction.",
+      "isTrue": true
+    }
+  ],
+  "explanationSummary": "In JVP physiology, 'a' wave reflects atrial systole (absent in AF; cannon 'a' waves in complete heart block/VT). Tricuspid REGURGITATION (not stenosis) produces giant c-v waves with obliterated x descent; tricuspid stenosis produces giant 'a' waves and a slow 'y' descent. Kussmaul's sign occurs in constrictive pericarditis, restrictive cardiomyopathy, and RV MI.",
+  "distractorExclusions": [
+    "Statement 3 is FALSE: Giant c-v wave with lost x descent is the hallmark of Tricuspid Regurgitation, whereas Tricuspid Stenosis causes giant 'a' waves and a blunted 'y' descent."
+  ],
+  "pearl": {
+    "title": "JVP Waveform Abnormalities",
+    "mnemonic": "Giant 'a' = TS/PS/PH; Cannon 'a' = Complete Heart Block; Giant 'v' = TR; Steep 'y' = Constrictive Pericarditis",
+    "keyPoints": [
+      "x descent = atrial relaxation + downward displacement of tricuspid ring during ventricular systole.",
+      "y descent = rapid passive ventricular filling after tricuspid valve opens (blunted in cardiac tamponade, steep in constrictive pericarditis)."
+    ],
+    "comparisonRows": [
+      [
+        "Cardiac Tamponade",
+        "Prominent x descent, absent/blunted y descent"
+      ],
+      [
+        "Constrictive Pericarditis",
+        "Prominent x AND sharp steep y descent (W/M pattern) + Kussmaul sign"
+      ]
+    ]
+  },
+  "referenceCitation": "Ganong's Review of Medical Physiology, 26th Ed. & Braunwald's Heart Disease",
+  "avgTimeSec": 62
+}

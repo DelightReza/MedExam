@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2025_002",
+  "sourceType": "PYQ",
+  "subjectId": "anatomy",
+  "topicId": "anat_neuro",
+  "topicName": "Neuroanatomy & Cranial Nerves",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE Jan 2025",
+    "FMGE Dec 2022",
+    "NEET PG 2021"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 42-year-old diabetic patient develops severe periorbital edema, chemosis, and isolated inability to abduct the right eye following a nasal furuncle infection. Which cranial nerve is most commonly affected first in cavernous sinus thrombosis because it runs freely within the sinus lumen alongside the internal carotid artery?",
+  "options": [
+    "Oculomotor nerve (CN III)",
+    "Trochlear nerve (CN IV)",
+    "Ophthalmic division of trigeminal nerve (CN V1)",
+    "Abducens nerve (CN VI)"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "The abducens nerve (CN VI) courses directly through the center of the cavernous sinus inferolateral to the internal carotid artery, making it the earliest and most frequently injured cranial nerve in cavernous sinus thrombosis or ICA aneurysm.",
+  "distractorExclusions": [
+    "CN III, CN IV, CN V1, and CN V2 travel embedded within the lateral dural wall of the cavernous sinus.",
+    "CN IV palsy causes vertical diplopia worse on looking down and medially (climbing stairs).",
+    "CN V1 supplies corneal sensation and forehead cutaneous innervation."
+  ],
+  "pearl": {
+    "title": "Cavernous Sinus Contents",
+    "mnemonic": "O TOM CAT (Lateral wall top-to-bottom: III, IV, V1, V2; Inside lumen: ICA + VI)",
+    "keyPoints": [
+      "Abducens nerve (CN VI) has the longest intracranial course and is most vulnerable to raised ICP as a false localizing sign.",
+      "Danger area of the face drains via angular and superior ophthalmic veins directly into the cavernous sinus."
+    ],
+    "comparisonRows": [
+      [
+        "Lateral Wall (Top to Bottom)",
+        "CN III, CN IV, CN V1, CN V2"
+      ],
+      [
+        "Inside Lumen",
+        "Internal Carotid Artery + Sympathetic plexus + CN VI"
+      ]
+    ]
+  },
+  "referenceCitation": "BDC Human Anatomy, Vol. 3 & Gray's Anatomy, 42nd Ed.",
+  "avgTimeSec": 36
+}

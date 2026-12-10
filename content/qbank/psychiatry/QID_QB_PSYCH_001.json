@@ -1,0 +1,57 @@
+{
+  "qid": "QID_QB_PSYCH_001",
+  "sourceType": "QBANK",
+  "subjectId": "psychiatry",
+  "topicId": "psych_mood",
+  "topicName": "Psychotic, Mood & Substance Disorders",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 33-year-old woman with Bipolar I disorder stabilized on Lithium carbonate for 4 years is prescribed Hydrochlorothiazide for newly diagnosed hypertension. Two weeks later she develops coarse tremor, ataxia, dysarthria, and confusion with serum Lithium of 2.6 mEq/L. Why did this toxicity occur and what is the treatment for severe toxicity (>2.5 mEq/L with neurologic symptoms)?",
+  "options": [
+    "Thiazides displace Li+ from plasma albumin — IV Flumazenil",
+    "Thiazides block renal Li+ absorption — Oral Potassium supplementation",
+    "Thiazides increase proximal tubular Li+ reabsorption — Emergent Hemodialysis",
+    "Thiazides induce hepatic CYP450 metabolism — Oral Activated Charcoal"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Lithium is handled by the kidney like sodium (reabsorbed in the proximal convoluted tubule). Thiazides, NSAIDs, and ACE inhibitors cause volume depletion / increased proximal Na+ & Li+ reabsorption, precipitating lithium toxicity. Lithium is NOT bound by activated charcoal; hemodialysis is the definitive treatment for severe toxicity (Li+ >2.5–4 mEq/L or neurological symptoms).",
+  "distractorExclusions": [
+    "Lithium is NOT metabolized by the liver and does NOT bind plasma proteins.",
+    "Activated charcoal does NOT adsorb lithium ions."
+  ],
+  "pearl": {
+    "title": "Lithium Monitoring & Toxicity Pearls",
+    "mnemonic": "Therapeutic 0.6–1.2 mEq/L; Toxicity triggers = TAN (Thiazides, ACEi, NSAIDs); Teratogen = Ebstein anomaly",
+    "keyPoints": [
+      "Lithium is the drug of choice for Bipolar prophylaxis and uniquely reduces suicide risk.",
+      "Chronic side effects: Nephrogenic Diabetes Insipidus (treat with Amiloride), Hypothyroidism, Fine tremor (Propranolol), Weight gain."
+    ],
+    "comparisonRows": [
+      [
+        "Therapeutic Level",
+        "0.6–1.2 mEq/L (prophylaxis 0.6–0.8, acute mania 0.8–1.2)"
+      ],
+      [
+        "Mild-Moderate Toxicity",
+        "Stop Li+, IV Normal Saline hydration"
+      ],
+      [
+        "Severe Toxicity (>2.5 / Neuro)",
+        "Hemodialysis"
+      ]
+    ]
+  },
+  "referenceCitation": "Kaplan & Sadock's Synopsis of Psychiatry, 12th Ed.",
+  "avgTimeSec": 45
+}

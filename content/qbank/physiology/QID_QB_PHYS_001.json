@@ -1,0 +1,56 @@
+{
+  "qid": "QID_QB_PHYS_001",
+  "sourceType": "QBANK",
+  "subjectId": "physiology",
+  "topicId": "phys_cvs",
+  "topicName": "Cardiovascular & Cardiac Cycle",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic"
+  ],
+  "stem": "On a normal left ventricular Pressure-Volume (PV) loop, which phase corresponds to the vertical line on the right side where ventricular pressure rises sharply while ventricular volume remains constant at End-Diastolic Volume (EDV)?",
+  "options": [
+    "Passive ventricular filling",
+    "Rapid ventricular ejection",
+    "Isovolumetric ventricular relaxation",
+    "Isovolumetric ventricular contraction"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Following mitral valve closure (S1) at EDV, ventricular pressure rises steeply while both mitral and aortic valves are closed (isovolumetric contraction) until LV pressure exceeds aortic diastolic pressure and the aortic valve opens.",
+  "distractorExclusions": [
+    "Isovolumetric relaxation is the LEFT vertical line at End-Systolic Volume (ESV) between aortic valve closure (S2) and mitral valve opening.",
+    "Rapid ejection is the top curved segment moving leftward from EDV toward ESV."
+  ],
+  "pearl": {
+    "title": "Left Ventricular PV Loop Landmarks",
+    "mnemonic": "Right vertical = Contraction (S1 at bottom); Left vertical = Relaxation (S2 at top); Width = Stroke Volume",
+    "keyPoints": [
+      "Increased preload shifts EDV right -> widens loop (increases stroke volume).",
+      "Increased afterload raises peak pressure and shifts ESV right -> narrows loop (decreases stroke volume)."
+    ],
+    "comparisonRows": [
+      [
+        "Loop Width (EDV − ESV)",
+        "Stroke Volume"
+      ],
+      [
+        "Loop Area",
+        "External Stroke Work"
+      ],
+      [
+        "ESPVR Slope",
+        "Myocardial Contractility (Inotropy)"
+      ]
+    ]
+  },
+  "referenceCitation": "Guyton and Hall Textbook of Medical Physiology, 14th Ed.",
+  "avgTimeSec": 40
+}

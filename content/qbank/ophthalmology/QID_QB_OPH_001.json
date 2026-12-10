@@ -1,0 +1,52 @@
+{
+  "qid": "QID_QB_OPH_001",
+  "sourceType": "QBANK",
+  "subjectId": "ophthalmology",
+  "topicId": "oph_glauc",
+  "topicName": "Glaucoma & Lens",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 62-year-old hypermetropic woman experiences sudden severe right ocular pain, rainbow halos around lights, nausea, vomiting, hazy cornea, and a mid-dilated vertically oval non-reactive pupil after sitting in a dark cinema theater. Intraocular pressure is 54 mmHg. What is the immediate medical management and definitive procedure?",
+  "options": [
+    "Topical Atropine drops — Immediate cataract extraction",
+    "Topical Latanoprost monotherapy — Trabeculoplasty",
+    "Oral Prednisolone — Enucleation",
+    "IV Mannitol + Acetazolamide + Topical Pilocarpine — Definitive Nd:YAG Laser Peripheral Iridotomy"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Acute Angle-Closure Glaucoma is precipitated by pupillary block in a shallow anterior chamber (hypermetropia, dim light). Immediate IOP reduction with IV Acetazolamide/Mannitol, topical beta-blocker, and Pilocarpine (once IOP drops <40 mmHg so sphincter responds) is followed by definitive Nd:YAG Laser Peripheral Iridotomy in BOTH eyes (prophylactic for fellow eye).",
+  "distractorExclusions": [
+    "Atropine (mydriatic) worsens pupillary block and is strictly contraindicated.",
+    "Latanoprost alone acts too slowly for an acute angle-closure emergency."
+  ],
+  "pearl": {
+    "title": "Acute Angle-Closure Glaucoma",
+    "mnemonic": "Stony hard eye + Vertically oval mid-dilated pupil -> IV Mannitol/Acetazolamide -> Definitive = Bilateral Nd:YAG Laser PI",
+    "keyPoints": [
+      "First-line drug of choice for Primary Open-Angle Glaucoma (POAG): Prostaglandin analogues (Latanoprost).",
+      "Latanoprost side effects: Iris hyperpigmentation, eyelash hypertrichosis, cystoid macular edema."
+    ],
+    "comparisonRows": [
+      [
+        "Acute Angle Closure",
+        "IV Mannitol + Acetazolamide -> Nd:YAG Laser PI"
+      ],
+      [
+        "Primary Open-Angle",
+        "Topical Prostaglandin Analogue (Latanoprost)"
+      ]
+    ]
+  },
+  "referenceCitation": "Khurana Comprehensive Ophthalmology, 8th Ed.",
+  "avgTimeSec": 40
+}

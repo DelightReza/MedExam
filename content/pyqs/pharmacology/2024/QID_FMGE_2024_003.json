@@ -1,0 +1,59 @@
+{
+  "qid": "QID_FMGE_2024_003",
+  "sourceType": "PYQ",
+  "subjectId": "pharmacology",
+  "topicId": "pharm_antimic",
+  "topicName": "Antimicrobials & Chemotherapy",
+  "exam": "FMGE",
+  "year": 2024,
+  "repeatTags": [
+    "FMGE Jul 2024",
+    "NEET PG 2022"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 28-year-old patient on first-line anti-tubercular therapy (HRZE) develops burning paresthesias in both feet and loss of ankle jerk. Which drug is responsible and what vitamin prevents this adverse effect?",
+  "options": [
+    "Pyrazinamide — Niacin (Vitamin B3)",
+    "Rifampicin — Cyanocobalamin (Vitamin B12)",
+    "Isoniazid — Pyridoxine (Vitamin B6)",
+    "Ethambutol — Thiamine (Vitamin B1)"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Isoniazid forms a hydrazone complex with pyridoxal phosphate and accelerates renal excretion of Vitamin B6, leading to peripheral neuropathy (especially in slow acetylators, diabetics, pregnant women, and HIV patients). Prophylactic pyridoxine (10–25 mg/day) prevents it.",
+  "distractorExclusions": [
+    "Ethambutol causes dose-dependent retrobulbar optic neuritis (red-green color blindness).",
+    "Pyrazinamide causes hyperuricemia, gouty arthralgia, and hepatotoxicity.",
+    "Rifampicin causes orange-red discoloration of body secretions and potent CYP450 enzyme induction."
+  ],
+  "pearl": {
+    "title": "First-Line ATT Classic Toxicities",
+    "mnemonic": "Isoniazid Injures Nerves (B6), Ethambutol = Eyes, Pyrazinamide = Podagra (Gout), Rifampicin = Red secretions",
+    "keyPoints": [
+      "Most hepatotoxic first-line ATT drug: Pyrazinamide > Isoniazid > Rifampicin.",
+      "Safest first-line ATT drug in liver disease: Ethambutol and Streptomycin.",
+      "In isoniazid overdose with refractory seizures, administer IV Pyridoxine gram-for-gram."
+    ],
+    "comparisonRows": [
+      [
+        "Isoniazid",
+        "Peripheral neuropathy, sideroblastic anemia, drug-induced lupus"
+      ],
+      [
+        "Ethambutol",
+        "Optic neuritis (red-green loss)"
+      ],
+      [
+        "Rifampicin",
+        "Orange secretions, flu-like syndrome, CYP inducer"
+      ]
+    ]
+  },
+  "referenceCitation": "KDT Essentials of Medical Pharmacology, 9th Ed., Ch. 55",
+  "avgTimeSec": 32
+}

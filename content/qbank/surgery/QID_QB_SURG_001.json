@@ -1,0 +1,52 @@
+{
+  "qid": "QID_QB_SURG_001",
+  "sourceType": "QBANK",
+  "subjectId": "surgery",
+  "topicId": "surg_trauma",
+  "topicName": "ATLS Trauma & Thoracic Emergencies",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A 29-year-old man involved in a high-speed car collision arrives with BP 82/54 mmHg, pulse 128/min, and left upper quadrant tenderness. What is the initial rapid bedside investigation of choice to detect free intraperitoneal fluid in this hemodynamically unstable trauma patient?",
+  "options": [
+    "Erect Abdominal X-ray",
+    "Contrast-enhanced CT Abdomen & Pelvis",
+    "Extended Focused Assessment with Sonography for Trauma (eFAST)",
+    "Diagnostic Laparoscopy"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "In a hemodynamically UNSTABLE blunt abdominal trauma patient, bedside eFAST (evaluating Morrison's pouch, splenorenal recess, pouch of Douglas, pericardium, and pleura) is the rapid initial investigation of choice; a positive FAST mandates immediate exploratory laparotomy (never transport an unstable patient to the CT scanner).",
+  "distractorExclusions": [
+    "CECT abdomen is the investigation of choice ONLY in hemodynamically STABLE blunt trauma patients.",
+    "Erect abdominal X-ray detects pneumoperitoneum from hollow viscus perforation, not hemoperitoneum."
+  ],
+  "pearl": {
+    "title": "Blunt Abdominal Trauma Decision Tree",
+    "mnemonic": "Unstable -> Bedside eFAST -> Positive = Immediate Laparotomy; Stable -> CECT Abdomen",
+    "keyPoints": [
+      "Most commonly injured solid organ in blunt abdominal trauma: Spleen (in penetrating trauma: Liver / Small bowel).",
+      "Most sensitive site for free fluid on supine FAST: Hepatorenal recess (Morrison's pouch)."
+    ],
+    "comparisonRows": [
+      [
+        "Unstable Blunt Trauma",
+        "eFAST -> Urgent Exploratory Laparotomy"
+      ],
+      [
+        "Stable Blunt Trauma",
+        "CECT Abdomen & Pelvis (grades solid organ injury)"
+      ]
+    ]
+  },
+  "referenceCitation": "ATLS 10th Ed. & Sabiston Textbook of Surgery, 21st Ed.",
+  "avgTimeSec": 38
+}

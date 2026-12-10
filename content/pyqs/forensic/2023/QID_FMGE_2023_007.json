@@ -1,0 +1,59 @@
+{
+  "qid": "QID_FMGE_2023_007",
+  "sourceType": "PYQ",
+  "subjectId": "forensic",
+  "topicId": "fmt_tox",
+  "topicName": "Toxicology & Antidotes",
+  "exam": "FMGE",
+  "year": 2023,
+  "repeatTags": [
+    "FMGE Dec 2023",
+    "FMGE Jun 2022",
+    "NEET PG 2021"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 34-year-old farmer is brought to the casualty with profuse salivation, lacrimation, bronchorrhea, pinpoint pupils, bradycardia, and muscle fasciculations after spraying insecticide. There is a distinct garlic-like odor from his clothes. What is the initial life-saving drug of choice and its clinical endpoint?",
+  "options": [
+    "Atropine — drying of tracheobronchial secretions",
+    "Flumazenil — reversal of CNS depression",
+    "Pralidoxime (2-PAM) — dilation of pupils",
+    "Physostigmine — normalization of heart rate"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Organophosphorus (OP) compounds irreversibly phosphorylate acetylcholinesterase causing cholinergic crisis (DUMBELS + nicotinic fasciculations). IV Atropine reverses life-threatening muscarinic bronchorrhea and bronchospasm; the true endpoint of atropinization is clear lungs / drying of bronchial secretions (NOT pupillary dilation).",
+  "distractorExclusions": [
+    "Pralidoxime (2-PAM) reactivates phosphorylated AChE for nicotinic symptoms (weakness/fasciculations) before aging occurs, but Atropine is always given first to save the airway.",
+    "Physostigmine is itself a cholinesterase inhibitor (antidote for atropine/datura poisoning) and would worsen OP toxicity.",
+    "Flumazenil is the competitive antagonist for benzodiazepine overdose."
+  ],
+  "pearl": {
+    "title": "Organophosphorus vs Carbamate Poisoning",
+    "mnemonic": "DUMBELS (Diarrhea, Urination, Miosis, Bronchorrhea/Bradycardia, Emesis, Lacrimation, Salivation)",
+    "keyPoints": [
+      "Atropinization endpoint: Clear chest on auscultation, HR >80/min, SBP >80 mmHg, dry axillae.",
+      "2-PAM is contraindicated in carbamate poisoning (reversible AChE binding, no aging)."
+    ],
+    "comparisonRows": [
+      [
+        "Muscarinic Antidote",
+        "Atropine (first-line, life-saving)"
+      ],
+      [
+        "Nicotinic Antidote",
+        "Pralidoxime (2-PAM) before enzyme aging"
+      ],
+      [
+        "Carbamate Poisoning",
+        "Atropine ONLY (no 2-PAM)"
+      ]
+    ]
+  },
+  "referenceCitation": "Reddy's Essentials of Forensic Medicine & Toxicology, 35th Ed.",
+  "avgTimeSec": 40
+}

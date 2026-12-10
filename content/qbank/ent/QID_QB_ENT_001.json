@@ -1,0 +1,57 @@
+{
+  "qid": "QID_QB_ENT_001",
+  "sourceType": "QBANK",
+  "subjectId": "ent",
+  "topicId": "ent_throat",
+  "topicName": "Larynx & Neck Spaces",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#InvestigationOfChoice",
+    "#MostCommon"
+  ],
+  "stem": "A 15-year-old adolescent male presents with recurrent profuse unprovoked unilateral epistaxis and progressive left nasal obstruction. Contrast CT shows a brightly enhancing mass arising near the sphenopalatine foramen causing anterior bowing of the posterior wall of the maxillary sinus (Holman-Miller / antral sign). What is the diagnosis and what procedure is strictly contraindicated?",
+  "options": [
+    "Antrochoanal Polyp — Functional Endoscopic Sinus Surgery is contraindicated",
+    "Juvenile Nasopharyngeal Angiofibroma (JNA) — Biopsy is contraindicated",
+    "Inverted Papilloma — Contrast CT is contraindicated",
+    "Nasopharyngeal Carcinoma — MRI is contraindicated"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Juvenile Nasopharyngeal Angiofibroma (JNA) is a locally aggressive, highly vascular benign tumor occurring almost exclusively in adolescent males (testosterone-dependent), arising from the superior margin of the sphenopalatine foramen. Preoperative biopsy is strictly contraindicated due to risk of torrential hemorrhage; surgical excision (endoscopic) with preoperative embolization is the treatment of choice.",
+  "distractorExclusions": [
+    "Antrochoanal polyp is avascular, pale, arises from maxillary antrum, and does not cause torrential epistaxis.",
+    "Inverted papilloma arises from the lateral nasal wall in older adults (5th–6th decade)."
+  ],
+  "pearl": {
+    "title": "Juvenile Nasopharyngeal Angiofibroma (JNA)",
+    "mnemonic": "Adolescent Boy + Profuse Epistaxis + Holman-Miller (Antral) Sign + NO Biopsy!",
+    "keyPoints": [
+      "Main blood supply: Internal Maxillary Artery (branch of external carotid).",
+      "Investigation of choice: CECT nose & PNS (Holman-Miller sign); Angiography for preoperative embolization."
+    ],
+    "comparisonRows": [
+      [
+        "Site of Origin",
+        "Posterior margin of sphenopalatine foramen"
+      ],
+      [
+        "Classic CT Sign",
+        "Holman-Miller (Antral) sign"
+      ],
+      [
+        "Contraindication",
+        "Incisional/punch biopsy (fatal bleeding)"
+      ]
+    ]
+  },
+  "referenceCitation": "Dhingra Diseases of Ear, Nose and Throat, 8th Ed.",
+  "avgTimeSec": 41
+}

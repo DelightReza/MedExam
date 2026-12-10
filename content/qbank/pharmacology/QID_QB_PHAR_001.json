@@ -1,0 +1,52 @@
+{
+  "qid": "QID_QB_PHAR_001",
+  "sourceType": "QBANK",
+  "subjectId": "pharmacology",
+  "topicId": "pharm_antimic",
+  "topicName": "Antimicrobials & Chemotherapy",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 62-year-old hospitalized patient develops watery foul-smelling diarrhea and leukocytosis (WBC 21,000/µL) 8 days after receiving IV Clindamycin. Stool toxin assay is positive for Clostridioides difficile. According to current IDSA guidelines, what is the preferred first-line oral therapy?",
+  "options": [
+    "Oral Metronidazole as first-line for all severities",
+    "Oral Fidaxomicin or Oral Vancomycin",
+    "Oral Loperamide monotherapy",
+    "IV Vancomycin"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Per updated IDSA guidelines, Oral Fidaxomicin (preferred) or Oral Vancomycin is first-line therapy for initial non-severe and severe Clostridioides difficile infection. Oral Metronidazole is now reserved only when neither agent is available.",
+  "distractorExclusions": [
+    "IV Vancomycin does NOT reach therapeutic concentrations in the colonic lumen and is ineffective for C. difficile colitis.",
+    "Antimotility agents like loperamide risk toxic megacolon."
+  ],
+  "pearl": {
+    "title": "C. difficile Treatment Update (IDSA)",
+    "mnemonic": "Oral Fidaxomicin / Oral Vancomycin FIRST; Fulminant = Oral Vancomycin + IV Metronidazole",
+    "keyPoints": [
+      "Highest risk antibiotics: Clindamycin, Fluoroquinolones, 3rd-gen Cephalosporins, Carbapenems.",
+      "Recurrent refractory C. difficile: Bezlotoxumab (anti-toxin B mAb) or Fecal Microbiota Transplantation (FMT)."
+    ],
+    "comparisonRows": [
+      [
+        "Initial (Non-severe & Severe)",
+        "Oral Fidaxomicin or Oral Vancomycin"
+      ],
+      [
+        "Fulminant (Shock/Ileus)",
+        "Oral/Rectal Vancomycin + IV Metronidazole"
+      ]
+    ]
+  },
+  "referenceCitation": "IDSA/SHEA C. difficile Guidelines & KDT 9th Ed.",
+  "avgTimeSec": 40
+}

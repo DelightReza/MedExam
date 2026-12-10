@@ -1,0 +1,63 @@
+{
+  "qid": "QID_INI_2023_007",
+  "sourceType": "PYQ",
+  "subjectId": "anatomy",
+  "topicId": "anat_embryo",
+  "topicName": "Embryology & Pharyngeal Arches",
+  "exam": "INI_CET",
+  "year": 2023,
+  "repeatTags": [
+    "INI-CET Nov 2023",
+    "FMGE 2024",
+    "NEET PG 2022"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "Which pharyngeal pouch gives rise to the inferior parathyroid glands and the thymus, and fails to develop in DiGeorge syndrome (22q11.2 deletion)?",
+  "options": [
+    "Second pharyngeal pouch",
+    "First pharyngeal pouch",
+    "Fourth pharyngeal pouch",
+    "Third pharyngeal pouch"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "The 3rd pharyngeal pouch forms the thymus (ventral wing) and INFERIOR parathyroid glands (dorsal wing), which descend caudally past the 4th pouch derivatives. Failure of 3rd and 4th pouch development causes DiGeorge syndrome (CATCH-22: thymic aplasia, hypoparathyroidism, conotruncal heart defects).",
+  "distractorExclusions": [
+    "The 4th pharyngeal pouch gives rise to the SUPERIOR parathyroid glands and ultimobranchial body (parafollicular C-cells).",
+    "The 2nd pharyngeal pouch forms the palatine tonsillar fossa.",
+    "The 1st pharyngeal pouch forms the middle ear cavity and Eustachian tube."
+  ],
+  "pearl": {
+    "title": "Pharyngeal Pouch Derivatives (3 vs 4 Trap)",
+    "mnemonic": "3rd Pouch = Inferior Parathyroids + Thymus (3 drags down further -> ends up INFERIOR!); 4th Pouch = Superior Parathyroids + C-cells",
+    "keyPoints": [
+      "1st arch (CN V3): Muscles of mastication, malleus, incus, anterior 2/3 tongue mucosa.",
+      "2nd arch (CN VII): Muscles of facial expression, stapes, styloid process, stapedius.",
+      "3rd arch (CN IX): Stylopharyngeus only."
+    ],
+    "comparisonRows": [
+      [
+        "1st Pouch",
+        "Middle ear cavity & auditory tube"
+      ],
+      [
+        "2nd Pouch",
+        "Palatine tonsillar crypts"
+      ],
+      [
+        "3rd Pouch",
+        "Thymus + Inferior parathyroids"
+      ],
+      [
+        "4th Pouch",
+        "Superior parathyroids + Ultimobranchial body"
+      ]
+    ]
+  },
+  "referenceCitation": "Langman's Medical Embryology, 15th Ed., Ch. 17",
+  "avgTimeSec": 39
+}

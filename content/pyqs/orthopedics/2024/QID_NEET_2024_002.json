@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2024_002",
+  "sourceType": "PYQ",
+  "subjectId": "orthopedics",
+  "topicId": "ortho_trauma",
+  "topicName": "Fractures, Dislocations & Nerve Palsies",
+  "exam": "NEET_PG",
+  "year": 2024,
+  "repeatTags": [
+    "NEET PG 2024",
+    "FMGE Jul 2024",
+    "INI-CET 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "A 7-year-old boy falls onto an outstretched hand and sustains a Gartland Type III extension-type supracondylar fracture of the humerus. On neurological exam, he is unable to flex the interphalangeal joint of the thumb and the distal interphalangeal joint of the index finger (unable to make an 'OK' sign), with intact palmar sensation. Which nerve is most commonly injured?",
+  "options": [
+    "Axillary nerve",
+    "Radial nerve",
+    "Anterior Interosseous Nerve (AIN)",
+    "Ulnar nerve"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "In extension-type supracondylar humeral fractures in children, the Anterior Interosseous Nerve (pure motor branch of median nerve) is the single most commonly injured nerve overall (followed by radial nerve). AIN palsy impairs FPL, FDP to index/middle fingers, and pronator quadratus—producing a flattened pinch instead of an 'OK' sign with NO sensory loss.",
+  "distractorExclusions": [
+    "Radial nerve injury causes wrist drop and dorsal first web space sensory loss (commonest in humeral shaft Holstein-Lewis fractures).",
+    "Ulnar nerve injury occurs most commonly with FLEXION-type supracondylar fractures or medial epicondyle fractures / medial K-wire pinning.",
+    "Axillary nerve injury occurs with anterior shoulder dislocation or surgical neck of humerus fracture."
+  ],
+  "pearl": {
+    "title": "Supracondylar Fracture Nerve & Deformity Pearls",
+    "mnemonic": "Extension Supracondylar = AIN (#1 overall, OK sign lost); Flexion = Ulnar nerve; Malunion = Cubitus Varus (Gunstock)",
+    "keyPoints": [
+      "Brachial artery injury -> Volkmann's ischemic contracture (first symptom: pain on passive finger extension).",
+      "Most common late complication: Cubitus varus (Gunstock deformity) due to medial tilt malunion."
+    ],
+    "comparisonRows": [
+      [
+        "Extension Type (98%)",
+        "AIN (#1 overall) > Radial nerve"
+      ],
+      [
+        "Flexion Type (2%)",
+        "Ulnar nerve (#1)"
+      ],
+      [
+        "Late Malunion",
+        "Cubitus varus (Gunstock deformity)"
+      ]
+    ]
+  },
+  "referenceCitation": "Maheshwari Essential Orthopaedics, 7th Ed. & Apley's Orthopaedics",
+  "avgTimeSec": 43
+}

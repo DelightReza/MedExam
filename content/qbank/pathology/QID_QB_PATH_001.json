@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_PATH_001",
+  "sourceType": "QBANK",
+  "subjectId": "pathology",
+  "topicId": "path_gen",
+  "topicName": "General Pathology & Neoplasia",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#Slides",
+    "#RepeatTopic"
+  ],
+  "stem": "A rectal biopsy stained with Congo Red shows salmon-pink extracellular deposits under light microscopy and apple-green birefringence under polarized light. Which structural conformation is responsible for this classic optical property of amyloid?",
+  "options": [
+    "Triple helical collagen coil",
+    "Cross-beta pleated sheet conformation",
+    "Disulfide-linked globular tetramer",
+    "Right-handed alpha-helix"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "All amyloid proteins—regardless of precursor (AL, AA, ATTR, A-beta)—share a non-branching fibrillar cross-beta pleated sheet structure that binds Congo Red dye and produces pathognomonic apple-green birefringence under polarized light.",
+  "distractorExclusions": [
+    "Alpha-helix is seen in keratin and hemoglobin, not amyloid fibrils.",
+    "Triple helix characterizes collagen (Gly-X-Y repeats)."
+  ],
+  "pearl": {
+    "title": "Amyloidosis High-Yield Biopsy & Types",
+    "mnemonic": "Abdominal fat pad aspirate = Best initial screening biopsy; Congo Red = Apple-green birefringence",
+    "keyPoints": [
+      "AL amyloid (Primary): Immunoglobulin light chains (multiple myeloma).",
+      "AA amyloid (Secondary): Serum Amyloid A (chronic inflammation — RA, TB, FMF).",
+      "A-beta2M: Dialysis-associated amyloidosis (carpal tunnel syndrome)."
+    ],
+    "comparisonRows": [
+      [
+        "Primary (AL)",
+        "Ig light chains — Multiple myeloma"
+      ],
+      [
+        "Secondary (AA)",
+        "Serum Amyloid A — Chronic inflammation"
+      ],
+      [
+        "Senile Systemic (ATTR)",
+        "Wild-type Transthyretin — Restrictive CM"
+      ]
+    ]
+  },
+  "referenceCitation": "Robbins & Cotran Pathologic Basis of Disease, 10th Ed., Ch. 6",
+  "avgTimeSec": 34
+}

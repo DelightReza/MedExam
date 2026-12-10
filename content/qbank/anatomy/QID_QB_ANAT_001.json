@@ -1,0 +1,52 @@
+{
+  "qid": "QID_QB_ANAT_001",
+  "sourceType": "QBANK",
+  "subjectId": "anatomy",
+  "topicId": "anat_neuro",
+  "topicName": "Neuroanatomy & Cranial Nerves",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic"
+  ],
+  "stem": "A newborn delivered after shoulder dystocia keeps the right arm adducted, internally rotated at the shoulder, extended at the elbow, and pronated at the forearm ('waiter's tip' deformity). Which roots of the brachial plexus are injured?",
+  "options": [
+    "C5 and C6 (Erb-Duchenne palsy)",
+    "C7 isolated middle trunk",
+    "Long thoracic nerve (C5–C7)",
+    "C8 and T1 (Klumpke palsy)"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Traction widening the angle between head and shoulder injures the upper trunk of the brachial plexus (C5–C6 at Erb's point), paralyzing shoulder abductors (supraspinatus/deltoid), lateral rotators (infraspinatus/teres minor), and elbow flexors/supinators (biceps/brachialis/brachioradialis), producing Erb-Duchenne waiter's tip posture.",
+  "distractorExclusions": [
+    "C8–T1 injury (Klumpke palsy) causes total claw hand and ipsilateral Horner syndrome (T1 sympathetic fibers).",
+    "Long thoracic nerve palsy produces winging of the scapula (serratus anterior paralysis)."
+  ],
+  "pearl": {
+    "title": "Erb's vs Klumpke's Brachial Plexus Palsy",
+    "mnemonic": "Erb's = C5–C6 (Waiter's Tip); Klumpke's = C8–T1 (Claw Hand + Horner's)",
+    "keyPoints": [
+      "Six nerves meet at Erb's point: C5, C6 roots, suprascapular nerve, nerve to subclavius, anterior & posterior divisions of upper trunk."
+    ],
+    "comparisonRows": [
+      [
+        "Erb-Duchenne",
+        "C5–C6 upper trunk -> Waiter's tip, intact grasp reflex"
+      ],
+      [
+        "Klumpke",
+        "C8–T1 lower trunk -> Claw hand + Horner's, absent grasp reflex"
+      ]
+    ]
+  },
+  "referenceCitation": "BDC Human Anatomy, Vol. 1",
+  "avgTimeSec": 38
+}

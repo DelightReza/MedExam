@@ -1,0 +1,60 @@
+{
+  "qid": "QID_NEET_2022_007",
+  "sourceType": "PYQ",
+  "subjectId": "medicine",
+  "topicId": "med_neuro",
+  "topicName": "Neurology & Endocrinology",
+  "exam": "NEET_PG",
+  "year": 2022,
+  "repeatTags": [
+    "NEET PG 2022",
+    "FMGE 2023",
+    "INI-CET 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 21-year-old type 1 diabetic presents with polyuria, vomiting, Kussmaul respiration, and blood glucose of 480 mg/dL. Labs reveal pH 7.14, HCO3− 10 mEq/L, anion gap 26, serum Na+ 131 mEq/L, and serum K+ 3.1 mEq/L. After initiating 0.9% normal saline resuscitation, what is the critical next step before starting IV regular insulin?",
+  "options": [
+    "Administer IV Potassium chloride until serum K+ >= 3.3 mEq/L",
+    "Administer IV Sodium bicarbonate bolus",
+    "Start IV regular insulin bolus immediately at 0.1 U/kg",
+    "Switch immediately to 5% Dextrose in water"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "In Diabetic Ketoacidosis (DKA), total body potassium is severely depleted despite initially normal or elevated serum K+. When serum K+ is <3.3 mEq/L, insulin MUST be held until IV KCl raises serum K+ >=3.3 mEq/L; otherwise insulin drives K+ intracellularly and precipitates fatal hypokalemic cardiac arrhythmias.",
+  "distractorExclusions": [
+    "Sodium bicarbonate is only considered in severe refractory acidemia (arterial pH <6.9).",
+    "Giving insulin when K+ is 3.1 mEq/L risks sudden ventricular fibrillation or respiratory muscle paralysis.",
+    "Dextrose (5% D with 0.45% NS) is added later once blood glucose falls to ~200 mg/dL so insulin can continue clearing ketones."
+  ],
+  "pearl": {
+    "title": "DKA Management Golden Rules",
+    "mnemonic": "Fluids FIRST -> Check K+ (<3.3 hold insulin & give KCl) -> Insulin -> Add Dextrose at BG 200 mg/dL",
+    "keyPoints": [
+      "Bicarbonate threshold in DKA: pH < 6.9 only.",
+      "Corrected Na+ = Measured Na+ + 1.6 × [(Glucose − 100) / 100].",
+      "DKA resolution criteria: pH >7.3, HCO3− >=15–18 mEq/L, Anion gap <=12."
+    ],
+    "comparisonRows": [
+      [
+        "K+ < 3.3 mEq/L",
+        "Hold insulin, replace K+ 20–40 mEq/hr first"
+      ],
+      [
+        "K+ 3.3–5.2 mEq/L",
+        "Give insulin + 20–30 mEq K+ per liter IV fluid"
+      ],
+      [
+        "K+ > 5.2 mEq/L",
+        "Give insulin, check K+ q2h without adding K+"
+      ]
+    ]
+  },
+  "referenceCitation": "ADA DKA Consensus Guidelines & Harrison's 21st Ed., Ch. 404",
+  "avgTimeSec": 47
+}

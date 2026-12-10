@@ -1,0 +1,62 @@
+{
+  "qid": "QID_NEET_2024_003",
+  "sourceType": "PYQ",
+  "subjectId": "ent",
+  "topicId": "ent_ear",
+  "topicName": "Otology & Hearing Disorders",
+  "exam": "NEET_PG",
+  "year": 2024,
+  "repeatTags": [
+    "NEET PG 2024",
+    "FMGE 2023",
+    "INI-CET 2022"
+  ],
+  "format": "IMAGE_BASED",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 4-year-old boy presents 3 days after an upper respiratory viral illness with severe right otalgia, fever, and irritability. Otoscopy reveals an erythematous, opaque, bulging tympanic membrane with loss of the cone of light and impaired mobility on pneumatic otoscopy. What is the most common bacterial pathogen and first-line drug of choice?",
+  "options": [
+    "Aspergillus niger — Clotrimazole ear drops",
+    "Streptococcus pneumoniae — High-dose Amoxicillin",
+    "Pseudomonas aeruginosa — Topical Ciprofloxacin",
+    "Staphylococcus aureus — IV Vancomycin"
+  ],
+  "correctOptionIndex": 1,
+  "imageUrl": "illustration://TYMPANIC_MEMBRANE_AOM",
+  "imageModality": "OPHTHAL_ENT",
+  "imageCaption": "Otoscopy schematic showing hyperemic, bulging tympanic membrane with obscured malleus landmarks in Acute Otitis Media",
+  "explanationSummary": "Acute Otitis Media (AOM) presents with acute otalgia and a bulging, erythematous, immobile tympanic membrane. Streptococcus pneumoniae is the #1 bacterial pathogen (followed by non-typable Haemophilus influenzae and Moraxella catarrhalis). High-dose oral Amoxicillin (80–90 mg/kg/day) is first-line therapy.",
+  "distractorExclusions": [
+    "Pseudomonas aeruginosa is the commonest cause of Acute Otitis Externa ('swimmer's ear') and Malignant Otitis Externa in elderly diabetics.",
+    "Staphylococcus aureus is seen in furunculosis of the external auditory canal.",
+    "Aspergillus niger causes otomycosis ('wet newspaper' appearance with black spores)."
+  ],
+  "pearl": {
+    "title": "AOM vs CSOM vs Otitis Externa",
+    "mnemonic": "AOM = Strep pneumo (High-dose Amoxicillin); Malignant OE = Pseudomonas in elderly diabetics; Otomycosis = Aspergillus niger",
+    "keyPoints": [
+      "Otosclerosis classically shows Carhart's notch (dip in bone conduction at 2000 Hz) and Schwartz sign (flamingo-pink promontory).",
+      "Myringotomy site for AOM: Postero-inferior quadrant; for Grommet insertion in OME: Antero-inferior quadrant."
+    ],
+    "comparisonRows": [
+      [
+        "AOM #1 Organism",
+        "Streptococcus pneumoniae"
+      ],
+      [
+        "Malignant OE #1 Organism",
+        "Pseudomonas aeruginosa"
+      ],
+      [
+        "Otosclerosis Audiogram",
+        "Carhart's notch at 2000 Hz"
+      ]
+    ]
+  },
+  "referenceCitation": "Dhingra Diseases of Ear, Nose and Throat, 8th Ed.",
+  "avgTimeSec": 39
+}

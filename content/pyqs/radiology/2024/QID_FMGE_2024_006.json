@@ -1,0 +1,62 @@
+{
+  "qid": "QID_FMGE_2024_006",
+  "sourceType": "PYQ",
+  "subjectId": "radiology",
+  "topicId": "rad_chest",
+  "topicName": "Chest, Neuro & Contrast Imaging",
+  "exam": "FMGE",
+  "year": 2024,
+  "repeatTags": [
+    "FMGE Jul 2024",
+    "NEET PG 2024",
+    "INI-CET 2023"
+  ],
+  "format": "IMAGE_BASED",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A 32-year-old motorcyclist is brought to the emergency bay with severe dyspnea, hypotension (BP 78/50 mmHg), distended neck veins, and absent breath sounds on the right hemithorax. The portable chest radiograph shows a hyperlucent right hemithorax without peripheral lung markings, collapsed right lung margin, and leftward mediastinal shift. What is the immediate life-saving intervention?",
+  "options": [
+    "Urgent CT thorax with IV contrast",
+    "Synchronized DC cardioversion",
+    "Endotracheal intubation with high PEEP",
+    "Immediate needle thoracostomy decompression followed by tube thoracostomy"
+  ],
+  "correctOptionIndex": 3,
+  "imageUrl": "content/pyqs/radiology/2024/media/QIDMedis_FMGE_2024_006_1.jpg",
+  "imageModality": "RADIOLOGY",
+  "imageCaption": "Chest X-ray showing hyperlucent right hemithorax, visceral pleural line, and contralateral mediastinal shift",
+  "explanationSummary": "The presentation is classic Tension Pneumothorax (obstructive shock + tracheal deviation + hyperresonance + absent breath sounds). Diagnosis is clinical—never delay decompression for imaging. Immediate needle decompression (5th ICS anterior/mid-axillary line in adults per ATLS 10th Ed., or 2nd ICS MCL in children) followed by definitive chest tube (ICD) insertion is mandatory.",
+  "distractorExclusions": [
+    "Waiting for CT thorax in an unstable tension pneumothorax is fatal.",
+    "DC cardioversion is indicated for unstable tachyarrhythmias, not obstructive shock from air trapping.",
+    "Positive pressure ventilation with high PEEP worsens tension pneumothorax if not decompressed first."
+  ],
+  "pearl": {
+    "title": "ATLS 10th Ed. Update: Tension Pneumothorax",
+    "mnemonic": "5th ICS Anterior/Mid-Axillary Line in Adults (2nd ICS MCL in Children)",
+    "keyPoints": [
+      "Deep sulcus sign is the classic sign of pneumothorax on a SUPINE chest X-ray.",
+      "Definitive tube thoracostomy is placed in the Triangle of Safety (pectoralis major, latissimus dorsi, 5th ICS)."
+    ],
+    "comparisonRows": [
+      [
+        "Adult Needle Site (ATLS 10th)",
+        "4th/5th ICS Anterior-to-Mid Axillary Line"
+      ],
+      [
+        "Pediatric Needle Site",
+        "2nd ICS Mid-Clavicular Line"
+      ],
+      [
+        "Supine X-Ray Sign",
+        "Deep Sulcus Sign"
+      ]
+    ]
+  },
+  "referenceCitation": "ATLS Student Course Manual, 10th Ed. & Sabiston Surgery, 21st Ed.",
+  "avgTimeSec": 42
+}

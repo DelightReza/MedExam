@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2023_004",
+  "sourceType": "PYQ",
+  "subjectId": "psychiatry",
+  "topicId": "psych_mood",
+  "topicName": "Psychotic, Mood & Substance Disorders",
+  "exam": "NEET_PG",
+  "year": 2023,
+  "repeatTags": [
+    "NEET PG 2023",
+    "INI-CET 2024",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 45-year-old man with chronic alcohol use disorder is admitted for elective hernia repair. 60 hours after his last drink, he develops severe agitation, coarse tremors, tachycardia (HR 132/min), diaphoresis, disorientation, and vivid visual hallucinations of insects crawling on the bedsheet. What is the diagnosis and first-line pharmacotherapy?",
+  "options": [
+    "Delirium Tremens — IV Lorazepam / Diazepam (Benzodiazepines)",
+    "Wernicke's Encephalopathy — Oral Haloperidol",
+    "Alcoholic Hallucinosis — Oral Naltrexone",
+    "Korsakoff Psychosis — Disulfiram"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Delirium Tremens (DT) is the most severe and life-threatening manifestation of alcohol withdrawal, peaking 48–96 hours after the last drink with delirium, autonomic hyperactivity, and vivid visual/tactile hallucinations (formication). Benzodiazepines (Lorazepam preferred in hepatic impairment; Diazepam/Chlordiazepoxide otherwise) plus IV Thiamine (given BEFORE glucose!) are the mainstay of treatment.",
+  "distractorExclusions": [
+    "Wernicke's encephalopathy presents with the triad of Confusion, Ataxia, and Ophthalmoplegia (treated with high-dose IV Thiamine, NOT Haloperidol).",
+    "Alcoholic hallucinosis occurs at 12–24 hours with auditory hallucinations in a CLEAR sensorium (no delirium).",
+    "Disulfiram and Naltrexone are relapse-prevention agents for abstinence, never used in acute withdrawal."
+  ],
+  "pearl": {
+    "title": "Alcohol Withdrawal Timeline",
+    "mnemonic": "6h Tremors -> 12-24h Hallucinosis (clear sensorium) -> 24-48h Withdrawal Seizures -> 48-96h Delirium Tremens (clouded sensorium)",
+    "keyPoints": [
+      "Always give IV Thiamine BEFORE dextrose infusion to prevent precipitating Wernicke's encephalopathy.",
+      "Lorazepam, Oxazepam, and Temazepam (LOT) undergo glucuronidation only -> safest benzodiazepines in cirrhosis."
+    ],
+    "comparisonRows": [
+      [
+        "Alcoholic Hallucinosis",
+        "12–24h, auditory, CLEAR sensorium"
+      ],
+      [
+        "Delirium Tremens",
+        "48–96h, visual/tactile, CLOUDED sensorium + autonomic storm"
+      ],
+      [
+        "Wernicke Triad",
+        "Confusion + Ataxia + Ophthalmoplegia (Thiamine)"
+      ]
+    ]
+  },
+  "referenceCitation": "Kaplan & Sadock's Synopsis of Psychiatry, 12th Ed.",
+  "avgTimeSec": 42
+}

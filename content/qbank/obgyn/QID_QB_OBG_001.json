@@ -1,0 +1,57 @@
+{
+  "qid": "QID_QB_OBG_001",
+  "sourceType": "QBANK",
+  "subjectId": "obgyn",
+  "topicId": "obg_obs",
+  "topicName": "High-Risk Obstetrics & Labor",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MostCommon",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 30-year-old grand multipara delivers a 4.2 kg macrosomic infant after a prolonged labor. Immediately after placental delivery, she develops brisk vaginal bleeding exceeding 700 mL, and abdominal palpation reveals a soft, boggy, poorly contracted uterus above the umbilicus. What is the most common cause and first-line uterotonic drug?",
+  "options": [
+    "Retained placenta — Oral Misoprostol alone",
+    "Coagulopathy — Fresh Frozen Plasma",
+    "Cervical laceration — IV Tranexamic acid alone",
+    "Uterine atony — IV/IM Oxytocin"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Uterine atony ('Tone' of the 4 Ts) accounts for ~70–80% of primary postpartum hemorrhage (PPH). First-line management is bimanual uterine massage + IV Oxytocin infusion (plus early IV Tranexamic acid 1 g within 3 hours per WOMAN trial).",
+  "distractorExclusions": [
+    "Genital tract trauma presents with brisk bleeding despite a FIRM, well-contracted uterus.",
+    "Methylergometrine (Methergine) is contraindicated in hypertension/preeclampsia; Carboprost (PGF2-alpha) is contraindicated in bronchial asthma."
+  ],
+  "pearl": {
+    "title": "PPH 4 Ts & Uterotonic Contraindications",
+    "mnemonic": "4 Ts: Tone (Atony #1), Trauma, Tissue (Retained), Thrombin; Methergine ≠ HTN; Carboprost ≠ Asthma",
+    "keyPoints": [
+      "Active Management of Third Stage of Labor (AMTSL) reduces PPH by >60% (Oxytocin 10 IU IM within 1 min of birth).",
+      "Surgical ladder for refractory atonic PPH: Bakri balloon -> B-Lynch brace suture -> Bilateral uterine/internal iliac artery ligation -> Hysterectomy."
+    ],
+    "comparisonRows": [
+      [
+        "Oxytocin",
+        "First-line uterotonic for prevention & treatment"
+      ],
+      [
+        "Methylergometrine",
+        "Contraindicated in Hypertension / Heart disease"
+      ],
+      [
+        "Carboprost (PGF2α)",
+        "Contraindicated in Bronchial Asthma"
+      ]
+    ]
+  },
+  "referenceCitation": "Williams Obstetrics, 26th Ed. & WHO PPH Guidelines",
+  "avgTimeSec": 36
+}

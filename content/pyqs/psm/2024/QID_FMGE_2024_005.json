@@ -1,0 +1,64 @@
+{
+  "qid": "QID_FMGE_2024_005",
+  "sourceType": "PYQ",
+  "subjectId": "psm",
+  "topicId": "psm_epi",
+  "topicName": "Epidemiology & Biostatistics",
+  "exam": "FMGE",
+  "year": 2024,
+  "repeatTags": [
+    "FMGE Jul 2024",
+    "FMGE Jan 2023",
+    "INI-CET 2022"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#RecentUpdates"
+  ],
+  "stem": "According to the Biomedical Waste Management Rules (India), into which color-coded container should discarded glass ampoules, broken medicine vials, and metallic body implants be disposed?",
+  "options": [
+    "White translucent puncture-proof container",
+    "Yellow bag",
+    "Blue cardboard box with puncture-proof marking",
+    "Red bag"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Under BMW Management Rules (2016/2018 amendment), glassware (broken/discarded glass, medicine vials, ampoules except cytotoxic waste) and metallic body implants are segregated into the Blue cardboard box / puncture-proof blue container.",
+  "distractorExclusions": [
+    "Yellow bag is for human/animal anatomical waste, soiled cotton/dressings, expired/cytotoxic drugs, and microbiology lab waste.",
+    "Red bag is for contaminated recyclable plastics (IV tubing, catheters, syringes without needles, gloves).",
+    "White translucent puncture-proof container is exclusively for waste sharps including metals (needles, scalpels, blades)."
+  ],
+  "pearl": {
+    "title": "Biomedical Waste Color Coding (BMW Rules India)",
+    "mnemonic": "Yellow = Yucky (tissues/blood/expired), Red = Recyclable plastic, White = Weapons (sharps), Blue = Broken glass & implants",
+    "keyPoints": [
+      "Cytotoxic drug vials ALWAYS go into the Yellow bag (never Blue).",
+      "Blood bags go into Yellow bag; saline bottles (plastic) go into Red bag.",
+      "Autoclaving/shredding is used for Red bag recyclables; incineration/deep burial for Yellow."
+    ],
+    "comparisonRows": [
+      [
+        "Yellow",
+        "Anatomical, soiled cotton, expired/cytotoxic meds, blood bags"
+      ],
+      [
+        "Red",
+        "IV sets, catheters, gloves, syringes without needles"
+      ],
+      [
+        "White",
+        "Needles, scalpels, lancets (metal sharps)"
+      ],
+      [
+        "Blue",
+        "Broken glass, ampoules, metallic implants"
+      ]
+    ]
+  },
+  "referenceCitation": "Park's Textbook of Preventive and Social Medicine, 27th Ed.",
+  "avgTimeSec": 35
+}

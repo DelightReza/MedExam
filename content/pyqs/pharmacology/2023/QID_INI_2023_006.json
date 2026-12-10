@@ -1,0 +1,68 @@
+{
+  "qid": "QID_INI_2023_006",
+  "sourceType": "PYQ",
+  "subjectId": "pharmacology",
+  "topicId": "pharm_ans",
+  "topicName": "Autonomic & Cardiovascular Drugs",
+  "exam": "INI_CET",
+  "year": 2023,
+  "repeatTags": [
+    "INI-CET Nov 2023",
+    "NEET PG 2022"
+  ],
+  "format": "MULTIPLE_TRUE_FALSE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice"
+  ],
+  "stem": "Evaluate the following pharmacological statements regarding Antiarrhythmic & Cardiovascular drugs as True or False (INI-CET MTF pattern):",
+  "options": [],
+  "correctOptionIndex": 0,
+  "mtfStatements": [
+    {
+      "statement": "Amiodarone is a Class III antiarrhythmic that prolongs QT interval but rarely causes Torsades de Pointes.",
+      "isTrue": true
+    },
+    {
+      "statement": "Adenosine is the drug of choice for acute termination of PSVT and is antagonized by theophylline.",
+      "isTrue": true
+    },
+    {
+      "statement": "Verapamil is the preferred drug for atrial fibrillation associated with Wolff-Parkinson-White (WPW) syndrome.",
+      "isTrue": false
+    },
+    {
+      "statement": "Ivabradine selectively inhibits the If ('funny') sodium current in the SA node without reducing myocardial contractility.",
+      "isTrue": true
+    }
+  ],
+  "explanationSummary": "Amiodarone blocks K+ channels (prolonging APD & QT) with minimal dispersion of repolarization, so TdP is rare. Adenosine activates A1 receptors to transiently block AV node (methylxanthines like theophylline/caffeine antagonize it). AV nodal blockers (Verapamil, Diltiazem, Digoxin, Adenosine, Beta-blockers) are CONTRAINDICATED in pre-excited AF (WPW) because they shunt conduction down the accessory pathway, precipitating VF—use IV Procainamide or DC cardioversion instead!",
+  "distractorExclusions": [
+    "Statement 3 is FALSE: Verapamil is strictly contraindicated in AF with WPW syndrome; use IV Procainamide (stable) or synchronized DC cardioversion (unstable)."
+  ],
+  "pearl": {
+    "title": "WPW + Atrial Fibrillation Danger Drugs",
+    "mnemonic": "Never give ABCD in WPW + AF: Adenosine, Beta-blockers, Calcium channel blockers (Verapamil/Diltiazem), Digoxin",
+    "keyPoints": [
+      "Amiodarone toxicities: Pulmonary fibrosis (most fatal), hypo/hyperthyroidism, corneal microdeposits, blue-gray skin.",
+      "Ivabradine side effect: Luminous visual phenomena (phosphenes) via retinal Ih channels."
+    ],
+    "comparisonRows": [
+      [
+        "PSVT (Narrow regular)",
+        "Vagal maneuvers -> IV Adenosine"
+      ],
+      [
+        "AF with WPW (Stable)",
+        "IV Procainamide or Ibutilide"
+      ],
+      [
+        "Torsades de Pointes",
+        "IV Magnesium Sulfate"
+      ]
+    ]
+  },
+  "referenceCitation": "Goodman & Gilman's The Pharmacological Basis of Therapeutics, 14th Ed.",
+  "avgTimeSec": 58
+}

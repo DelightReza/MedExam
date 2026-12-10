@@ -1,0 +1,319 @@
+package com.medexam.app.ui.screens
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.rounded.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import com.medexam.app.domain.ExamType
+import com.medexam.app.domain.FontSizeScale
+import com.medexam.app.domain.SyncStatus
+import com.medexam.app.domain.ThemeMode
+import com.medexam.app.ui.theme.clinicalVignetteTextStyle
+import com.medexam.app.ui.viewmodel.MedExamUiState
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ProfileSettingsScreen(
+    uiState: MedExamUiState,
+    onBack: () -> Unit,
+    onSelectExam: (ExamType) -> Unit,
+    onDailyGoalChange: (Int) -> Unit,
+    onSelectThemeMode: (ThemeMode) -> Unit,
+    onToggleDynamicColor: (Boolean) -> Unit,
+    onSelectFontSize: (FontSizeScale) -> Unit,
+    onToggleHaptics: (Boolean) -> Unit,
+    onToggleSound: (Boolean) -> Unit,
+    onCheckUpdates: () -> Unit,
+    onResetStatistics: () -> Unit
+) {
+    val prefs = uiState.preferences
+    val isCheckingUpdates = uiState.syncStatus is SyncStatus.Syncing
+    var showResetDialog by remember { mutableStateOf(false) }
+
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.surface,
+        topBar = {
+            TopAppBar(
+                title = { Text("Profile & Settings") },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back")
+                    }
+                }
+            )
+        }
+    ) { innerPadding ->
+        LazyColumn(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding),
+            contentPadding = PaddingValues(16.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            // 1. Profile & Target Card (Surface Container High, 24dp radius)
+            item {
+                Card(
+                    shape = RoundedCornerShape(24.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh)
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(18.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Surface(
+                                shape = CircleShape,
+                                color = MaterialTheme.colorScheme.primaryContainer
+                            ) {
+                                Text(
+                                    text = prefs.targetExam.displayName,
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
+                                )
+                            }
+                            Text(
+                                text = "🔥 ${prefs.streakDays}d",
+                                style = MaterialTheme.typography.titleSmall,
+                                fontWeight = FontWeight.Bold
+                            )
+                        }
+
+                        SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
+                            ExamType.entries.forEachIndexed { idx, exam ->
+                                SegmentedButton(
+                                    shape = SegmentedButtonDefaults.itemShape(idx, ExamType.entries.size),
+                                    selected = prefs.targetExam == exam,
+                                    onClick = { onSelectExam(exam) }
+                                ) {
+                                    Text(exam.displayName, style = MaterialTheme.typography.labelMedium)
+                                }
+                            }
+                        }
+
+                        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text("Daily Question Goal", style = MaterialTheme.typography.titleSmall)
+                                Text(
+                                    "${prefs.dailyGoalQuestions} Qs / day",
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = MaterialTheme.colorScheme.primary
+                                )
+                            }
+                            Slider(
+                                value = prefs.dailyGoalQuestions.toFloat(),
+                                onValueChange = { onDailyGoalChange(((it.toInt() / 5) * 5).coerceIn(25, 300)) },
+                                valueRange = 25f..300f,
+                                steps = 10,
+                                modifier = Modifier.testTag("daily_goal_slider")
+                            )
+                        }
+                    }
+                }
+            }
+
+            // 2. Appearance & Study Preferences
+            item {
+                Card(
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(14.dp)
+                    ) {
+                        Text("Appearance & Study Preferences", style = MaterialTheme.typography.titleMedium)
+
+                        // Theme Segmented Button: System | Light | Dark | AMOLED
+                        SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
+                            ThemeMode.entries.forEachIndexed { idx, mode ->
+                                SegmentedButton(
+                                    shape = SegmentedButtonDefaults.itemShape(idx, ThemeMode.entries.size),
+                                    selected = prefs.themeMode == mode,
+                                    onClick = { onSelectThemeMode(mode) },
+                                    modifier = Modifier.testTag("theme_mode_${mode.name.lowercase()}")
+                                ) {
+                                    Text(mode.label, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+                                }
+                            }
+                        }
+
+                        // Dynamic Color Toggle with checkmark thumb icon
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text("Material You Dynamic Color", style = MaterialTheme.typography.titleSmall)
+                                Text(
+                                    "Use wallpaper palette instead of Clinical Teal",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            Switch(
+                                checked = prefs.dynamicColor,
+                                onCheckedChange = onToggleDynamicColor,
+                                thumbContent = if (prefs.dynamicColor) {
+                                    { Icon(Icons.Rounded.Check, contentDescription = null, modifier = Modifier.size(SwitchDefaults.IconSize)) }
+                                } else null,
+                                modifier = Modifier.testTag("dynamic_color_switch")
+                            )
+                        }
+
+                        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+
+                        // Live Reading Font Size Preview + Discrete Slider
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text("Reading Font Size", style = MaterialTheme.typography.titleSmall)
+                                Text(prefs.fontSizeScale.label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                            }
+                            Surface(
+                                shape = RoundedCornerShape(12.dp),
+                                color = MaterialTheme.colorScheme.surfaceContainerHighest
+                            ) {
+                                Text(
+                                    text = "A 19-year-old male presents with wing-beating tremor and golden-brown corneal Kayser-Fleischer rings.",
+                                    style = clinicalVignetteTextStyle(prefs.fontSizeScale.multiplier),
+                                    modifier = Modifier.padding(12.dp)
+                                )
+                            }
+                            Slider(
+                                value = prefs.fontSizeScale.ordinal.toFloat(),
+                                onValueChange = { idx ->
+                                    onSelectFontSize(FontSizeScale.entries[idx.toInt().coerceIn(0, 3)])
+                                },
+                                valueRange = 0f..3f,
+                                steps = 2
+                            )
+                        }
+
+                        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+
+                        // Haptics & Sound
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text("Haptic Feedback", style = MaterialTheme.typography.bodyLarge)
+                            Switch(checked = prefs.hapticsEnabled, onCheckedChange = onToggleHaptics)
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text("Timer & Verdict Sound Cues", style = MaterialTheme.typography.bodyLarge)
+                            Switch(checked = prefs.soundEnabled, onCheckedChange = onToggleSound)
+                        }
+                    }
+                }
+            }
+
+            // 3. Study Data Section
+            item {
+                Card(
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                ) {
+                    Column(modifier = Modifier.fillMaxWidth()) {
+                        ListItem(
+                            headlineContent = { Text("Question Bank Updates") },
+                            supportingContent = {
+                                Text("${uiState.questions.size} questions · ${uiState.papers.size} papers available")
+                            },
+                            leadingContent = { Icon(Icons.Rounded.Refresh, contentDescription = null) },
+                            trailingContent = {
+                                if (isCheckingUpdates) {
+                                    CircularProgressIndicator(
+                                        modifier = Modifier.size(20.dp),
+                                        strokeWidth = 2.dp
+                                    )
+                                } else {
+                                    TextButton(
+                                        onClick = onCheckUpdates,
+                                        modifier = Modifier.testTag("check_updates_button")
+                                    ) {
+                                        Text("Check")
+                                    }
+                                }
+                            },
+                            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                        )
+                        HorizontalDivider(modifier = Modifier.padding(horizontal = 16.dp))
+                        ListItem(
+                            headlineContent = {
+                                Text("Reset Statistics", color = MaterialTheme.colorScheme.error, fontWeight = FontWeight.SemiBold)
+                            },
+                            supportingContent = { Text("Clear all solved attempts, paper scores & mistake history") },
+                            leadingContent = { Icon(Icons.Rounded.DeleteForever, contentDescription = null, tint = MaterialTheme.colorScheme.error) },
+                            trailingContent = {
+                                TextButton(
+                                    onClick = { showResetDialog = true },
+                                    colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error),
+                                    modifier = Modifier.testTag("reset_statistics_button")
+                                ) {
+                                    Text("Reset")
+                                }
+                            },
+                            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                        )
+                    }
+                }
+            }
+        }
+    }
+
+    if (showResetDialog) {
+        AlertDialog(
+            onDismissRequest = { showResetDialog = false },
+            icon = { Icon(Icons.Rounded.Warning, contentDescription = null, tint = MaterialTheme.colorScheme.error) },
+            title = { Text("Reset All Study Statistics?") },
+            text = { Text("This permanently deletes your solved question history, mistake notebook progress, and paper scores on this device. This action cannot be undone.") },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        showResetDialog = false
+                        onResetStatistics()
+                    },
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = MaterialTheme.colorScheme.error,
+                        contentColor = MaterialTheme.colorScheme.onError
+                    )
+                ) {
+                    Text("Reset Everything")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showResetDialog = false }) { Text("Cancel") }
+            }
+        )
+    }
+}

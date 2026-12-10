@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2023_006",
+  "sourceType": "PYQ",
+  "subjectId": "obgyn",
+  "topicId": "obg_gyn",
+  "topicName": "Gynecologic Oncology & Contraception",
+  "exam": "NEET_PG",
+  "year": 2023,
+  "repeatTags": [
+    "NEET PG 2023",
+    "INI-CET May 2023",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RecentUpdates",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A 46-year-old multiparous woman with postcoital bleeding is diagnosed with squamous cell carcinoma of the cervix. Clinical exam reveals a 3.5 cm lesion confined to the cervix, and pelvic MRI shows bilateral pelvic lymph node metastasis without para-aortic involvement or parametrial extension. Under FIGO 2018 staging, what is her stage and preferred management?",
+  "options": [
+    "Stage IIIC2 — Neoadjuvant chemotherapy only",
+    "Stage IIIC1 — Concurrent chemoradiation (Cisplatin + EBRT + Brachytherapy)",
+    "Stage IB2 — Wertheim's radical hysterectomy alone",
+    "Stage IIA1 — Simple hysterectomy"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "A landmark update in FIGO 2018 cervical cancer staging is incorporating imaging and pathology for lymph node status: pelvic lymph node metastasis automatically upstages the tumor to Stage IIIC1 (para-aortic nodes = Stage IIIC2). Locally advanced disease (>=IB3 or any IIIC) is treated with concurrent Cisplatin-based chemoradiation plus intracavitary brachytherapy.",
+  "distractorExclusions": [
+    "Stage IB2 (2–4 cm lesion) applies only when lymph nodes are negative.",
+    "Stage IIA1 involves upper two-thirds of the vagina (<=4 cm) without parametrial or nodal involvement.",
+    "Stage IIIC2 specifically denotes para-aortic lymph node metastasis."
+  ],
+  "pearl": {
+    "title": "FIGO 2018 Cervical Cancer Staging Updates",
+    "mnemonic": "IIIC1 = Pelvic nodes; IIIC2 = Para-aortic nodes; IB1 (<2cm), IB2 (2–4cm), IB3 (>4cm)",
+    "keyPoints": [
+      "Most common cause of death in carcinoma cervix: Uremia due to bilateral ureteric obstruction.",
+      "Best screening test for cervical cancer: HPV DNA testing (or Co-testing with Pap smear every 5 years from age 30–65)."
+    ],
+    "comparisonRows": [
+      [
+        "Stage IB1 / IB2 / IB3",
+        "<2 cm / 2–4 cm / >=4 cm (nodes negative)"
+      ],
+      [
+        "Stage IIIC1",
+        "Pelvic lymph node metastasis"
+      ],
+      [
+        "Stage IIIC2",
+        "Para-aortic lymph node metastasis"
+      ]
+    ]
+  },
+  "referenceCitation": "Williams Gynecology, 4th Ed. & FIGO 2018 Staging Guidelines",
+  "avgTimeSec": 48
+}

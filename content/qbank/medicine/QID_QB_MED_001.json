@@ -1,0 +1,55 @@
+{
+  "qid": "QID_QB_MED_001",
+  "sourceType": "QBANK",
+  "subjectId": "medicine",
+  "topicId": "med_neuro",
+  "topicName": "Neurology & Endocrinology",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic"
+  ],
+  "stem": "A 64-year-old hypertensive man presents with acute vertigo, dysphagia, hoarseness, ipsilateral Horner syndrome, ipsilateral facial pain/temperature loss, and contralateral loss of pain/temperature over the trunk and limbs, with NO limb weakness. Which artery and brainstem region are affected?",
+  "options": [
+    "Anterior Spinal Artery — Medial Medullary (Dejerine) syndrome",
+    "Anterior Inferior Cerebellar Artery (AICA) — Lateral Pontine syndrome",
+    "Posterior Inferior Cerebellar Artery (PICA) — Lateral Medullary (Wallenberg) syndrome",
+    "Paramedian branches of Basilar artery — Medial Pontine syndrome"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Lateral Medullary (Wallenberg) syndrome is caused by vertebral artery or PICA occlusion. Key localizing feature is Nucleus Ambiguus involvement (dysphagia, hoarseness, absent gag reflex) + ipsilateral Horner's + crossed pain/temp loss + ataxia, with complete sparing of corticospinal motor tracts.",
+  "distractorExclusions": [
+    "Medial Medullary (ASA) causes contralateral hemiparesis, contralateral dorsal column loss, and ipsilateral CN XII tongue deviation.",
+    "Lateral Pontine (AICA) causes facial paralysis (CN VII) and sensorineural deafness (CN VIII), NOT dysphagia/hoarseness."
+  ],
+  "pearl": {
+    "title": "Lateral Medullary (PICA) vs Lateral Pontine (AICA)",
+    "mnemonic": "Don't PICK a horse (PICA = Hoarseness/Dysphagia, Nucleus Ambiguus); AICA = Facial droop + Deafness (CN VII & VIII)",
+    "keyPoints": [
+      "Rule of 4s: 4 midline structures (Motor, Medial lemniscus, MLF, Motor nuclei 3,4,6,12) vs 4 lateral structures (Spinocerebellar, Spinothalamic, Sensory V, Sympathetic)."
+    ],
+    "comparisonRows": [
+      [
+        "Wallenberg (PICA)",
+        "Dysphagia/hoarseness + Horner + Crossed pain/temp"
+      ],
+      [
+        "Dejerine (ASA)",
+        "Ipsilateral CN XII + Contralateral hemiparesis & vibration"
+      ],
+      [
+        "Lateral Pontine (AICA)",
+        "Ipsilateral CN VII palsy + CN VIII deafness"
+      ]
+    ]
+  },
+  "referenceCitation": "Harrison's Principles of Internal Medicine, 21st Ed., Ch. 427",
+  "avgTimeSec": 48
+}

@@ -1,0 +1,60 @@
+{
+  "qid": "QID_FMGE_2025_001",
+  "sourceType": "PYQ",
+  "subjectId": "medicine",
+  "topicId": "med_wilson",
+  "topicName": "Wilson's Disease & Hepatology",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE Jan 2025",
+    "NEET PG 2023",
+    "INI-CET May 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 19-year-old male presents with progressive dysarthria, wing-beating tremor, behavioral changes, and elevated liver transaminases. Slit-lamp examination reveals golden-brown pigmentation at Descemet's membrane. Serum ceruloplasmin is markedly reduced. What is the first-line initial chelating drug of choice for neurological Wilson's disease with fewer paradoxical worsening episodes?",
+  "options": [
+    "Dimercaprol (BAL)",
+    "Deferoxamine",
+    "D-Penicillamine",
+    "Trientine"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Wilson's disease is an autosomal recessive ATP7B mutation causing defective biliary copper excretion and impaired ceruloplasmin incorporation. Trientine is preferred over D-penicillamine in neurological Wilson's disease due to lower risk of early neurological deterioration and fewer hypersensitivity reactions.",
+  "distractorExclusions": [
+    "D-Penicillamine causes paradoxical neurological worsening in up to 20–50% of patients with neurologic symptoms and requires pyridoxine supplementation.",
+    "Dimercaprol (BAL) is used for arsenic, gold, and inorganic mercury toxicity, not routine Wilson's therapy.",
+    "Deferoxamine is an iron chelator used in acute iron poisoning and thalassemia."
+  ],
+  "pearl": {
+    "title": "Wilson's Disease Diagnostic & Therapy Triad",
+    "mnemonic": "ABCD: ATP7B gene, Basal ganglia (lentiform), Ceruloplasmin low, Descemet's KF ring",
+    "keyPoints": [
+      "Kayser-Fleischer ring is present in ~98% of neurological Wilson's disease cases.",
+      "24-hour urinary copper >100 µg/day confirms increased free copper excretion.",
+      "Zinc acetate blocks intestinal copper absorption by inducing enterocyte metallothionein (maintenance & pregnancy)."
+    ],
+    "comparisonRows": [
+      [
+        "Gene / Chromosome",
+        "ATP7B on Chromosome 13q"
+      ],
+      [
+        "Best Screening Test",
+        "Serum Ceruloplasmin (<20 mg/dL) + Slit-lamp"
+      ],
+      [
+        "Gold Standard",
+        "Hepatic copper >250 µg/g dry weight"
+      ]
+    ]
+  },
+  "referenceCitation": "Harrison's Principles of Internal Medicine, 21st Ed., Ch. 415",
+  "avgTimeSec": 45
+}

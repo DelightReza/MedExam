@@ -1,0 +1,58 @@
+{
+  "qid": "QID_QB_PSM_001",
+  "sourceType": "QBANK",
+  "subjectId": "psm",
+  "topicId": "psm_prog",
+  "topicName": "National Health Programs & Vaccines",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic",
+    "#RecentUpdates"
+  ],
+  "stem": "Under India's Universal Immunization Programme (UIP), which vaccines are administered at birth to a healthy term newborn delivered in a healthcare facility?",
+  "options": [
+    "BCG, OPV-0, and Hepatitis B birth dose",
+    "BCG, DPT-1, and Japanese Encephalitis",
+    "BCG, Pentavalent-1, and Measles-Rubella",
+    "OPV-0, IPV-1, and Rotavirus-1"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "At birth (within 24 hours for Hep-B), India's National Immunization Schedule administers BCG (0.05 mL ID left upper arm), OPV-0 (2 drops oral), and Hepatitis B birth dose (0.5 mL IM anterolateral thigh).",
+  "distractorExclusions": [
+    "Pentavalent-1, Rotavirus-1, fIPV-1, and PCV-1 are started at 6 weeks of age.",
+    "Measles-Rubella (MR-1) is given at 9 completed months along with Vitamin A (1 lakh IU)."
+  ],
+  "pearl": {
+    "title": "UIP Birth & 6-Week Schedule (India)",
+    "mnemonic": "At Birth = B-O-H (BCG, OPV-0, Hep-B); 9 Months = MR-1 + Vit A + PCV Booster + fIPV-3",
+    "keyPoints": [
+      "BCG diluent: Normal Saline (never distilled water); use within 4 hours of reconstitution.",
+      "Most heat-sensitive vaccine: OPV; most freeze-sensitive vaccine: Hepatitis B / T-series (Shake test)."
+    ],
+    "comparisonRows": [
+      [
+        "At Birth",
+        "BCG (0.05 mL ID), OPV-0, Hep-B (<24h)"
+      ],
+      [
+        "6 Weeks",
+        "OPV-1, Penta-1, Rota-1, fIPV-1, PCV-1"
+      ],
+      [
+        "9–12 Months",
+        "MR-1, fIPV-3, PCV-Booster, Vit A (1 Lakh IU)"
+      ]
+    ]
+  },
+  "referenceCitation": "Park's Textbook of Preventive and Social Medicine, 27th Ed.",
+  "avgTimeSec": 33
+}
