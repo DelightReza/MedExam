@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.4",
-  "updatedAt": "2026-12-09T17:24:00Z",
+  "version": "2026.12.5",
+  "updatedAt": "2026-12-09T19:05:00Z",
   "sourceType": "QBANK",
-  "totalQuestions": 19,
+  "totalQuestions": 38,
   "questions": [
     {
       "qid": "QID_QB_ANAT_001",
@@ -24,6 +24,28 @@
         "NEET PG QBank",
         "FMGE High-Yield",
         "INI-CET High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_ANAT_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "anatomy",
+      "topicId": "anat_embryo",
+      "topicName": "Embryology & Pharyngeal Arches",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/anatomy/QID_QB_ANAT_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "INI-CET High-Yield",
+        "FMGE High-Yield"
       ]
     },
     {
@@ -50,6 +72,29 @@
       ]
     },
     {
+      "qid": "QID_QB_ANES_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "anesthesia",
+      "topicId": "anes_airway",
+      "topicName": "Airway Management & Inhalational Agents",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/anesthesia/QID_QB_ANES_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "INI-CET High-Yield",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_BIOC_001",
       "sourceType": "QBANK",
       "exam": "FMGE",
@@ -69,6 +114,29 @@
         "FMGE QBank",
         "INI-CET High-Yield",
         "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_BIOC_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "biochemistry",
+      "topicId": "bio_metab",
+      "topicName": "Inborn Errors & Enzymes",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/biochemistry/QID_QB_BIOC_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
       ]
     },
     {
@@ -94,6 +162,28 @@
       ]
     },
     {
+      "qid": "QID_QB_DERM_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "dermatology",
+      "topicId": "derm_vesic",
+      "topicName": "Vesiculobullous & Targetoid Lesions",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/dermatology/QID_QB_DERM_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_ENT_001",
       "sourceType": "QBANK",
       "exam": "NEET_PG",
@@ -113,6 +203,28 @@
       "repeatTags": [
         "NEET PG QBank",
         "FMGE High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_ENT_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "ent",
+      "topicId": "ent_ear",
+      "topicName": "Otology & Hearing Disorders",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/ent/QID_QB_ENT_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#MostCommon",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield"
       ]
     },
     {
@@ -137,6 +249,29 @@
       ]
     },
     {
+      "qid": "QID_QB_FMT_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "forensic",
+      "topicId": "fmt_tox",
+      "topicName": "Toxicology & Antidotes",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/forensic/QID_QB_FMT_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_MED_001",
       "sourceType": "QBANK",
       "exam": "INI_CET",
@@ -155,6 +290,29 @@
       "repeatTags": [
         "INI-CET QBank",
         "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_MED_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "medicine",
+      "topicId": "med_wilson",
+      "topicName": "Wilson's Disease & Hepatology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/medicine/QID_QB_MED_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#MostCommon"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield",
+        "FMGE High-Yield"
       ]
     },
     {
@@ -181,6 +339,28 @@
       ]
     },
     {
+      "qid": "QID_QB_MICR_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "microbiology",
+      "topicId": "micro_bact",
+      "topicName": "Systemic Bacteriology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/microbiology/QID_QB_MICR_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Slides",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_OBG_001",
       "sourceType": "QBANK",
       "exam": "FMGE",
@@ -200,6 +380,29 @@
       "repeatTags": [
         "FMGE QBank",
         "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_OBG_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "obgyn",
+      "topicId": "obg_gyn",
+      "topicName": "Gynecologic Oncology & Contraception",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/obgyn/QID_QB_OBG_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RecentUpdates"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
       ]
     },
     {
@@ -224,6 +427,29 @@
       ]
     },
     {
+      "qid": "QID_QB_OPH_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "ophthalmology",
+      "topicId": "oph_retina",
+      "topicName": "Retina & Neuro-Ophthalmology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/ophthalmology/QID_QB_OPH_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#MostCommon",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_ORTHO_001",
       "sourceType": "QBANK",
       "exam": "NEET_PG",
@@ -245,6 +471,29 @@
       ]
     },
     {
+      "qid": "QID_QB_ORTHO_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "orthopedics",
+      "topicId": "ortho_trauma",
+      "topicName": "Fractures, Dislocations & Nerve Palsies",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/orthopedics/QID_QB_ORTHO_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#MostCommon",
+        "#Slides"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_PATH_001",
       "sourceType": "QBANK",
       "exam": "NEET_PG",
@@ -256,6 +505,29 @@
       "difficulty": "EASY",
       "hasMedia": false,
       "jsonPath": "content/qbank/pathology/QID_QB_PATH_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Slides",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "NEET PG QBank",
+        "FMGE High-Yield",
+        "INI-CET High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PATH_002",
+      "sourceType": "QBANK",
+      "exam": "NEET_PG",
+      "year": 2025,
+      "subjectId": "pathology",
+      "topicId": "path_heme",
+      "topicName": "Hematopathology & Lymphomas",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/pathology/QID_QB_PATH_002.json",
       "highYieldTags": [
         "#QBank",
         "#Slides",
@@ -290,6 +562,29 @@
       ]
     },
     {
+      "qid": "QID_QB_PEDS_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "pediatrics",
+      "topicId": "peds_neo",
+      "topicName": "Neonatology & Milestones",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/pediatrics/QID_QB_PEDS_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#MostCommon",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield",
+        "FMGE High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_PHAR_001",
       "sourceType": "QBANK",
       "exam": "FMGE",
@@ -311,6 +606,28 @@
       ]
     },
     {
+      "qid": "QID_QB_PHAR_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "pharmacology",
+      "topicId": "pharm_ans",
+      "topicName": "Autonomic & Cardiovascular Drugs",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "HARD",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/pharmacology/QID_QB_PHAR_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_PHYS_001",
       "sourceType": "QBANK",
       "exam": "INI_CET",
@@ -322,6 +639,27 @@
       "difficulty": "MEDIUM",
       "hasMedia": false,
       "jsonPath": "content/qbank/physiology/QID_QB_PHYS_001.json",
+      "highYieldTags": [
+        "#QBank",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PHYS_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "physiology",
+      "topicId": "phys_renal",
+      "topicName": "Renal & Acid-Base Physiology",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/physiology/QID_QB_PHYS_002.json",
       "highYieldTags": [
         "#QBank",
         "#RepeatTopic"
@@ -355,6 +693,29 @@
       ]
     },
     {
+      "qid": "QID_QB_PSM_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "psm",
+      "topicId": "psm_epi",
+      "topicName": "Epidemiology & Biostatistics",
+      "format": "ONE_LINER",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/psm/QID_QB_PSM_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#Calculations",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield",
+        "FMGE High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_PSYCH_001",
       "sourceType": "QBANK",
       "exam": "INI_CET",
@@ -374,6 +735,29 @@
         "INI-CET QBank",
         "NEET PG High-Yield",
         "FMGE High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_PSYCH_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "psychiatry",
+      "topicId": "psych_mood",
+      "topicName": "Psychotic, Mood & Substance Disorders",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/psychiatry/QID_QB_PSYCH_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#DrugOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
       ]
     },
     {
@@ -400,6 +784,29 @@
       ]
     },
     {
+      "qid": "QID_QB_RAD_002",
+      "sourceType": "QBANK",
+      "exam": "INI_CET",
+      "year": 2025,
+      "subjectId": "radiology",
+      "topicId": "rad_chest",
+      "topicName": "Chest, Neuro & Contrast Imaging",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "MEDIUM",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/radiology/QID_QB_RAD_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#InvestigationOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "INI-CET QBank",
+        "NEET PG High-Yield",
+        "FMGE High-Yield"
+      ]
+    },
+    {
       "qid": "QID_QB_SURG_001",
       "sourceType": "QBANK",
       "exam": "NEET_PG",
@@ -418,6 +825,29 @@
       "repeatTags": [
         "NEET PG QBank",
         "FMGE High-Yield"
+      ]
+    },
+    {
+      "qid": "QID_QB_SURG_002",
+      "sourceType": "QBANK",
+      "exam": "FMGE",
+      "year": 2025,
+      "subjectId": "surgery",
+      "topicId": "surg_gi",
+      "topicName": "GIT, Hepatobiliary & Instruments",
+      "format": "CLINICAL_VIGNETTE",
+      "difficulty": "EASY",
+      "hasMedia": false,
+      "jsonPath": "content/qbank/surgery/QID_QB_SURG_002.json",
+      "highYieldTags": [
+        "#QBank",
+        "#InvestigationOfChoice",
+        "#RepeatTopic"
+      ],
+      "repeatTags": [
+        "FMGE QBank",
+        "NEET PG High-Yield",
+        "INI-CET High-Yield"
       ]
     }
   ]

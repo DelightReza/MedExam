@@ -1,0 +1,55 @@
+{
+  "qid": "QID_NEET_2024_019",
+  "sourceType": "PYQ",
+  "subjectId": "ophthalmology",
+  "topicId": "oph_retina",
+  "topicName": "Retina & Neuro-Ophthalmology",
+  "exam": "NEET_PG",
+  "year": 2024,
+  "repeatTags": [
+    "NEET PG 2024",
+    "INI-CET May 2023",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#Slides",
+    "#MostCommon"
+  ],
+  "stem": "An 18-month-old toddler is brought by parents who noticed a white pupillary reflex (leukocoria) in flash photographs and new-onset strabismus. B-scan ultrasound shows an intraocular calcified mass. Histopathology of the enucleated globe shows cuboidal tumor cells arranged around a clear central lumen (Flexner-Wintersteiner rosettes). Which tumor suppressor gene is mutated?",
+  "options": [
+    "RB1 gene on chromosome 13q14",
+    "WT1 gene on chromosome 11p13",
+    "VHL gene on chromosome 3p25",
+    "TP53 gene on chromosome 17p13"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Retinoblastoma is the most common primary intraocular malignancy of childhood, presenting classically with leukocoria (60%) and strabismus (20%). It is caused by biallelic inactivation (Knudson's two-hit hypothesis) of the RB1 tumor suppressor gene on chromosome 13q14, and shows intraocular calcification on USG/CT and Flexner-Wintersteiner rosettes on histology.",
+  "distractorExclusions": [
+    "WT1 on 11p13 is mutated in Wilms tumor (nephroblastoma) and WAGR syndrome.",
+    "VHL on 3p25 causes Von Hippel-Lindau disease (retinal hemangioblastomas, RCC, pheochromocytoma).",
+    "TP53 on 17p13 causes Li-Fraumeni syndrome."
+  ],
+  "pearl": {
+    "title": "Retinoblastoma Essentials",
+    "mnemonic": "13q14 RB1 -> Leukocoria + Intraocular Calcification + Flexner-Wintersteiner Rosettes",
+    "keyPoints": [
+      "Heritable (germline) retinoblastoma is typically bilateral/multifocal and increases lifetime risk of osteosarcoma (secondary malignancy).",
+      "Trilateral retinoblastoma = bilateral retinoblastoma + pinealoblastoma."
+    ],
+    "comparisonRows": [
+      [
+        "Flexner-Wintersteiner rosette",
+        "True central lumen — MOST SPECIFIC for Retinoblastoma"
+      ],
+      [
+        "Homer-Wright pseudorosette",
+        "Central fibrillary core — Neuroblastoma, Medulloblastoma, Retinoblastoma"
+      ]
+    ]
+  },
+  "referenceCitation": "Khurana Comprehensive Ophthalmology, 8th Ed. & Yanoff Ophthalmology",
+  "avgTimeSec": 40
+}

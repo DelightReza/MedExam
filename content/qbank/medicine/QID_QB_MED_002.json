@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_MED_002",
+  "sourceType": "QBANK",
+  "subjectId": "medicine",
+  "topicId": "med_wilson",
+  "topicName": "Wilson's Disease & Hepatology",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET QBank",
+    "NEET PG High-Yield",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#MostCommon"
+  ],
+  "stem": "A 55-year-old man with decompensated alcoholic cirrhosis and tense ascites develops fever (38.6°C), diffuse abdominal tenderness, and worsening hepatic encephalopathy. Diagnostic paracentesis shows SAAG 1.6 g/dL, total protein 0.9 g/dL, and ascitic fluid polymorphonuclear (PMN) count of 640 cells/µL. What is the diagnostic threshold and empiric drug of choice?",
+  "options": [
+    "Ascitic PMN >= 250 cells/µL — Intravenous Cefotaxime (plus IV Albumin)",
+    "Ascitic PMN >= 500 cells/µL — Oral Metronidazole",
+    "Ascitic lymphocyte count >= 250 cells/µL — Anti-tubercular therapy",
+    "SAAG < 1.1 g/dL — IV Vancomycin + Meropenem"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Spontaneous Bacterial Peritonitis (SBP) is diagnosed when ascitic fluid neutrophil (PMN) count is >= 250 cells/µL in a patient with cirrhotic ascites (SAAG >= 1.1 g/dL), even before culture results return (most common organism: Escherichia coli). Empiric treatment of choice is a third-generation cephalosporin (IV Cefotaxime or Ceftriaxone) plus IV Albumin (Days 1 and 3) to prevent hepatorenal syndrome.",
+  "distractorExclusions": [
+    "Waiting for PMN >= 500 or positive culture delays lifesaving therapy; Metronidazole alone lacks Gram-negative enteric coverage.",
+    "Lymphocyte-predominant ascites with low SAAG (<1.1) and high ADA suggests Tuberculous Peritonitis.",
+    "SAAG >= 1.1 g/dL indicates portal hypertension (cirrhosis, heart failure, Budd-Chiari); SAAG < 1.1 indicates peritoneal carcinomatosis, TB, or nephrotic syndrome."
+  ],
+  "pearl": {
+    "title": "SBP & SAAG Diagnostic Algorithm",
+    "mnemonic": "SBP = PMN >= 250 -> E. coli -> IV Cefotaxime + IV Albumin -> Secondary prophylaxis: Oral Norfloxacin / Ciprofloxacin",
+    "keyPoints": [
+      "SAAG (Serum Albumin minus Ascitic Albumin) >= 1.1 g/dL = Portal Hypertension (97% accuracy).",
+      "IV Albumin dosing in SBP: 1.5 g/kg on Day 1 and 1.0 g/kg on Day 3 significantly lowers mortality and renal failure."
+    ],
+    "comparisonRows": [
+      [
+        "SAAG >= 1.1, Protein <2.5",
+        "Cirrhosis (most common cause of ascites)"
+      ],
+      [
+        "SAAG >= 1.1, Protein >=2.5",
+        "Cardiac ascites / Constrictive pericarditis / Budd-Chiari"
+      ],
+      [
+        "SAAG < 1.1",
+        "Peritoneal carcinomatosis, TB peritonitis (high ADA), Pancreatitis"
+      ]
+    ]
+  },
+  "referenceCitation": "Harrison's Principles of Internal Medicine, 21st Ed., Ch. 344",
+  "avgTimeSec": 40
+}

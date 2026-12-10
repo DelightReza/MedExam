@@ -1,0 +1,57 @@
+{
+  "qid": "QID_INI_2025_011",
+  "sourceType": "PYQ",
+  "subjectId": "biochemistry",
+  "topicId": "bio_mol",
+  "topicName": "Molecular Biology & Genetics",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET May 2025",
+    "NEET PG 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "A 41-year-old woman is diagnosed with right-sided mucinous colon adenocarcinoma; her sister had endometrial cancer at age 44 and her father died of colon cancer at age 48. Tumor testing demonstrates high microsatellite instability (MSI-H). Defect in which DNA repair pathway underlies this autosomal dominant syndrome?",
+  "options": [
+    "Nucleotide excision repair (NER)",
+    "Base excision repair (BER)",
+    "DNA mismatch repair (MMR — MLH1, MSH2, MSH6, PMS2)",
+    "Non-homologous end joining (NHEJ)"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Lynch syndrome (Hereditary Non-Polyposis Colorectal Cancer, HNPCC) is caused by autosomal dominant germline mutations in DNA mismatch repair (MMR) genes (MLH1, MSH2, MSH6, PMS2), leading to microsatellite instability (MSI-H) and elevated risk of proximal (right-sided) colon, endometrial, ovarian, and gastric cancers.",
+  "distractorExclusions": [
+    "Nucleotide excision repair (NER) defects cause Xeroderma Pigmentosum (UV pyrimidine dimers).",
+    "Base excision repair (BER) fixes single-base spontaneous deamination/oxidation (e.g., MUTYH polyposis).",
+    "Non-homologous end joining (NHEJ) repairs double-strand breaks (defective in Ataxia-Telangiectasia / SCID)."
+  ],
+  "pearl": {
+    "title": "DNA Repair Syndromes High-Yield Table",
+    "mnemonic": "Lynch = MMR (MLH1/MSH2 -> MSI); XP = NER (Pyrimidine dimers); BRCA = Homologous Recombination",
+    "keyPoints": [
+      "Amsterdam II Criteria (3-2-1 rule): >=3 relatives with Lynch cancer, >=2 successive generations, >=1 diagnosed before age 50.",
+      "MSI-H colorectal tumors respond exceptionally well to PD-1 immune checkpoint inhibitors (Pembrolizumab)."
+    ],
+    "comparisonRows": [
+      [
+        "Lynch (HNPCC)",
+        "Mismatch Repair (MLH1/MSH2) -> Right-sided colon + Endometrial Ca"
+      ],
+      [
+        "Xeroderma Pigmentosum",
+        "Nucleotide Excision Repair -> Pyrimidine dimers -> Skin cancers"
+      ],
+      [
+        "Ataxia-Telangiectasia",
+        "ATM gene (DSB repair) -> Cerebellar ataxia, telangiectasia, low IgA"
+      ]
+    ]
+  },
+  "referenceCitation": "Harper's Illustrated Biochemistry, 32nd Ed. & Robbins 10th Ed.",
+  "avgTimeSec": 45
+}

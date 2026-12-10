@@ -1,0 +1,55 @@
+{
+  "qid": "QID_INI_2023_019",
+  "sourceType": "PYQ",
+  "subjectId": "orthopedics",
+  "topicId": "ortho_trauma",
+  "topicName": "Fractures, Dislocations & Nerve Palsies",
+  "exam": "INI_CET",
+  "year": 2023,
+  "repeatTags": [
+    "INI-CET Nov 2023",
+    "NEET PG 2024",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "A 22-year-old skateboarder falls onto an outstretched dorsiflexed hand and has localized tenderness in the anatomical snuffbox and pain on axial loading of the thumb. Initial wrist radiographs appear normal. Which carpal bone is most likely fractured, and which pole is most vulnerable to avascular necrosis due to retrograde blood supply?",
+  "options": [
+    "Lunate — distal pole",
+    "Triquetrum — palmar pole",
+    "Scaphoid — proximal pole",
+    "Hamate — hook of hamate"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "The scaphoid is the most commonly fractured carpal bone (70–80%), classically at its waist. Because the dorsal carpal branch of the radial artery enters distally and supplies the bone in a RETROGRADE (distal-to-proximal) fashion, waist and proximal pole fractures frequently disrupt perfusion and cause avascular necrosis (AVN) and nonunion of the proximal pole.",
+  "distractorExclusions": [
+    "Lunate is the most commonly DISLOCATED carpal bone and undergoes idiopathic AVN in Kienböck disease.",
+    "Triquetral fractures are second most common carpal fractures (avulsion flake on lateral view) and rarely develop AVN.",
+    "Hook of hamate fractures occur in golfers/baseball players and threaten the deep ulnar nerve in Guyon's canal."
+  ],
+  "pearl": {
+    "title": "Scaphoid Fracture Management",
+    "mnemonic": "Snuffbox tenderness + Normal initial X-ray -> Thumb Spica Cast + MRI (or repeat X-ray in 10–14 days)",
+    "keyPoints": [
+      "MRI wrist is the most sensitive early investigation for occult scaphoid fracture.",
+      "Untreated scaphoid nonunion progresses to SNAC wrist (Scaphoid Nonunion Advanced Collapse)."
+    ],
+    "comparisonRows": [
+      [
+        "Most Common Carpal Fracture",
+        "Scaphoid (retrograde radial artery -> proximal pole AVN)"
+      ],
+      [
+        "Most Common Carpal Dislocation",
+        "Lunate (anterior dislocation -> acute median nerve compression)"
+      ]
+    ]
+  },
+  "referenceCitation": "Apley & Solomon's System of Orthopaedics, 10th Ed.",
+  "avgTimeSec": 38
+}

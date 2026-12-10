@@ -1,0 +1,64 @@
+{
+  "qid": "QID_INI_2025_009",
+  "sourceType": "PYQ",
+  "subjectId": "medicine",
+  "topicId": "med_neuro",
+  "topicName": "Neurology & Endocrinology",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET May 2025",
+    "NEET PG 2024"
+  ],
+  "format": "MULTIPLE_TRUE_FALSE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "Regarding Neuromuscular Junction disorders (Myasthenia Gravis vs Lambert-Eaton Myasthenic Syndrome), evaluate each statement as True or False (INI-CET MTF pattern):",
+  "options": [],
+  "correctOptionIndex": 0,
+  "mtfStatements": [
+    {
+      "statement": "Myasthenia gravis is caused by autoantibodies against postsynaptic nicotinic acetylcholine receptors (or MuSK), producing fatigable ptosis and diplopia that worsen in the evening.",
+      "isTrue": true
+    },
+    {
+      "statement": "Lambert-Eaton Myasthenic Syndrome (LEMS) is associated with small-cell lung carcinoma and antibodies against presynaptic P/Q-type voltage-gated calcium channels.",
+      "isTrue": true
+    },
+    {
+      "statement": "On repetitive nerve stimulation (RNS), Myasthenia Gravis shows a classic incremental response while LEMS shows a decremental response.",
+      "isTrue": false
+    },
+    {
+      "statement": "Deep tendon reflexes are typically preserved in Myasthenia Gravis, whereas they are diminished or absent in LEMS and facilitate after brief exercise.",
+      "isTrue": true
+    }
+  ],
+  "explanationSummary": "Myasthenia gravis targets postsynaptic ACh receptors (decremental response on low-frequency RNS, preserved DTRs, associated with thymoma/thymic hyperplasia). LEMS targets presynaptic P/Q-type VGCCs (associated with SCLC, hyporeflexia, autonomic dry mouth, and INCREMENTAL response >100% on high-frequency RNS/exercise).",
+  "distractorExclusions": [
+    "Statement 3 is FALSE: The electrophysiology is reversed — Myasthenia Gravis produces a DECREMENTAL response (>10% drop) on RNS, while LEMS produces a marked INCREMENTAL response on high-frequency RNS."
+  ],
+  "pearl": {
+    "title": "Myasthenia Gravis vs LEMS",
+    "mnemonic": "MG = Postsynaptic, Ocular first, Worse with use, Decrement; LEMS = Presynaptic, Proximal legs, Better with use, Increment",
+    "keyPoints": [
+      "First-line symptomatic drug for MG: Pyridostigmine; for LEMS: Amifampridine (3,4-DAP).",
+      "Avoid aminoglycosides, fluoroquinolones, and magnesium sulfate in MG (precipitate myasthenic crisis)."
+    ],
+    "comparisonRows": [
+      [
+        "Myasthenia Gravis",
+        "Postsynaptic AChR/MuSK Ab, Thymoma, Decremental RNS"
+      ],
+      [
+        "LEMS",
+        "Presynaptic P/Q VGCC Ab, Small-Cell Lung Ca, Incremental RNS"
+      ]
+    ]
+  },
+  "referenceCitation": "Harrison's Principles of Internal Medicine, 21st Ed., Ch. 448",
+  "avgTimeSec": 65
+}

@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2023_022",
+  "sourceType": "PYQ",
+  "subjectId": "psychiatry",
+  "topicId": "psych_mood",
+  "topicName": "Psychotic, Mood & Substance Disorders",
+  "exam": "FMGE",
+  "year": 2023,
+  "repeatTags": [
+    "FMGE Dec 2023",
+    "NEET PG 2024",
+    "INI-CET 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 29-year-old man with schizophrenia has failed adequate trials of Risperidone and Olanzapine and continues to experience command auditory hallucinations with active suicidal ideation. Which antipsychotic is the drug of choice, and what mandatory hematologic monitoring is required?",
+  "options": [
+    "Haloperidol — serum prolactin levels",
+    "Clozapine — regular Absolute Neutrophil Count (ANC) for agranulocytosis",
+    "Aripiprazole — serum lithium trough levels",
+    "Quetiapine — weekly liver transaminases"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Clozapine is the most effective antipsychotic and the drug of choice for treatment-resistant schizophrenia (failure of >=2 adequate antipsychotic trials) and for reducing suicide risk in schizophrenia. Because it carries a ~1% risk of potentially fatal idiosyncratic agranulocytosis (highest in the first 6 months), regular CBC / Absolute Neutrophil Count (ANC) monitoring is mandatory.",
+  "distractorExclusions": [
+    "Haloperidol has high extrapyramidal side effects and does not outperform Clozapine in treatment-resistant cases.",
+    "Aripiprazole is a partial D2 agonist with minimal metabolic side effects, not the gold standard for refractory schizophrenia.",
+    "Quetiapine is preferred in Parkinson's disease psychosis alongside Pimavanserin, not refractory schizophrenia."
+  ],
+  "pearl": {
+    "title": "Clozapine High-Yield Side Effects",
+    "mnemonic": "Clozapine = Agranulocytosis (ANC!), Myocarditis, Seizures (dose-dependent), Sialorrhea (hypersalivation), Metabolic syndrome",
+    "keyPoints": [
+      "Clozapine has the LOWEST risk of extrapyramidal symptoms (EPS) and tardive dyskinesia among antipsychotics.",
+      "Smoking induces CYP1A2 and lowers Clozapine levels — abrupt smoking cessation can trigger Clozapine toxicity!"
+    ],
+    "comparisonRows": [
+      [
+        "Treatment-Resistant Schizophrenia",
+        "Clozapine (Monitor ANC; also reduces suicide risk)"
+      ],
+      [
+        "Parkinson's Disease Psychosis",
+        "Pimavanserin or Quetiapine (minimal D2 blockade)"
+      ]
+    ]
+  },
+  "referenceCitation": "Kaplan & Sadock's Synopsis of Psychiatry, 12th Ed.",
+  "avgTimeSec": 36
+}

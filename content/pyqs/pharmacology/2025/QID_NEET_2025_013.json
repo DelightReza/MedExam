@@ -1,0 +1,54 @@
+{
+  "qid": "QID_NEET_2025_013",
+  "sourceType": "PYQ",
+  "subjectId": "pharmacology",
+  "topicId": "pharm_ans",
+  "topicName": "Autonomic & Cardiovascular Drugs",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "INI-CET May 2024",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 38-year-old woman with episodic headaches, diaphoresis, palpitations, and BP 210/120 mmHg has markedly elevated plasma free metanephrines and a 4 cm right adrenal mass. Which medication must be initiated FIRST for preoperative stabilization 10–14 days before laparoscopic adrenalectomy?",
+  "options": [
+    "Propranolol alone",
+    "Atenolol followed by Prazosin",
+    "Phenoxybenzamine (non-selective irreversible alpha-blocker)",
+    "Esmolol infusion"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "In pheochromocytoma, alpha-adrenergic blockade (Phenoxybenzamine or selective alpha-1 blockers like Prazosin/Doxazosin) MUST be initiated FIRST before adding a beta-blocker. Starting a beta-blocker first blocks beta-2-mediated skeletal muscle vasodilation, leaving unopposed alpha-1 vasoconstriction and precipitating a lethal hypertensive crisis.",
+  "distractorExclusions": [
+    "Propranolol or Atenolol given before alpha blockade causes unopposed alpha-1 vasoconstriction and severe hypertensive surge.",
+    "Esmolol is used intraoperatively for acute tachyarrhythmias only after adequate alpha blockade is established."
+  ],
+  "pearl": {
+    "title": "Pheochromocytoma Pre-Op Rule",
+    "mnemonic": "Alpha BEFORE Beta (A comes before B in the alphabet!)",
+    "keyPoints": [
+      "Phenoxybenzamine covalently (irreversibly) binds alpha-1 and alpha-2 receptors -> prevents intraoperative catecholamine surge.",
+      "Rule of 10s (classic teaching): 10% bilateral, 10% extra-adrenal (paraganglioma), 10% malignant, 10% pediatric (though genetic mutations actually account for ~30–40%)."
+    ],
+    "comparisonRows": [
+      [
+        "First Drug (Day 1–10)",
+        "Alpha-blocker (Phenoxybenzamine / Doxazosin) + high salt/fluid intake"
+      ],
+      [
+        "Second Drug (After Alpha)",
+        "Beta-blocker (Propranolol / Metoprolol) for reflex tachycardia"
+      ]
+    ]
+  },
+  "referenceCitation": "Katzung's Basic & Clinical Pharmacology, 15th Ed. & Harrison's 21st Ed.",
+  "avgTimeSec": 42
+}

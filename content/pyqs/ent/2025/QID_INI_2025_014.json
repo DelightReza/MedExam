@@ -1,0 +1,55 @@
+{
+  "qid": "QID_INI_2025_014",
+  "sourceType": "PYQ",
+  "subjectId": "ent",
+  "topicId": "ent_ear",
+  "topicName": "Otology & Hearing Disorders",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET May 2025",
+    "NEET PG 2023",
+    "FMGE 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 29-year-old woman reports progressive bilateral hearing loss that worsened during her second pregnancy, and mentions she hears conversation better in noisy buses (Paracusis Willisii). Otoscopy shows a normal tympanic membrane with a subtle reddish blush over the promontory. Pure-tone audiometry reveals a dip in bone conduction at 2000 Hz. What is the diagnosis and treatment of choice?",
+  "options": [
+    "Meniere's disease — Intratympanic Gentamicin",
+    "Noise-induced hearing loss — Hearing aid",
+    "Tympanosclerosis — Myringoplasty",
+    "Otosclerosis — Stapedotomy with prosthesis"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Otosclerosis is autosomal dominant (incomplete penetrance) spongy bone remodeling fixing the stapes footplate at the oval window (fissula ante fenestram). Classic features include female preponderance worsening in pregnancy, Paracusis Willisii, Flamingo-pink Schwartz sign (active otospongiosis), Carhart's notch (bone conduction dip at 2000 Hz), and As-type tympanogram. Treatment of choice is Stapedotomy.",
+  "distractorExclusions": [
+    "Meniere's disease presents with episodic vertigo, low-frequency fluctuating sensorineural hearing loss, tinnitus, and aural fullness.",
+    "Noise-induced hearing loss shows a bilateral sensorineural dip at 4000 Hz (acoustic/boiler-maker's notch), not 2000 Hz.",
+    "Tympanosclerosis presents with chalky white plaques on the tympanic membrane following chronic otitis media."
+  ],
+  "pearl": {
+    "title": "Otosclerosis Audiology Hallmarks",
+    "mnemonic": "Carhart's notch = 2000 Hz; Noise notch = 4000 Hz; Schwartz = Flamingo pink",
+    "keyPoints": [
+      "Tympanogram in Otosclerosis: Type As (stiff/low compliance); Ossicular discontinuity: Type Ad.",
+      "Medical therapy for active cochlear otosclerosis (Schwartz sign positive): Sodium fluoride."
+    ],
+    "comparisonRows": [
+      [
+        "Otosclerosis",
+        "Bone conduction dip at 2000 Hz (Carhart's notch), Type As curve"
+      ],
+      [
+        "Noise-Induced Loss",
+        "Sensorineural dip at 4000 Hz (Acoustic dip)"
+      ]
+    ]
+  },
+  "referenceCitation": "Dhingra's Diseases of Ear, Nose and Throat, 8th Ed., Ch. 16",
+  "avgTimeSec": 40
+}

@@ -1,0 +1,57 @@
+{
+  "qid": "QID_INI_2024_015",
+  "sourceType": "PYQ",
+  "subjectId": "dermatology",
+  "topicId": "derm_vesic",
+  "topicName": "Vesiculobullous & Targetoid Lesions",
+  "exam": "INI_CET",
+  "year": 2024,
+  "repeatTags": [
+    "INI-CET Nov 2024",
+    "NEET PG 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#Slides",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 34-year-old man with chronic steatorrhea and iron-deficiency anemia presents with intensely pruritic grouped papulovesicles symmetrically distributed over his elbows, knees, and buttocks. Direct immunofluorescence (DIF) of perilesional skin shows granular IgA deposits at the tips of dermal papillae. What is the rapid-acting drug of choice for skin lesions alongside a gluten-free diet?",
+  "options": [
+    "Systemic Prednisolone",
+    "Rituximab",
+    "Dapsone",
+    "Acyclovir"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Dermatitis Herpetiformis is the cutaneous manifestation of Celiac disease (anti-epidermal transglutaminase / tTG-3 antibodies). Biopsy shows neutrophilic microabscesses at dermal papillary tips and granular IgA deposition on DIF. Dapsone provides dramatic itch relief within 24–48 hours (screen for G6PD deficiency first), while a strict gluten-free diet is the definitive long-term cure.",
+  "distractorExclusions": [
+    "Systemic corticosteroids and Rituximab are primary therapies for Pemphigus vulgaris, not Dermatitis herpetiformis.",
+    "Despite its name ('herpetiformis' = grouped vesicles), it is NOT caused by HSV and does not respond to Acyclovir."
+  ],
+  "pearl": {
+    "title": "Immunobullous DIF Patterns",
+    "mnemonic": "DH = Granular IgA at Papillary Tips -> Dapsone + Gluten-Free Diet",
+    "keyPoints": [
+      "Linear IgA bullous dermatosis shows LINEAR IgA at the dermoepidermal junction (also treated with Dapsone, often drug-induced by Vancomycin).",
+      "Always check G6PD levels before starting Dapsone to avoid hemolytic anemia and methemoglobinemia."
+    ],
+    "comparisonRows": [
+      [
+        "Pemphigus Vulgaris",
+        "Fishnet intercellular IgG (Desmoglein 3)"
+      ],
+      [
+        "Bullous Pemphigoid",
+        "Linear IgG & C3 along basement membrane (BP180/BP230)"
+      ],
+      [
+        "Dermatitis Herpetiformis",
+        "Granular IgA at dermal papillae tips (Celiac disease)"
+      ]
+    ]
+  },
+  "referenceCitation": "Neena Khanna Dermatology, 5th Ed. & Rook's Dermatology",
+  "avgTimeSec": 40
+}

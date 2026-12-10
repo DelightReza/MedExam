@@ -1,0 +1,53 @@
+{
+  "qid": "QID_INI_2025_013",
+  "sourceType": "PYQ",
+  "subjectId": "pharmacology",
+  "topicId": "pharm_antimic",
+  "topicName": "Antimicrobials & Chemotherapy",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET May 2025",
+    "FMGE 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "Twenty minutes after starting rapid intravenous Vancomycin for MRSA bacteremia, a 48-year-old patient develops intense pruritus and diffuse erythematous flushing over the face, neck, and upper torso ('Red Man Syndrome') with stable oxygen saturation. What is the underlying mechanism and appropriate management?",
+  "options": [
+    "Direct non-IgE-mediated mast cell degranulation — slow infusion rate and give antihistamine",
+    "Type I IgE-mediated anaphylaxis — permanent contraindication to Vancomycin",
+    "Type III immune-complex reaction — switch to Daptomycin immediately",
+    "Complement C3a activation via bradykinin — administer Icatibant"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Vancomycin Infusion Reaction ('Red Man Syndrome') is an infusion-rate-dependent, direct (non-IgE-mediated) activation of mast cells via MRGPRX2 receptors causing histamine release. It is NOT a true IgE allergy; pause the infusion, administer an H1 antihistamine (diphenhydramine), and resume at a slower rate (over >=2 hours).",
+  "distractorExclusions": [
+    "True IgE anaphylaxis causes wheezing, laryngeal edema, and severe shock and requires epinephrine; Red Man Syndrome allows safe continuation at a slower rate.",
+    "Type III hypersensitivity produces serum sickness (fever, arthralgia, rash 7–14 days later).",
+    "Bradykinin-mediated angioedema (ACE inhibitors / hereditary angioedema) does not cause pruritic erythematous flushing."
+  ],
+  "pearl": {
+    "title": "Vancomycin Toxicity Profile (NOT-R)",
+    "mnemonic": "Nephrotoxicity, Ototoxicity, Thrombophlebitis, Red Man Syndrome",
+    "keyPoints": [
+      "Mechanism of Vancomycin: Binds D-Ala-D-Ala terminus of peptidoglycan precursor, blocking transglycosylation.",
+      "Teicoplanin is a glycopeptide with a much longer half-life and markedly lower incidence of Red Man Syndrome."
+    ],
+    "comparisonRows": [
+      [
+        "Red Man Syndrome",
+        "Non-IgE mast cell histamine release -> Slow infusion + Antihistamine"
+      ],
+      [
+        "Nephrotoxicity Risk",
+        "Significantly amplified when combined with Piperacillin-Tazobactam or Aminoglycosides"
+      ]
+    ]
+  },
+  "referenceCitation": "Goodman & Gilman's Pharmacological Basis of Therapeutics, 14th Ed.",
+  "avgTimeSec": 36
+}

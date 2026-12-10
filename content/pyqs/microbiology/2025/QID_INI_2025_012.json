@@ -1,0 +1,59 @@
+{
+  "qid": "QID_INI_2025_012",
+  "sourceType": "PYQ",
+  "subjectId": "microbiology",
+  "topicId": "micro_viro",
+  "topicName": "Virology, Mycology & Parasitology",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET May 2025",
+    "NEET PG 2023",
+    "FMGE 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#Slides",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 36-year-old man with HIV (CD4 count 38/µL) presents with subacute severe headache, diplopia, and neck stiffness. CSF opening pressure is 34 cm H2O, and India ink mount demonstrates round budding yeasts surrounded by a wide refractile clear halo. What is the recommended induction antifungal regimen?",
+  "options": [
+    "Oral Fluconazole monotherapy for 14 days",
+    "Liposomal Amphotericin B plus Flucytosine",
+    "Caspofungin IV",
+    "Voriconazole IV"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Cryptococcus neoformans is an encapsulated yeast (polysaccharide capsule visualized as a clear halo on India ink and red on Mucicarmine stain; urease positive; brown colonies on Niger seed agar). Induction therapy for cryptococcal meningitis requires Liposomal Amphotericin B plus Flucytosine (5-FC), followed by Fluconazole consolidation and maintenance.",
+  "distractorExclusions": [
+    "Fluconazole monotherapy is inferior for induction and is reserved for consolidation/maintenance after AmB + 5-FC.",
+    "Echinocandins (Caspofungin, Micafungin) have NO intrinsic activity against Cryptococcus.",
+    "Voriconazole is the drug of choice for invasive Aspergillosis, not cryptococcal meningitis."
+  ],
+  "pearl": {
+    "title": "Cryptococcus neoformans Diagnostic & Treatment Keys",
+    "mnemonic": "Capsule = India Ink / Mucicarmine / CrAg (most sensitive); Induction = AmB + Flucytosine",
+    "keyPoints": [
+      "Cryptococcal Antigen (CrAg) lateral flow assay on CSF/serum is more sensitive (>95%) than India ink (~60–80%).",
+      "Elevated intracranial pressure (>25 cm H2O) requires serial therapeutic lumbar punctures."
+    ],
+    "comparisonRows": [
+      [
+        "Induction (2 wks)",
+        "Liposomal Amphotericin B + Flucytosine"
+      ],
+      [
+        "Consolidation (8 wks)",
+        "High-dose Oral Fluconazole (400–800 mg/day)"
+      ],
+      [
+        "Maintenance",
+        "Fluconazole 200 mg/day until CD4 >100 on ART"
+      ]
+    ]
+  },
+  "referenceCitation": "Apurba Sastry Medical Microbiology & WHO Cryptococcal Guidelines",
+  "avgTimeSec": 42
+}

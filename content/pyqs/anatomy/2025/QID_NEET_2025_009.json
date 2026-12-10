@@ -1,0 +1,56 @@
+{
+  "qid": "QID_NEET_2025_009",
+  "sourceType": "PYQ",
+  "subjectId": "anatomy",
+  "topicId": "anat_neuro",
+  "topicName": "Neuroanatomy & Cranial Nerves",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "INI-CET 2023",
+    "FMGE 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 44-year-old typist presents with nocturnal tingling over the lateral three and a half digits and mild thenar eminence wasting. Sensation over the central palm (thenar skin) is completely preserved. Which nerve branch explains this sensory sparing?",
+  "options": [
+    "Recurrent motor branch of median nerve",
+    "Palmar cutaneous branch of median nerve",
+    "Superficial radial nerve",
+    "Deep branch of ulnar nerve"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "The palmar cutaneous branch of the median nerve arises ~5 cm proximal to the wrist crease and travels superficial to the flexor retinaculum (transverse carpal ligament), so it is spared in carpal tunnel syndrome while the digital branches and recurrent motor branch are compressed inside the tunnel.",
+  "distractorExclusions": [
+    "The recurrent motor branch travels through the carpal tunnel and supplies the thenar muscles (abductor pollicis brevis, opponens pollicis, superficial head of FPB), causing thenar wasting when compressed.",
+    "The superficial radial nerve supplies the dorsolateral hand and dorsal aspect of lateral 3.5 digits up to the DIP joints.",
+    "The deep ulnar nerve is purely motor, supplying hypothenar muscles, interossei, medial two lumbricals, and adductor pollicis."
+  ],
+  "pearl": {
+    "title": "Carpal Tunnel Syndrome Anatomy",
+    "mnemonic": "LOAF muscles supplied by median nerve: Lateral 2 lumbricals, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis",
+    "keyPoints": [
+      "Palmar cutaneous branch passes SUPERFICIAL to flexor retinaculum -> central palm spared.",
+      "Contents of carpal tunnel: 9 flexor tendons (4 FDS, 4 FDP, 1 FPL) + 1 median nerve.",
+      "Phalen's test (wrist flexion 60s) and Tinel's sign reproduce paresthesias."
+    ],
+    "comparisonRows": [
+      [
+        "Carpal tunnel (wrist)",
+        "Palmar sensation spared, thenar wasting"
+      ],
+      [
+        "Pronator teres syndrome (elbow)",
+        "Palmar sensation LOST + forearm flexor weakness"
+      ]
+    ]
+  },
+  "referenceCitation": "Gray's Anatomy for Students, 4th Ed. & BDC Vol. 1",
+  "avgTimeSec": 40
+}

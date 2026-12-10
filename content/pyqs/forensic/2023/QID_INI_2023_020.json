@@ -1,0 +1,55 @@
+{
+  "qid": "QID_INI_2023_020",
+  "sourceType": "PYQ",
+  "subjectId": "forensic",
+  "topicId": "fmt_tox",
+  "topicName": "Toxicology & Antidotes",
+  "exam": "INI_CET",
+  "year": 2023,
+  "repeatTags": [
+    "INI-CET Nov 2023",
+    "FMGE Dec 2023",
+    "NEET PG 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 42-year-old man is brought to the emergency department 14 hours after consuming illicit country liquor with complaints of 'snowfield' blurred vision, hyperventilation, and abdominal pain. Labs reveal pH 7.12, high anion gap metabolic acidosis (AG 28), and an elevated serum osmolar gap of 34 mOsm/kg. Which toxic metabolite causes optic nerve toxicity, and what is the antidote of choice?",
+  "options": [
+    "Oxalic acid — Calcium gluconate",
+    "Formic acid — Fomepizole (with Folinic acid)",
+    "Acetaldehyde — Disulfiram",
+    "Beta-hydroxybutyrate — Insulin"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Methanol is oxidized by alcohol dehydrogenase (ADH) to formaldehyde and then by aldehyde dehydrogenase to Formic Acid, which inhibits mitochondrial cytochrome c oxidase in the optic nerve and putamen, causing blindness ('snowfield vision') and severe HAGMA with high osmolar gap. Fomepizole (potent competitive ADH inhibitor) is the antidote of choice, supplemented by Folinic acid (leucovorin) to accelerate formate clearance and hemodialysis in severe cases.",
+  "distractorExclusions": [
+    "Oxalic acid (and glycolic acid) are the toxic metabolites of Ethylene Glycol poisoning, causing envelope-shaped calcium oxalate crystals and acute kidney injury.",
+    "Acetaldehyde accumulates when ethanol is taken with Disulfiram (inhibitor of aldehyde dehydrogenase).",
+    "Beta-hydroxybutyrate causes DKA/alcoholic ketoacidosis without optic neuritis."
+  ],
+  "pearl": {
+    "title": "Toxic Alcohols: Methanol vs Ethylene Glycol",
+    "mnemonic": "Methanol -> Formic acid -> Blindness (Optic disc hyperemia); Ethylene Glycol -> Oxalic acid -> Renal failure (Envelope crystals)",
+    "keyPoints": [
+      "Both cause HIGH Anion Gap Metabolic Acidosis + HIGH Osmolar Gap; both are treated with Fomepizole (or IV Ethanol if unavailable).",
+      "Folinic acid (Leucovorin) converts toxic formate into CO2 + H2O."
+    ],
+    "comparisonRows": [
+      [
+        "Methanol",
+        "Formic acid -> Retinal/optic nerve toxicity, putaminal necrosis -> Fomepizole + Folinic acid"
+      ],
+      [
+        "Ethylene Glycol",
+        "Oxalic acid -> Calcium oxalate crystals, hypocalcemia, AKI -> Fomepizole + Pyridoxine/Thiamine"
+      ]
+    ]
+  },
+  "referenceCitation": "Reddy's Essentials of Forensic Medicine & Toxicology, 35th Ed.",
+  "avgTimeSec": 42
+}

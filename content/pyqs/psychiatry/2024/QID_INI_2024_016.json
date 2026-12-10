@@ -1,0 +1,55 @@
+{
+  "qid": "QID_INI_2024_016",
+  "sourceType": "PYQ",
+  "subjectId": "psychiatry",
+  "topicId": "psych_mood",
+  "topicName": "Psychotic, Mood & Substance Disorders",
+  "exam": "INI_CET",
+  "year": 2024,
+  "repeatTags": [
+    "INI-CET Nov 2024",
+    "NEET PG 2023",
+    "FMGE 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 28-year-old man started on high-potency intramuscular Haloperidol 5 days ago develops fever (40.2°C), mutism, fluctuating blood pressure, diffuse 'lead-pipe' muscular rigidity, hyporeflexia, and serum creatine kinase (CK) of 18,400 U/L. After immediately stopping Haloperidol and starting IV hydration, which specific pharmacologic agents are indicated?",
+  "options": [
+    "Cyproheptadine and Propranolol",
+    "Dantrolene and Bromocriptine",
+    "Benztropine and Diphenhydramine",
+    "Physostigmine and Flumazenil"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Neuroleptic Malignant Syndrome (NMS) is an idiosyncratic, life-threatening reaction to dopamine D2 receptor antagonists (especially high-potency typical antipsychotics like Haloperidol) characterized by FEVER (Fever, Encephalopathy, Vitals instability, Elevated CK, Lead-pipe Rigidity). Management includes immediate drug cessation, aggressive cooling/hydration, and Dantrolene (ryanodine receptor blocker) and/or Bromocriptine (dopamine agonist).",
+  "distractorExclusions": [
+    "Cyproheptadine (5-HT2A antagonist) is the antidote for Serotonin Syndrome (which features clonus, hyperreflexia, and rapid onset within hours).",
+    "Benztropine/Diphenhydramine treat acute dystonia, not NMS.",
+    "Physostigmine treats anticholinergic toxicity; Flumazenil reverses benzodiazepine overdose."
+  ],
+  "pearl": {
+    "title": "NMS vs Serotonin Syndrome",
+    "mnemonic": "NMS = Lead-Pipe Rigidity + Hyporeflexia + Days -> Dantrolene/Bromocriptine; Serotonin = Clonus + Hyperreflexia + Hours -> Cyproheptadine",
+    "keyPoints": [
+      "NMS is NOT dose-dependent and can also be triggered by abrupt withdrawal of Levodopa in Parkinson's disease.",
+      "Rhabdomyolysis with myoglobinuria can cause acute kidney injury — aggressive IV crystalloids are vital."
+    ],
+    "comparisonRows": [
+      [
+        "Neuroleptic Malignant Syndrome",
+        "D2 blockade, days, lead-pipe rigidity, hyporeflexia, very high CK -> Dantrolene / Bromocriptine"
+      ],
+      [
+        "Serotonin Syndrome",
+        "SSRI + MAOI/Linezolid, hours, clonus + hyperreflexia -> Cyproheptadine"
+      ]
+    ]
+  },
+  "referenceCitation": "Kaplan & Sadock's Synopsis of Psychiatry, 12th Ed.",
+  "avgTimeSec": 42
+}

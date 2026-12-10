@@ -1,0 +1,54 @@
+{
+  "qid": "QID_QB_ANAT_002",
+  "sourceType": "QBANK",
+  "subjectId": "anatomy",
+  "topicId": "anat_embryo",
+  "topicName": "Embryology & Pharyngeal Arches",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "INI-CET High-Yield",
+    "FMGE High-Yield"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#RepeatTopic"
+  ],
+  "stem": "Which pair of middle-ear ossicles and cranial nerve are derived from the FIRST pharyngeal (mandibular) arch and Meckel's cartilage?",
+  "options": [
+    "Stapes and Facial nerve (CN VII)",
+    "Stapes and Glossopharyngeal nerve (CN IX)",
+    "Malleus & Incus and Mandibular division of Trigeminal nerve (CN V3)",
+    "Hyoid greater horn and Vagus nerve (CN X)"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "The 1st pharyngeal arch (Meckel's cartilage) gives rise to the malleus, incus, anterior ligament of malleus, sphenomandibular ligament, muscles of mastication, anterior belly of digastric, mylohyoid, tensor tympani, and tensor veli palatini — all innervated by the mandibular nerve (CN V3).",
+  "distractorExclusions": [
+    "The 2nd pharyngeal arch (Reichert's cartilage) forms the stapes, styloid process, stylohyoid ligament, lesser horn/upper body of hyoid, muscles of facial expression, and stapedius (CN VII).",
+    "The 3rd arch forms the greater horn/lower body of hyoid and stylopharyngeus (CN IX).",
+    "The 4th & 6th arches form laryngeal cartilages and muscles (CN X — superior and recurrent laryngeal nerves)."
+  ],
+  "pearl": {
+    "title": "Pharyngeal Arch Cartilages & Nerves",
+    "mnemonic": "1st = Meckel (Malleus/Incus, V3); 2nd = Reichert (Stapes, VII); 3rd = Stylopharyngeus (IX); 4th/6th = Larynx (X)",
+    "keyPoints": [
+      "First arch neural crest migration failure produces Treacher Collins syndrome (mandibulofacial dysostosis: micrognathia, down-slanting palpebral fissures, conductive hearing loss).",
+      "Tensor tympani (1st arch, CN V3) vs Stapedius (2nd arch, CN VII) is a favorite exam distinction."
+    ],
+    "comparisonRows": [
+      [
+        "1st Arch (CN V3)",
+        "Malleus, Incus, Muscles of mastication, Tensor tympani"
+      ],
+      [
+        "2nd Arch (CN VII)",
+        "Stapes, Styloid process, Facial muscles, Stapedius"
+      ]
+    ]
+  },
+  "referenceCitation": "Langman's Medical Embryology, 14th Ed., Ch. 17",
+  "avgTimeSec": 36
+}

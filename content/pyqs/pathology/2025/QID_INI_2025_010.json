@@ -1,0 +1,64 @@
+{
+  "qid": "QID_INI_2025_010",
+  "sourceType": "PYQ",
+  "subjectId": "pathology",
+  "topicId": "path_gen",
+  "topicName": "General Pathology & Neoplasia",
+  "exam": "INI_CET",
+  "year": 2025,
+  "repeatTags": [
+    "INI-CET May 2025",
+    "INI-CET Nov 2023"
+  ],
+  "format": "MULTIPLE_TRUE_FALSE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "Regarding cellular mechanisms of Apoptosis versus Necrosis, evaluate each statement as True or False (INI-CET MTF pattern):",
+  "options": [],
+  "correctOptionIndex": 0,
+  "mtfStatements": [
+    {
+      "statement": "Apoptosis is an ATP-dependent process characterized by cell shrinkage, intact plasma membrane, and absence of surrounding tissue inflammation.",
+      "isTrue": true
+    },
+    {
+      "statement": "In the intrinsic (mitochondrial) pathway of apoptosis, BCL-2 and BCL-XL promote cytochrome c release to activate Caspase-9.",
+      "isTrue": false
+    },
+    {
+      "statement": "Externalization of phosphatidylserine on the outer plasma membrane leaflet allows Annexin V detection and macrophage phagocytosis.",
+      "isTrue": true
+    },
+    {
+      "statement": "Internucleosomal DNA cleavage by endonucleases produces a characteristic 180–200 bp 'step-ladder' pattern on agarose gel electrophoresis.",
+      "isTrue": true
+    }
+  ],
+  "explanationSummary": "Apoptosis is programmed, ATP-dependent cell death with intact membrane, phosphatidylserine flip (Annexin V positive), DNA ladder (180–200 bp), and no inflammation. BCL-2 and BCL-XL are ANTI-apoptotic (they INHIBIT mitochondrial outer membrane permeabilization); BAX and BAK are the pro-apoptotic channels that release cytochrome c.",
+  "distractorExclusions": [
+    "Statement 2 is FALSE: BCL-2 and BCL-XL are ANTI-apoptotic proteins that stabilize the mitochondrial membrane and prevent cytochrome c release; BAX and BAK are the pro-apoptotic proteins."
+  ],
+  "pearl": {
+    "title": "Apoptosis Molecular Pathways",
+    "mnemonic": "Anti-apoptotic: BCL-2, BCL-XL, MCL-1; Pro-apoptotic: BAX, BAK (poke holes -> Cytochrome c -> Caspase 9)",
+    "keyPoints": [
+      "Extrinsic pathway: FasL/Fas (CD95) or TNF -> FADD -> Caspase-8.",
+      "Executioner caspases common to both pathways: Caspase-3 and Caspase-6."
+    ],
+    "comparisonRows": [
+      [
+        "Apoptosis",
+        "Cell shrinkage, intact membrane, DNA ladder (180 bp), NO inflammation"
+      ],
+      [
+        "Necrosis",
+        "Cell swelling, membrane rupture, DNA smear, intense inflammation"
+      ]
+    ]
+  },
+  "referenceCitation": "Robbins & Cotran Pathologic Basis of Disease, 10th Ed., Ch. 2",
+  "avgTimeSec": 62
+}

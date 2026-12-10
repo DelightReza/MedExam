@@ -1,0 +1,58 @@
+{
+  "qid": "QID_FMGE_2025_012",
+  "sourceType": "PYQ",
+  "subjectId": "physiology",
+  "topicId": "phys_renal",
+  "topicName": "Renal & Acid-Base Physiology",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE Jan 2025",
+    "INI-CET 2024",
+    "NEET PG 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "A 6-year-old boy presents with polyuria, growth retardation, normal blood pressure, hypokalemic metabolic alkalosis, and marked hypercalciuria with nephrocalcinosis. Genetic defect in which renal tubular transporter mimics chronic loop diuretic use?",
+  "options": [
+    "Apical Na+/Cl- cotransporter (NCC) in early distal convoluted tubule",
+    "Epithelial sodium channel (ENaC) in collecting duct",
+    "Sodium-glucose cotransporter 2 (SGLT2) in proximal tubule",
+    "Na+-K+-2Cl- cotransporter (NKCC2) in thick ascending limb of Loop of Henle"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Bartter syndrome is an autosomal recessive defect affecting NaCl reabsorption in the Thick Ascending Limb (TAL) of the Loop of Henle (most commonly NKCC2 or ROMK), physiologically mimicking loop diuretic (Furosemide) toxicity: normotensive hypokalemic metabolic alkalosis, high renin/aldosterone, and HYPERCALCIURIA (loss of lumen-positive potential impairs paracellular Ca2+/Mg2+ reabsorption).",
+  "distractorExclusions": [
+    "NCC mutation in early DCT causes Gitelman syndrome (mimics thiazides -> HYPOCALCIURIA and severe hypomagnesemia).",
+    "Gain-of-function ENaC mutation causes Liddle syndrome (HYPERTENSION, hypokalemic alkalosis, LOW renin/aldosterone).",
+    "SGLT2 defect causes familial renal glycosuria without metabolic alkalosis."
+  ],
+  "pearl": {
+    "title": "Renal Tubulopathies Compared to Diuretics",
+    "mnemonic": "Bartter = Loop (Hypercalciuria); Gitelman = Thiazide (Hypocalciuria); Liddle = Excess Aldosterone effect (Hypertension, Low Aldo)",
+    "keyPoints": [
+      "TAL generates the lumen-positive electrical potential (via ROMK K+ recycling) that drives paracellular Mg2+ and Ca2+ reabsorption.",
+      "Liddle syndrome responds to ENaC blockers (Amiloride / Triamterene), NOT Spironolactone."
+    ],
+    "comparisonRows": [
+      [
+        "Bartter Syndrome",
+        "TAL (NKCC2) -> Normal BP, Hypercalciuria (like Furosemide)"
+      ],
+      [
+        "Gitelman Syndrome",
+        "DCT (NCC) -> Normal BP, Hypocalciuria, Low Mg2+ (like Thiazide)"
+      ],
+      [
+        "Liddle Syndrome",
+        "Collecting duct (ENaC gain) -> HIGH BP, Low Renin & Low Aldo"
+      ]
+    ]
+  },
+  "referenceCitation": "Guyton & Hall Textbook of Medical Physiology, 14th Ed., Ch. 28",
+  "avgTimeSec": 42
+}

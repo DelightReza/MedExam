@@ -1,0 +1,55 @@
+{
+  "qid": "QID_NEET_2023_020",
+  "sourceType": "PYQ",
+  "subjectId": "psm",
+  "topicId": "psm_epi",
+  "topicName": "Epidemiology & Biostatistics",
+  "exam": "NEET_PG",
+  "year": 2023,
+  "repeatTags": [
+    "NEET PG 2023",
+    "FMGE Dec 2023",
+    "INI-CET 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#Calculations",
+    "#RepeatTopic"
+  ],
+  "stem": "Researchers investigating a rare mesothelioma recruit 50 biopsy-confirmed cases and 100 matched healthy controls, then assess past occupational asbestos exposure via interviews. Which measure of association is directly calculated from this study design?",
+  "options": [
+    "Relative Risk (Risk Ratio)",
+    "Attributable Risk (Risk Difference)",
+    "Incidence Rate Ratio",
+    "Odds Ratio (Cross-product ratio)"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Selecting subjects based on disease status (cases vs controls) and looking backward for exposure defines a Case-Control study. Because the population at risk is not followed over time, incidence and true Relative Risk CANNOT be calculated; instead, the Odds Ratio (OR = ad/bc) is the direct measure of strength of association.",
+  "distractorExclusions": [
+    "Relative Risk (RR) requires incidence in exposed vs unexposed groups, measured in Cohort studies or RCTs.",
+    "Attributable Risk (Ie - Iu) also requires incidence rates from a Cohort study.",
+    "Incidence Rate Ratio uses person-time denominators from longitudinal Cohort studies."
+  ],
+  "pearl": {
+    "title": "Case-Control vs Cohort Study",
+    "mnemonic": "Case-Control = Rare Disease, Backward, Odds Ratio (ad/bc); Cohort = Rare Exposure, Forward, Relative Risk",
+    "keyPoints": [
+      "Odds Ratio approximates Relative Risk when the disease is rare (rare disease assumption, prevalence <10%).",
+      "Major biases in case-control studies: Recall bias and Berksonian (admission-rate) selection bias."
+    ],
+    "comparisonRows": [
+      [
+        "Case-Control",
+        "Starts with Disease -> Measures Odds Ratio (fast, rare diseases)"
+      ],
+      [
+        "Cohort",
+        "Starts with Exposure -> Measures Incidence, RR, Attributable Risk"
+      ]
+    ]
+  },
+  "referenceCitation": "Park's Textbook of Preventive and Social Medicine, 27th Ed., Ch. 3",
+  "avgTimeSec": 38
+}

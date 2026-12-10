@@ -1,0 +1,54 @@
+{
+  "qid": "QID_QB_DERM_002",
+  "sourceType": "QBANK",
+  "subjectId": "dermatology",
+  "topicId": "derm_vesic",
+  "topicName": "Vesiculobullous & Targetoid Lesions",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 19-year-old hostel resident presents with severe itching that worsens intensely at night, along with excoriated papules and fine serpiginous grayish burrows in the finger web spaces, flexor wrists, and axillary folds; his roommate has similar symptoms. What is the first-line topical drug of choice?",
+  "options": [
+    "Topical Clotrimazole 1% cream",
+    "Topical Mupirocin 2% ointment",
+    "Topical Hydrocortisone 1% cream",
+    "Topical Permethrin 5% cream (applied neck-to-toe for 8–14 hours)"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Scabies is caused by the mite Sarcoptes scabiei var. hominis, presenting with intense nocturnal pruritus, family/hostel clustering, and pathognomonic burrows in the 'Circle of Hebra' (web spaces, wrists, axillae, umbilicus, genitalia; sparing face/scalp in adults). Permethrin 5% cream (safe even in pregnancy and infants >2 months) is the first-line drug of choice; all close contacts must be treated simultaneously.",
+  "distractorExclusions": [
+    "Clotrimazole treats dermatophyte/Candida fungal infections.",
+    "Mupirocin treats bacterial impetigo (Staph/Strep).",
+    "Topical steroids alone worsen scabies ('scabies incognito') by suppressing local immunity."
+  ],
+  "pearl": {
+    "title": "Scabies & Norwegian (Crusted) Scabies",
+    "mnemonic": "Burrows + Nocturnal Itch + Circle of Hebra -> Permethrin 5% (Neck down, repeat Day 7)",
+    "keyPoints": [
+      "Oral Ivermectin (200 µg/kg, repeated at 1–2 weeks) is preferred for institutional outbreaks and combined with Permethrin for Crusted (Norwegian) scabies in immunocompromised hosts.",
+      "In infants <2 years, scabies DOES involve the palms, soles, face, and scalp."
+    ],
+    "comparisonRows": [
+      [
+        "Classic Scabies",
+        "Permethrin 5% cream (1st-line, safe in pregnancy) + treat all close contacts"
+      ],
+      [
+        "Crusted (Norwegian) Scabies",
+        "Immunocompromised, hyperkeratotic plaques, millions of mites -> Oral Ivermectin + Permethrin"
+      ]
+    ]
+  },
+  "referenceCitation": "Neena Khanna Illustrated Synopsis of Dermatology, 5th Ed.",
+  "avgTimeSec": 32
+}

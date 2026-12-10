@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_FMT_002",
+  "sourceType": "QBANK",
+  "subjectId": "forensic",
+  "topicId": "fmt_tox",
+  "topicName": "Toxicology & Antidotes",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG QBank",
+    "FMGE High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A jeweler rescued from a workshop collapse presents with severe lactic acidosis, seizures, brick-red skin/venous blood ('arterialization' of venous blood), and a faint odor of bitter almonds. Which mitochondrial enzyme is inhibited, and what is the safest modern antidote of choice?",
+  "options": [
+    "Cytochrome c oxidase (Complex IV) — Hydroxocobalamin (Vitamin B12a)",
+    "NADH dehydrogenase (Complex I) — Methylene blue",
+    "ATP synthase (Complex V) — N-acetylcysteine",
+    "Acetylcholinesterase — Pralidoxime"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Hydrogen cyanide (HCN) binds ferric iron (Fe3+) in mitochondrial Cytochrome c oxidase (Complex IV), halting oxidative phosphorylation and causing histotoxic hypoxia (cells cannot extract O2, so venous blood stays bright red with high venous SpO2 and severe lactic acidosis). Hydroxocobalamin (Vitamin B12a) directly chelates cyanide into non-toxic cyanocobalamin (Vitamin B12) excreted renally and is the safest first-line antidote.",
+  "distractorExclusions": [
+    "Methylene blue treats Methemoglobinemia (chocolate-brown blood, SpO2 fixed ~85%).",
+    "N-acetylcysteine is the antidote for Acetaminophen (paracetamol) hepatotoxicity.",
+    "Pralidoxime reactivates acetylcholinesterase in organophosphate poisoning."
+  ],
+  "pearl": {
+    "title": "Cyanide Poisoning Antidotes & Autopsy Signs",
+    "mnemonic": "Bitter Almond + Bright Red Lividity + Complex IV block -> Hydroxocobalamin (forms B12)",
+    "keyPoints": [
+      "Also occurs in house fire smoke inhalation (burning plastics/wool) and prolonged Sodium Nitroprusside infusion.",
+      "Alternative classic antidote kit: Amyl nitrite/Sodium nitrite (induces methemoglobinemia to trap CN-) + Sodium thiosulfate (converts to thiocyanate via rhodanese)."
+    ],
+    "comparisonRows": [
+      [
+        "Cyanide",
+        "Bitter almond odor, Complex IV block, bright red venous blood -> Hydroxocobalamin"
+      ],
+      [
+        "Carbon Monoxide",
+        "Cherry-red skin, binds Hb (left-shifted O2 curve) -> 100% O2 / Hyperbaric O2"
+      ],
+      [
+        "Methemoglobinemia",
+        "Chocolate-brown blood, normal PaO2, low SpO2 (~85%) -> Methylene blue"
+      ]
+    ]
+  },
+  "referenceCitation": "Reddy's Essentials of Forensic Medicine & Toxicology, 35th Ed.",
+  "avgTimeSec": 40
+}

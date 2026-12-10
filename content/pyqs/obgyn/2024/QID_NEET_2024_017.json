@@ -1,0 +1,55 @@
+{
+  "qid": "QID_NEET_2024_017",
+  "sourceType": "PYQ",
+  "subjectId": "obgyn",
+  "topicId": "obg_obs",
+  "topicName": "High-Risk Obstetrics & Labor",
+  "exam": "NEET_PG",
+  "year": 2024,
+  "repeatTags": [
+    "NEET PG 2024",
+    "FMGE Jul 2024",
+    "INI-CET 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#InvestigationOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 30-year-old G3P2 with two prior cesarean deliveries presents at 33 weeks gestation with sudden, painless, bright-red vaginal bleeding. On abdominal exam, the uterus is soft and non-tender, fetal heart rate is 144/min, and the presenting part is floating high. What is the investigation of choice to confirm the diagnosis?",
+  "options": [
+    "Immediate digital per-vaginal examination in the labor room",
+    "Transvaginal ultrasonography (TVS)",
+    "Kleihauer-Betke test",
+    "MRI pelvis with gadolinium"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Painless, causeless, bright-red third-trimester bleeding with a soft non-tender uterus and malpresentation/high floating head is classic for Placenta Previa. Transvaginal ultrasound (TVS) is the gold standard investigation of choice (safe because the probe stays outside the cervical os) to measure the exact distance between the placental edge and internal os. Digital PV exam is strictly contraindicated.",
+  "distractorExclusions": [
+    "Digital PV examination can shear placental cotyledons and provoke catastrophic hemorrhage ('double setup' is obsolete).",
+    "Kleihauer-Betke quantifies fetomaternal hemorrhage for Rh-negative anti-D dosing, not placental localization.",
+    "MRI without gadolinium is reserved as an adjunct if Placenta Accreta Spectrum (PAS) is suspected on USG."
+  ],
+  "pearl": {
+    "title": "Antepartum Hemorrhage: Previa vs Abruption",
+    "mnemonic": "Previa = Painless, Bright red, Soft uterus; Abruption = Painful, Dark red, Woody hard uterus",
+    "keyPoints": [
+      "Major risk factors for placenta previa: prior C-section, multiparity, advanced maternal age, smoking.",
+      "Prior C-section + anterior placenta previa strongly increases risk of Placenta Accreta Spectrum."
+    ],
+    "comparisonRows": [
+      [
+        "Placenta Previa",
+        "Painless bright red bleeding, soft uterus, FHR usually normal -> TVS"
+      ],
+      [
+        "Abruptio Placentae",
+        "Painful dark red bleeding, woody tender uterus, fetal distress/DIC"
+      ]
+    ]
+  },
+  "referenceCitation": "Williams Obstetrics, 26th Ed., Ch. 43",
+  "avgTimeSec": 36
+}

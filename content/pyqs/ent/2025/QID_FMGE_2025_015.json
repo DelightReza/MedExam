@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2025_015",
+  "sourceType": "PYQ",
+  "subjectId": "ent",
+  "topicId": "ent_throat",
+  "topicName": "Larynx & Neck Spaces",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE Jan 2025",
+    "FMGE Dec 2023",
+    "NEET PG 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 24-year-old man with recent acute tonsillitis presents with severe unilateral odynophagia, drooling, muffled 'hot potato' voice, and marked trismus. Oropharyngeal examination reveals a bulging, erythematous left soft palate with the uvula deviated to the right side. What is the diagnosis and primary site of pus collection?",
+  "options": [
+    "Quinsy (Peritonsillar abscess) — between tonsillar capsule and superior constrictor muscle",
+    "Retropharyngeal abscess — space of Gillette anterior to prevertebral fascia",
+    "Ludwig's angina — submandibular and sublingual spaces",
+    "Parapharyngeal abscess — lateral to superior constrictor muscle"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Peritonsillar abscess (Quinsy) is a collection of pus in the peritonsillar space between the fibrous capsule of the palatine tonsil and the superior pharyngeal constrictor muscle. Classic signs include severe trismus (medial pterygoid spasm), hot potato voice, unilateral palatal bulge, and uvular deviation to the OPPOSITE (contralateral) side.",
+  "distractorExclusions": [
+    "Retropharyngeal abscess presents in children <3 years with midline/unilateral posterior pharyngeal wall bulge and neck hyperextension.",
+    "Ludwig's angina is bilateral brawny cellulitis of the submandibular space elevating the floor of mouth/tongue, usually odontogenic.",
+    "Parapharyngeal abscess pushes the tonsil medially WITH external swelling behind the angle of the mandible."
+  ],
+  "pearl": {
+    "title": "Quinsy (Peritonsillar Abscess) Incision Landmark",
+    "mnemonic": "Hot Potato Voice + Trismus + Contralateral Uvula = Quinsy",
+    "keyPoints": [
+      "Site of incision & drainage: Point of maximum bulge, or junction of a horizontal line through the base of uvula and vertical line along the anterior tonsillar pillar.",
+      "Interval tonsillectomy ('cold' tonsillectomy) is performed 4–6 weeks after resolution if recurrent."
+    ],
+    "comparisonRows": [
+      [
+        "Peritonsillar Abscess",
+        "Between tonsillar capsule & superior constrictor -> Contralateral uvula"
+      ],
+      [
+        "Ludwig's Angina",
+        "Submandibular/sublingual space -> Woody floor of mouth, tongue pushed up"
+      ]
+    ]
+  },
+  "referenceCitation": "Dhingra's Diseases of Ear, Nose and Throat, 8th Ed., Ch. 46",
+  "avgTimeSec": 35
+}

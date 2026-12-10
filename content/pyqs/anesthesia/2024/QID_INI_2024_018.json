@@ -1,0 +1,59 @@
+{
+  "qid": "QID_INI_2024_018",
+  "sourceType": "PYQ",
+  "subjectId": "anesthesia",
+  "topicId": "anes_airway",
+  "topicName": "Airway Management & Inhalational Agents",
+  "exam": "INI_CET",
+  "year": 2024,
+  "repeatTags": [
+    "INI-CET May 2024",
+    "NEET PG 2023",
+    "FMGE 2024"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "Among the modern volatile inhalational anesthetics, which agent has the LOWEST blood:gas partition coefficient (~0.42), resulting in the most rapid alveolar equilibration and fastest emergence from anesthesia, while requiring a specialized electrically heated vaporizer?",
+  "options": [
+    "Halothane",
+    "Isoflurane",
+    "Sevoflurane",
+    "Desflurane"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Speed of induction and emergence is INVERSELY proportional to the blood:gas partition coefficient. Desflurane has the lowest blood:gas partition coefficient (0.42) among volatile liquids (even lower than Nitrous Oxide at 0.47 and Sevoflurane at 0.65), giving the fastest recovery. Because its boiling point is near room temperature (22.8°C), it requires a heated, pressurized Tec-6 vaporizer.",
+  "distractorExclusions": [
+    "Halothane has a high blood:gas coefficient (2.4) -> slow induction/recovery and risk of halothane hepatitis.",
+    "Isoflurane has an intermediate blood:gas coefficient (1.4).",
+    "Sevoflurane (0.65) is sweet-smelling and non-pungent, making it the agent of choice for pediatric inhalational induction (Desflurane is too pungent for mask induction)."
+  ],
+  "pearl": {
+    "title": "Inhalational Anesthetic Pharmacokinetics",
+    "mnemonic": "LOW Blood:Gas = FAST Onset/Recovery; HIGH Oil:Gas = HIGH Potency (LOW MAC)",
+    "keyPoints": [
+      "Desflurane: Fastest recovery, pungent (causes laryngospasm/coughing on mask induction), needs heated Tec-6 vaporizer.",
+      "Sevoflurane: Sweet-smelling -> agent of choice for inhalational induction in children; forms Compound A with soda lime."
+    ],
+    "comparisonRows": [
+      [
+        "Desflurane",
+        "Blood:Gas 0.42 (fastest recovery), pungent, heated vaporizer"
+      ],
+      [
+        "Sevoflurane",
+        "Blood:Gas 0.65, non-pungent -> Pediatric inhalational induction of choice"
+      ],
+      [
+        "Nitrous Oxide",
+        "Highest MAC (104%), diffusion hypoxia, second gas effect"
+      ]
+    ]
+  },
+  "referenceCitation": "Miller's Basics of Anesthesia, 8th Ed., Ch. 8",
+  "avgTimeSec": 35
+}

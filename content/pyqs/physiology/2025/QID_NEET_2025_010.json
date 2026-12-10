@@ -1,0 +1,53 @@
+{
+  "qid": "QID_NEET_2025_010",
+  "sourceType": "PYQ",
+  "subjectId": "physiology",
+  "topicId": "phys_cvs",
+  "topicName": "Cardiovascular & Cardiac Cycle",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "INI-CET May 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "A healthy volunteer rapidly rises from a supine to an upright standing position, causing transient venous pooling in the lower extremities and a drop in arterial pulse pressure. Which autonomic reflex pathway mediates the immediate compensatory tachycardia?",
+  "options": [
+    "Increased glossopharyngeal (CN IX) afferent firing from carotid sinus inhibiting RVLM",
+    "Activation of Bezold-Jarisch chemoreceptors via vagal C-fibers",
+    "Decreased firing of carotid sinus and aortic arch baroreceptors leading to disinhibition of RVLM",
+    "Increased firing of atrial volume receptors triggering the Bainbridge reflex"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Standing reduces venous return, stroke volume, and arterial wall stretch. Carotid sinus (CN IX) and aortic arch (CN X) baroreceptor firing DECREASES, reducing NTS excitation of the caudal ventrolateral medulla (CVLM) and nucleus ambiguus, thereby disinhibiting the rostral ventrolateral medulla (RVLM) to boost sympathetic outflow and decrease vagal tone.",
+  "distractorExclusions": [
+    "Increased baroreceptor firing occurs during hypertension and lowers heart rate via vagal activation.",
+    "The Bezold-Jarisch reflex causes bradycardia, hypotension, and apnea in response to ventricular wall stretch/chemical stimuli.",
+    "The Bainbridge reflex increases heart rate in response to INCREASED right atrial stretch (volume infusion), not volume depletion."
+  ],
+  "pearl": {
+    "title": "Baroreceptor Reflex Arc",
+    "mnemonic": "Carotid = CN IX (Hering's nerve); Aortic = CN X -> NTS -> CVLM inhibits RVLM",
+    "keyPoints": [
+      "Carotid sinus baroreceptors respond to both rises and falls in MAP (60–180 mmHg).",
+      "Drop in BP -> Decreased afferent firing -> Reduced parasympathetic + Increased sympathetic tone -> Tachycardia & vasoconstriction."
+    ],
+    "comparisonRows": [
+      [
+        "BP Drop (Standing)",
+        "Baroreceptor firing down -> Sympathetic UP, HR UP"
+      ],
+      [
+        "BP Rise (Carotid Massage)",
+        "Baroreceptor firing up -> Vagal tone UP, HR DOWN"
+      ]
+    ]
+  },
+  "referenceCitation": "Ganong's Review of Medical Physiology, 26th Ed., Ch. 32",
+  "avgTimeSec": 45
+}

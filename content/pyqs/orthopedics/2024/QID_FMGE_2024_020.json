@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2024_020",
+  "sourceType": "PYQ",
+  "subjectId": "orthopedics",
+  "topicId": "ortho_trauma",
+  "topicName": "Fractures, Dislocations & Nerve Palsies",
+  "exam": "FMGE",
+  "year": 2024,
+  "repeatTags": [
+    "FMGE Jul 2024",
+    "NEET PG 2023",
+    "INI-CET 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "A 26-year-old rugby player falls onto an abducted, externally rotated arm and arrives supporting his right arm with flattened shoulder contour (loss of rounded deltoid prominence). Sensory testing shows numbness over the 'regimental badge' area of the lateral upper arm. Which nerve is most commonly injured?",
+  "options": [
+    "Radial nerve",
+    "Musculocutaneous nerve",
+    "Suprascapular nerve",
+    "Axillary nerve"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Anterior (subcoracoid) glenohumeral dislocation accounts for >95% of shoulder dislocations and most commonly injures the Axillary nerve (C5–C6) as it wraps around the surgical neck of the humerus, causing deltoid weakness (loss of abduction from 15°–90°) and anesthesia over the lateral shoulder ('regimental badge' area).",
+  "distractorExclusions": [
+    "Radial nerve is classically injured in mid-shaft humerus fracture (spiral groove -> wrist drop).",
+    "Musculocutaneous nerve supplies anterior arm flexors (biceps/brachialis) and lateral forearm skin.",
+    "Suprascapular nerve supplies supraspinatus and infraspinatus (initiates first 15° of abduction)."
+  ],
+  "pearl": {
+    "title": "Anterior Shoulder Dislocation Classic Lesions",
+    "mnemonic": "Bankart = Anteroinferior glenoid labrum tear; Hill-Sachs = Posterolateral humeral head impaction",
+    "keyPoints": [
+      "Clinical signs: Dugas test (cannot touch opposite shoulder), Hamilton ruler test, Callaway sign.",
+      "Posterior shoulder dislocation occurs after electric shock or seizures -> 'lightbulb sign' on AP X-ray."
+    ],
+    "comparisonRows": [
+      [
+        "Anterior Dislocation (>95%)",
+        "Abduction + external rotation -> Axillary nerve -> Bankart + Hill-Sachs"
+      ],
+      [
+        "Posterior Dislocation (<5%)",
+        "Seizure / electric shock -> Fixed internal rotation -> Lightbulb sign"
+      ]
+    ]
+  },
+  "referenceCitation": "Maheshwari Essential Orthopaedics, 7th Ed.",
+  "avgTimeSec": 32
+}

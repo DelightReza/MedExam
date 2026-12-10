@@ -1,0 +1,58 @@
+{
+  "qid": "QID_QB_ENT_002",
+  "sourceType": "QBANK",
+  "subjectId": "ent",
+  "topicId": "ent_ear",
+  "topicName": "Otology & Hearing Disorders",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "A 54-year-old woman experiences brief (<30 seconds) episodes of intense spinning vertigo exclusively when rolling over in bed or looking upward, with completely normal hearing and no tinnitus. Dix-Hallpike maneuver triggers fatigable torsional upbeating nystagmus after a 3-second latency. Which semicircular canal is most commonly affected, and what is the first-line treatment?",
+  "options": [
+    "Horizontal (lateral) semicircular canal — Betahistine",
+    "Posterior semicircular canal — Epley canalith repositioning maneuver",
+    "Superior (anterior) semicircular canal — Endolymphatic sac decompression",
+    "Cochlear duct — Oral Prednisolone"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Benign Paroxysmal Positional Vertigo (BPPV) is caused by free-floating otoconia (canalithiasis) most commonly trapped in the POSTERIOR semicircular canal (~85–90%) due to gravity. It is diagnosed by the Dix-Hallpike maneuver (latency, brief duration, geotropic/torsional upbeating nystagmus, fatigability) and cured by the Epley canalith repositioning maneuver.",
+  "distractorExclusions": [
+    "Horizontal canal BPPV (~10%) is tested with the supine roll (Pagnini-McClure) test and treated with the Barbecue/Lempert roll maneuver.",
+    "Endolymphatic sac surgery is reserved for refractory Meniere's disease (which causes vertigo lasting hours + hearing loss + tinnitus).",
+    "Oral steroids are used in Vestibular Neuritis or Sudden Sensorineural Hearing Loss."
+  ],
+  "pearl": {
+    "title": "Peripheral Vertigo Differential Diagnosis",
+    "mnemonic": "BPPV = Seconds (Dix-Hallpike -> Epley); Meniere's = Hours (+ Hearing loss/Tinnitus); Vestibular Neuritis = Days (No hearing loss)",
+    "keyPoints": [
+      "Central nystagmus (cerebellar/brainstem stroke) has NO latency, is purely vertical/direction-changing, non-fatigable, and NOT suppressed by visual fixation.",
+      "Labyrinthitis = Vestibular Neuritis + Hearing Loss."
+    ],
+    "comparisonRows": [
+      [
+        "BPPV",
+        "Seconds, positional, normal hearing -> Dix-Hallpike + Epley maneuver"
+      ],
+      [
+        "Meniere's Disease",
+        "20 min–hours, low-frequency SNHL + tinnitus + aural fullness"
+      ],
+      [
+        "Vestibular Neuritis",
+        "Continuous for days post-viral, normal hearing"
+      ]
+    ]
+  },
+  "referenceCitation": "Dhingra's Diseases of Ear, Nose and Throat, 8th Ed., Ch. 18",
+  "avgTimeSec": 36
+}

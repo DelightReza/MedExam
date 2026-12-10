@@ -1,0 +1,59 @@
+{
+  "qid": "QID_INI_2024_017",
+  "sourceType": "PYQ",
+  "subjectId": "radiology",
+  "topicId": "rad_chest",
+  "topicName": "Chest, Neuro & Contrast Imaging",
+  "exam": "INI_CET",
+  "year": 2024,
+  "repeatTags": [
+    "INI-CET Nov 2024",
+    "NEET PG 2024",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#InvestigationOfChoice",
+    "#MostCommon"
+  ],
+  "stem": "A 51-year-old hypertensive smoker with autosomal dominant polycystic kidney disease experiences a sudden 'worst headache of his life' (thunderclap headache) followed by photophobia and nuchal rigidity. Non-contrast CT head performed 3 hours after onset shows hyperdense blood filling the suprasellar cistern in a five-pointed star configuration. What is the most common site of the ruptured berry aneurysm?",
+  "options": [
+    "Anterior communicating artery (AComm)",
+    "Posterior inferior cerebellar artery (PICA)",
+    "Middle meningeal artery",
+    "Lenticulostriate arteries"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Acute non-traumatic Subarachnoid Hemorrhage (SAH) presents with thunderclap headache and star-shaped hyperdensity in the basal cisterns on NCCT (sensitivity >98% within 6 hours). Saccular (berry) aneurysms are strongly associated with ADPKD, hypertension, and smoking, and most commonly arise at the junction of the Anterior Communicating Artery (AComm) and ACA (~30–35%).",
+  "distractorExclusions": [
+    "PICA occlusion causes Lateral Medullary (Wallenberg) syndrome.",
+    "Middle meningeal artery rupture causes Epidural Hematoma (biconvex lens).",
+    "Charcot-Bouchard microaneurysms of lenticulostriate arteries cause hypertensive basal ganglia (putaminal) intraparenchymal hemorrhage."
+  ],
+  "pearl": {
+    "title": "Subarachnoid Hemorrhage Essentials",
+    "mnemonic": "Star in Basal Cisterns = SAH; Most Common Berry = AComm; CN III Palsy = PComm",
+    "keyPoints": [
+      "If NCCT is negative after 6 hours with high suspicion -> perform Lumbar Puncture looking for Xanthochromia (bilirubin spectrophotometry).",
+      "Oral Nimodipine (dihydropyridine CCB) is started immediately to prevent delayed cerebral ischemia from vasospasm."
+    ],
+    "comparisonRows": [
+      [
+        "AComm Aneurysm",
+        "Most common site overall -> visual field defects"
+      ],
+      [
+        "PComm Aneurysm",
+        "Painful CN III palsy with blown pupil (parasympathetic fibers compressed)"
+      ],
+      [
+        "Prevention of Vasospasm",
+        "Oral Nimodipine for 21 days"
+      ]
+    ]
+  },
+  "referenceCitation": "Sutton's Textbook of Radiology & Harrison's 21st Ed.",
+  "avgTimeSec": 38
+}

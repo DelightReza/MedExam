@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_ANES_002",
+  "sourceType": "QBANK",
+  "subjectId": "anesthesia",
+  "topicId": "anes_airway",
+  "topicName": "Airway Management & Inhalational Agents",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "INI-CET High-Yield",
+    "NEET PG High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "Immediately following an axillary brachial plexus block using Bupivacaine, a 36-year-old patient reports perioral numbness, metallic taste, and tinnitus, rapidly followed by generalized tonic-clonic seizures and refractory ventricular fibrillation. Alongside ACLS resuscitation and airway management, what is the specific life-saving rescue antidote?",
+  "options": [
+    "20% Intravenous Lipid Emulsion (Intralipid) bolus and infusion",
+    "Intravenous Dantrolene sodium",
+    "Intravenous Sugammadex",
+    "Intravenous Naloxone"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Local Anesthetic Systemic Toxicity (LAST) results from inadvertent intravascular injection or excess absorption of local anesthetics, classically presenting with prodromal CNS excitation (circumoral paresthesia, metallic taste, tinnitus -> seizures) followed by cardiovascular collapse (especially severe with Bupivacaine due to high lipophilicity and slow dissociation from cardiac Na+ channels). 20% Intravenous Lipid Emulsion (1.5 mL/kg bolus followed by infusion) acts as a 'lipid sink/shuttle' to sequester Bupivacaine from myocardial sodium channels.",
+  "distractorExclusions": [
+    "Dantrolene treats Malignant Hyperthermia (hypercarbia, masseter rigidity, hyperthermia from Succinylcholine/volatile anesthetics).",
+    "Sugammadex reverses aminosteroid neuromuscular blockers (Rocuronium/Vecuronium).",
+    "Naloxone reverses opioid respiratory depression."
+  ],
+  "pearl": {
+    "title": "LAST (Local Anesthetic Systemic Toxicity) Rules",
+    "mnemonic": "Bupivacaine = Most Cardiotoxic -> Metallic taste/Tinnitus -> Seizures -> Cardiac arrest -> 20% Intralipid!",
+    "keyPoints": [
+      "During LAST resuscitation: Use SMALLER Epinephrine doses (<1 µg/kg) and AVOID Vasopressin, Calcium Channel Blockers, Beta-blockers, and Lidocaine.",
+      "Ropivacaine and Levobupivacaine (pure S-enantiomers) were developed to provide markedly lower cardiotoxicity than racemic Bupivacaine."
+    ],
+    "comparisonRows": [
+      [
+        "LAST (Bupivacaine)",
+        "Perioral numbness -> Seizures -> Arrhythmia -> 20% IV Lipid Emulsion"
+      ],
+      [
+        "Malignant Hyperthermia",
+        "Rising ETCO2 -> Rigidity -> Fever -> IV Dantrolene"
+      ],
+      [
+        "Methemoglobinemia (Prilocaine)",
+        "Cyanosis refractory to O2, SpO2 ~85% -> IV Methylene Blue"
+      ]
+    ]
+  },
+  "referenceCitation": "Miller's Basics of Anesthesia, 8th Ed. & ASRA LAST Guidelines",
+  "avgTimeSec": 38
+}

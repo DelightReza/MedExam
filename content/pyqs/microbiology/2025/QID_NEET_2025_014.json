@@ -1,0 +1,54 @@
+{
+  "qid": "QID_NEET_2025_014",
+  "sourceType": "PYQ",
+  "subjectId": "microbiology",
+  "topicId": "micro_bact",
+  "topicName": "Systemic Bacteriology",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "INI-CET 2023",
+    "FMGE 2024"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic"
+  ],
+  "stem": "Methicillin resistance in Staphylococcus aureus (MRSA) is primarily mediated by acquisition of the mecA gene on the staphylococcal cassette chromosome (SCCmec), which encodes which altered target protein?",
+  "options": [
+    "D-Ala-D-Lac peptidoglycan precursor",
+    "Penicillin-binding protein 2a (PBP2a) with low affinity for beta-lactams",
+    "Extended-spectrum beta-lactamase (ESBL)",
+    "Methylated 23S ribosomal RNA"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "MRSA acquires the mecA gene (carried on SCCmec), which produces an altered transpeptidase called PBP2a. PBP2a has extremely low binding affinity for nearly all beta-lactam antibiotics (except 5th-generation cephalosporins like Ceftaroline), allowing cell wall synthesis to continue.",
+  "distractorExclusions": [
+    "D-Ala-D-Lac substitution (vanA gene) mediates Vancomycin resistance (VRE/VRSA), not methicillin resistance.",
+    "ESBLs hydrolyze beta-lactams in Gram-negative Enterobacterales; MRSA resistance is target alteration, not beta-lactamase production.",
+    "23S rRNA methylation (erm gene) confers resistance to macrolides and clindamycin (MLS-B phenotype)."
+  ],
+  "pearl": {
+    "title": "Key Bacterial Resistance Mechanisms",
+    "mnemonic": "MRSA = mecA -> PBP2a; VRE = vanA -> D-Ala-D-Lac",
+    "keyPoints": [
+      "Cefoxitin disk diffusion is the gold standard phenotypic screening test for mecA-mediated MRSA.",
+      "Ceftaroline is the beta-lactam capable of binding PBP2a and covering MRSA."
+    ],
+    "comparisonRows": [
+      [
+        "MRSA",
+        "mecA gene -> altered PBP2a -> Cefoxitin screen"
+      ],
+      [
+        "VRE / VRSA",
+        "vanA gene -> D-Ala-D-Ala changed to D-Ala-D-Lac"
+      ]
+    ]
+  },
+  "referenceCitation": "Apurba Sastry's Essentials of Medical Microbiology, 4th Ed.",
+  "avgTimeSec": 35
+}

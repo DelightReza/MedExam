@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2024_018",
+  "sourceType": "PYQ",
+  "subjectId": "pediatrics",
+  "topicId": "peds_neo",
+  "topicName": "Neonatology & Milestones",
+  "exam": "NEET_PG",
+  "year": 2024,
+  "repeatTags": [
+    "NEET PG 2024",
+    "FMGE 2023",
+    "INI-CET 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "A 29-week preterm neonate born to a diabetic mother develops tachypnea, expiratory grunting, subcostal retractions, and nasal flaring within 2 hours of birth. Chest radiograph demonstrates diffuse bilateral reticulogranular ('ground-glass') opacities with air bronchograms. Deficiency of which major phospholipid causes this condition?",
+  "options": [
+    "Sphingomyelin",
+    "Cardiolipin",
+    "Dipalmitoylphosphatidylcholine (DPPC / Lecithin)",
+    "Phosphatidylserine"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Neonatal Respiratory Distress Syndrome (Hyaline Membrane Disease) is caused by pulmonary surfactant deficiency in preterm infants (and infants of diabetic mothers, as fetal hyperinsulinemia inhibits surfactant synthesis). The principal surface-tension-lowering phospholipid in surfactant is Dipalmitoylphosphatidylcholine (DPPC / Lecithin), secreted by Type II pneumocytes.",
+  "distractorExclusions": [
+    "Sphingomyelin remains constant in amniotic fluid and serves as the denominator in the L:S ratio (>=2.0 indicates lung maturity).",
+    "Cardiolipin is found in inner mitochondrial membranes (and is the antigen in VDRL/RPR testing).",
+    "Phosphatidylserine flips to the outer plasma membrane leaflet during apoptosis."
+  ],
+  "pearl": {
+    "title": "Neonatal RDS (Hyaline Membrane Disease)",
+    "mnemonic": "Type II pneumocytes -> DPPC (Lecithin) -> L:S ratio >= 2:1 -> Ground-glass CXR",
+    "keyPoints": [
+      "Antenatal corticosteroids (Betamethasone or Dexamethasone) between 24–34 weeks accelerate fetal lung maturity.",
+      "First-line neonatal stabilization: Nasal CPAP + intratracheal exogenous surfactant (INSURE/LISA)."
+    ],
+    "comparisonRows": [
+      [
+        "Neonatal RDS",
+        "Preterm, ground-glass CXR + air bronchograms, surfactant deficiency"
+      ],
+      [
+        "TTNB",
+        "Term C-section, fluid in horizontal fissure, resolves in 48–72h"
+      ],
+      [
+        "Meconium Aspiration",
+        "Post-term, patchy hyperinflation + coarse infiltrates"
+      ]
+    ]
+  },
+  "referenceCitation": "Nelson Textbook of Pediatrics, 21st Ed., Ch. 122",
+  "avgTimeSec": 38
+}

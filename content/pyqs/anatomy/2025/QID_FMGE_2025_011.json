@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2025_011",
+  "sourceType": "PYQ",
+  "subjectId": "anatomy",
+  "topicId": "anat_embryo",
+  "topicName": "Embryology & Pharyngeal Arches",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE Jan 2025",
+    "NEET PG 2023",
+    "INI-CET 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#InvestigationOfChoice",
+    "#MostCommon"
+  ],
+  "stem": "A 2-year-old boy presents with painless bright-red-to-maroon lower gastrointestinal bleeding and hemoglobin of 7.8 g/dL. Anomalies of which embryological remnant explain this most common congenital GI malformation, and what is the diagnostic test of choice?",
+  "options": [
+    "Vitellointestinal (omphalomesenteric) duct — Technetium-99m pertechnetate scan",
+    "Urachus — Micturating cystourethrogram",
+    "Thyroglossal duct — Radioiodine I-131 scan",
+    "Allantois — Barium meal follow-through"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Meckel's diverticulum is a true diverticulum (all 3 intestinal layers) caused by incomplete obliteration of the proximal vitellointestinal (omphalomesenteric) duct. Painless hematochezia occurs due to acid secretion from heterotopic gastric mucosa ulcerating adjacent ileum. Technetium-99m pertechnetate scintigraphy (Meckel scan) is taken up by gastric parietal cells and is the investigation of choice in children.",
+  "distractorExclusions": [
+    "Urachus (allantois remnant) connects the bladder dome to the umbilicus -> patent urachus causes urine leakage from the umbilicus.",
+    "Thyroglossal duct remnant causes a midline neck cyst that moves up on tongue protrusion.",
+    "Barium studies have very poor sensitivity for Meckel's diverticulum."
+  ],
+  "pearl": {
+    "title": "Meckel's Diverticulum — Rule of 2s",
+    "mnemonic": "2% population, 2 feet from ileocecal valve, 2 inches long, 2 types of ectopic tissue (gastric/pancreatic), presents before age 2, 2:1 male:female",
+    "keyPoints": [
+      "Located on the ANTIMESENTERIC border of the distal ileum; supplied by the vitelline artery (branch of SMA).",
+      "Most common presentation in children = painless GI bleed; in adults = intestinal obstruction (intussusception/volvulus)."
+    ],
+    "comparisonRows": [
+      [
+        "Meckel's Diverticulum",
+        "True diverticulum, vitellointestinal duct, Tc-99m pertechnetate scan"
+      ],
+      [
+        "Littre's Hernia",
+        "Hernia containing a Meckel's diverticulum"
+      ]
+    ]
+  },
+  "referenceCitation": "Langman's Medical Embryology, 14th Ed. & Sabiston Surgery",
+  "avgTimeSec": 36
+}

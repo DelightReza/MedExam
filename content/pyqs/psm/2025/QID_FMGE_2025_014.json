@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2025_014",
+  "sourceType": "PYQ",
+  "subjectId": "psm",
+  "topicId": "psm_prog",
+  "topicName": "National Health Programs & Vaccines",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE Jan 2025",
+    "NEET PG 2024",
+    "INI-CET 2023"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RecentUpdates",
+    "#DrugOfChoice"
+  ],
+  "stem": "Under India's National Tuberculosis Elimination Programme (NTEP), what is the standard daily fixed-dose combination (FDC) regimen for a newly diagnosed drug-sensitive pulmonary tuberculosis patient?",
+  "options": [
+    "2 months HRZE + 4 months HR (thrice weekly)",
+    "2 months HRZE daily + 4 months HRE daily",
+    "2 months HRZS daily + 4 months HR daily",
+    "3 months HRZE daily + 6 months HRE daily"
+  ],
+  "correctOptionIndex": 1,
+  "explanationSummary": "Under NTEP guidelines, all newly diagnosed drug-sensitive TB patients receive a daily weight-band fixed-dose combination regimen: 2 months Intensive Phase of HRZE (Isoniazid, Rifampicin, Pyrazinamide, Ethambutol) followed by 4 months Continuation Phase of HRE (Ethambutol is retained in the continuation phase due to high background INH resistance in India).",
+  "distractorExclusions": [
+    "Thrice-weekly intermittent DOTS regimens were phased out in favor of daily FDC therapy to minimize relapse and acquired resistance.",
+    "Streptomycin (S) is no longer part of standard first-line treatment.",
+    "A 9-to-12-month duration applies to TB meningitis or osteoarticular/spinal TB, not routine pulmonary TB."
+  ],
+  "pearl": {
+    "title": "NTEP Drug-Sensitive TB Essentials",
+    "mnemonic": "2 HRZE + 4 HRE (Daily weight-band FDC; Ethambutol stays in Continuation Phase!)",
+    "keyPoints": [
+      "Universal Drug Susceptibility Testing (UDST): CBNAAT/Truenat offered upfront to detect Rifampicin resistance (rpoB gene).",
+      "Nikshay Poshan Yojana provides direct benefit transfer (nutritional support) to notified TB patients during treatment."
+    ],
+    "comparisonRows": [
+      [
+        "Intensive Phase (8 weeks)",
+        "Daily HRZE (4 drugs)"
+      ],
+      [
+        "Continuation Phase (16 weeks)",
+        "Daily HRE (3 drugs — Ethambutol retained)"
+      ]
+    ]
+  },
+  "referenceCitation": "Park's PSM, 27th Ed. & NTEP Technical Guidelines (MoHFW India)",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2025_011",
+  "sourceType": "PYQ",
+  "subjectId": "biochemistry",
+  "topicId": "bio_metab",
+  "topicName": "Inborn Errors & Enzymes",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "FMGE 2023",
+    "INI-CET 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 7-day-old full-term neonate develops poor feeding, lethargy, alternating hypertonia and hypotonia, ketoacidosis, and urine with a distinct burnt-sugar odor. Deficiency of which enzyme complex is responsible?",
+  "options": [
+    "Branched-chain alpha-ketoacid dehydrogenase (BCKDH)",
+    "Phenylalanine hydroxylase",
+    "Homogentisate 1,2-dioxygenase",
+    "Cystathionine beta-synthase"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Maple Syrup Urine Disease (MSUD) is an autosomal recessive deficiency of branched-chain alpha-ketoacid dehydrogenase (BCKDH), impairing catabolism of valine, leucine, and isoleucine. Accumulation of alpha-ketoacids produces severe CNS toxicity and a characteristic burnt-sugar/maple syrup odor in urine and cerumen.",
+  "distractorExclusions": [
+    "Phenylalanine hydroxylase deficiency causes Phenylketonuria (PKU) with a musty/mousy odor.",
+    "Homogentisate oxidase deficiency causes Alkaptonuria (urine turns black on standing, ochronosis).",
+    "Cystathionine beta-synthase deficiency causes Homocystinuria (marfanoid habitus, downward lens subluxation, thromboembolism)."
+  ],
+  "pearl": {
+    "title": "Maple Syrup Urine Disease (MSUD)",
+    "mnemonic": "I Love Vermont maple syrup: Isoleucine, Leucine, Valine blocked at BCKDH",
+    "keyPoints": [
+      "BCKDH requires 5 cofactors (same as PDH & alpha-KGDH): Thiamine (B1), Lipoate, CoA (B5), FAD (B2), NAD+ (B3).",
+      "Thiamine-responsive variant improves with high-dose Vitamin B1; mainstay is restricting branched-chain amino acids."
+    ],
+    "comparisonRows": [
+      [
+        "MSUD",
+        "Burnt-sugar odor -> BCKDH deficiency (Val, Leu, Ile)"
+      ],
+      [
+        "PKU",
+        "Musty/mousy odor -> Phenylalanine hydroxylase deficiency"
+      ],
+      [
+        "Isovaleric Acidemia",
+        "Sweaty feet odor -> Isovaleryl-CoA dehydrogenase"
+      ]
+    ]
+  },
+  "referenceCitation": "Harper's Illustrated Biochemistry, 32nd Ed., Ch. 29",
+  "avgTimeSec": 35
+}

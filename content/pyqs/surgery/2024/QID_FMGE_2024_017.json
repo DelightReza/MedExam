@@ -1,0 +1,59 @@
+{
+  "qid": "QID_FMGE_2024_017",
+  "sourceType": "PYQ",
+  "subjectId": "surgery",
+  "topicId": "surg_gi",
+  "topicName": "GIT, Hepatobiliary & Instruments",
+  "exam": "FMGE",
+  "year": 2024,
+  "repeatTags": [
+    "FMGE Jul 2024",
+    "NEET PG 2023",
+    "INI-CET 2022"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 21-year-old man presents with periumbilical pain that migrated over 10 hours to the right iliac fossa, accompanied by anorexia, low-grade fever, and leukocytosis. Deep palpation of the LEFT iliac fossa elicits sharp pain in the RIGHT iliac fossa. What is this physical sign called, and what is the most common cause of acute appendicitis in adolescents?",
+  "options": [
+    "Murphy's sign — Gallstone impaction",
+    "Blumberg's sign — Carcinoid tumor",
+    "Rovsing's sign — Lymphoid follicular hyperplasia",
+    "Obturator sign — Meckel's band"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Pain in the right iliac fossa upon palpating the left iliac fossa is Rovsing's sign (caused by retrograde displacement of colonic gas irritating the inflamed appendix). In children and adolescents, lymphoid follicular hyperplasia is the most common cause of appendiceal luminal obstruction, whereas in adults, a fecolith (appendicolith) is most common.",
+  "distractorExclusions": [
+    "Murphy's sign is inspiratory arrest on right subcostal palpation in acute cholecystitis.",
+    "Blumberg's sign is rebound tenderness indicating localized or generalized peritonitis.",
+    "Obturator sign (pain on internal rotation of flexed right hip) suggests a pelvic appendix."
+  ],
+  "pearl": {
+    "title": "Acute Appendicitis Signs & Alvarado (MANTRELS)",
+    "mnemonic": "MANTRELS: Migration, Anorexia, Nausea, Tenderness RIF (2), Rebound, Elevated temp, Leukocytosis (2), Shift to left",
+    "keyPoints": [
+      "McBurney's point: Junction of lateral 1/3 and medial 2/3 of spinoumbilical line.",
+      "Most common position of appendix: Retrocecal (74%) -> Psoas sign positive."
+    ],
+    "comparisonRows": [
+      [
+        "Children / Adolescents",
+        "Lymphoid hyperplasia (most common etiology)"
+      ],
+      [
+        "Adults",
+        "Fecolith / Appendicolith (most common etiology)"
+      ],
+      [
+        "Investigation of Choice",
+        "USG (children & pregnancy); CECT abdomen (non-pregnant adults)"
+      ]
+    ]
+  },
+  "referenceCitation": "Bailey & Love's Short Practice of Surgery, 28th Ed., Ch. 74",
+  "avgTimeSec": 36
+}

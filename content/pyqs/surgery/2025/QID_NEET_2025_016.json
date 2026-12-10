@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2025_016",
+  "sourceType": "PYQ",
+  "subjectId": "surgery",
+  "topicId": "surg_trauma",
+  "topicName": "ATLS Trauma & Thoracic Emergencies",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "FMGE Jan 2024",
+    "INI-CET 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A 31-year-old man arrives in the trauma bay after a stab wound medial to the left nipple. His BP is 76/52 mmHg, HR 132/min, neck veins are markedly distended, breath sounds are equal bilaterally, and heart sounds are muffled. ECG reveals low-voltage QRS complexes with beat-to-beat variation in amplitude. What is the immediate life-saving diagnosis?",
+  "options": [
+    "Tension pneumothorax",
+    "Massive hemothorax",
+    "Flail chest with pulmonary contusion",
+    "Acute cardiac tamponade"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Beck's triad (hypotension, jugular venous distension, muffled heart sounds) plus equal bilateral breath sounds after penetrating precordial trauma is classic for acute cardiac tamponade. Beat-to-beat QRS amplitude oscillation (electrical alternans) reflects the heart swinging inside a fluid-filled pericardial sac.",
+  "distractorExclusions": [
+    "Tension pneumothorax presents with absent unilateral breath sounds, hyperresonance, and contralateral tracheal deviation.",
+    "Massive hemothorax presents with absent breath sounds, dullness to percussion, and collapsed (flat) neck veins from hypovolemia.",
+    "Flail chest presents with paradoxical chest wall motion on inspiration."
+  ],
+  "pearl": {
+    "title": "Beck's Triad & Pulsus Paradoxus",
+    "mnemonic": "Beck's 3 Ds: Distended neck veins, Distant heart sounds, Decreased BP",
+    "keyPoints": [
+      "Pulsus paradoxus = inspiratory drop in systolic BP >10 mmHg.",
+      "Initial bedside diagnostic tool: eFAST (subxiphoid pericardial view); definitive surgical management in trauma is emergency thoracotomy/sternotomy (or temporizing ultrasound-guided pericardiocentesis)."
+    ],
+    "comparisonRows": [
+      [
+        "Cardiac Tamponade",
+        "Distended JVP, EQUAL breath sounds, muffled heart sounds"
+      ],
+      [
+        "Tension Pneumothorax",
+        "Distended JVP, ABSENT breath sounds, hyperresonant"
+      ],
+      [
+        "Massive Hemothorax",
+        "FLAT JVP, ABSENT breath sounds, stony dull"
+      ]
+    ]
+  },
+  "referenceCitation": "ATLS Student Course Manual, 10th Ed., Ch. 4",
+  "avgTimeSec": 38
+}

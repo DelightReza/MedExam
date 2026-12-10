@@ -1,0 +1,59 @@
+{
+  "qid": "QID_NEET_2025_015",
+  "sourceType": "PYQ",
+  "subjectId": "medicine",
+  "topicId": "med_cardio",
+  "topicName": "Cardiology & Acute Coronary Syndromes",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "INI-CET 2024",
+    "FMGE 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#MostCommon",
+    "#RepeatTopic"
+  ],
+  "stem": "A 27-year-old man with a history of intravenous heroin use presents with high fever, pleuritic chest pain, multiple bilateral cavitary pulmonary nodules on CT chest, and a holosystolic murmur at the left lower sternal border that intensifies on deep inspiration (Carvallo's sign). Which valve and pathogen are most commonly involved?",
+  "options": [
+    "Tricuspid valve — Staphylococcus aureus",
+    "Mitral valve — Streptococcus viridans",
+    "Aortic valve — Enterococcus faecalis",
+    "Pulmonary valve — Staphylococcus epidermidis"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Right-sided infective endocarditis in intravenous drug users (IVDU) most commonly affects the tricuspid valve and is caused by Staphylococcus aureus. It produces septic pulmonary emboli (bilateral cavitary lung nodules) and a holosystolic tricuspid regurgitation murmur that increases with inspiration (Carvallo's sign).",
+  "distractorExclusions": [
+    "Streptococcus viridans causes subacute native left-sided (mitral/aortic) endocarditis after dental procedures.",
+    "Enterococcus faecalis typically causes endocarditis in older men after genitourinary/GI instrumentation.",
+    "Staphylococcus epidermidis is the leading cause of early prosthetic valve endocarditis (<60 days post-op)."
+  ],
+  "pearl": {
+    "title": "Infective Endocarditis Pathogen Associations",
+    "mnemonic": "IVDU = Tricuspid + S. aureus; Dental = S. viridans; Colon Cancer = S. gallolyticus (bovis)",
+    "keyPoints": [
+      "Carvallo's sign: Right-sided murmurs (TR) increase with inspiration due to increased venous return.",
+      "Osler nodes are PAINFUL (immunologic); Janeway lesions are PAINLESS (septic microemboli)."
+    ],
+    "comparisonRows": [
+      [
+        "IV Drug Users",
+        "Tricuspid valve — S. aureus (septic lung emboli)"
+      ],
+      [
+        "Prosthetic Valve (<2 mo)",
+        "S. epidermidis (coagulase-negative staph)"
+      ],
+      [
+        "Colorectal Carcinoma",
+        "Streptococcus gallolyticus (formerly S. bovis)"
+      ]
+    ]
+  },
+  "referenceCitation": "Harrison's Principles of Internal Medicine, 21st Ed., Ch. 128",
+  "avgTimeSec": 40
+}

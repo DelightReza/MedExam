@@ -1,0 +1,59 @@
+{
+  "qid": "QID_FMGE_2025_016",
+  "sourceType": "PYQ",
+  "subjectId": "ophthalmology",
+  "topicId": "oph_glauc",
+  "topicName": "Glaucoma & Lens",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE Jan 2025",
+    "NEET PG 2023",
+    "INI-CET 2022"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "What is the first-line topical medication of choice for Primary Open-Angle Glaucoma (POAG), and by which primary mechanism does it lower intraocular pressure?",
+  "options": [
+    "Timolol — increases trabecular meshwork outflow",
+    "Pilocarpine — decreases aqueous humor production",
+    "Acetazolamide — increases uveoscleral outflow",
+    "Latanoprost (PGF2-alpha analog) — increases uveoscleral outflow"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Prostaglandin F2-alpha analogs (Latanoprost, Travoprost, Bimatoprost) are the first-line drugs of choice for POAG due to highest efficacy (25–33% IOP reduction), once-nightly dosing, and minimal systemic side effects. They lower IOP primarily by increasing uveoscleral outflow.",
+  "distractorExclusions": [
+    "Timolol (beta-blocker) decreases aqueous humor production by the ciliary epithelium (avoid in asthma/COPD/heart block).",
+    "Pilocarpine (muscarinic agonist) contracts the ciliary muscle to open the trabecular meshwork.",
+    "Acetazolamide (carbonic anhydrase inhibitor) decreases aqueous production."
+  ],
+  "pearl": {
+    "title": "Anti-Glaucoma Drugs & Side Effects",
+    "mnemonic": "PGF2a (Latanoprost) = Uveoscleral Outflow -> Heterochromia iridis + Long Eyelashes + Cystoid Macular Edema",
+    "keyPoints": [
+      "Avoid PGF2-alpha analogs in uveitic glaucoma and aphakic/pseudophakic eyes with ruptured posterior capsule (risk of cystoid macular edema).",
+      "Brimonidine (alpha-2 agonist) is contraindicated in infants/young children due to CNS depression and apnea."
+    ],
+    "comparisonRows": [
+      [
+        "Latanoprost (PGF2a)",
+        "Increases uveoscleral outflow (1st-line POAG) -> Iris darkening, hypertrichosis"
+      ],
+      [
+        "Timolol (Beta-blocker)",
+        "Decreases aqueous production -> Bronchospasm, bradycardia"
+      ],
+      [
+        "Pilocarpine (Miotic)",
+        "Increases trabecular outflow -> Brow ache, miosis"
+      ]
+    ]
+  },
+  "referenceCitation": "Khurana Comprehensive Ophthalmology, 8th Ed. & KD Tripathi Pharmacology",
+  "avgTimeSec": 34
+}

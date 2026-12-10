@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2024_019",
+  "sourceType": "PYQ",
+  "subjectId": "pediatrics",
+  "topicId": "peds_nutr",
+  "topicName": "Nutrition & Pediatric Infections",
+  "exam": "FMGE",
+  "year": 2024,
+  "repeatTags": [
+    "FMGE Jul 2024",
+    "FMGE Dec 2022",
+    "NEET PG 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#RepeatTopic",
+    "#MostCommon"
+  ],
+  "stem": "A 14-month-old exclusively breastfed infant with minimal sunlight exposure presents with delayed walking, frontal bossing, painless beading of costochondral junctions (rachitic rosary), and widened wrists. Wrist radiograph shows cupping, fraying, and splaying of the distal radial/ulnar metaphyses. What is the characteristic serum biochemical profile?",
+  "options": [
+    "Low/Normal Calcium, Low Phosphate, Markedly Elevated Alkaline Phosphatase (ALP), High PTH",
+    "High Calcium, High Phosphate, Normal ALP, Low PTH",
+    "Normal Calcium, Normal Phosphate, Low ALP, Normal PTH",
+    "Low Calcium, High Phosphate, Normal ALP, Low PTH"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "Nutritional Vitamin D deficiency rickets impairs intestinal calcium and phosphate absorption, triggering secondary hyperparathyroidism. Elevated PTH partially restores serum calcium (so Ca2+ is normal or low) at the expense of renal phosphate wasting (LOW phosphate), while increased osteoblastic activity causes markedly elevated Alkaline Phosphatase (ALP).",
+  "distractorExclusions": [
+    "High calcium and low PTH occur in Vitamin D toxicity, not deficiency.",
+    "Low ALP is the hallmark of Hypophosphatasia, not nutritional rickets.",
+    "Low calcium, high phosphate, and low PTH define primary Hypoparathyroidism."
+  ],
+  "pearl": {
+    "title": "Nutritional Rickets Radiological & Lab Milestones",
+    "mnemonic": "Cupping, Fraying, Splaying + White Line of Frankel (scurvy trap — Rickets has NO Frankel line!)",
+    "keyPoints": [
+      "Earliest clinical sign in infants: Craniotabes (ping-pong skull softening); earliest radiological sign: Loss of zone of provisional calcification.",
+      "First sign of healing after Vitamin D therapy: Reappearance of the white line of provisional calcification at the metaphysis."
+    ],
+    "comparisonRows": [
+      [
+        "Rickets (Vit D)",
+        "Cupping/fraying/splaying, painless rosary, High ALP & High PTH"
+      ],
+      [
+        "Scurvy (Vit C)",
+        "White line of Frankel, Wimberger ring, Pelkan spur, PAINFUL rosary (scorbutic)"
+      ]
+    ]
+  },
+  "referenceCitation": "OP Ghai Essential Pediatrics, 10th Ed., Ch. 6",
+  "avgTimeSec": 36
+}

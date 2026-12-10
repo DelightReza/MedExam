@@ -1,0 +1,59 @@
+{
+  "qid": "QID_QB_BIOC_002",
+  "sourceType": "QBANK",
+  "subjectId": "biochemistry",
+  "topicId": "bio_metab",
+  "topicName": "Inborn Errors & Enzymes",
+  "exam": "FMGE",
+  "year": 2025,
+  "repeatTags": [
+    "FMGE QBank",
+    "NEET PG High-Yield",
+    "INI-CET High-Yield"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#DrugOfChoice",
+    "#RepeatTopic"
+  ],
+  "stem": "A 50-year-old malnourished man with chronic alcohol use disorder is brought to the emergency room confused, with horizontal nystagmus, bilateral sixth-nerve palsy, and broad-based gait ataxia. Before administering intravenous dextrose, which vitamin must be given immediately, and which RBC enzyme activity assay confirms its deficiency?",
+  "options": [
+    "Thiamine (Vitamin B1) — Erythrocyte transketolase activity",
+    "Pyridoxine (Vitamin B6) — Erythrocyte glutathione reductase",
+    "Niacin (Vitamin B3) — Erythrocyte pyruvate kinase",
+    "Riboflavin (Vitamin B2) — Erythrocyte ALA dehydratase"
+  ],
+  "correctOptionIndex": 0,
+  "explanationSummary": "The classic triad of confusion, ophthalmoplegia/nystagmus, and ataxia defines Wernicke encephalopathy due to Thiamine (Vitamin B1) deficiency (affecting mammillary bodies and dorsomedial thalamus). Administering glucose before thiamine rapidly exhausts remaining TPP stores and worsens neuronal injury. Erythrocyte transketolase activity (HMP shunt enzyme) before and after TPP addition is the functional diagnostic assay.",
+  "distractorExclusions": [
+    "Erythrocyte glutathione reductase measures Riboflavin (Vitamin B2, FAD) status, not B6.",
+    "Niacin (B3) deficiency causes Pellagra (3 Ds: Dermatitis, Diarrhea, Dementia).",
+    "ALA dehydratase is inhibited in lead poisoning."
+  ],
+  "pearl": {
+    "title": "Thiamine (B1) Dependent Enzymes",
+    "mnemonic": "ATP-B: Alpha-ketoglutarate DH, Transketolase (HMP shunt), Pyruvate DH, Branched-chain ketoacid DH",
+    "keyPoints": [
+      "ALWAYS administer IV Thiamine BEFORE IV Dextrose in confused/malnourished/alcoholic patients!",
+      "Untreated Wernicke encephalopathy progresses to irreversible Korsakoff psychosis (anterograde/retrograde amnesia + confabulation)."
+    ],
+    "comparisonRows": [
+      [
+        "Vitamin B1 Assay",
+        "RBC Transketolase (TPP effect >25% = deficiency)"
+      ],
+      [
+        "Vitamin B2 Assay",
+        "RBC Glutathione Reductase (FAD)"
+      ],
+      [
+        "Vitamin B6 Assay",
+        "RBC Transaminase (ALT/AST) or Xanthurenic acid in urine"
+      ]
+    ]
+  },
+  "referenceCitation": "Harper's Illustrated Biochemistry, 32nd Ed. & Harrison's 21st Ed.",
+  "avgTimeSec": 36
+}

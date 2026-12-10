@@ -1,0 +1,55 @@
+{
+  "qid": "QID_NEET_2025_012",
+  "sourceType": "PYQ",
+  "subjectId": "pathology",
+  "topicId": "path_heme",
+  "topicName": "Hematopathology & Lymphomas",
+  "exam": "NEET_PG",
+  "year": 2025,
+  "repeatTags": [
+    "NEET PG 2025",
+    "INI-CET Nov 2023",
+    "FMGE 2024"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#PYQ",
+    "#Slides",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 52-year-old man presents with massive splenomegaly, WBC count 145,000/µL with myeloid precursors at all stages of maturation (myelocyte bulge), basophilia, and markedly low leukocyte alkaline phosphatase (LAP) score. Which cytogenetic abnormality and first-line drug best correspond to this condition?",
+  "options": [
+    "t(15;17) PML-RARA — All-trans retinoic acid",
+    "t(8;14) c-MYC — Cyclophosphamide",
+    "t(14;18) BCL2 — Rituximab",
+    "t(9;22) BCR-ABL1 — Imatinib"
+  ],
+  "correctOptionIndex": 3,
+  "explanationSummary": "Chronic Myeloid Leukemia (CML) is defined by the Philadelphia chromosome t(9;22)(q34;q11), creating the constitutively active BCR-ABL1 tyrosine kinase. It presents with massive splenomegaly, leukocytosis with full myeloid left shift, basophilia, and a LOW LAP score (differentiating it from leukemoid reaction). First-line therapy is a tyrosine kinase inhibitor (Imatinib, Dasatinib, or Nilotinib).",
+  "distractorExclusions": [
+    "t(15;17) PML-RARA causes Acute Promyelocytic Leukemia (APL/M3) with Auer rods and DIC, treated with ATRA + arsenic trioxide.",
+    "t(8;14) c-MYC causes Burkitt lymphoma ('starry sky' appearance).",
+    "t(14;18) BCL2 causes Follicular lymphoma (anti-apoptotic overexpression)."
+  ],
+  "pearl": {
+    "title": "CML vs Leukemoid Reaction",
+    "mnemonic": "CML = Low LAP, Basophilia, Massive Spleen, t(9;22) Philadelphia",
+    "keyPoints": [
+      "T315I kinase domain mutation confers resistance to Imatinib/Dasatinib/Nilotinib -> treat with Ponatinib or Asciminib.",
+      "Blast crisis (>20% blasts) most commonly transforms into AML (2/3) and less often ALL (1/3)."
+    ],
+    "comparisonRows": [
+      [
+        "CML",
+        "LAP score LOW, basophilia present, BCR-ABL positive"
+      ],
+      [
+        "Leukemoid Reaction",
+        "LAP score HIGH, toxic granulations + Döhle bodies, BCR-ABL negative"
+      ]
+    ]
+  },
+  "referenceCitation": "Robbins & Cotran Pathologic Basis of Disease, 10th Ed., Ch. 13",
+  "avgTimeSec": 40
+}

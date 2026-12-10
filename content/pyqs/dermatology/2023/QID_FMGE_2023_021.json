@@ -1,0 +1,55 @@
+{
+  "qid": "QID_FMGE_2023_021",
+  "sourceType": "PYQ",
+  "subjectId": "dermatology",
+  "topicId": "derm_vesic",
+  "topicName": "Vesiculobullous & Targetoid Lesions",
+  "exam": "FMGE",
+  "year": 2023,
+  "repeatTags": [
+    "FMGE Dec 2023",
+    "NEET PG 2022",
+    "INI-CET 2023"
+  ],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#PYQ",
+    "#Slides",
+    "#RepeatTopic"
+  ],
+  "stem": "A 35-year-old man has sharply demarcated erythematous plaques topped with thick silvery-white micaceous scales over his elbows, knees, and scalp, along with thimble-like nail pitting. Gently scraping off the final translucent scale membrane reveals pinpoint bleeding spots (Auspitz sign). Which histopathological finding is pathognomonic?",
+  "options": [
+    "Tombstone basal cells with suprabasal acantholysis",
+    "Saw-tooth rete ridges with Civatte bodies",
+    "Parakeratosis, regular acanthosis, and Munro microabscesses (neutrophils in stratum corneum)",
+    "Subepidermal bulla packed with eosinophils"
+  ],
+  "correctOptionIndex": 2,
+  "explanationSummary": "Psoriasis vulgaris is an immune-mediated (Th1/Th17, IL-17/IL-23) hyperproliferative skin disorder showing pinpoint bleeding on scale removal (Auspitz sign due to dilated tortuous papillary capillaries and thinned suprapapillary plates). Histopathology demonstrates parakeratosis (retained nuclei in stratum corneum), regular club-shaped acanthosis, absent granular layer, and Munro microabscesses (neutrophils in stratum corneum).",
+  "distractorExclusions": [
+    "Row of tombstones + suprabasal acantholysis is characteristic of Pemphigus vulgaris.",
+    "Saw-tooth rete ridges + Civatte (colloid) bodies + Wickham striae are classic for Lichen Planus.",
+    "Subepidermal bulla with eosinophils characterizes Bullous Pemphigoid."
+  ],
+  "pearl": {
+    "title": "Psoriasis Pathognomonic Triads",
+    "mnemonic": "Auspitz sign + Koebner phenomenon + Munro microabscesses (Stratum Corneum) + Kogoj spongiform pustules (Stratum Spinosum)",
+    "keyPoints": [
+      "Grattage test stages: Candle grease sign -> Berkeley's membrane -> Auspitz pinpoint bleeding.",
+      "Drugs that exacerbate psoriasis: Lithium, Beta-blockers, Antimalarials (Chloroquine), systemic steroid withdrawal (pustular flare)."
+    ],
+    "comparisonRows": [
+      [
+        "Psoriasis",
+        "Silvery scales, Auspitz sign, Munro microabscesses, nail pitting/oil-drop"
+      ],
+      [
+        "Lichen Planus",
+        "5 Ps (Purple, Polygonal, Pruritic, Planar papules), Wickham striae, Civatte bodies"
+      ]
+    ]
+  },
+  "referenceCitation": "Neena Khanna Illustrated Synopsis of Dermatology, 5th Ed.",
+  "avgTimeSec": 35
+}
