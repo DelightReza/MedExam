@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0629",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A newborn baby presented with profuse bleeding from the umbilical stump after birth. Rest of the examination and PT, APTT are within normal limits. Most probable diagnosis is -",
+  "options": [
+    "Factor X deficiency",
+    "Glanzmann thrombasthenia",
+    "Von willebrand disease",
+    "Bernard soulier disease"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Normal PT and APTT exclude option a and c because PT is raised in factor X deficiency and APTT is raised in Von Willebrand disease. So we are left with Glanzmann's thrombasthenia and Bernard Soulier syndrome. Both these disorder are platelet function disorders and can result in neonatal bleeding. Disorders of platelet function produce defects in the formation of a hemostatic plug and thus results in bleeding. Both are congenital disorders. There is little to differentiate between these two disorders. Between these two, Glanzmann's thrombasthenia can present as bleeding since birth. Glanzmann's thrombasthenia Glanzmann's thrombasthenia is a rare autosomal recessive disorder. The disease is characterized by a deficiency of glycoprotein IIb/IIIa which acts as a receptor for fibrinogen.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Normal PT and APTT exclude option a and c because PT is raised in factor X deficiency and APTT is raised in Von Willebrand disease.",
+      "So we are left with Glanzmann's thrombasthenia and Bernard Soulier syndrome.",
+      "Both these disorder are platelet function disorders and can result in neonatal bleeding."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

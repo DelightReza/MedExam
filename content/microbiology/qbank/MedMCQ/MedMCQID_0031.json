@@ -2,37 +2,37 @@
   "qid": "MedMCQID_MICROBIOLOGY_0031",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which stage of plasmodium vivax is infective to mosquito?",
+  "stem": "Given below is the diagrammatic representation of a bacterium showing its flagella. Which of the following most closely resembles the organism depicted in the diagram?",
   "options": [
-    "Sporozoite",
-    "Gametocyte",
-    "Merozoite",
-    "Zygote"
+    "Leptospria",
+    "H. Pylori",
+    "Vibrio cholera",
+    "Salmonella typhi"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "When certain forms of blood stage parasites (gametocytes, which occur in male and female forms) are ingested during blood feeding by a female Anopheles mosquito, they mate in the gut of the mosquito and begin a cycle of growth and multiplication in the mosquito. After 10-18 days, a form of the parasite called a sporozoite migrates to the mosquito’s salivary glands. When the Anopheles mosquito takes a blood meal on another human, anticoagulant saliva is injected together with the sporozoites, which migrate to the liver, thereby beginning a new cycle. Ref :https://www.cdc.gov/malaria/about/biology/index.html",
+  "explanationSummary": "Endoflagella is a feature of spirochetes which arises from periplasmic space. They have rotatory type of motility. Treponema Barrelia Leptospira Size 6-14 um x 0.2 um 10-30 um x 0.2-0.5um 6-20 um x 0.1 um Spirals (In number) 6-12 3-10 Numerous and tightly coiled with hooked ends Wavelength 1 um 3 um 0.5 um Amplitude of spiral 1-1.5 um Up to 2 um 0.1 um Endoflagella at each pole 3-4 7-11 1 Staining Do not take up ordinary stains, can be stained only bu silver impregnation stains, except Bornelia which is poorly Gram-stained.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "After 10-18 days, a form of the parasite called a sporozoite migrates to the mosquito’s salivary glands.",
-      "When the Anopheles mosquito takes a blood meal on another human, anticoagulant saliva is injected together with the sporozoites, which migrate to the liver, thereby beginning a new cycle.",
-      "Ref :https://www.cdc.gov/malaria/about/biology/index.html"
+      "Endoflagella is a feature of spirochetes which arises from periplasmic space.",
+      "They have rotatory type of motility."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

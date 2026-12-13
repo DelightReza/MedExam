@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_6150",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A randomized trial comparing efficacy of two regimens showed that difference is satisfically significant with p <0.001 but in reality the two drugs do not differ in their efficacy. This is an example of ?",
+  "options": [
+    "Type - I error (a error)",
+    "Type-II error (II error)",
+    "I-a",
+    "I-b"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Type I error (a-error) o Type I error --> we find difference when in reality it is not there, i.e., false positive difference. o Type II error ----> We do not find difference when in reality it is there, i.e., false negative. Relation of sensitivity and specificity to error o If a test is more sensitive, there will be less false negative, Thus by making test more sensitive, type II error can be reduced. False negative rate (a) = 1-Sensitivity o If a test is more specific, false positive rate will be less. Thus making a test more specific reduces Type I error. False positive rate ((3) = 1 - Specificity. Also know o /3 error determines the power of the study Power of a test = 1 -- (3 error. o Power of the study - It is the ability of the statistical test to detect a null hypothesis that is false.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Type I error (a-error) o Type I error --> we find difference when in reality it is not there, i.e., false positive difference.",
+      "o Type II error ----> We do not find difference when in reality it is there, i.e., false negative.",
+      "Relation of sensitivity and specificity to error o If a test is more sensitive, there will be less false negative, Thus by making test more sensitive, type II error can be reduced."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

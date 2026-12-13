@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0305",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is seen in Vitamin D deficiency-",
+  "options": [
+    "Increased alkaline phosphatase",
+    "Decreased phosphate in urine",
+    "Hyperphosphatemia",
+    "Decreased alkaline phosphatase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Vitamin D deficiency leads to impaired intestinal absorption of calcium, resulting in decreased serum total and ionized calcium values. This hypocalcemia results in secondary hyperparathyroidism, a homeostatic response that initially maintains serum calcium levels at the expense of the skeleton. Due to the PTH-induced increase in bone turnover, alkaline phosphatase levels are often increased. In addition to increasing bone resorption, PTH decreases urinary calcium excretion while promoting phosphaturia. This results in hypophosphatemia, which exacerbates the mineralization defect in the skeleton. Reference : page 2466 Harrison's Principles of Internal Medicine 19th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Vitamin D deficiency leads to impaired intestinal absorption of calcium, resulting in decreased serum total and ionized calcium values.",
+      "This hypocalcemia results in secondary hyperparathyroidism, a homeostatic response that initially maintains serum calcium levels at the expense of the skeleton.",
+      "Due to the PTH-induced increase in bone turnover, alkaline phosphatase levels are often increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

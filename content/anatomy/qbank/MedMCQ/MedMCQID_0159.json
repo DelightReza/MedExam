@@ -2,38 +2,36 @@
   "qid": "MedMCQID_ANATOMY_0159",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "urology",
-  "topicName": "Urology",
+  "topicId": "abdomen_and_pelvis",
+  "topicName": "Abdomen and pelvis",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "A 70-year-old man comes to casualty with urinary retention and back pain. Which investigation should be performed -",
+  "stem": "A man is stuck with lathi on the lateral aspect of the head of the fibula. Which of the following can occur as a result of nerve injury",
   "options": [
-    "Serum acid phosphatase",
-    "Serum Calcium",
-    "Serum alkaline phosphatase",
-    "Serum electrophoresis"
+    "Loss of sensation of lateral foot",
+    "Loss of sensation of adjacent sides of 1st & 2nd toe",
+    "Inversion inability",
+    "Loss of dorsiflexion"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "pt. is suspected to have Ca Prostate as Prostatic Ca is the most common malignant tumor in men over 65 yrs. of age. Symptoms of Bladder outlet obstruction and back pains (due to bony metastasis in the pelvis & lumbar veebra) indicate towards prostate Ca. Serum acid phosphates is a tumor marker of prostate Ca. But now serum acid phosphates assay has been superseded by PSA assay (Prostate specific antigen). Prostate-specific antigen It is a glycoprotein produced only in the prostatic cells (both benign & malignant). It facilitates liquefaction of semen. It is neither sensitive nor specific for early prostate carcinoma (it is prostate specific and not prostate cancer specific), neveheless it gives some help in making a diagnosis. Normal serum level - less than 4 mg/ml 4 - 10 mg/ml - this range is common for both BHP and Ca.",
+  "explanationSummary": "The common peroneal nerve is extremely vulnerable to injury as it winds around the neck of the fibula if that happens, clinical features are:Motor loss-a)The foot drop is due to paralysis of muscles of anterior compament of the leg (dorsiflexors of the foot) {dorsiflexion not possible}.b)Loss of extension of toes due to the paralysis of extensor digitorum longus & extensor hallucis longus.c)Loss of eversion of the foot due to paralysis of peroneus longus & brevis.Sensory loss- Sensory loss on the anterior aspect of the leg & whole of the dorsum of foot except the cleft between the great & second toes, which is supplied by the branch from the deep peroneal nerve.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Urology",
+    "title": "Abdomen and pelvis",
     "keyPoints": [
-      "is suspected to have Ca Prostate as Prostatic Ca is the most common malignant tumor in men over 65 yrs.",
-      "Symptoms of Bladder outlet obstruction and back pains (due to bony metastasis in the pelvis & lumbar veebra) indicate towards prostate Ca.",
-      "Serum acid phosphates is a tumor marker of prostate Ca."
+      "Key answer: Loss of dorsiflexion"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

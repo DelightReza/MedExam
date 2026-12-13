@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_6543",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In a patient with wide-complex tachycardia, the presence of all of the following in the ECG indicates ventricular tachycardia except-",
+  "options": [
+    "Atrioventricular dissociation",
+    "Fusion beats",
+    "Typical right bundle branch block",
+    "Capture beats"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Absence of a \"RS complex,\" Concordance of QRS simply means \"all up\" or \"all down. right bundle branch block (RBBB) is a hea block in the right bundle branch of the electrical conduction system During a right bundle branch block, the right ventricle is not directly activated by impulses travelling through the right bundle branch. The left ventricle however, is still normally activated by the left bundle branch. These impulses are then able to travel through the myocardium of the left ventricle to the right ventricle and depolarize the right ventricle this way. As conduction through the myocardium is slower than conduction through the Bundle of His-Purkinje fibres, the QRS complex is seen to be widened.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "Absence of a \"RS complex,\" Concordance of QRS simply means \"all up\" or \"all down.",
+      "The left ventricle however, is still normally activated by the left bundle branch.",
+      "These impulses are then able to travel through the myocardium of the left ventricle to the right ventricle and depolarize the right ventricle this way."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

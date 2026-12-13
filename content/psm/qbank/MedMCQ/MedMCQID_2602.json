@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2602",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a bell-shaped standard normal curve, mean +-2 standard detions covers:",
+  "options": [
+    "60%",
+    "65%",
+    "95%",
+    "99%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "If the distribution of observations is bell-shaped, then even more can be said about the percentage of observations that lay between the mean and +- 2 standard detions. For a bell-shaped distribution, approximately: 67% of the observations lie between the mean +- 1 standard detion 95% of the observations lie between the mean +- 2 standard detions 99.7% of the observations lie between the mean +- 3 standard detions Ref: Dawson B., Trapp R.G. (2004). Chapter 3. Summarizing Data & Presenting Data in Tables & Graphs. In B. Dawson, R.G. Trapp (Eds), Basic & Clinical Biostatistics, 4e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "If the distribution of observations is bell-shaped, then even more can be said about the percentage of observations that lay between the mean and +- 2 standard detions.",
+      "Summarizing Data & Presenting Data in Tables & Graphs.",
+      "Trapp (Eds), Basic & Clinical Biostatistics, 4e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

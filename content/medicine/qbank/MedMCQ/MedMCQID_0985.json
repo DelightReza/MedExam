@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0985",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "oncology",
+  "topicName": "Oncology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 53-year-old woman presents with a 1-cm invasive carcinoma of the breast, detected on mammography. She feels well and has no other symptoms. On examination the lump is palpable, and there are no axillary lymph nodes. Which of the following is the most appropriate local therapy for her tumor?",
+  "options": [
+    "simple mastectomy with axillary dissection",
+    "radiation therapy to breast and axilla",
+    "local excision plus radiation therapy",
+    "local excision and axillary dissection followed by radiation therapy"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Breast-conserving surgery is now recommended for small tumors. Radiation therapy will decrease local recurrence rates. For tumors < 1 cm, adjuvant therapy is indicated only if axillary nodes are positive. Therefore, in this case, an axillary dissection will provide important therapeutic information. However, this is an area of rapidly changing knowledge and practice.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oncology",
+    "keyPoints": [
+      "Breast-conserving surgery is now recommended for small tumors.",
+      "Radiation therapy will decrease local recurrence rates.",
+      "For tumors < 1 cm, adjuvant therapy is indicated only if axillary nodes are positive."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

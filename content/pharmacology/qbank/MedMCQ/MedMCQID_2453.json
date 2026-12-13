@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2453",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "For drugs with first order kinetics the time required to achieve steady state levels can be predicted from",
+  "options": [
+    "Volume of distribution",
+    "Half life",
+    "Clearance",
+    "Loading dose"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Half-life Steady stateplasma concentration After 5 t1/2, nearly complete drug is eliminated from the body o If a constant dose of drug is repeated before 5 V/2, the concentration in blood will be higher, because some remnant of the previous dose will be present in the body. o So, when a drug is infused at a constant rate the plasma concentration rises until a state is reached at which the rate of administration of drug to the body is exactly equal to the rate of elimination. o This is called the steady state ---> when it is attained the amount of drug in the body remains constant i.e. the plasma concentration is on a plateau ---> plateau principal of drug accumulation. o If a drug is administered by a constant rate the time to reach steady state depends only on the t1/2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "o This is called the steady state ---> when it is attained the amount of drug in the body remains constant i.e.",
+      "the plasma concentration is on a plateau ---> plateau principal of drug accumulation.",
+      "o If a drug is administered by a constant rate the time to reach steady state depends only on the t1/2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

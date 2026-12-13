@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_1784",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "There is a population of 20000 people with mean hemoglobin being 13.5 gm% having a normal distribution. What proportion of the population constitutes proportion of more than 13.5 gm%?",
+  "options": [
+    "0.25",
+    "0.5",
+    "1",
+    "0.34"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In a normal distribution, 50% of values lie above mean (or Median or Mode).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In a normal distribution, 50% of values lie above mean (or Median or Mode)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

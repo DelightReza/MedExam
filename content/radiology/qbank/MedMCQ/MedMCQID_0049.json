@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0049",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "ultrasonography_ct_and_mri",
-  "topicName": "Ultrasonography, CT, and MRI",
+  "topicId": "gastrointestinal_radiology",
+  "topicName": "Gastrointestinal Radiology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following techniques use piezoelectric crystals -",
+  "stem": "Accordian sign is seen in",
   "options": [
-    "Ultrasonography",
-    "X-ray diffraction",
-    "NMR imaging",
-    "Xeroradiography"
+    "Pseudomembranous colitis",
+    "Intussusception",
+    "Ileocecal TB",
+    "Ischemic colitis"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Ultrasonography o Ultrasonography is based on piezoelectric effect.o MRI is based on gyeromagneticproperty of proton (H+).Ultrasonography (USG) / Ultrasoundo USG is performed with the pulse-echo technique. By the virtue of piezoelectric effect in the ultrasound probe (or transducer), electric energy is converted to sound energy that is transmitted into patient's tissues. The US transducer (probe) then becomes a receiver, detecting echo of sound energy reflected from tissue.o The US transducer (probe) then becomes a receiver, detecting echo of sound energy reflected from tissue.o The ultrasound transducer uses the principle or property of piezoelectricity.o Quartz is a naturally occuring peizoelectric material.o Currently, Lead Zirconate titanate (PZT) is the most widely used material in the ultrasound tranducer/probes",
+  "explanationSummary": "The 'Accordion sign' (also known as 'conceina sign') is seen on CT examinations of the abdomen Refers to the similarity between the thickened oedematous wall of Pseudomembranous colitis and the folds of an accordion. This appearance is the result of hyperaemic enhancing mucosa stretched over markedly thickened submucosal folds. Also seen when contrast is trapped between oedematous haustral folds and pseudomembranes formed on the luminal surface of the colon.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ultrasonography, CT, and MRI",
+    "title": "Gastrointestinal Radiology",
     "keyPoints": [
-      "By the virtue of piezoelectric effect in the ultrasound probe (or transducer), electric energy is converted to sound energy that is transmitted into patient's tissues."
+      "This appearance is the result of hyperaemic enhancing mucosa stretched over markedly thickened submucosal folds.",
+      "Also seen when contrast is trapped between oedematous haustral folds and pseudomembranes formed on the luminal surface of the colon."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0131",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "liver",
-  "topicName": "Liver",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Microvesicular fatty liver is caused by -",
+  "stem": "In a chronic alcoholic, all the following may be seen in the liver except -",
   "options": [
-    "DM",
-    "Valproate",
-    "Starvation",
-    "IBD"
+    "Fatty degeneration",
+    "Chronic hepatitis",
+    "Granuloma formation",
+    "Cholestatic hepatitis"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Valproate Steatosiso Accumulation of triglyceride fat droplets within the heaptocytes is known as steatosis or fatty liver. It may be of two types -1. Microvesicular steatosis - Multiple tiny droplets accumulate that do not displace the nucleus.2. Macrovasicular steatosis - A single large droplet accumulates that displaces the nucleus.Causes of steatosisMicrovesicularMacrovesicularo Reye's syndromeo Acute fatty liver of pregnancyo Jamaican vomiting sicknesso Drugs - valproic acid, tetracycline, nucleoside analogueo Wolman's diseaseo Lysosomal acid lipase deficiencyo Congenital defects of urea cycle enzymeso Early stage of alcoholic cirrhosiso Chronic viral hepatitiso Alcoholic liver diseaseo DM - insulin resistanceo Lipodystrophyo PEM, starvationo Dysbetalipoproteinemiao TPN, Jejunoileal bypasso Inflammatory bowel diseaseo Syndrome x (obe…",
+  "explanationSummary": "Alcoholic liver disease There are three distinct forms of liver disease - 1. Hepatic steatosis (fatty liver) 2. Alcoholic hepatitis (a) Acute alcoholic hepatitis Focal necrosis Cholestasis Mallory hyaline bodies (b) Chronic hepatitis 3. Alcoholic cirrhosis",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Liver",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Valproate Steatosiso Accumulation of triglyceride fat droplets within the heaptocytes is known as steatosis or fatty liver.",
-      "It may be of two types -1.",
-      "Microvesicular steatosis - Multiple tiny droplets accumulate that do not displace the nucleus.2."
+      "Alcoholic liver disease There are three distinct forms of liver disease - 1.",
+      "Hepatic steatosis (fatty liver) 2.",
+      "Alcoholic hepatitis (a) Acute alcoholic hepatitis Focal necrosis Cholestasis Mallory hyaline bodies (b) Chronic hepatitis 3."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

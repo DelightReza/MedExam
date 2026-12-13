@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3933",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Complicated UTI includes:",
+  "options": [
+    "UTI without underlying renal/neurologic disease",
+    "UTI with underlying structural, medical, neurologic disease",
+    "> 3 Symptomatic UTIs within 12 months following clinical therapy",
+    "Recurrent UTI caused by a different pathogen at any time"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "→ Uncomplicated: UTI without underlying renal/neurologic disease. → Complicated: UTI with underlying structural, medical, neurologic disease. → Recurrent: >3 Symptomatic UTIs within 12 months following clinical therapy. → Reinfection: Recurrent UTI caused by a different pathogen at any time. → Relapse: Recurrent UTI caused by same species causing original UTI, within 2 weeks after therapy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "→ Uncomplicated: UTI without underlying renal/neurologic disease.",
+      "→ Complicated: UTI with underlying structural, medical, neurologic disease.",
+      "→ Recurrent: >3 Symptomatic UTIs within 12 months following clinical therapy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

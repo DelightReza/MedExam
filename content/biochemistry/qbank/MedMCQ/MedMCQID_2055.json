@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2055",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Base substitution mutations can have the following molecular consequence, EXCEPT:",
+  "options": [
+    "Changes one codon for an amino acid into another codon for that same amino acid",
+    "Codon for one amino acid is changed into a codon of another amino acid",
+    "Reading frame changes downstream to the mutation site",
+    "Codon for one amino acid is changed into a translation termination codon"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Reading frame changes downstream to the mutation site occurs in frameshift mutations but not in base substitution mutations. Ref: Harper Illustrated Biochemistry, 26th Edition, Chapter 38, Pages 361-64",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Reading frame changes downstream to the mutation site occurs in frameshift mutations but not in base substitution mutations.",
+      "Ref: Harper Illustrated Biochemistry, 26th Edition, Chapter 38, Pages 361-64"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1454",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50 year female has 2o deep burn involving 45% total body surface area (TBSA). Regarding her management which of the following statement (s) is/are true",
+  "options": [
+    "Give rapid normal saline infusion",
+    "Half of the calculated fluid should be given in initial 8 hr",
+    "9 litre of Ringer's lactate should be given in first 24 hr",
+    "Urine output should be maintained at 25-30 ml/hr"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "According to parkland regimen, 4ml/%burn/bodyweight/24hours. i.e 4*45*50=9000ml. Fluid requirements, first 24hours=9L first 8hours=4.5L 4.5L are infused in next 16hours. Hamanns solution or ringer lactate is recommended. Regular assessment of adequacy of resuscitation should be performed. Blood products and colloid may also be given in addition to their requirements. REF, SRB 5th ed.pg133.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "According to parkland regimen, 4ml/%burn/bodyweight/24hours.",
+      "Fluid requirements, first 24hours=9L first 8hours=4.5L 4.5L are infused in next 16hours.",
+      "Hamanns solution or ringer lactate is recommended."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

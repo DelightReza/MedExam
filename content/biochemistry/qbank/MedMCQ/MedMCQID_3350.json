@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3350",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which vitamin supplementation is advised when a person is on treatment for tuberculosis",
+  "options": [
+    "Thiamine",
+    "Biotin",
+    "Niacin",
+    "Pyridoxine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Isoniazid used in TB regimens inhibits the enzyme pyridoxine phosphokinase. This enzyme is necessary to activate pyridoxine to its active form. Thus pyridoxine (Vitamin B6) is supplemented during TB treatment to prevent the development of peripheral neuropathy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Isoniazid used in TB regimens inhibits the enzyme pyridoxine phosphokinase.",
+      "This enzyme is necessary to activate pyridoxine to its active form.",
+      "Thus pyridoxine (Vitamin B6) is supplemented during TB treatment to prevent the development of peripheral neuropathy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_SURGERY_0109",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
@@ -11,24 +11,23 @@
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "A 55 years old male patient presents with 4 cm x 5 cm lump in right neck. FNAC assessment revealed it to be a squamous cell carcinoma. Clinical assessment of the oral cavity, pharynx, hypopharynx and larynx did not yield any tumor. Whole body PET scan did not show any increased uptake except for the neck mass. A diagnosis of unknown primary was made. According to AJCC system of classification, the TNM status of the tumor would be:",
+  "stem": "A 48 years old female presents with seizure, recurrent gross hematuria and left flank abdominal pain. Abdominal CT reveals left perinephric hematoma with 3 cm angiomyolipoma along with multiple right renal angiomyolipoma measuring 1.5 to 6.5 cm. What would be the most probable diagnosis?",
   "options": [
-    "T1N2M0",
-    "TON2aMO",
-    "T1N2aMO",
-    "TxN2aMx"
+    "VHL syndrome",
+    "Autosomal dominant polycystic kidney disease",
+    "Tuberous sclerosis",
+    "Hereditary angiolipoma"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D (TxN2aMx)Tx: Unknown primary (T status cannot be assessed)N2a: Metastasis in single ipsilateral LN, >3 cm but 56 cm in greatest diinension.Mx: Unknown presence or absence of metastasis",
+  "explanationSummary": "Answer- C (Tuberous sclerosis)Tuberous sclerosis complex (TSC) is a rare multisystem autosomal dominant genetic disease that causes non-cancerous tumours.A combination of symptoms may include seizures, intellectual disability, developmental delay, behavioral problems, skin abnormalities, lung disease, and kidney disease.Three types of brain tumours are associated with TSC:Giant cell astrocytomaCoical tubersSubependymal nodulesPeople with TSC are frequently also diagnosed psychiatric disorders: autism spectrum disorder (ASD), attention deficit hyperactivity disorder (ADHD), anxiety disorder and depressive disorder.TSC patients have benign tumors of the kidneys called angiomyolipomas causing hematuria.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Answer- D (TxN2aMx)Tx: Unknown primary (T status cannot be assessed)N2a: Metastasis in single ipsilateral LN, >3 cm but 56 cm in greatest diinension.Mx: Unknown presence or absence of metastasis"
+      "Key answer: Tuberous sclerosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

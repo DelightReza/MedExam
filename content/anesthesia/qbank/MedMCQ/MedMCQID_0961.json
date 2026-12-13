@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0961",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "neuromuscular_blocker",
+  "topicName": "Neuromuscular Blocker",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The severe bronchospasm associated with rapacuronium, the cause is",
+  "options": [
+    "Allergic reaction",
+    "Massive histamine release",
+    "Unopposed action M3 muscarinic receptors in the bronchus.",
+    "M2 muscarinic receptor activation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Rapacuronium has effect on M2 and M3 muscarinic receptors in the bronchus. Activation of the postsynaptic M3 receptor by acetylcholine produces bronchoconstriction and the effect is terminated by presynooptic M2 receptors. Repacuronium blocks M2 receptor and has little effect on M3 so bronchoconstriction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neuromuscular Blocker",
+    "keyPoints": [
+      "Rapacuronium has effect on M2 and M3 muscarinic receptors in the bronchus.",
+      "Activation of the postsynaptic M3 receptor by acetylcholine produces bronchoconstriction and the effect is terminated by presynooptic M2 receptors.",
+      "Repacuronium blocks M2 receptor and has little effect on M3 so bronchoconstriction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

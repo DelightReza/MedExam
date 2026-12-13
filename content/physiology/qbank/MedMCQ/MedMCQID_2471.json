@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2471",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calculate alveolar ventilation per minute of a patient with respiratory rate of 12/min, tidal volume is 500ml.",
+  "options": [
+    "6 L / min",
+    "4.8 L / min",
+    "4.2 L / min",
+    "4 L / min"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Alveolar Ventilation = (Tidal volume - Dead space) X Respiratory rate = (500 - 150) X 12 = 350 X 12 = 4.2 L / min",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Alveolar Ventilation = (Tidal volume - Dead space) X Respiratory rate = (500 - 150) X 12 = 350 X 12 = 4.2 L / min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

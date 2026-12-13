@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4991",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about free-water clearance is",
+  "options": [
+    "Regulated by ADH",
+    "Decreased by aldosterone",
+    "Increased by furosemide",
+    "Increased in hea failure"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Free-water clearance denotes the volume of solute-free water that must be removed from, or added to, the flow of urine (in ml/min.) to make it isosmotic with plasma. CH20 = V (1 - Uosm/Posm) V is urine volume per unit time (ml/min.); Uosm and Posm are osmolalities of urine and plasma respectively. During Diuresis (when ADH is absent), Uosm < Posm, and their ratio is less than 1. CH2O will be positive. The maximum CH2O is 15-20 L/day or 10-15 ml/min. During Anti-diuresis (when ADH is present), Uosm > Posm, and their ratio is more than 1. CH2O will be negative; water is being conserved. Thus, option A is correct. * Aldosterone regulates total body Na+ content. It causes Na+ and water retention. * Furosemide or loop diuretics inhibit NKCC transpoer (Na+/K+/2 Cl- cotranspoer) in thick ascending limb.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "Free-water clearance denotes the volume of solute-free water that must be removed from, or added to, the flow of urine (in ml/min.) to make it isosmotic with plasma.",
+      "CH20 = V (1 - Uosm/Posm) V is urine volume per unit time (ml/min.); Uosm and Posm are osmolalities of urine and plasma respectively.",
+      "During Diuresis (when ADH is absent), Uosm < Posm, and their ratio is less than 1."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

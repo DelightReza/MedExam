@@ -2,33 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0025",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which is not echogenic while doing ultrasonography-",
+  "stem": "Which type of radiation effect results in radiation induced thyroid cancer?",
   "options": [
-    "Bile",
-    "Gas",
-    "Bone",
-    "Gall stones"
+    "Somatic",
+    "Genetic",
+    "Teratogenic",
+    "Autosomal"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Bile and urine are least echogenic. Bone, gas, and organ boundaries are most echogenic.",
+  "explanationSummary": "Based on the object that shows the effects: Somatic Effects: These are biological effects that occur on the exposed individuals. Somatic effects can be of 2 types. Prompt somatic effect occur after an acute dose. Eg: Temporary hair loss occurs about three weeks after a dose of 400 rad to scalp. Delayed somatic effects are those that occur years after radiation doses are received. Eg: Increased potential for development of cancer and cataracts. Genetic or heritable effects: Appear in the future generations of the exposed person as a result of radiation damage to reproductive cells.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Bile and urine are least echogenic.",
-      "Bone, gas, and organ boundaries are most echogenic."
+      "Based on the object that shows the effects: Somatic Effects: These are biological effects that occur on the exposed individuals.",
+      "Somatic effects can be of 2 types.",
+      "Prompt somatic effect occur after an acute dose."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

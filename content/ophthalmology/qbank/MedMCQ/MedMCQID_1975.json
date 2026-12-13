@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_1975",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "cataract_surgery",
+  "topicName": "Cataract Surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Intraocular lens is implanted in a young adult after cataract surgery which was uneventful. When will you remove the IOL?",
+  "options": [
+    "Remove after 10 years",
+    "Remove after presbyopia",
+    "After secondary cataract develops",
+    "Never removed"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "There is no such indication to remove IOL after 10 years unless any complication like dislocation of IOL occurs. At the time of cataract surgery , the majority of patients are presbyopic. Presbyopia by itself is not an indication to remove IOL. After development of secondary cataract- just treat it by laser / surgical membranectomy( we don't remove IOL for this).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cataract Surgery",
+    "keyPoints": [
+      "There is no such indication to remove IOL after 10 years unless any complication like dislocation of IOL occurs.",
+      "At the time of cataract surgery , the majority of patients are presbyopic.",
+      "Presbyopia by itself is not an indication to remove IOL."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

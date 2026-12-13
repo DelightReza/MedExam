@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4207",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is an antiapoptotic gene?",
+  "options": [
+    "BAX",
+    "BAD",
+    "BCL-X",
+    "BIM"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Apoptosis results from the activation of enzymes called caspases (so named because they are cysteine proteases that cleave proteins after aspaic residues). The activation of caspases depends on a finely tuned balance between production of pro- and anti-apoptotic proteins. Two distinct pathways converge on caspase activation: the mitochondrial pathway and the death receptor pathway pro-apoptotic members of the family called Bax and Bak, which dimerize, inse into the mito- chondrial membrane, and form channels through which cytochrome c and other mitochondrial proteins escape into the cytosol. These sensors also inhibit the anti-apoptotic molecules Bcl-2 and Bcl-xL (see fuher on), enhancing the leakage of mitochondrial proteins. Cytochrome c, together with some cofactors, activates caspase-9.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "Apoptosis results from the activation of enzymes called caspases (so named because they are cysteine proteases that cleave proteins after aspaic residues).",
+      "The activation of caspases depends on a finely tuned balance between production of pro- and anti-apoptotic proteins.",
+      "These sensors also inhibit the anti-apoptotic molecules Bcl-2 and Bcl-xL (see fuher on), enhancing the leakage of mitochondrial proteins."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

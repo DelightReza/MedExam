@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6226",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Out of 11 bihs in a hospital, 5 babies weighed over 2.5 kg and 5 weighed less than 2.5 kg. What value dose 2.5 represent -",
+  "options": [
+    "Geometric average",
+    "Arithmetic average",
+    "Median average",
+    "Mode"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Median average Median o Is an average, to obtain it the data is first arranged in an ascending or descending order of magnitude and then the value of the middle observation is located which is called median. o In the question 5 value are below 2.5 and 5 value are above 2.5, so if we arrange the data in increasing or decreasing order 2.5 will represent the middle one and can be taken as median average of given data.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Median average"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

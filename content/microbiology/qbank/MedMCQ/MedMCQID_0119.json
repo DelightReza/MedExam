@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0119",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "virology",
-  "topicName": "Virology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Mad Cow Disease has been highly publicized in Great Britain. This disease, which is similar to scrapie, is caused by",
+  "stem": "All cause viral hepatitis except -",
   "options": [
-    "A prion",
-    "A virus",
-    "Rickettsiae",
-    "An autoimmune reaction"
+    "Measles",
+    "EBV",
+    "Rhinovirus",
+    "Reovirus"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Mad Cow Disease is related to both scrapie in sheep and bovine spongiform encephalopathy virus. The fear in Great Britain is the potential for acquiring Creutzfeldt-Jakob disease, which is a slowly progressive neurodegenerative disease. Theoretically, such acquisition could be through ingestion of beef from infected cows. A prion consists of protein material without nucleic acid. While related to a virus, a prion is a proteinaceous infectious particle that replicates within cells.",
+  "explanationSummary": "Rhinovirus Impoant viruses causing hepatitis:? 1) Hepatotropic viruses : HAV, HBV, HCV, HD V, HEV. 2) Herpes viruses : CMV, EBV, HSV-1, VZV. 3) Flaviviruses : Yellow fever, dengue fever. 4) Filoviruses : Marburg virus, Ebola virus. 5) Occasinal causes Measles virus, adenovirus, Echoviruses, Coxsackieviruses, influenza virus, parvoviruses, reoviruses, mumps virus.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Virology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Mad Cow Disease is related to both scrapie in sheep and bovine spongiform encephalopathy virus.",
-      "The fear in Great Britain is the potential for acquiring Creutzfeldt-Jakob disease, which is a slowly progressive neurodegenerative disease.",
-      "Theoretically, such acquisition could be through ingestion of beef from infected cows."
+      "Rhinovirus Impoant viruses causing hepatitis:?",
+      "1) Hepatotropic viruses : HAV, HBV, HCV, HD V, HEV.",
+      "2) Herpes viruses : CMV, EBV, HSV-1, VZV."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

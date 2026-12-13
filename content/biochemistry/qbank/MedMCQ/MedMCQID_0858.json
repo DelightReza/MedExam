@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0858",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Substance which binds to substrate other than catalytic enzyme is",
+  "options": [
+    "Competitive inhibitor",
+    "Non-competitive inhibitor",
+    "Reversible inhibitor",
+    "None of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Non-competitive inhibition models a system where the inhibitor and the substrate may both be bound to the enzyme at any given time. When both the substrate and the inhibitor are bound, the enzyme-substrate-inhibitor complex cannot form product and can only be conveed back to the enzyme-substrate complex or the enzyme-inhibitor complex. Non-competitive inhibition is distinguished from generally mixed inhibition in that the inhibitor has an equal affinity for the enzyme and the enzyme-substrate complex.The most common mechanism of non-competitive inhibition involves reversible binding of the inhibitor to an allosteric site, but it is possible for the inhibitor to operate other means including direct binding to the active site.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "Non-competitive inhibition models a system where the inhibitor and the substrate may both be bound to the enzyme at any given time."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

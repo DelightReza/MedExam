@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PSM_0027",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a village of 20,000 population 456 bihs occurred in april, 56 showed no signs of life at bih, 56 died before 28 days of life, 34 died between 28 days- 1 year, 500 was total number of deaths in that year. Infant moality rate?",
+  "stem": "Which of the following does not include Specific protection under primary prevention?",
   "options": [
-    "197.4",
-    "320",
-    "225",
-    "125"
+    "Tab Rifampicin to those in contact with meningitis",
+    "Health education",
+    "Pentavalent vaccination",
+    "Wheat flour foified with added iron"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "225IMR = Number of deaths of children less than 1 year of age in a year X 1000/number of live bihs in the same year.IMR=56+34 X1000/400= 225",
+  "explanationSummary": "Tab. Rifampicin to the meningitis patients is chemoprophylaxis which is given when a risk factor is present. Hence this is primary level prevention specific protection. Pentavalent vaccines; vaccines are always given when risk factors are present. Primary level prevention with Specific protection. Foification done when there is need or deficiency in a population (risk factors): primary level prevention. Protection from occupational hazards, Road traffic accidents, carcinogens will come under primary level Specific protection. Health education is primordial prevention.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "225IMR = Number of deaths of children less than 1 year of age in a year X 1000/number of live bihs in the same year.IMR=56+34 X1000/400= 225"
+      "Rifampicin to the meningitis patients is chemoprophylaxis which is given when a risk factor is present.",
+      "Hence this is primary level prevention specific protection.",
+      "Pentavalent vaccines; vaccines are always given when risk factors are present."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_1250",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "upper_extremity",
+  "topicName": "Upper Extremity",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42-year-old woman complains of pain and stiffness in her neck. She was injured sliding into second base headfirst during her company softball game. Radiographs reveal no fractures of her spine. However, upon physical examination her right shoulder is drooping and she has difficulty in elevating that shoulder. If you ordered an MRI, it would most likely reveal soft tissue damage to which of the following nerves?",
+  "options": [
+    "Thoracodorsal nerve",
+    "Spinal accessory nerve",
+    "Dorsal scapular nerve",
+    "Greater occipital nerve"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The thoracodorsal nerve innervates the latissimus dorsi, which has no action on the shoulder girdle. The spinal accessory nerve is the eleventh cranial nerve (CNXI) and innervates both the trapezius and sternocleidomastoid muscles. The loss of CNXI results in drooping of the shoulder due to paralysis of the trapezius. In addition to the clinical findings of the MRI, one can test the innervation of this nerve by asking the patient to shrug his or her shoulders against resistance (testing the trapezius), as well as turning his or her head against resistance (testing the sternocleidomastoid). The dorsal scapular nerve innervates the levator scapulae muscle, as well as the rhomboids. The greater occipital nerve is a sensory nerve innervating the posterolateral aspect of the scalp.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Upper Extremity",
+    "keyPoints": [
+      "The thoracodorsal nerve innervates the latissimus dorsi, which has no action on the shoulder girdle.",
+      "The spinal accessory nerve is the eleventh cranial nerve (CNXI) and innervates both the trapezius and sternocleidomastoid muscles.",
+      "The loss of CNXI results in drooping of the shoulder due to paralysis of the trapezius."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

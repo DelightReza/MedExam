@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4914",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "While testing the deleterious health hazards on a group of people after giving a drug and a placebo, the following results were obtained: Number of people Number of people affected Placebo 15225 1605 Drug 15225 1804 Which of the following is true?",
+  "options": [
+    "Relative risk reduction is (RRR) 11% Absolute risk reduction(ARR) is 11%",
+    "RRR 11%, ARR 1%",
+    "RRR 1%, ARR 11%",
+    "RRR 1%, ARR 1%"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Absolute Risk Reduction(ARR) = Reduction in outcome between new drug and placebo in absolute terms Relative risk reduction(RRR)= Relative or percentage reduction in outcome between new drug and placebo. Event rate for drug(Ed)= 1804/15225 x 100= 0.118 Event rate for placebo(Ep)= 1605/15225 x 100= 0.105 ARR= Ed-Ep= 0.013=1.3% RRR= Ed-Ep/Ed= 0.013/0.118= 0.11=11%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Event rate for drug(Ed)= 1804/15225 x 100= 0.118 Event rate for placebo(Ep)= 1605/15225 x 100= 0.105 ARR= Ed-Ep= 0.013=1.3% RRR= Ed-Ep/Ed= 0.013/0.118= 0.11=11%"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

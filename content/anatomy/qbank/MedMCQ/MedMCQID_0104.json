@@ -2,10 +2,10 @@
   "qid": "MedMCQID_ANATOMY_0104",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "anatomy_high_yield",
+  "topicName": "Anatomy High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following sensation is NOT perceived by spinal nucleus of trigeminal nerve",
+  "stem": "Arrange the following layers of epidermis from surface to deep layer - CorneocytesMerkel cellsMelanocytesLangerhans cells",
   "options": [
-    "Touch",
-    "Pain",
-    "Temperature",
-    "Proprioception"
+    "Corneocytes>merkel cell>melanocytes>langerhans cells",
+    "Merkel cells>corneocytes>melanocytes>langerhans cells",
+    "Melanocytes >merkel cells>corneocytes>langerhans cells",
+    "corneocytes>>langerhans cells>melanocytes > merkel cells"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Trigeminal nerve nuclei - one Motor nucleus (in pons) two sensory nuclei Motor nucleus: - In pons Controls muscles of mastication (1st pharyngeal arch) Sensory nuclei: 1. Main sensory nucleus: In pons Receives fine touch & vibration senses 2. Mesencephalic sensory nucleus: - In mid brain Receives proprioception from eyeball, mandible & tongue 3. Spinal sensory nucleus: In medulla oblongata & spinal cord Receives pain, temperature, crude touch",
+  "explanationSummary": "The epidermis is composed of 4 or 5 layers, depending on the region of skin being considered.Those layers in descending order are:Cornified layer (stratum corneum)Composed of 10 to 30 layers of polyhedral, anucleated corneocytes (final step of keratinocyte differentiation), with the palms and soles having the most layers.Clear/translucent layer (stratum lucidum, only in palms and soles)This narrow layer is found only on the palms and soles. The epidermis of these two areas is known as \"thick skin\" because with this extra layer, the skin has 5 epidermal layers instead of 4Granular layer (stratum granulosum)Keratinocytes lose their nuclei and their cytoplasm appears granular. Lipids, contained into those keratinocytes within lamellar bodies, are released into the extracellular space through exocytosis to form a lipid barrier.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Anatomy High-Yield",
     "keyPoints": [
-      "Trigeminal nerve nuclei - one Motor nucleus (in pons) two sensory nuclei Motor nucleus: - In pons Controls muscles of mastication (1st pharyngeal arch) Sensory nuclei: 1.",
-      "Main sensory nucleus: In pons Receives fine touch & vibration senses 2.",
-      "Mesencephalic sensory nucleus: - In mid brain Receives proprioception from eyeball, mandible & tongue 3."
+      "Lipids, contained into those keratinocytes within lamellar bodies, are released into the extracellular space through exocytosis to form a lipid barrier."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

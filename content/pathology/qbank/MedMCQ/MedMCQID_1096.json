@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1096",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "non_hodgkin_iymphoma",
+  "topicName": "Non Hodgkin Iymphoma",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 5 yr old boy presented to the ER with vomiting and abdominal distension. Abdominal imaging showed mass in the ileocecal region. Histopathological examination of biopsy from the region showed diffuse infiltrate of lymphoid cells admixed with macrophages giving a 'starry-sky' appearance. Which of the following translocations is unlikely to be seen in this condition?",
+  "options": [
+    "t(2;8)",
+    "t(8;22)",
+    "t(8;14)",
+    "t(11;14)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "t(11;14)/CyclinD1-IGH translocation is a feature of Mantle cell lymphoma. The given case has features suggestive of Burkitt lymphoma. In Burkitt lymphoma, involved tissues are effaced by a diffuse infiltrate of intermediate-sized lymphoid cells. Cells have high mitotic index, numerous apoptotic cells are seen The apoptotic remnants are phagocytosed by many tingible body macrophages which have abundant clear cytoplasm, scattered in between tumour cells giving rise to a 'starry-sky' pattern. Sporadic Burkitt lymphoma (non-endemic/non-African) most often appears as a mass involving the ileocecum and peritoneum. The tumour cells are mature B cells that express surface IgM, CD19, CD20, CD10, and BCL6, a phenotype consistent with a germinal center B-cell origin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Non Hodgkin Iymphoma",
+    "keyPoints": [
+      "t(11;14)/CyclinD1-IGH translocation is a feature of Mantle cell lymphoma.",
+      "The given case has features suggestive of Burkitt lymphoma.",
+      "In Burkitt lymphoma, involved tissues are effaced by a diffuse infiltrate of intermediate-sized lymphoid cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

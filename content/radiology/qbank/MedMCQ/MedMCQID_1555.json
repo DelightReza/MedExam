@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1555",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiotherapy",
+  "topicName": "Radiotherapy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about gamma knife radiotherapy",
+  "options": [
+    "Gamma rays are emitted from uranium",
+    "It is used for both benign and malignant cases",
+    "It is a special kind of knife",
+    "Reduced blood loss in surgery"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "(B) It is used for both benign and malignant cases # GAMMA KNIFE is a type of Radiosurgery machine that acts by focussing low dose Gamma radiation from many sources on a precise target. Areas adjacent to the target receive only slight dose of radiation while the target receive the full intensity. It works by the principle of alteration of the DNA structure within the lesion that fails to reproduce. This procedure is unique in that no surgical incision are performed to expose the target.> It contains Co-60 sources of approx. 30 Curies each placed in a circular array in a heavily shielded unit. The units directs Gamma rays to the target.> As this type of Surgery is less invasive, so post-op.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiotherapy",
+    "keyPoints": [
+      "(B) It is used for both benign and malignant cases # GAMMA KNIFE is a type of Radiosurgery machine that acts by focussing low dose Gamma radiation from many sources on a precise target.",
+      "Areas adjacent to the target receive only slight dose of radiation while the target receive the full intensity.",
+      "It works by the principle of alteration of the DNA structure within the lesion that fails to reproduce."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2441",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "haematology",
+  "topicName": "Haematology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two days after receiving the antimalarial drug primaquine, a 27-yearold black man develops sudden intravascular hemolysis resulting in a decreased hematocrit, hemoglobinemia, and hemoglobinuria. Examination of the peripheral blood film is given. The most likely diagnosis is",
+  "options": [
+    "Hereditary spherocytosis",
+    "Glucose-6-phosphate dehydrogenase deficiency",
+    "Paroxysmal nocturnal hemoglobinuria",
+    "Microangiopathic hemolytic anemia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Examination of the peripheral blood reveals erythrocytes with a membrane defect forming \"bite\" cells; when crystal violet stain is applied, many Heinz bodies are seen. Glucose-6- phosphate dehydrogenase (G6PD) is an enzyme of the hexose monophosphate shunt pathway that maintains glutathione in a reduced (active) form. Glutathione normally protects hemoglobin from oxidative injury. If the erythrocytes are deficient in G6PD, as occurs in G6PD deficiency, exposure to oxidant drugs, such as the antimalarial drug primaquine, denatures hemoglobin, which then precipitates with erythrocytes as Heinz bodies. Macrophages within the spleen remove these bodies, producing characteristic \"bite\" cells. These red cells then become less deformable and are trapped and destroyed within the spleen (extravascular hemolysis).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Haematology",
+    "keyPoints": [
+      "Examination of the peripheral blood reveals erythrocytes with a membrane defect forming \"bite\" cells; when crystal violet stain is applied, many Heinz bodies are seen.",
+      "Glucose-6- phosphate dehydrogenase (G6PD) is an enzyme of the hexose monophosphate shunt pathway that maintains glutathione in a reduced (active) form.",
+      "Glutathione normally protects hemoglobin from oxidative injury."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

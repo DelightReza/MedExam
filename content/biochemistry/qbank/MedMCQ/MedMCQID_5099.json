@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5099",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_carbohydrate",
+  "topicName": "Metabolism of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following is NOT a fuel for gluconeogenesis?",
+  "options": [
+    "Acetyl CoA",
+    "Glycerol",
+    "Lactate",
+    "Shoening of the cell cycle"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Acetyl CoA, however, does paicipate in the inactivation of pyruvate dehydrogenase, so that pyruvate preferentially forms oxaloacetate pyruvate carboxylase. Oxaloacetate is then conveed into malate, which is transpoed from the mitochondria into the cytoplasm where it is conveed back into oxaloacetate. The oxaloacetate is then conveed into phosphoenolpyruvate using phosphoenolpyruvate carboxykinase and GTP, thus completing the first step in the gluconeogenic process. Glycerol is only metabolized by the liver, which has glycerol kinase. Glycerol kinase conves glycerol into glycerol 3-phosphate, which is conveed into dihydroxyacetone phosphate, a three-carbon intermediate for gluconeogenesis. Lactate is conveed back into pyruvate, the key substrate for gluconeogenesis, by lactate dehydrogenase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of carbohydrate",
+    "keyPoints": [
+      "Acetyl CoA, however, does paicipate in the inactivation of pyruvate dehydrogenase, so that pyruvate preferentially forms oxaloacetate pyruvate carboxylase.",
+      "Oxaloacetate is then conveed into malate, which is transpoed from the mitochondria into the cytoplasm where it is conveed back into oxaloacetate.",
+      "The oxaloacetate is then conveed into phosphoenolpyruvate using phosphoenolpyruvate carboxykinase and GTP, thus completing the first step in the gluconeogenic process."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

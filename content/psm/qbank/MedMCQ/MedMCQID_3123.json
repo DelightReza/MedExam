@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_3123",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Test indicates that it has a sensitivity of 90%. It means that",
+  "options": [
+    "90% of the individuals tested are true positive",
+    "10% are true positive",
+    "90% of the individuals tested are false negatives",
+    "10% are true negatives"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(A) 90% of the individuals tested are true positive # Term Sensitivity was introduced by Yerushalmy in 1940s as a statistical index of diagnostic accuracy. It has been defined as the ability of a test to identify correctly all those who have the disease, that is \"true positive\".> A 90 per cent sensitivity means that 90 per cent of the diseased people screened by the test will give a \"true positive\" result and the remaining 10 per cent a \"false negative\" result.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "(A) 90% of the individuals tested are true positive # Term Sensitivity was introduced by Yerushalmy in 1940s as a statistical index of diagnostic accuracy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

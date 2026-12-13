@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4804",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "At equally natriuretic doses, which of the following drugs causes maximum potassium excretion?",
+  "options": [
+    "Spironolactone",
+    "Furosemide",
+    "Acetazolamide",
+    "Aldosterone"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CA inhibitors like acetazolamide decrease the secretion of H+ in the distal tubules and collecting ducts. Due to less reabsorption of sodium in the PCT, more is delivered to the distal tubules (DT). Na+ is exchanged with K+ and H+. At equally natriuretic doses, K+ excretion is maximum with CA inhibitors because Na+ delivered to the distal tubules is exchanged only with K+ (excretion of H+ is inhibited by these drugs).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "CA inhibitors like acetazolamide decrease the secretion of H+ in the distal tubules and collecting ducts.",
+      "Due to less reabsorption of sodium in the PCT, more is delivered to the distal tubules (DT).",
+      "Na+ is exchanged with K+ and H+."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

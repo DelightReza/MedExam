@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1097",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory Chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Role of molecular oxygen in ETC -",
+  "options": [
+    "Transfer of reducing equivalent to CoQ",
+    "Transfer of reducing equivalent from cytosol to mitochondria",
+    "To act as last electron acceptor",
+    "Generation of ATP"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "To act as last electron acceptor Structural organizations of components of ETCo Components of respiratory chain do not function as discrete carriers of reducing equivalent but are organized into four complexes each of which acts as a specific oxidoreductase. Coenzyme Q and cytochrome C are not parts of any complex and are not fixed in the inner mitochondrial membrane. The other components are fixed in the membrane. These components are arranged in order of increasing redox potential. Therefore, reducing equivalents (electrons) flow in one direction, I - II - III - IV, only because redox couple with low redox potential is better electron donor where as the one with high redox potential is electron acceptor.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory Chain",
+    "keyPoints": [
+      "Coenzyme Q and cytochrome C are not parts of any complex and are not fixed in the inner mitochondrial membrane.",
+      "The other components are fixed in the membrane.",
+      "These components are arranged in order of increasing redox potential."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

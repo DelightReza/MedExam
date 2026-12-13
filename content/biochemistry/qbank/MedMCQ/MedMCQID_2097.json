@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2097",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_carbohydrate",
+  "topicName": "Metabolism of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fluoride released from fluoroacetate inhibits which metabolic pathway?",
+  "options": [
+    "ETC",
+    "TCA Cycle",
+    "Oxidative phosphorylation",
+    "Glycolytic pathway"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Fluoroacetate is toxic because fluoroacetyl co A condenses with oxaloacetate to form fluorocitrate,which inhibits aconitase,causing citrate to accumulate. Other inhibitors of citric acid cycle-Malonate,Arsenite. Enolase requires Mg++, and by removing magnesium ions,fluoride will reversibly inhibits this enzyme.Thus,fluoride will stop the glycolysis. So when blood for sugar estimation,fluoride is added to blood.If not,glucose is metabolized by the blood cells,so that lower blood glucose values are obtained. Reference: Harpers illustrated biochemistry,30th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of carbohydrate",
+    "keyPoints": [
+      "Fluoroacetate is toxic because fluoroacetyl co A condenses with oxaloacetate to form fluorocitrate,which inhibits aconitase,causing citrate to accumulate.",
+      "Other inhibitors of citric acid cycle-Malonate,Arsenite.",
+      "Enolase requires Mg++, and by removing magnesium ions,fluoride will reversibly inhibits this enzyme.Thus,fluoride will stop the glycolysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4092",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "chf_angina_pectoris_and_myocardial_infarction",
+  "topicName": "CHF, Angina Pectoris and Myocardial Infarction",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You decide not to prescribe sildenafil in a patient because the patient told you that he is taking an antianginal drug. Which of the following can it be?",
+  "options": [
+    "Calcium channel blockers",
+    "b adrenergic blockers",
+    "Organic nitrates",
+    "Angiotensin conveing enzyme inhibitors"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Nitrates act by increasing cGMP and sildenafil inhibits the breakdown of this compound (by inhibiting phosphodiesterase). Marked increase in cGMP levels may result in the profound hypotension and reflex tachycardia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CHF, Angina Pectoris and Myocardial Infarction",
+    "keyPoints": [
+      "Nitrates act by increasing cGMP and sildenafil inhibits the breakdown of this compound (by inhibiting phosphodiesterase).",
+      "Marked increase in cGMP levels may result in the profound hypotension and reflex tachycardia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

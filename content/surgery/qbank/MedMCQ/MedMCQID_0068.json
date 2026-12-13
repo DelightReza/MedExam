@@ -2,36 +2,35 @@
   "qid": "MedMCQID_SURGERY_0068",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The most characteristic feature of basal cell carcinoma is:",
+  "stem": "Treatment of choice in a patient with a staghorn calculus with mild hydronephrosis?",
   "options": [
-    "Keratin pearls",
-    "Foam cells",
-    "Nuclear palisading",
-    "Psammoma bodies"
+    "ESWL",
+    "PCNL",
+    "RIRS",
+    "Open surgery"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Nuclear palisadingThe most characteristic feature of basal cell carcinoma is nuclear palisading.The characteristic finding is of ovoid cells in nests with a single 'palisading' layer. lt is only the outer layer of cells that actively divide, explaining why tumor growth rates are slower than their cell cycle speed would suggest, and why incompletely excised lesions are more aggressive.Morphoeic BCCs synthesis. size type 4 collagenase and so spread rapidly.",
+  "explanationSummary": "Answer- B. PCNLPCNL is the best answer as the patient has hydronephrosis and in an obstructed system ESWL is not useful as stone fragments don't get cleared.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Nuclear palisadingThe most characteristic feature of basal cell carcinoma is nuclear palisading.The characteristic finding is of ovoid cells in nests with a single 'palisading' layer.",
-      "size type 4 collagenase and so spread rapidly."
+      "PCNLPCNL is the best answer as the patient has hydronephrosis and in an obstructed system ESWL is not useful as stone fragments don't get cleared."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

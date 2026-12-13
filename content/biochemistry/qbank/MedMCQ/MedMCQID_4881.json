@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4881",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "mutations_codons",
+  "topicName": "Mutations & Codons",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If Codon no 302 UAG is replaced by UAA, then this mutation is:",
+  "options": [
+    "Missense",
+    "Silent",
+    "Nonsense",
+    "Given information is not sufficient to identify"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In this mutation, stop codon - UAG is replaced by another stop codon- UAA. So, this is silent mutation. In silent mutations, there is no change in primary structure of protein. OTHER QUESTIONS FREQUENTLY ASKED ON THIS TOPIC: Silent Mutation:The codon containing the changed base codes for the same amino acid.For example, if the serine (Ser) codon UCA is given a different third base, U, to become UCU, it still codes for Ser. This is termed a \"silent\" mutation. Missense Mutation:The codon containing the changed base codes for different amino acid. For example, if the Ser codon UCA is given a different first base, C, to become CCA, it will code for a different amino acid (in this case, proline ). This is called a \"missense\" mutation. Nonsense Mutation:The codon containing the changed base become a termination codon.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Mutations & Codons",
+    "keyPoints": [
+      "In this mutation, stop codon - UAG is replaced by another stop codon- UAA.",
+      "So, this is silent mutation.",
+      "In silent mutations, there is no change in primary structure of protein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

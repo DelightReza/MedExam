@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1112",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Effective dose in radiation at 1 m is 4 Gy; at 4 m it will be:",
+  "options": [
+    "0.25",
+    "0.5",
+    "2",
+    "4"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Intensity of an X-ray beam is inversely proportional to the square of the distance between the source and the point of measure. When the distance from the focal spot is doubled, the intensity of the beam decreases to one quarter.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Intensity of an X-ray beam is inversely proportional to the square of the distance between the source and the point of measure.",
+      "When the distance from the focal spot is doubled, the intensity of the beam decreases to one quarter."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

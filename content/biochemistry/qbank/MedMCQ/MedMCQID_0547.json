@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0547",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "One of your patients is diagnosed with retinoblastoma. He has a single tumor in one eye. The patient is worried whether his children would suffer from the same condition. What test could be used to determine whether it is a heritable or sporadic tumor?",
+  "options": [
+    "DNA footprinting",
+    "Fluorescence-activated cell soing (FACS)",
+    "Nohern blotting",
+    "PCR"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Foy percent of retinoblastomas are heritable; the child inherits one mutant allele through the germline and a somatic mutation in the other allele occurs, resulting in the loss of function of that gene. This leads to tumor development, often with multiple tumors in both eyes. Penetrance, however, is not complete, since the second mutation is a chance event. Sixty percent of retinoblastomas are sporadic; both alleles are inactivated by somatic mutation. Because this is a rare event, tumors usually are in only one eye and present at a later age. To detect a mutation in the Rb gene and differentiate between heritable and sporadic cases of retinoblastoma, PCR is the most appropriate technique of the choices given. Using the appropriate primers, a deletion can be detected as a change in size of the DNA band amplified.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "This leads to tumor development, often with multiple tumors in both eyes.",
+      "Penetrance, however, is not complete, since the second mutation is a chance event.",
+      "Sixty percent of retinoblastomas are sporadic; both alleles are inactivated by somatic mutation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

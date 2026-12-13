@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1469",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If we reject null hypothesis, when actually it is true it is known as -",
+  "options": [
+    "Type I error",
+    "Type II error",
+    "Power",
+    "Specificity"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Type I error Statistical errors o Statistical errors are used to describe possible errors made in statistical decision. o Before reading about the types of error you must know null hypothesis because these tests are related to null hypothesis. o Null hypothesis says -3 Any kind of difference or significance you see in a set of data is due to chance and not significant that means there is no variation (difference) exists between variables. o Null hypothesis testing (e.g., in Chisquare test) is used to make a decision about whether : - i) The data contradict the null hypothesis ---> That means there is true difference (which is significant) between variables and it is not due to chance. or ii) The data approve the null hypothesis ---> There is no difference between variables and the difference you see is due to chance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Type I error Statistical errors o Statistical errors are used to describe possible errors made in statistical decision.",
+      "o Before reading about the types of error you must know null hypothesis because these tests are related to null hypothesis.",
+      "o Null hypothesis says -3 Any kind of difference or significance you see in a set of data is due to chance and not significant that means there is no variation (difference) exists between variables."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

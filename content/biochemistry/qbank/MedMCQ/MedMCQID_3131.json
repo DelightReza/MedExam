@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3131",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Pyrimidine metabolism features are all except",
+  "options": [
+    "Require CAD polypeptide chain",
+    "6-azauridine leads to oritidinuria",
+    "DHOA-dehydrogenase is mitochondrial",
+    "In Reye syndrome, there is decreased cytosolic carbamoyl phosphate"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In Reye syndrome, cytosolic carbamoyl phosphate is increased as severely damaged mitochondria cannot utilize carbamoyl phosphate. Therefore, carbamoyl phosphate is diverted to the cytosol. It uses 2 multifunctional-multicatalytic polypeptides, which ensures efficient channeling of carbamoyl phosphate to pyrimidine synthesis. First 3 enzymes (i.e. CPS II, Aspartate transcarbamoylase and Dihydroorotase) are three different catalytic domain of single CAD polypeptide chain (a name derived from the 1st letter of each domain). Next (4th) non multifunctional enzyme DHOA dehydrogenase is the only mitochondrial enzyme. Orotate phosphoribosyltransferase and Orotidylate (OMP) decarboxylase are also catalytic domains of a single polypeptide chain of bifunctional enzyme UMP synthase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "In Reye syndrome, cytosolic carbamoyl phosphate is increased as severely damaged mitochondria cannot utilize carbamoyl phosphate.",
+      "Therefore, carbamoyl phosphate is diverted to the cytosol.",
+      "It uses 2 multifunctional-multicatalytic polypeptides, which ensures efficient channeling of carbamoyl phosphate to pyrimidine synthesis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

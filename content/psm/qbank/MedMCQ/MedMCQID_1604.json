@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1604",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "More false positive cases in a community signify that the disease has:",
+  "options": [
+    "High prevalence",
+    "High sensitivity",
+    "Low prevalence",
+    "Low sensitivity"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "There will be more false positive cases in a community where prevalence is low, because the predictive accuracy of the test is decreased. This predictive value however depends on the prevalence of a disease (besides its sensitivity and specificity). The more prevalent a disease in a given population, the more is the predictive value of a given test. Thus, the more prevalent a disease, the more will be the True positive and the less will be the false positive. The less prevalent a disease, the less will be the True positive and the more will be the false positive. Thus there will be more false positive cases in a community where prevalence is less because, the predictive accuracy of the test is decreased. Low prevalence is the best answer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "There will be more false positive cases in a community where prevalence is low, because the predictive accuracy of the test is decreased.",
+      "This predictive value however depends on the prevalence of a disease (besides its sensitivity and specificity).",
+      "The more prevalent a disease in a given population, the more is the predictive value of a given test."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

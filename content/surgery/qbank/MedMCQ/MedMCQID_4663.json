@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_4663",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "trauma",
+  "topicName": "Trauma",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cerebral perfusion pressure is",
+  "options": [
+    "mean aerial pressure + intracranial pressure",
+    "cerebral blood flow * brain surface area in m^2",
+    "cerebral blood flow / brain surface area in m^2",
+    "mean aerial pressure - intracranial pressure"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cerebral perfusion pressure (CPP), is the difference between mean aerial pressure (MAP) and intracranial pressure (ICP): CPP (75-105 mmHg) = MAP (90-110 mmHg) - ICP (5-15 mmHg).Normal cerebral blood flow (CBF) is about 55 mL/minute for every 100 g of brain tissue. Ischaemia results when this rate drops below 20 mL/min,Bailey and love 26e pg: 310",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Trauma",
+    "keyPoints": [
+      "Ischaemia results when this rate drops below 20 mL/min,Bailey and love 26e pg: 310"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

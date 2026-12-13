@@ -2,32 +2,35 @@
   "qid": "MedMCQID_ORTHOPEDICS_0029",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "osteogenic_sarcoma",
-  "topicName": "Osteogenic Sarcoma",
+  "topicId": "orthopedics_high_yield",
+  "topicName": "Orthopedics High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which soft tissue sarcoma commonly gives to bone secondaries: (PGI June 2008)",
+  "stem": "All are true about Klumpke's paralysis except",
   "options": [
-    "Fibrosarcoma",
-    "Liposarcoma",
-    "Osteosarcoma",
-    "Neurofibroma"
+    "Claw hand is never seen",
+    "Intrincsic muscles of hand are paralysed",
+    "Horner's syndrome can be associated",
+    "Involves lower trunk of brachial plexus"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(Osteosarcoma) \"Any cancer can spread to bone ,but in adults more than 75% of skeletal metastases originate from cancers of the prostate,breast,kidney & lung. In children, metastases to bone originate from Neuroblastoma, Wilm's tumor, Osteosarcoma, Ewing sarcoma & Rhabdomyosarcoma\"- Robbins7th/1303Sarcoma Metastasizing through lymhatics (causing L.N involvement) LymhosarcomaQ RhabdomyosarcomaQ AngiosarcomaQ Clear cell sarcomaQ Epithelial sarcoma M aligna nt fibrous histiocytomaQ Synovial cell sarcomaQ",
+  "explanationSummary": "Klumpke's paralysis C8 and T1 roots involved. Intrinsic muscles of hand paralysed. Wrist and finger flexous are weak. Unilateral Horner's syndrome. Claw hand is seen.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Osteogenic Sarcoma",
+    "title": "Orthopedics High-Yield",
     "keyPoints": [
-      "(Osteosarcoma) \"Any cancer can spread to bone ,but in adults more than 75% of skeletal metastases originate from cancers of the prostate,breast,kidney & lung."
+      "Klumpke's paralysis C8 and T1 roots involved.",
+      "Intrinsic muscles of hand paralysed.",
+      "Wrist and finger flexous are weak."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0219",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hemoglobin is isolated from the erythrocytes of a young child with anemia. Hemoglobin electrophoresis reveals the presence of an unstable hemoglobin, known as hemoglobin Cranston (HbCr), containing an abnormal b-globin chain. The normal sequence of the b-globin gene (HbNl) and the sequence of the HbCr b-chain are presented in the table below. HbNl: AAGUAUCACUAAGCUCGC HbCr: AAGAGUAUCACUAAGCUCGCUUUC >>> UAU UAA Which of the following would account for the development of HbCr?",
+  "options": [
+    "A frameshift mutation resulted in the deletion of several amino acid residues in the b-chain",
+    "A mutation in the stop codon resulted in elongation of the b-chain",
+    "A point mutation resulted in the inseion of a stop codon in the b-chain",
+    "A two base pair addition resulted in the elimination of a stop codon in the b-chain"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Looking at the coding segment of the normal b-gene of hemoglobin, one should read the information codon by codon, as follows: AAG UAU CAC UAA GCU CGC 1 2 3 4 5 6 The normal b-globin gene has a stop codon (UAA) at the 4th position, therefore the last 2 codons (GCU and CGC) are not translated and do not code for amino acid residues found in the protein. Comparing this information to the coding segment of the mutated b-gene of hemoglobin Cranston, one would notice the following: AAG AGU AUC ACU AAG CUC GCU UUC UAU UAA 1 2 3 4 5 6 7 8 etc etc The inseion of two base pairs (AG) results in a frameshift mutation that eliminates the stop codon at position 4, thereby causing the addition of amino acids normally not translated in the hemoglobin b-chain of the child.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Key answer: A two base pair addition resulted in the elimination of a stop codon in the b-chain"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

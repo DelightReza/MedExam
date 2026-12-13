@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5572",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "miscellaneous",
+  "topicName": "miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Patient with blood group O receive plasma from",
+  "options": [
+    "Group A only",
+    "Group B only",
+    "Group AB only",
+    "From Group A,B, AB"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Persons with a given antigen do not make antibodies against their own antigen, but will against the other antigens in that group. For example, if a person has type A blood, he (or she) will make antibodies against the B antigen, but not against the A antigen. That means that if this person is given either type B red blood cells or type AB red blood cells, his or her antibodies will attack and destroy the foreign red cells possessing the B antigen, causing a transfusion reaction. Similarly, a person having the RhD antigen will not make antibodies against RhD antigen, but the RhD negative person will make antibodies against blood with RhD positive red cells.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "miscellaneous",
+    "keyPoints": [
+      "Persons with a given antigen do not make antibodies against their own antigen, but will against the other antigens in that group.",
+      "For example, if a person has type A blood, he (or she) will make antibodies against the B antigen, but not against the A antigen.",
+      "Similarly, a person having the RhD antigen will not make antibodies against RhD antigen, but the RhD negative person will make antibodies against blood with RhD positive red cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_7760",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A female patient after injury comes to casualty. Her ABG shows low pH. PCO2 high, bicarbonate normal.The diagnosis is -",
+  "options": [
+    "Respiratory alkalosis",
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Metabolic alkalosis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "First step Determine whether academia or alkalemia is present pH is low, indicating acidosis Second step Inspect HCO3-/CO2 to determine the cause of alkalemia or academia. In this case, the pCO2 is high and the bicarbonate is normal, so the acidosis can be easily attributed to increased CO2 Thus, this is a case of respiratory acidosis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "First step Determine whether academia or alkalemia is present pH is low, indicating acidosis Second step Inspect HCO3-/CO2 to determine the cause of alkalemia or academia.",
+      "In this case, the pCO2 is high and the bicarbonate is normal, so the acidosis can be easily attributed to increased CO2 Thus, this is a case of respiratory acidosis"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

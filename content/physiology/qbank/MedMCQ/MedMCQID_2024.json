@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2024",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "During the surgical removal of an invasive glioma from the base of the skull, cranial nerves IX and X are accidentally cut bilaterally. What would be the immediate change in the patient's hemodynamic condition?",
+  "options": [
+    "Bradycardia with hypeension",
+    "Bradycardia with hypotension",
+    "Sinus arrhythmia with hypotension",
+    "Tachycardia with hypeension"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The glossopharyngeal nerve (CN IX) and the vagus nerve (CN X) carry afferent information to the medulla from the carotid sinus and aoic arch baroreceptors, respectively. The firing rate of these neurons increases with increasing blood pressure. Therefore, severing these nerves sends the medulla a false signal that the patient has suddenly lost all blood pressure. This elicits a baroreceptor reflex, resulting in an increase in sympathetic outflow and leading to tachycardia and hypeension.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The glossopharyngeal nerve (CN IX) and the vagus nerve (CN X) carry afferent information to the medulla from the carotid sinus and aoic arch baroreceptors, respectively.",
+      "The firing rate of these neurons increases with increasing blood pressure.",
+      "Therefore, severing these nerves sends the medulla a false signal that the patient has suddenly lost all blood pressure."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

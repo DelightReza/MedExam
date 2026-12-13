@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0080",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "neuroradiology",
+  "topicName": "Neuroradiology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Best imaging study for the earliest diagnosis of cerebral infarct-",
+  "stem": "Mount Fuji sign is a feature of",
   "options": [
-    "FLAIR MRI",
-    "Non-contrast CT",
-    "CECT",
-    "Diffusion-weighted MRI"
+    "Fahr's disease",
+    "Acute bleed",
+    "Chronic bleed",
+    "Tension pneumocephalous"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Diffusion-weighted MRIDiffusion-weighted MRI detects cytotoxic edema in just a few hours of infarction.",
+  "explanationSummary": "Mount Fuji sign refers to the presence of gas (pneumocephalus) between the tips of the frontal lobes with a heaped-up appearance giving the appearance of Mount Fuji or M like appearance.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Neuroradiology",
     "keyPoints": [
-      "Diffusion-weighted MRIDiffusion-weighted MRI detects cytotoxic edema in just a few hours of infarction."
+      "Mount Fuji sign refers to the presence of gas (pneumocephalus) between the tips of the frontal lobes with a heaped-up appearance giving the appearance of Mount Fuji or M like appearance."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

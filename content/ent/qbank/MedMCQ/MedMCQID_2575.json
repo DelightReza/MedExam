@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ENT_2575",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In which of the following condition continuous tracing above pulsed tracing is used in Bekesy audiometry?",
+  "options": [
+    "Otosclerosis",
+    "Ototoxicity",
+    "Non-organic hearing loss",
+    "Meniere's disease"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Bekesy audiometry: It is a self-recording audiometry where various pure tone frequencies automatically move from low to high while the patient controls the intensity. Two tracings, one with continuous and and the other with pulsed tone are obtained. Types of tracings obtained from Bekesy audiometry: Type I: Continuous and pulsed tracings overlap. Seen in normal hearing or conductive hearing loss. Type II: Continuous and pulsed tracings overlap up to 1000 Hz and then continuous tracing falls. Seen in cochlear loss. Type III: Continuous tracing falls below pulsed tracing at 100 to 500 Hz even up to 40-50 dB. Seen in retrocochlear/neural lesion. Type IV: Continuous tracing falls below pulsed lesion at frequencies up to 1000 Hz by more than 25 dB. Seen in retrocochlear/neural lesion. Type V: Continuous tracing is above pulsed one.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "Bekesy audiometry: It is a self-recording audiometry where various pure tone frequencies automatically move from low to high while the patient controls the intensity.",
+      "Two tracings, one with continuous and and the other with pulsed tone are obtained.",
+      "Types of tracings obtained from Bekesy audiometry: Type I: Continuous and pulsed tracings overlap."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

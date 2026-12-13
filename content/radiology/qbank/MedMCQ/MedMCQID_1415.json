@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1415",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which MRI sequence is used to detect cytotoxic edema before vasogenic edema?",
+  "options": [
+    "T1WI",
+    "T2WI",
+    "SWI",
+    "DWI"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Vasogenic edema shows HyperIntense T2 and FLAIR signals, which do not show Restricted diffusion.(Cytotoxic cerebral edema, which shows diffusion restriction). The one sequence which is able to identify cytotoxic oedema, and was thus responsible for a revolution in the imaging of acute Ischaemic stroke, is Diffusion Weighted Imaging (DWI).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "Vasogenic edema shows HyperIntense T2 and FLAIR signals, which do not show Restricted diffusion.(Cytotoxic cerebral edema, which shows diffusion restriction).",
+      "The one sequence which is able to identify cytotoxic oedema, and was thus responsible for a revolution in the imaging of acute Ischaemic stroke, is Diffusion Weighted Imaging (DWI)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

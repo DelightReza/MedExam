@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4186",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mean hemoglobin of a group of pregnant females is found to be 10.6 gm/dL with Standard deviation of 2 gm/dL. 5% pregnant females in this group will have their hemoglobin level below",
+  "options": [
+    "7.31 gm/dL",
+    "8.6 gm/dL",
+    "6.6 gm/dL",
+    "5.0 gm/dL"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "• Mean + 1SD covers 68% values; So, Hb of 68% pregnant females will lie between 10.6 + 2 gm/dL or between 8.6-12.6 g/dL - So, 16% will lie below 8.6 gm/dL • Similarly, Mean + 2SD covers 95% values; So, Hb of 95% pregnant females will lie between 10.6 + 2(2) gm/dL or between 6.6-14.6 gm/dL - So, 2.5% will lie below 6.6 gm/dL • So 5% pregnant females will have Hb below 7.31 gm/dL",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: 7.31 gm/dL"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

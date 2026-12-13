@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0742",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 2-year-old boy is brought in by his mother because of the bloody stool after ingestion of unknown amount of rat poison (coumarin based). He is admitted and treated with fresh frozen plasma and vitamin K after his prothrombin time (PT) was found to be prolonged. What is the reason for bloody stool in this case?",
+  "options": [
+    "Local irritation of bowels because of the ingestion of rodenticide",
+    "Coumarin is antagonizing vitamin K reductase necessary for production of factors VIII and IX",
+    "Coumarin is antagonizing vitamin K reductase necessary for production of factors II, VII, IX & X",
+    "Coumarin caused disseminated intravascular coagulation (DIC)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer: c) Coumarin is antagonizing vitamin K reductase necessary for production of factors II, VII, IX and X* Vitamin K is necessary for production of factors II, VII, IX, and X. Coumarin will antagonize vitamin K reductase and can result in the bloody stool after poisoning* Irritation of bowels is possible, but it wouldn't cause bleeding.* DIC is not caused by coumarin based poisons.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Answer: c) Coumarin is antagonizing vitamin K reductase necessary for production of factors II, VII, IX and X* Vitamin K is necessary for production of factors II, VII, IX, and X."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

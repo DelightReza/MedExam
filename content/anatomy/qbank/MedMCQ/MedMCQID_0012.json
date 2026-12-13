@@ -1,35 +1,38 @@
 {
   "qid": "MedMCQID_ANATOMY_0012",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "FMGE",
+  "year": 2018,
   "subjectId": "anatomy",
-  "topicId": "anatomy_high_yield",
-  "topicName": "Anatomy High-Yield",
-  "repeatTags": [],
+  "topicId": "fmge_2018",
+  "topicName": "FMGE 2018",
+  "repeatTags": [
+    "FMGE Dec 2018"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The part of the mandible which ossify in cartilage is:",
+  "stem": "Tibial and common peroneal nerve supplies the muscle (FMGE Dec 2018)",
   "options": [
-    "Coronoid process",
-    "Condylar process",
-    "Upper half of ramus above the level of mandibular foramen",
-    "All of the above"
+    "Gracilis",
+    "Biceps femoris",
+    "Adductor longus",
+    "Adductor magnus"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The mandible is the second bone, next to the clavicle, to ossify in the body. Its greater part ossifies in membrane. The parts ossifying in cartilage include the incisive part below the incisor teeth, the coronoid and condyloid processes, and the upper half of the ramus above the level of the mandibular foramen.",
+  "explanationSummary": "Biceps femoris - hybrid muscle - have two nerves supply - Present in posterior compament (lateral) of thigh It has two heads Long head: 1. Originates from inferomedial pa of upper area of ischial tuberosity. 2. Innervated by sciatic nerve - common fibular division. Sho head: 1. Arise from lateral lip of Linea aspera on shaft of femur. 2. innervated by sciatic nerve - common fibular division. It flexes & laterally rotates leg at knee joint; Extends & laterally rotates thigh at hip joint Long head is a pa of hamstrings while sho head is not - gracilis, adductor longus, adductor magnus - belong to medial compament of thigh Muscle Origin Inseion Innervation Function * Gracilis A line on external surface of body of pubis, the inferior pubic ramus & ramus of ischium Medial surface of proximal shaft of tibia.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy High-Yield",
+    "title": "FMGE 2018",
     "keyPoints": [
-      "The mandible is the second bone, next to the clavicle, to ossify in the body.",
-      "Its greater part ossifies in membrane.",
-      "The parts ossifying in cartilage include the incisive part below the incisor teeth, the coronoid and condyloid processes, and the upper half of the ramus above the level of the mandibular foramen."
+      "Biceps femoris - hybrid muscle - have two nerves supply - Present in posterior compament (lateral) of thigh It has two heads Long head: 1.",
+      "Originates from inferomedial pa of upper area of ischial tuberosity.",
+      "Innervated by sciatic nerve - common fibular division."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_5710",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Using Naegele rule, calculate the due date if last menstrual date is july 5th?",
+  "options": [
+    "October 8th",
+    "April 8th",
+    "October 12th",
+    "April 12th"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "A quick estimate of a pregnancy due date based on menstrual data can be made as follows: add 7 days to the first day of the last period and subtract 3 months. For example, if the first day of the last menses was July 5, the due date is 07 minus 3 (months) with 05 plus 7 (days) = 04-12, or April 12 of the following year. This calculation has been termed as Naegele rule.Ref: Embryogenesis and Fetal Morphological Development",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "A quick estimate of a pregnancy due date based on menstrual data can be made as follows: add 7 days to the first day of the last period and subtract 3 months.",
+      "For example, if the first day of the last menses was July 5, the due date is 07 minus 3 (months) with 05 plus 7 (days) = 04-12, or April 12 of the following year.",
+      "This calculation has been termed as Naegele rule.Ref: Embryogenesis and Fetal Morphological Development"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

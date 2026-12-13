@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1950",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A renal pathologist examining the day's kidney biopsies notes that one biopsy shows amorphous red nodules within the glomerular mesangium in hematoxylin and eosin stained material. Congo red stain of the biopsy demonstrates apple-green birefringence of these nodules. These nodules are most likely to be related to which of the following?",
+  "options": [
+    "Acute urinary tract infection",
+    "Diabetes mellitus",
+    "Sarcoidosis",
+    "Tuberculosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Glomerular nodules may be either the Kimmelstiel-Wilson nodules of diabetes mellitus or may be composed of amyloid. An amyloid origin can be confirmed by staining with Congo red, which causes the nodules to stain red with ordinary light but exhibit a distinctive \"apple-green\" birefringence when viewed with polarized light. The most common type of amyloid (type AA) is due to deposition of altered immunoglobulin light chains and is seen in diseases with chronic antigenic stimulation, such as tuberculosis. Acute urinary tract infection is an infection of too sho a duration to cause amyloidosis. Diabetes mellitus is associated with glomerular nodules called Kimmelstiel-Wilson nodules, but these will not show apple-green birefringence when viewed with polarized light.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Glomerular nodules may be either the Kimmelstiel-Wilson nodules of diabetes mellitus or may be composed of amyloid.",
+      "The most common type of amyloid (type AA) is due to deposition of altered immunoglobulin light chains and is seen in diseases with chronic antigenic stimulation, such as tuberculosis.",
+      "Acute urinary tract infection is an infection of too sho a duration to cause amyloidosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

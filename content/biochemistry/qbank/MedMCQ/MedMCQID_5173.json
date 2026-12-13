@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5173",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In Hybrid RNA-DNA, DNA is 5CTTAAG3. The sequence of RNA will be",
+  "options": [
+    "5CTTAAG3",
+    "5CUUAAG3",
+    "5GAATTC3",
+    "5GAAUUC3"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The RNA transcript with a 5' to 3' polarity is complementary to the template strand with its 3' to 5' polarity. So, the complementary RNA of template DNA (5'CTTAAG3') will be 3'GAAUUC5' (i.e. 5'CUUAAG3').",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The RNA transcript with a 5' to 3' polarity is complementary to the template strand with its 3' to 5' polarity.",
+      "So, the complementary RNA of template DNA (5'CTTAAG3') will be 3'GAAUUC5' (i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0121",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 70 years old hypeensive patient with stage 5 chronic kidney disease was diagnosed recently with Type 2 diabetes mellitus. He doesn't want to take injectable insulin. Which of the following oral hypoglycemic agents will be preferred in this patient, which won't require any renal dose modification?",
+  "stem": "Storage of drug in the tissues is suggested by:",
   "options": [
-    "Linagliptin",
-    "Repaglinide",
-    "Vildagliptin",
-    "Glimepiride"
+    "Large volume of distribution",
+    "Small volume of distribution",
+    "Excretion in urine",
+    "Excretion in saliva"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. Linagliptinlinagliptin has the ability to be safely dosed in chronic kidney disease patients. Chronic kidney disease is a major complication in type 2 diabetesLinagliptin .No dose required linagliptin for patients with renal impairment",
+  "explanationSummary": "Answer- A. Large volume of distributionVolume of distribution (VD) is the theoretical volume that would be necessary to contain the total amount of an administered drug at the same concentration, which is observed in the blood plasma.The VD of a drug represents the degree to which a drug is distributed in body tissue rather than the plasma.VD is directly correlated with the amount of drug distributed into tissue; a higher VD indicates a greater amount of tissue distribution.A VD greater than the total volume of body water (approximately 42 liters in humans) is possible, and would indicate that the drug is highly distributed into tissue",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Linagliptinlinagliptin has the ability to be safely dosed in chronic kidney disease patients.",
-      "Chronic kidney disease is a major complication in type 2 diabetesLinagliptin .No dose required linagliptin for patients with renal impairment"
+      "Key answer: Large volume of distribution"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

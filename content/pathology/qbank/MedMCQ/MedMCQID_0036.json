@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0036",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Frey's syndrome results from surgery of the",
+  "stem": "A patient presented with headache and fever. His investigations revealed hemoglobin of 16g/dl, TLC of 21,000/ uL, platelet count of 3,75,000. His DLC showed Neutrophils (25%), Lymphocytes (20%), Metamyelocytes and myelocytes 40%and eosinophils5%. Which of the following is the next best investigation in this patient?",
   "options": [
-    "Submandibular salivary gland",
-    "Parotid gland",
-    "Sublingual salivary gland",
-    "TMJ"
+    "JAK 2 mutation",
+    "EPO level",
+    "Philadelphia chromosome",
+    "Bone marrow biopsy"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Auriculo temporal syndrome or Frey syndrome or gustatory sweating is due to damage of auricutotemporal nerve following surgery in parotid and mandibular ramus areas, and subsequent innervation of sweat glands by parasympathetic salivary fibres. The patient typically exhibits flushing and sweating of the involved side of the face, chiefly in the temporal area, during eating.",
+  "explanationSummary": "In the above question, lab investigation of the patient reveals normal hemoglobin, Elevated TLC, normal platelet count, decreased Neutrophils, Elevated metamyelocytes and myelocytes. This lab picture clearly indicates that immature WBC's are much more in number than the mature WBC'S. Such a condition is given the name \"shift to the left\". This is seen in association with two types of conditions: 1.) Leukemoid reaction 2.) CML To distinguish between the two condition, we can do: LAP score (not commonly performed now). - CML- decreased, Leukemoid reaction- increased. Philadelphia chromosome presence (confirmatory test)- CML- Philadelphia chromosome (+ve), Leukemoid reaction - Philadelphia chromosome(-ve) .",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "The patient typically exhibits flushing and sweating of the involved side of the face, chiefly in the temporal area, during eating."
+      "In the above question, lab investigation of the patient reveals normal hemoglobin, Elevated TLC, normal platelet count, decreased Neutrophils, Elevated metamyelocytes and myelocytes.",
+      "This lab picture clearly indicates that immature WBC's are much more in number than the mature WBC'S.",
+      "Such a condition is given the name \"shift to the left\"."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

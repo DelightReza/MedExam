@@ -2,34 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0140",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "lens",
-  "topicName": "Lens",
+  "topicId": "diseases_of_orbit_lids_and_lacrimal_apparatus",
+  "topicName": "Diseases of orbit, Lids and lacrimal apparatus",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Equatorial diameter of the lens is",
+  "stem": "Which of the following tumours present with proptosis-",
   "options": [
-    "7mm",
-    "8mm",
-    "9mm",
-    "10mm"
+    "Neuroblastoma",
+    "Nephroblastoma",
+    "Germ cell tumour",
+    "Medulloblastoma"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The lens continues to grow throughout life. At bih, it measures about 6.4 mm equatorially and 3.5 mm anteroposteriorly and weighs approximately 90 mg. The adult lens typically measures 9 mm equatorially and 5 mm anteroposteriorly and weighs approximately 255 mg. Ref. AAO Sec.11 (2011-2012) Pg.No. 7",
+  "explanationSummary": "Most common cause of bilateral proptosis: In children : Neuroblastoma and leukemia (chloroma). In adults : Thyroid ophthalmopathy. Most common cause of unilateral proptosis: In children : Orbital cellulitis. In adults : Thyroid ophthalmopathy. Other tumors causing proptosis : symmetrical lymphoma, secondaries from Neuroblastoma, nephroblastoma, Ewings, leukemic infiltration. Ref: A. K. Khurana 6thE pg404 ref img",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Lens",
+    "title": "Diseases of orbit, Lids and lacrimal apparatus",
     "keyPoints": [
-      "The lens continues to grow throughout life.",
-      "At bih, it measures about 6.4 mm equatorially and 3.5 mm anteroposteriorly and weighs approximately 90 mg.",
-      "The adult lens typically measures 9 mm equatorially and 5 mm anteroposteriorly and weighs approximately 255 mg."
+      "Most common cause of bilateral proptosis: In children : Neuroblastoma and leukemia (chloroma).",
+      "In adults : Thyroid ophthalmopathy.",
+      "Most common cause of unilateral proptosis: In children : Orbital cellulitis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

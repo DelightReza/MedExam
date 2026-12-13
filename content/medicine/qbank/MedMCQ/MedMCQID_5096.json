@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5096",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Find the disease by analysing pedigree chart.",
+  "options": [
+    "Sickle cell anaemia",
+    "Diabetes insipidus",
+    "Hunter syndrome",
+    "Crouzon syndrome"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Rule of dominance - If the child is diseased, one of the parent must be diseased. Rule of X-linked - Father never transmits to son. In the image - Father transmits to son. Crouzon syndrome is autosomal dominant.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Rule of dominance - If the child is diseased, one of the parent must be diseased.",
+      "Rule of X-linked - Father never transmits to son.",
+      "In the image - Father transmits to son."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

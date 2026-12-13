@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0480",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a patient with fixed respiratory obstruction Helium is used along with Oxygen instead of plain oxygen because –",
+  "options": [
+    "It decreases oxygenation",
+    "It decreases turbulence",
+    "It decreases the dead space",
+    "It provides analgesia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Helium is given as Heliox (HeO2,), a mixture of 20% to 80% He and 80% to 20% O2 . It has about 1/3rd the density of O2 or air. Because helium is highly diffusible, the use of the mixture greatly reduces the work of breathing in a patient with narrowed airways and thus leads to improved aerosol delivery and increased oxygenation in severe asthma. It may also reduce the risk of barotrauma. It decreases turbulence. In COPD, Helium is used along with O2 to decrease the viscosity of gaseous mixture which increases its linearity & decreases resistance in pathway. It has lower Reynaud's number, is 3 times faster, has low specific gravity & low solubility.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Helium is given as Heliox (HeO2,), a mixture of 20% to 80% He and 80% to 20% O2 .",
+      "It has about 1/3rd the density of O2 or air.",
+      "It may also reduce the risk of barotrauma."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

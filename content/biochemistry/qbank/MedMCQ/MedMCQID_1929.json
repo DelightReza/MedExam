@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1929",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "diabetes",
+  "topicName": "Diabetes",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 15-year-old type I diabetic faints after injecting himself with insulin. He is administered Glucagon and rapidly recovers consciousness. Glucagon induces activity of:",
+  "options": [
+    "Glycogen synthase",
+    "Glycogen phosphorylase",
+    "Glucokinase",
+    "Hexokinase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Glucagon (catabolic hormone) activates the Rate limiting enzyme of glycogenolysis (catabolic pathway) i.e. Glycogen phosphorylase. ADDITIONAL EDGE: Fig.: In fasting state, Glucagon hormone is released. Regulation of glycogen metabolism at the level of glycogen phosphorylase: cAMP activates phosphorylase kinase (by a cAMP-dependent protein kinase), which in turn activates glycogen phosphorylase. Calcium activates the calmodulin component of phosphorylase kinase directly, which in turn activates glycogen phosphorylase. 5' AMP acts allosterically to activate glycogen phosphorylase. Protein phosphatase-1 inactivates glycogen phosphorylase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes",
+    "keyPoints": [
+      "Glucagon (catabolic hormone) activates the Rate limiting enzyme of glycogenolysis (catabolic pathway) i.e.",
+      "ADDITIONAL EDGE: Fig.: In fasting state, Glucagon hormone is released.",
+      "Regulation of glycogen metabolism at the level of glycogen phosphorylase: cAMP activates phosphorylase kinase (by a cAMP-dependent protein kinase), which in turn activates glycogen phosphorylase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0275",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 26-year-old man is admitted through the casualty of the hospital for a heroin overdose. His hea rate is 45 beats/min, and his blood pressure is 75/40 mm Hg. Which of the following best depicts the results from an aerial blood sample?",
+  "options": [
+    "pH 7.22, PaCO2 (mm Hg) 66, HCO3- (mEq/L) 26",
+    "pH 7.34, PaCO2 (mm Hg) 29, HCO3- (mEq/L) 15",
+    "pH 7.40, PaCO2 (mm Hg) 40, HCO3- (mEq/L) 24",
+    "pH 7.47, PaCO2 (mm Hg) 20, HCO3- (mEq/L) 14"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "This man has a respiratory acidosis. Overdose with drugs that suppress ventilation (e.g., heroin, morphine, barbiturates, methaqualone, and \"sleeping pills\") often causes hypercapnia. In patients with an intact renal response, the respiratory acidosis causes a compensatory rise in plasma HCO3-, which lessens the fall in pH. However, the renal response requires several days to develop fully. The plasma HCO3- of 26 mEq/L (normal: 22-28 mEq/L) for this man is typical of acute respiratory acidosis with little or no renal compensation. pH 7.34, PaCO2 (mm Hg) 29, HCO3- (mEq/L) 15 reflects metabolic acidosis. pH 7.40, PaCO2 (mm Hg) 40, HCO3- (mEq/L) 24 is normal. pH 7.47, PaCO2 (mm Hg) 20, HCO3- (mEq/L) 14 reflects respiratory alkalosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "This man has a respiratory acidosis.",
+      "Overdose with drugs that suppress ventilation (e.g., heroin, morphine, barbiturates, methaqualone, and \"sleeping pills\") often causes hypercapnia.",
+      "In patients with an intact renal response, the respiratory acidosis causes a compensatory rise in plasma HCO3-, which lessens the fall in pH."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

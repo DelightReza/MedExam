@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7921",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70 year old COPD patients presents with palpitations. ECG rhythm strip shows?",
+  "options": [
+    "Inappropriate sinus Tachycardia",
+    "Junctional Tachycardia",
+    "Atrial fibrillation",
+    "Multifocal Atrial Tachycardia"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ECG strip shows a hea rate of approximately 120/min with normal sinus rhythm. However a very peculiar finding is present here with variable P wave morphology. MC arrhythmia in COPD patients is M.A.T (Multifocal atrial tachycardia). It originates due to multiple ectopic foci in atria. Choice A has an exaggerated response to emotional stimuli like fear. Choice B has Retrograde P waves with narrow complex QRS. (Blue arrows) Choice C has absent P waves with irregular RR interval.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "ECG strip shows a hea rate of approximately 120/min with normal sinus rhythm.",
+      "However a very peculiar finding is present here with variable P wave morphology.",
+      "MC arrhythmia in COPD patients is M.A.T (Multifocal atrial tachycardia)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

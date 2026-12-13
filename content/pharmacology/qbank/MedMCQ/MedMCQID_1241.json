@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1241",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "parasympathetic_system_glaucoma",
+  "topicName": "Parasympathetic System & Glaucoma",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Acetylcholine decrease hea rate by which of the following mechanisms?",
+  "options": [
+    "By decreasing the rate of diastolic depolarization of SA node",
+    "By causing delay through AV node",
+    "By blocking calcium channels and prolonging the plateau phase",
+    "By reducing the rate of ventricular repolarization"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In SA Node (SAN) and AV Node (AVN); the phase 4 of action potential is not straight as seen in action potential of non automatic myocardial fibres; hence the SAN and AVN depolarizes automatically. Sympathetic system ( beta receptors), increases the hea rate by increasing the slope of phase 4 of action potential curve of SAN and AVN. Parasympathetic stimulation (ACh) decreases the slope of phase 4 (known as diastolic depolarization) and hence causes bradycardia by action of ACh on M2 receptors (Gi GPCR) of mainly SA node. M2 receptors acts the following 3 mechanisms 1. opening of ACh sensitive potassium channels 2. inhibition of funny currents 3. inhibition of calcium channels.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Parasympathetic System & Glaucoma",
+    "keyPoints": [
+      "In SA Node (SAN) and AV Node (AVN); the phase 4 of action potential is not straight as seen in action potential of non automatic myocardial fibres; hence the SAN and AVN depolarizes automatically.",
+      "Sympathetic system ( beta receptors), increases the hea rate by increasing the slope of phase 4 of action potential curve of SAN and AVN.",
+      "Parasympathetic stimulation (ACh) decreases the slope of phase 4 (known as diastolic depolarization) and hence causes bradycardia by action of ACh on M2 receptors (Gi GPCR) of mainly SA node."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

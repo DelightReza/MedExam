@@ -2,38 +2,38 @@
   "qid": "MedMCQID_ORTHOPEDICS_0014",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "orthopedics_high_yield",
-  "topicName": "Orthopedics High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
     "#MostCommon"
   ],
-  "stem": "Positive pivot shift test in knee is because of injury to -",
+  "stem": "A young marathon runner is paicipating in a marathon competition. After running for 100 m, he develops at the anteromedial aspect of tibia which was mild to sta with, but increased on fuher running. X ray was normal. The doctor ordered a bonescan. What is the likely diagnosis?",
   "options": [
-    "Posterior cruciate ligament",
-    "Anterior cruciate ligament",
-    "Medial meniscus",
-    "Lateral meniscus"
+    "Lisfranc fracture",
+    "Jones fracture",
+    "Shin splint",
+    "Nutcracker fracture"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "COLLATERAL LIGAMENT INJURY The most common mechanism of ligament disruption of knee is abduction (valgus), flexion and internal rotation of femur on tibia which usually occur in sports in which the foot is planted solidly on the ground and leg is twisted by rotating body. The medial structures medial (tibial) collateral ligament (MCL) and medial capsular ligament are first to fail, followed by ACL tear, if the force is of sufficient magnitude. The medial meniscus may be trapped between condyles and have a peripheral tear, thus producing unhappy triad of 0’ Donoghue. Main test for MCL (medial collateral ligament) is valgus (abduction) stress in 30° of knee flexion. (Because in full extension it is indicative of combined MCL, posterior oblique ligament injury and posterior cruciate ligament injury).",
+  "explanationSummary": "Shin splints (stress fracture) are seen in runners, army recruits or any vigorous physical activity. STRESS/FATIGUE FRACTUREStress fracture is due to imbalance between load and resistance of bone. It is of 2 types:1. Fatigue Fracture: caused by application of abnormal stress on normal bone.2. Insufficiency Fracture: caused by normal activity on weak bone. Sites of Stress FracturesLower Extremity* March fracture is a stress fatigue fracture of second metatarsal neck > 3rd metatarsal neck.* The most common site is metatarsal neck followed by tibia (proximal third in children, middle third in athlete and lower third in elderly).* Tibia stress fracture = Shin splints* Femoral neck (inferomedial compression side in young and superior tension side in older patients).* Rarely fibula lower end (runners fracture).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Orthopedics High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "The medial structures medial (tibial) collateral ligament (MCL) and medial capsular ligament are first to fail, followed by ACL tear, if the force is of sufficient magnitude.",
-      "The medial meniscus may be trapped between condyles and have a peripheral tear, thus producing unhappy triad of 0’ Donoghue.",
-      "Main test for MCL (medial collateral ligament) is valgus (abduction) stress in 30° of knee flexion."
+      "Shin splints (stress fracture) are seen in runners, army recruits or any vigorous physical activity.",
+      "STRESS/FATIGUE FRACTUREStress fracture is due to imbalance between load and resistance of bone.",
+      "Fatigue Fracture: caused by application of abnormal stress on normal bone.2."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2773",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "S.D. is 1.96 the confidence limit is -",
+  "options": [
+    "63.60%",
+    "66.60%",
+    "95%",
+    "99%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "95% For 1.96 SD 2 SD, confidence limit is 95%. Area under standard normal distribution curve o It can be understand by the 68-95-99.7 rule - i) The area between one standard detion on either side of the mean ( +- 1 a) will include 68 percent of the values. ii) The area between two standard detions on either side of the mean will cover 95% of values. iii) The area between three standard detion will include 99.7% of values. o These limits on either side of the mean is called \"confidence limits\". o For example, if we are considering the 95 percent confidence limits (Area under 2 SD), that means that 95% of the values in the distribution will be included between the limits (2 SD --> x +- 2 a). Therefore, the probability of a reading falling outside confidence limit (95%) is only 5%, i.e. 1 in 20 (P = 0.05).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "95% For 1.96 SD 2 SD, confidence limit is 95%.",
+      "ii) The area between two standard detions on either side of the mean will cover 95% of values.",
+      "iii) The area between three standard detion will include 99.7% of values."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8392",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "apoptosis",
+  "topicName": "Apoptosis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following trigger the intrinsic pathway of programmed cell death, except:",
+  "options": [
+    "Withdrawal of growth factor stimulus",
+    "Radiation injury",
+    "Activation of Fas receptor by FasL",
+    "Intracellular protein misfolding"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Apoptosis is also referred to as 'programmed cell death'. Mitochondrial (Intrinsic) pathway of apoptosis is triggered due to cellular injury caused by: Growth factor withdrawal DNA damage (by radiation, toxins, free radicals) Protein misfolding (ER stress) Death receptor (Extrinsic) pathway of apoptosis is triggered by activation of Fas and TNF receptors. The ligand for Fas receptor is called Fas ligand (FasL). FasL is expressed on T cells that recognize self antigens and on some CTLs that kill virus-infected and tumor cells.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Apoptosis",
+    "keyPoints": [
+      "Apoptosis is also referred to as 'programmed cell death'.",
+      "The ligand for Fas receptor is called Fas ligand (FasL).",
+      "FasL is expressed on T cells that recognize self antigens and on some CTLs that kill virus-infected and tumor cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

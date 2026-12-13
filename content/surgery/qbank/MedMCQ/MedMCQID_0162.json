@@ -2,37 +2,36 @@
   "qid": "MedMCQID_SURGERY_0162",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "endocrinology_and_breast",
-  "topicName": "Endocrinology and breast",
+  "topicId": "small_large_intestine",
+  "topicName": "Small & Large Intestine",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "40 yr old female presented with breast lump of size 4 cm with involvement of skin and mobile palpable axillary LN, FNAC of lesion showed intrductal carcinoma. What is the initial management of for this pt?",
+  "stem": "Duhamel procedure is done for -",
   "options": [
-    "Radiotherapy",
-    "Neo-adjuvant chemotherapy",
-    "Modified radical mastectomy",
-    "Simple mastectomy"
+    "Hirschsprung's disease",
+    "HPSS",
+    "Meckels diverticulum",
+    "Volvulus"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": ".Locally Advanced Carcinoma of Breast (LABC) * It means locally advanced tumour with muscle/chest wall involvement, extensive skin involvement or fixed axillary nodes. It will be T3, T4a, T4b, T4c or T4d or N2 or N3. * It is investigated by FNAC of tumor, mammography of opposite breast, chest CT, CT abdomen or whole body bone scan. Biopsy is needed to assess receptor status. * Treatment of LACB is always palliative by simple mastectomy, toilet mastectomy, chemotherapy and therapy using tamoxifen. * Initial neoadjuvant chemotherapy; surgery; radiotherapy; adjuvant chemotherapy are other therapeutic plan. ref:SRB&;s manual of surgery,ed 3,pg no 491",
+  "explanationSummary": "Hirschsprung's disease * Surgery in Hirschsprung's disease aims to remove the aganglionic segment and 'pull-through' ganglionic bowel to the anus (e.g. Swenson, Duhamel, Soave and transanal procedures) and can be done in a single stage or in several stages after first establishing a proximal stoma in normally innervated bowel.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrinology and breast",
+    "title": "Small & Large Intestine",
     "keyPoints": [
-      ".Locally Advanced Carcinoma of Breast (LABC) * It means locally advanced tumour with muscle/chest wall involvement, extensive skin involvement or fixed axillary nodes.",
-      "It will be T3, T4a, T4b, T4c or T4d or N2 or N3.",
-      "* It is investigated by FNAC of tumor, mammography of opposite breast, chest CT, CT abdomen or whole body bone scan."
+      "Hirschsprung's disease * Surgery in Hirschsprung's disease aims to remove the aganglionic segment and 'pull-through' ganglionic bowel to the anus (e.g.",
+      "Swenson, Duhamel, Soave and transanal procedures) and can be done in a single stage or in several stages after first establishing a proximal stoma in normally innervated bowel."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

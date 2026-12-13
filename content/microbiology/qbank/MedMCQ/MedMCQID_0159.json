@@ -2,37 +2,36 @@
   "qid": "MedMCQID_MICROBIOLOGY_0159",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "virology",
+  "topicName": "Virology",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A farmer presents with pustules, which show Gram Positive Cocci on smear. Culture shows Beta hemolysis, and organisms are Catalase negative. To show that the identified organism is group A streptococci, which of the following test should be done?",
+  "stem": "Most common mode of transmission of HIV world wide is -",
   "options": [
-    "Bacitracin sensitivity",
-    "Optochm sensitivity",
-    "Novobiocin sensitivity",
-    "Bile solubility"
+    "Heterosexual",
+    "Homosexual",
+    "IV-drug abuse",
+    "Contaminated blood products"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Streptococci are catalase negative and beta hemolytic. Group A beta hemolytic streptococci can be differentiated from other beta hemolytic streptococci by bacitracin sensitivity. Streptococcus pyogenes is bacitracin sensitive whereas streptococcus agalactiae is bacitracin resistant. Both are beta hemolytic. Ref: Textbook of Microbiology, Ananthanarayan and Paniker, 7th Edition, Chapter 23, Page 203-205.",
+  "explanationSummary": "most common mode of transmission of HIV virus is through hetrosexual REF:ANANTHANARAYANAN TEXT BOOK OF MICROBIOLOGY 9EDITION PGNO.570",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "Virology",
     "keyPoints": [
-      "Streptococci are catalase negative and beta hemolytic.",
-      "Group A beta hemolytic streptococci can be differentiated from other beta hemolytic streptococci by bacitracin sensitivity.",
-      "Streptococcus pyogenes is bacitracin sensitive whereas streptococcus agalactiae is bacitracin resistant."
+      "most common mode of transmission of HIV virus is through hetrosexual REF:ANANTHANARAYANAN TEXT BOOK OF MICROBIOLOGY 9EDITION PGNO.570"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

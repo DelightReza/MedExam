@@ -2,34 +2,33 @@
   "qid": "MedMCQID_PHYSIOLOGY_0088",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "general_physiology",
-  "topicName": "General physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory System",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Decreased basal metabolic rate is seen in",
+  "stem": "All of the followings are responsible for Right shifting of O2 saturation curve; except:",
   "options": [
-    "Obesity",
-    "Hypehyroidism",
-    "Feeding",
-    "Exercise"
+    "Hypoxia",
+    "Hypocapnia",
+    "Increase temp",
+    "Increased 2,3 DPG"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The remaining options utilise energy. Basal metabolic rate and obesity The basal metabolic rate accounts for about 60 to 75% of the daily calorie expenditure by individuals. It is influenced by several factors. BMR typically declines by 1-2% per decade after age 20, mostly due to loss of fat-free mass, although the variability between individuals is high. Ref guyton and hall textbook of medical physiology 12/e pg843",
+  "explanationSummary": "HypocapniaThe factors shift the curve to the right:Increased CO2 (Bohr effect)Increased hydrogen ion (decrease pH)Increased temperatureIncreased 2,3-bisphosphoglycerate (2,3-BPG)Shifts in Hb-O2 dissociation curveStored blood loses 2, 3-bisphosphoglycerate, causing a left shift in the curve, while hypoxia stimulates the production of 2,3-bisphosphoglycerate, thereby causing a right shift.Extra MileRight shiftAcidCO2 Exercise2, 3-BPGAltitudeTemperatureMnemonics: ACE BATs right handed",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General physiology",
+    "title": "Respiratory System",
     "keyPoints": [
-      "The remaining options utilise energy.",
-      "Basal metabolic rate and obesity The basal metabolic rate accounts for about 60 to 75% of the daily calorie expenditure by individuals.",
-      "It is influenced by several factors."
+      "Key answer: Hypocapnia"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

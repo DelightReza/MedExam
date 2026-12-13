@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0840",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals In Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Which of the following is not an ionizing radiation:",
+  "options": [
+    "Mammography",
+    "MRI",
+    "Angiography",
+    "CT"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "MRIMammography* It is an imaging technique exclusive for the breast.* Mainly uses characteristic spectrum radiation originating from a molybdenum anode.* It is generally done in females above 35 years of age.MRI* Most commonly used magnet in MRI: Superconducting magnets.* Stronger the magnet better the image resolution.* MRI has no radiation exposure as X-rays are not involved.Angiography* With the advent of cross-sectional modalities it is not used often.* It can be used in some cases where vascular flow and other dynamic components are to be evaluated.CTComputed tomography is basically a fusion of two technologies:* Tomography: X-ray based imaging technique developed to acquire sectional image of the body.* Computers: Brought in to deal with the complex mathematical algorithms and iterations in the image reconstruction.As X-rays are use…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals In Radiology",
+    "keyPoints": [
+      "Key answer: MRI"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

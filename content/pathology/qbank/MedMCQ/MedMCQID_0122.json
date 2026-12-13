@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PATHOLOGY_0122",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "cardiovascular_system",
-  "topicName": "Cardiovascular system",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Causes of restrictive cardiomyopathy are -",
+  "stem": "S100 is a marker used in the diagnosis of all Except",
   "options": [
-    "Amyloid",
-    "Sarcoidosis",
-    "Storage disease",
-    "All of the above"
+    "Melanoma",
+    "Schwannoma",
+    "Histiocytoma",
+    "Basal cell cancer"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Restrictive cardiomyopathy is characterised by a primary decrease in ventricular compliance , resulting in impaired ventricular filling during diastole. Restrictive cardiomyopathy can be idiopathic or associated with systemic disease that also happen to affect the myocardium for example radiation fibrosis, amyloidosis, sarcoidosis, or products of inborn errors of metabolism Robbins 9 th edition page no. 401",
+  "explanationSummary": "Acidic protein, 100% Soluble in ammonium sulfate at neutral pH (derivation of name) S100 protein family is multigenic group of nonubiquitous cytoplasmic EF-hand Ca2+-binding proteins, sharing significant structural similarities at both genomic and protein levels; S100 protein family has 24 known human members each coded by a separate gene; at least 19 on chromosome 1q21 Helps regulate cell contraction, motility, growth, differentiation, cell cycle progression, transcription and secretion Structurally similar to calmodulin",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cardiovascular system",
+    "title": "General pathology",
     "keyPoints": [
-      "Restrictive cardiomyopathy is characterised by a primary decrease in ventricular compliance , resulting in impaired ventricular filling during diastole."
+      "Key answer: Basal cell cancer"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

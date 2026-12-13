@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10019",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is involved in tumor metastasis cascade?",
+  "options": [
+    "Fibronectin",
+    "E-Cadherin",
+    "Type IV collagenase",
+    "Tyrosine kinase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The 4 steps involved in tumor metastatic cascade are loosening of tumor cells, local degradation of the basement membrane and interstitial connective tissue, changes in attachment of tumor cells to ECM proteins and locomotion. E cadherins acts as intercellular glues and they can transmit antigrowth signals by sequestering beta catenin. The first step in tumor metastatic cascade is loosening of tumor cells. In this, the function of E cadherin is lost either by mutational inactivation of E cadherin genes, by activation of beta catenin genes, or by inappropriate expression of the SNAIL and TWIST transcription factors which suppresses E cadherin expression. Ref: Robbins Basic Pathology edited by Vinay Kumar page 194.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "E cadherins acts as intercellular glues and they can transmit antigrowth signals by sequestering beta catenin.",
+      "The first step in tumor metastatic cascade is loosening of tumor cells.",
+      "Ref: Robbins Basic Pathology edited by Vinay Kumar page 194."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

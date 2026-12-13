@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OBGYN_0177",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
+  "topicId": "ovarian_hyperstimulation_syndrome_ohss",
+  "topicName": "Ovarian Hyperstimulation Syndrome (OHSS)",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "HARD",
@@ -14,21 +14,21 @@
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "Cryosurgery is used in treatment of cervical intraepithelial neoplasia. It is appropriate in all except",
+  "stem": "All are true about pathogenesis of Ovarian Hyperstimulation Syndrome, EXCEPT?",
   "options": [
-    "Transformation zone lying entirely on ectocervix.",
-    "Smooth cervical surface without deep crevices.",
-    "Cervical intraepithelial neoplasia -3.",
-    "CIN limited to two quadrants of the cervix."
+    "Due to ovarian enlargement and fragility",
+    "Increase in intravascular volume",
+    "Role of VEGF and inflammatory cytokines",
+    "Secondary to infeility treatment"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Cryosurgery is generally not favoured for treatment of CIN-3 due to higher rates of disease persistence following treatment, and lack of histologic specimen to exclude occult invasive cancer.",
+  "explanationSummary": "Symptoms of OHSS are the result of ovarian enlargement and fragility, extravascular fluid accumulation, and intravascular volume depletion (and not increase as stated in option b). Fluid shifts that accompany OHSS are due to increased protein-rich fluid secretion from the stimulated ovaries, increased renin and prorenin within follicular fluid, increased capillary permeability and VEGF",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "Ovarian Hyperstimulation Syndrome (OHSS)",
     "keyPoints": [
-      "Cryosurgery is generally not favoured for treatment of CIN-3 due to higher rates of disease persistence following treatment, and lack of histologic specimen to exclude occult invasive cancer."
+      "Symptoms of OHSS are the result of ovarian enlargement and fragility, extravascular fluid accumulation, and intravascular volume depletion (and not increase as stated in option b)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2627",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "translation",
+  "topicName": "Translation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "How many base pairs are encoded by a prokaryotic polypeptide of 250 amino acids?",
+  "options": [
+    "250 bp",
+    "500 bp",
+    "750 bp",
+    "1000 bp"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A prokaryotic DNA does not contain any introns and the base sequence is exactly collinear with the amino acid sequence of proteins. Each amino acid is represented by a 3 base codon, therefore 250 amino acid protein will require 750 base pairs (250 x 3 = 750).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Translation",
+    "keyPoints": [
+      "A prokaryotic DNA does not contain any introns and the base sequence is exactly collinear with the amino acid sequence of proteins.",
+      "Each amino acid is represented by a 3 base codon, therefore 250 amino acid protein will require 750 base pairs (250 x 3 = 750)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

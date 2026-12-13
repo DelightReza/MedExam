@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0088",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following drug is commonly used in treatment for cancer associated thromboembotismt",
+  "stem": "A paediatrician was called for attending a new born baby in the labour ward. The serum unconjugated bilirubin of this baby was 33 mg/dL. Which of the following drug taken by mother in late 3rd trimester may have lead to this problem?",
   "options": [
-    "Low molecular weight heparin",
-    "anti-thrombin III inhibitors",
-    "Direct Xainhibitors",
-    "Warfarin"
+    "Cotrimoxazole",
+    "Azithromycin",
+    "Ampicillin",
+    "Chloroquine"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Low molecular weight heparinCurrent guideline-endorsed therapy options for cancer-associated thrombosis include low molecularweight heparin (LMWH), unfractionated heparin (UFH), warfarin & fondaparinux.All current guidelines recommend LMWH for at least 3-6 months in cancer-associated VTE.",
+  "explanationSummary": "Bilirubin given in question is very high; Bilirubin binds to Albumin in blood, so when any drug displaces bilirubin from albumin, it can lead to increased free bilirubin. Cotrimoxazole is a combination of trimethoprim and sulfamethoxazole (a sulfonamide). Sulfonamides (acidic drugs) can displace bilirubin from albumin resulting in excessive free bilirubin. This can cross blood brain barrier in newborn babies which can cause Kernicterus; hence avoided in pregnancy.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: Low molecular weight heparin"
+      "Bilirubin given in question is very high; Bilirubin binds to Albumin in blood, so when any drug displaces bilirubin from albumin, it can lead to increased free bilirubin.",
+      "Cotrimoxazole is a combination of trimethoprim and sulfamethoxazole (a sulfonamide).",
+      "Sulfonamides (acidic drugs) can displace bilirubin from albumin resulting in excessive free bilirubin."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

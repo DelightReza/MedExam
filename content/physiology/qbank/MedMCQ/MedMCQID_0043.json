@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0043",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Weber-Fechner law related to:",
+  "stem": "Nutrients are mainly absorbed in:",
   "options": [
-    "Number of nerve Fibers",
-    "Number of muscle Fibers",
-    "Number of stimulus",
-    "Intensity of stimulus"
+    "Small intestine",
+    "Large intestine",
+    "Liver",
+    "Stomach"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Weber Fechner law: S = K x Log (I) S = sensory perception at coex K = constant (I) = intensity of stimulus at the periphery Perception felt about the intensity of stimulus changes with logarithmic scale of the actual intensity applied at the periphery. Related: Steven's power law S = K x (I)N Sensation felt is propoional to the nth power of intensity of stimulus applied i.e. perception changes as a power function of intensity.",
+  "explanationSummary": "Proteins, carbohydrates, fats and other nutritive substances like vitamins, and minerals are absorbed mostly in small intestine. In the small intestine, secondary active transport of Na+ is important in bringing about absorption of glucose, some amino acids, and other substances such as bile acids. Reference: GUYTON AND HALL TEXTBOOK OF MEDICAL PHYSIOLOGY, THIRTEENTH EDITION(INTERNATIONAL EDITION ) page no 464",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Related: Steven's power law S = K x (I)N Sensation felt is propoional to the nth power of intensity of stimulus applied i.e.",
-      "perception changes as a power function of intensity."
+      "Proteins, carbohydrates, fats and other nutritive substances like vitamins, and minerals are absorbed mostly in small intestine.",
+      "In the small intestine, secondary active transport of Na+ is important in bringing about absorption of glucose, some amino acids, and other substances such as bile acids.",
+      "Reference: GUYTON AND HALL TEXTBOOK OF MEDICAL PHYSIOLOGY, THIRTEENTH EDITION(INTERNATIONAL EDITION ) page no 464"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

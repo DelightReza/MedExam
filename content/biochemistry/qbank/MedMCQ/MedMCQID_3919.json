@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3919",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A sample of human DNA is subjected to increasing temperature until major portion of the sample melts. A small portion of the DNA requires even higher temperature compared to rest of the sample. This may be having higher content of",
+  "options": [
+    "Adenine and guanine",
+    "Cytosine and guanine",
+    "Cytosine and thymine",
+    "Adenine and thymine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "C and G have three hydrogen bonds compared to A and T which have two hydrogen bonds. Hence C-G base pair rich, DNA has high melting temperature.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "C and G have three hydrogen bonds compared to A and T which have two hydrogen bonds.",
+      "Hence C-G base pair rich, DNA has high melting temperature."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

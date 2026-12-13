@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1381",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Greater than a single codon coding for same amino acid is known by the term?",
+  "options": [
+    "Degeneracy",
+    "Transcription",
+    "Universality",
+    "Frame shift mutation"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "More than one codon coding for same amino acid is known as degeneracy. The third nucleotide in a codon is less impoant than the first two in determining the specific amino acid to be incorporated, and this accounts for most of the degeneracy of the code. Genetic codon is unambiguous which means a specific codon indicates only a single amino acid. Out of 64 possible codons 3 are termed as nonsense codons and they do not code for amino acids. Remaining 61 codons code for 20 naturally occuring amino acids.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "More than one codon coding for same amino acid is known as degeneracy.",
+      "The third nucleotide in a codon is less impoant than the first two in determining the specific amino acid to be incorporated, and this accounts for most of the degeneracy of the code.",
+      "Genetic codon is unambiguous which means a specific codon indicates only a single amino acid."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

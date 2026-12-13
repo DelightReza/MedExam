@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_2342",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "Which of the following statements about creatinine clearance test is true:",
+  "options": [
+    "Creatinine clearance test is the most accurate / gold standard test for assessing GFR",
+    "Creatinine clearance may overestimate the actual GFR as renal function declines",
+    "Creatinine clearance may underestimate the actual GFR as renal function declines",
+    "Creatinine clearance is more accurate than Inulin clearance in estimating GFR"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is B (Creatinine clearance may overestimate the actual GFR as renal function declines) Creatinine clearance may overestimate the GFR as renal function declines, since secretion of creatinine from tubular cells is increased as renal function declines (when GFR decreases). Creatinine is an endogenous metabolite that is freely. filtered by the glomerulus but is also actively secreted by the proximal tubular cells into the renal tubules in very small amounts. In the steady state such 'Secretion' of creatinine into the tubules is minimal, however as GFR falls creatinine secretion is increased. Creatinine clearance thus over estimates the actual GFR especially in conditions with mild to moderate reductions in GFR. Inulin is still considered the 'Gold standard' test for assessing GFR.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Creatinine is an endogenous metabolite that is freely.",
+      "filtered by the glomerulus but is also actively secreted by the proximal tubular cells into the renal tubules in very small amounts.",
+      "In the steady state such 'Secretion' of creatinine into the tubules is minimal, however as GFR falls creatinine secretion is increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

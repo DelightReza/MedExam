@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_5124",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "git",
+  "topicName": "GIT",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 40 years old male patient presented to surgery OPD with history of serous discharge from an external opening located in perianal region(posterior openings). On examination, the location of external opening was at 4'O clock position. What is the location of internal opening?",
+  "options": [
+    "3'O clock",
+    "4'O clock",
+    "5'O clock",
+    "6'O clock"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Goodsall's Rule: Anterior openings - Straight tracks - Location of external & internal openings are in the same position. Eg: Location of external opening is 1'0 clock position the location of internal opening is also at 1'0 clock position Posterior openings - Curved tracks - Location of external & internal opening - Not same - Eg: External opening - 4,5,6,7,8,'O clockInternal opening - 6'O clock position Exceptions 1. Multiple external openings: - Posterior rule is applied - Internal opening - posteriorly in midline 2. Location of external opening > 3cms from anal verge: - Posterior rule will be applied",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "GIT",
+    "keyPoints": [
+      "Goodsall's Rule: Anterior openings - Straight tracks - Location of external & internal openings are in the same position.",
+      "Multiple external openings: - Posterior rule is applied - Internal opening - posteriorly in midline 2.",
+      "Location of external opening > 3cms from anal verge: - Posterior rule will be applied"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

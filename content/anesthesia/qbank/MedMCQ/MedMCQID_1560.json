@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1560",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "intravenous_anesthetic_agents",
+  "topicName": "Intravenous Anesthetic Agents",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following statements are true with relation to anesthesia and obesity except?",
+  "options": [
+    "The induction dose of propofol is given according to lean body weight",
+    "Dose of succinyl choline is increased in obese patient",
+    "There is prolonged effect of vecuronium in obese patient if given according to total body weight",
+    "The maintenance dose of propofol is given according to total body weight"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "General pharmacokinetic principles dictates, with ceain exceptions that drug dosing should take into consideration the volume of distribution for administration of the loading dose, and the clearance for the maintenance dose. A drug that is mainly distributed to lean-tissues should have the loading dose calculated on the basis of LBW. If the drug is equally distributed between adipose and lean tissues, dosing should be calculated on the basis of TBW. For maintenance, a drug with similar clearance values in both obese and non-obese individual should have the maintenance dose according to LBW. However the drug whose clearances increase with obesity should have maintenance dose calculated according to TBW.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Intravenous Anesthetic Agents",
+    "keyPoints": [
+      "A drug that is mainly distributed to lean-tissues should have the loading dose calculated on the basis of LBW.",
+      "If the drug is equally distributed between adipose and lean tissues, dosing should be calculated on the basis of TBW.",
+      "For maintenance, a drug with similar clearance values in both obese and non-obese individual should have the maintenance dose according to LBW."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,38 +2,37 @@
   "qid": "MedMCQID_MICROBIOLOGY_0114",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All cause viral hepatitis except -",
+  "stem": "A patient presents with diarrhoea. analysis of stool on wet mount shows mobile protozoa without RBCs and pus cells. The diagnosis is -",
   "options": [
-    "Measles",
-    "EBV",
-    "Rhinovirus",
-    "Reovirus"
+    "Balantidium coil",
+    "Giardiasis",
+    "Trichomonas hominis",
+    "Entamoeba histolytica"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Rhinovirus Impoant viruses causing hepatitis:? 1) Hepatotropic viruses : HAV, HBV, HCV, HD V, HEV. 2) Herpes viruses : CMV, EBV, HSV-1, VZV. 3) Flaviviruses : Yellow fever, dengue fever. 4) Filoviruses : Marburg virus, Ebola virus. 5) Occasinal causes Measles virus, adenovirus, Echoviruses, Coxsackieviruses, influenza virus, parvoviruses, reoviruses, mumps virus.",
+  "explanationSummary": "Giardiasis . Mobile protozoa with absence of RBC's and pus cells in stools in a patient with diarrhoea suggests giardiasis. . In balantidum cob and entomoeba histolytica infections, pus cells and RBC's will be present in stools. Trichomonas hominis is considered as non-pathogenic",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Rhinovirus Impoant viruses causing hepatitis:?",
-      "1) Hepatotropic viruses : HAV, HBV, HCV, HD V, HEV.",
-      "2) Herpes viruses : CMV, EBV, HSV-1, VZV."
+      "Mobile protozoa with absence of RBC's and pus cells in stools in a patient with diarrhoea suggests giardiasis.",
+      "In balantidum cob and entomoeba histolytica infections, pus cells and RBC's will be present in stools.",
+      "Trichomonas hominis is considered as non-pathogenic"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

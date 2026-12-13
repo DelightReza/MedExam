@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4915",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the BMI of a 46 year old man with a weight of 98kg for a height of 175cms?",
+  "options": [
+    "28",
+    "32",
+    "36",
+    "40"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Body mass index is defined as the individual's body weight divided by the square of his or her height. BMI = weight (kg)/(height (m))2 = 98/(1.75)2 = 32 WHO criteria for Obesity: Category Body Mass Index Underweight Normal weight Overweight Obesity class I Obesity class II Obesity class III < 18.5 18.5-24.9 25-29.9 30.0-34.9 35.0-39.9 > 40",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Body mass index is defined as the individual's body weight divided by the square of his or her height."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

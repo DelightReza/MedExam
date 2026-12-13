@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1558",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True regarding 2nd degree hea block:",
+  "options": [
+    "It is complete hea block",
+    "It gives rise to idioventricular rhythm",
+    "It is responsible for Stokes-Adam's syndrome",
+    "The ventricular rate is slower than the atrial rate."
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In 2nd degree hea block - some of the SA nodal impulses do reach the ventricles whereas some are not able to reach the ventricles. Consequently, ventricular rate is slower than the atrial rate. 3rd degree hea block is called the complete hea block, when no impulse from SA node reaches the ventricles. Since ventricles remain quiescent for a while, it results in dizziness followed by syncope - Stokes Adam's syndrome.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "In 2nd degree hea block - some of the SA nodal impulses do reach the ventricles whereas some are not able to reach the ventricles.",
+      "Consequently, ventricular rate is slower than the atrial rate.",
+      "3rd degree hea block is called the complete hea block, when no impulse from SA node reaches the ventricles."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

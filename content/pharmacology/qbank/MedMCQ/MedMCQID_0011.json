@@ -2,37 +2,36 @@
   "qid": "MedMCQID_PHARMACOLOGY_0011",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "aiims_2018",
   "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Dapsone is used for treatment of bacterial and fungal infections as well as for immunomodulatory actions. What is mechanism of dapsone for these indication?",
+  "stem": "Adverse effects of salbutamol are all except",
   "options": [
-    "Inhibition of cell wall synthesis",
-    "Inhibition of ergosterol in cell membranes",
-    "Inhibition of protein synthesis",
-    "Competition with PABA in folic acid synthesis"
+    "Tremors",
+    "Tachycardia",
+    "Hypoglycemia",
+    "Hypokalemia"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Sulfonamides (including Dapsone and PAS) : Competitively inhibit folic acid synthase enzyme as these are PABA analogues. Trimethoprim, Pyrimethamine : Inhibit Dihydro folate reductase enzyme (DHFRase). Inhibition of ergosterol in cell membrane (in fungus and leishmania): Amphotericin B.",
+  "explanationSummary": "Salbutamol is a beta 2 agonist. Adverse effects of beta 2 agonists: Tremors Tachycardia Tolerance Hypokalemia (by enhancing potassium uptake into muscles) Hypoxia Hyperglycemia (by stimulating glycogenolysis and gluconeogenesis) Note: Tolerance occurs to only long acting beta 2 agonists .",
   "distractorExclusions": [],
   "pearl": {
     "title": "AIIMS 2018",
     "keyPoints": [
-      "Sulfonamides (including Dapsone and PAS) : Competitively inhibit folic acid synthase enzyme as these are PABA analogues.",
-      "Trimethoprim, Pyrimethamine : Inhibit Dihydro folate reductase enzyme (DHFRase).",
-      "Inhibition of ergosterol in cell membrane (in fungus and leishmania): Amphotericin B."
+      "Salbutamol is a beta 2 agonist."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

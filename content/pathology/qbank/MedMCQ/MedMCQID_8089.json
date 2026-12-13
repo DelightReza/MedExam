@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8089",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "stomach",
+  "topicName": "Stomach",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35-year-old man undergoes gastrectomy for gastric carcinoma. Gross examination of the resected stomach reveals diffuse thickening without a discrete mass lesion. Microscopic exam shows an infiltration of signet-ring cells dispersed singly. Family history reveals that his father had a similar cancer at a young age. What gene is most likely to be mutated in this patient and his father?",
+  "options": [
+    "APC",
+    "CDH1",
+    "PMS2",
+    "p53"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "- Mutation in CDH1, the gene encoding the cellular adhesion protein E-cadherin. - E-cadherin mutations account for a significant propoion of familial gastric cancers and Lobular carcinoma of the breast. OTHER OPTIONS: - APC is mutated in the majority of colorectal adenocarcinomas & intestinal type of gastric cancer. - MSH2 and PMS2 are both mismatch repair genes are mutated in Lynch syndrome - p53 is mutated in Li Fraumeni syndrome.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Stomach",
+    "keyPoints": [
+      "- Mutation in CDH1, the gene encoding the cellular adhesion protein E-cadherin.",
+      "- E-cadherin mutations account for a significant propoion of familial gastric cancers and Lobular carcinoma of the breast.",
+      "OTHER OPTIONS: - APC is mutated in the majority of colorectal adenocarcinomas & intestinal type of gastric cancer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

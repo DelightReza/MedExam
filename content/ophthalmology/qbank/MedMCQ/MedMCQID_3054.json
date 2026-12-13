@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_3054",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Arden Index is related to which of the following investigation?",
+  "options": [
+    "Perimetry",
+    "EOG (Electrooculogram)",
+    "ERG (Electroretinogram)",
+    "VER (Visual Evoked response)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Arden index is the ratio of the minimum amplitude during dark adaptation (dark trough) to the maximum during light exposure (light peak). A value greater than 1.8 is considered as normal. EOG reflects the presynaptic function of the retina, so any disease which interfere with the functional interplay between the retinal pigment epithelium and the photoreceptor will produce an abnormal or absent light rise in EOG. EOG is affected in retinitis pigmentosa, vitamin A deficiency, retinal detachment and toxic retinopathies. Ref: Ophthalmology by A.K Khurana, 4th edition, page 488-90.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "Arden index is the ratio of the minimum amplitude during dark adaptation (dark trough) to the maximum during light exposure (light peak).",
+      "A value greater than 1.8 is considered as normal.",
+      "EOG is affected in retinitis pigmentosa, vitamin A deficiency, retinal detachment and toxic retinopathies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

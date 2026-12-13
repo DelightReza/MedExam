@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSYCHIATRY_1285",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psychiatry",
+  "topicId": "psychiatry_high_yield",
+  "topicName": "Psychiatry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 33-year-old woman comes to the physician because of a 3-day history of dry cough and low-grade fever. Four months ago, she was diagnosed with major depressive disorder and staed treatment with fluoxetine. Physical examination shows no abnormalities. A diagnosis of upper respiratory infection is made and medication is prescribed to relieve her symptoms. A drug with which of the following mechanisms of action should be avoided in this patient?",
+  "options": [
+    "Inhibition of NMDA glutamate receptors",
+    "Inhibition of H1 receptors",
+    "Disruption of mucoid disulfide bonds",
+    "Stimulation of a-adrenergic receptors"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Dextromethorphan, an antitussive with serotonergic effects, increases the risk of life-threatening serotonin syndrome in patients taking fluoxetine.Dextromethorphan is an NMDA glutamate receptor antagonist that desensitizes the medullary cough center to signaling from cough receptors in the respiratory tract. It is also a serotonin receptor agonist and has nonspecific serotonin-norepinephrine reuptake inhibitor effects. For this reason, it increases the risk of serotonin syndrome when combined with other serotonergic drugs (e.g., fluoxetine) and should be avoided in this patient.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psychiatry High-Yield",
+    "keyPoints": [
+      "It is also a serotonin receptor agonist and has nonspecific serotonin-norepinephrine reuptake inhibitor effects.",
+      "For this reason, it increases the risk of serotonin syndrome when combined with other serotonergic drugs (e.g., fluoxetine) and should be avoided in this patient."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

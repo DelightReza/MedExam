@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0129",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "parasitology",
+  "topicName": "parasitology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following \"oncogenic viruses\" is so far not shown to be (oncogenic) in man -",
+  "stem": "Loeffler&;s syndrome occurs in all except",
   "options": [
-    "Hepatitis B virus",
-    "Epstein - Barr virus",
-    "Herpes simplex Type 2",
-    "Adenovirus"
+    "Toxocara",
+    "Stongyloides",
+    "Ascaris",
+    "Giardia"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Adenovirus . Adenovirus type 12 and 18 produce sarcoma when inoculated into baby hamsters. . However there is no evidence at all relating adenoviruses to natural malignancy in human or animals. . All other viruses given in option are oncogenic in man.",
+  "explanationSummary": "*Giardia lamblia -intestinal flagellate,causing intestinal infection. *Loeffler syndrome- inflammatory and hypersensitivity reaction in the lungs lead to cough ,fever, dyspnoea and eosinophilia *toxocara causes visceral larva migrans . ref:Baveja textbook of parasitology 3rd edition.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "parasitology",
     "keyPoints": [
-      "Adenovirus type 12 and 18 produce sarcoma when inoculated into baby hamsters.",
-      "However there is no evidence at all relating adenoviruses to natural malignancy in human or animals.",
-      "All other viruses given in option are oncogenic in man."
+      "*Giardia lamblia -intestinal flagellate,causing intestinal infection.",
+      "*Loeffler syndrome- inflammatory and hypersensitivity reaction in the lungs lead to cough ,fever, dyspnoea and eosinophilia *toxocara causes visceral larva migrans .",
+      "ref:Baveja textbook of parasitology 3rd edition."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8028",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "About autoimmune pancreatitis: a) It is associated with other autoimmune disorders b) Obstructive jaundice is a feature c) Elevated serum IGM 4 is a marker d) Distinct enlargement of the head of pancreas in CT abdomen e) Glucocoicoids are effective in alleting symptoms",
+  "options": [
+    "b,c,d,e - True & a-False",
+    "c,d,e-True & a,b-False",
+    "a,e-True & b,c,d-False",
+    "a,b,d, e-True & c-False"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Elevated IgG4 is a marker of autoimmune pancreatitis. 50-75 patients presents with obstructive jaundice. Steroids are effective in treatment. CT showed diffuse enlargement, focal enlargement and distinct enlargement of the head of the pancreas. MRCP reveals strictures in the bile duct. Ref: Harrisons , Edition 18 , Page - 2644",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Elevated IgG4 is a marker of autoimmune pancreatitis.",
+      "50-75 patients presents with obstructive jaundice.",
+      "Steroids are effective in treatment."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

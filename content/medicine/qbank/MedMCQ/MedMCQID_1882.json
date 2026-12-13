@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_1882",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 77-year-old woman is brought to the emergency room because of symptoms of nonspecific abdominal discomfort. She has no anorexia, fever, chills, or weight loss. On physical examination, the vital signs are normal, the abdomen is soft and nontender with no masses or organomegaly palpated. Abdominal x-rays show lots of stool in the colon, but no free air or air- fluid levels. Laboratory investigations reveal an amylase of 150 U/L (25-125 U/L), and the rest of her biochemistry and complete blood count are normal. Which of the following conditions can cause a false-positive elevation in the serum amylase?",
+  "options": [
+    "maturity-onset diabetes mellitus (DM)",
+    "gastric ulcer",
+    "renal failure",
+    "sulfonamide therapy"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Amylase accumulates in the setting of renal failure, and thus becomes a less-valuable diagnostic test (false positive). Numerous other conditions involving the pancreas, the gut, and the salivary glands can raise amylase levels. Sulfonamides cause pancreatitis; therefore, an elevated amylase is not confusing, but rather a useful test for pancreatitis in patients taking the drug. Morphine can elevate amylase levels in the absence of pancreatitis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "G.I.T.",
+    "keyPoints": [
+      "Amylase accumulates in the setting of renal failure, and thus becomes a less-valuable diagnostic test (false positive).",
+      "Numerous other conditions involving the pancreas, the gut, and the salivary glands can raise amylase levels.",
+      "Sulfonamides cause pancreatitis; therefore, an elevated amylase is not confusing, but rather a useful test for pancreatitis in patients taking the drug."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

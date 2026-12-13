@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2121",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "blood_physiology",
+  "topicName": "Blood Physiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 24-year-old man came to the emergency depament with a broken leg. A blood test revealed his WBC count to be 22 x 103/ml. Five hours later, a second blood test revealed values of 7 x 103/ml. What is the cause of the increased WBC count in the first test?",
+  "options": [
+    "Increased production of WBCs by the bone marrow",
+    "Release of pre-formed, mature WBCs into the circulation",
+    "Decreased destruction of WBCs",
+    "Increased production of selectins"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The majority of WBCs are stored in the bone marrow, waiting for an increased level of cytokines to stimulate their release into the circulation. However, trauma to bone can result in a release of WBCs into the circulation. This increase in WBC count is not primarily due to any inflammatory response, but instead is attributed to mechanical trauma and associated stress responses.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood Physiology",
+    "keyPoints": [
+      "The majority of WBCs are stored in the bone marrow, waiting for an increased level of cytokines to stimulate their release into the circulation.",
+      "However, trauma to bone can result in a release of WBCs into the circulation.",
+      "This increase in WBC count is not primarily due to any inflammatory response, but instead is attributed to mechanical trauma and associated stress responses."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

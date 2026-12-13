@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7961",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "immunity",
+  "topicName": "Immunity",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "During heterosexual intercourse, seminal fluid containing HIV contacts vaginal squamous mucosa. Cells capture virions and transport the virus via lymphatics to regional lymph nodes. Within the germinal centers of these lymph nodes, the virions infect CD4+ lymphocytes and proliferate, causing CD4+ cell lysis with release of more virions, which are taken up on the surface of cells having Fc receptors, allowing continued infection by HIV of more CD4+ cells passing through the nodes. Which of the following types of cells is most likely to capture HIV on its surface via Fc receptors?",
+  "options": [
+    "B lymphocyte",
+    "CD8+ cytotoxic lymphocyte",
+    "Follicular dendritic cell",
+    "Natural Killer cell"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Dendritic cells are a form of antigen-presenting cell. Dendritic cells in epithelia are known as Langerhans cells, and those within germinal centers are called follicular dendritic cells (FDCs). The FDCs may become infected but not killed by HIV. They have cell surface Fc receptors that capture antibody-coated HIV virions through the Fc portion of the antibody. These virions attached to the FDCs can infect passing CD4+ lymphocytes. Dendritic cells elaborate type I interferons that up-regulate antiviral proteins in neighboring cells. B cells are a component of humoral immunity, and antibody to HIV does not serve a protective function, but allows serologic detection of infection. CD8+ cells are cytotoxic lymphocytes that lack the receptor necessary for infection by HIV.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunity",
+    "keyPoints": [
+      "Dendritic cells are a form of antigen-presenting cell.",
+      "Dendritic cells in epithelia are known as Langerhans cells, and those within germinal centers are called follicular dendritic cells (FDCs).",
+      "The FDCs may become infected but not killed by HIV."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

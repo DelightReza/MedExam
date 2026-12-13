@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0362",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following drugs act by increasing the secretion of insulin except?",
+  "options": [
+    "Exenatide",
+    "Saxagliptin",
+    "Rosiglitazone",
+    "Glipizide"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Exenatide ->GLP-1 analogue - incretin which release insulin. S/E: Pancreatitis Saxagliptin -> DPP4 inhibitor which inhibit the metabolism of GLP-1, therefore increase insulin. Rosiglitazone acts PPAR gamma receptor. Reverse insulin resistance, associated with increase cardiovascular risk, Fluid retention,edema, anemia, weight gain, macular edema,bone fractures in women Glipizide is a sulfonylurea that increase release of insulin",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "Exenatide ->GLP-1 analogue - incretin which release insulin.",
+      "S/E: Pancreatitis Saxagliptin -> DPP4 inhibitor which inhibit the metabolism of GLP-1, therefore increase insulin.",
+      "Rosiglitazone acts PPAR gamma receptor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

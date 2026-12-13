@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0143",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "endocrine_system",
-  "topicName": "Endocrine System",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following hormone doesn't use the adenylyl cyclase-cAMP as a second messenger ?",
+  "stem": "True regarding respiratory centre",
   "options": [
-    "TSH",
-    "Epinephrine",
-    "Insulin",
-    "Glucagon"
+    "Directly simulated by fall in PaO2",
+    "Connected with cardiac center",
+    "Inhibited during swallowing",
+    "Situated in midbrain"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Hormones That Use the Adenylyl Cyclase-cAMP as Second Messenger System Adrenocoicotropic hormone (ACTH) Angiotensin II (epithelial cells) Calcitonin Catecholamines (b receptors) Coicotropin releasing hormone (CRH) Follicle-stimulating hormone (FSH) Glucagon Growth hormone releasing hormone (GHRH) Human chorionic gonadotropin (hCG) Luteinizing hormone (LH) Parathyroid hormone (PTH) Secretin Somatostatin Thyroid-stimulating hormone (TSH) Vasopressin (V2 receptor, epithelial cells) Insulin acts on tyrosine kinase receptor pathway.",
+  "explanationSummary": "The respiratory center is located in the medulla oblongata and is involved in the minute-to-minute control of breathing. Unlike the cardiac system, respiratory rhythm is not produced by a homogeneous population of pacemaker cells Ref: guyton and hall textbook of medical physiology 12 edition page number: 371,372,373",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrine System",
+    "title": "Respiratory system",
     "keyPoints": [
-      "Key answer: Insulin"
+      "The respiratory center is located in the medulla oblongata and is involved in the minute-to-minute control of breathing.",
+      "Unlike the cardiac system, respiratory rhythm is not produced by a homogeneous population of pacemaker cells Ref: guyton and hall textbook of medical physiology 12 edition page number: 371,372,373"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

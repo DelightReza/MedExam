@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7171",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You are performing explorative laparotomy after a penetrating abdominal injury. The surgery is prolonged and you suspect heavy blood loss. Which of the following will give you the best understnding of the actual blood loss?",
+  "options": [
+    "Checking for pallor",
+    "Volume in suction bottles & increase in weight of swabs",
+    "Cardiac output by thermodilution method",
+    "Transesophageal Doppler"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Here the Gravimetric method gives the best estimation of blood loss. The weights of the swabs after use are subtracted from the dry weight of the swabs and this is added to the volume of blood collected in the suction bottles and/or drains. Ref: Bailey and Love, 24th Edition, Page 61.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Here the Gravimetric method gives the best estimation of blood loss.",
+      "The weights of the swabs after use are subtracted from the dry weight of the swabs and this is added to the volume of blood collected in the suction bottles and/or drains.",
+      "Ref: Bailey and Love, 24th Edition, Page 61."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,33 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0116",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "endocrine_system",
-  "topicName": "Endocrine System",
+  "topicId": "ultrasonography_ct_and_mri",
+  "topicName": "Ultrasonography, CT, and MRI",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "ACRTI-RADS scan for thyroid nodule characteristics include all except:",
+  "stem": "An absolute contraindication of MRI is:",
   "options": [
-    "Margin",
-    "Echogenicity",
-    "Vascularity",
-    "Shape"
+    "Automatic Cardioverter-defibrillators",
+    "Prosthetic cardiac valves",
+    "Insulin pump",
+    "Cochlear implants"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "VascularityColl Radiol 2017 May, 14(5), Page 587-595ACR TI-RADS is a reporting system for thyroid nodules on ultrasound proposed by the American College of Radiology.It is based on the following characteristic of the lesion:CompositionEchogenicityShapeMarginEchogenic fociRecommendationsTR1: No FNAC requiredTR2: No FNAC requiredTR3: >=1.5 cm follow up, >=2.5 cm FNACFollow up: 1, 3 and 5 yearsTR4: >=1.0 cm follow up, >=1.5 cm FNACFollow up: 1,2,3 and 5 yearsTR5: >=0.5 cm follow up, >=1.0 cm FNACAnnual follow up for up to 5 years",
+  "explanationSummary": "Automatic Cardioverter-defibrillators MR is considered among the safest imaging modalities for patients, even at very high field strengths, more than 3-4 tesla. But Ferromagnetic objects under magnetic field can be vulnerable to 4 adverse effects: Movement (causing structural injury), Current conduction (potentially causing electrical shock), Heating (possibly causing bum injury), and Artifact generation Serious injuries can be caused by attraction of ferromagnetic objects into the magnet, which would act as missiles if brought too close to the magnet. Ferromagnetic implants, such as aneurysm clips, may torque (turn or twist) due to the magnetic field, causing damage to vessels and even death. Metallic foreign bodies in the eye have moved and caused intraocular hemorrhage.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrine System",
+    "title": "Ultrasonography, CT, and MRI",
     "keyPoints": [
-      "Key answer: Vascularity"
+      "Automatic Cardioverter-defibrillators MR is considered among the safest imaging modalities for patients, even at very high field strengths, more than 3-4 tesla.",
+      "Ferromagnetic implants, such as aneurysm clips, may torque (turn or twist) due to the magnetic field, causing damage to vessels and even death.",
+      "Metallic foreign bodies in the eye have moved and caused intraocular hemorrhage."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

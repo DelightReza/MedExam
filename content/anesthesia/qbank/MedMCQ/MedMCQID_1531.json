@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1531",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anesthesia",
+  "topicName": "General Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Bispectral index is used in?",
+  "options": [
+    "To know the potency of general anesthesia",
+    "To know the speed of induction",
+    "To monitor the depth of general anesthesia",
+    "None of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "To monitor the depth of general anesthesia Bispectal Index* It is the first scientifically validated and commercially available monitor to check depth of anesthesia.* It utilizes many parameters like EEG signals, eye blinks etc to calculate a score.* A score of 45-60 is considered as adequate depth (score of 100 is for fully awake state and O for completely silent brain).BIS valueInterpretation80-100Awake60-80Moderate sedation40-60General anesthesia (no awareness)<40Deep anesthesia",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Anesthesia",
+    "keyPoints": [
+      "Key answer: To monitor the depth of general anesthesia"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

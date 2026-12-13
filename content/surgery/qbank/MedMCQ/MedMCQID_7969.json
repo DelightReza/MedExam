@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7969",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In the study of enzymes, a sigmoidal plot of substrate concentration () versus reaction velocity (V) may indicate which of the following?",
+  "options": [
+    "Michaelis-Menten kinetics",
+    "Competitive inhibition",
+    "Noncompetitive inhibition",
+    "Cooperative bindings"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cooperative bindings Allosteric enzymes, unlike simpler enzymes, do not obey Michaelis-Menten kinetics. Often, one active site of an allosteric enzyme molecule can positively affect another active site in the same molecule. This leads to cooperativity and sigmoidal enzyme kinetics in a plot of versus . The terms competitive inhibition and noncompetitive inhibition apply to Michaelis-Menten kinetics and not to allosteric enzymes. Allosteric Regulation i. Allosteric enzyme has one catalytic site where the substrate binds and another separate allosteric site where the modifier binds (allo= other) ii. Allosteric and substrate binding sites may or may not be physically adjacent. iii.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Cooperative bindings Allosteric enzymes, unlike simpler enzymes, do not obey Michaelis-Menten kinetics.",
+      "Often, one active site of an allosteric enzyme molecule can positively affect another active site in the same molecule.",
+      "This leads to cooperativity and sigmoidal enzyme kinetics in a plot of versus ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

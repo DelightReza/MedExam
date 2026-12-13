@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6620",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "At equilibrium the concentrations of Cl- inside and outside a cell are 8 mmol/L and 120 mmol/L, respectively. The equilibrium potential for Cl- at 37oC is calculated to be (NOT RELATED)",
+  "options": [
+    "+4.07 mV",
+    "-4.07 mV",
+    "+71.7 mV",
+    "-71.7 mV"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Nernst equation Ei - Eo = 61/-1 x log10 120/8 = -61 x 1.176 = -71.7 mV inside the cell. Note that for Cl-, the value for z (valence) is -1",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Nernst equation Ei - Eo = 61/-1 x log10 120/8 = -61 x 1.176 = -71.7 mV inside the cell.",
+      "Note that for Cl-, the value for z (valence) is -1"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PHARMACOLOGY_0042",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A patient of septic shock was given intravenous norepinephrine. The response to this drug is best checked by:",
+  "stem": "Which of the following cause an increase in ACh release from the presynaptic neuron?",
   "options": [
-    "Increase in hea rate",
-    "Decrease in hea rate",
-    "Increase in mean aerial pressure",
-    "Decreased renal perfusion and reduced urine output"
+    "Blocking calcium channels on presynaptic",
+    "Blocking chloride channel on presynaptic",
+    "Blocking Na channel",
+    "Blocking K channels"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Increase in mean aerial pressureNoradrenaline is a powerful peripheral vasoconstrictor and inotrope and used in patients of septic shock and cardiogenic shock. Noradrenaline causes peripheral vasoconstriction thereby increasing diastolic blood pressure as well as venous return. The increase in diastolic blood pressure and systolic blood pressure can increase mean aerial pressure (MAP) which is the therapeutic outcome expected in any septic shock patient as a response to vasopressor.",
+  "explanationSummary": "Blocking K channels* Potassium channel blocker will cause an increase in ACh release from the presynaptic neuron.* Blockade of presynaptic potassium channels promotes activation of voltage-gated calcium channels leading to the increased release of acetylcholine in the neuromuscular junction. Aminopyridines used in the treatment of Lambe-Eaton myasthenic syndrome acts by this mechanism and improves the muscle strength in the patients",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Increase in mean aerial pressureNoradrenaline is a powerful peripheral vasoconstrictor and inotrope and used in patients of septic shock and cardiogenic shock.",
-      "Noradrenaline causes peripheral vasoconstriction thereby increasing diastolic blood pressure as well as venous return."
+      "Aminopyridines used in the treatment of Lambe-Eaton myasthenic syndrome acts by this mechanism and improves the muscle strength in the patients"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

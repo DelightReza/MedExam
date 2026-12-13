@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5908",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When gentamicin is given , its half life is 2-3 hours but it accumulates in kidney and its half life is prolonged to 53 hour. This half life is called as:",
+  "options": [
+    "Secondary half life",
+    "Terminal half life",
+    "Zero order half life",
+    "First order half life"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Terminal half life: With prolonged dosing (or with high drug concentrations), a drug may penetrate beyond the central compament into \"deep\" or secondary body compaments that equilibrate only slowly with the plasma. When the infusion or dosing stops, the drug will be initially cleared from plasma as expected but will eventually drop to a point at which net diffusion from the secondary compaments begins, and this slow equilibration will produce a prolongation of the half-life of the drug, referred to as the terminal half-life.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "Key answer: Terminal half life"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7317",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is used to prevent recurrence of this rhythm disorder?",
+  "options": [
+    "Catheter ablation",
+    "Adenosine",
+    "Synchronized Defibrillation with 120 Joules biphasic",
+    "Non synchronised DC Shock 200 Joules biphasic"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ECG shows hea rate of 200/min with narrow complex tachycardia. There is global segment depression and hidden P waves which is a feature of Paroxysmal Supraventricular tachycardia. Choice A is the answer as Catheter ablation will be used to prevent recurrence of such episodes. For example, in AVN, the slow pathway is ablated, which prevents the reentry cycle Choice B is used for chemical cardioversion in case of PSVT Choice C is used for electrical cardioversion in case of PSVT Choice D is used for Ventricular fibrillation and pulseless VT.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "ECG shows hea rate of 200/min with narrow complex tachycardia.",
+      "There is global segment depression and hidden P waves which is a feature of Paroxysmal Supraventricular tachycardia.",
+      "Choice A is the answer as Catheter ablation will be used to prevent recurrence of such episodes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

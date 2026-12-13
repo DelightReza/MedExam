@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6516",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Benzopyrene change to carcinogen in animal occurs due to all except-",
+  "options": [
+    "Epoxide formation",
+    "p53 activation",
+    "Cytochrome C activation",
+    "By inducing metabolism of cyt p450"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The detoxification enzymes cytochrome P450 1A1 (CYP1A1) and cytochrome P450 1B1 (CYP1B1) are both protective and necessary for benzopyrene toxicity. Experiments with strains of mice engineered to remove (knockout) CYP1A1 and CYP1B1 reveal that CYP1A1 primarily acts to protect mammals from low doses of BaP, and that removing this protection accumulates large concentrations of BaP. Unless CYP1B1 is also knocked out, toxicity results from the bioactivation of BaP to benzopyrene -7,8-dihydrodiol-9,10-epoxide, the ultimate toxic compound,.[Cytochrome c is a component of the electron transpo chain in mitochondria. The heme group of cytochrome c accepts electrons from the bc1 complex and transfers electrons to the complex IV. Cytochrome c is also involved in initiation of apoptosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "The detoxification enzymes cytochrome P450 1A1 (CYP1A1) and cytochrome P450 1B1 (CYP1B1) are both protective and necessary for benzopyrene toxicity.",
+      "The heme group of cytochrome c accepts electrons from the bc1 complex and transfers electrons to the complex IV.",
+      "Cytochrome c is also involved in initiation of apoptosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

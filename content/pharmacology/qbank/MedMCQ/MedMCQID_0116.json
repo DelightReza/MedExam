@@ -2,36 +2,38 @@
   "qid": "MedMCQID_PHARMACOLOGY_0116",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "Asseion: In a patient admitted to hospital for community acquired pneumonia, combination therapy of beta lactams and azithromycin is given.Reason : This combination covers gram positive organisms and anaerobes.",
+  "stem": "A nurse got accidental prick from the HIV infected needle. Which of the following statements is false regarding the management of this nurse?",
   "options": [
-    "Both reason and asseion are true",
-    "Asseion is true but reason is false.",
-    "Asseion is true but reason is paially true for asseion",
-    "Both asseion & reason are not true."
+    "Zidovudine is used as monotherapy for post-exposure prophylaxis",
+    "Washing hands with soap and water is advised",
+    "Baseline viral markers of health care personnel should be done at the time of presentation",
+    "Follow up viral markers of health care personnel should be measured at 6 weeks"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Asseion is true but reason is false.* Combination is given to cover atypical bacteria.* The CDC and others recommend outpatient oral empirical antibiotics with a macrolide, doxycycline, or an oral betalactam (amoxicillin, cefuroxime , or amoxicillin/clavulanate ) or inpatient treatment with an intravenous betalactam (cefuroxime, ceftriaxone , cefotaxime ) or a combination of ampicillin/sulbactam (Unasyn) with a macrolide",
+  "explanationSummary": "Post exposure prophylaxisTreatment should be staed within 72 hours of exposure, preferably as early as possible At first the wound is washed with soap and water. Secondly before initiating drug therapy blood samples are taken to measure the baseline viral markers Then three drug therapy is given for 28 days. The drugs include 2 NI PLUS a protease inhibitor (or alternative drug). Commonly used therapy include Tenofovir + Lamivudine + Atazanavir/r After 6 weeks again viral markers are measured to check for the infection.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Asseion is true but reason is false."
+      "Post exposure prophylaxisTreatment should be staed within 72 hours of exposure, preferably as early as possible At first the wound is washed with soap and water.",
+      "Secondly before initiating drug therapy blood samples are taken to measure the baseline viral markers Then three drug therapy is given for 28 days.",
+      "The drugs include 2 NI PLUS a protease inhibitor (or alternative drug)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

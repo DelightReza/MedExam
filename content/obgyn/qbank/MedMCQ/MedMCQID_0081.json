@@ -2,33 +2,34 @@
   "qid": "MedMCQID_OBGYN_0081",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following indicate superimposed pre-eclampsia in a pregnant female of chronic hypeension except: (Asked twice)",
+  "stem": "A 20 year young female presented for antenatal checkup. She was in 1st trimester and was diagnosed to have ovarian cyst. Treatment of choice:",
   "options": [
-    "New onset proteinuria",
-    "Platelet count < 75,000",
-    "Increase in systolic BP by 30 mm Hg and diastolic by 15 mm Hg",
-    "Fresh retinal hypeensive changes"
+    "Surgical removal in IInd trimester",
+    "Removal after delivery",
+    "Termination of pregnancy and cyst removal",
+    "Observation"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. Increase in systolic BP by 30 mm Hg and diastolic by 15 mm HgSevere range BP despite escalation of antihypeensive therapy, Thrombocytopenia (Platelet count<1,00,000/mL)Elevated liver transaminases (two times the upper limit of normal concentration for paicular laboratory)New onset and worsening renal insufficiencyPulmonary edema.Persistent cerebral or visual disturbances",
+  "explanationSummary": "Patient is presenting in the first trimester with ovarian cyst. The principle of treatment in case of ovarian tumour is to remove the tumour as soon as the diagnosis is made. But this principle should not be followed in the first trimester. Surgery in the first trimester is best avoided, as during surgery a corpus luteal cyst or ovary might be removed which will be detrimental to the pregnancy, which may end up in a miscarriage. Therefore, all such cases should be operated (ovariotomy/cystectomy) in the second trimester. Therefore, the best time of elective operation for an ovarian tumor in pregnancy is between 14 to 18 weeks, as the chances of abortion are less and access to the pedicle is easy.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Increase in systolic BP by 30 mm Hg and diastolic by 15 mm Hg"
+      "Patient is presenting in the first trimester with ovarian cyst.",
+      "The principle of treatment in case of ovarian tumour is to remove the tumour as soon as the diagnosis is made.",
+      "But this principle should not be followed in the first trimester."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3578",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statements is true regarding generalized transducing phages (e.g. phage P1)?",
+  "options": [
+    "Bacterial DNA is carried in every phage paicle",
+    "The entire bacterial chromosome is carried within a single phage paicle",
+    "Only paicular host genes are carried in the phage paicle",
+    "The phage will only affect genes that are near each other in the host chromusome"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "During a standard lytic infection, the phage DNA is packaged into the capsid before being released from the cell. Sometimes, the host cell DNA becomes degraded and a small fragment of the bacterial DNA is packaged into a phage paicle, forming a \"transducing paicle.\" Only a small fraction of the progeny phages carry host DNA. Due to their small size, each transducing paicle can carry only a tiny fragment of the bacterial chromosome. The host DNA is fragmented randomly, so that any host gene can be loaded into a transducing paicle. A generalized transducing phage does not become integrated into the host chromosome, whereas a specialized transducing phage becomes integrated at one specific site. Because only one small fragment of DNA can be carried in each paicle, only genes that are located very close to each other can be cotransduced.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "During a standard lytic infection, the phage DNA is packaged into the capsid before being released from the cell.",
+      "Due to their small size, each transducing paicle can carry only a tiny fragment of the bacterial chromosome.",
+      "The host DNA is fragmented randomly, so that any host gene can be loaded into a transducing paicle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

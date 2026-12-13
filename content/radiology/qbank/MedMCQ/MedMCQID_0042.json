@@ -2,34 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0042",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Most common radiation induced cancer:",
+  "stem": "I/V contrast is not used in –",
   "options": [
-    "Thyroid Carcinoma",
-    "Breast Carcinoma",
-    "Leukemia",
-    "Sarcomas"
+    "HRCT",
+    "MRI",
+    "IVP",
+    "Myelography"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Leukemia is most common radiation induced cancer. Others: Thyroid, Breast Carcinoma",
+  "explanationSummary": "IV contrast agent is given in :- X-ray based investigation (Radiocontrast agent) :- Radiography (simple x-ray), CT-Scan. MRI (MR contrast agents). Ultrasound (USG contrast agents). IVP (intravenous pyelography) as the name suggests, the contrast agent is given intravenously. In myelography, the contrast agent is injected into subarachnoid space.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Leukemia is most common radiation induced cancer.",
-      "Others: Thyroid, Breast Carcinoma"
+      "IV contrast agent is given in :- X-ray based investigation (Radiocontrast agent) :- Radiography (simple x-ray), CT-Scan.",
+      "MRI (MR contrast agents).",
+      "Ultrasound (USG contrast agents)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1344",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "women_imaging",
+  "topicName": "Women Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A score of BIRADS- 0 on mammography indicates:",
+  "options": [
+    "Negative for cancer",
+    "Benign",
+    "Low suspicious of malignancy",
+    "Needs additional imaging of prior examination"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Final Assessment Categories Category Management Likelihood of cancer 0 Need additional imaging of prior examinations Recall for additional imaging and /or await prior examinations N/A 1 Negative Routine screening Essentially 0% 2 Benign Routine screening Essentially 0% 3 Probably Benign Sho interval-follow-up (6 month) or continued >0% but< 2 % 4 Suspicious Tissue diagnosis 4a. low suspicion for malignancy (>2% to <10%) 4b. moderate suspicion for malignancy (>10% to< 50%) 4c. high suspicion for malignancy (>50% to <95%) 5 Highly suggestive of malignancy Tissue diagnosis > 95% 6 Known biopsy proven Surgical excision when clinical appropriate N/A",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Women Imaging",
+    "keyPoints": [
+      "low suspicion for malignancy (>2% to <10%) 4b.",
+      "moderate suspicion for malignancy (>10% to< 50%) 4c.",
+      "high suspicion for malignancy (>50% to <95%) 5 Highly suggestive of malignancy Tissue diagnosis > 95% 6 Known biopsy proven Surgical excision when clinical appropriate N/A"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

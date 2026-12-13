@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2119",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Amount of a drug X administered to a patient is 4.0 g and its plasma concentration is found to be 50 mg/ml, what will be the volume of distribution of drug X?",
+  "options": [
+    "100L",
+    "80L",
+    "60L",
+    "50L"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Amount administered = 4 g = 4000 mg Plasma concentration = 50 mcg/ml = 50000 mcg/L = 50 mg/L Vd = Amount administered/Plasma concentration = (4000 mg)/ (50 mg/L) = 80 L",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "Amount administered = 4 g = 4000 mg Plasma concentration = 50 mcg/ml = 50000 mcg/L = 50 mg/L Vd = Amount administered/Plasma concentration = (4000 mg)/ (50 mg/L) = 80 L"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,33 +2,34 @@
   "qid": "MedMCQID_PHARMACOLOGY_0113",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which one of the following drugs are not used in hea failure?",
+  "stem": "Sodium nitroprusside is metabolized to form an active metabolite. This active metabolite of sodium nitroprusside act activation of:-",
   "options": [
-    "Metoprolol",
-    "Nesiritide",
-    "Trimetazidine",
-    "Sacubitril"
+    "Phospholipase A",
+    "Phospholipase C",
+    "Guanylate cyclase",
+    "Protein kinase C"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Trimetazidine* Trimetazidine is not used in hea failure.* Trimetazidine is a newer antianginal drug that is a pFOX inhibitor which paially inhibits the fatty acid oxidation pathway in the myocardium. This decreases the oxygen requirement of the hea.",
+  "explanationSummary": "Nitoprusside and nitrates act by production of NO (nitric oxide). NO stimulates guanylate cyclase in smooth muscles which leads to formation of cGMP. cGMP act on smooth muscles to cause vasodilation.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Trimetazidine* Trimetazidine is not used in hea failure.* Trimetazidine is a newer antianginal drug that is a pFOX inhibitor which paially inhibits the fatty acid oxidation pathway in the myocardium.",
-      "This decreases the oxygen requirement of the hea."
+      "Nitoprusside and nitrates act by production of NO (nitric oxide).",
+      "NO stimulates guanylate cyclase in smooth muscles which leads to formation of cGMP.",
+      "cGMP act on smooth muscles to cause vasodilation."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

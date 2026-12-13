@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_7292",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When resuscitating a patient in shock which of the following is not an adequate parameter to predict end point of resuscitation?",
+  "options": [
+    "Base deficit",
+    "Lactate",
+    "Mixed venous oxygen saturation",
+    "Blood presure"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Traditionally, patients have been resuscitated until they have a normal pulse, blood pressure and urine output. However, these parameters are monitoring organ systems whose blood flow is preserved until the late stages of shock. A patient, therefore, may be resuscitated to restore central perfusion to the brain, lungs and kidneys and yet continue to underperfuse the gut and muscle bedsResuscitation algorithms directed at correcting global perfusion endpoints (base deficit, lactate, mixed venous oxygen saturation) rather than traditional endpoints have been shown to improve moality and morbidity in high-risk surgical patients.Ref: Bailey and love 27e pg: 18",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "Traditionally, patients have been resuscitated until they have a normal pulse, blood pressure and urine output.",
+      "However, these parameters are monitoring organ systems whose blood flow is preserved until the late stages of shock."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

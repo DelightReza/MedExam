@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0955",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calculate the specificity of the screening test: Screening test results Diseased Not diseased Total Positive 400 200 600 Negative 100 600 700 Total 500 800 1300",
+  "options": [
+    "70 per cent",
+    "75 per cent",
+    "80 per cent",
+    "85 per cent"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Specificity is the ability of a test to identify correctly those who do not have the disease, that is, the percentage of \"true negatives\" among those not diseased. In the above question, there are 600 true negatives among 800 who are not diseased. Hence, the specificity is (600/800)x100 = 75 per cent. Ref: Park's Textbook Of Preventive And Social Medicine, By K. Park, 19th Edition, Pages 118, 119.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Specificity is the ability of a test to identify correctly those who do not have the disease, that is, the percentage of \"true negatives\" among those not diseased.",
+      "In the above question, there are 600 true negatives among 800 who are not diseased.",
+      "Hence, the specificity is (600/800)x100 = 75 per cent."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

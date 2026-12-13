@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4438",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "nutrition_digestion",
+  "topicName": "Nutrition & Digestion",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 53-year-old man, who has been smoking for the past 35 years at a 2-pack-a-day rate, visits his physician for a cough that will not go away and for difficulty in breathing. A chest X-ray rules out cancer but does display an increased anterior-posterior (AP) diameter, flattened diaphragms, and \"air trapping.\" The patient is told that his condition will not improve and that he needs to stop smoking to stop the progression of the disease. At the molecular level, this disease is caused by which one of the following?",
+  "options": [
+    "Enhanced trypsin activity in the lung",
+    "Decreased trypsin activity in the lung",
+    "Enhanced a1-antitrypsin activity in the lung",
+    "Decreased a1-antitrypsin activity in the lung"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The man has the symptoms of emphysema, caused by destruction of lung cells by the protease elastase. Neutrophils in the lung accidentally release elastase as they engulf and destroy inhaled bacteria and other particles, and normally, a1-antitrypsin would bind to the elastase and inhibit its activity. In a long-term smoker, however, products from the cigarette smoke oxidize an essential methionine side chain in a1- antitrypsin, rendering it inactive. Thus, overtime, noninhibited elastase has been destroying lung tissue until the lung no longer functions properly. Even though the inhibitor will block trypsin activity, the lung damage is the result of increased elastase activity, not trypsin activity. Sulfhydryl groups are not being affected, rather a sulfur in methionine is the target of the cigarette smoke.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nutrition & Digestion",
+    "keyPoints": [
+      "The man has the symptoms of emphysema, caused by destruction of lung cells by the protease elastase.",
+      "Neutrophils in the lung accidentally release elastase as they engulf and destroy inhaled bacteria and other particles, and normally, a1-antitrypsin would bind to the elastase and inhibit its activity.",
+      "In a long-term smoker, however, products from the cigarette smoke oxidize an essential methionine side chain in a1- antitrypsin, rendering it inactive."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

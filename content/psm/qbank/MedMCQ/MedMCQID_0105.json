@@ -2,36 +2,37 @@
   "qid": "MedMCQID_PSM_0105",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Chandler's index is associated with: September 2006",
+  "stem": "You are the medical officer in charge of the immunisation programme at a sub-centre and you are informed by the local ASHA worker that one of the children who was immunised has has been dizzy. On fuher investigation it was confirmed that the symptoms were due to anxiety of pain of the injection and not as a result of the vaccine. You would consider the incidence as:",
   "options": [
-    "Round worm",
-    "Hook worm",
-    "Pin worm",
-    "Tape worm"
+    "Vaccine reaction",
+    "Injection reaction",
+    "Programme error",
+    "Coincidental"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Hook worm Morbidity and moality from hookworm infection depend much on the worm load. Chandler worked out an index on the basis of an average number of hookworm eggs per gram of feces for the entire community, Chandler's index is still used in epidemiological studies of hookworm disease. By this index, worm loads in different population groups can be compared and also the degree of reduction of egg output after mass treatment.",
+  "explanationSummary": "The following are the adverse effect following immunisation: Vaccine reaction - Here the event is caused by the inherent propeies of the vaccine when given correctly. Programme error - In this case the event is as a result of error in preparation, handling or administration of the vaccine. Coincidental - The event after immunisation is not caused by the vaccine but by a chance association. Injection reaction - The anxiety of the pain an injection itself may cause hyperventilation, dizziness etc. This is not a result of the vaccine and is called injection reaction. Ref: Park, 21st Edition, Page 103, 107.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Hook worm Morbidity and moality from hookworm infection depend much on the worm load.",
-      "By this index, worm loads in different population groups can be compared and also the degree of reduction of egg output after mass treatment."
+      "The following are the adverse effect following immunisation: Vaccine reaction - Here the event is caused by the inherent propeies of the vaccine when given correctly.",
+      "Programme error - In this case the event is as a result of error in preparation, handling or administration of the vaccine.",
+      "Coincidental - The event after immunisation is not caused by the vaccine but by a chance association."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

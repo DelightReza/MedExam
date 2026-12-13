@@ -2,37 +2,39 @@
   "qid": "MedMCQID_RADIOLOGY_0064",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#ExceptTrap"
   ],
-  "stem": "A young man with tuberculosis presents with massive recurrent hemoptysis. Most probable cause would be.",
+  "stem": "All correlates with USG findings of congenital pyloric stenosis except:",
   "options": [
-    "Pulmonary aery",
-    "Bronchial aery",
-    "Pulomary vein",
-    "Superior vena cava"
+    "> 95% accuracy",
+    "Segment length >16mm",
+    "Thickness >4mm",
+    "High gastric residues"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "B i.e. Broncheal aery In great majority of patients hemoptysis originates from systemic rather than pulmonary aeries and the bronchial vessels are almost universally involved. (Grainger) Massive hemoptysis in a patient of T.B. is usually d/ t erosion of bronchial aery which bleeds at systemic pressure.",
+  "explanationSummary": "D i.e. High gastric residuesUltrasonography is the investigation of choice to confirm diagnose of hyperophic pyloric stenosis with accuracy > 95% (approching almost 100%)Q. USG visualizes thickened and elongated pyloric canalQ. USG criteria for diagnosis include >16 mm pyloric length and >4mm pyloric muscle wall thicknessQ. Gastric residues are low b/o recurrent emesisQ.The hyperophied muscle project into gastric antrum. There is a constant assocaition with hyperplasia of antral mucosa.- It is a common developmental condition (3 in 1000 live bihs), affecting boys more than girls (M:F = 4/5 :1)Q. There is a familial predisposition.Affected infant usually presents between 2-6 weeks of age, with projectile non bilious vomiting (D/D include pylorospasm, hiatus hernia & preampullary duodenal stenosis).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Broncheal aery In great majority of patients hemoptysis originates from systemic rather than pulmonary aeries and the bronchial vessels are almost universally involved.",
-      "(Grainger) Massive hemoptysis in a patient of T.B.",
-      "is usually d/ t erosion of bronchial aery which bleeds at systemic pressure."
+      "High gastric residuesUltrasonography is the investigation of choice to confirm diagnose of hyperophic pyloric stenosis with accuracy > 95% (approching almost 100%)Q.",
+      "USG visualizes thickened and elongated pyloric canalQ.",
+      "USG criteria for diagnosis include >16 mm pyloric length and >4mm pyloric muscle wall thicknessQ."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

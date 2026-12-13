@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9564",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 26 year old systems analyst presents for evaluation of a bee sting allergy. He describes an episode in which he was stung on the forearm by a bee and, within 5 minutes, experienced pruritus, uicaria, and mild wheezing. The effector cell in this type of hypersensitivity is a(n)",
+  "options": [
+    "Eosinophil",
+    "Mast cell",
+    "Megakaryocyte",
+    "Neutrophil"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This patient is experiencing the early phase of type I hypersensitivity, characterized by pruritus and watery discharge from the nose, bronchospasm, mucus secretion in the airways, and a wheal-and-flare response with pruritus in the skin. The mechanism of hypersensitivity involves prior sensitization of a population of TH2 cells that produced cytokines, including interleukin-4. The interleukin-4 causes B cells to switch their heavy chain class from IgM to IgE. The IgE molecules then attach to mast cells or basophils. With subsequent antigen (allergen) challenge, the mast cells degranulate and release mediators, including histamine, which produces the anaphylactic response. Eosinophils are involved in type I hypersensitivity reactions as well as type II antibody-dependent cell cytotoxicity reactions directed against parasites.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The mechanism of hypersensitivity involves prior sensitization of a population of TH2 cells that produced cytokines, including interleukin-4.",
+      "The interleukin-4 causes B cells to switch their heavy chain class from IgM to IgE.",
+      "The IgE molecules then attach to mast cells or basophils."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

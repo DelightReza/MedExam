@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3701",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following refinements of serum PSA is used to determine the need for TRUS guided biopsy of prostate, even though the level of serum PSA is still in normal range?",
+  "options": [
+    "PSAD (prostate-specific antigen density)",
+    "PSA velocity",
+    "Free/Total PSA",
+    "Complexed/Total PSA"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "PSA velocity Several refinements have been proposed to increase the sensitivity of the serum PSA for younger men more likely to die of prostate-cancer, while reducing the frequency of diagnosing cancers of low biologic potential in elderly men more likely to die of other causes. These modifications include age-specific reference ranges, using a lower \"upper\" limit of normal for younger males and higher \"upper\" limit for older individuals. Prostate specific antigen density (PSAD) is calculated by dividing the serum PSA level by the estimated prostate weight calculated from transrectal ultrasonography (TRUS). It was proposed to correct for the influence of benign prostatic hyperplasia (BPH) on the measured level of PSA. Values <0.10 are consistent with BPH, while values >0.15 suggest the presence of cancer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "These modifications include age-specific reference ranges, using a lower \"upper\" limit of normal for younger males and higher \"upper\" limit for older individuals.",
+      "Prostate specific antigen density (PSAD) is calculated by dividing the serum PSA level by the estimated prostate weight calculated from transrectal ultrasonography (TRUS).",
+      "It was proposed to correct for the influence of benign prostatic hyperplasia (BPH) on the measured level of PSA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

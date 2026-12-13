@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1740",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals In Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following imaging works based on the principle of piezoelectric effect?",
+  "options": [
+    "USG",
+    "X-ray diffraction",
+    "Xeroradiography",
+    "MRI"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "USG* The ultrasound image is based on mechanical oscillations of the crystal excited by electrical pulses (piezoelectric effect). Numerous crystals are assembled to form the transducer. Based on the pulse-echo principle occurring with ultrasound piezoelectric crystals, ultrasound transducers convert electricity into sound.* The ultrasound waves are sent from the transducer (pulse) and propagate through different tissues and then they come back (echo) and converted back into electrical impulses by the transducer crystals and are further processed in order to form the ultrasound image presented on the screen. That is called as pulse-echo principle.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals In Radiology",
+    "keyPoints": [
+      "USG* The ultrasound image is based on mechanical oscillations of the crystal excited by electrical pulses (piezoelectric effect).",
+      "Numerous crystals are assembled to form the transducer.",
+      "That is called as pulse-echo principle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

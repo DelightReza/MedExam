@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1817",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "mutations_codons",
+  "topicName": "Mutations & Codons",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Assume 4 nucleotides code for an amino acid. What is the number of amino acids coded possible?",
+  "options": [
+    "4",
+    "16",
+    "24",
+    "256"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This question is based on an assumption: 1 nucleotide code- 4 amino acids 2 nucleotide code - 4 x 4 = 16 amino acids 3 nucleotide code - 4 x 4 x 4= 64 amino acids 4 nucleotide code - 4 x 4 x 4 x 4 = 256 amino acids",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Mutations & Codons",
+    "keyPoints": [
+      "Key answer: 256"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

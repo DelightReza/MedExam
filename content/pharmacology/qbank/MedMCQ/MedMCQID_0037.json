@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0037",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "G-protein coupled receptor that does not act through opening of potassium channels is",
+  "stem": "Compared to unfractionated heparin, Low molecular weight heparin (LMWH) has reliable anticoagulant action because:",
   "options": [
-    "Muscarinic M2 receptor",
-    "Dopamine D2 receptor",
-    "Serotonin 5 HT 1 receptor",
-    "Angiotensin 1 receptor"
+    "It interferes with thrombin and antithrombin III simultaneously",
+    "It is less protein bound",
+    "It is given subcutaneously",
+    "It is cleared by macrophages"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "* DGPCR which act through opening of K+ channels lead to hyper polarisation, thus leading to inhibition.So, receptor which causes stimulation will not act through opening of K+ channels. o Muscarinic M2 receptor, Dopamine D2 receptor and serotonin 5HT1 receptor act through opening of K+ channels.o Whereas Angiotensin 1 receptor act by increasing Ca+2.",
+  "explanationSummary": "Answer- B. It is less protein boundCompared to unfractionated heparin, Low molecular weight heparin (LMWH) has reliable anticoagulant action because it is less protein bound.Indications of LMW heparins:Prophylaxis of DVT and pulmonary embolism in high-risk patients undergoing surgery stroke or other immobilized patientsTreatment of established DVTUnstable anginaTo maintain patency of cannulae and shunts in dialysis patients and in extracorporeal circulation.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "* DGPCR which act through opening of K+ channels lead to hyper polarisation, thus leading to inhibition.So, receptor which causes stimulation will not act through opening of K+ channels.",
-      "o Muscarinic M2 receptor, Dopamine D2 receptor and serotonin 5HT1 receptor act through opening of K+ channels.o Whereas Angiotensin 1 receptor act by increasing Ca+2."
+      "Key answer: It is less protein bound"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

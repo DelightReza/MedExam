@@ -2,35 +2,33 @@
   "qid": "MedMCQID_RADIOLOGY_0065",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "genito_urinary_system",
-  "topicName": "Genito Urinary System",
+  "topicId": "radiotherapy_pa_1",
+  "topicName": "Radiotherapy Pa 1",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "False about Varicocele is?",
+  "stem": "The technique employed in radiotherapy to counteract the effect of tumour motion due to breathing is known as",
   "options": [
-    "Dilated pampiniform plexus veins",
-    "More common on right side",
-    "Doppler USG is best investigation",
-    "Abnormality increases on Valsalva"
+    "Arc technique",
+    "Modulation",
+    "Gating",
+    "Shunting"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Varicocele - The left testicle is affected much more commonly ([?]85%) than the right. This may be due to the shorter course of the right testicular vein and its oblique insertion into the IVC which creates less backpressure. Isolated right varicoceles are rare and should prompt evaluation for a secondary varicocele.",
+  "explanationSummary": "Gating Respiratory gating : It is a technique in radiotherapy in which the radiation is applied during that phase of respiratory cycle in which the tumour is in the best range. This is to prevent unnecessary radiation exposure to normal structures.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Genito Urinary System",
+    "title": "Radiotherapy Pa 1",
     "keyPoints": [
-      "Varicocele - The left testicle is affected much more commonly ([?]85%) than the right.",
-      "This may be due to the shorter course of the right testicular vein and its oblique insertion into the IVC which creates less backpressure.",
-      "Isolated right varicoceles are rare and should prompt evaluation for a secondary varicocele."
+      "Gating Respiratory gating : It is a technique in radiotherapy in which the radiation is applied during that phase of respiratory cycle in which the tumour is in the best range.",
+      "This is to prevent unnecessary radiation exposure to normal structures."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

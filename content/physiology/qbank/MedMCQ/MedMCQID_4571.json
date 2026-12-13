@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4571",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A pregnant woman in her second trimester complains of heat intolerance and palpitations. Physical examination reveals a slightly enlarged, non-tender thyroid gland, and a normal cardiac exam. The serum thyroxine (T4) level is increased; however, the serum thyroid-stimulating hormone (TSH) is normal. Which of the following best explains the laboratory findings in this patient?",
+  "options": [
+    "Decreased estrogen",
+    "Increased free thyroxine (T4)",
+    "Increased progesterone",
+    "Increased thyroid-binding globulin (TBG)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The total serum thyroxine (T4) represents the sum of the T4 bound to thyroid-binding globulin (TBG) and the free T4. An increased total T4 may be due to an increase in TBG or an increase in free T4, the latter leading to signs of thyrotoxicosis. A decreased total T4 may be secondary to a reduction in TBG or in free T4, the latter leading to signs of hypothyroidism. In a euthyroid state, one-third of the binding sites on TBG are occupied by T4. An increase in estrogen (pregnancy, bih control pills) increases the synthesis of TBG. Since one-third of the binding sites on TBG will be occupied, the T4 bound to the additional TBG increases the total serum T4. The addition of extra TBG does not alter the free T4 level because of the equilibrium between the serum concentration of T4 and thyroid gland T4 production.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The total serum thyroxine (T4) represents the sum of the T4 bound to thyroid-binding globulin (TBG) and the free T4.",
+      "An increased total T4 may be due to an increase in TBG or an increase in free T4, the latter leading to signs of thyrotoxicosis.",
+      "A decreased total T4 may be secondary to a reduction in TBG or in free T4, the latter leading to signs of hypothyroidism."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

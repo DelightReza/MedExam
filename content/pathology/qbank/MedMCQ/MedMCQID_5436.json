@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5436",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about telomeres:\n(A) Made up of repeated sequence of TTAGGG\n(B) Telomerase shortens it\n(C) it is shortened in cancer cells,\n(D) It is responsible for cell ageing",
+  "options": [
+    "AD",
+    "AB",
+    "BC",
+    "CA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "\"At birth, human telomeres are 15- to 20-kb pairs long and are composed of tandem repeats of a sixnucleotide sequence (TTAGGG) that associates with specialized telomere-binding proteins to form a Tloop structure that protects the ends of chromosomes from being mistakenly recognized as damaged. The loss of telomeric repeats with each cell division cycle causes gradual telomere shortening, leading to growth arrest (called senescence) when one or more critically short telomeres trigger a p53-regulated DNA-damage checkpoint response\"- How dividing cells can count their divisions is under intensive investigation. One likely mechanism is that with each cell division, there is incomplete replication of chromosome ends (telomere shortening), which ultimately results in cell cycle arrest.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "One likely mechanism is that with each cell division, there is incomplete replication of chromosome ends (telomere shortening), which ultimately results in cell cycle arrest."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

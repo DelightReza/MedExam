@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3037",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with type 1 diabetes self-injected insulin prior to their evening meal, but then was distracted and forgot to eat. A few hours later, the individual fainted, and after the paramedics arrived, they did a STAT blood glucose level and found it to be 45 mg/dL. The blood glucose level was so low because which one of the following tissues assimilated most of it under these conditions?",
+  "options": [
+    "Brain",
+    "Liver",
+    "Red blood cells",
+    "Adipose tissue"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Insulin stimulates glucose transport into muscle and adipose cells through mobilization of GLUT4 transporters from internal vesicles to the cell surface. Insulin does not significantly stimulate glucose transport into tissues such as liver, brain, or red blood cells, which utilize different variants of the glucose transporters. Only GLUT4 is insulin responsive.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "Insulin stimulates glucose transport into muscle and adipose cells through mobilization of GLUT4 transporters from internal vesicles to the cell surface.",
+      "Insulin does not significantly stimulate glucose transport into tissues such as liver, brain, or red blood cells, which utilize different variants of the glucose transporters.",
+      "Only GLUT4 is insulin responsive."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1569",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statements about inhalation anaesthetic agents is wrong ?a) Sevoflurane is more potent than isofluraneb) Sevoflurane is less cardiodepressant than isofluranec) Desflurane has lower blood–gas partition coefficient than sevofluraned) Sevoflurane has a higher MAC than isoflurane",
+  "options": [
+    "ac",
+    "ab",
+    "ad",
+    "bc"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Sevoflurane (MAC - 2.0%) is less potent than isoflurane (MAC - 1.15%). Desflurane has minimum B : G partition coefficients Sevoflurane and isoflurane has similar myocardial depression.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Sevoflurane (MAC - 2.0%) is less potent than isoflurane (MAC - 1.15%).",
+      "Desflurane has minimum B : G partition coefficients Sevoflurane and isoflurane has similar myocardial depression."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

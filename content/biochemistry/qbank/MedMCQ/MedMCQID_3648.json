@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3648",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycolysis",
+  "topicName": "Glycolysis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In Anaerobic glycolysis, there is gain of -",
+  "options": [
+    "2 ATP + 2 NAD",
+    "2 ATP",
+    "2 ATP + 2 NADH",
+    "4 ATP + 2 FADH2"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Net gain in anaerobic glycolysis is only - 2 ATP. - 2 NADH are produced also (Glyceraldehyde-3-P dehydrogenase step) - But 2 NADH are used also (Lactate dehydrogenase step). Similarly - 2 NAD are produced also (Lactate dehydrogenase step) - But 2 NAD are used also (Glyceraldehyde-3-P dehydrogenase step). So there is no net gain of NADH or NAD.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycolysis",
+    "keyPoints": [
+      "Net gain in anaerobic glycolysis is only - 2 ATP.",
+      "- 2 NADH are produced also (Glyceraldehyde-3-P dehydrogenase step) - But 2 NADH are used also (Lactate dehydrogenase step).",
+      "Similarly - 2 NAD are produced also (Lactate dehydrogenase step) - But 2 NAD are used also (Glyceraldehyde-3-P dehydrogenase step)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

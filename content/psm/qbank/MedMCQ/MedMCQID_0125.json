@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0125",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "mental_health",
-  "topicName": "Mental Health",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which is NOT used in treatment of heroin dependence?",
+  "stem": "Which among the following is TRUE about confounding factor?",
   "options": [
-    "Disulfiram",
-    "Buprenorphine",
-    "Clonidine",
-    "Lofexidine"
+    "It is found equally between study and the control groups",
+    "It is itself a risk factor for the disease",
+    "Confounding can be eliminated by selecting a small group",
+    "It is associated with either the exposure or the disease"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Disulfiram o Heroin is diamorphine and is 3 times more potent than morphine.Treatment of morphine or heroin poisoningo Treatment can be divided into:-A. Treatment of toxicity (overdose)# Overdose is a medical emergency, and is treated with opioid antagonist to reverse the complications (respiratory depression) by antagonizing the action on opioid receptors. Intravenous naloxone is the antagonist of choince for morphine (heroin) poisoning. Oral naltrexone is used for maintenance therapy, once acute poisoning has been treated by iv naloxone. Intravenous nalmefene is another specific antagonist.B.",
+  "explanationSummary": "A confounding factor is defined as one which is associated both with exposure and disease, and is distributed unequally in study and control groups. More specifically a confounding factor is one that, although associated with exposure under investigation, is itself, independently of any such association, a risk factor for the disease. Ref: Park's Textbook of Preventive and Social Medicine, 19th edition, Page 67.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Mental Health",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Disulfiram o Heroin is diamorphine and is 3 times more potent than morphine.Treatment of morphine or heroin poisoningo Treatment can be divided into:-A.",
-      "Intravenous naloxone is the antagonist of choince for morphine (heroin) poisoning.",
-      "Oral naltrexone is used for maintenance therapy, once acute poisoning has been treated by iv naloxone."
+      "A confounding factor is defined as one which is associated both with exposure and disease, and is distributed unequally in study and control groups.",
+      "More specifically a confounding factor is one that, although associated with exposure under investigation, is itself, independently of any such association, a risk factor for the disease.",
+      "Ref: Park's Textbook of Preventive and Social Medicine, 19th edition, Page 67."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

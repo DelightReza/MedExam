@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6492",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient is diagnosed with cancer. Size of the lesion is found to be 5 cm in diameter and metastasis is found with single ipsilateral lymph node. The stage according to TNM staging is:",
+  "options": [
+    "Stage 1",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Without T4 → N1 always gives stage III only, with T4,N1 gives stage IV. N2 /N3 always gives stage IV. T3 implies Tumor >4 cm.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Without T4 → N1 always gives stage III only, with T4,N1 gives stage IV.",
+      "N2 /N3 always gives stage IV."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

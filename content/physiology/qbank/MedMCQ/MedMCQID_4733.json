@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4733",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "PR interval is constant in:",
+  "options": [
+    "Mobitz type I block",
+    "Mobitz type II block",
+    "All types of second degree blocks",
+    "None of the varieties of hea block."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "- Mobitz type II of the second degree block has a constant PR interval, with every 'nth' beat is dropped; that is, inconsistently one impulse from atria does not reach ventricles. - Mobitz type I of the second degree block shows lengthening PR interval in successive beats, with finally in one beat P wave is not followed by QRS complex. - In a third variety of the second degree block, atria-to-ventricle excitation is a fixed small number ratio (e.g., 3:2). For instance, every third impulse from SA node will fail to reach ventricles.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "- Mobitz type II of the second degree block has a constant PR interval, with every 'nth' beat is dropped; that is, inconsistently one impulse from atria does not reach ventricles.",
+      "- Mobitz type I of the second degree block shows lengthening PR interval in successive beats, with finally in one beat P wave is not followed by QRS complex.",
+      "- In a third variety of the second degree block, atria-to-ventricle excitation is a fixed small number ratio (e.g., 3:2)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

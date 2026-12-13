@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1401",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_3",
+  "topicName": "Respiratory System Pa 3",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which time points (W-Z) on the Cheyne-Stokes breathing graph are associated with the highest pCO2 of lung blood and highest pCO2 of the neurons in the respiratory centre?",
+  "options": [
+    "Lung Blood Respiratory Centre X Y",
+    "`Lung Blood Respiratory Centre Y Z",
+    "Lung Blood Respiratory Centre Z W",
+    "Lung Blood Respiratory Centre W X"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Cheyne Stokesbreathing : When a person over-breathes, thus blowing off too much CO2 from the pulmonary blood while at the same time increasing blood O2, it takes several seconds before the changed pulmonary blood can be transpoed to the brain and inhibit the excess ventilation. By this time, the person has already over ventilated for an extra few seconds. Therefore, when the over ventilated blood finally reaches the brain respiratory centre, the centre becomes depressed to an excessive amount, at which point the opposite cycle begins--that is, CO2 increases and O2 decreases in the alveoli. Again, it takes a few seconds before the brain can respond to these new changes. When the brain does respond, the person breathes hard once again and the cycle repeats. Z: point after which respiration will sta as shown in graph.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 3",
+    "keyPoints": [
+      "By this time, the person has already over ventilated for an extra few seconds.",
+      "Again, it takes a few seconds before the brain can respond to these new changes.",
+      "When the brain does respond, the person breathes hard once again and the cycle repeats."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

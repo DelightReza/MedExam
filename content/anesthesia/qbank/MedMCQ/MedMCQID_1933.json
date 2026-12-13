@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1933",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Treatment of supraventricular tachycardia with hypotension in a patient under general anaesthesia, inludes all of the following treatments, EXCEPT:",
+  "options": [
+    "Carotid sinus massage",
+    "Adenosine 3-12 mg IV",
+    "Direct current cardioversion",
+    "Verapamil 5 mg IV"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "When the patient is hemodynamically unstable DC shock can be given, adenosine is also safe if the patient has no history of asthma and has no AV block. Carotid sinus massage is also effective in most cases. If the patient has no hypotension, verapamil can be given if the patient is stable. But in this case it may aggravate the hypotension and depress ventricular function since the anesthetic itself may cause myocardial depression. Ref: Emergency Management of The Pediatric Patient: Cases, Algorithms, Evidence By Kimball A. Prentiss, Page17 ; Clinical Manual of Emergency Pediatrics By Ellen F. Crain, 5th Edition, Page 44 ; In A Page Medicine By Scott Kahan, 2nd Edition, Pages 37-39",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "When the patient is hemodynamically unstable DC shock can be given, adenosine is also safe if the patient has no history of asthma and has no AV block.",
+      "Carotid sinus massage is also effective in most cases.",
+      "If the patient has no hypotension, verapamil can be given if the patient is stable."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

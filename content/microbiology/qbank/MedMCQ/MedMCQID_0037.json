@@ -2,37 +2,36 @@
   "qid": "MedMCQID_MICROBIOLOGY_0037",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Episodes of repeated thin stools with mucus, subjective feeling of fever and lower abdominal pain, with leukocytes in stool. Which of the following is likely?",
+  "stem": "Schizonts and late trophozoite stages of plasmodium falciparum not seen in peripheral blood smear because:",
   "options": [
-    "Giardia",
-    "Entamoeba",
-    "Staph",
-    "Clostridium perfringens"
+    "They are sequestered in the spleen",
+    "Due to adherence to the capillary endothelium, they are not seen in peripheral blood",
+    "Due to antigen-antibody reaction and removal",
+    "They are seen in mosquito blood"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "As leucocytes are present in stools so it is inflammatory type of diarrhea. So the likely organism is Entamoeba As Staph and C. perfringens are responsible for water diarrhea (non-inflammatory diarrhea) Giardia cause malabsorption syndrome.",
+  "explanationSummary": "Due to adherence to the capillary endothelium, they are not seen in peripheral blood(Ref: Harrison 1y/e p1371, Jawetz 27/e p719)Plasmodium falciparum:Only ring stages or gametocytes are seen in infected peripheral blood.Schizonts & late trophozoite stages of Plasmodium falciparum are not seen in infected peripheral blood.Parasites make red cells sticky a Tend to be retained in deep capillary beds (except in overwhelming fatal infections).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "As leucocytes are present in stools so it is inflammatory type of diarrhea.",
-      "So the likely organism is Entamoeba As Staph and C.",
-      "perfringens are responsible for water diarrhea (non-inflammatory diarrhea) Giardia cause malabsorption syndrome."
+      "Key answer: Due to adherence to the capillary endothelium, they are not seen in peripheral blood"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

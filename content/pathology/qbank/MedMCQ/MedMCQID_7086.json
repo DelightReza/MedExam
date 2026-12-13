@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7086",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "immunity",
+  "topicName": "Immunity",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which part of the IgE antibody is responsible for binding to mast cells and basophils?",
+  "options": [
+    "Light chain",
+    "Immunoglobulin fold",
+    "Fc region",
+    "Complement binding site"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Fc region * IgE primes the IgE-mediated allergic response by binding to Fc receptors found on the surface of mast cells and basophils. Fc receptors are also found on eosinophils, monocytes, macrophages and platelets in humans. There are two types of Fee receptors:A. FceRI (type I Fee receptor), the high-affinity IgE receptor.B. FceRII (type II Fee receptor), also known as CD23, the low-affinity IgE receptor.* IgE can upregulate the expression of both types of Fee receptors. FceRI is expressed on mast cells, basophils, and the antigen-presenting dendritic cells. Binding of antigens to IgE already bound by the FceRI on mast cells causes cross-linking of the bound IgE and the aggregation of the underlying FceRI, leading to the degranulation and the release of mediators from the cells.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunity",
+    "keyPoints": [
+      "Fc region * IgE primes the IgE-mediated allergic response by binding to Fc receptors found on the surface of mast cells and basophils.",
+      "Fc receptors are also found on eosinophils, monocytes, macrophages and platelets in humans.",
+      "There are two types of Fee receptors:A."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

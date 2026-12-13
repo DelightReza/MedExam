@@ -2,32 +2,34 @@
   "qid": "MedMCQID_PHYSIOLOGY_0055",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Release of synaptic vesicle from presynaptic terminal is inhibited by",
+  "stem": "Myosin head detachment from actin is triggered by:-",
   "options": [
-    "Inhibition of conduction of nerve impulse",
-    "Prevention of sodium influx",
-    "Prevention of calcium influx",
-    "Prevention of depolarization of nerve terminal"
+    "Change in troponin c configuration",
+    "Entry of Ca into sarcoplasmic reticulum",
+    "Binding of ATP to head",
+    "Hydrolysis of ATP to ADP and Pi"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C (Prevention of calcium influx)-The release of the synaptic vesicles from the presynaptic terminal is inhibited by the prevention of Ca2+ influx.",
+  "explanationSummary": "At rest, myosin heads are bound=adenosine diphosphate(are said to be in a \"cocked\" position)in relation to the thin filament = does not have Ca 2+ bound to = the troponin--tropomyosin complex. Ca 2+ bound to = troponin--tropomyosin complex induces = conformational change in the thin filament = that allows for myosin heads to cross-bridge with thin filament actin. Myosin heads rotate = move the attached actin and shoen the muscle fiber = forming power stroke. At the end of power stroke = ATP binds = exposed site = causes = detachment = from actin filament. ATP is hydrolyzed = into ADP and inorganic phosphate (P i ). This chemical energy is used to \"re-cock\" the myosin head.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Answer- C (Prevention of calcium influx)-The release of the synaptic vesicles from the presynaptic terminal is inhibited by the prevention of Ca2+ influx."
+      "At rest, myosin heads are bound=adenosine diphosphate(are said to be in a \"cocked\" position)in relation to the thin filament = does not have Ca 2+ bound to = the troponin--tropomyosin complex.",
+      "Ca 2+ bound to = troponin--tropomyosin complex induces = conformational change in the thin filament = that allows for myosin heads to cross-bridge with thin filament actin.",
+      "Myosin heads rotate = move the attached actin and shoen the muscle fiber = forming power stroke."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

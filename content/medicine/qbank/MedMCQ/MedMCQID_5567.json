@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5567",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a patient with severe hyperglycemia is given IV insulin, which of the following can occur?",
+  "options": [
+    "Hypokalemia",
+    "Hyperkalemia",
+    "Hyponatremia",
+    "Hypernatremia"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Insulin causes K+ to enter cells, with a resultant lowering of the extracellular K+ concentration. It acts by increasing the activity of Na+ K+ ATPase in cell membranes, thereby pumping more K+ into cells. Infusions of insulin and glucose significantly lower the plasma K+ level in normal individuals and are very effective for the temporary relief of hyperkalemia in patients with renal failure. Hypokalemia develops when patients with diabetic acidosis are treated with insulin. Ref: Ganong's Review of Medical Physiology, 22nd Edition, Chapter 21",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Insulin causes K+ to enter cells, with a resultant lowering of the extracellular K+ concentration.",
+      "It acts by increasing the activity of Na+ K+ ATPase in cell membranes, thereby pumping more K+ into cells.",
+      "Infusions of insulin and glucose significantly lower the plasma K+ level in normal individuals and are very effective for the temporary relief of hyperkalemia in patients with renal failure."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_5412",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_n_s",
+  "topicName": "C.N.S.",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following imaging techniques is best able to measure regional brain substrate uptake and metabolic kinetics?",
+  "options": [
+    "magnetic resonance imaging (MRI)",
+    "computed tomography (CT)",
+    "positron emission tomography (PET)",
+    "serial thallium scintigrams"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "PET scans use glucose analogues to demonstrate metabolic activity. They are rarely available, however, and functional MRI scans are now being used extensively to assess areas of brain activity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.N.S.",
+    "keyPoints": [
+      "PET scans use glucose analogues to demonstrate metabolic activity.",
+      "They are rarely available, however, and functional MRI scans are now being used extensively to assess areas of brain activity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

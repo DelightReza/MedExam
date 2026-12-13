@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0075",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following scoring system is used for wound infection?",
+  "stem": "In choriocarcinoma, lung metastasis occurs in which stage?",
   "options": [
-    "ASA score",
-    "SIRS score",
-    "Southampton score",
-    "Glasgow score"
+    "Stage 1",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Southampton Wound Grading System Grade/Appearance Subtype/Appearance 0: Normal healing I: Normal healing with mild bruising or erythema la: some bruising lb: Considerable bruising Ic: Mild erythema II: Erythema plus other signs of inflammation IIa: At one point IIb: Around sutures IIc: Along wound IId: Around wound III: Clear or hemoserous discharge IIIa: At one point only (<2 cm) IIIb: Along wound (>2 cm IIIc: Large volume IIId: Prolonged (>3 days) IV: Pus IVa: At one point only (<2 cm) IVb: Along wound (>2 cm)",
+  "explanationSummary": "Answer- C. Stage 3FIGO Classification* Stage I Disease confined to uterus.* Stage II Extends outside of the uterus but is limited to the genital structure ( adnexa, vagina, broad ligament.)* Stage III Extends of the lungs , with or without known genital tract involvement.* Stage IV meatastases to other organs ( Brain, liver, Kidney, Ovaries, Bowel).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Southampton score"
+      "Key answer: Stage 3"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

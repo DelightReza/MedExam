@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4169",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following tests would be most beneficial in the diagnosis of a patient suspected of having chronic granulomatous disease of childhood?",
+  "options": [
+    "E rosette - forming assay",
+    "Cell-mediated cytolysis",
+    "Nitroblue tetrazolium (NBT) test",
+    "Determination of CD4: CD8 ratio"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Patients with the chronic granulomatous disease, a sex-linked recessive disease, are deficient in phagocyte function. The neutrophils/ monocytes lack reduced nicotinamide adenine dinucleotide phosphate (NADPH) oxidase, a critical enzyme that is needed for the production of reactive oxygen intermediates (ROIs) responsible for the respiratory burst. Nitroblue tetrazolium (NBT) is a pale yellow dye that accepts H+ and is reduced as a result of NADPH oxidation to a blue intracellular precipitate. In the NBT test, peripheral blood neutrophils take up the dye after a stimulus (latex beads or other paicles). Failure of the cells to reduce the NBT dye to a blue color is consistent with a diagnosis of chronic granulomatous disease.E rosette-formation is a historically impoant assay for identification of human lymphocytes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "Patients with the chronic granulomatous disease, a sex-linked recessive disease, are deficient in phagocyte function.",
+      "Nitroblue tetrazolium (NBT) is a pale yellow dye that accepts H+ and is reduced as a result of NADPH oxidation to a blue intracellular precipitate.",
+      "In the NBT test, peripheral blood neutrophils take up the dye after a stimulus (latex beads or other paicles)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0110",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Antibiotic that interferes with DNA function is:",
+  "stem": "A patient on anti-tubercular drug therapy developed tingling sensation on lower limb. Which of the following drug should be used for the treatment?",
   "options": [
-    "Metronidazole",
-    "Nystatin",
-    "Tetracycline",
-    "Sulphonamides"
+    "Thiamine",
+    "Folic acid",
+    "Pyridoxine",
+    "Vitamin B-12"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Mechanism of Action Metronidazole is a prodrug requiring reductive activation of the nitro group by susceptible organisms. Unlike their aerobic counterparts, anaerobic and microaerophilic pathogens contain electron transport components that have a sufficiently negative redox potential to donate electrons to metronidazole. The single-electron transfer forms a highly reactive nitro radical anion that kills susceptible organisms by radical-mediated mechanisms that target DNA. Reference: Goodman & Gilman’s THE PHARMACOLOGICAL BASIS OF THERAPEUTICS THIRTEENTH EDITION Page no 991",
+  "explanationSummary": "Patient is developing tingling sensation (peripheral neuropathy) which is a side effect of Isoniazid (INH) a first line antitubercular drug. INH is extensively metabolized in liver; most impoant pathway being N-acetylation by NAT2. The acetylated metabolite is excreted in urine. The rate of INH acetylation shows genetic variation. There are either: Fast acetylators: (30-40% of Indians) t1/2 of INH 1 hr. Slow acetylators: (60-70% of Indians) t1/2 of INH 3 hr. Slow acetylators will not be able to metabolize the drug quickly and there will be accumulation of isoniazid. Isoniazid inhibits pyridoxal phosphokinase enzyme and hence causes peripheral neuritis, paraesthesias, numbness etc. Pyridoxine given prophylactically (10mg/day) prevents this neurotoxicity. On the other hand, fast acetylators are more prone to develop.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Mechanism of Action Metronidazole is a prodrug requiring reductive activation of the nitro group by susceptible organisms.",
-      "Unlike their aerobic counterparts, anaerobic and microaerophilic pathogens contain electron transport components that have a sufficiently negative redox potential to donate electrons to metronidazole.",
-      "The single-electron transfer forms a highly reactive nitro radical anion that kills susceptible organisms by radical-mediated mechanisms that target DNA."
+      "Patient is developing tingling sensation (peripheral neuropathy) which is a side effect of Isoniazid (INH) a first line antitubercular drug.",
+      "INH is extensively metabolized in liver; most impoant pathway being N-acetylation by NAT2.",
+      "The acetylated metabolite is excreted in urine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

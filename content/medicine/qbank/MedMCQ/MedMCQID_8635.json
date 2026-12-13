@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8635",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory",
+  "topicName": "Respiratory",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 67-year-old woman presents to the clinic complaining of increasing shortness of breath on exertion. She has no prior cardiac or pulmonary history, and reports no symptoms of chest discomfort, cough, sputum production, orthopnea or peripheral edema. Her physical examination including vital signs, cardiac and pulmonary examinations are completely normal. Her CXR, ECG, and CBC are also normal. She then undergoes pulmonary function tests to evaluate her symptoms of dyspnea. The most prominent finding is a reduction of the ratio of FEV1/FVC with no reversibility when given inhaled salbutamol. Which of the following is the most likely diagnosis?",
+  "options": [
+    "COPD",
+    "ankylosing spondylitis",
+    "Pickwickian syndrome",
+    "scleroderma of the chest wall"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In COPD the FEV1 and VC are reduced, but the FEV1 is reduced more because of high airway resistance resulting in a decreased FEV1/FVC ratio. The hallmark of COPD is airway obstruction (FEV1/FVC < 70%) that is not reversible with salbutamol. In predominant emphysema, diffusing capacity is more profoundly decreased than in predominant bronchitis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory",
+    "keyPoints": [
+      "In COPD the FEV1 and VC are reduced, but the FEV1 is reduced more because of high airway resistance resulting in a decreased FEV1/FVC ratio.",
+      "The hallmark of COPD is airway obstruction (FEV1/FVC < 70%) that is not reversible with salbutamol.",
+      "In predominant emphysema, diffusing capacity is more profoundly decreased than in predominant bronchitis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

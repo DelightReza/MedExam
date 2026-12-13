@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_5652",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following features can differentiate between ventricular tachycardia and supraventricular tachycardia except-",
+  "options": [
+    "QRs < 0.14 seconds",
+    "Ventricular rate >160/min",
+    "Variable first hea sound",
+    "Relieved by carotid sinus massage"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In SVT, AV-node drugs would work in normalizing the dysrhythmias. However, in VT, it won't work as it would worsen the condition of the patient. SVT relieved by carotid sinus massage VT has variying PR intervals so variying first hea sound In VT, Brugada sign, Josephson's sign, etc. are evident while SVT, narrow QRS complexes < 140 msec , a PR interval of less than 120 ms, etc. can be seen on the screen. Ref Harrison 20th edition pg 1556",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "In SVT, AV-node drugs would work in normalizing the dysrhythmias.",
+      "However, in VT, it won't work as it would worsen the condition of the patient.",
+      "SVT relieved by carotid sinus massage VT has variying PR intervals so variying first hea sound In VT, Brugada sign, Josephson's sign, etc."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

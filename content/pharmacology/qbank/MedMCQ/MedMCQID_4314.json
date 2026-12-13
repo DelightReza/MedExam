@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4314",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True statement regarding zero order kinetics is:-",
+  "options": [
+    "Half life is constant",
+    "Rate of elimination is dependent on plasma drug concentration",
+    "Clearance decreases with increase in plasma concentration",
+    "Applies to majority of the drugs"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Zero Order Kinetics: Half life is less at low concentrations and more at high concentrations. Rate of elimination is independent of plasma concentration. Clearance is more at low concentrations and less at high concentrations. Very few drugs follow pure zero order kinetics e.g. alcohol",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "Zero Order Kinetics: Half life is less at low concentrations and more at high concentrations.",
+      "Rate of elimination is independent of plasma concentration.",
+      "Clearance is more at low concentrations and less at high concentrations."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

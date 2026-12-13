@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3222",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "As a pa of a research, a person undergoes two fine needle muscle biopsies to obtain small amounts of tissue for biochemical analysis. The first is taken at the beginning of the experiment while the subject is at rest. The second is taken at the end of 30 minutes of aerobic exercise on a stationary bicycle. The activity of the muscle pyruvate dehydrogenase complexes is found to be much higher in the second measurement. Which of the following biochemical changes would be most likely to produce this effect?",
+  "options": [
+    "Decreased ADP",
+    "Decreased intracellular Ca2+",
+    "Increased acetyl CoA",
+    "Increased pyruvate concentration"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In most biochemical pathways, only one to a few enzymatic reactions are under regulatory control. These often occur either at the beginning of pathways or at pathway branch points. The pyruvate dehydrogenase complex controls the link between glycolysis and the citric acid cycle, and decarboxylates pyruvate (the end product of glycolysis) with production of NADH and acetyl CoA (the substrate for the citric acid cycle). Pyruvate dehydrogenase (PDH) in mitochondria is huge, visible as dots by electron microscopy, because it is composed of many copies of at least 5 separate enzymes. Three of these (pyruvate dehydrogenase, dihydrolipoyl transacetylase, and dihydrolipoate dehydrogenase) perform the actual biochemical reactions. The other two, PDH kinase and phosphatase, add or remove phosphate groups from the PDH complex, respectively.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "In most biochemical pathways, only one to a few enzymatic reactions are under regulatory control.",
+      "These often occur either at the beginning of pathways or at pathway branch points.",
+      "Pyruvate dehydrogenase (PDH) in mitochondria is huge, visible as dots by electron microscopy, because it is composed of many copies of at least 5 separate enzymes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

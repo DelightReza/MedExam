@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2960",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An index of the binding affinity of a hormone for its receptor can be obtained by examining the",
+  "options": [
+    "Y-intercept of a Scatchard plot",
+    "Slope of a Scatchard plot",
+    "Maximum point on a biological dose-response curve",
+    "X-intercept of a Scatchard plot"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Scatchard plots of hormone-receptor binding data give information regarding the number of receptors and the affinity of the hormone for its receptor. The x-intercept provides data regarding total receptor number, and the slope is equal to the negative of the association constant (-Ka).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "Scatchard plots of hormone-receptor binding data give information regarding the number of receptors and the affinity of the hormone for its receptor.",
+      "The x-intercept provides data regarding total receptor number, and the slope is equal to the negative of the association constant (-Ka)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

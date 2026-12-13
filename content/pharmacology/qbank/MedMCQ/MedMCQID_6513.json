@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6513",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "82-year-old man, with congestive hea failure and a creatinine clearance (CrCl) of 17 mL/min needs a diuretic for treatment of peripheral edema. Which of the following diuretics would be most appropriate in this patient?",
+  "options": [
+    "Furosemide",
+    "Hydrochlorothiazide",
+    "Indapamide",
+    "Spironolactone"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The key to this question is understanding that the effectiveness of each diuretic is dependent on the creatinine clearance (CrCl). For example, the \"loop\" diuretics are effective down to a CrCl of around 10 mL/min. However, the thiazide and potassium-sparing diuretics are effective only down to a CrCl of around 40 mL/min. Therefore, on the basis of this patient's CrCl of 17 mL/min, only a loop diuretic would be recommended. Furosemide is a loop diuretic that is indicated for the treatment of edema associated with congestive hea failure, hepatic cirrhosis, and renal disease. Hydrochlorothiazide and indapamide are thiazide diuretics and therefore would not be recommended for patients with such a low CrCl.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The key to this question is understanding that the effectiveness of each diuretic is dependent on the creatinine clearance (CrCl).",
+      "For example, the \"loop\" diuretics are effective down to a CrCl of around 10 mL/min.",
+      "However, the thiazide and potassium-sparing diuretics are effective only down to a CrCl of around 40 mL/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

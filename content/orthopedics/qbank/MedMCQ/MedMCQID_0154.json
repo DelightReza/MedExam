@@ -2,10 +2,10 @@
   "qid": "MedMCQID_ORTHOPEDICS_0154",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "joint_disorders",
-  "topicName": "Joint disorders",
+  "topicId": "neuromuscular_disorders",
+  "topicName": "Neuromuscular disorders",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "HARD",
@@ -14,21 +14,22 @@
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "All are X-ray findings of RA except:",
+  "stem": "All are true regarding pes planus except:",
   "options": [
-    "Reduced joint space",
-    "Soft tissue shadow",
-    "Periaicular new bone formation",
-    "Subchondral cyst"
+    "There is collapse of medial longitudinal arch",
+    "The heel becomes valgus and foot pronates at the subtalar-mid complex joint",
+    "Jack's test differentiates between flexible and rigid deformity",
+    "One of the common type of tarsal coalition is calcaneonavicular & it is autosomal recessive"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Radiological features of RA are Evidence of soft tissue swelling and joint effusion Symmetrical involvement Juxta-aicular osteopenia (within weeks) Loss of aicular cailage and bone erosions (after months) Narrowing of joint space Aicular destruction and joint deformity, e.g. subluxation of atlantoaxial and cervical joints Lack of hyperophic bone changes (sclerosis or osteophyte)",
+  "explanationSummary": "PES PLANUS (FLAT FOOT) Flat foot refers to obliterated medial longitudinal arch Heel is often in valgus called as planovalgus Pes Planus is of 2 types: (Differentiated by Jack's test) Flexible: Disappears on non-weight bearing. Management is conservative Rigid: Due to congenital veical talus or RA or infection or tarsal coalition or tibialis posterior dysfunction. They often require surgical intervention Tarsal Coalition is autosomal dominant fusion of tarsal bones (talocalcaneal, calcaneonavicular and talonavicular)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Joint disorders",
+    "title": "Neuromuscular disorders",
     "keyPoints": [
-      "subluxation of atlantoaxial and cervical joints Lack of hyperophic bone changes (sclerosis or osteophyte)"
+      "Management is conservative Rigid: Due to congenital veical talus or RA or infection or tarsal coalition or tibialis posterior dysfunction.",
+      "They often require surgical intervention Tarsal Coalition is autosomal dominant fusion of tarsal bones (talocalcaneal, calcaneonavicular and talonavicular)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

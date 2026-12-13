@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0181",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "cardiovascular_system",
-  "topicName": "Cardiovascular system",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Pathological feature of pyogenic granuloma",
+  "stem": "Which of the following is not a proinflammatory cytokine -",
   "options": [
-    "Epitheloid cells",
-    "Cavernous hemangioma",
-    "Granulation tissue",
-    "Giant cells"
+    "IL 10",
+    "IL 8",
+    "IL 11",
+    "TNF alpha"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Pyogenic granulomas) are pedunculated masses usually found on the gingiva of children, young adults, and pregnant women. These lesions are richly vascular and typically are ulcerated, which gives them a red to purple color. In some cases, growth can be rapid and raise fear of a malignant neoplasm. However, histologic examination demonstrates a dense proliferation of immature vessels similar to that seen in granulation tissue. Pyogenic granulomas can regress, mature into dense fibrous masses, or develop into a peripheral ossifying fibroma. Complete surgical excision is definitive treatment. (Robbins basic pathology,9th edition,pg no.553)",
+  "explanationSummary": "Cytokines Proinflammatory Anti-inflammatory o Major:- IL-1, o IL-4, IL-10, IL-13 TNF-alpha, IL-6 o Other:- IL-2, IL-4, IL-5, IL-6, IL-8, IL-11, IL-12, IL-15, IL-21, IL-23, IFN- gamma, GM-CSF o Here, you can consider IL-4 as pro-inflammatory cytokine ( as more than one options can be correct in PGIchandigarh).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cardiovascular system",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Pyogenic granulomas) are pedunculated masses usually found on the gingiva of children, young adults, and pregnant women.",
-      "These lesions are richly vascular and typically are ulcerated, which gives them a red to purple color.",
-      "In some cases, growth can be rapid and raise fear of a malignant neoplasm."
+      "Key answer: IL 10"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

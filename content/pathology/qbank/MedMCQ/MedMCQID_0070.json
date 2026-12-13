@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0070",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "What does the red cell distribution width represents?",
+  "stem": "Infeility in kaagener syndrome is due to which of the following?",
   "options": [
-    "Anisocytosis",
-    "Poikilocytosis",
-    "Level of hypochromia",
-    "Anisochromia"
+    "Oligospermia",
+    "Blockage of epididymis",
+    "Asthenozoospermia",
+    "Undescended testis"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. Anisocytosis Red cell distribution width (RDW) is a parameter that measures variation in red blood cell size or red blood cell volume.RDW is elevated in accordance with variation in red cell size (anisocytosis).The \"width\" in RDW refers to the width of the volume curve (distribution width, here presented as the Coefficient of Variation, or CV), not the width of the cells.Anisocytosis is a medical term meaning that a patient's red blood cells are of unequal size.Poikilocytosis is variation in cell shape: poikilocytes may be oval, teardrop-shaped, sickle-shaped or irregularly contracted.Anisochromia is a marked variability in the color density of erythrocytes (red blood cells), which indicates unequal hemoglobin content among the red blood cells.Hypochromia means that the red blood cells have less color than normal when examined…",
+  "explanationSummary": "Kaagener's syndrome is a rare, autosomal recessive genetic ciliary disorder in which defective dynein arm results in defective ciliary motility. Presents with a triad of : Situs inversus Bronchiectasis Sinusitis Reduced ciliary motility leads to asthenozoospermia( slow moving sperms)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: Anisocytosis"
+      "Kaagener's syndrome is a rare, autosomal recessive genetic ciliary disorder in which defective dynein arm results in defective ciliary motility.",
+      "Presents with a triad of : Situs inversus Bronchiectasis Sinusitis Reduced ciliary motility leads to asthenozoospermia( slow moving sperms)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

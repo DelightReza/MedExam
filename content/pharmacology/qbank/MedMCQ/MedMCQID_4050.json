@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4050",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "chemotherapy",
+  "topicName": "Chemotherapy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following anti-cancer drugs is cell cycle specific?",
+  "options": [
+    "Ifosfamide",
+    "Melphalan",
+    "Vinblastine",
+    "Cyclophosphamide"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Cell cycle specific Kill only actively dividing cells. Their toxicity is generally expressed in S phase. However, these drugs may show considerable phase selectivity eg VINCA ALKALOIDS These are mitotic inhibitors, bind to microtubular protein-'tubulin', prevent its polymerization and assembly of microtubules, cause disruption of mitotic spindle and interfere with cytoskeletal function. The chromosomes fail to move apa during mitosis: metaphase arrest occurs. They are cell cycle specific and act in the mitotic phase. Vincristine and vinblastine, though closely related chemically, have somewhat different spectrum of anti tumour activity and toxicity. Vinblastine It is primarily employed with other drugs in Hodgkin's disease and testicular carcinoma.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Chemotherapy",
+    "keyPoints": [
+      "Cell cycle specific Kill only actively dividing cells.",
+      "Their toxicity is generally expressed in S phase.",
+      "The chromosomes fail to move apa during mitosis: metaphase arrest occurs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

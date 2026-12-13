@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1952",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A known sputum positive pulmonary tuberculosis patient currently on INH, rifampicin, pyrizinamide and ethambutol is found to be HIV positive. His CD4 count was 100/ L and viral load was more than 50,000 copies/ml. Which of the following antiretroviral drug should be avoided -",
+  "options": [
+    "Indinavir",
+    "Lamivudin",
+    "Ritonavir",
+    "Efavirenz"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Rifampicin is a potent inducer of enzymes of the cytochrome p450 system, lowers serum levels of many HIV protease inhibitors and some nonucleoside reverse transcriptase inhibitors. In such cases rifabutin which has much less enzyme inducing activity has been recommended in place of rifampin. Thus, for the patient in question, level of both indinavir and Ritonavir will be reduced as both are protease inhibitors. So which drug should be avoided According to Harrison \"Both rifampicin and rifabutin should be avoided in patients on Ritonavir.\" In general the standard t/t regimens are equally efficacous in HIV negative and HIV positive. However adverse drug affect may be more pronounced in HIV infected patients.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Rifampicin is a potent inducer of enzymes of the cytochrome p450 system, lowers serum levels of many HIV protease inhibitors and some nonucleoside reverse transcriptase inhibitors.",
+      "In such cases rifabutin which has much less enzyme inducing activity has been recommended in place of rifampin.",
+      "Thus, for the patient in question, level of both indinavir and Ritonavir will be reduced as both are protease inhibitors."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

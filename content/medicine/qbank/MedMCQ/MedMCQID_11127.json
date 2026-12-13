@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_11127",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "brain_hemorrhage",
+  "topicName": "Brain Hemorrhage",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year-old male diabetic and hypeensive patient was found unconscious in the morning. On examination pulse rate is 120/min, BP=160/100 mm Hg. What is the next step to be done for management?",
+  "options": [
+    "Order CT scan",
+    "Check blood glucose",
+    "Give intravenous mannitol",
+    "Immediately reduce BP with antihypeensives"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Choice C is ruled out since no features of raised ICP are given. Choice D is ruled out since BP lowering is done in case of CNS events if the BP> 185/110 mm Hg. Moreover, CT is required for diagnosis of a CNS event. At lower BP values reducing BP would be counterproductive and can lower Brain perfusion. Now we have to choose between the two choices CT scan and blood glucose. As per the algorithm of management of an unconscious patient with DM, blood sugar levels should be checked first.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Brain Hemorrhage",
+    "keyPoints": [
+      "Choice C is ruled out since no features of raised ICP are given.",
+      "Choice D is ruled out since BP lowering is done in case of CNS events if the BP> 185/110 mm Hg.",
+      "Moreover, CT is required for diagnosis of a CNS event."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3683",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "First order kinetics is: September 2005",
+  "options": [
+    "Absorption of the drug is independent of the serum concentration",
+    "Elimination of the drug is independent of the serum concentration.",
+    "Elimination of the drug is propoional to the serum concentration",
+    "Absorption of the drug is propoional to the serum concentration"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Elimination of the drug is propoional to the serum concentration. A 0-order kinetics has a rate which is independent of the concentration of the reactant(s). Increasing the concentration of the reacting species will not speed up the rate of the reaction. Zero-order reactions are typically found when a material that is required for the reaction to proceed, such as a surface or a catalyst, is saturated by the reactants. With first-order elimination, the rate of elimination is directly propoional to the serum drug concentration (SDC). There is a linear relationship between rate of elimination and SDC. Although the amount of drug eliminated in a first-order process changes with concentration, the fraction of a drug eliminated remains constant. The elimination rate constant (Kel) represents the fraction of drug eliminated per unit of time.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Elimination of the drug is propoional to the serum concentration.",
+      "A 0-order kinetics has a rate which is independent of the concentration of the reactant(s).",
+      "Increasing the concentration of the reacting species will not speed up the rate of the reaction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

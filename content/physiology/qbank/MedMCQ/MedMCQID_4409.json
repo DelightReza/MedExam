@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4409",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system",
+  "topicName": "Excretory System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a patient has a creatinine clearance of 90 ml/min, a urine flow rate of 1 ml/min, a plasma K+ concentration of 4 mEq/L, and a urine K+ concentration of 60 mEq/L, what is the approximate rate of K+ excretion?",
+  "options": [
+    "0.06 mEq/min",
+    "0.30 mEq/min",
+    "0.36 mEq/min",
+    "3.6 mEq/min"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "K+ excretion rate = (urine K+ concentration) x (urine flow rate) = (60 mEq/L) x (0.001 L/min) = 0.06 mEq/ min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System",
+    "keyPoints": [
+      "K+ excretion rate = (urine K+ concentration) x (urine flow rate) = (60 mEq/L) x (0.001 L/min) = 0.06 mEq/ min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

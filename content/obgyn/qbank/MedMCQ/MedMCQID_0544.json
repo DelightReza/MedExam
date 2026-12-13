@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_OBGYN_0544",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A female presents with significant blood loss due to post-partum haemorrhage (PPH). What would be the shock index (HR/systolic BP)?",
+  "options": [
+    "0.3-0.5",
+    "0.5-0.7",
+    "0.7-0.9",
+    "0.9-1.1"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Shock index = heartrate/systolic BP Normal = 0.5–0.7 If it becomes 0.9–1.1 it indicates massive blood loss and need for intensive resuscitation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "Shock index = heartrate/systolic BP Normal = 0.5–0.7 If it becomes 0.9–1.1 it indicates massive blood loss and need for intensive resuscitation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

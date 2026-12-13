@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3644",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In competitive inhibition the relation Km and Vmax is one of the following",
+  "options": [
+    "Km and Vmax are the same",
+    "km increases and Vmax are the same",
+    "Km decreases and Vmax increases",
+    "Km and Vmax decreases"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Most reversible inhibitors follow the classic Michaelis-Menten scheme, where an enzyme (E) binds to its substrate(S) to form an enzyme-substrate complex (ES). km is the Michaelis constant that corresponds to the concentration of the substrate when the velocity is half the maximum. Vmax is the maximum velocity of the enzyme. Competitive inhibitors can only bind to E and not to ES. They increase Km by interfering with the binding of the substrate, but they do not affect Vmax because the inhibitor does not change the catalysis in ES because it cannot bind to ES.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "Most reversible inhibitors follow the classic Michaelis-Menten scheme, where an enzyme (E) binds to its substrate(S) to form an enzyme-substrate complex (ES).",
+      "km is the Michaelis constant that corresponds to the concentration of the substrate when the velocity is half the maximum.",
+      "Vmax is the maximum velocity of the enzyme."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

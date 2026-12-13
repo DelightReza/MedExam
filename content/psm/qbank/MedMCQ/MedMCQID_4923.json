@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4923",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cardiologist found a highly significant correlation coefficient (r = 0.090, p = 0.01) between the systolic blood pressure values and serum cholestrol values of the patients attending his clinic. Which of the following statements is a wrong interpretation of the correlation coefficiency observed ?",
+  "options": [
+    "Since there is a high correlation, the magnitude of both the measurements are likely to be close to each other",
+    "A patient with a high level of systolic BP is also likely to have a high level of serum cholesterol.",
+    "A patient with a low level of systolic BP is also likely to have a low level of serum cholesterol.",
+    "About 80% of the variation in systolic blood pressure among his patients can be explained by their serum cholesterol values and vice a versa"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Correlation coefficients: – Pearson’s Correlation coefficient: – Spearman’s Rank Correlation coefficient Coefficient of determination: – Is the percentage of variation in a variable that is explained by one or more of the others – Is generally obtained in a regression setup – Coefficient of determination = (Correlation coefficient)2 = r2 In the given question, a cardiologist found a highly significant correlation coefficient (r = 0.90, p= 0.01) between the systolic blood pressure values and serum cholesterol values of the patients attending his clinic, Since r = + 0.90 (p = 0.01; implies significant relationship), it means there is a strong positive correlation between systolic blood pressure (SBP) and serum cholesterol (SC); therefore as SBP increases, SC will also increase and vice-versa.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Since there is a high correlation, the magnitude of both the measurements are likely to be close to each other"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

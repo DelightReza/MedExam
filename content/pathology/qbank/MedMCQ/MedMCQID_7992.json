@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7992",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Molecular studies on an abdominal lymph node containing lymphoma demonstrate t(2;8)(p12;q24) translocation. This is most compatible with which of the following diseases?",
+  "options": [
+    "Burkitt's lymphoma",
+    "Mantle cell lymphoma",
+    "Multiple myeloma",
+    "Small cell lymphoma"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Burkitt's lymphoma is actually associated with three translocations. The common variant t(8;14)(q24;q32), involving the oncogene myc on chromosome 8, and the heavy immunoglobulin chain on chromosome 14. The other two variants are: t(8;22)(q24;q11), involving myc and the lambda light chain immunoglobulin site, and t(2;8)(p12;q24), involving the kappa light chain and myc. Mantle cell lymphoma, multiple myeloma, and small (not cleaved) cell lymphoma are associated with the t(11;14)(q13;q32) translocation involving bcl -1 and the heavy chain site. Ref: Friedberg J.W., Perkins A.S. (2010). Chapter 104. Burkitt Lymphoma. In J.T. Prchal, K. Kaushansky, M.A. Lichtman, T.J. Kipps, U. Seligsohn (Eds), Williams Hematology, 8e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Burkitt's lymphoma is actually associated with three translocations.",
+      "The common variant t(8;14)(q24;q32), involving the oncogene myc on chromosome 8, and the heavy immunoglobulin chain on chromosome 14.",
+      "The other two variants are: t(8;22)(q24;q11), involving myc and the lambda light chain immunoglobulin site, and t(2;8)(p12;q24), involving the kappa light chain and myc."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

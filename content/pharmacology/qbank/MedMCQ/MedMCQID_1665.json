@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1665",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The basis of combining ritonavir with lopinavir is ?",
+  "options": [
+    "Pharmaceutical compatibility",
+    "CyP3A4 inhibition by ritonavir",
+    "Long elimination half life of ritonavir",
+    "Ability to counteract side effects of lopinavir"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CyP3A4 inhibition by ritonavir o Ritonavir is a potent inhibitor of CyP3A4, as such, co-administration with agents heavily metabolized by CyP3A4 must be approached with caution. o This propey of ritonavir can be exploited as a benefit also. o Other less toxic proton pump inhibitors (lopinavir, indinavir, amprenavir) are also metabolized by CyP3A4. So, if lower than therapeutic dose of ritonavir is given along with any of these PIs, it inhibits the metabolism of these drugs. o This results in following benefits for these PIs (lopinavir, indinavir, amprenavir): i) Increased time of drug exposure --> reduced risk of resistance ii) Prolonged half life and less frequent dosing ---> increased compliance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "CyP3A4 inhibition by ritonavir o Ritonavir is a potent inhibitor of CyP3A4, as such, co-administration with agents heavily metabolized by CyP3A4 must be approached with caution.",
+      "o This propey of ritonavir can be exploited as a benefit also.",
+      "o Other less toxic proton pump inhibitors (lopinavir, indinavir, amprenavir) are also metabolized by CyP3A4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

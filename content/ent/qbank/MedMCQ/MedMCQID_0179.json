@@ -2,33 +2,35 @@
   "qid": "MedMCQID_ENT_0179",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Inspiratory stridor is found in what kind of lesions",
+  "stem": "Characteristic feature of Otosclerosis are all except:",
   "options": [
-    "Supraglottic",
-    "Subglottic",
-    "Tracheal",
-    "Bronchus"
+    "Conductive deafness",
+    "Positive Rinne's test",
+    "Paracusis willisii",
+    "Mobile ear drum"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Airway obstruction above the glottis - an inspiratory stridor Obstruction in the lower trachea & bronchi - indicative of expiratory stridor Lesion in glottic or subglottic lesion. - A biphasic stridor So answer is option a - supraglottis Ref : PL Dhingra 7th edition ; pg num:- 333,334",
+  "explanationSummary": "Tuning Fork Tests in OtosclerosisRinnes test-negativeWebers test-lateralised to ear with greater conductive lossAbsolute bone conduction-normal (It is decreased in cochlear otosclerosis)Pure tone audiometry-shows loss of air conduction more for lower frequency. * Tympanic membrane is normal and mobile in 90% cases. Schwaz sign--Flammingo cases pink colour of tympanic membrane is seen in 10% cases. It indicates active focus with increased vascularity.Stapes footplate--Shows a rice grain / biscuit type appearanceBlue mantles are seen histopathologically.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Airway obstruction above the glottis - an inspiratory stridor Obstruction in the lower trachea & bronchi - indicative of expiratory stridor Lesion in glottic or subglottic lesion.",
-      "- A biphasic stridor So answer is option a - supraglottis Ref : PL Dhingra 7th edition ; pg num:- 333,334"
+      "* Tympanic membrane is normal and mobile in 90% cases.",
+      "Schwaz sign--Flammingo cases pink colour of tympanic membrane is seen in 10% cases.",
+      "It indicates active focus with increased vascularity.Stapes footplate--Shows a rice grain / biscuit type appearanceBlue mantles are seen histopathologically."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

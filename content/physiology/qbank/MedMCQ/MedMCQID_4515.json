@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4515",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A woman who is heterozygous for glucose-6-phosphate dehydrogenase (G6PD), a polymorphic enzyme transcribed from the X chromosome, develops chronic myeloid leukemia. Restriction fragment length polymorphism (RFLP) studies on the tumor cells for G6PD reveal that only a single form of the enzyme is transcribed. This finding suppos which of the following features of neoplasia?",
+  "options": [
+    "Genetic mutation",
+    "Monoclonality",
+    "Mosaicism",
+    "Oncogene activation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "G6PD is an enzyme involved in carbohydrate metabolism-it is neither an oncogene nor a tumor suppressor, and its altered expression in tumor cells is solely due to its location on the X chromosome. Each somatic cell expresses only one X chromosome, and thus only one of the two isotypes of G6PD. The presence of only one form of G6PD in the tumor cells reflects the monoclonal origin of the cells. Cells contained in the neoplasm express only a single isotype of G6PD because they are all derived from a single progenitor cell. Genetic mutation does not underlie the monotypic expression of G6PD in the tumor cells. The allele for G6PD not expressed in the monoclonal cell line was inactivated in embryogenesis (in the Barr body). Although genetic mutation is a requirement of neoplasia, it is not demonstrated by this phenomenon.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "G6PD is an enzyme involved in carbohydrate metabolism-it is neither an oncogene nor a tumor suppressor, and its altered expression in tumor cells is solely due to its location on the X chromosome.",
+      "Each somatic cell expresses only one X chromosome, and thus only one of the two isotypes of G6PD.",
+      "The presence of only one form of G6PD in the tumor cells reflects the monoclonal origin of the cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

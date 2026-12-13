@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1861",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "cytotoxic_anticancer_drugs",
+  "topicName": "Cytotoxic Anticancer Drugs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of following statements about 6-mercaptopurine are true EXCEPT:",
+  "options": [
+    "It is metabolized by xanthine oxidase",
+    "It does not cause hyperuricemia",
+    "Its dose should be reduced when allopurinol is given concurrently",
+    "It is an active metabolite of azathioprine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "All anticancer drugs can result in hyperuricemia by causing the destruction of excess cells. Azathioprine is an immunosuppressant drug that acts by generating 6-MP. 6-MP inhibits the formation of ribosyl-5-phosphate and it also inhibits the conversion of IMP to adenine and guanine nucleotides. When given orally the drug is subjected to first pass metabolism by enzyme Xanthine Oxidase which conves it into an inactive metabolite. So if allopurinol is given along with 6-MP, the metabolism of 6-MP will be reduced and it will lead to toxicity. Thus the dose of oral 6-MP is to be reduced by 75%.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cytotoxic Anticancer Drugs",
+    "keyPoints": [
+      "All anticancer drugs can result in hyperuricemia by causing the destruction of excess cells.",
+      "Azathioprine is an immunosuppressant drug that acts by generating 6-MP.",
+      "6-MP inhibits the formation of ribosyl-5-phosphate and it also inhibits the conversion of IMP to adenine and guanine nucleotides."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

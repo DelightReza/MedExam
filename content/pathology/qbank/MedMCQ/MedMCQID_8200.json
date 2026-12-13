@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8200",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "hematopoeisis_basic_concepts",
+  "topicName": "Hematopoeisis: Basic concepts",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a case of Plasmodium falciparum malaria, the peripheral blood smear does not demonstrate trophozoites and schizonts. The reason for this is:",
+  "options": [
+    "Apoptosis of red cells because of hemozoin pigments",
+    "Lysis of red cells with malarial parasite",
+    "Infested cells are trapped in the spleen",
+    "Infested red blood cells stick to the capillaries"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "-Plasmodium falciparum is associated with infected red cells expressing PfEMP (Plasmodium falciparum erythrocyte membrane protein) leading to their attachment to the endothelial cells. -This leads to sequestration of infected red cells in the capillaries. -That's the reason for the non-appearance of trophozoites and schizonts in the peripheral blood smear.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hematopoeisis: Basic concepts",
+    "keyPoints": [
+      "-Plasmodium falciparum is associated with infected red cells expressing PfEMP (Plasmodium falciparum erythrocyte membrane protein) leading to their attachment to the endothelial cells.",
+      "-This leads to sequestration of infected red cells in the capillaries.",
+      "-That's the reason for the non-appearance of trophozoites and schizonts in the peripheral blood smear."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

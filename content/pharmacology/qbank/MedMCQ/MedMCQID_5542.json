@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5542",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacodynamics",
+  "topicName": "Pharmacodynamics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Variation in sensitivity of response to increasing doses of the drug in different individuals can be obtained from",
+  "options": [
+    "Graded DRC",
+    "Quantal DRC",
+    "Potency",
+    "Efficacy"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Quantal DRC When the response is an 'all or none' phenomenon (e.g. antiemetic drug stopping the vomiting or not), the y-axis (response axis) shows the number of person responding and X-axis shows the plasma concentration. It thus shows that how many person respond to a paicular dose of the drug. It is used to calculate ED50 and LD50. Median Effective Dose (ED50): It is the dose that will produce the desired response in half of the (50%)recipients. More is ED50, lower is the potency and vice a versa. Median Lethal Dose (LD50): It is the dose that will result in death of 50% of the animals receiving the drug. More is LD50, safer is the drug. Therapeutic Index (T.I.): It is a measure of the safety of a drug. It is calculated as a ratio of LD50 to ED50. Drugs having high T.I. are safer whereas those having low T.I.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacodynamics",
+    "keyPoints": [
+      "Quantal DRC When the response is an 'all or none' phenomenon (e.g.",
+      "antiemetic drug stopping the vomiting or not), the y-axis (response axis) shows the number of person responding and X-axis shows the plasma concentration.",
+      "It thus shows that how many person respond to a paicular dose of the drug."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

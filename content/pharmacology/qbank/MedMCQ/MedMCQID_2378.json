@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2378",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30 year old patient on digoxin therapy has developed digitalis toxicity. The plasma digoxin level is 4 ng/ml. Renal function is normal and the plasma t1/2 for digoxin in this patient is 1.6 days. How long should you withhold digoxin in order to reach a safer yet probably therapeutic level of 1 ng/ml?",
+  "options": [
+    "1.6 days",
+    "2.4 days",
+    "3.2 days",
+    "4.8 days"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "* We want to decrease the plasma concentration of digoxin from 4 ng/ml to 1 ng/ml. * It will take two half lives (From 4 ng/ml to 2 ng/ml in one half life and from 2 ng/ml to 1 ng/ml in second half life). * Thus time required will be 2 x t 1/2 i.e. 2 x 1.6 = 3.2 days.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "* We want to decrease the plasma concentration of digoxin from 4 ng/ml to 1 ng/ml.",
+      "* It will take two half lives (From 4 ng/ml to 2 ng/ml in one half life and from 2 ng/ml to 1 ng/ml in second half life).",
+      "* Thus time required will be 2 x t 1/2 i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

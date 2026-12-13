@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3970",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Monitoring of DNA denaturation in vitro is done by ?",
+  "options": [
+    "Centrifugation",
+    "UV absorption",
+    "Chromatography",
+    "HPLC"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "UV absorptionDenaturation (melting) of DNADenaturation (melting) refers to separation of the two strands of the DNA into two component strands. When temperature of medium is raised, the hydrogen bonds linking of complementary base pair tends to break. As a result, separation of two strands occur. Melting temperature (Tm) indicates the temperature at which half of the double stranded structure is lost. Normally, Tm is between 85deg C and 95deg C.Since G and C are linked more strongly by three hydrogen bonds, in contrast to two hydrogen bonds linking A and T, G and C linking provides thermostability to DNA. Therefore, DNA molecules having higher GC content have relatively higher Tm. For every 10% increase in GC content, melting temperature increases by 5degC.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "UV absorptionDenaturation (melting) of DNADenaturation (melting) refers to separation of the two strands of the DNA into two component strands.",
+      "When temperature of medium is raised, the hydrogen bonds linking of complementary base pair tends to break.",
+      "As a result, separation of two strands occur."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

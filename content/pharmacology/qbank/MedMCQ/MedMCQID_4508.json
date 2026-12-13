@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4508",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Arrange the insulin in order of their duration of action (shoest first and longest last) a. NPH b. Glargine c. Detemir d. Degludec",
+  "options": [
+    "d<a<c<b",
+    "a<c<b<d",
+    "b<a<d<c",
+    "c<d<a<b"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Duration of action of insulin : a<c<b<d a. NPH- Intermediate Acting(10-20h) b. Glargine- Long Acting(20-24h)- pH-Acidic c. Detemir - Long acting(16-24h) d. Degludec- Longest acting (>40h)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "Duration of action of insulin : a<c<b<d a.",
+      "NPH- Intermediate Acting(10-20h) b.",
+      "Glargine- Long Acting(20-24h)- pH-Acidic c."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

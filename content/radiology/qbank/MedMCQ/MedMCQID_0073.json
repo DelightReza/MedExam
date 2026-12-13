@@ -2,35 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0073",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "git_and_hepatobiliary_system",
-  "topicName": "GIT and hepatobiliary system",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In pancreatic scanning radio-isotope used is",
+  "stem": "A young man with tuberculosis presents with massive recurrent hemoptysis. Most probable cause would be.",
   "options": [
-    "Se75",
-    "Cr51",
-    "I131",
-    "Tc99"
+    "Pulmonary aery",
+    "Bronchial aery",
+    "Pulomary vein",
+    "Superior vena cava"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "se75 is used for pancreatic scanning Cr51 is used to label red blood cells for measurement of mass or volume I131 is used for treating hypehyroidism and thyroid cancer I123 and Tc99 are used for thyroid scanning",
+  "explanationSummary": "B i.e. Broncheal aery In great majority of patients hemoptysis originates from systemic rather than pulmonary aeries and the bronchial vessels are almost universally involved. (Grainger) Massive hemoptysis in a patient of T.B. is usually d/ t erosion of bronchial aery which bleeds at systemic pressure.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "GIT and hepatobiliary system",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Key answer: Se75"
+      "Broncheal aery In great majority of patients hemoptysis originates from systemic rather than pulmonary aeries and the bronchial vessels are almost universally involved.",
+      "(Grainger) Massive hemoptysis in a patient of T.B.",
+      "is usually d/ t erosion of bronchial aery which bleeds at systemic pressure."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

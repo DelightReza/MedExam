@@ -2,35 +2,38 @@
   "qid": "MedMCQID_MICROBIOLOGY_0108",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "helminthology",
-  "topicName": "Helminthology",
+  "topicId": "systemic_bacteriology_gram_positive_bacilli_gram",
+  "topicName": "Systemic Bacteriology (Gram Positive Bacilli, Gram Negative Bacilli)",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Schistosomiasis is an example of -",
+  "stem": "27-year-old white man presents to his family doctor complaining of being tired all the time and having a slight fever for the past two weeks. He recently returned from a trip to Las Vegas, where he indulged in some of the infamous nightlife. His physical exam is unremarkable except for a macular rash over his trunk and on the palms of his hands. There are no lesions or ulcers on the penis. What organism is causing this man's illness?",
   "options": [
-    "Meta-zoonoses",
-    "Cyclo-zoonoses",
-    "Direct-zoonoses",
-    "Sporo-zoonoses"
+    "Chlamydia trachomatis",
+    "Neisseria gonorrhea",
+    "Treponema pallidum",
+    "Borrelia burgdorferi"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Meta-zoonoses Zoonoseso Zoonoses are diseases and infections which are naturally transmitted between vertebrate animal and man.o The zoonoses may be classified according to the direction of transmission of disease : -AnthropozoonosesInfection is transmitted to man from lower vertebrate animals.Examples - Rabies, plague, hydatid disease, anthrax, trichinosis,ZoonthroponosesInfection is transmitted from man to lower vertebrate animalsExamples - Human tuberculosis in cattle3. AmphixenosesInfection is maintained in both man and lower vertebrate animals that may be transmitted in either direction.Examples - T. cruzt S.",
+  "explanationSummary": "Treponema pallidum Transmitted through unprotected sexual activity with an infected individual. Presents with the symptoms of secondary syphilis, which includes malaise, mild fever, and rash on the palms and trunk. The primary lesion (chancre) may go unnoticed because it is painless and subsides in a few weeks.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Helminthology",
+    "title": "Systemic Bacteriology (Gram Positive Bacilli, Gram Negative Bacilli)",
     "keyPoints": [
-      "AmphixenosesInfection is maintained in both man and lower vertebrate animals that may be transmitted in either direction.Examples - T."
+      "Treponema pallidum Transmitted through unprotected sexual activity with an infected individual.",
+      "Presents with the symptoms of secondary syphilis, which includes malaise, mild fever, and rash on the palms and trunk.",
+      "The primary lesion (chancre) may go unnoticed because it is painless and subsides in a few weeks."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

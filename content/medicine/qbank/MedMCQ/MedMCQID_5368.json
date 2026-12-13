@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5368",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "haematology",
+  "topicName": "Haematology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which laboratory determinations would be most helpful in distinguishing iron deficiency anemia from anemia of chronic disease?",
+  "options": [
+    "Erythrocyte: granulocyte ratio in bone marrow",
+    "Presence or absence of polychromatophilic target cells",
+    "Presence or absence of stippled erythrocytes",
+    "Serum ferritin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This is a common clinical scenario in real life. Serum ferritin is markedly decreased in iron deficiency anemia and is normal to modestly elevated in anemia of chronic disease. This difference makes this test very useful in this setting. You should be aware that serum ferritin may behave like an acute phase reactant. Therefore, in an acute inflammatory situation, erythrocyte ferritin may be more reliable if serum ferritin is equivocal. Also, do not forget that iron deficiency anemia can complicate the anemia of chronic disease (e.g., gastrointestinal bleeding can complicate gastrointestinal cancers); in this situation, most physicians treat the apparent iron deficiency anemia and see to what degree the anemia corrects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Haematology",
+    "keyPoints": [
+      "This is a common clinical scenario in real life.",
+      "Serum ferritin is markedly decreased in iron deficiency anemia and is normal to modestly elevated in anemia of chronic disease.",
+      "This difference makes this test very useful in this setting."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

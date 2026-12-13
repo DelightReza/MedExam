@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0715",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The study of smoking as a cause of lung cancer, 90 cases were taken, 75 were smokers and among 100 controls 40 were smokers. Calculate the odds ratio ?",
+  "options": [
+    "2",
+    "4.5",
+    "7.5",
+    "10"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "7.5 Odds ratio is cross product of entries in the table. So, it is very impoant to make a correct table construct ? i) History of exposure (risk factor) is arranged on left column (row). ii) Disease is arranged on the top ? a) Cases in middle column (row) b) Controls in right column (row)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "7.5 Odds ratio is cross product of entries in the table.",
+      "So, it is very impoant to make a correct table construct ?",
+      "i) History of exposure (risk factor) is arranged on left column (row)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

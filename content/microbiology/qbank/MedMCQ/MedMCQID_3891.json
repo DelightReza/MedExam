@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_3891",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Some of the E. coli bacteria that were originally isolated from a contaminated salad were tetracycline resistant while the others were susceptible. However, when tetracycline-resistant and -susceptible strains were grown together, all of them became tetracycline resistant. This efficient transfer of resistance depends on which of the following?",
+  "options": [
+    "Cell lysis and the release of DNA from donor bacteria",
+    "Competent cells",
+    "Conjugative plasmids",
+    "Recombinase enzymes"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Many antibiotic resistance genes in bacteria are carried on conjugative plasmids (c) also known as R factors. These plasmids are transferred from one bacterium to another, of the same or related species, by conjugation. Conjugation is a process by which the donor bacterium (male cell) is brought in direct contact with the recipient bacterium (female cell) through the conjugative pilus. In E. coli, the conjugative pilus is referred to as a sex pilus or F pilus. The conjugative plasmid carries genes necessary for its transfer including the pilus genes. The plasmid is transferred into the recipient cell as a strand of ssDNA, which re-circularizes within the recipient cell. The complementary DNA strand is then synthesized in the recipient cell. The ssDNA in the donor cell is also replicated;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Many antibiotic resistance genes in bacteria are carried on conjugative plasmids (c) also known as R factors.",
+      "These plasmids are transferred from one bacterium to another, of the same or related species, by conjugation.",
+      "Conjugation is a process by which the donor bacterium (male cell) is brought in direct contact with the recipient bacterium (female cell) through the conjugative pilus."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

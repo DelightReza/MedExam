@@ -2,37 +2,36 @@
   "qid": "MedMCQID_PHYSIOLOGY_0042",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Nutrients are mainly absorbed in:",
+  "stem": "If the interstitial hydrostatic pressure is 2 mm Hg, interstitial oncotic pressure is 7 mm Hg and capillary hydrostatic pressure is 25 mm Hg. What should be the capillary oncotic pressure to allow a net filtration pressure of 3 mm Hg?",
   "options": [
-    "Small intestine",
-    "Large intestine",
-    "Liver",
-    "Stomach"
+    "20",
+    "21",
+    "23",
+    "27"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Proteins, carbohydrates, fats and other nutritive substances like vitamins, and minerals are absorbed mostly in small intestine. In the small intestine, secondary active transport of Na+ is important in bringing about absorption of glucose, some amino acids, and other substances such as bile acids. Reference: GUYTON AND HALL TEXTBOOK OF MEDICAL PHYSIOLOGY, THIRTEENTH EDITION(INTERNATIONAL EDITION ) page no 464",
+  "explanationSummary": "27Formula - GFR = Kf l(PGC- PT) - (7r GC-)I* Kf- Glomerular ultrafiltration coefficient. - Product of glomerular capillary wall hydraulic conductivity (i.e. its permeability) & effective filtration surface area.* PGC - Mean hydrostatic pressure in glomerular capillaries = 25* PT - Mean hydrostatic pressure in tubule (Bowman's space) = 2* GC - Oncotic pressure of plasma in glomerular capillaries* T - Interstitial colloidal oncotic pressure = 7* In this question, - GFR, 3 = Kf Kf Kf . - GC = 27 mm/Hg.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "Proteins, carbohydrates, fats and other nutritive substances like vitamins, and minerals are absorbed mostly in small intestine.",
-      "In the small intestine, secondary active transport of Na+ is important in bringing about absorption of glucose, some amino acids, and other substances such as bile acids.",
-      "Reference: GUYTON AND HALL TEXTBOOK OF MEDICAL PHYSIOLOGY, THIRTEENTH EDITION(INTERNATIONAL EDITION ) page no 464"
+      "27Formula - GFR = Kf l(PGC- PT) - (7r GC-)I* Kf- Glomerular ultrafiltration coefficient.",
+      "- Product of glomerular capillary wall hydraulic conductivity (i.e."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

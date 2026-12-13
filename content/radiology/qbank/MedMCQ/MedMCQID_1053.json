@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1053",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_q_bank",
+  "topicName": "Radiology Q Bank",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The order of imaging methods (from worst to best) with respect to visibility of detail (resolution) is:-",
+  "options": [
+    "Gamma camera, fluoroscopy, CT",
+    "Ultrasound, fluoroscopy, radiography",
+    "Gamma camera, fluoroscopy, MRI",
+    "Fluoroscopy,Radiography, MRI"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Nuclear scans It is a Functional scan Uses Gamma camera Has poor spatial resolution MRI - has good spatial resolution So, the order of imaging methods (from worst to best) with respect to visibility of detail (resolution) is - Gamma camera < fluoroscopy < MRI",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology Q Bank",
+    "keyPoints": [
+      "Key answer: Gamma camera, fluoroscopy, MRI"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0878",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The tumor suppressor gene P53 induces cell arrest at-",
+  "options": [
+    "G2 - M phase",
+    "S G2 phase",
+    "G1 - S phase",
+    "Go - phase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Harshmohan textbook of pathology 7th edition. In blocking mitotic activity p53 inhibits the cyclins and CDKs and prevent the cell to enter G1 phase transientally. This breaking time in the cell cycle is utilised by the cell to repair the DNA damage..",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "Harshmohan textbook of pathology 7th edition.",
+      "In blocking mitotic activity p53 inhibits the cyclins and CDKs and prevent the cell to enter G1 phase transientally.",
+      "This breaking time in the cell cycle is utilised by the cell to repair the DNA damage.."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

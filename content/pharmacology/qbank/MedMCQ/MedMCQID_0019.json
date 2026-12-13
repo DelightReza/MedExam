@@ -2,32 +2,34 @@
   "qid": "MedMCQID_PHARMACOLOGY_0019",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "Among the following propeies of dopamine, which of them is not helpful in acute shock?",
+  "stem": "Idiosyncratic side-effects of carbamazepine are all except:",
   "options": [
-    "Alpha-1 agonist action leading to peripheral vasoconstriction",
-    "Increase in renal perfusion due to agonist action on DI receptors",
-    "Releases noradrenaline and causes positive inotropic effect",
-    "Direct action on hea beta-1 receptors"
+    "Steven-Johnson syndrome",
+    "Agranulocytosis",
+    "Rash",
+    "Blurred vision"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Increase in renal perfusion due to agonist action on DI receptors(Ref: Goodman Gilman 13Ie p1062, 12/e p355; KDT 71e p134, 6Ie p507)Dopamine at low concentrations (2 to 5 mug/kg per minute) primarily acts on vascular D, receptors, especially in the renal, mesenteric, and coronary beds.Increased renal perfusion caused by dopamine due to DI agonism (at low doses) doesn't improves survival in acute shock.",
+  "explanationSummary": "Answer- D. Blurred visionDiplopia (not the blurring of vision) is a dose related side effect of carbamazepine, while others are idiosyncratic, reactions.\"The most common dose-related adverse effects of carbamazepine are diplopia and ataxia. The diplopia often occursfirst and may last less than an hour during a paicular time of day",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Key answer: Increase in renal perfusion due to agonist action on DI receptors"
+      "The diplopia often occursfirst and may last less than an hour during a paicular time of day"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

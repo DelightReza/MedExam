@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5477",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "data_variables",
+  "topicName": "Data Variables",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Histogram is used to describe:",
+  "options": [
+    "Quantitative data of a group of patients.",
+    "Qualitative data of a group of patients",
+    "Data collected on nominal scale",
+    "Data collected on ordinal scale"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Quantitative data of a group of patients Statistical data are of two typesQualitativeQuantitativeQualitative data is one in which the size or magnitude of the characteristic or attribute cannot be measured.there is only one variable i.e. the number of persons and not the characteristic or attribute persons with the same charactersitic are counted to form specific groups or classes. eg: male/female, black/white, urban/suburban/rural, vaccinated/not vaccinated, treated/not treated.as seen in the example the attribute or characteristic, vaccinated/not vaccinated cannot be measured. Only the frequency of persons vaccinated or not vaccinated varies.Qualitative data are represented in Nominal or Ordinal scale.Quantitative data is one in which the characteristic or attribute is variable. It has a magnitude that can be measured. eg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Data Variables",
+    "keyPoints": [
+      "the number of persons and not the characteristic or attribute persons with the same charactersitic are counted to form specific groups or classes.",
+      "eg: male/female, black/white, urban/suburban/rural, vaccinated/not vaccinated, treated/not treated.as seen in the example the attribute or characteristic, vaccinated/not vaccinated cannot be measured.",
+      "It has a magnitude that can be measured."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3590",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "hepatitis",
+  "topicName": "Hepatitis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 20-year-old woman presents with a 2-week history of fever, malaise, and brown-colored urine. She recently visited Mexico. Physical examination reveals jaundice, mild hepatomegaly, and tenderness in the right upper quadrant. The serum bilirubin is 7.8 mg/dL, with 60% in the conjugated form. Serum levels of AST and ALT are markedly elevated (400 and 392 U/L, respectively). Serum albumin and immunoglobulin levels are normal. Serum IgM anti-hepatitis A virus (anti-HAV) is positive. IgG anti-hepatitis B surface antigen (anti-HBsAg) antibodies are positive. Anti-hepatitis C virus antibodies are negative.What is the most likely diagnosis?",
+  "options": [
+    "Acute viral hepatitis A",
+    "Acute viral hepatitis B",
+    "Acute viral hepatitis C",
+    "Autoimmune hepatitis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "HAV RNA Transmitted by the fecal-oral route and may be contracted by contamination of water and food. Never pursues a chronic course, does not have a carrier state, and provides life-long immunity. IgM anti-HAV is identified in acute infections. -The presence of serum IgG anti-HBsAg indicates prior exposure to hepatitis B virus but does not reflect active disease . -Individuals with chronic hepatitis B do not have detectable anti-HBsAg in their blood. -Acute and chronic hepatitis C are ruled out by the negative serology.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hepatitis",
+    "keyPoints": [
+      "HAV RNA Transmitted by the fecal-oral route and may be contracted by contamination of water and food.",
+      "Never pursues a chronic course, does not have a carrier state, and provides life-long immunity.",
+      "IgM anti-HAV is identified in acute infections."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

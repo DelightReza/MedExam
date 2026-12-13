@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2198",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Frame shift mutation does not effect complete amino acid sequence if it occurs in multiple of ?",
+  "options": [
+    "I",
+    "2",
+    "3",
+    "None"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "3 Frame-shift mutation Frameshift mutationsQ occur due to inseion or deletionQ of one or two bases which causes change in the reading frame distal to the mutation.If I or 2 base pair change, whole reading frame is changed distal to the mutation, resulting into entirely different protein molecule.If 3 base pairs change, single amino acid is incorporated or deleted. The rest of amino acid sequence is same. This is because the genetic code is read in form of triplets of nucleotides (i.e. codons).If one or two base pairs from the code are removed or inseed, the genetic code will be misread from that change onwards because genetic code is not punctate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The rest of amino acid sequence is same.",
+      "This is because the genetic code is read in form of triplets of nucleotides (i.e.",
+      "codons).If one or two base pairs from the code are removed or inseed, the genetic code will be misread from that change onwards because genetic code is not punctate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

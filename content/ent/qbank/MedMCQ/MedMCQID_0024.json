@@ -2,37 +2,37 @@
   "qid": "MedMCQID_ENT_0024",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "aiims_2018",
   "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A person presented to OPD with complaints of rotatory veigo and nausea in the morning on change in position of the head. WHat is your diagnosis?",
+  "stem": "A 16-year-old male complains of nasal obstruction and recurrent epistaxis for several months. On CT scan of Nose and Paranasal Sinuses, an enhancing mass is seen in the nasopharynx with minimal extension into sphenoid sinus and no lateral extension. What is the stage of this lesion?",
   "options": [
-    "Labyrinthitis",
-    "BPPV",
-    "Vestibular neuronitis",
-    "Meniere's disease"
+    "IA",
+    "IB",
+    "IIA",
+    "IIB"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Positional veigo/ BPPV: It is characterized by veigo when the head is placed in a ceain critical position. There is no hearing loss or other neurologic symptoms. Positional testing establishes the diagnosis and helps to differentiate it from positional veigo of central origin. Disease caused by a disorder of posterior semicircular canal though many patients have history of head trauma and ear infection. It has been demonstrated that otoconial debris, consisting of crystals and calcium carbonate, is released from the degeneration macula of the utricle and floats freely in the endolymph. When it settles on the cupula of posterior semicircular canal in a critical head position, it causes displacement of the cupula and veigo.",
+  "explanationSummary": "Session's/ Radowski staging for Juvenile Nasopharyngeal angiofibroma Stage I Stage I a Limited to nasal cavity / nasopharynx Stage I b Extension into one or more sinuses. Stage II Stage II a Minimal extension into pterygopalatine fossa pterygomaxillary fissure. Stage II b Fills pterygomaxillary fossa, bowing the posterior wall of maxillary antrum anteriorly extending into the orbit the inferior orbital fissure without orbital erosion. Stage II c Infratemporal fossa extension without check or pterygoid plate involvement. Stage III Stage III a Erosion of skull base (middle cranial fossa or pterygoids) with minimal intracranial spread. Stage III b Erosion of skull base with intracranial extension with or without cavernous sinus involvement.",
   "distractorExclusions": [],
   "pearl": {
     "title": "AIIMS 2018",
     "keyPoints": [
-      "Positional veigo/ BPPV: It is characterized by veigo when the head is placed in a ceain critical position.",
-      "There is no hearing loss or other neurologic symptoms.",
-      "Positional testing establishes the diagnosis and helps to differentiate it from positional veigo of central origin."
+      "Session's/ Radowski staging for Juvenile Nasopharyngeal angiofibroma Stage I Stage I a Limited to nasal cavity / nasopharynx Stage I b Extension into one or more sinuses.",
+      "Stage II Stage II a Minimal extension into pterygopalatine fossa pterygomaxillary fissure.",
+      "Stage II b Fills pterygomaxillary fossa, bowing the posterior wall of maxillary antrum anteriorly extending into the orbit the inferior orbital fissure without orbital erosion."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1303",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 38-year-old man has been HIV-positive since the age of 26 but has refused antiretroviral prophylaxis. His CD4 cell count, however, is still within normal limits, and the virus is undetectable in the blood. Genetic investigations clarify this apparent puzzle, demonstrating that this subject is homozygous for a mutation affecting a chemokine receptor necessary for HIV entry into the cell. Which of the following receptors is most likely involved?",
+  "options": [
+    "CCR5",
+    "CD4",
+    "CD8",
+    "Gp120"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "HIV infection does not always progress to ove AIDS. In a few founate individuals (called non-progressors), the infection remains asymptomatic, with a stable CD4 cell count and low or undetectable viremia. It is not entirely clear whether these patients will eventually develop AIDS. Some are resistant to HIV infection because they carry two defective copies of the gene encoding the CCR5 coreceptor. There are 15 known coreceptors, of which CCR5 and CXCR4 are the best characterized. CCR5 is a receptor for b-chemokines and serves as a coreceptor for HIV internalization. Approximately one percent of Caucasians in the U.S. is homozygous for such a protective CCR5 variant, and 20% are heterozygotes. HIV infection follows a slower course in heterozygotes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "HIV infection does not always progress to ove AIDS.",
+      "In a few founate individuals (called non-progressors), the infection remains asymptomatic, with a stable CD4 cell count and low or undetectable viremia.",
+      "It is not entirely clear whether these patients will eventually develop AIDS."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

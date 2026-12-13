@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2200",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following antiarrhythmic drugs mediates its effect by interfering with movement of calcium through the slow channel?",
+  "options": [
+    "phenytoin",
+    "verapamil",
+    "lidocaine",
+    "amiodarone"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The slow channel for calcium assumes considerable importance in the region of the sinus node and AV node. For verapamil, this results in both antiarrhythmic and negative inotropic effects. Different classes of calcium channel blockers have differential effects on these slow channels, explaining the different clinical properties of the various calcium channel blocking drugs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "The slow channel for calcium assumes considerable importance in the region of the sinus node and AV node.",
+      "For verapamil, this results in both antiarrhythmic and negative inotropic effects.",
+      "Different classes of calcium channel blockers have differential effects on these slow channels, explaining the different clinical properties of the various calcium channel blocking drugs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

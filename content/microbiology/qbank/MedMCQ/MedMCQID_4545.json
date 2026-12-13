@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_4545",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A lymph node biopsy of a 6-year-old boy shows markedly decreased numbers of lymphocytes in the paracoical areas. Analysis of his peripheral blood leukocytes is likely to show normal to elevated numbers of which of the following CD cells?",
+  "options": [
+    "CD4",
+    "CD19",
+    "CD3",
+    "CD2"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The paracoex of the lymph node is the T cell-dependent area. Thus this patient is likely to lack circulating T cells. The T-cell markers will be low, but if any markers are elevated, it will be B-cell markers. CD19 is the only B cell-specific marker in the list. All the others are T cell markers. CD4 is found on helper T cells, while CD3 is found on all T cells.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The paracoex of the lymph node is the T cell-dependent area.",
+      "Thus this patient is likely to lack circulating T cells.",
+      "The T-cell markers will be low, but if any markers are elevated, it will be B-cell markers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

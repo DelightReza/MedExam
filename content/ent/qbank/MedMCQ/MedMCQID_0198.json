@@ -2,33 +2,35 @@
   "qid": "MedMCQID_ENT_0198",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "nose_and_pns",
-  "topicName": "Nose and PNS",
+  "topicId": "epistaxis",
+  "topicName": "Epistaxis",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "Samter's triad is related to -",
+  "stem": "All of the following have a causative association with primary epistaxis in an elderly patient except:",
   "options": [
-    "Ethmoid polyp",
-    "Nasopharyngial",
-    "Angiofibroma",
-    "Nasal glioma"
+    "Winter season",
+    "NSAIDs",
+    "Alcohol Consumption",
+    "Hypeension"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Ans, is 'a' i.e., Ethmoid polypSamter-s triado Samtef s triad is a medical condition consisting of asthma, aspirin sensitivity-, and nasal/ethmoidal polyposis. It occurs in middle age (twenties and thirties are the most common onset times) and may not include any allergies,o Most commonly the first symptom is rhinitis.o The disorder typically progeses to asthma, then polyposis, with aspirin sensitivity coming last,o The aspirin reaction can be severe, including an asthma attack, anaphylaxis, and urticaria in some cases. Patients typically react to other NSAIDS such as ibuprofen, although paracetamol is generally considered safe,o Anosmia (lack of smell) is also typical, as the inflammation reaches the olfactory- receptors in the nose.",
+  "explanationSummary": "Factors associated with Primary adult Epistaxis: 1. CHRONOBIOLOGY The frequency of admission is greatest in the autumn and winter months.This seasonal variation correlates with fluctuations in environmental temperature and humidity. A chronobiological rhythm is also observed at the circadian level where onset of bleeding and hospital admission show a biphasic pattern with peaks in the morning and late evening. 2. NON-STEROIDAL ANTI-INFLAMMATORY DRUGS (NSAID): The action of non-steroidal anti-inflammatory drugs is mediated an anti-platelet aggregation effect due to altered platelet membrane physiology. 3. ALCOHOL Epistaxis patients are more likely to have consumed alcohol within 24 hours.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nose and PNS",
+    "title": "Epistaxis",
     "keyPoints": [
-      "Ans, is 'a' i.e., Ethmoid polypSamter-s triado Samtef s triad is a medical condition consisting of asthma, aspirin sensitivity-, and nasal/ethmoidal polyposis."
+      "Factors associated with Primary adult Epistaxis: 1.",
+      "CHRONOBIOLOGY The frequency of admission is greatest in the autumn and winter months.This seasonal variation correlates with fluctuations in environmental temperature and humidity.",
+      "A chronobiological rhythm is also observed at the circadian level where onset of bleeding and hospital admission show a biphasic pattern with peaks in the morning and late evening."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

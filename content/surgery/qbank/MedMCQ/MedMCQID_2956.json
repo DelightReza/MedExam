@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_2956",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fluid given in first 8 hours to a 28 years old woman with 50 kg weight having burns both lower limbs ?",
+  "options": [
+    "950 ml",
+    "1900 ml",
+    "3600 ml",
+    "7400 ml"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "using parklands formula 4 * wt(kg) * %of burns within first 24 hrs , first half should be given within 8hours and the second half within next 16 hours . this formulae is applicable for second degree burns in this case 4*50*(18+18)=7200 so 3600 in first 8 hours",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "using parklands formula 4 * wt(kg) * %of burns within first 24 hrs , first half should be given within 8hours and the second half within next 16 hours .",
+      "this formulae is applicable for second degree burns in this case 4*50*(18+18)=7200 so 3600 in first 8 hours"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

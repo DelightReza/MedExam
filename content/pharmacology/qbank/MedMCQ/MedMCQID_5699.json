@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5699",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "anti_hiv_drugs",
+  "topicName": "Anti-HIV Drugs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Ritonavir boosting is not recommended with which of the following protease inhibitor of HIV?",
+  "options": [
+    "Darunavir",
+    "Saquinavir",
+    "Nelfinavir",
+    "Lopinavir"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "RITONAVIR : 1. Ritonavir is strongest microsomal enzyme inhibitor (CYP3A4) 2. It is not used as a protease inhibitor instead in low doses, it is used to inhibit microsomal enzymes and to boost the effect of other protease inhibitors except nelfinavir. Therefore NELFINAVIR effect is not boosted by Ritonavir. NELFINAVIR : It is a nonpeptidic protease inhibitor that is active against both HIV-1 and HIV-2. Long-term virologic suppression with Nelfinavir based combination regimens is significantly inferior to Lopinavir/Ritonavir, Atazanavir, or Eirenz based regimens.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anti-HIV Drugs",
+    "keyPoints": [
+      "Ritonavir is strongest microsomal enzyme inhibitor (CYP3A4) 2.",
+      "It is not used as a protease inhibitor instead in low doses, it is used to inhibit microsomal enzymes and to boost the effect of other protease inhibitors except nelfinavir.",
+      "Therefore NELFINAVIR effect is not boosted by Ritonavir."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

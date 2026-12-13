@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2337",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "transcription",
+  "topicName": "Transcription",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about RNA Polymerase is:",
+  "options": [
+    "Requires primers",
+    "RNA dependent DNA Polymerase",
+    "No proof reading activity",
+    "Recognizes Shine dalgarno sequence"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "RNA Polymerase does not require primers (option a) RNA Polymerase has no proof reading activity DNA polymerase has proof reading activity It is DNA dependent RNA Polymerase (option b is wrong) Shine dalgarno sequence is recognized by protein synthesizing machinery i.e. Ribosome (option d), and not RNA Polymerase. RNA polymerase recognize TATA box. Prokaryotes have a single RNA Polymerase. But there are many types in Eukaryotes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Transcription",
+    "keyPoints": [
+      "Ribosome (option d), and not RNA Polymerase.",
+      "RNA polymerase recognize TATA box.",
+      "Prokaryotes have a single RNA Polymerase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,32 +2,35 @@
   "qid": "MedMCQID_PSM_0102",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "environment_and_health",
-  "topicName": "Environment and health",
+  "topicId": "intestinal_infections_worm_infestations",
+  "topicName": "Intestinal Infections, Worm Infestations",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Proposed guideline value for Radioactivity in drinking water is:",
+  "stem": "Chemoprophylaxis is indicated for all except-",
   "options": [
-    "Gross a activity 0.1 Bq/L and Gross b activity 1.0 Bq/L",
-    "Gross a activity 1.0 Bq/L adn Gross b activity 0.1 Bq/L",
-    "Gross a activity 1.0 Bq/L and Gross b activity 10.0 Bq/L",
-    "Gross a activity 10 Bq/L and Gross b activity 1.0 Bq/L"
+    "Typhoid",
+    "Meningococcal meningitis",
+    "Cholera",
+    "Plague"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Key guidelines aspects of WHO recommended drinking water quality: Colour <15 true colour units (TCU) Turbidity <1 nephlometric turbidity units (NTU) pH: 6.5-8.5 Total dissolved solids (TDS) <500 mg/Litre Zero pathogenic microorganisms Zero infectious viruses Absence of pathogenic protozoa and infective stages of helminthes Fluoride <1.0 ppm (0.5-0.8 ppm: Optimum level) Nitrates <45 mg/Litre Nitrites <3 mg/Litre Gross alpha radiological activity <0.5 Bq/Litre (new guidelines -WHO) Gross Beta radiological activity <1.0 Bq/Litre (new guidelines-WHO) Ref: Park 25th edition Pgno: 762",
+  "explanationSummary": "Chemoprophylaxis There is no role of Chemoprophylaxis in Typhoid. For chemoprophylaxis in meningococcal meningitis, Rifampicin, Ciprofloxacin & Ceftriaxone is used. Tetracycline is used in Cholera and Plague.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Environment and health",
+    "title": "Intestinal Infections, Worm Infestations",
     "keyPoints": [
-      "Key answer: Gross a activity 0.1 Bq/L and Gross b activity 1.0 Bq/L"
+      "Chemoprophylaxis There is no role of Chemoprophylaxis in Typhoid.",
+      "For chemoprophylaxis in meningococcal meningitis, Rifampicin, Ciprofloxacin & Ceftriaxone is used.",
+      "Tetracycline is used in Cholera and Plague."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

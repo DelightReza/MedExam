@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1522",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "P-value is the probability of ?",
+  "options": [
+    "Not rejecting a null hypothesis when true",
+    "Rejecting a null hypothesis when true",
+    "Not rejecting a null hypothesis when false",
+    "Rejecting a null hypothesis when false"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Rejecting a null hypothesis when true Here I am explaining the p-value in relation to statistical error. P-value and Type I error Type I error (alpha error) occur when the null hypothesis is true but is rejected erroneously, which leads to an erroneous conclusion that a difference exists between the two samples. If a test has statistic with a p-value of less than 0.05, it is accepted as statistically significant and the null hypothesis is rejected. In this situation, approximately 5% of the time type I error is made because if no difference actually exists between groups, that result will occur by chance in 5% (1 in 20 times). How is it possible ? It has already been explained that p value is 0.5 means that there is 5% chance of null hypothesis being true and 95% chance of being false;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Rejecting a null hypothesis when true Here I am explaining the p-value in relation to statistical error.",
+      "If a test has statistic with a p-value of less than 0.05, it is accepted as statistically significant and the null hypothesis is rejected.",
+      "In this situation, approximately 5% of the time type I error is made because if no difference actually exists between groups, that result will occur by chance in 5% (1 in 20 times)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

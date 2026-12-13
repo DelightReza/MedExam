@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0148",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "general_concepts",
+  "topicName": "General Concepts",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "The term that best describes the nuclear dissolution is",
+  "stem": "Hypercalcemia is most commonly associated in which of the following cancers?",
   "options": [
-    "Pyknosis",
-    "Karyorrhexis",
-    "Karyolysis",
-    "None of the above"
+    "Renal cell cancer",
+    "Carcinoma stomach",
+    "Squamous cell carcinoma of lung",
+    "Hepatocellular carcinoma"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Pyknosis is condensation of nucleus. Karyorrhexis is fragmentation of nucleus. Karyolysis is dissolution of nucleus.",
+  "explanationSummary": "The most common neoplasm associated with hypercalcemia is squamous cell carcinoma. Other tumors often associated with paraneoplastic hypercalcemia are carcinomas of the lung, kidney, breast and ovary. Paraneoplastic hypercalcemia is caused by parathyroid hormone-related protein (PTHRP) secreted by these tumours. PTHRP increases bone resorp-tion and renal calcium uptake, while inhibiting renal phosphate transpo, effects that raise serum calcium levels.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "General Concepts",
     "keyPoints": [
-      "Pyknosis is condensation of nucleus.",
-      "Karyorrhexis is fragmentation of nucleus.",
-      "Karyolysis is dissolution of nucleus."
+      "The most common neoplasm associated with hypercalcemia is squamous cell carcinoma.",
+      "Other tumors often associated with paraneoplastic hypercalcemia are carcinomas of the lung, kidney, breast and ovary.",
+      "Paraneoplastic hypercalcemia is caused by parathyroid hormone-related protein (PTHRP) secreted by these tumours."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0725",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following local anaesthetic should not be alkalinized with soda bicarbonate",
+  "options": [
+    "Lignocaine",
+    "Procaine",
+    "Bupivacaine",
+    "Benzocaine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Local anaesthetic drug if dissociated –it wont act on sodium channel. So drug is kept undissociated by adding soda bicarbonate to maintain pka 7.7→ 8.2 But for bupivacaine soda bicarbonate is not used as it gets precipitated.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Local anaesthetic drug if dissociated –it wont act on sodium channel.",
+      "So drug is kept undissociated by adding soda bicarbonate to maintain pka 7.7→ 8.2 But for bupivacaine soda bicarbonate is not used as it gets precipitated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

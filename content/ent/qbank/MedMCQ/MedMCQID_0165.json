@@ -2,32 +2,35 @@
   "qid": "MedMCQID_ENT_0165",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "dnb_2018",
-  "topicName": "DNB 2018",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A patient has Rinne test +ve for left ear and weber test is lateralized to right ear, what type of deafness may be seen in this case?",
+  "stem": "Most common site of mandibular fracture is",
   "options": [
-    "Left conductive HL",
-    "Right conductive HL",
-    "Left sensorineural HL",
-    "Right sensorineural HL"
+    "Angle of mandible",
+    "Condylar process",
+    "Coronoid process",
+    "Ramus"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Tuning fork tests and their interpretation Test Normal Conductive deafness SN deafness Rinne AC>BC (Rinne +ve) BC>AC (Rinne -ve) AC>BC Weber Not lateralized Lateralized to poorer ear Lateralized to better ear.",
+  "explanationSummary": "Mandibular fractures are typically the result of trauma. This can include a fall onto the chin or a hit from the side. Rarely they may be due to osteonecrosis or tumors in the bone. The most common area of fracture is at the condyle (36%), body (21%), angle (20%) and symphysis (14%).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "DNB 2018",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Key answer: Left sensorineural HL"
+      "Mandibular fractures are typically the result of trauma.",
+      "This can include a fall onto the chin or a hit from the side.",
+      "Rarely they may be due to osteonecrosis or tumors in the bone."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

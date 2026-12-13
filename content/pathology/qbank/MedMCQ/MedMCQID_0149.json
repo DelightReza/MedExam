@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0149",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "blood",
-  "topicName": "Blood",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which is the cause of hemolysis in G6-PD deficiency?",
+  "stem": "The typical bone marrow finding in ITP is:March 2004",
   "options": [
-    "Hemoglobin defect",
-    "Oxidative stress",
-    "Membrane defect",
-    "Vitamin B12 deficiency"
+    "Absent megakaryocytes",
+    "Foam cells",
+    "Increased megakaryocytes",
+    "Fragmented megakaryocytes"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Oxidative stress * Normally RBCs are protected from oxidant injury by reduced glutathione. Reduced glutathione is generated from oxidized glutathione and the reducing equivalent for this reaction is provided by NADPH. This NADPH is generated in HMP shunt by enzyme Glucose-6-phosphate dehydrogenase, while oxidizing glucose-6-phosphate.* If G6PD is deficient, NADPH production will be reduced that results in increased susceptibility of RBC to oxidative damage because of unavailability of reduced glutathione. So, whenever there is oxidant stress, e.g. by drugs, infection or foods, hemolysis occurs. G6PD deficiency causes episodic intravascular and extravascular hemolysis.",
+  "explanationSummary": "Increased megakaryocytesDiagnosis of ITPDespite the destruction of platelets by splenic macrophages, the spleen is normally not enlarged.In fact, an enlarged spleen should lead to a search for other possible causes for the thrombocytopenia.Bleeding time is usually prolonged in ITP patients.Normal bleeding time does not exclude a platelet disorder.Bone marrow examination may be performed on patients over the age of 60 and those who do not respond to treatment, or when the diagnosis is in doubt.On examination of the marrow, an increase in the production of megakaryocytes may be observed and may help in establishing a diagnosis of ITP.An analysis for anti-platelet antibodies is a matter of clinician's preference",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Blood",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Oxidative stress * Normally RBCs are protected from oxidant injury by reduced glutathione.",
-      "Reduced glutathione is generated from oxidized glutathione and the reducing equivalent for this reaction is provided by NADPH.",
-      "So, whenever there is oxidant stress, e.g."
+      "Key answer: Increased megakaryocytes"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

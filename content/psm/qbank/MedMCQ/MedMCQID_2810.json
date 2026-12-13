@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2810",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The Hb level in healthy women has mean 13.5 g/dl and standard detion 1.5 g/dl, what is the Z score for a woman with Hb level 15.0 g/dl:",
+  "options": [
+    "9",
+    "10",
+    "2",
+    "1"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The value (15g/dl) lies 1 SD (1.5g/dl) above the mean of 13.5g/dl. Hence the Z score is 1. Ref : Park's Textbook of Preventive medicine",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "The value (15g/dl) lies 1 SD (1.5g/dl) above the mean of 13.5g/dl.",
+      "Ref : Park's Textbook of Preventive medicine"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,34 +2,32 @@
   "qid": "MedMCQID_PSM_0062",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The probability of a test detecting a truly positive person from the population of diseased is the",
+  "stem": "Number of vision centers under vision 2020, a national program for control of blindness are -",
   "options": [
-    "Specificity of the test",
-    "Positive predictive value of the test",
-    "Sensitivity of the test",
-    "Likelihood ratio"
+    "20",
+    "200",
+    "2000",
+    "20000"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Sensitivity of a screening test detects: true positives among all diseased. Specificity of a screening test detects: true negatives among all healthy. PPV detects: true positives among all those who are positive on a screening test NPV detects: true negatives among all those who are negative on a screening test.",
+  "explanationSummary": "20000 The proposed structure for vision 2020, NPCB : Vision centres 20,000 (Primary level)Service centres 2,000 (Secondary level)Tranning centres 200 (Teiary level)Centres of Excellence 20 (COE)",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Sensitivity of a screening test detects: true positives among all diseased.",
-      "Specificity of a screening test detects: true negatives among all healthy.",
-      "PPV detects: true positives among all those who are positive on a screening test NPV detects: true negatives among all those who are negative on a screening test."
+      "20000 The proposed structure for vision 2020, NPCB : Vision centres 20,000 (Primary level)Service centres 2,000 (Secondary level)Tranning centres 200 (Teiary level)Centres of Excellence 20 (COE)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

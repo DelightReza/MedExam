@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_5872",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Pulsus paradoxus is characteristically seen in cardiac tamponade. Absence of pulsus paradoxus is seen when cardiac tamponade is associated with all except one",
+  "options": [
+    "ASD",
+    "VSD",
+    "MR",
+    "AR"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Mechanism of pulsus paradoxus: Inspiration → increased RV filling and decreased LV filling → left shift of IVS → LV compression and decreased systolic arterial pressure. Pulsus paradoxus is absent when cardiac tamponade occurs in a condition which permits equal filling of both ventricles or more filling of LV. ASD= equal filling of both ventricles in both phases of respiration. VSD=free communication between ventricles preventing differential filling. AR= filling of LV is maintained irrespective of respiration",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Mechanism of pulsus paradoxus: Inspiration → increased RV filling and decreased LV filling → left shift of IVS → LV compression and decreased systolic arterial pressure.",
+      "Pulsus paradoxus is absent when cardiac tamponade occurs in a condition which permits equal filling of both ventricles or more filling of LV.",
+      "ASD= equal filling of both ventricles in both phases of respiration."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

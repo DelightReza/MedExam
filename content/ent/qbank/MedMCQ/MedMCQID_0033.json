@@ -2,32 +2,33 @@
   "qid": "MedMCQID_ENT_0033",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice"
   ],
-  "stem": "Patient underwent surgery at the lateral pa of the skull. Postoperatively patient had aspirations without voice change",
+  "stem": "Best surgery to relieve intractable veigo in a menieres disease patient is?",
   "options": [
-    "Vagus",
-    "RLN",
-    "Glossopharyngeal",
-    "SLN"
+    "Surgical Labyinthectomy",
+    "Vestibular neurectomy",
+    "Endolymphatic sac decompression",
+    "Cochleosacculotomy"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(Superior Laryngeal nerve)* Vagus, RLN involvement leads to hoarseness of the voice* SLN divide into internal and external laryngeal* External laryngeal nerve supplies only one muscle- cricothyroid - tensor* Internal laryngeal nerve- safety nerve of larynx- prevents aspiration and supplies supraglottic pa of larynx.",
+  "explanationSummary": "Gold standard treatment for intractable veigo in patient of Menier's disease - Surgical Labyinthectomy Rx of Menier's disease Acute episode: Labyrinthine sedatives Maintenance phase Medical K+sparing diuretics B blockers Antihistamines Surgical Conservative :Decompression of endolymphatic sac ,Vestibular neurectomy. Radical :Surgical Labyinthectomy Intratympanic Gentamycin therapy Silverstein microwick microcatheter Meniett's device",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: SLN"
+      "Radical :Surgical Labyinthectomy Intratympanic Gentamycin therapy Silverstein microwick microcatheter Meniett's device"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3785",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Attachment site of miRNA to inhibit gene expression?",
+  "options": [
+    "3' end of mRNA",
+    "5' end of mRNA",
+    "Binding to sigma factor",
+    "Cap binding protein"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "3' end of mRNADicer (cytoplasmic enzyme) produce mi-RNA duplex, i.e. double stranded miRNA.It unwinds and one strand of this duplex is incorporated into RNA induced silencing complex (RCIS), which help in gene regulation.miRNA (RCIS) then recognize target sequences in the 3' untranslated region of mRNA for complementary base pairing.Base-pairing directs RISC to either cause mRNA cleavage or repress its translation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "3' end of mRNADicer (cytoplasmic enzyme) produce mi-RNA duplex, i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

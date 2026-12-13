@@ -1,38 +1,33 @@
 {
   "qid": "MedMCQID_PHARMACOLOGY_0201",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2016,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "endocrinology",
-  "topicName": "Endocrinology",
-  "repeatTags": [
-    "AIIMS 2016"
-  ],
+  "topicId": "anti_microbial",
+  "topicName": "Anti Microbial",
+  "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following drugs is to be immediately stopped in a patient of diabetes with HTN and serum creatinine level of 5.6 mg?",
+  "stem": "Which of the following causes retinal pigmentation?",
   "options": [
-    "Metformin",
-    "Insulin",
-    "Metoprolol",
-    "Linagliptin"
+    "Quinine",
+    "Chloroquine",
+    "Mefloquine",
+    "Atovaquone"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Metformin is contraindicated in patients with high creatinine because of the risk of lactic acidosis.# Specific side effects of OHAMetformin1. GI symptoms2. B12 deficiency3. Lactic acidosis (especially in patients with high creatinine, liver failure, alcoholism, cardiorespiratory insufficiency)Piogiitazone1. Unsafe in Renal failure, Liver failure, cardiac failure2. Increased risk of bladder cancer3. OsteoporosisDPP-4 inhibitors1. Upper respiratory tract infection2. Renal toxicity (Vildagliptin is hepatotoxic)(Safest DPP-4 inhibitor in renal failure is linagliptan)(asked in Nov AIIMS 2016 and May 2017)SGLT2 inhibitors1. UTI2. Risk of bladder cancer",
+  "explanationSummary": "Chloroquine * Chloroquine is a 1st line anti malarial drug, which is an erythrocytic schizonticide.* However, its prolonged use of high doses (as in DLE, rheumatoid arthritis) may cause loss of vision due to retinal damage in the form of retinal pigmentation.* Chloroquine may also cause corneal deposits and affect vision and are reversible on discontinuation.* Loss of hearing, rashes, photoallergy, myopathy, graying of hair may occur.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrinology",
+    "title": "Anti Microbial",
     "keyPoints": [
-      "Metformin is contraindicated in patients with high creatinine because of the risk of lactic acidosis.# Specific side effects of OHAMetformin1.",
-      "Lactic acidosis (especially in patients with high creatinine, liver failure, alcoholism, cardiorespiratory insufficiency)Piogiitazone1.",
-      "Unsafe in Renal failure, Liver failure, cardiac failure2."
+      "Key answer: Chloroquine"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

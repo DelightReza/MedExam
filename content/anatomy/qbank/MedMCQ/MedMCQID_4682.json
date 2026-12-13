@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANATOMY_4682",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "anatomy_high_yield",
+  "topicName": "Anatomy High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following genes are associated with establishment of left sidedness, EXCEPT ?",
+  "options": [
+    "Sonic hedgehog (SHH)",
+    "Fibroblast growth factor 8 (FGF 8)",
+    "Nodal",
+    "None of the above"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Left-right-sidedness, also established early in development, is orchestrated by a cascade of genes. When the primitive streak appears, fibroblast growth factor 8 (FGF8) is secreted by cells in the node and primitive streak and induces expression of Nodal but only on the left side of the embryo. Later, as the neural plate is induced, FGF8 maintains Nodal expression in the lateral plate mesoderm, as well as LEFTY-2, and both of these genes up-regulate PITX2. PITX2 is a homeobox-containing transcription factor responsible for establishing left-sidedness. Also, it is expressed on the left side of the hea, stomach, and gut primordia, and, if expressed ectopically, it results in laterality defects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anatomy High-Yield",
+    "keyPoints": [
+      "Left-right-sidedness, also established early in development, is orchestrated by a cascade of genes.",
+      "When the primitive streak appears, fibroblast growth factor 8 (FGF8) is secreted by cells in the node and primitive streak and induces expression of Nodal but only on the left side of the embryo.",
+      "Later, as the neural plate is induced, FGF8 maintains Nodal expression in the lateral plate mesoderm, as well as LEFTY-2, and both of these genes up-regulate PITX2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

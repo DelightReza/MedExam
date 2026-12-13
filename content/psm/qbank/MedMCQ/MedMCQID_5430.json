@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5430",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the probability that confounding factor fall to the right of 95% ?",
+  "options": [
+    "1 in 5",
+    "1 in 10",
+    "1 in 20",
+    "1 in 40"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "l in 40 Similar to above question i) values out side the 95% (2SD) --> 4 5% (1 in 20). ii) values above (right to) the 95% (2SD) --> 2.5% (1 in 40) iii) values below (left to) the 95% (2SD) --> 2.5% (1 in 40)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "l in 40 Similar to above question i) values out side the 95% (2SD) --> 4 5% (1 in 20).",
+      "ii) values above (right to) the 95% (2SD) --> 2.5% (1 in 40) iii) values below (left to) the 95% (2SD) --> 2.5% (1 in 40)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

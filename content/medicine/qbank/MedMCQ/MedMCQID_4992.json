@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_4992",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Gene expression can be detected by all except:",
+  "options": [
+    "#NAME?",
+    "cDNA microarray",
+    "Nohern blot",
+    "Southern blot and Immunohistochemistry"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "C i.e. Southern Blot and ImmunohistochemistryImmunohisto chemistry detects antigens (eg proteins) in abnormal (eg cancerous) or normal cells of a tissue by antibodies binding specifically to that antigen (so immune means antigen-antibody binding and histo means in tissue). It is used to find distribution & localization of biological marker in various tissues.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "It is used to find distribution & localization of biological marker in various tissues."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

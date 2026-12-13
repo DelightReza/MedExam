@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2383",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the statements are True/False regarding dengue fever? a) All four distinct dengue viruses have Aedes aegypti as their principal vector. b) A. aegypti usually inhabits dwellings and bites during the day. c) Severe myalgia that gave rise to the colloquial designation \"break-bone fever\". d) A macular rash on the first day as well as adenopathy, palatal vesicles, and scleral injection. e) Epistaxis and scattered petechiae are features of complicated dengue.",
+  "options": [
+    "a,b,c,d,e-True & None-False",
+    "a,b,c-True & d,e-False",
+    "a,b,c,d-True & e-False",
+    "a,b,e-True & c,d,-False"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Epistaxis and scattered petechiae are often noted in uncomplicated dengue. Ref: Harrisons Principles of Internal Medicine, 18th Edition, Page 1621",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Epistaxis and scattered petechiae are often noted in uncomplicated dengue.",
+      "Ref: Harrisons Principles of Internal Medicine, 18th Edition, Page 1621"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

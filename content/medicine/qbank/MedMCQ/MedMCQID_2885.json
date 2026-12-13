@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_2885",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 75-year-old man is bought to the hospital because of a syncopal episode. There was no incontinence or post-event confusion. On examination, his blood pressure is 140/80 mm Hg, pulse 72/min with no postural changes. His second heart sound is diminished and there is a systolic ejection murmur that radiates to the carotids. With the Valsalva maneuver, the murmur decreases in length and intensity.For the above patient with a systolic murmur, select the most likely diagnosis.",
+  "options": [
+    "aortic stenosis",
+    "hypertrophic obstructive cardiomyopathy (HOCM)",
+    "mitral regurgitation (chronic)",
+    "tricuspid regurgitation"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "With the Valsalva maneuver, most murmurs will decrease. The location and radiation of this patient's murmur suggests aortic stenosis. The exceptions are the murmurs of HOCM and mitral valve prolapse, which increase.After release of the Valsalva maneuver, right-sided murmurs tend to return to baseline more rapidly.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "With the Valsalva maneuver, most murmurs will decrease.",
+      "The location and radiation of this patient's murmur suggests aortic stenosis.",
+      "The exceptions are the murmurs of HOCM and mitral valve prolapse, which increase.After release of the Valsalva maneuver, right-sided murmurs tend to return to baseline more rapidly."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,36 +2,37 @@
   "qid": "MedMCQID_ENT_0047",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "ca_larynx",
+  "topicName": "Ca Larynx",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All are true statement about tracheostomy and larynx in children except:",
+  "stem": "A tracheostomised patient, with poex tracheostomy tube, in the ward, developed sudden complete blockage of the tube. Which of the following is best next step in the management?",
   "options": [
-    "Omega shaped epiglottis",
-    "Laryngeal cailages are soft and collapsable",
-    "Larynx is high in children",
-    "Trachea can be easily palpated"
+    "Immediate removal of the tracheostomy tube",
+    "Suction of tube with sodium bicarbonate",
+    "Suction of tube with saline",
+    "Jet ventilation"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Infant's larynx differs from adult in:It is situated high up (C2 - C4).Q (in adults = C3 - C6)Of equal size in both sixes (in adults it is larger in males)Larynx is funnel shapedThe narrowest pa of the infantile larynx is the junction of subglottic larynx with trachea and this is because cricoid cailage is very smallEpiglottis is omega shaped, soft, large and patulous.Laryngeal cailages are soft and collapse easilySho trachea and sho neck.Vocal cords are angled and lie at level of C4Trachea bifurcates at level of T2Thyroid cailage is flat.",
+  "explanationSummary": "Immediate removal of the tracheostomy tube is best next step in the management in the above case -Suction of tube with sodium bicarbonate is done to avoid the blockage. -Suction of the tube with saline can't be used when there's a complete obstruction. - Jet ventilation is done below the level of larynx, when we're operating on the larynx.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Ca Larynx",
     "keyPoints": [
-      "Key answer: Trachea can be easily palpated"
+      "Immediate removal of the tracheostomy tube is best next step in the management in the above case -Suction of tube with sodium bicarbonate is done to avoid the blockage.",
+      "-Suction of the tube with saline can't be used when there's a complete obstruction.",
+      "- Jet ventilation is done below the level of larynx, when we're operating on the larynx."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

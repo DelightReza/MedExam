@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0075",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following hormone is/are under inhibitory of hypothalamus?",
+  "stem": "A 35-year-old male is put on thiazides for the treatment of primary hypeension. What would be the status of his urinary sodium, potassium and calcium in the first 24-hours of drug administration?",
   "options": [
-    "Prolactin",
-    "Only prolactin",
-    "Only growth hormone",
-    "Both prolactin and growth hormone"
+    "Sodium and potassium increases, calcium increases",
+    "Sodium and potassium decreases, calcium decreases",
+    "Sodium and calcium increases, potassium decreases",
+    "Potassium and calcium increases sodium decreases"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine. Somatostatin inhibits GH, ACTH, TSH. Dopamine inhibits prolactin. GH is under both stimulatory (GHRH) and inhibitory control (Somatostatin) Prolactin is only under inhibitory control (dopamine). Note: Read the question carefully; if they ask which hormones of anterior pituitary are under inhibitory control (as in this question), answer should be both prolactin and GH. However, if they ask the question, which hormone is ONLY under inhibitory control, then answer should be only prolactin.",
+  "explanationSummary": "Answer: a. Sodium and potassium increases, calcium increases (1(e j..Ciuodnian unman iLe pod,* Urinary sodium, potassium and calcium increase in the first 24 hours of thiazide administration.* The acute effects of thiazide on Ca\" excretion is variable:* It has been seen in various trials that urinary excretion increases in the initial stages of thiazide diuretic therapy. When administered chronically, thiazide diuretics decrease Ca\" excretion.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine.",
-      "Somatostatin inhibits GH, ACTH, TSH.",
-      "Dopamine inhibits prolactin."
+      "When administered chronically, thiazide diuretics decrease Ca\" excretion."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3362",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Theoretical \"Optimal PEEP\" in ARDS is",
+  "options": [
+    "0 - 5 mm Hg",
+    "5 - 12 mm Hg",
+    "12 - 15 mm Hg",
+    "15 - 18 mm Hg"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In most clinical settings, positive end-expiratory pressure (PEEP) is empirically set to minimize Fio2 (inspired O2 percentage) and maximize Pao2 (aerial paial pressure of O2). On most modern mechanical ventilators, it is possible to construct a static pressure-volume curve for the respiratory system. The lower inflection point on the curve represents alveolar opening (or \"recruitment\"). The pressure at this point, usually 12-15 mmHg in ARDS, is a theoretical \"optimal PEEP\" for alveolar recruitment.Ref: Harrison 19e pg: 1738",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "In most clinical settings, positive end-expiratory pressure (PEEP) is empirically set to minimize Fio2 (inspired O2 percentage) and maximize Pao2 (aerial paial pressure of O2).",
+      "On most modern mechanical ventilators, it is possible to construct a static pressure-volume curve for the respiratory system.",
+      "The lower inflection point on the curve represents alveolar opening (or \"recruitment\")."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

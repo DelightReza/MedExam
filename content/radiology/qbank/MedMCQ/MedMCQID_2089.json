@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2089",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the function of the lead foil in the film marker?",
+  "options": [
+    "Moisture protection",
+    "To give the rigidity",
+    "Absorb the backscatter radiation",
+    "Protection against fluorescence"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A thin lead foil backing with an embossed pattern is between the wrappers in the film packet. The foil is positioned in the film packet behind the film, away from the tube. This lead foil serves several purposes. It shields the film from backscatter (secondary) radiation, which fogs the film and reduces subject contrast (image quality). It also reduces patient exposure by absorbing some of the residual X-ray beam. Most importantly, if the film packet is placed backward in the patient’s mouth so that the tube side of the film is facing away from the x-ray machine, the lead foil will be positioned between the subject and the film. In this circumstance, most of the radiation is absorbed by the lead foil, and the resulting radiograph is light and shows the embossed pattern in the lead foil.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "A thin lead foil backing with an embossed pattern is between the wrappers in the film packet.",
+      "The foil is positioned in the film packet behind the film, away from the tube.",
+      "This lead foil serves several purposes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

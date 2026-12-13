@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6073",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "sensitivity_specificity_ppv_npv",
+  "topicName": "Sensitivity, Specificity, PPV, NPV",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is Sensitivity?",
+  "options": [
+    "TN/ TN + FP",
+    "TN / TN + FN",
+    "TP/ TP + FN",
+    "TP/ TP + FP"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Criteria Numerator Denominator Sensitivity True positive (a) True positive + False negative (a+c) Specificity True negative (d) True negative + False positive (b+d) PPV True positive (a) True positive + False positive (a+b) NPV True negative (d) True negative + False negative (c+d) % False positives False positives (b) True negative + False positive (b+d) % False negatives False negatives (c) True positive + False negative (a+c) Sensitivity Ability of test to identify correctly all those who have the disease, that is \"true positive\". Specificity Ability of test to identify correctly all those who don't have the disease, that is \"true negative\" Positive predictive value Probability that subjects with a positive screening test truly have the disease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sensitivity, Specificity, PPV, NPV",
+    "keyPoints": [
+      "Key answer: TP/ TP + FN"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

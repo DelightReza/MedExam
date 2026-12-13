@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_7211",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "wounds_tissue_repair_scars",
+  "topicName": "Wounds, Tissue Repair & Scars",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 36-year-old diabetic woman develops metabolic changes following salpingo-oophorectomy. Serum osmolality of the blood can be calculated from serum values of which of the following?",
+  "options": [
+    "Sodium, potassium, chloride, and bicarbonate",
+    "Sodium, potassium, urea, and hemoglobin",
+    "Sodium, potassium, glucose, and urea",
+    "Sodium, albumin, urea, and glucose"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Serum osmolality is calculated from serum values of sodium, potassium, glucose, and BUN by using the formula 2(Na+K)+BUN/2.8+glucose/18.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Wounds, Tissue Repair & Scars",
+    "keyPoints": [
+      "Serum osmolality is calculated from serum values of sodium, potassium, glucose, and BUN by using the formula 2(Na+K)+BUN/2.8+glucose/18."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

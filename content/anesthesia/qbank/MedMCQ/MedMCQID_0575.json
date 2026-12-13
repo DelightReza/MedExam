@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0575",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about anaesthesia machine – a) Cylinder is a part of high pressure systemb) O2 flush delivers < 35 litc) O2 flush delivers > 35 litd) Pipeline is a part of low pressure system",
+  "options": [
+    "a",
+    "bc",
+    "ad",
+    "ac"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "There are two sources of gases (O2, N2O & air) for anaesthetic machine :- Cylinder → High pressure system Pipeline source → Intermediate pressure system Oxygen flush delivers 35-75 liters of oxygen per minute.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Key answer: ac"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

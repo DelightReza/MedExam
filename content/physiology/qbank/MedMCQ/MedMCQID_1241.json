@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1241",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "patient has blood glucose of 200 mg / dl, GFR = 90 ml / min, transport maximum for glucose = 150 mg / min. What is the amount of glucose excreted?",
+  "options": [
+    "30 mg / min",
+    "40 mg / min",
+    "20 mg / min",
+    "50 mg / min"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Blood glucose = 200 mg /dl = 200 mg / 100 ml = 2 mg / ml Filtered load of glucose = GFR × Blood glucose = 90 × 2 = 180 mg/min Amount of glucose excreted = Filtered load – Transport maximum = 180 – 150 = 30 g/min",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Key answer: 30 mg / min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1722",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "jipmer_2017",
+  "topicName": "JIPMER 2017",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are true regarding increasing sample size except:-",
+  "options": [
+    "Decreases power of test",
+    "Standard error of mean decreases",
+    "Decrease in Confidence interval",
+    "Decreases alpha error"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Increase in sample size leads to: Decrease in Confidence interval i.e., gives more precise estimates. Decrease in Alpha error i.e, less chance of type 1 error. Decrease in Standard error of mean. Increase in Power of test.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "JIPMER 2017",
+    "keyPoints": [
+      "Increase in sample size leads to: Decrease in Confidence interval i.e., gives more precise estimates.",
+      "Decrease in Alpha error i.e, less chance of type 1 error.",
+      "Decrease in Standard error of mean."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

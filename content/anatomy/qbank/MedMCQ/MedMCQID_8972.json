@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_8972",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "abdomen_pelvis",
+  "topicName": "Abdomen & Pelvis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30-year-old woman complains of weakness and fatigability over the past 6 months. She has a 3-month acute history of severe hypertension that has required treatment with antihypertensive medications. Radiographic examination reveals a tumor of her right suprarenal gland. The patient is diagnosed with a pheochromocytoma (tumor of the adrenal medulla) and is scheduled for a laparoscopic adrenalectomy. Which of the following nerve fibers will need to be cut when the adrenal gland and tumor are removed?",
+  "options": [
+    "Preganglionic sympathetic fibers",
+    "Postganglionic sympathetic fibers",
+    "Somatic motor fibers",
+    "Postganglionic parasympathetic fibers"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The preganglionic sympathetic fibers running to the adrenal gland would be cut during adrenalectomy for they synapse on catecholamine-secreting cells within the adrenal medulla. Unlike the normal route of sympathetic innervation, which is to first synapse in a sympathetic ganglion and then send postganglionic fibers to the target tissue, the chromaffin cells of the adrenal gland are innervated directly by preganglionic sympathetic fibers. This is because the chromaffin cells are embryologically postganglionic neurons that migrate to the medulla and undergo differentiation. The adrenal gland receives no other recognized types of innervation; therefore, the remaining answer choices are all incorrect.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Abdomen & Pelvis",
+    "keyPoints": [
+      "The preganglionic sympathetic fibers running to the adrenal gland would be cut during adrenalectomy for they synapse on catecholamine-secreting cells within the adrenal medulla.",
+      "This is because the chromaffin cells are embryologically postganglionic neurons that migrate to the medulla and undergo differentiation.",
+      "The adrenal gland receives no other recognized types of innervation; therefore, the remaining answer choices are all incorrect."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

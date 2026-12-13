@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_5433",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Seven closely related isolates of Candida albicans exhibited progressive decreases in susceptibility to posaconazole. Sequencing of the gene involved in azole resistance in these strains revealed predicted proteins with single amino acid changes. Which of the following best describes the type of mutation that has resulted in decreased susceptibility to posaconazole in these strains?",
+  "options": [
+    "Deletion",
+    "Inversion",
+    "Missense",
+    "Nonsense"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The mutation described here is a missense mutation (c), or one in which base substitution resulting in a codon that causes a different amino acid to be inserted. Mutations result from three types of molecular changes, namely, base substitution mutation, frameshift mutation, and transposon or insertion sequences causing mutations. Inversion mutations (b) are caused by insertion sequences (ISs) or IS-like elements. Missense mutation (c) refers to base substitution resulting in a codon that causes a different amino acid to be inserted. Nonsense mutation (d) refers to base substitution generating a termination codon that prematurely stops protein synthesis. Replacement mutations (e) are transition or transversion depending on the substitution.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The mutation described here is a missense mutation (c), or one in which base substitution resulting in a codon that causes a different amino acid to be inserted.",
+      "Mutations result from three types of molecular changes, namely, base substitution mutation, frameshift mutation, and transposon or insertion sequences causing mutations.",
+      "Inversion mutations (b) are caused by insertion sequences (ISs) or IS-like elements."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

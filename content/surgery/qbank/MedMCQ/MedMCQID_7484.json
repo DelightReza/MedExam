@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7484",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70 year old man comes to clinical attention with progressive memory loss, urinary incontinence, and gait instability. MRI of the brain shows dilatation of the ventricular cavities, while the cerebral coex appears normal. No infarcts are seen. Repeated lumbar punctures reveal occasional increases in cerebrospinal fluid (CSF) pressure. A biopsy of the frontal coex demonstrates the absence of neurofibrillary tangles and senile plaques. Which of the following is the most appropriate treatment?",
+  "options": [
+    "Acetylcholinesterase inhibitors such as tacrine",
+    "Aspirin",
+    "L-DOPA",
+    "Ventricular shunt"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This is an \"interdisciplinary\" question, which begins with a clinical scenario and ends by testing your knowledge of pathophysiology and pharmacology. The clinical presentation has the classic triad of memory loss, urinary incontinence, and gait abnormalities characteristic of normal pressure hydrocephalus (recently renamed intermittently raised pressure hydrocephalus). This condition results from intermittent increases in CSF pressure, leading to progressive damage to cerebral white matter and dilatation of the ventricles. No significant coical atrophy is present. The lack of Alzheimer-related changes in the biopsy and the measurements of CSF pressure suppo the diagnosis. Relief of CSF pressure can be obtained by placing a ventricular shunt, which usually improves clinical symptomatology.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "This is an \"interdisciplinary\" question, which begins with a clinical scenario and ends by testing your knowledge of pathophysiology and pharmacology.",
+      "This condition results from intermittent increases in CSF pressure, leading to progressive damage to cerebral white matter and dilatation of the ventricles.",
+      "No significant coical atrophy is present."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

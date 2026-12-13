@@ -2,7 +2,7 @@
   "qid": "MedMCQID_SURGERY_0124",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
@@ -11,27 +11,23 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "A 60 yr old chronic smoker presents with painless gross hematuria of 1 day duration. Investigation of choice to know the cause of hematuria",
+  "stem": "Following a blunt trauma abdomen, a patient had renal laceration and urinoma. Even after 12 days, urinoma persisted, but the patient was stable and there was no fever. Next step in management would be:",
   "options": [
-    "USG",
-    "X-ray KUB",
-    "Urine routine",
-    "Urine microscopy for malignant cytology cells"
+    "Percutaneous exploration and repair",
+    "Wait and watch",
+    "J-shaped urinary stent",
+    "Percutaneous nephrostomy"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Urine microscopy for malignant cytology \"Painless haematuria is by far the most common symptom of bladder cancer and should be regarded as indicative of a bladder carcinoma until proven otherwise.\" Bailey & Love 25/e p1336 (24/e p1363) Cigarette smoking is the main etiological factor and accounts ,for about 50% of bladder cancers Among the given options 'urine microscopy' is the best choice for investigating a pt. with high suspicion for bladder ca. This is not a good screening test but a positive result is highly specific. The best investigation would be cystoscopy & biopsy. Investigations for bladder cancer 1. Urinary cytology - Exfoliated cells from both normal and neoplastic urothelium can be readily identified in voided urine.",
+  "explanationSummary": "J-shaped urinary stentManagement of urinoma is by endoscopic intervention, with cystoscopy, retrograde pyelography, placement of a ureteral stent, urethral catheter drainage, and intravenous antibiotics.\"Although most post-traumatic urinomas are asymptomatic and have a spontaneous resolution rate approaching 85%, urinomas will occasionally persist.A small amount of urinary extravasation is usually not significant as long as they do not become infected.Initially, we treat the trauma by ureteric stentingOnly for large urinoma, we drain by percutaneous drainage.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "with high suspicion for bladder ca.",
-      "This is not a good screening test but a positive result is highly specific.",
-      "The best investigation would be cystoscopy & biopsy."
+      "Key answer: J-shaped urinary stent"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

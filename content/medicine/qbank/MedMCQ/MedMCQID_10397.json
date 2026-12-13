@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10397",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 64-year-old woman presents to the emergency room with flank pain and fever. She noted dysuria for the past 3 days. Blood and urine cultures are obtained, and she is started on intravenous ciprofloxacin. Six hours after admission, she becomes tachycardic and her blood pressure drops. Her intravenous fluid is normal saline (NS) at 100 mL/h. Her current blood pressure is 79/43 mm Hg, heart rate is 128/min, respiratory rate is 26/min, and temperature is 39.2degC (102.5degF). She seems drowsy yet uncomfortable. Extremities are warm with trace edema. What is the best next course of action?",
+  "options": [
+    "Administer IV hydrocortisone at stress dose.",
+    "Begin norepinephrine infusion and titrate to mean arterial pressure greater than 65 mm Hg.",
+    "Add vancomycin to her antibiotic regimen for improved gram-positive coverage.",
+    "Administer a bolus of NS."
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This patient is septic, and immediate therapy should be directed at correcting her hemodynamic instability. Patients with sepsis require aggressive fluid resuscitation to compensate for capillary extravasation. This patient's vital signs suggest decreased effective circulating volume. Normal saline at 100 cc/h is insufficient volume replacement. The patient should be given a saline bolus of 2 L over 20 minutes, and then her blood pressure and clinical status should be reassessed. The elevated respiratory rate could be evidence of pulmonary edema or respiratory compensation for acidosis from decreased tissue perfusion. Even if the patient has evidence of pulmonary edema, fluid resuscitation remains the first intervention for hypotension from sepsis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "This patient is septic, and immediate therapy should be directed at correcting her hemodynamic instability.",
+      "Patients with sepsis require aggressive fluid resuscitation to compensate for capillary extravasation.",
+      "This patient's vital signs suggest decreased effective circulating volume."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

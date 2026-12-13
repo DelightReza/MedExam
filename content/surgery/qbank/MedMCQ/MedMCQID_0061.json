@@ -2,35 +2,36 @@
   "qid": "MedMCQID_SURGERY_0061",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not a component of quick SOFA (qSOFA) scoring?",
+  "stem": "Patient had a A and put on mechanical ventilation, he is opening his eyes on verbal command, Moves all his 4 limbs spontaneously. What will be his GCS score?",
   "options": [
-    "Bilateral undilated pupils",
-    "Altered Mentation",
-    "Glasgow Coma Score",
-    "SBP <= 100 mm Hg"
+    "9",
+    "10",
+    "11",
+    "12"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. Bilateral undilated pupilsAssessmentqSOFA scoreLow blood pressure (SBP <= 100 mmHg)1High respiratory rate (>= 22 breaths/min)1Altered mentation (GCS <= 14)1",
+  "explanationSummary": "GLASGOW COMA SCALE Revised GCS (2014) Eye Opening (E) Verbal Response (V) Best Motor Response (M) Spontaneous 4 Oriented 5 Obeying commands 6 To Speech 3 Confused 4 Localizing 5 To pressure 2 Words 3 Normal flexion (withdrawal) 4 None 1 Sounds 2 Abnormal flexion 3 None 1 Extension 2 None 1 Pupils Unreactive to Light Pupil Reactivity Score Both Pupils 2 One Pupil 1 Neither Pupil 0 GCS specifically recommends avoiding sternal rubs as it causes bruising & responses can be difficult to interpret. They also do not recommend routine use of retromandibular pressure. Revised GCS (2014) changes are underlined & highlighted in the above table. Maximum score -15, minimum score- 3 Best predictor of outcome: Motor response Repoing of Non-testable Score Aspects: In cases of a non-testable aspect, the new GCS should only be noted in its components.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Bilateral undilated pupilsAssessmentqSOFA scoreLow blood pressure (SBP <= 100 mmHg)1High respiratory rate (>= 22 breaths/min)1Altered mentation (GCS <= 14)1"
+      "They also do not recommend routine use of retromandibular pressure.",
+      "Revised GCS (2014) changes are underlined & highlighted in the above table."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

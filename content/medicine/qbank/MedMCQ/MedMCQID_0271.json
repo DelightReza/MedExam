@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0271",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In hyperkalemia with bradycardia treatment is: -",
+  "options": [
+    "Calcium gluconate",
+    "Steroid",
+    "Salbutamol",
+    "K+ resin"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The treatment for hyperkalemia can be thought of in 3 distinct steps. First, antagonize the effects of hyperkalemia at the cellular level (membrane stabilization). Second, decrease serum potassium levels by promoting the influx of potassium into cells throughout the body.(insulin,beta2 agonist) Third, remove potassium from the body.(k+resins) In cells with calcium-dependent action potentials, such as SA and atrioventricular nodal cells, and in cells in which the sodium current is depressed, an increase in extracellular calcium concentration will increase the magnitude of the calcium inward current and the Vmax by increasing the electrochemical gradient across the myocyte. This would be expected to speed impulse propagation in such tissues, reversing the myocyte depression seen with severe hyperkalemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "The treatment for hyperkalemia can be thought of in 3 distinct steps.",
+      "First, antagonize the effects of hyperkalemia at the cellular level (membrane stabilization).",
+      "This would be expected to speed impulse propagation in such tissues, reversing the myocyte depression seen with severe hyperkalemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

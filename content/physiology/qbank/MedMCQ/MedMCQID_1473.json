@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1473",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "introduction_to_central_nervous_system",
+  "topicName": "Introduction to Central Nervous System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which electrical event is characteristic of inhibitory synaptic interactions?",
+  "options": [
+    "A neurotransmitter agent that selectively opens ligand-gated chloride channels is the basis for an inhibitory postsynaptic potential",
+    "Because the Nernst potential for chloride is about -70 mV, chloride ions tend to move out of the cell along its electrochemical gradient",
+    "A neurotransmitter that selectively opens potassium channels will allow potassium to move into the cell",
+    "An increase in the extracellular sodium concentration usually leads directly to an inhibitory postsynaptic potential"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "IPSP: Inhibitory Postsynaptic Potential The opening of ligand-gated chloride channels and movement of chloride ions into the cell leads to hyperpolarization of the membrane. Neither increasing the extracellular sodium concentration nor the movement of potassium into the cell leads to hyperpolarization of the membrane. IPSP results in hyperpolarization of membrane. Glycine, GABA are the neurotransmitters involved.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Introduction to Central Nervous System",
+    "keyPoints": [
+      "IPSP: Inhibitory Postsynaptic Potential The opening of ligand-gated chloride channels and movement of chloride ions into the cell leads to hyperpolarization of the membrane.",
+      "Neither increasing the extracellular sodium concentration nor the movement of potassium into the cell leads to hyperpolarization of the membrane.",
+      "IPSP results in hyperpolarization of membrane."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_SURGERY_0070",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
@@ -11,23 +11,26 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "In choriocarcinoma, lung metastasis occurs in which stage?",
+  "stem": "Most common site of zygomatic arch fracture is:",
   "options": [
-    "Stage 1",
-    "Stage 2",
-    "Stage 3",
-    "Stage 4"
+    "Anterior to Zygomaticotemporal suture",
+    "Posterior to Zygomaticotemporal suture",
+    "Zygomaticotemporal suture",
+    "No specific location"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. Stage 3FIGO Classification* Stage I Disease confined to uterus.* Stage II Extends outside of the uterus but is limited to the genital structure ( adnexa, vagina, broad ligament.)* Stage III Extends of the lungs , with or without known genital tract involvement.* Stage IV meatastases to other organs ( Brain, liver, Kidney, Ovaries, Bowel).",
+  "explanationSummary": "The zygomatic bone usually fractures in the region of the zygomaticofrontal suture, the zygomaticotemporal suture and the zygomaticomaxillary suture. It is unusual for the zygomatic bone itself to be fractured, but in extreme violence, the bone may be comminuted or split across. Most common site of zygomatic arch fracture is posterior to Zygomaticotemporal suture. The isolated zygomatic arch fracture may occur without displacement of the zygomatic bone. Ref: Oral and maxillofacial surgery , Neelima Anil Malik 4th ed page no 534",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Stage 3"
+      "The zygomatic bone usually fractures in the region of the zygomaticofrontal suture, the zygomaticotemporal suture and the zygomaticomaxillary suture.",
+      "It is unusual for the zygomatic bone itself to be fractured, but in extreme violence, the bone may be comminuted or split across.",
+      "Most common site of zygomatic arch fracture is posterior to Zygomaticotemporal suture."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

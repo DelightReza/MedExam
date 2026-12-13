@@ -2,32 +2,35 @@
   "qid": "MedMCQID_PSM_0089",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "other_nhps",
-  "topicName": "Other NHPs",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Minimum level of iodine iodized salt reaching the consumer level according to iodine programme should be:-",
+  "stem": "All of the following are done to remove Confounding except",
   "options": [
-    "5 ppm",
-    "30 ppm",
-    "15 ppm",
-    "20 ppm"
+    "Randomization",
+    "Random Selection",
+    "Matching",
+    "Blinding"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "National Iodine deficiency disorder programme , 1992: - National goitre control programme, 1962 is conveed to NIDDCP, 1992 - Impact indicators: Major indicator - Urinary iodine excretion levels ( generally measured in pregnant women over 24hrs) Others - Neonatal hypothyroidism , Goitre - Level of salt iodinisation: 30 ppm at production level 15 ppm at consumer level - Two-in-one salt: 40mcg iodine + 1mg iron/gm of salt MBI kits- Field Test Kits that allow Iodised salt manufacturers, quality controllers, health inspectors, social workers, NGO activists and even school children to assess the amount of iodine in iodised salt.",
+  "explanationSummary": "Confounding factor - related to both the exposure and the outcome It leads to mistaken outcomes in the study, which leads to error in the study. Endemic Goitre is usually found in high altitudes, showing thereby an association between the two. However, we know that the goiter is not because of altitude but because of environmental deficiency of Iodine. Methods used to control confounding: Methods used to control confounding: METHOD UTILITY IN CONTROLLING CONFOUNDING 1. Randomization Most ideal method 2. Restriction Limiting study to people who have paicular characteristics 3. Matching Mostly useful in case control studies 4. Stratification Useful for larger studies 5. Statistical Modeling When many confounding variables exist simultaneously 6. Blinding Bias is also a type of confounding",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Other NHPs",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: 15 ppm"
+      "Confounding factor - related to both the exposure and the outcome It leads to mistaken outcomes in the study, which leads to error in the study.",
+      "Endemic Goitre is usually found in high altitudes, showing thereby an association between the two.",
+      "However, we know that the goiter is not because of altitude but because of environmental deficiency of Iodine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

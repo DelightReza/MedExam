@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0886",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "normal_distribution_skewed_distributions",
+  "topicName": "Normal Distribution, Skewed Distributions",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Pearson's Skewness Coefficient is given BY",
+  "options": [
+    "Mean-Mode /SD",
+    "Mode-Mean/SD",
+    "SD/Mean-Median",
+    "SD/Median-Mean"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "SKEWNESS: * Is measure of asymmetry of a probability distribution of a random variable * Measures of skewness: - - Pearson's mode or First Skewness coefficient = (Mean - Mode) /SD - - Pearson's median or second Skewness coefficient = 3 (Mean - Median) /SD - - Quaile skewness = ( Q3-2Q2 + Q1)/Q3 - Q1",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Normal Distribution, Skewed Distributions",
+    "keyPoints": [
+      "Key answer: Mean-Mode /SD"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

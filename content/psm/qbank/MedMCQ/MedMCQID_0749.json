@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_PSM_0749",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
+  ],
+  "stem": "Association can be measured by all of the following, EXCEPT:",
+  "options": [
+    "Correlation coefficient",
+    "Cronbach's alpha",
+    "P value",
+    "Odds ratio"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Cronbach's alpha is the most commonly used measure of internal consistency. Correlation indicates the degree of association between two characteristics. The correlation coefficient ranges from -1.0 to +1.0. P value tells whether an association is due to chance or not. The smaller the P value, the greater the statistical significance or probability that the association is not due to chance alone. Odds ratio is the measure of the strength of the association between risk factor and outcome. Ref: Park's Textbook of Preventive and Social Medicine, 19th edition, Page 82.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Cronbach's alpha is the most commonly used measure of internal consistency.",
+      "Correlation indicates the degree of association between two characteristics.",
+      "The correlation coefficient ranges from -1.0 to +1.0."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

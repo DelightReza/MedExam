@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5895",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A young patient presents with a systolic murmur at the apex. The murmur increases on both handgrip and Valsalva maneuver. Which of the following conditions is most likely?",
+  "options": [
+    "ASD",
+    "Aoic stenosis",
+    "MVP",
+    "VSD"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Handgrip and Valsalva maneuver may increase the intensity of the murmur of MVP. Whenever a murmur increases with Valsalva, think HOCM and MVP. Valsalva decreases ventricular filling and leads to a narrower HOCM outlet. So, HOCM murmur becomes louder. Valsalva also allows more laxity in the chordae tendinae due to the less ventricular filling. This allows the mitral valve prolapsed and its murmur to become more prominent. In a case of aoic stenosis, when the Valsalva is performed, there is less volume in ventricle to be ejected. Hence the flow across the AS is less. So it softens. When the Valsalva is performed in a case of MR, backflow in MR ( without MVP ) is less. So it softens. Ref: Harrison; 20th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Handgrip and Valsalva maneuver may increase the intensity of the murmur of MVP.",
+      "Whenever a murmur increases with Valsalva, think HOCM and MVP.",
+      "Valsalva decreases ventricular filling and leads to a narrower HOCM outlet."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

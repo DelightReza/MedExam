@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0342",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A man has just received his fourth DUI citation. The judge orders an alcohol dependency program complete with a medication that makes him have nausea and vomiting if he drinks alcohol while taking the medication. The drug-induced illness is caused by the buildup of which one of the following?",
+  "options": [
+    "Ethanol",
+    "Acetaldehyde",
+    "Acetate",
+    "Acetyl-CoA"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The court-ordered medication is disulfiram. Disulfiram inhibits ALDH, which greatly reduces the amount of acetaldehyde that is converted to acetate. This causes an accumulation of acetaldehyde, which is the substance responsible for the symptoms of a \"hangover,\" including nausea and vomiting. Alcohol dehydrogenase reduces ethanol to acetaldehyde. Acetyl-CoA synthetase converts acetate to acetyl-CoA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "The court-ordered medication is disulfiram.",
+      "Disulfiram inhibits ALDH, which greatly reduces the amount of acetaldehyde that is converted to acetate.",
+      "This causes an accumulation of acetaldehyde, which is the substance responsible for the symptoms of a \"hangover,\" including nausea and vomiting."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_4152",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "general_anatomy",
+  "topicName": "General anatomy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The attachment of eukaryotic mRNA to the ribosome is mediated through?",
+  "options": [
+    "Poly a Tail",
+    "tRNA",
+    "Guanyl cap",
+    "Shine dalgarno sequence"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Eukaryotic mRNAs have 7-methylguanosine caps at 5' end and poly-A tails at 3' end. The 7-methylguanosine caps (Guanyl caps) help the ribosomes to recognize the site of attachment to the mRNA. Once the ribosomes bind to the 5' end, they then scan downstream until they encounter an AUG codon (Sta codon). AAUAAA is present at the 3' end, is the polyadenylation sequence (poly-A tail); They help stabilize the mRNA, facilitate its exit from the nucleus and aid in translation. tRNA molecules serve as adapters for the translation of the information in the sequence of nucleotides of the mRNA into specific amino acids. Shine-Dalgarno sequence initiates translation in prokaryotes Reference: Harpers illustrated biochemistry 30th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anatomy",
+    "keyPoints": [
+      "Eukaryotic mRNAs have 7-methylguanosine caps at 5' end and poly-A tails at 3' end.",
+      "The 7-methylguanosine caps (Guanyl caps) help the ribosomes to recognize the site of attachment to the mRNA.",
+      "Once the ribosomes bind to the 5' end, they then scan downstream until they encounter an AUG codon (Sta codon)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

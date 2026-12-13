@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2848",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Equilibrium potential for an ion is calculated using?",
+  "options": [
+    "Gibbs Donnan equation",
+    "Goldman-Hodgkin-Katz voltage equation",
+    "Nernst equation",
+    "Henderson Hasselbach equation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Chloride ions (Cl-) are present in higher concentration in the ECF than in the cell interior, and they tend to diffuse along this concentration gradient into the cell. The interior of the cell is negative relative to the exterior, and chloride ions are pushed out of the cell along this electrical gradient. An equilibrium is reached between Cl- influx and Cl- efflux. The membrane potential at which this equilibrium exists is the equilibrium potential. Its magnitude can be calculated from the Nernst equation, as follows: where ECl = equilibrium potential for Cl- R = gas constant T = absolute temperature F = the Faraday number (number of coulombs per mole of charge) ZCl = valence of Cl- (-1) = Cl- concentration outside the cell = Cl- concentration inside the cell Ref: Barrett K.E., Barman S.M., Boitano S., Brooks H.L. (2012). Chapter 1.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Chloride ions (Cl-) are present in higher concentration in the ECF than in the cell interior, and they tend to diffuse along this concentration gradient into the cell.",
+      "The interior of the cell is negative relative to the exterior, and chloride ions are pushed out of the cell along this electrical gradient.",
+      "An equilibrium is reached between Cl- influx and Cl- efflux."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

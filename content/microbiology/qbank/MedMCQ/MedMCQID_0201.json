@@ -1,38 +1,36 @@
 {
   "qid": "MedMCQID_MICROBIOLOGY_0201",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2006,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
-  "repeatTags": [
-    "AIIMS 2006"
-  ],
+  "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Acute Hepatitis B can be earliest diagnosed by ?",
+  "stem": "The following is lure for Mycoplasmas except:",
   "options": [
-    "IgM anti HBc ab",
-    "Hbs Ag",
-    "IgC anti HBc abs",
-    "Anti HBs Ag ab"
+    "Multiply by binary fission",
+    "Are sensitive to beta-lactam group of drugs",
+    "Can grow in cell free media",
+    "Require sterols for their growth"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "IgM anti HBc Ab . This is controversial question. . Some people (including me) are in our of IgM anti HBc abs, while other think HBs Ag is the correct answer. . With HBs Ag one can make the diagnosis of HBV infection, but to confirm acute infection, IgM anti HBc is required. See following question of AIIMS 2006. \"A 30 years old patient presented with history of jaundice for 10 days. His liver function tests showed bilirubin of 10 mg/dl, SGOT/SGPT - 1100/1450, serum alkaline phosphatase - 240 IU. He was positive for Hbs Ag. What should be the confirmatory test to establish acute hepatitis B infection ?\" a) Ig M anti-HBc antibody (correct answer) b) Hbe Ag c) HBV DNA by PCR d) Anti - HBc antibody . When examinar himself giving us answer in the question, why should we create controversy ? .",
+  "explanationSummary": "GENERAL CHARACTERISTICS OF MYCOPLASMAS: Very small(0.2-0.3 um) . Can pass through bacterial filters. Lack a rigid cell wall. Bound by a single trilaminar cell membrane that contains a sterol. Extremely pleomorphic varying in shape from coccoid to filamentous to other bizzare forms. Mycoplasma, Ureaplasma, Spiroplasma and Anaeroplasma cannot synthesize their own cholesterol and require it as a growth factor in culture medium. Acholeplasma synthesizes carotenol as a substitute for cholesterol, but will incorporate cholesterol if it is provided. Insensitive to cell-wall active antibiotics such as penicillins and cephalosporins. Limited biosynthetic capabilities due to a small genome. Multiply by binary fission. However, cytoplasmic division may lag behind genome division.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "This is controversial question.",
-      "Some people (including me) are in our of IgM anti HBc abs, while other think HBs Ag is the correct answer.",
-      "With HBs Ag one can make the diagnosis of HBV infection, but to confirm acute infection, IgM anti HBc is required."
+      "GENERAL CHARACTERISTICS OF MYCOPLASMAS: Very small(0.2-0.3 um) .",
+      "Can pass through bacterial filters.",
+      "Bound by a single trilaminar cell membrane that contains a sterol."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

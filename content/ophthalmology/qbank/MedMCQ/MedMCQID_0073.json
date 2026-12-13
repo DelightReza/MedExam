@@ -2,36 +2,37 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0073",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Earliest clinical feature of Senile cataract",
+  "stem": "Baby born prematurely at 29 wks, on examination at 42 weeks with ROP, both eyes shows stage 2 zone 1 `plus' disease, how will you manage the patient ?",
   "options": [
-    "Glare",
-    "Frequent change of glasses",
-    "Coloured halos",
-    "Uniocular polyopia"
+    "Examine the patient after 1 week",
+    "Laser photocoagulation of both eyes",
+    "Laser photocoagulation of worse eye, follow up of other eye",
+    "Vitreoretinal surgery"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Earliest clinical feature of Senile cataract is Glare Most common symptom at presentation is Frequent change of glasses",
+  "explanationSummary": "The hallmark of retinopathy of prematurity (ROP) is abnormal retinal vasculature. Ophthalmologists diagnose and make decisions about the initial treatment of ROP based on the appearance of the retinal blood vessels. Dilatation and tortuosity of the retinal vessels at the posterior pole is termed plus' disease. It is a sign of rapidly progressive ROP and is an indication for early laser ablation of the peripheral avascular retina.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Earliest clinical feature of Senile cataract is Glare Most common symptom at presentation is Frequent change of glasses"
+      "The hallmark of retinopathy of prematurity (ROP) is abnormal retinal vasculature.",
+      "Ophthalmologists diagnose and make decisions about the initial treatment of ROP based on the appearance of the retinal blood vessels.",
+      "Dilatation and tortuosity of the retinal vessels at the posterior pole is termed plus' disease."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

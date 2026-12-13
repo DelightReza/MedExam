@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0305",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The persistent suppression of bacterial growth that may occur after limited exposure to some antimicrobial drug is called :",
+  "options": [
+    "Time dependent killing",
+    "Post antibiotic effect",
+    "Concentration dependent killing",
+    "Sequential blockade"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Time dependent killing kinetics is shown by aminoglycosides. Here, the killing activity depends upon the length of time, plasma concentration is above MIC. Concentration dependent killing is shown by β lactam drugs. Here, killing activity depends upon the ratio of plasma concentration to MIC. Post-antibiotic effect is the suppression of bacterial growth after limited exposure to the antibiotic.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Time dependent killing kinetics is shown by aminoglycosides.",
+      "Here, the killing activity depends upon the length of time, plasma concentration is above MIC.",
+      "Concentration dependent killing is shown by β lactam drugs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

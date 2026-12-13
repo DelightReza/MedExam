@@ -2,32 +2,33 @@
   "qid": "MedMCQID_RADIOLOGY_0029",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "abdominal_radiography",
-  "topicName": "Abdominal Radiography",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Double bubble sign is seen in -",
+  "stem": "All of the following form radiolucent stones except:",
   "options": [
-    "Ladd's band",
-    "Annular pancreas",
-    "Duodenal atresia",
-    "All of the above"
+    "Xanthine",
+    "Cysteine",
+    "Allopurinol",
+    "Orotic acid"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "All of the above o Double bubble sign is seen in duodenal atresia, duodenal web, deudenal stenosis, Ladd's band, Annular pancreas, Malrotation of gut, preduodenal vein.Single Bubble signCongenita] hypertrophic pyloric stenosisDouble Bubble signDuodenal atresiaDuodenal webDuodena] stenosisLadd's bandAnnular pancreasMalrotation of gutPreduodenal veinTriple Bubble signJejunal or proximal ileum atresiaMultiple Bubble signIleal atresia",
+  "explanationSummary": "Plain radiograph Calcium-containing stones are radiopaque: Calcium oxalate +/- calcium phosphate Struvite (triple phosphate) - usually opaque, but variable Pure calcium phosphate Lucent stones include: Uric acid Cystine Medication (indinavir is best known) stones Pure matrix stones (although may have a radiodense rim or centre) Key Point: Cysteine and Cystine are different amino acids.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Abdominal Radiography",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Key answer: All of the above"
+      "Key answer: Cysteine"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

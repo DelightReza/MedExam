@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3608",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 32-year-old woman with systemic lupus erythematosus (SLE) and chronic renal failure manifests rapidly progressive weakness. On physical examination, she appears pale and has slightly yellow sclerae and an enlarged spleen. Blood tests reveal severe anemia and mild, mostly unconjugated, hyperbilirubinemia. Coombs test is positive at 37 C but negative at 0-4 C. This patient developed anemia because of?",
+  "options": [
+    "Bone marrow aplasia",
+    "IgG directed against red blood cells",
+    "IgM directed against red blood cells",
+    "Renal failure"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "First, what type of anemia is it? It must be a hemolytic form, since it is associated with unconjugated hyperbilirubinemia (hence the yellow sclerae), resulting from increased destruction of red blood cells. Increased erythrocyte destruction is the cause (not the effect) of splenomegaly. Fuhermore, a positive Coombs test implies that hemolysis is mediated by antibodies attached to red blood cells. Thus, the correct choice must be either IgG or IgM. Since the Coombs test is positive at warm temperature (37 C), the antibody is a warm agglutinin. Warm agglutinins are viually always of IgG type and may be triggered by a variety of disorders, including lymphomas, drugs, and autoimmune diseases such as SLE. IgG-coated red cells are then sequestered by the spleen, where hemolysis occurs, thus explaining splenomegaly.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "First, what type of anemia is it?",
+      "It must be a hemolytic form, since it is associated with unconjugated hyperbilirubinemia (hence the yellow sclerae), resulting from increased destruction of red blood cells.",
+      "Increased erythrocyte destruction is the cause (not the effect) of splenomegaly."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

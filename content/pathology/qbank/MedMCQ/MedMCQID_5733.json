@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5733",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "neoplasia",
+  "topicName": "Neoplasia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-year-old woman undergoes screening colonoscopy as part of a routine health maintenance work-up. An isolated 1-cm pedunculated polyp is found in the sigmoid colon. The excised polyp histologically shows well-differentiated glands with no invasion of the stalk. Which of the following investigational research procedures can distinguish most clearly whether the polyp represents hyperplasia of the colonic mucosa or a tubular adenoma?",
+  "options": [
+    "Flow cytometry to quantitate cells in the S phase",
+    "Histochemical staining for mucin",
+    "Immunohistochemical staining for keratin",
+    "Molecular marker of clonality"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "A true neoplasm is a monoclonal proliferation of cells, whereas a reactive proliferation of cells is not monoclonal. Molecular genetic analysis, such as allelotype analysis with microsatellite markers, shows clonality. Reactive and neoplastic cellular proliferation may have similar histochemical and immunohistochemical staining patterns based on the type of cells and proteins that are present. Flow cytometry is effective at indicating the DNA content, aneuploidy, and growth fraction, but does not indicate clonality.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neoplasia",
+    "keyPoints": [
+      "A true neoplasm is a monoclonal proliferation of cells, whereas a reactive proliferation of cells is not monoclonal.",
+      "Molecular genetic analysis, such as allelotype analysis with microsatellite markers, shows clonality.",
+      "Reactive and neoplastic cellular proliferation may have similar histochemical and immunohistochemical staining patterns based on the type of cells and proteins that are present."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2596",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The buffering capacity of a buffer is maximum at pH equal to -",
+  "options": [
+    "0.5 pKa",
+    "pKa",
+    "pKa+1",
+    "2pKa"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Buffering is the tendency of a solution to resist a change in pH more effectively after addition of a strong acid or base than does an equal volume of water. Solutions of weak acids & their conjugate bases (& vice versa) exhibit buffering. Strong acid/bases do not have buffering quality as great as the weak acid/bases. pKa refers to the pH at which the concentration of the acid equals that of the base. At pH = pKa the solution would contain acid and base in equal amounts, and therefore would resist a change most effectively in either direction. At pH < pK i.e. more acidic environment, much of the acid buffering capacity of the solution has already been neutralized so adding even minute quantities of acid would decrease the pH, i.e. it no more has buffering capacity to acids, but it would still have buffering capacity towards bases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Buffering is the tendency of a solution to resist a change in pH more effectively after addition of a strong acid or base than does an equal volume of water.",
+      "Solutions of weak acids & their conjugate bases (& vice versa) exhibit buffering.",
+      "Strong acid/bases do not have buffering quality as great as the weak acid/bases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

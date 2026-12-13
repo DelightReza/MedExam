@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5318",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "case_control_study_combined_designs",
+  "topicName": "Case Control Study, Combined Designs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "As compared to a routine case control study, Nested case control study avoids problems related to-",
+  "options": [
+    "Temporal association",
+    "Confounding bias",
+    "Need for long follow up",
+    "Randomization"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In Nested case control studies, the exposure has been either measured before the study itself or the samples have been collected, so that the findings cannot change due to any bias. Confounding bias is not reduced by Nested case control study. Since a nested case control study is pa of a coho study, it actually takes more time. Randomization is not involved in nested case control study. In a Nested case control study, interviews are performed at the beginning of the study (at baseline) and data are obtained before the disease has developed, thereby eliminating the problem of Recall bias.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Case Control Study, Combined Designs",
+    "keyPoints": [
+      "In Nested case control studies, the exposure has been either measured before the study itself or the samples have been collected, so that the findings cannot change due to any bias.",
+      "Confounding bias is not reduced by Nested case control study.",
+      "Since a nested case control study is pa of a coho study, it actually takes more time."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

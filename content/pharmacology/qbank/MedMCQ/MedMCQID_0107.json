@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0107",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following drug must be sold only on production of a prescription by a registered medical practitioner?",
+  "stem": "Anti-hypeensive drug contraindicated in pregnancy is:September 2005, 2010 March 2007, March 2013",
   "options": [
-    "Schedule H",
-    "Schedule G",
-    "Schedule X",
-    "Schedule M"
+    "Hydralazine",
+    "Methyldopa",
+    "Enalapril",
+    "Amlodopine"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Schedule H: Drugs which can be sold only with prescription. On the strip of drug a long red line is present. Rx is written on the top right corner. NRx- is written on Narcotic (habit forming) drugs. XRx- not available for general market, only given under special conditions where health care provider can give the drug. OTC- Over The Counter drugs can be given without prescription.",
+  "explanationSummary": "EnalaprilAntihypeensive used in pregnancyAlpha methyldopaLabetololFelodipineNot usually initiated in pregnancy due to volume depletion but may be continued:NifedipineHydralazineACE inhibitors, Thiazide diuretics, Angiotensin antagonists (losaan), Furosemide, propranolol and nitroprusside areunsafe/safety unceain in pregnancy.Foetal growth retardation, hypoplasia of organs and foetal death may occur if ACE inhibitors are given during later half of pregnancy.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Schedule H: Drugs which can be sold only with prescription.",
-      "On the strip of drug a long red line is present.",
-      "Rx is written on the top right corner."
+      "Key answer: Enalapril"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

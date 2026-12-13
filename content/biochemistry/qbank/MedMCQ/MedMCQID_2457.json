@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2457",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A chronic alcoholic has recently had trouble with their ability to balance, becomes easily confused, and displays nystagmus. An assay of which of the following enzymes can determine a biochemical reason for these symptoms?",
+  "options": [
+    "Isocitrate dehydrogenase",
+    "Transaldolase",
+    "Glyceraldehyde-3-phosphate dehydrogenase",
+    "Transketolase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has the symptoms of beriberi, which is caused by a thiamin deficiency. Of the enzymes listed, transketolase would be less active because it requires thiamin pyrophosphate as a cofactor. The other enzymes listed do not require cofactors except for the three dehydrogenases, which require either NAD+orNADP+, depending on the enzyme.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "The patient has the symptoms of beriberi, which is caused by a thiamin deficiency.",
+      "Of the enzymes listed, transketolase would be less active because it requires thiamin pyrophosphate as a cofactor.",
+      "The other enzymes listed do not require cofactors except for the three dehydrogenases, which require either NAD+orNADP+, depending on the enzyme."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

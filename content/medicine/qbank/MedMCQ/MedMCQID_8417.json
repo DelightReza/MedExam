@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8417",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Increased alveolar O2 concentration is due to which of the following condition?",
+  "options": [
+    "Intra cardiac right to left shunt",
+    "Asthma",
+    "Pulmonary hemorrhage",
+    "Ventilation perfusion mismatch"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "A high V/Q ratio increases paO2 and decreases paCO2. This finding is typically associated with pulmonary embolism (where blood circulation is impaired by an embolus). A high V/Q can also be observed in COPD as a maladaptive ventilatory overwork of the undamaged lung parenchyma. In Asthma and Pulmonary hemorrhage there is decreased O2 concentration.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "A high V/Q ratio increases paO2 and decreases paCO2.",
+      "This finding is typically associated with pulmonary embolism (where blood circulation is impaired by an embolus).",
+      "A high V/Q can also be observed in COPD as a maladaptive ventilatory overwork of the undamaged lung parenchyma."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

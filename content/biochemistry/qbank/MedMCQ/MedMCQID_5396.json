@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5396",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which DNA segments in the lactose operon of E. coli is a trans-acting regulatory element?",
+  "options": [
+    "galactosidase gene",
+    "Operator",
+    "Promoter",
+    "I gene"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Regulatory sequences in DNA are classified as cis- or trans-acting elements, depending on the mechanism of action. Cis-acting elements function only when located on the strand of DNA being regulated, relatively close to the regulated gene. The operator (0), the promoter (P), and the CAP binding site all are located just upstream from the regulated structural genes of the operon, and do not function if placed at other locations. The -galactosidase gene is one of the regulated structural genes of this operon. Trans-acting elements can function from long distances, and can even be on a different DNA molecule in the cell. The gene, which encodes the repressor protein, is an example of a trans-acting regulatory element. Because the gene encodes a diffusible product, it doesn't matter where it is placed relative to the regulated genes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Regulatory sequences in DNA are classified as cis- or trans-acting elements, depending on the mechanism of action.",
+      "Cis-acting elements function only when located on the strand of DNA being regulated, relatively close to the regulated gene.",
+      "The operator (0), the promoter (P), and the CAP binding site all are located just upstream from the regulated structural genes of the operon, and do not function if placed at other locations."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7984",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "How does acyclovir inhibit herpes virus replication?",
+  "options": [
+    "They block capping of viral mRNA",
+    "They inhibit reverse transcriptase activity",
+    "They inhibit viral polymerase activity",
+    "They block viral uncoating"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Acyclovir and ganciclovir are variants of acycloguanosine and are used to treat herpes simplex virus and cytomegalovirus infections, respectively. Both agents are viricidal and act by interfering with viral polymerase activity. In the case of herpes simplex virus infection, the virally- coded thymidine kinase monophosphorylates the acyclovir. Cellular kinases then add two more phosphates, creating a nucleotide that is accepted by the virally-coded DNA polymerase. The structural analog is incorporated into the growing DNA chain and elongation is terminated. Ribavirin, used to treat paramyxovirus (respiratory syncytial virus) infection, works by interferring with viral messenger RNA (mRNA) capping. Amantadine, used to treat influenza A infections, blocks viral un coating. It is most effective when given before viral infection occurs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Acyclovir and ganciclovir are variants of acycloguanosine and are used to treat herpes simplex virus and cytomegalovirus infections, respectively.",
+      "Both agents are viricidal and act by interfering with viral polymerase activity.",
+      "In the case of herpes simplex virus infection, the virally- coded thymidine kinase monophosphorylates the acyclovir."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

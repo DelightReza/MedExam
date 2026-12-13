@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0560",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "nuclear_medicine",
+  "topicName": "Nuclear Medicine",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The Renal function is best assessed by:",
+  "options": [
+    "Tc 99m DMSA",
+    "Tc 99m DTPA",
+    "Tc 99m MAG3",
+    "Tc 99m pertechnetate"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Tc 99m MAG3* The Renal function is best assessed by Tc-99m MAG3 (mercaptoacetyltriglycine). It is eliminated through kidney as via both glomeruli filtration and tubular excretion.* Tc-99m DMSA (dimercaptosuccinic acid) is used to evaluate renal structure and morphology, particularly in pediatric imaging for detection of scarring and pyelonephritis.* DMSA is an ideal agent for the assessment of renal cortex as it binds to the sulfhydryl groups in proximal tubules at the renal cortex with longer retention than other agents. Also, it allows better assessment of differential renal function* Tc-99m DTPA (diethylene-triamine-Penta acetate) is cleared only via glomeruli with no tubular excretion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nuclear Medicine",
+    "keyPoints": [
+      "Tc 99m MAG3* The Renal function is best assessed by Tc-99m MAG3 (mercaptoacetyltriglycine).",
+      "Also, it allows better assessment of differential renal function* Tc-99m DTPA (diethylene-triamine-Penta acetate) is cleared only via glomeruli with no tubular excretion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

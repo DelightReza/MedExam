@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8488",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50 yr old male presents with obstructive symptoms. Biopsy of stomach reveals Gastrointestinal stromal tumor (GIST). Which is the most appropriate marker for GIST?",
+  "options": [
+    "CD 34",
+    "CD 117",
+    "CD 30",
+    "CD 10"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Expression of the c-Kit gene protein product CD117 is the most appropriate marker for GIST. c-Kit is a transmembrane glycoprotein receptor with an internal tyrosine kinase component that, when activated, triggers a cascade of intracellular signals regulating cell growth and survival. Kit mutation site has emerged as a prognostic factor of progression-free and overall survival in patients with GIST. GIST also express the hematopoietic progenitor cell marker CD34.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Expression of the c-Kit gene protein product CD117 is the most appropriate marker for GIST.",
+      "c-Kit is a transmembrane glycoprotein receptor with an internal tyrosine kinase component that, when activated, triggers a cascade of intracellular signals regulating cell growth and survival.",
+      "Kit mutation site has emerged as a prognostic factor of progression-free and overall survival in patients with GIST."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

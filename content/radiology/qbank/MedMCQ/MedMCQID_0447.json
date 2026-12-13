@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0447",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiotherapy",
+  "topicName": "Radiotherapy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following statements regarding the treatment of radiation accident victims is false?",
+  "options": [
+    "At doses less than 4 to 5 Gy, the patient is only treated in response to specific symptoms",
+    "At doses 5-8 Gy, infection, bleeding and physical trauma are to be avoided during the period in which the circulating blood elements have a low concentration",
+    "At doses 8-10 Gy, a bone-marrow transplant can be administrated",
+    "At doses above 10 Gy, a bone-marrow transplant must always be administrated"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "If the radiation exposure is known to be less than 4 to 5 Gy (400-500 rad), most expes recommend that the patient is watched carefully but only treated in response to specific symptoms, such as antibiotics for an infection, fresh platelets for local haemorrhage, and so on. If the dose is known to have exceeded about 5 Gy (500 rad), then death from the hematopoietic syndrome 3 to 4 weeks later is a real possibility. In some countries, isolation and barrier nursing--that is, isolation from others so that they do not come in contact with possible infections while their blood count is low--is recommended. It has been shown in animals that the LD50 can be raised by a factor of about 2 by the use of antibiotics, and there is no reason to suppose that the same is not true in humans.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiotherapy",
+    "keyPoints": [
+      "If the dose is known to have exceeded about 5 Gy (500 rad), then death from the hematopoietic syndrome 3 to 4 weeks later is a real possibility.",
+      "In some countries, isolation and barrier nursing--that is, isolation from others so that they do not come in contact with possible infections while their blood count is low--is recommended.",
+      "It has been shown in animals that the LD50 can be raised by a factor of about 2 by the use of antibiotics, and there is no reason to suppose that the same is not true in humans."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

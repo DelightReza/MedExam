@@ -1,37 +1,34 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0202",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2016,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "skeletal_system",
-  "topicName": "Skeletal System",
-  "repeatTags": [
-    "AIIMS 2016"
-  ],
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "The most likely diagnosis in this child is:(AIIMS 2016)",
+  "stem": "Electron beam therapy is used for which tumor ?",
   "options": [
-    "Scurvy",
-    "Rickets",
-    "Salter Harris injury",
-    "Greenstick fracture"
+    "Renal carcinoma",
+    "Kaposi sarcoma",
+    "Hepatic carcinoma",
+    "AML"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "RicketsClassical WideningQ FrayingQ and CuppingQ of metaphysis with widened epiphyseal plate of cartilage - suggests Rickets. Appearance of band of metaphyseal calcificationQ - is earliest radiological sign of healing rickets.",
+  "explanationSummary": "Ans. is'b'i.e., Kaposi sarcomaElectron-beam radiation therapy is the most common modality employed for the treatment of localized KS.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Skeletal System",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "RicketsClassical WideningQ FrayingQ and CuppingQ of metaphysis with widened epiphyseal plate of cartilage - suggests Rickets.",
-      "Appearance of band of metaphyseal calcificationQ - is earliest radiological sign of healing rickets."
+      "is'b'i.e., Kaposi sarcomaElectron-beam radiation therapy is the most common modality employed for the treatment of localized KS."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

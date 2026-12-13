@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1402",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A protein with molecular weight of 100 kD is subjected to SDS PAGE electrophoresis. The SDS PAGE electrophoresis pattern show two widely separated bands of 20kD and 30kD after addition of Mercaptoethanol. The true statement regarding this will be.",
+  "options": [
+    "The protein has undergone complete lysis",
+    "The protein is a monomer of 20 kD and 30kD protein",
+    "The protein is a dimmer of two 20kD and 30kD proteins",
+    "The protein is a tetramer of 20kd and 30kD proteins"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Most widely used method for determination of purity and molecular weight of proteins is SDS- PAGE i.e. polyacrylamide gel electrophoresis in the presence of anionic detergent sodium dodecyl sulfateSDS PAGE gel electrophoresis separates proteins on the basis of their relative molecular weight alone. Since the results of SDS PAGE electrophoresis show two bands only, the protein that underwent SDS-PAGE is composed of polypeptides with two different molecular weights (One of 20 KD and the other of 30kD). If the protein in question was a monomer its molecular weight should have been 50kD. Since the protein has a molecular weight of 100kD, the protein is likely to be a dimmer of two 20 kD proteins (Which form one band) and two 30 kD proteins (Which form the other band).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Most widely used method for determination of purity and molecular weight of proteins is SDS- PAGE i.e.",
+      "polyacrylamide gel electrophoresis in the presence of anionic detergent sodium dodecyl sulfateSDS PAGE gel electrophoresis separates proteins on the basis of their relative molecular weight alone.",
+      "If the protein in question was a monomer its molecular weight should have been 50kD."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

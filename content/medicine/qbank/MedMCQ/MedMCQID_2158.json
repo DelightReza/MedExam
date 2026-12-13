@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_2158",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with decreased vital capacity and total Lung volume. What is the most probable diagnosis?",
+  "options": [
+    "Bronchiectasis",
+    "Sarcoidosis",
+    "Cystic fibrosis",
+    "Asthma"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Reduced lung volumes are a reflection of the restrictive lung disease seen in sarcoidosis. In bronchiectasis,there will be increased lung volume and purulence due to obstructive disease.The earliest chest Xray change in CF lungs is hyperinflation,reflecting small airways obstruction.In asthma,there may be increased airway resistance and may show increased total lung capacity and residual volume. Reference:Harrison's Medicine-18th edition,page no:2808,2149",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "Reduced lung volumes are a reflection of the restrictive lung disease seen in sarcoidosis.",
+      "Reference:Harrison's Medicine-18th edition,page no:2808,2149"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

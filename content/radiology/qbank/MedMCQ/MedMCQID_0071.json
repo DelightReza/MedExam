@@ -2,32 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0071",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "neuroradiology",
-  "topicName": "Neuroradiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Mount Fuji sign is a feature of",
+  "stem": "What is the S.I. unit of effective dose?",
   "options": [
-    "Fahr's disease",
-    "Acute bleed",
-    "Chronic bleed",
-    "Tension pneumocephalous"
+    "Becquerel",
+    "Sievert",
+    "Gray",
+    "Roentgen"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Mount Fuji sign refers to the presence of gas (pneumocephalus) between the tips of the frontal lobes with a heaped-up appearance giving the appearance of Mount Fuji or M like appearance.",
+  "explanationSummary": "The effective dose (E) is used to estimate the risk in humans. It is hard to compare the risk from a dental exposure with, for example, the risk from a radiographic chest examination because different tissues with different radiosensitivities are exposed. The unit of effective dose is the Sv.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Neuroradiology",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Mount Fuji sign refers to the presence of gas (pneumocephalus) between the tips of the frontal lobes with a heaped-up appearance giving the appearance of Mount Fuji or M like appearance."
+      "The effective dose (E) is used to estimate the risk in humans.",
+      "It is hard to compare the risk from a dental exposure with, for example, the risk from a radiographic chest examination because different tissues with different radiosensitivities are exposed.",
+      "The unit of effective dose is the Sv."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,36 +2,37 @@
   "qid": "MedMCQID_SURGERY_0180",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "cerebrovascular_diseases",
-  "topicName": "Cerebrovascular Diseases",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 4-month-old infant has undergone surgical treatment for meningomyeloencephalocele. At bih, an operation was carried out in the posterior cranial fossa to paially replace brain cerebellar contents to an intracranial position. In investigations for progressive hydrocephalus, it is noted that there is herniation of the cerebellar tonsils through the foramen magnum, and a diagnosis of Arnold-Chiari syndrome is established. This syndrome may also include which of the following?",
+  "stem": "Which of the following is TRUE about branchial cyst?",
   "options": [
-    "Fusion of the frontal lobes",
-    "Fusion of the temporal, parietal, and occipital lobes",
-    "Abnormal elongation of the medulla and lower cranial nerves",
-    "Paial or complete absence of the pituitary gland"
+    "Usually seen along the posterior border of the sternocleidomastoid muscle",
+    "Mostly arises from 2nd branchial system",
+    "Always present in preschool children",
+    "Conservatory treatment is indicated"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Abnormal elongation of the medulla and lower cranial nerves may be evident in Arnold-Chiari syndrome. Additional features include fusion of the corpora quadrigemina, leading to a \"beaked\" tectum; paial or complete absence of the corpus callosum; and microgyria.",
+  "explanationSummary": "Branchial cleft cysts usually present as a soft cystic mass along the anterior border of the sternocleidomastoid muscle. These lesions are usually recognized in the second or third decades of life. To prevent recurrent infection and possible carcinoma, they should be completely excised, along with their fistulous tracts. First branchial cleft cysts present high in the neck, sometimes just below the ear. A fistulous connection with the floor of the external auditory canal may be present. Second branchial cleft cysts, which are far more common, may communicate with the tonsillar fossa. Third branchial cleft cysts, which may communicate with the piriform sinus, are rare and present low in the neck. Ref: Lustig L.R., Schindler J.S. (2013). Chapter 8. Ear, Nose, & Throat Disorders. In M.A. Papadakis, S.J. McPhee, M.W. Rabow, T.G.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cerebrovascular Diseases",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Abnormal elongation of the medulla and lower cranial nerves may be evident in Arnold-Chiari syndrome.",
-      "Additional features include fusion of the corpora quadrigemina, leading to a \"beaked\" tectum; paial or complete absence of the corpus callosum; and microgyria."
+      "Branchial cleft cysts usually present as a soft cystic mass along the anterior border of the sternocleidomastoid muscle.",
+      "These lesions are usually recognized in the second or third decades of life.",
+      "To prevent recurrent infection and possible carcinoma, they should be completely excised, along with their fistulous tracts."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

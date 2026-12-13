@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6901",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the number of Barr bodies seen in cells of person with Klinefelter syndrome?",
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Number of Barr bodies = (N - 1) N is the number of x chromosomes. Klinefelter syndrome - 47 XXY Barr bodies = (2 - 1) = 1",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Number of Barr bodies = (N - 1) N is the number of x chromosomes.",
+      "Klinefelter syndrome - 47 XXY Barr bodies = (2 - 1) = 1"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

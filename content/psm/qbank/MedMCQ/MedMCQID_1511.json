@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_1511",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fasting Blood Sugar (FBS) of a population is known to be normally distributed, with a mean of 105 mg% and standard deviation of 10 mg%. Thus 95% of the population will have FBS within -",
+  "options": [
+    "104 and 106",
+    "95 and 115",
+    "85 and 125",
+    "75 and 135"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "95% of the population will have FBS within 2 Standard Deviation (±2SD) of the mean. Since the mean FBS is 105 mg% and the standard deviation is 10 mg%, 95% of the population will have FBS between 105 ± 2SD i.e. 105 ± 20 i.e. 85 and 125.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "95% of the population will have FBS within 2 Standard Deviation (±2SD) of the mean.",
+      "Since the mean FBS is 105 mg% and the standard deviation is 10 mg%, 95% of the population will have FBS between 105 ± 2SD i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

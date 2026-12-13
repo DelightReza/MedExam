@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3646",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 69-year-old woman complains of some atypical chest pain 2 days prior to presentation. On examination, the JVP is at 8 cm, positive Kussmaul sign, and normal heart sounds. The lungs are clear. The ECG is abnormal, and the CXR shows a normal cardiac silhouette.For the above patient with shortness of breath and peripheral edema, select the most likely diagnosis.",
+  "options": [
+    "cardiac tamponade",
+    "constrictive pericarditis",
+    "restrictive cardiomyopathy",
+    "right ventricle myocardial infarction (RVMI)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "RVMI is characterized by high neck veins, ECG abnormalities, and often a right-sided S3. The low cardiac output associated with RVMI can often be treated by volume expansion. Although a third of patients with inferoposterior infarctions have some degree of right ventricular necrosis, extensive RVMI is uncommon.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "RVMI is characterized by high neck veins, ECG abnormalities, and often a right-sided S3.",
+      "The low cardiac output associated with RVMI can often be treated by volume expansion.",
+      "Although a third of patients with inferoposterior infarctions have some degree of right ventricular necrosis, extensive RVMI is uncommon."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

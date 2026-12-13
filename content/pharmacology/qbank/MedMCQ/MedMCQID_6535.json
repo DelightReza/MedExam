@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6535",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following statements regarding drug effects on serotonin receptor systems is accurate?",
+  "options": [
+    "5HT2 receptor blockers counteract bronchoconstriction and diarrhea of carcinoid.",
+    "Sumatriptan is an antiemetic because it blocks 5HT3 receptors.",
+    "MAO type B inhibitors lead to increased levels of serotonin in the CNS.",
+    "Ondansetron is used in migraine because it activates 5HT1D receptors."
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Cyproheptadine and ketanserin are 5HT2 receptor blockers used in the management of carcinoid and related states; cyproheptadine also has H1 receptor blocking effects. Sumatriptan is used in migraine (not for emesis) and exerts its effects on cerebral vasculature via activation of 5HT1D receptors. Ondansetron is the antiemetic, a blocker of 5HT3 receptors. Because serotonin is metabolized by MAO type A (which also metabolizes NE and tyramine), drugs like selegiline have no effects on 5HT levels in the brain. Newer antipsychotic drugs (e.g., olanzapine) are 5HT2 receptor antagonists, so it does not appear likely that inhibition of 5HT reuptake would have value in psychotic disorders such an action may be exacerbatory.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "Cyproheptadine and ketanserin are 5HT2 receptor blockers used in the management of carcinoid and related states; cyproheptadine also has H1 receptor blocking effects.",
+      "Sumatriptan is used in migraine (not for emesis) and exerts its effects on cerebral vasculature via activation of 5HT1D receptors.",
+      "Ondansetron is the antiemetic, a blocker of 5HT3 receptors."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

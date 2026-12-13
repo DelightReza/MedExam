@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2943",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Use the following laboratory values find the best option to describe acid-base disorder: Plasma pH = 7.12 Plasma Pco2 = 60 mm Hg Plasma = 19 mEq/L",
+  "options": [
+    "Respiratory acidosis with renal compensation",
+    "Metabolic alkalosis with respiratory compensation",
+    "Combined metabolic and respiratory acidosis",
+    "Combined metabolic and respiratory alkalosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "pH < 7.4, thus acidosis Pco2 > 40 mm Hg, thus respiratory acidosis HCO3- < 24 mEq/L, thus metabolic acidosis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "pH < 7.4, thus acidosis Pco2 > 40 mm Hg, thus respiratory acidosis HCO3- < 24 mEq/L, thus metabolic acidosis"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

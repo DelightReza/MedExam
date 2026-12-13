@@ -2,35 +2,35 @@
   "qid": "MedMCQID_SURGERY_0025",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a 5-year-old child with mandibular fracture, on a follow up recall after 2 months, what should be done to check the bone healing:",
+  "stem": "ABCDE mnemonic is used for which disease?",
   "options": [
-    "OPG at every 2 month till one year",
-    "NCCT",
-    "Single contrast CT",
-    "Clinical examination adequate"
+    "SCC",
+    "Melanoma",
+    "Basal Cell carcinoma",
+    "Verrucous carcinoma"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Clinically stable and symmetric bone, with a normal occlusion and a pain free chewing is indication enough for a completed bone healing in a child.",
+  "explanationSummary": "Answer- B. MelanomaABCDE rule: Asymmetry (one half of the mole doesn't match the other), Border irregularity, Color that is not uniform, Diameter greater than 6 mm (about the size of a pencil eraser), and Evolving size, shape or color",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Clinically stable and symmetric bone, with a normal occlusion and a pain free chewing is indication enough for a completed bone healing in a child."
+      "Key answer: Melanoma"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

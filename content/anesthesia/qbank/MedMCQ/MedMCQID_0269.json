@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0269",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the mechanism of action of local anaesthetic?",
+  "options": [
+    "Block Na+ channel",
+    "Block K+ channel",
+    "Open Na+ channel",
+    "Block Ca++ channel"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "preventing channel activation and inhibiting the Na influx associated with membrane depolarization. Local anesthetic binding to Na channels does not alter the resting membrane potential. With increasing local anesthetic concentrations, an increasing fraction of the Na channels in the membrane bind a local anesthetic molecule and cannot conduct Na ions. As a consequence, impulse conduction slows, the rate of rise and the magnitude of the action potential decrease, and the threshold for excitation and impulse conduction increases progressively. At high enough local anesthetic concentrations and with a sufficient fraction of local anesthetic-bound Na channels, an action potential can no longer be generated and impulse propagation is abolished. Ref: Butterwoh IV J.F., Butterwoh IV J.F., Mackey D.C., Wasnick J.D., Mackey D.C., Wasnick J.D.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "preventing channel activation and inhibiting the Na influx associated with membrane depolarization.",
+      "Local anesthetic binding to Na channels does not alter the resting membrane potential.",
+      "With increasing local anesthetic concentrations, an increasing fraction of the Na channels in the membrane bind a local anesthetic molecule and cannot conduct Na ions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4159",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "galactose_and_fructose_metabolism",
+  "topicName": "Galactose and fructose metabolism",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Net ATPs produced by substrate level phosphorylation when one molecule of fructose is conveed to two molecules of pyruvate?",
+  "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ATP yield of fructose is same as that of glucose. One may argue that fructose enters glycolysis bypassing the energy investment step (fructose-1-phosphate to fructose 1,6 bisphosphate) and thus 1 ATP should be obtained extra. but one extra ATP is used for conversion of glyceraldehyde to GAP. So ATP consumption (total 2 per fructose) is same as glycolysis of glucose. Look at the ATP used in the image when fructose enter glycolysis. Hence Net ATP yield is also 4 ATP produced- 2 ATP used = 2 ATPs",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Galactose and fructose metabolism",
+    "keyPoints": [
+      "ATP yield of fructose is same as that of glucose.",
+      "One may argue that fructose enters glycolysis bypassing the energy investment step (fructose-1-phosphate to fructose 1,6 bisphosphate) and thus 1 ATP should be obtained extra.",
+      "but one extra ATP is used for conversion of glyceraldehyde to GAP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

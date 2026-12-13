@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4480",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If clearance of a drug equals the CFR, it implies that",
+  "options": [
+    "Drug is reabsorbed in renal tubules",
+    "Drug is secreted into renal tubules",
+    "Drug is neither secreted or reabsorbed in renal tubules",
+    "None of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Clearance = GFR, If there is no secretion or reabsorption in renal tubules. Clearance > GFR, there is net tubular secretion. Clearance < GFR, there is net tubular reabsoption.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Clearance = GFR, If there is no secretion or reabsorption in renal tubules.",
+      "Clearance > GFR, there is net tubular secretion.",
+      "Clearance < GFR, there is net tubular reabsoption."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

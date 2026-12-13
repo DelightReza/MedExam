@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0879",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "membrane_structure_and_function",
+  "topicName": "membrane structure and function",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Transition temperature of lipid bilayers of cell membranes is increased by",
+  "options": [
+    "Cholesterol",
+    "Saturated fatty acids",
+    "Unsaturated fatty acids",
+    "Hydrocarbons"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The cholesterol content of the membrane alters the fluidity of the membrane. When cholesterol concentration increases, the membrane becomes less fluid on the outer surface, but more fluid in the hydrophobic core. The effect of cholesterol on membrane fluidity is different at different temperatures. At temperature below the Tm, cholesterol increases fluidity and thereby permeability of the membrane. At temperatures above the Tm, cholesterol decreases fluidity.Ref: DM Vasudevan, page no: 11",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "membrane structure and function",
+    "keyPoints": [
+      "The cholesterol content of the membrane alters the fluidity of the membrane.",
+      "When cholesterol concentration increases, the membrane becomes less fluid on the outer surface, but more fluid in the hydrophobic core.",
+      "The effect of cholesterol on membrane fluidity is different at different temperatures."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

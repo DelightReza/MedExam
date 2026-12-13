@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3027",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "tuberculosis",
+  "topicName": "Tuberculosis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A patient is diagnosed with HIV and Tuberculosis. How should ATT and c-A.R.T be staed?",
+  "options": [
+    "Sta ATT first",
+    "Sta cA first",
+    "Sta both simultaneously",
+    "Sta cA only"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Initiation of cA and/or anti-TB therapy may be associated with clinical deterioration due to immune reconstitution inflammatory syndrome (IRIS) reactions. These are most common in patients initiating both treatments at the same time, and may occur as early as 1 week after initiation of therapy, and are seen more frequently in patients with advanced HIV disease. For these reasons it is often recommended that initiation of cA be delayed in antiretroviral-naive patients until 2-8 weeks following the initiation of treatment for TB.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Tuberculosis",
+    "keyPoints": [
+      "Initiation of cA and/or anti-TB therapy may be associated with clinical deterioration due to immune reconstitution inflammatory syndrome (IRIS) reactions.",
+      "For these reasons it is often recommended that initiation of cA be delayed in antiretroviral-naive patients until 2-8 weeks following the initiation of treatment for TB."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10390",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "25 year old weight lifter experienced sever headache during training. CSF tap done on the medical ward showed blood stains. What is the likely diagnosis?",
+  "options": [
+    "Cluster headache",
+    "Rupture aneurysm",
+    "Embolism",
+    "Migraine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The diagnosis is subarachnoid hemorrhage due to ruptured aneurysm. The term subarachnoid hemorrhage (SAH) refers to extravasation of blood into the subarachnoid space between the pial and arachnoid membranes. Intracranial saccular aneurysms (\"berry aneurysms\") represent the most common etiology of nontraumatic SAH; about 80% of cases of SAH result from ruptured aneurysms.The diagnosis is confirmed radiologically urgent CT scan without contrast.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The diagnosis is subarachnoid hemorrhage due to ruptured aneurysm.",
+      "The term subarachnoid hemorrhage (SAH) refers to extravasation of blood into the subarachnoid space between the pial and arachnoid membranes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

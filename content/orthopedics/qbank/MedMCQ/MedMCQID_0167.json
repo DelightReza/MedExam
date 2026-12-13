@@ -2,32 +2,33 @@
   "qid": "MedMCQID_ORTHOPEDICS_0167",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "arthritis",
-  "topicName": "Arthritis",
+  "topicId": "orthopedics_high_yield",
+  "topicName": "Orthopedics High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Tom-smith arthritis results from",
+  "stem": "All the following are true about Rheumatoid arthritis except -",
   "options": [
-    "Rheumatoid arthritis",
-    "Osteo arthritis",
-    "Septic arthritis",
-    "Garre's osteomyelitis"
+    "Positives for Anti-IgG antibody",
+    "Juxta-articular osteoporosis",
+    "Morning stiffness",
+    "C Reactive protein indicates better prognosis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "(Septic arthritis) (39- Apley'8th)* Septic Arthritis in Infancy (TOM-SMITH-ARTHRITS)* The head of the femur is cartilaginous and is rapidly and completely destroyed by pyogenic process* Affected leg is shorter and hip movements are increased in all directions* Telescopy test is positive* X-ray complete absence of the head and neck of the femur",
+  "explanationSummary": "Persons who present with high titers of Rheumatoid factor, C Reactive protein and Haptoglobin have a worse prognosis than the individuals who present with Subcutaneous nodules or Radiographic evidence of erosions.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Arthritis",
+    "title": "Orthopedics High-Yield",
     "keyPoints": [
-      "Key answer: Septic arthritis"
+      "Key answer: C Reactive protein indicates better prognosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

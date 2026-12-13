@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0226",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "MELD score includes all except",
+  "options": [
+    "S. bilirubin",
+    "S. creatinine",
+    "Prothrombin time",
+    "Serum albumin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Serum albumin is not a part of MELD SCORE. It is a part of child - pugh classification.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Serum albumin is not a part of MELD SCORE.",
+      "It is a part of child - pugh classification."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

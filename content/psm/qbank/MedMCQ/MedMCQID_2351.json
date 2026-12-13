@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2351",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study found that an inverse relation exists between consumption of vegetables containing beta-carotene and development of cancer. This finding could also be because of other factors like fibers, which are also consumed by people along with the vegetables and which also prevents the development of cancer. This is an example of:",
+  "options": [
+    "Multifactorial association",
+    "Differential misclassification",
+    "Confounding factor",
+    "Common association"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Confounding factor In the given study, protective factor is being studied. But as high fiber content of vegetarian food is protective against carcinoma colon, it can confound or disto the observed protective role of beta-carotene present in vegetarian food. Thus this is an example of confounding factor. \"In an epidemiological study, in addition to the exposures that the study is investigating, there may be other factors that is associated with the exposure and independently affects the risk of developing disease. If the prevalence of these other factors differs between grouped being compared, they will disto the observed association between the disease and exposure under study.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Confounding factor In the given study, protective factor is being studied.",
+      "But as high fiber content of vegetarian food is protective against carcinoma colon, it can confound or disto the observed protective role of beta-carotene present in vegetarian food.",
+      "Thus this is an example of confounding factor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

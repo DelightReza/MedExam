@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2006",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "introduction_to_radiology",
+  "topicName": "Introduction to Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Radio frequency waves are used in which of the following imaging modality?",
+  "options": [
+    "PET scan",
+    "MRI",
+    "CT",
+    "Ultrasound"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "*MRI is based on Gyromagnetic propey of protons. *MRI uses Non-ionizing radiation i.e. Radiofrequency waves. *USG is also Non-ionizing but uses UltraSound waves. *PET scan uses Gamma rays. *CT scan uses X rays.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Introduction to Radiology",
+    "keyPoints": [
+      "*MRI is based on Gyromagnetic propey of protons.",
+      "*MRI uses Non-ionizing radiation i.e.",
+      "*USG is also Non-ionizing but uses UltraSound waves."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

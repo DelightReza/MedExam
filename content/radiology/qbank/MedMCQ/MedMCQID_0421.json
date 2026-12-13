@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0421",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which MRI sequence is based on anisotropic movements?",
+  "options": [
+    "DWI",
+    "SWI",
+    "DTI",
+    "FLAIR"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Anisotropy- Propey of being directionally dependent, which implies different propeies in different directions, as opposed to isotropy. DTI- Diffussion tensor imaging/tractography is based on Anisotropic movements DWI - Diffusion weighted imaging is based on Brownian Movements Functional MRI - Is based On BOLD(Blood oxygenation level dependent) imaging",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "Anisotropy- Propey of being directionally dependent, which implies different propeies in different directions, as opposed to isotropy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

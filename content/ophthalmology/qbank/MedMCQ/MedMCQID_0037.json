@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0037",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Intraocular pressure in pregnancy",
+  "stem": "All are drugs which lower IOP except",
   "options": [
-    "Increases",
-    "Decreases",
-    "Remains same",
-    "None"
+    "Clonidine",
+    "Mannitol",
+    "Dexamethasone",
+    "Acetazolamide"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer: B. DecreasesPregnancy, paicularly the second half, is associated with decreased IOP in healthy eyes.",
+  "explanationSummary": "Drugs which lower Intra Ocular presuure are : 1 CLONIDINE 2 MANNITOL Anti glaucoma drugs 3 ACETAZOLAMIDE But , DEXAMETHASONE is a topical steroid and raises the intra ocular pressure.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "DecreasesPregnancy, paicularly the second half, is associated with decreased IOP in healthy eyes."
+      "Drugs which lower Intra Ocular presuure are : 1 CLONIDINE 2 MANNITOL Anti glaucoma drugs 3 ACETAZOLAMIDE But , DEXAMETHASONE is a topical steroid and raises the intra ocular pressure."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

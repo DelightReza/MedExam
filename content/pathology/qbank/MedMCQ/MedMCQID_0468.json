@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0468",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "hemodynamics",
+  "topicName": "Hemodynamics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 15-year-old girl incurs a cut to the sole of her foot after stepping on a piece of broken glass. On examination, a superficial 0.5-cm laceration ceases to bleed within 5 minutes after application of local pressure. Which of the following substances is released by endothelium and is most likely to counteract platelet aggregation near this site of injury?",
+  "options": [
+    "Glycoprotein IIb/IIIa",
+    "Platelet-activating factor",
+    "Prostacyclin",
+    "Tissue-type plasminogen activator"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Endothelial injury releases glycoprotein tissue factor (factor III) that drives the coagulation process and activates platelets. Adjacent intact endothelium generates prostacyclin (PGI2 ) via arachidonic acid metabolism to inhibit clot propagation beyond where it is needed. PGI2 and nitric oxide are powerful vasodilators and inhibitors of platelet aggregation. This limits thrombus formation just to the area of injury. Glycoprotein IIb/IIIa, which induces shape change; phospholipid, which binds fibrinogen and calcium; and platelet-activating factor are procoagulants that drive thrombosis and platelet activation. Tissue-type plasminogen activator promotes fibrinolytic activity after a thrombus has formed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hemodynamics",
+    "keyPoints": [
+      "Endothelial injury releases glycoprotein tissue factor (factor III) that drives the coagulation process and activates platelets.",
+      "Adjacent intact endothelium generates prostacyclin (PGI2 ) via arachidonic acid metabolism to inhibit clot propagation beyond where it is needed.",
+      "PGI2 and nitric oxide are powerful vasodilators and inhibitors of platelet aggregation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

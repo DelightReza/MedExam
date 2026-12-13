@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3556",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which is not true regarding tRNA?",
+  "options": [
+    "TpsC arm is for ribosomal attachment",
+    "D arm is for ribosomal attachment",
+    "CCA trinucleotide is attached to acceptor arm",
+    "The first nucleotide of anticodon of tRNA is not specific"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "D arm is for ribosomal attachment* tRNA or transfer RNA is so called because it transfers aminoacid from aminoacid pool to ribosome, which is the translation machinery* For coding 21 aminoacids we have 50 to 100 tRNAs, each coded by a unique gene* These tRNAs are clover leaf shaped* Every tRNA has four stable arms and 1 variable arm* The four stable arms are:i) Anticodon armii) Acceptor armiii) D armiv) TpsC armAnticodon arm* The triplet nucleotide that is complementary to the codon of mRNA. In anticodon, the first nucleotide of anticodon of tRNA is not specific or the nucleotide towards 5' end of anticodon is not specific. This is Wobble phenomenon. This explains how can 1 codon code for more than one aminoacid (Degeneracy of codon).* Acceptor arm is so called, because it is this arm which accepts the aminoacid.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "In anticodon, the first nucleotide of anticodon of tRNA is not specific or the nucleotide towards 5' end of anticodon is not specific.",
+      "This is Wobble phenomenon.",
+      "This explains how can 1 codon code for more than one aminoacid (Degeneracy of codon).* Acceptor arm is so called, because it is this arm which accepts the aminoacid."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

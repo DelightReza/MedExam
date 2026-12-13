@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3184",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycogen",
+  "topicName": "Glycogen",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In muscles, how many ATPs are produced from the conversion of one glucose residue in the linear chain of glycogen to lactic acid i.e ,anaerobic glycolysis ?",
+  "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In any cell or tissue other than muscle, glycogen give rise to glucose which is phosphorylated by hexokinase to glucose-6-phosphate using ATP and then undergo fuher glycolysis. However, Muscle lacks glucose-6-phosphatase which conves glucose-6-P produced for glycogen to glucose in other cells. So, the glucose-6-phosphate formed in glycogen degradation in muscles can directly enter the glycolysis without the need for ATP-requiring hexokinase reaction (See fig above). Thus, one less ATP is required for the investment stage of glycolysis in muscles only. Hence, net yield of ATP increases by 1. If staing material is ATPs Obtained glucose 2 ATPs glucose-6-phosphate 3 ATPs",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycogen",
+    "keyPoints": [
+      "In any cell or tissue other than muscle, glycogen give rise to glucose which is phosphorylated by hexokinase to glucose-6-phosphate using ATP and then undergo fuher glycolysis.",
+      "However, Muscle lacks glucose-6-phosphatase which conves glucose-6-P produced for glycogen to glucose in other cells.",
+      "So, the glucose-6-phosphate formed in glycogen degradation in muscles can directly enter the glycolysis without the need for ATP-requiring hexokinase reaction (See fig above)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_8991",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "electrolyte_imbalance",
+  "topicName": "Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A CKD patient is having protracted vomiting episodes. pH=7.42, pC02= 40, HCO3= 25, Na= 140mEq, Chloride= 95mEq and HCO3= 25mEq. Comment on the diagnosis.",
+  "options": [
+    "Metabolic acidosis and metabolic alkalosis",
+    "Metabolic acidosis and compensated respiratory alkalosis",
+    "Metabolic acidosis and respiratory acidosis",
+    "Normal ABG repo with normal electrolytes"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "CKD - M. acidosis Vomiting - M. alkalosis (| Aldosterone) Anion gap = Na+ - (Cl-+ HCO3-) = 140 - (95 + 25) = 140 - 120 High anion gap = 20 meq",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Electrolyte Imbalance",
+    "keyPoints": [
+      "alkalosis (| Aldosterone) Anion gap = Na+ - (Cl-+ HCO3-) = 140 - (95 + 25) = 140 - 120 High anion gap = 20 meq"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

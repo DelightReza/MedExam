@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1617",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "At the neuromuscular junction:",
+  "options": [
+    "The muscle membrane possesses muscarinic receptors",
+    "The motor nerve endings secrete norepinephrine",
+    "Curare leads to prolongation of neuromuscular transmission",
+    "The motor nerve endings secrete acetylcholine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The nerve impulse is transmitted to the muscle across the neuromuscular synapse (also called the neuromuscular junction). The transmitter at the neuromuscular synapse is ACh. The ACh molecule binds to the postsynaptic ACh receptor, a complex of 5 proteins that constitute the postsynaptic ion channel. Binding of ACh by this receptor causes a conformational change in the receptor that leads to a local increase in the conductance of Na and K and other small ions. This produces a depolarization known as the endplate potential. The motor nerve endings secrete acetylcholine which activates nicotinic receptors of the muscle fiber membrane. Curare inhibits the nicotinic receptors and blocks neuromuscular transmission. The curariform drugs, derived from curare and termed nondepolarizing neuromuscular blockers, are the main examples;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The nerve impulse is transmitted to the muscle across the neuromuscular synapse (also called the neuromuscular junction).",
+      "The transmitter at the neuromuscular synapse is ACh.",
+      "The ACh molecule binds to the postsynaptic ACh receptor, a complex of 5 proteins that constitute the postsynaptic ion channel."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

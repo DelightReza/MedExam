@@ -2,35 +2,36 @@
   "qid": "MedMCQID_ORTHOPEDICS_0104",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "skeletal_infections",
-  "topicName": "Skeletal infections",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Triple deformity of knee joint is seen in",
+  "stem": "In a patient with cervical disc prolapse the management includes",
   "options": [
-    "Tuberculosis",
-    "Trauma",
-    "Malignant tumour",
-    "Sarcoidosis"
+    "Immediate restrictive exercises",
+    "Skeletal traction and manipulation",
+    "Immediate surgery to prevent neurological complications",
+    "Medical management only"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "TB KNEE has two stages. In late stage it shows TRIPLE DEFORMITY- Posterior Subluxation External Rotation Flexion Other condition showing triple deformity of knee-Rheumatoid Ahritis REF : MAHESWARI 9TH ED",
+  "explanationSummary": "(C) Immediate surgery to prevent neurological complications # Cervical disc prolapse the management includes:> Heat and analgesics are soothing but, as with lumbar disc prolapse, there are only three satisfactory ways of treating the prolapse itself.> Rest: A collar will prevent unguarded movement; it may be made of felt, sponge-rubber or plastic. It seldom needs to be worn for more than a week or two.> Reduce: Traction may enlarge the disc space, permitting the prolapse to subside. The head of the couch is raised and weights (up to 8 kg) are tied to a harness fitting under the chin and occiput.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Skeletal infections",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "In late stage it shows TRIPLE DEFORMITY- Posterior Subluxation External Rotation Flexion Other condition showing triple deformity of knee-Rheumatoid Ahritis REF : MAHESWARI 9TH ED"
+      "It seldom needs to be worn for more than a week or two.> Reduce: Traction may enlarge the disc space, permitting the prolapse to subside.",
+      "The head of the couch is raised and weights (up to 8 kg) are tied to a harness fitting under the chin and occiput."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

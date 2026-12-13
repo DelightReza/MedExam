@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_FORENSIC_1326",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "forensic",
+  "topicId": "forensic_high_yield",
+  "topicName": "Forensic High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The local district magistrate's cou has asked your opinion regarding a paternity dispute. The alleged father is B+ and the mother is AB+. Which of the following groups would not be possible in their offspring?",
+  "options": [
+    "A",
+    "AB",
+    "B",
+    "O"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The possible combinations are given below: O x O - O O x A - A,O O x B - B,O O x AB - A,B A x A - A,O B x B - B,O A x B - A,B,AB,O AB x AB - A,B,AB Ref: Textbook of Forensic Medicine and Toxicology by V.V Pillay, 15th Edition, Page 394.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Forensic High-Yield",
+    "keyPoints": [
+      "Key answer: O"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

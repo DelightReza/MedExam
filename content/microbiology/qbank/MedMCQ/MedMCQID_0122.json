@@ -1,41 +1,37 @@
 {
   "qid": "MedMCQID_MICROBIOLOGY_0122",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2020,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "immunology_pa_1_immune_response_antigen_antibody",
-  "topicName": "Immunology Pa 1 (Immune Response, Antigen-Antibody Reactions, Hypersensitivity, ",
-  "repeatTags": [
-    "AIIMS Nov 2020"
-  ],
-  "format": "ONE_LINER",
+  "topicId": "mycology",
+  "topicName": "Mycology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The type of receptors present on T cells is-",
+  "stem": "Vesicular lesions, indistinguishable from primary infection, which arise in other pas of the body of an allergic individual infected with Trichophyton are referred to as",
   "options": [
-    "IgG",
-    "IgD",
-    "CD4",
-    "Prostaglandins"
+    "Dermatiphytids",
+    "Trichophytins",
+    "Eschars",
+    "Carbuncles"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "T cell receptor for antigen: The TCR is the recognition molecule for T cells. The TCR is a transmembrane heterodimeric protein containing two disulfide-linked chains. It is composed of two different classes of TCR called: alpha-beta (a and b) and gamma-delta (g and d). The majority of the T cells contain the ab TCR phenotype. However, a smaller percentage of T cells express the g d TCR. The ab T cells are subdivided by their surface markers: CD4 or CD8. They recognize peptide antigens presented by MHC molecules on the surfaces of APC's (antigen-presenting cells) The g d T cells are primarily located in the epithelial linings of the reproductive and GI tracts.(aiims nov. 2020).",
+  "explanationSummary": "Dermatiphytids - Hypersensitivity to dermatophyte antigen may occur which leads to appearence of secondary eruption in sensitized patients because of circulation of allergic products. These lesions are indistinguishable , but these lesions are distinct from the primary ringworm lesion as they occur distal to primary site and fungal culture often turns negative.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Immunology Pa 1 (Immune Response, Antigen-Antibody Reactions, Hypersensitivity, ",
+    "title": "Mycology",
     "keyPoints": [
-      "T cell receptor for antigen: The TCR is the recognition molecule for T cells.",
-      "The TCR is a transmembrane heterodimeric protein containing two disulfide-linked chains.",
-      "It is composed of two different classes of TCR called: alpha-beta (a and b) and gamma-delta (g and d)."
+      "Dermatiphytids - Hypersensitivity to dermatophyte antigen may occur which leads to appearence of secondary eruption in sensitized patients because of circulation of allergic products.",
+      "These lesions are indistinguishable , but these lesions are distinct from the primary ringworm lesion as they occur distal to primary site and fungal culture often turns negative."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_SURGERY_0013",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following PPE (Personal Protective Equipment) is removed first?",
+  "stem": "A female with suspected child abuse was brought to the casualty with severe bleeding from the perineum. What should be the first line of management?",
   "options": [
-    "Gloves",
-    "Face shield",
-    "Gown",
-    "Mask"
+    "Airway maintenance",
+    "Internal iliac aery ligation",
+    "Whole blood transfusion",
+    "Inform police before staing the treatment"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Personal protective equipment: PPE - protect the user against health or safety risks at work. Can include items such as safety helmets, gloves, eye- protection, high visibility clothing, safety footwear and safety harness. It can also include respiratory protective equipment (RPE) Order of removing PPE: Gloves Face shield Gown Mask",
+  "explanationSummary": "Airway maintenanceThe primary survey aims to identify and manage the most immediately life-threatening pathologies first and follows ABCDE.c- exsanguinating external hemorrhageA- Airway maintenanceB- Breathing & ventilationC- Circulation & hemorrhageD- DisabilityE- Exposure",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Personal protective equipment: PPE - protect the user against health or safety risks at work.",
-      "Can include items such as safety helmets, gloves, eye- protection, high visibility clothing, safety footwear and safety harness.",
-      "It can also include respiratory protective equipment (RPE) Order of removing PPE: Gloves Face shield Gown Mask"
+      "Key answer: Airway maintenance"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

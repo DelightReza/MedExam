@@ -2,37 +2,38 @@
   "qid": "MedMCQID_ENT_0002",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 2012,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
-  "repeatTags": [],
-  "format": "ONE_LINER",
+  "topicId": "congenital_lesions_and_stridor",
+  "topicName": "Congenital Lesions and Stridor",
+  "repeatTags": [
+    "NEET PG 2012"
+  ],
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Noise induced hearing toss inosto affects:",
+  "stem": "Which of the following is the aetiological agent most often associated with Epiglottitis in children - (AIIMS May 05, Nov 04, May- 94, NBE based NEET 2012-13)",
   "options": [
-    "Inner hair cell",
-    "Outer hair cell",
-    "Macula",
-    "Cupula"
+    "Streptococcus pneumoniae",
+    "Haemophilus influenza type b",
+    "Neisseria sp",
+    "Moraxella eatarrhalis"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Outer hair cell Noise induced hearing loss mostly affects outer hair cell.\"Noise induced hearing loss (NIHL) causes damage to hair cells, staing in the basal turn of cochlea. Outer hair cells are affected before the inner hair cells.\"\"Noise-induced hearing loss damages hair cells, which begin at the basal turn of cochlea. Outer hair cells are affected earlier than the inner hair cells.\"",
+  "explanationSummary": "Because vaccination against Haemophilus influenza type b is available, the aetiological agent most often associated with Epiglottitis in children now is Streptococcus pneumoniae",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Congenital Lesions and Stridor",
     "keyPoints": [
-      "Outer hair cell Noise induced hearing loss mostly affects outer hair cell.\"Noise induced hearing loss (NIHL) causes damage to hair cells, staing in the basal turn of cochlea.",
-      "Outer hair cells are affected before the inner hair cells.\"\"Noise-induced hearing loss damages hair cells, which begin at the basal turn of cochlea.",
-      "Outer hair cells are affected earlier than the inner hair cells.\""
+      "Because vaccination against Haemophilus influenza type b is available, the aetiological agent most often associated with Epiglottitis in children now is Streptococcus pneumoniae"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

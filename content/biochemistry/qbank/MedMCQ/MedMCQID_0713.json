@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0713",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which GLUT transporter facilitates Fructose absorption along the apical side of enterocyte?",
+  "options": [
+    "GLUT 1",
+    "GLUT 2",
+    "GLUT 4",
+    "GLUT 5"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "GLUT 5* Fructose absorption along the apical side of enterocyte is by GLUT 5 transporter. It is an example for facilitated passive diffusion* Fructose absorption along the basolateral side of enterocyte is by GLUT 2 transporter. That is again an example of facilitated passive diffusionGlucose absorption* Glucose absorption along the apical side is by Sodium Glucose cotransporter 1 (SGLT1)* It is by secondary active transport mechanism* This is primarily why glucose is added to oral rehydration solution.* The purpose of giving oral rehydration solution is to replenish the sodium loss. But we don't just add salt to the solution, we also add glucose.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "GLUT 5* Fructose absorption along the apical side of enterocyte is by GLUT 5 transporter.",
+      "It is an example for facilitated passive diffusion* Fructose absorption along the basolateral side of enterocyte is by GLUT 2 transporter.",
+      "But we don't just add salt to the solution, we also add glucose."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

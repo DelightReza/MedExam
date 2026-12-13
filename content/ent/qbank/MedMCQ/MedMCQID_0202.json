@@ -2,38 +2,36 @@
   "qid": "MedMCQID_ENT_0202",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2012,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "congenital_lesions_and_stridor",
-  "topicName": "Congenital Lesions and Stridor",
-  "repeatTags": [
-    "NEET PG 2012"
-  ],
-  "format": "CLINICAL_VIGNETTE",
+  "topicId": "larynx",
+  "topicName": "Larynx",
+  "repeatTags": [],
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Which of the following is the aetiological agent most often associated with Epiglottitis in children - (AIIMS May 05, Nov 04, May- 94, NBE based NEET 2012-13)",
+  "stem": "Most common part of larynx involved in TB -",
   "options": [
-    "Streptococcus pneumoniae",
-    "Haemophilus influenza type b",
-    "Neisseria sp",
-    "Moraxella eatarrhalis"
+    "Anterior",
+    "Posterior",
+    "Middle",
+    "Anywhere"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Because vaccination against Haemophilus influenza type b is available, the aetiological agent most often associated with Epiglottitis in children now is Streptococcus pneumoniae",
+  "explanationSummary": "Ans. is 4b' i.e., Posterior o Disease affects the posterior third of larynx more commonly than anterior part.o The parts affected in descending order of frequency are i) Interarytenoid fold, ii) Ventricular band, iii) Vocal cords,iv) Epiglottis.o Also see above explanation.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Congenital Lesions and Stridor",
+    "title": "Larynx",
     "keyPoints": [
-      "Because vaccination against Haemophilus influenza type b is available, the aetiological agent most often associated with Epiglottitis in children now is Streptococcus pneumoniae"
+      "Key answer: Posterior"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

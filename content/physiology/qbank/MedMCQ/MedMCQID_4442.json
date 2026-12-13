@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4442",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "endocrine_system",
+  "topicName": "Endocrine System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Insulin dependent glucose uptake occurs in:",
+  "options": [
+    "Muscle",
+    "Epithelial cells of small intestine",
+    "Brain",
+    "Kidney"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Insulin causes inseion of GLUT-4 transpoers into the membranes of muscle cells and adipocytes. Glucose entry into these cells occurs GLUT-4 transpoers; it is an insulin-dependent transpo. Epithelial cells of the small intestine have SGLT-1 (sodium-glucose transpoer) which causes co-transpo of glucose with sodium, from intestinal lumen into the epithelial cell. Then, GLUT-2 causes facilitated transpo of glucose from the cell into blood. GLUT-2 mediated glucose transpo is not insulin-dependent. GLUT-2 is also present in pancreatic b-cell, liver. GLUT-2 is an impoant glucose transpoer during fasting-to-fed state. Glucose transpo in renal tubular cells occurs SGLT-2 and SGLT-3; a co-transpo along with sodium. Neuronal tissue has GLUT-3 for the glucose transpo. Brain is an obligate glucose user.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrine System",
+    "keyPoints": [
+      "Insulin causes inseion of GLUT-4 transpoers into the membranes of muscle cells and adipocytes.",
+      "Glucose entry into these cells occurs GLUT-4 transpoers; it is an insulin-dependent transpo.",
+      "Epithelial cells of the small intestine have SGLT-1 (sodium-glucose transpoer) which causes co-transpo of glucose with sodium, from intestinal lumen into the epithelial cell."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

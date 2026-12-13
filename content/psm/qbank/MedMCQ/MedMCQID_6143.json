@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_6143",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Bias in which variation occur due to different diseased treated in different hospitals:",
+  "options": [
+    "Neyman bias",
+    "Berksonian bias",
+    "Attention bias",
+    "Recall bias"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Berksonian biasRecruiting participantsTypeDefinitionExamplesStrategy to reduce biasSelection bias*. Nonrandom sampling or treatment allocation of subjects such that study population is not representative of target population (e.g., study participants included based on adherence or other criteria related to outcome).*. Most commonly a sampling bias.*. Berkson bias--study population selected from hospital is less healthy than general population.*. Healthy worker effect--study population is healthier than the general population*. Non-response bias-- participating subjects differ from nonrespondents in meaningful ways*. Randomization*. Ensure the choice of the right comparison/reference groupPerforming studyTypeDefinitionExamplesStrategy to reduce biasRecall biasAwareness of disorder alters recall by subjects;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Berksonian biasRecruiting participantsTypeDefinitionExamplesStrategy to reduce biasSelection bias*.",
+      "Most commonly a sampling bias.*.",
+      "Berkson bias--study population selected from hospital is less healthy than general population.*."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

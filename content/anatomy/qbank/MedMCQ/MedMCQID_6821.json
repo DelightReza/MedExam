@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANATOMY_6821",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "other_topics_and_adverse_effects",
+  "topicName": "Other topics and Adverse effects",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hyderabad following first order kinetics is being administered by constant i.v. infusion at a rate of 10 mg/min. It's steady state plasma concentration is 2mg/min. If the dose rate is increased to 20mg/do, what will be the new steady state plasma concentration",
+  "options": [
+    "6mg/dl",
+    "4mg/dl",
+    "3mg/dl",
+    "1mg/dl"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ref-katzung 10/e p44 Dose rate=clearancexsteady state plasma concentration Dismiss plasma concentration at steady state is a direct function of the dose rate, clearance is constant. In first order kinetics (clearance is constant), plasma concentration at end is directly propoional to the dose rate.thus, doubling of dose rate from 10 to 20mg/min , buildable steady state plasma concentration (from 2 to 4mg/dl)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Other topics and Adverse effects",
+    "keyPoints": [
+      "Ref-katzung 10/e p44 Dose rate=clearancexsteady state plasma concentration Dismiss plasma concentration at steady state is a direct function of the dose rate, clearance is constant."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

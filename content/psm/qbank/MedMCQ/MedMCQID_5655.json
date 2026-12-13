@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5655",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Q. Which of the following true regarding the following two curves (Blue and red) overall?",
+  "options": [
+    "Mean = Median = Mode",
+    "Mean = Median, not equal to Mode",
+    "Mean = Mode, not equal to Median",
+    "Mean, Median and Mode are not equal"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "(b) Mean = Median, not equal to ModeIn the given question,* Red curve is Bilaterally symmetrical, bell shaped curve, hence it's a Normal distribution- In Normal distribution, Mean = Median = Mode (Green vertical line)* Blue curve has two modes (both symmetrical too), hence it's a Bimodal distribution- Since Bimodal curve is symmetrical, its Mean and Mode would lie at intersection 'X', so Mean = Median (Black arrow)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Key answer: Mean = Median, not equal to Mode"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

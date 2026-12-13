@@ -2,10 +2,10 @@
   "qid": "MedMCQID_MICROBIOLOGY_0056",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Cyst of parasite seen in stool microscopy. What is the organism?",
+  "stem": "Gene not involved in SCID",
   "options": [
-    "Entamoeba dyspar",
-    "Balantidium coli",
-    "Giardia lambia",
-    "Taenia solium"
+    "BTK",
+    "ZAP70",
+    "IL2RG",
+    "JAK3"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The given cyst have axostyle and 4 nuclei are present - features of Giardia lamblia. Trophohozoites of Giardia lamblia have 4 pairs of flagella and have falling leaf like motility. Balantidium coli- cyst are binucleated Entamoeba dyspar- quadrinucleated cyst no axostyle Taenia solium-no cyst eggs are seen in faeces",
+  "explanationSummary": "BTK gene is involved in Buon's disease or X linked agammaglobulinemia. Most cases of X linked Severe combined immunodeficiency (SCID) are due to mutations in IL2RG gene. Other mutations are defective enzyme production in Adenosine deaminase and mutations in ZAP -70 which causes defective T cell signalling which causes combined immunodeficiency and mutation occurs in JAK-3.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "The given cyst have axostyle and 4 nuclei are present - features of Giardia lamblia.",
-      "Trophohozoites of Giardia lamblia have 4 pairs of flagella and have falling leaf like motility.",
-      "Balantidium coli- cyst are binucleated Entamoeba dyspar- quadrinucleated cyst no axostyle Taenia solium-no cyst eggs are seen in faeces"
+      "BTK gene is involved in Buon's disease or X linked agammaglobulinemia.",
+      "Most cases of X linked Severe combined immunodeficiency (SCID) are due to mutations in IL2RG gene."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

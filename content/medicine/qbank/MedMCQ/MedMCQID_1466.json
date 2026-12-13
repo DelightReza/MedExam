@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1466",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "55 year old male patient who is a know case of chronic kidney disease present to emergency with vomiting and Is diagnosed with uremic acidosis. His ABG analysis report is\npH= 7.42\npCO2= 40\nHCO3= 25\nNa+= 140 mmol/L\nK+= 3 mmol/L\nCl-= 95 mmol/L",
+  "options": [
+    "Respiratory acidosis",
+    "Respiratory Alkalosis",
+    "High Anion Gap metabolic acidosis + metabolic alkalosis",
+    "High Anion Gap metabolic acidosis + Respiratory Alkalosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "PH is higher, but CO2 and HCO3 look normal. So look at Anion gap = 20 . But difference in HCO3 = 0 so is a case of High Anion Gap metabolic acidosis + metabolic alkalosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "PH is higher, but CO2 and HCO3 look normal.",
+      "So look at Anion gap = 20 .",
+      "But difference in HCO3 = 0 so is a case of High Anion Gap metabolic acidosis + metabolic alkalosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

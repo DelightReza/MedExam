@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSYCHIATRY_2121",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psychiatry",
+  "topicId": "sleep_disorders",
+  "topicName": "Sleep Disorders",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is the stage of sleep in which we spend maximum time?",
+  "options": [
+    "Stage N1",
+    "Stage N2",
+    "Stage N3",
+    "REM"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Stage N2Sleep is scored in epochs of 30 seconds, with stages of sleep defined by visual scoring of 3 parameters: electroencephalogram (EEG), electrooculogram (EOG) & electromyogram (EMG) recorded beneath chin.1. NREM:* Stage 1: 1st stage, light sleep, loss of alpha waves (eyes closed but awake) and predominant theta waves* Stage 2: maximum time spent. Findings in EEG include- Sleep spindles: bursts of waves of frequency of 11-16Hz- K-complexes: high voltage spikes, negative sharp waves followed by positive waves* Stage 3: Deepening of sleep, appearance of delta waves.* Stage 4: Deep sleep characterized by delta waves- New NREM stages: N1 (stage 1), N2 (stage 2), N3 (stage 3+4)2. REM sleep: (aka paradoxical sleep)* EEG: beta wave (similar to awake state), alpha wave",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sleep Disorders",
+    "keyPoints": [
+      "NREM:* Stage 1: 1st stage, light sleep, loss of alpha waves (eyes closed but awake) and predominant theta waves* Stage 2: maximum time spent.",
+      "REM sleep: (aka paradoxical sleep)* EEG: beta wave (similar to awake state), alpha wave"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

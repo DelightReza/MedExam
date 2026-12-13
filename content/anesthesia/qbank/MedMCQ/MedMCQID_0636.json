@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0636",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are true about depolarizing agents, EXCEPT:",
+  "options": [
+    "Rocuronium undergoes no metabolism",
+    "Pancuronium resembles noradrenaline",
+    "Atracurium's duration of action can be markedly prolonged by hypothermia",
+    "Vecuronium effect is not altered in renal failure"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Pancuronium consists of a steroid ring on which two modified ACh molecules are positioned. It resembles ACh enough to bind (but not activate) the nicotinic ACh receptor. Rocuronium undergoes no metabolism and is eliminated primarily by the liver and slightly by the kidneys. Because of its unique metabolism, atracurium's duration of action can be markedly prolonged by hypothermia and to a lesser extent by acidosis. Vecuronium is metabolized to a small extent by the liver. It depends primarily on biliary excretion and secondarily (25%) on renal excretion. Although it is a satisfactory drug for patients with renal failure, its duration of action is somewhat prolonged. Ref: Butterwoh IV J.F., Mackey D.C., Wasnick J.D. (2013). Chapter 11. Neuromuscular Blocking Agents. In J.F. Butterwoh IV, D.C. Mackey, J.D.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Pancuronium consists of a steroid ring on which two modified ACh molecules are positioned.",
+      "It resembles ACh enough to bind (but not activate) the nicotinic ACh receptor.",
+      "Rocuronium undergoes no metabolism and is eliminated primarily by the liver and slightly by the kidneys."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_3845",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "pediatrics_high_yield",
+  "topicName": "Pediatrics High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A newborn with respiratory distress with RR 86/ min, nasal flaring, audible grunting, abdomen lagged behind chest respiratory movement, no lower chest or xiphoid retraction. What is silverman's score ?",
+  "options": [
+    "1",
+    "3",
+    "5",
+    "6"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Ans. is `c' i.e., 5 Assessment of respiratory depression The severity of respiratory distress is assessed by Silverman- Anderson score and Downes' score. While the Silverman Anderson Retraction Score is more suited for preterms with HMD, the Downes' score is more comprehensive and can be applied to any gestational age and condition. Silverman Anderson retraction score Score Upper chest Low chest Xiphoid Nasal Grunt retraction retraction retraction flaring Synchronized None None None None 1 Lag on inspiration Just visible Just visible Minimal Stethoscope only 2 See- saw Marked Marked Marked Naked ear o A score of >6 is indicative of impending respiratory failure o Now analyzing our question data :- i) Upper chest - Lag on inspiration present score 1 ii) Lower chest - No retraction --> score 0 iii) Xiphoid - No retraction --> score 0 iv) Na…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pediatrics High-Yield",
+    "keyPoints": [
+      "is `c' i.e., 5 Assessment of respiratory depression The severity of respiratory distress is assessed by Silverman- Anderson score and Downes' score.",
+      "While the Silverman Anderson Retraction Score is more suited for preterms with HMD, the Downes' score is more comprehensive and can be applied to any gestational age and condition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

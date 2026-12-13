@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0663",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "basics_of_genetics",
+  "topicName": "Basics of genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following gene is constitutively expressed in E.coli?",
+  "options": [
+    "Lac A",
+    "Lac I",
+    "Lac Y",
+    "Lac Z"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Genes can be broadly divided into types based on their expression pattern: Constitutively expressed genes Regulated genes House-keeping genes Inducible/repressible Transcribed at a constant level Transcribed depending upon the environmental conditions Eg : Glycolytic enzymes Ribosomal RNA and proteins Eg : UDP-glucuronosyl transferase Lac I gene is constitutively regulated. Lac Z, Lac Y and Lac A genes are regulated by induction/repression.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Basics of genetics",
+    "keyPoints": [
+      "Lac Z, Lac Y and Lac A genes are regulated by induction/repression."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

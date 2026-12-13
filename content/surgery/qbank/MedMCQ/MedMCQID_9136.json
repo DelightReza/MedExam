@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_9136",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Gleasons Scoring is done for which of the following malignancy?",
+  "options": [
+    "Prostate cancer",
+    "Lung cancer",
+    "Bladder cancer",
+    "Hodgkin's lymphoma"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Gleason scoring system is used in prostate cancer to measure the extent of histological aggressiveness. This system relies upon the low-power appearance of the glandular architecture under the microscope. While assigning a grade to a given tumor, pathologists assign a primary grade to the pattern of cancer that is most commonly observed and a secondary grade to the second most commonly observed pattern in the specimen. Grades range usually from 1 to 5. If the entire specimen has only one pattern present, then both the primary and secondary grade are repoed as same grade. The Gleason score or Gleason sum is obtained by adding the primary and secondary grades together. Gleason grades range from 1 to 5, and Gleason scores or sums range from 2 to 10. Ref: Smith's General Urology, 17e, chapter 22",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Gleason scoring system is used in prostate cancer to measure the extent of histological aggressiveness.",
+      "This system relies upon the low-power appearance of the glandular architecture under the microscope.",
+      "Grades range usually from 1 to 5."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

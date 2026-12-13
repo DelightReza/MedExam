@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_OBGYN_5865",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 20 years old nulliparous women is an oral contraceptives pills. She is currently diagnosed as having pulmonary tuberculosis. Which antituberculous drug decreases the effect of OCPs?",
+  "options": [
+    "INH",
+    "Pyrazinamide",
+    "Ethambutol",
+    "Rifampicin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Because rifampin potently induces CYPs 1A2, 2C9, 2C19, and 3A4, its administration results in a decreased t1/2 for a number of compounds, including: HIV protease and non-nucleoside reverse transcriptase inhibitors Digitoxin Digoxin Quinidine Disopyramide Mexiletine Tocainide Ketoconazole Propranolol Metoprolol Clofibrate Verapamil Methadone Cyclosporine Coicosteroids Coumarin anticoagulants Theophylline Barbiturates Oral contraceptives Halothane Fluconazole Sulfonylureas It leads to therapeutic failure of these agents, with potentially catastrophic consequences. Ref: Gumbo T. (2011). Chapter 56. Chemotherapy of Tuberculosis, Mycobacterium Avium Complex Disease, and Leprosy. In L.L. Brunton, B.A. Chabner, B.C. Knollmann (Eds), Goodman & Gilman's The Pharmacological Basis of Therapeutics, 12e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "Chemotherapy of Tuberculosis, Mycobacterium Avium Complex Disease, and Leprosy.",
+      "Knollmann (Eds), Goodman & Gilman's The Pharmacological Basis of Therapeutics, 12e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

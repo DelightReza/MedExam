@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3789",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient is receiving insulin and acarbose for diabetes mellitus and developed hypoglycemia. Which of the following should be used for the treatment of hypoglycemia in this patient?",
+  "options": [
+    "Sucrose",
+    "Galactose",
+    "Glucose",
+    "Starch"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Complex carbohydrates (polysaccharides and sucrose) are absorbed after conversion to simple carbohydrates by alpha-glucosidase. Inhibitors of this enzyme (acarbose and miglitol) decrease carbohydrate absorption from the GIT. Although these drugs themselves do not cause hypoglycemia blood sugar may decrease if these are combined with insulin or other drugs releasing insulin. In such a case of hypoglycemia, simple carbohydrates like glucose (not sucrose or other complex carbohydrates) should be used.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Complex carbohydrates (polysaccharides and sucrose) are absorbed after conversion to simple carbohydrates by alpha-glucosidase.",
+      "Inhibitors of this enzyme (acarbose and miglitol) decrease carbohydrate absorption from the GIT.",
+      "Although these drugs themselves do not cause hypoglycemia blood sugar may decrease if these are combined with insulin or other drugs releasing insulin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

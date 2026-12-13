@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_10800",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A pt. presented with renal cell carcinoma invadvin IVC and the renal vein. False statement is:",
+  "options": [
+    "Preop biopsy is not necessary",
+    "IVC involvement indicates inoperability",
+    "Pre op radiotherapy is not essential",
+    "Chest x-ray should be done to rule out pulmonary metastasis."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is B (IVC involvement indicates inoperability): Extension of tumor into IVC does not indicate inoperability. 'Extension into renal vein or inferior vena cava does not preclude resection even if cardiopulmonary bypass is required. Half of these patients have prolonged survival' - Harrison",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is B (IVC involvement indicates inoperability): Extension of tumor into IVC does not indicate inoperability.",
+      "'Extension into renal vein or inferior vena cava does not preclude resection even if cardiopulmonary bypass is required.",
+      "Half of these patients have prolonged survival' - Harrison"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

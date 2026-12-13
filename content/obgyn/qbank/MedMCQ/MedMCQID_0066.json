@@ -2,33 +2,33 @@
   "qid": "MedMCQID_OBGYN_0066",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "DOC for bacterial vaginosis in pregnancy",
+  "stem": "All of the following are used for screening cancers in females except",
   "options": [
-    "Clindamycin",
-    "Erythromycin",
-    "Rovamycin",
-    "Metronidazole"
+    "CA-125: Ovarian cancer",
+    "Office endometrial aspirate: Endometrial carcinoma",
+    "Pap smear: Cervical cancer",
+    "Mammography: Breast cancer"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "MetronidazoleMedication--Treatment should include both paners.Oral Metronidazole--500 mg orally twice daily after meals for 7 days. Or 2 g stat.Advisable to defer treatment during first trimester of pregnancy.Side effects: nausea, metallic taste, antabuse - like reaction to alcohol.",
+  "explanationSummary": "Office endometrial aspirate: Endometrial carcinomaOffice endometrial aspirate is not used for screening of Endometrial carcinoma.Transvaginal ultrasound and endometrial sampling have been advocated as screening tests for endometrial cancer but benefit from routine screening have not been shown.`Screening for endometrial cancer should currently not be undeaken because of a lack of an appropriate, cost-effective and acceptable test that reduces moality. Routine PAP testing is an inadequate test that reduces moality.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "MetronidazoleMedication--Treatment should include both paners.Oral Metronidazole--500 mg orally twice daily after meals for 7 days.",
-      "Or 2 g stat.Advisable to defer treatment during first trimester of pregnancy.Side effects: nausea, metallic taste, antabuse - like reaction to alcohol."
+      "Routine PAP testing is an inadequate test that reduces moality."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

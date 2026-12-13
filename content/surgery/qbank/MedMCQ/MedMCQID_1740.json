@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1740",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the elimination half-life of a drug with a volume of distribution of 40L if the total body clearance is 7L/hour. The hepatic extraction ratio of the drug is 0.5 and the Tmax after oral administration is 2 hours?",
+  "options": [
+    "2 hours",
+    "4 hours",
+    "6 hours",
+    "8 hours"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The elimination half-life of this drug is 4 hours. The elimination half-life depends on the volume of distribution and clearance rate and can be calculated as T1/2= 0.7 x Vd / CL, where t1/2 = the elimination half-life, Vd = the volume of distribution, and CL = clearance. Therefore, the elimination half-life is directly propoional to the volume of distribution and inversely related to clearance. The hepatic extraction ratio and Tm are factors relating to oral bioavailability and the rate of absorption, and these do not affect elimination half-life.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The elimination half-life of this drug is 4 hours.",
+      "Therefore, the elimination half-life is directly propoional to the volume of distribution and inversely related to clearance.",
+      "The hepatic extraction ratio and Tm are factors relating to oral bioavailability and the rate of absorption, and these do not affect elimination half-life."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

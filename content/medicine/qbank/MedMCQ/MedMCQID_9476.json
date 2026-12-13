@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_9476",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 37-year-old immunosuppressed patient with renal failure develops sepsis. Which of the following antibiotics, if used, would require a major reduction in dosage?",
+  "options": [
+    "erythromycin",
+    "doxycycline",
+    "tobramycin",
+    "isoniazid (INH)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Amikacin and vancomycin are the other antibiotics that require dose reduction in renal failure. Newer antibiotics are often used instead of aminoglycosides to reduce the risk of renal damage.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "Amikacin and vancomycin are the other antibiotics that require dose reduction in renal failure.",
+      "Newer antibiotics are often used instead of aminoglycosides to reduce the risk of renal damage."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

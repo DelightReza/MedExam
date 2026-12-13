@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0487",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Critical temperature for liquid nitrogen is",
+  "options": [
+    "36.5degC",
+    "-20degC",
+    "-147degC",
+    "-242degC"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Critical temperature (Tc) of substance is the temperature at and above which vapor of that substance cannot be liquefied, no matter how much pressure is applied (Note: Below critical temperature a substance can exist as a liquid or gas depending on pressure).Critical temperature of N2 is-146.9degC; that means N2 can b3e liquefied below -146.9degC - So, liquid nitrogen must be stored below -146.9degC(Refer: Morgan and Mikhail's Clinical Anaesthesiology, 5th edition, pg no 11 -12)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Key answer: -147degC"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

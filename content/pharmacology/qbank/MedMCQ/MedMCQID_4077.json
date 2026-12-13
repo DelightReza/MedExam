@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4077",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A new diuretic is being studied in human volunteers. Compared with placebo, the new drug increases urine volume, decreases urinary Ca2+, increases body pH, and decreases serum K+. If this new drug has a similar mechanism of action to an established diuretic, it probably",
+  "options": [
+    "blocks the NaCl cotransporter in the DCT",
+    "blocks aldosterone receptors in the CT",
+    "inhibits carbonic anhydrase in the PCT",
+    "inhibits the Na/K/2Cl cotransporter in the TAL"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The effects described are typical of thiazide diuretics, which inhibit the Na/Cl cotransporter in the distal convoluted tubule. This action facilitates reabsorption of Ca2+, which is the basis for the use of thiazides in nephrolithiasis, and which can result in hypercalcemia. The increased load of Na+ in the collecting tubules leads to increased excretion of both K+ and Hi, so hypokalemia and alkalosis may occur.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "The effects described are typical of thiazide diuretics, which inhibit the Na/Cl cotransporter in the distal convoluted tubule.",
+      "This action facilitates reabsorption of Ca2+, which is the basis for the use of thiazides in nephrolithiasis, and which can result in hypercalcemia.",
+      "The increased load of Na+ in the collecting tubules leads to increased excretion of both K+ and Hi, so hypokalemia and alkalosis may occur."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

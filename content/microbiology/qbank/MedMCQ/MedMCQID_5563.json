@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_5563",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "virology",
+  "topicName": "Virology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A hospital worker is found to be positive for hepatitis B surface antigen. Subsequent tests reveal the presence of HBe Ag as well. Which of the following best describes the worker?",
+  "options": [
+    "Has a biologic false-positive test for hepatitis",
+    "Is highly contagious",
+    "Is less contagious",
+    "Is not contagious"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "HBsAg and infectious virions are shed over the same course of time, with HBeAg appearing in the bloodstream at the height of viral replication. Thus, the presence of HBeAg indicates the individual is highly contagious (b). Although HBsAg can be shed after infectious virions are no longer being produced, the patient is still considered contagious, but to a lesser degree (c) than when HBeAg is present. The person is considered infectious as long as HBsAg persists, so answers d (not contagious) and e (resolved) are incorrect. The incidence of false-positive results for HBeAg is low (a), with specificities ranging from 98.6% to 99% reported, depending on the product used.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Virology",
+    "keyPoints": [
+      "HBsAg and infectious virions are shed over the same course of time, with HBeAg appearing in the bloodstream at the height of viral replication.",
+      "Thus, the presence of HBeAg indicates the individual is highly contagious (b).",
+      "Although HBsAg can be shed after infectious virions are no longer being produced, the patient is still considered contagious, but to a lesser degree (c) than when HBeAg is present."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

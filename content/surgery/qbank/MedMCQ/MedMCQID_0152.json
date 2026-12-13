@@ -2,37 +2,38 @@
   "qid": "MedMCQID_SURGERY_0152",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Antoni A & Antoni B Pattern's are seen in",
+  "stem": "Ramachandran is on the surgical ward with non-seminomatous tumor of testis and more than 4 retroperitoneal lymph nodes involved. You are the resident who is making a decision about fuher management. The treatment include all of the following, except:",
   "options": [
-    "Schwannoma",
-    "Neurofibroma",
-    "Meningioma",
-    "Teratoma"
+    "Retroperitoneal Lymph Node Dissection (RPLND)",
+    "Inguinal orchiectomy",
+    "Chemotherapy",
+    "Radiotherapy"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Schwannoma *Distinctive histologic patterns seen within the peripheral nerve sheath tumor Schwan noma include the Antoni A and Antoni B regions oThese are the classic microscopic appearances of a schwannoma, which is benign. oNote the more cellular \"Antoni A\" pattern on the left with palisading nuclei surrounding pink areas (Verocay bodies). On the right is the \"Antoni B\" pattern with a looser stroma, fewer cells, and myxoid change. oNotice the whirly swirly pattern and how the cell nuclei are closely bunched together ... almost as if they're forming a fence (Verocay bodies). oSchwannomas are benign spindle cell tumors that occur along the edges of peripheral nerves.They can usually be removed without damaging the nerve itself.",
+  "explanationSummary": "Inguinal orchiectomy with high ligation of the cord at the internal ring is the initial management of testicular tumour. Multi Agent chemotherapy and followed by surgical resection is one modality of treatment. Ref: Bailey & Love, 25th Edition, Page 1269.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "oNote the more cellular \"Antoni A\" pattern on the left with palisading nuclei surrounding pink areas (Verocay bodies).",
-      "On the right is the \"Antoni B\" pattern with a looser stroma, fewer cells, and myxoid change.",
-      "oNotice the whirly swirly pattern and how the cell nuclei are closely bunched together ..."
+      "Inguinal orchiectomy with high ligation of the cord at the internal ring is the initial management of testicular tumour.",
+      "Multi Agent chemotherapy and followed by surgical resection is one modality of treatment.",
+      "Ref: Bailey & Love, 25th Edition, Page 1269."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

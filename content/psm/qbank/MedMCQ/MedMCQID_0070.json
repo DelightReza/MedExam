@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PSM_0070",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "If we know the value of one variable in an individual and wish to know the value of another variable, we calculate -",
+  "stem": "Which of the following statements is not true about incidence?",
   "options": [
-    "Coefficient of correlation",
-    "Coefficient of regression",
-    "SE of mean",
-    "Geometric mean"
+    "Incidence decreases when a programme is effective",
+    "Vaccination strategies decrease the incidence of a disease",
+    "Newer and effective treatment modalities decrease the incidence",
+    "Incidence implies number of new cases detected over a fixed time"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "REGRESSION: Is change in measurements of a variable Provides structure of relationship between 2 quantitative variables Regression Coefficient (b): Measure of change of one dependent variable (y) with change in independent variable (x) or variables (x1, x2, x3……) Equations of regression, y = a + b (x) y = a + b (x1) + c (x2) + d (x3), where y is a dependent variable and x, x1, x2, x3 are independent variables; a is a constant and b, c, d are regression coefficients Types of regressions: – Simple linear regression: Only one dependent variable and one independent variable – Multiple linear regression: Only one dependent variable and more than one independent variable – Simple curvilinear regression: Only one dependent variable and one independent variable, with some power of independent variable – Multiple curvilinear regression: Only one d…",
+  "explanationSummary": "Newer and effective treatment modalities decrease the incidenceRef: Park 24Ic p67, 23Ie p62, 22/c p59).Newer and effective treatment modalities do not decrease the incidence.Improvements in treatment may decrease the duration of illness and may decrease prevalence.Relation between Incidence & PrevalenceGiven the assumption that population is stable & incidence and duration are not changing.Prevalence = Incidence x Mean duration of diseasePrevalence describes balance between incidence, moality & recoverye.Incidence reflects causal factorse.Duration reflects prognostic factorse",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Coefficient of regression"
+      "Key answer: Newer and effective treatment modalities decrease the incidence"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

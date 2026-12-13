@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5083",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Smoking is the cause of 85% of lung cancers that occurred within a group of smokers. This is an example of which of the following statistics?",
+  "options": [
+    "Population attributable risk.",
+    "Odds ratio",
+    "Attributable risk",
+    "Relative risk"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "According to the question, 85% of the lung cancers that occur among smokers is due to their smoking. Thus there is a attributable risk of 85% for smokers to develop lung cancers. It implies that by controlling the factor, the disease can be eliminated. Attributable Risk is the difference in incidence rates of a disease between an exposed group and non-exposed group and it is often expressed as a percentage. Ref: Park's Textbook of Preventive and Social Medicine, 19th Edition; Pages 68 and 73.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "According to the question, 85% of the lung cancers that occur among smokers is due to their smoking.",
+      "Thus there is a attributable risk of 85% for smokers to develop lung cancers.",
+      "It implies that by controlling the factor, the disease can be eliminated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0015",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#DrugOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following diuretic can be given in mild to moderate hypeension?",
+  "stem": "Acetazolamide is given to a patient of angle closure glaucoma. It is a non- competitive inhibitor of carbonic anhydrase enzyme. Which of the following should be the effect of this drug?",
   "options": [
-    "Potassium sparing diuretic",
-    "Osmotic diuretic",
-    "Thiazide diuretic",
-    "Loop diuretic"
+    "Decrease in Vmax",
+    "Decrease in Km",
+    "Decrease in both Km and Vmax",
+    "No change in Vmax"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Thiazide diureticThiazide diuretics :Given in mild to moderate hypeension.Low-dose thiazide diuretics used alone or in combination with other antihypeensive drugs.Safe, efficacious, inexpensive & reduce clinical events. MOA:Inhibits Na/Cl- pump in DCT a Increases sodium excretion.In long term - Acts as vasodilators.Provide additive blood pressure-lowering effects (On combination with beta blockers, ACE-I, ARBs).Drug of Choicein HypeensionConditionDrug of ChoiceHypeensionThiazidesHypeension with BPHPrazosinHypeension with diabetes mellitusACE inhibitorsHypeension with ischemic hea disease (angina)Beta-blockersHypeension with chronic kidney diseaseACE inhibitorsHypeension in pregnancyAlpha-methyldopaHypeensive emergenciesNicardipine + EsmololHypeensive emergencies in cheese reactionPhentolamineHypeensive emergencies in clonidine withdrawalP…",
+  "explanationSummary": "Enzyme inhibition is of 3 types: Type of inhibition Km Vmax Competitive inhibition Increases No change Non competitive inhibition No change Decreases Uncompetitive inhibition Decreases Decreases In question non competitive inhibitor is given, so answer is decrease in Vmax.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: Thiazide diuretic"
+      "Key answer: Decrease in Vmax"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ENT_2776",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 38-year-old male presented with a suspected diagnosis of suppurate labyrinthitis. A positive Rinne's test and positive fistula test was recorded on initial examination. The patient refused treatment, and returned to the emergency depament after 2 weeks complaining of deafness in the affected ear. On examination, fistula test was observed to be negative. What is the likely expected finding on repeating the Rinne test?",
+  "options": [
+    "True positive Rinne's test",
+    "False positive Rinne's test",
+    "True negative Rinne's test",
+    "False negative Rinne's test"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In severe SNHL: Rinne's test is false negative and because labyrinth is dead. Fistula test is negative.False negative Rinne test occurs in case of severe SNHL because patient does not perceive any sound of tuning fork by air conduction but responds to bone conduction due to intracranial transmission of sound from opposite healthy ear.Fistula TestThe basis of this test is to induce nystagmus by producing pressure changes in the external canal which are then transmitted to the labyrinth. Stimulation of the labyrinth results in nystagmus and veigo.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "In severe SNHL: Rinne's test is false negative and because labyrinth is dead.",
+      "Stimulation of the labyrinth results in nystagmus and veigo."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

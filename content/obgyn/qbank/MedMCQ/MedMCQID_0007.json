@@ -2,35 +2,35 @@
   "qid": "MedMCQID_OBGYN_0007",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Kamlesh, a 2 year old girl, has Down's syndrome. Her karyotype is 21/21 translocation. What is the risk ofrecurrence in subsequent pregnancies if the father is a balanced translocation carrier :",
+  "stem": "Best parameter for ultrasound evaluation of IUGR is:",
   "options": [
-    "100%",
-    "50%",
-    "25%",
-    "0%"
+    "Placental membrane",
+    "Length of femur",
+    "Abdominal circumference",
+    "BPD"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Down Syndrome– (Trisomy 21) Seen in 11n 800 to 1000 newborns M/C Nonlethal trisomy Risk of Down syndrome increases with increase in maternal age At maternal age of 35 years, the risk of having a baby with Down syndrome is 1:365. to 1:400. Recurrent Risk of Down’s syndrome",
+  "explanationSummary": "“Abdominal circumfernece (AC) is the single most sensitive parameter to detect IUGR. Serial measurements of AC and estimations of fetal weight are more diagnostic to fetal growth restriction.” Dutta 7/e, p 463 “The biometric parameters, AC is most affected by fetal growth” Williams 24/e, p 199",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Recurrent Risk of Down’s syndrome"
+      "“Abdominal circumfernece (AC) is the single most sensitive parameter to detect IUGR."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,38 +1,40 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0005",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2018,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
-  "repeatTags": [],
-  "format": "ONE_LINER",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [
+    "AIIMS 2018"
+  ],
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The single most effective method of reducing patient\nsomatic exposure when taking radiograph is to use:",
+  "stem": "Patient presented to the emergency department with severe abdominal pain - an erect radiograph was done. Based on the findings - the management should be:(AIIMS 2018)",
   "options": [
-    "A lead apron",
-    "Speed E film",
-    "Added filtration",
-    "An open ended, shielded cone"
+    "Gastric lavage",
+    "ICD insertion",
+    "Laparotomy",
+    "USG FAST"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Intraoral dental X-ray film is available in two speed groups: D and E/F. Clinically, film of speed group E/F is approximately twice as fast (sensitive) as film of group D and thus requires only half the exposure. Fast films are desirable from the standpoint of exposure reduction. Multiple studies have found that E/F-speed film is preferred, because it has the same useful density range, latitude, contrast, and image quality as D-speed films and can be used in routine intraoral radiographic examinations without sacrifice of diagnostic information. Current digital sensors offer equal or greater dose savings than E/F-speed film and comparable diagnostic utility. Reference: White and Pharoah's Oral Radiology Principles and Interpretation 7th edition page no 33",
+  "explanationSummary": "LaparotomyRadiograph shows free gas under diaphragm suggestive of Perforation - hence answer is Laparotomy. X-ray chest erect - is best radiographic projectionQ whereas CT scan is the most sensitiveQ/overall Best investigationQ to identify pneumoperitoneum.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "Intraoral dental X-ray film is available in two speed groups: D and E/F.",
-      "Clinically, film of speed group E/F is approximately twice as fast (sensitive) as film of group D and thus requires only half the exposure.",
-      "Fast films are desirable from the standpoint of exposure reduction."
+      "LaparotomyRadiograph shows free gas under diaphragm suggestive of Perforation - hence answer is Laparotomy.",
+      "X-ray chest erect - is best radiographic projectionQ whereas CT scan is the most sensitiveQ/overall Best investigationQ to identify pneumoperitoneum."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

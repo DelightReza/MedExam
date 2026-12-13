@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6320",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Negative skived distribution has",
+  "options": [
+    "Mean = median = mode",
+    "Mean > median > mode",
+    "Mode > median > mean",
+    "No correlation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Normal distribution has ⇒ Mean - Median = mode. Positive skewed distribution or Right side skewed has ⇒ Mean > median > mode. Negative / deft side skewed distribution has ⇒ Mean < median < mode.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Normal distribution has ⇒ Mean - Median = mode.",
+      "Positive skewed distribution or Right side skewed has ⇒ Mean > median > mode.",
+      "Negative / deft side skewed distribution has ⇒ Mean < median < mode."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

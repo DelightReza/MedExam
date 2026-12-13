@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6301",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A survey was conducted and it was found that out of 7,000 drivers using mobile, 700 met with accident. And in the same period out of 3,000 drivers without using mobile, only 30 met with accident. Calculate the relative risk: March 2013 (a, b, d, e, f)",
+  "options": [
+    "5",
+    "10",
+    "3.99",
+    "8.339"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "10 Relative risk: Incidence of disease (or death) among exposed/Incidence of disease (or death) among non-exposed Mobile users while driving Accident No Accident Total Yes 700 (a) 6300 (b) 7000 (a + b) OM. No 30 (c) 2970 (d) 3000 (c + d) Incidence rates: Among mobile users: 700/7000 = 100 per 1000 Among non-mobile users: 30/3000 = 10 per 1000 So RR of accidents = 10/ 1 = 10",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "No 30 (c) 2970 (d) 3000 (c + d) Incidence rates: Among mobile users: 700/7000 = 100 per 1000 Among non-mobile users: 30/3000 = 10 per 1000 So RR of accidents = 10/ 1 = 10"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

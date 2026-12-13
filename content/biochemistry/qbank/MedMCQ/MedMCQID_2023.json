@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2023",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_lipid",
+  "topicName": "Metabolism of lipid",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ketone bodies are not utilized by",
+  "options": [
+    "Brain",
+    "RBC",
+    "Hea",
+    "Skeletal muscle"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Red blood cells lack mitochondria, and hence the enzymes of the TCA cycle, electron transpo chain, b-oxidation pathway, or ATP synthase. This renders them incapable of utilizing fatty acids or ketone bodies as metabolic fuel. Consequently, red blood cells are completely reliant on glycolysis to generate ATP. Glucose enters red blood cells by facilitated diffusion, a process mediated by the glucose transpoer (GLUT1), also known as glucose permease.Ref: Harper&;s biochemistry; 30th edition; Page no: 691",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of lipid",
+    "keyPoints": [
+      "Red blood cells lack mitochondria, and hence the enzymes of the TCA cycle, electron transpo chain, b-oxidation pathway, or ATP synthase.",
+      "This renders them incapable of utilizing fatty acids or ketone bodies as metabolic fuel.",
+      "Consequently, red blood cells are completely reliant on glycolysis to generate ATP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

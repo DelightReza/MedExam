@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1985",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "opioids_and_alcohols",
+  "topicName": "Opioids and Alcohols",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The rationale for using ethanol in methanol poisoning is that it:",
+  "options": [
+    "Antagonises the actions of methanol",
+    "Stimulates the metabolism of methanol and reduces its blood level",
+    "Inhibits the metabolism of methanol and generation of toxic metabolite",
+    "Replenishes the folate stores depleted by methanol"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Methanol produces toxic metabolites (formaldehyde and formic acid) that are responsible for blindness. This metabolism takes place with the help of alcohol and aldehyde dehydrogenase. Ethanol is also metabolized by the same enzymes to produce acetaldehyde and acetic acid. It competes with methanol for above enzymes and inhibits the generation of toxic formaldehyde and formic acid. Ethanol inhibits ligand gated ion channel on NMDA receptor",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Opioids and Alcohols",
+    "keyPoints": [
+      "Methanol produces toxic metabolites (formaldehyde and formic acid) that are responsible for blindness.",
+      "This metabolism takes place with the help of alcohol and aldehyde dehydrogenase.",
+      "Ethanol is also metabolized by the same enzymes to produce acetaldehyde and acetic acid."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

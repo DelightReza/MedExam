@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1729",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What will the estimated Pa02 after giving Fi02 at 0.5 in a normal person?",
+  "options": [
+    "> 50 mmHg",
+    "> 100 mmHg",
+    "> 150 mmHg",
+    "> 200 mmHg"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer- D. > 200 mmHgln normal person, the measured PA O2 should equal to 5 x FiO2 . For example, a patient breathing 40% O (FiO2 of 0.4) should have a PaO2 5 x 40 = 200 mmHg. A PA O2 less than 4 to 5 times the FiO2 suggest poor lung function or hypoventilation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "> 200 mmHgln normal person, the measured PA O2 should equal to 5 x FiO2 .",
+      "For example, a patient breathing 40% O (FiO2 of 0.4) should have a PaO2 5 x 40 = 200 mmHg.",
+      "A PA O2 less than 4 to 5 times the FiO2 suggest poor lung function or hypoventilation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_4134",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "25 year old male patient presents with ingestion of antifreeze solution.His arterial blood has analysis report is as follows :\nPH = 7.20\nAnion gap = 15\nPCO2 = 25\nHCO3 = 10\nmost likely diagnosis is",
+  "options": [
+    "High Anion gap metabolic acidosis",
+    "Normal Anion gap metabolic acidosis",
+    "Both",
+    "None"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "anion gap =15 (high) Difference in anion gap : 15-10= 5 Difference in HCO3 levels : 25-10=15 As difference in HCO3 levels is more than that of anion gap , this is a case of High anion gap metabolic acidosis + compensatory respiratory alkalosis + normal anion gap metabolic alkalosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Key answer: Both"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

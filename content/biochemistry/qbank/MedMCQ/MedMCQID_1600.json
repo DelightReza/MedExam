@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1600",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "jipmer_2018",
+  "topicName": "JIPMER 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the most effective buffer for pH of 7.4?",
+  "options": [
+    "Carbonic acid buffer with pKA-6.1",
+    "Phosphate buffer with pKA of 6.9",
+    "Glutamate buffer with pKA-8.7",
+    "Acetate buffer with pKa 4.5"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Blood pH - 7.4 Buffer is most effective when pH = pKA +- 1 Therefore the most effective buffer for pH- 7.4 will be the one whose pKA +- 1 will cover this pH. Out of given options pKA +- 1 of phosphate buffer (5.9 to 7.9) covers pH 7.4. So most effective buffer for blood will be Phosphate buffer with pKA of 6.9.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "JIPMER 2018",
+    "keyPoints": [
+      "Blood pH - 7.4 Buffer is most effective when pH = pKA +- 1 Therefore the most effective buffer for pH- 7.4 will be the one whose pKA +- 1 will cover this pH.",
+      "Out of given options pKA +- 1 of phosphate buffer (5.9 to 7.9) covers pH 7.4.",
+      "So most effective buffer for blood will be Phosphate buffer with pKA of 6.9."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

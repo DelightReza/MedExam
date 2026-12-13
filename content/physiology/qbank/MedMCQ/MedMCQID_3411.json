@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3411",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "gaseous_exchange",
+  "topicName": "Gaseous exchange",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Assuming a respiratory rate of 12 breaths/min, calculate the minute ventilation.",
+  "options": [
+    "1 L/min",
+    "2 L/min",
+    "4 L/min",
+    "6 L/min"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Minute ventilation is VT x respiratory rate. VT from the graph is 500 milliliters. Therefore, minute ventilation = 500 x 12 = 6 L/min",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Gaseous exchange",
+    "keyPoints": [
+      "Minute ventilation is VT x respiratory rate.",
+      "VT from the graph is 500 milliliters.",
+      "Therefore, minute ventilation = 500 x 12 = 6 L/min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

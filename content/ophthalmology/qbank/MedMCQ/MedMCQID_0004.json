@@ -2,35 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0004",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Cherry red spot and Hollenhorst plaque are seen in:",
+  "stem": "Topical administration of I% Pilocarpine failed to produce pupillary constriction in a patient who had a large, dilated pupil What should be the most probable reason?",
   "options": [
-    "CRAO",
-    "CRVO",
-    "Branch RAO",
-    "Branch RVO"
+    "Adie's tonic pupil",
+    "Diabetic III nerve palsy",
+    "Pharmacological blockade",
+    "Uncal herniation"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "CRAO(licr Parson's 22/e p320-32l, 21 /e p313,314: Kanski 7/e p559-562: Yanoff and Duker 4/e p522)Cherry red spot & Hollenhorst plaque:Seen in both Central Retinal Aery Occlusion (CRAO) & BRAG.CRAO incidence is more common than BRAG.",
+  "explanationSummary": "Pharmacological blockade (Ref-YANNOFF 3/E PG,1052-1055)Pilocarpine I% is a sufficient miotic dose for any eye, but a sphincter with all its cholinergic receptor blockade by atropine or tropicamide (i.e. eye with pharmacological blockade) does not constrict with pilocarpine 1%.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Key answer: CRAO"
+      "eye with pharmacological blockade) does not constrict with pilocarpine 1%."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0265",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 25 year old male patient complains of pain in the lower back tooth region. History of similar complaint 6 months ago.\nIntra-oral examination reveals pericoronitis with 36. An IOPA is taken with the same tooth. During film processing, the thermometer in the manual processing tank reads 68◦F. The approximate time to keep the x-ray film in the developer solution is?",
+  "options": [
+    "2 minutes",
+    "3 minutes",
+    "4 minutes",
+    "5 minutes"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Processing films at either higher or lower temperatures and for longer or shorter times than recommended by the manufacturer reduces the contrast of the processed film.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Processing films at either higher or lower temperatures and for longer or shorter times than recommended by the manufacturer reduces the contrast of the processed film."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3865",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "sensory_system",
+  "topicName": "Sensory System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 39-year-old neurosurgeon picks up a scalpel, which activates numerous sensory receptors in her hand. An increase in which of the following best describes the basis for transduction of the sensory stimuli into nerve impulses?",
+  "options": [
+    "Activation of G protein",
+    "Decreased ion permeability",
+    "Decreased transmitter release",
+    "Increased ion permeability"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Viually all mechanical stimuli cause an increase in ion permeability (usually to sodium) in mechanoreceptors. If the membrane potential of the mechanoreceptor reaches a critical threshold value, an action potential is initiated. The G-protein \"second messenger\" system is typically involved. Transmitter release does not occur at the level of the mechanoreceptor, but if a mechanoreceptor is activated, afferent nerve impulses do stimulate transmitter release at the nerve terminal in the central nervous system.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sensory System",
+    "keyPoints": [
+      "Viually all mechanical stimuli cause an increase in ion permeability (usually to sodium) in mechanoreceptors.",
+      "If the membrane potential of the mechanoreceptor reaches a critical threshold value, an action potential is initiated.",
+      "The G-protein \"second messenger\" system is typically involved."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

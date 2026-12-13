@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3124",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A women is exposed to multiple sex paners has 5 times increased risk for Carcinoma Cervix. The attributable risk is:",
+  "options": [
+    "20%",
+    "50%",
+    "80%",
+    "100%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ATTRIBUTABLE RISK signifies to what extent the incidence of any disease could be attributed to the risk factor in question. (Also termed as Risk Difference) AR= Incidence In Exposed - Incidence in Unexposed Incidence In Exposed AR helps in estimating to what extend will the incidence of any disease may decrease in a population if the causative agent is removed. Estimated by help of coho study. In this question, attributable risk can be calculated as follows: Assuming that incidence among unexposed women is x, then incidence among exposed women should be 5x. Therefore, 5x-x = 4/5= 80%. x Ref : Park's Textbook of Preventive and Social Medicine; 18th edition; Page-69",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "ATTRIBUTABLE RISK signifies to what extent the incidence of any disease could be attributed to the risk factor in question.",
+      "Estimated by help of coho study.",
+      "In this question, attributable risk can be calculated as follows: Assuming that incidence among unexposed women is x, then incidence among exposed women should be 5x."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

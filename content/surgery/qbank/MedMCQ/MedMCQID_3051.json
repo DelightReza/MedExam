@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_3051",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 54 year old woman presents with complaints of abdominal fullness and early satiety. She denies a change in bowel habits and says that constipation is her normal state. A radiographic bowel series shows an \"apple core\" lesion in her sigmoid colon. Which of the following markers is expected to be elevated in this patient?",
+  "options": [
+    "Alpha-fetoprotein (AFP)",
+    "Carcinoembryonic antigen (CEA)",
+    "Human chorionic gonadotropin (hCG)",
+    "actate dehydrogenase (LDH)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CEA is a glycoprotein (200,000 daltons) that is found in the gastrointestinal mucosal cells and pancreatobiliary system secretions. It becomes elevated when breaks in the mucosal basement membrane occur due to tumor growth. Some other conditions can also cause elevations of CEA (e.g., cirrhosis, pancreatitis). The patient described above has colonic carcinoma, and the \"apple core\" lesion is the classic radiographic finding of this tumor. Although CEA is not used for screening because of the large number of false positives, it can be used to guide treatment in known cases. It returns to normal levels 30-45 days after tumor resection. If it begins to rise again, tumor recurrence is likely. AFP, or alpha-fetoprotein, is an alpha globulin (70,000 daltons) made by the liver and yolk sac of the human fetus.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "CEA is a glycoprotein (200,000 daltons) that is found in the gastrointestinal mucosal cells and pancreatobiliary system secretions.",
+      "It becomes elevated when breaks in the mucosal basement membrane occur due to tumor growth.",
+      "Some other conditions can also cause elevations of CEA (e.g., cirrhosis, pancreatitis)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

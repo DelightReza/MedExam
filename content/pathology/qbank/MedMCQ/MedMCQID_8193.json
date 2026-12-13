@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8193",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "cellular_pathology",
+  "topicName": "Cellular Pathology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study of peripheral blood smears shows that neutrophil nuclei of women have a Barr body, whereas those of men do not. The Barr body is an inactivated X chromosome. Which of the following forms of RNA is most likely to play a role in Barr body formation?",
+  "options": [
+    "lncRNA",
+    "mRNA",
+    "miRNA",
+    "siRNA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "There are forms of noncoding RNA that play a role in gene expression. Long noncoding RNA (lncRNA) segments greater than 200 nucleotides in length can bind to chromatin to restrict access of RNA polymerase to coding segments. The X chromosome transcribes XIST, a lncRNA that binds to and represses X chromosome expression. However, not all genes on the \"inactive\" X chromosome are switched off. The RNA transcribed from nuclear DNA that directs protein synthesis through translation is mRNA. MicroRNAs (miRNAs) are noncoding RNA sequences that inhibit the translation of mRNAs. Gene-silencing RNAs (small interfering RNAs ) have the same function as miRNAs, but they are produced synthetically for experimental purposes. Transfer RNA (tRNA) participates in the translation of mRNA to proteins by linking to specific amino acids.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cellular Pathology",
+    "keyPoints": [
+      "There are forms of noncoding RNA that play a role in gene expression.",
+      "Long noncoding RNA (lncRNA) segments greater than 200 nucleotides in length can bind to chromatin to restrict access of RNA polymerase to coding segments.",
+      "The X chromosome transcribes XIST, a lncRNA that binds to and represses X chromosome expression."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

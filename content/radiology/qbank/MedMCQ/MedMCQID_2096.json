@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2096",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ct_scan",
+  "topicName": "CT SCAN",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Investigation not useful in Multiple Myeloma",
+  "options": [
+    "CT SCAN",
+    "MRI",
+    "BONE SCAN",
+    "PET"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The Bone scan is a nuclear scan done using Tc99m-MDP and shows a hot spot in areas of osteoblastic activity. As Multiple myeloma has osteolytic metastasis, So bone scan is not sensitive for detecting these bone mets and usually appear as cold areas Multidetector CT (MDCT) is more sensitive in detecting Myeloma and a low-dose technique can be used to limit radiation to the patient",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CT SCAN",
+    "keyPoints": [
+      "The Bone scan is a nuclear scan done using Tc99m-MDP and shows a hot spot in areas of osteoblastic activity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

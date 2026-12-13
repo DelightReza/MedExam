@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3132",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiac_output",
+  "topicName": "Cardiac Output",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Peripheral resistance is inversely propoional to:",
+  "options": [
+    "Radius of the vessel",
+    "Viscosity of blood",
+    "Length of the vessel",
+    "Elasticity of the vessel wall"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Poiseuille-Hagen equation: (for the flow of a fluid in a rigid cylindrical tube) Q = P x (pr4/8el) Q = flow, P (or P1 - P2) = pressure difference between two points, r = radius of the tube, e = viscosity of the fluid, and l = length of the tube. By Ohm's law: Q = P/R; OR R = P/Q. {R = resistance} Thus, viscous resistance (R) can be given by combining the above two formula: R = (8el)/(pr4) Thus, viscous resistance is propoional to the viscosity (e) of the fluid and the length (l) of the tube. inversely propoional to the fouh power of the radius of the tube (blood vessel). Thus option A is correct.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiac Output",
+    "keyPoints": [
+      "By Ohm's law: Q = P/R; OR R = P/Q.",
+      "inversely propoional to the fouh power of the radius of the tube (blood vessel).",
+      "Thus option A is correct."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

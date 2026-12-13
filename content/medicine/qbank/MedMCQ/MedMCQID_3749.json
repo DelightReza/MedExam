@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_3749",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about chronic obstructive pulmonary disease (COPD)",
+  "options": [
+    "FEVI <30 of predicted value",
+    "FEV1/FVC<0.7",
+    "total lung capacity increased",
+    "All"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In COPD,airflow obstruction is demonstrated by spirometry in which the post- bronchodilator FEV1/FVC is less than 70%.The severity of COPD may be defined in relation to the post - bronchodilator FEV1 which is <30% predicted in very severe type.Measurement of lung volumes provides an assessment of hyperinflation.COPD is characterised by increase in residual volume,residual volume/total lung capacity ratio,and progressive hyperinflation(increased total lung capacity) late in the disease. source : Harrison 20 th edition.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "source : Harrison 20 th edition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

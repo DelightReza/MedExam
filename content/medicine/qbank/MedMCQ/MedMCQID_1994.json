@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_1994",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "haematology",
+  "topicName": "Haematology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "1718. A patient presents with increased serum ferritin, decreased TIBC, increased serum iron, % saturation increased. Most probable diagnosis is -",
+  "options": [
+    "Anemia of chronic disease",
+    "Sideroblastic anemia",
+    "Iron deficiency anemia",
+    "Thalassemia minor"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In the given case,serum iron is raised,which implies that it is not a iron deficiency anemia or anemia of chronic disorder(where serum iron is reduced) In sideroblastic anemia , serum ferritin levels are raised,marrow iron stores are raised,serum iron is usually raised with almost complete saturation of TIBC. The disorder has its pathogenesis in disturbed growth & maturation of erythroid precursors at the level of hematopoietic stem cell,probably due to reduced activity of the enzyme,ALA synthetase. Reference :Harsh mohan textbook of pathology sixth edition pg no 300.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Haematology",
+    "keyPoints": [
+      "The disorder has its pathogenesis in disturbed growth & maturation of erythroid precursors at the level of hematopoietic stem cell,probably due to reduced activity of the enzyme,ALA synthetase.",
+      "Reference :Harsh mohan textbook of pathology sixth edition pg no 300."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

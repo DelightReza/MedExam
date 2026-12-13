@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5639",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A women has 0.5 probability of having a baby with bih weight >= 3000 grams & 0.2 probability of having a baby with bih weight 2500-2999 grams. What is the probability that this women will have a baby with bih weight > 2.5 kilograms?",
+  "options": [
+    "0.6",
+    "0.7",
+    "0.1",
+    "1"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Probability is a chance that an event will occur and it lies b/w 0 to 1 (0-100%). For mutually exclusive events , probability is calculated by rule of addition P=P+P. For independent events, joint probability is calculated by rule of multiplication P=PxP. Given, probability of having a baby with bih weight >= 3000 grams; P= 0.5 probability of having a baby with bih weight 2500-2999 grams; P = 0.2 As these two events are mutually exclusive, probability of having a baby with Bw >2.5 kg; P is calculated by Rule of addition = 0.5+0.2 = 0.7",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "Probability is a chance that an event will occur and it lies b/w 0 to 1 (0-100%).",
+      "For mutually exclusive events , probability is calculated by rule of addition P=P+P.",
+      "For independent events, joint probability is calculated by rule of multiplication P=PxP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

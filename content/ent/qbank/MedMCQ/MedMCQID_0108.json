@@ -2,32 +2,34 @@
   "qid": "MedMCQID_ENT_0108",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "complications_of_chronic_otitis_media",
-  "topicName": "Complications of Chronic Otitis Media",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "CSOM with Picket fence fever is seen in",
+  "stem": "In conductive deafness of right ear, Weber's test will show?",
   "options": [
-    "Meningitis",
-    "Sigmoid Sinus Thrombosis",
-    "Brain Abscess",
-    "Extradural Abscess"
+    "Lateralised to right side",
+    "Lateralised to left side",
+    "Normal",
+    "Centralised"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Sigmoid sinus thrombosis/lateral sinus thrombosis is an inflammation of inner wall of lateral venous sinus with formation of an intra sinus thrombus It occurs as a complication of chronic suppuration of middle ear or acute coalescent mastoiditis, and cholesteatoma Picket fence fever temperature never comes back to normal baseline. Remittent fever. Complications of CSOM - Intra temporal Intracranial Mastoiditis Meningitis - m/c Petrositis Brain abscess Facial paralysis Extradural abscess Labyrinthitis Subdural abscess Lateral sinus thrombophlebitis Otitic hydrocephalus",
+  "explanationSummary": "In middle ear pathology usually there is conductive deafness. With a unilateral conductive hearing loss, the tone is perceived in the affected ear. With a unilateral sensorineural hearing loss, the tone is perceived in the unaffected ear.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Complications of Chronic Otitis Media",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Key answer: Sigmoid Sinus Thrombosis"
+      "In middle ear pathology usually there is conductive deafness.",
+      "With a unilateral conductive hearing loss, the tone is perceived in the affected ear.",
+      "With a unilateral sensorineural hearing loss, the tone is perceived in the unaffected ear."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

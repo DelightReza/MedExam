@@ -2,37 +2,39 @@
   "qid": "MedMCQID_SURGERY_0177",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#ExceptTrap"
   ],
-  "stem": "An obese 50-year-old woman undergoes a laparoscopic cholecystectomy. In the recovery room she is found to be hypotensive and tachycardic. Her arterial blood gases reveal a pH of 7.29, partial pressure of oxygen of 60 kPa, and partial pressure of CO2 of 54 kPa. The most likely cause of this woman's problem is",
+  "stem": "Which of the following is true of Wilson's disease all except -",
   "options": [
-    "Acute pulmonary embolism",
-    "CO2 absorption from induced pneumoperitoneum",
-    "Alveolar hypoventilation",
-    "Pulmonary edema"
+    "Autosomal recessive",
+    "Serum ceruloplasmin level < 20 mg/d1",
+    "Urinary coppor excretion < 100 microgram/c11",
+    "Zinc acetate is used as maintence therapy"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Because of the ease with which carbon dioxide diffuses across the alveolar membranes, the PaCO2 is a highly reliable indicator of alveolar ventilation. In this postoperative patient with respiratory acidosis and hypoxemia, the hypercarbia is diagnostic of alveolar hypoventilation. Acute hypoxemia can occur with pulmonary embolism, pulmonary edema, and significant atelectasis, but in all those situations the CO2 partial pressures should be normal or reduced as the patient hyperventilates to improve oxygenation. The absorption of gas from the peritoneal cavity may affect transiently the PaCO2 , but should have no effect on oxygenation.",
+  "explanationSummary": "Urinary copper excretion <100 microgram/di Symptomatic pts. of Wilson disease invariably have urine copper levels > 100 pg per day. Wilson disease is an autosomal recessive disorder caused by mutation in the ATP 7B gene (a copper transpoing ATPase) Diagnosis - The gold standard for diagnosis is Liver biopsy with quantitative copper assayQ. Other diagnostic tests used are ? - Serum ceruloplasmin levelQ - KF rings(2 - Urine copper excretiono - DNA Helpful-ye analysisQ Serum copper values have no diagnostic value, since they may be low, normal or elevated depending upon the stage of evolution of disease. Table : Useful Diagnostic Tests for Wilson Disease Test Normal Value Wilson Disease Serum 180-350 mg/L ceruloplasmin (18-35 mg/d1) * Low in 85% * Present in 99% KF rings Absent - If neurologic or psychiatric symptoms present.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Because of the ease with which carbon dioxide diffuses across the alveolar membranes, the PaCO2 is a highly reliable indicator of alveolar ventilation.",
-      "In this postoperative patient with respiratory acidosis and hypoxemia, the hypercarbia is diagnostic of alveolar hypoventilation.",
-      "The absorption of gas from the peritoneal cavity may affect transiently the PaCO2 , but should have no effect on oxygenation."
+      "Urinary copper excretion <100 microgram/di Symptomatic pts.",
+      "of Wilson disease invariably have urine copper levels > 100 pg per day.",
+      "Other diagnostic tests used are ?"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0838",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Cholinesterase metabolizes following except –",
+  "options": [
+    "Tetracaine",
+    "Procaine",
+    "Acetylcholine",
+    "Bupivacaine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Ester local anesthetics (like procaine & tetracaine) are metabolized by cholinesterase (pseudocholinesterase). Amide local anesthetics (Bupivacaine) are metabolized in liver (not by pseudocholinesterase). Acetylcholine is metabolized by cholinesterase (acetylcholinesterase).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Ester local anesthetics (like procaine & tetracaine) are metabolized by cholinesterase (pseudocholinesterase).",
+      "Amide local anesthetics (Bupivacaine) are metabolized in liver (not by pseudocholinesterase).",
+      "Acetylcholine is metabolized by cholinesterase (acetylcholinesterase)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5829",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a person has a hea rate of 70 beats/min, a left ventricular end diastolic volume of 100 ml, and an ejectionfraction of 0.50, then the cardiac output is",
+  "options": [
+    "3.0 liters/ min",
+    "3.5 liters/ min",
+    "4.0 liters/min",
+    "4.5 liters/ min"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Cardiac output = hea rate x stroke volume. The ejection fraction = stroke volume/left ventricular end- diastolic volume (LVEDV). Therefore, stroke volume ejection fraction x L VEDV, or 0.50 x 100 ml = 50 nit Cardiac output = 50 ml x 70 beats/mm = 3500 mI/minute, or 3.5 liters/mm.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Cardiac output = hea rate x stroke volume.",
+      "The ejection fraction = stroke volume/left ventricular end- diastolic volume (LVEDV).",
+      "Therefore, stroke volume ejection fraction x L VEDV, or 0.50 x 100 ml = 50 nit Cardiac output = 50 ml x 70 beats/mm = 3500 mI/minute, or 3.5 liters/mm."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

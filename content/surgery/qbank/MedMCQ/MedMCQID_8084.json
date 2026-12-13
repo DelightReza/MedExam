@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8084",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient in the surgical ICU is in septic shock after surgery for perforated diverticulitis. His temperature is 102.3degF and his heart rate is 120 bpm. He is requiring dopamine for BP support. Which of the following drugs would be appropriate for use in this situation?",
+  "options": [
+    "Recombinant activated protein C",
+    "Antitumor necrosis factor (TNF) antibody",
+    "Interleukin-1 (IL-1) receptor antagonist",
+    "Antiendotoxin antibody"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Recombinant activated protein C (drotrecogin) was shown to reduce mortality in severe septic shock, but not mild septic shock. The major side effect of recombinant activated protein C is bleeding. Anti-TNF antibody, IL-1 receptor antagonist, and antiendotoxin antibody have failed to change outcomes in randomized, prospective trials. Sodium nitroprusside is a vasodilator and would worsen septic shock.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Recombinant activated protein C (drotrecogin) was shown to reduce mortality in severe septic shock, but not mild septic shock.",
+      "The major side effect of recombinant activated protein C is bleeding.",
+      "Anti-TNF antibody, IL-1 receptor antagonist, and antiendotoxin antibody have failed to change outcomes in randomized, prospective trials."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_2652",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "If specificity of test increases ?",
+  "options": [
+    "Low false negative",
+    "Low true negative",
+    "More false positive",
+    "More false negative"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "More false negative High sensitivity gives large no. of false positives High specificity gives large no. of false negatives. Remember If a population has more false positive cases :? Screening test is more sensitive Positive predictive value of the test is low Prevalence of disease is low If a poulation has more false negative cases Screenign test is more specific Negative predictive value of the test is low",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "More false negative High sensitivity gives large no.",
+      "of false positives High specificity gives large no.",
+      "Remember If a population has more false positive cases :?"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

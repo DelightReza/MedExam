@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2189",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "communicable_diseases",
+  "topicName": "Communicable diseases",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a community with one lakh population , 20,000 slides were examined in a paicular year. Out of these, 100 were positive for malarial parasite. What is the Annual Parasite Incidence (API) in this community ?",
+  "options": [
+    "5",
+    "2",
+    "1",
+    "0.5"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "<p> Annual parasite incidence(API)= (Confirmed cases during one year/population under surveillance)*1000. Here,API=(100/100000)*1000 =1. Reference:Park&;s textbook of preventive and social medicine,K.Park,23rd edition,page no:261. <\\p>",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Communicable diseases",
+    "keyPoints": [
+      "<p> Annual parasite incidence(API)= (Confirmed cases during one year/population under surveillance)*1000.",
+      "Here,API=(100/100000)*1000 =1.",
+      "Reference:Park&;s textbook of preventive and social medicine,K.Park,23rd edition,page no:261."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

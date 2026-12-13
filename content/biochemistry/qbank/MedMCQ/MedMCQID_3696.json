@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3696",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In all of these pathways ATP is produced, EXCEPT:",
+  "options": [
+    "Urea cycle",
+    "Electron transpo chain",
+    "TCA cycle",
+    "Anaerobic glycolysis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The urea cycle utilises 4 ATPs. 2 ATPs are needed to make carbamoyl phosphate, one is needed to make argininosuccinate and one is needed to restore AMP to ATP. Thus urea cycle does not produce ATP it only utilises ATP. The net yield of ATP from anaerobic glycolysis is 2. TCA cycle generate 3 NADH2, 2 FADH2 and 1 GTP. Hence, each TCA cycle yields 12 ATP molecules. As two acetyl CoA molecules are generated from each glucose this cycle occur twice yielding 24 ATP molecules. Complete oxidation of glucose glycolysis, pyruvate dehydrogenase, Krebs cycle, and the oxidative phosphorylation pathway yields 38 ATP. Since two ATPs were used during stage I reactions of glycolysis the net yield is 36 ATP. Ref: Textbook of Medical Biochemistry,3e By Dinesh Puri PAGE 175. Essentials of Biochemistry By Pankaja Naik Page 233.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The urea cycle utilises 4 ATPs.",
+      "2 ATPs are needed to make carbamoyl phosphate, one is needed to make argininosuccinate and one is needed to restore AMP to ATP.",
+      "Thus urea cycle does not produce ATP it only utilises ATP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

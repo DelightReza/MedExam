@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PHARMACOLOGY_0093",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following drugs is a P-glycoprotein inducer?",
+  "stem": "The process by which the amount of a drug in the body decreases after administration, but before entering the systemic circulation is called:",
   "options": [
-    "Azithromycin",
-    "Ketoconazole",
-    "Itraconazole",
-    "Rifampicin"
+    "Excretion",
+    "First pass effect",
+    "First order elimination",
+    "Metabolism"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. RifampicinRifampicin induces the isoenqymes CYP3A4, 2C8, 2C9, 2CI9, 286, and the transpoer P-glycoprotein. When coadministeredwith drugs that are substrates of the same enzymes, their metabolism may be accelerated resulting in lowerconcentration and less efficacy.Inducer-AmprenavirClotrimazoleDexamethasoneIndinavirMorphineNelfinavirPhenothiazineRetinoic acidRifampinRitonavirSaquinavirSt John's wo",
+  "explanationSummary": "Reduction in the amount of drug before it enters the systemic circulation is called first pass metabolism (also known as first pass effect) whereas, if the amount of drug decreases after entry into the systemic circulation, it is called elimination. Latter includes excretion and metabolism.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "RifampicinRifampicin induces the isoenqymes CYP3A4, 2C8, 2C9, 2CI9, 286, and the transpoer P-glycoprotein."
+      "Latter includes excretion and metabolism."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4392",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following diseases or conditions predisposes a patient to acetaminophen toxicity?",
+  "options": [
+    "Type 1 diabetes",
+    "Type 2 diabetes",
+    "Alcoholism",
+    "Pernicious anemia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The enzyme that produces the toxic NAPQI, CYP2E1, is induced by alcohol. Diabetes (either type 1 or type 2) will not lead to an induction of CYP2E1, nor will pernicious anemia (intrinsic factor deficiency) or obesity (in the absence of alcoholism). Chronic alcoholics have a reduced tolerance for acetaminophen because of the induction of the MEOS, which results in increased levels of CYPE21.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "The enzyme that produces the toxic NAPQI, CYP2E1, is induced by alcohol.",
+      "Diabetes (either type 1 or type 2) will not lead to an induction of CYP2E1, nor will pernicious anemia (intrinsic factor deficiency) or obesity (in the absence of alcoholism).",
+      "Chronic alcoholics have a reduced tolerance for acetaminophen because of the induction of the MEOS, which results in increased levels of CYPE21."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

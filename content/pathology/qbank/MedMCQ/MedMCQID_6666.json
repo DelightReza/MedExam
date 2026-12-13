@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6666",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Specific stain for myeloblasts is:",
+  "options": [
+    "Sudan black",
+    "PAS",
+    "Myeloperoxidase (MPO)",
+    "LAP"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Lymphoblast: PAS positive. Myeloblast: Sudan black, myeloperoxidase and non-specific esterase. “MPO is specific for myeloid differentiation. Sudan Black B reactivity is similar to MPO in myeloblasts and monoblasts. The specificity of Sudan Black is less than MPO.”",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Lymphoblast: PAS positive.",
+      "Myeloblast: Sudan black, myeloperoxidase and non-specific esterase.",
+      "“MPO is specific for myeloid differentiation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

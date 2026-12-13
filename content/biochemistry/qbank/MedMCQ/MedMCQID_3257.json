@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3257",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "GTP is required by which of the following steps in protein synthesis?",
+  "options": [
+    "Aminoacyl--tRNA synthetase activation of amino acids",
+    "Attachment of mRNA to ribosomes",
+    "Attachment of ribosomes to endoplasmic reticulum",
+    "Translocation of tRNA--nascent protein complex from A toP sites"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "he entry of the aminoacyl-tRNA into the A site results in the hydrolysis of one GTP to GDP. Translocation of the newly formed peptidyl-tRNA in the A site into the P site by EF 2 similarly results in hydrolysis of GTP to GDP and phosphate. Thus, the energy requirements for the formation of one peptide bond include the equivalent of the hydrolysis of two ATP molecules to ADP and of two GTP molecules to GDP, or the hydrolysis of four high-energy phosphate bonds. Ref: Weil P. (2011). Chapter 37. Protein Synthesis & the Genetic Code. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds),Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "he entry of the aminoacyl-tRNA into the A site results in the hydrolysis of one GTP to GDP.",
+      "Translocation of the newly formed peptidyl-tRNA in the A site into the P site by EF 2 similarly results in hydrolysis of GTP to GDP and phosphate.",
+      "Protein Synthesis & the Genetic Code."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

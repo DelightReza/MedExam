@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10184",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Apatient with HIV disease is on Highly Active Anti- Retroviral Therapy (HAA). He develops tuberculosis. Which one of the following anti- tubercular drugs interferes with HAA ?",
+  "options": [
+    "Isoniazid",
+    "Ethambutol",
+    "Pyrazinamide",
+    "Rifampicin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Rifampin is a microsomal enzyme inducer-increases several CYP450 isoenzymes, including CYP3A4, CYP2D6, CYP1A2 and CYP2C subfamily. It thus enhances its own metabolism as well as that of many drugs including warfarin, oral contraceptives, coicosteroids, sulfonylureas, digitoxin, steroids, HIVprotease inhibitors, non-nucleoside reverse transcriptase inhibitors (NNis), theophylline, metoprolol, fluconazole, ketoconazole, etc. Contraceptive failures have occurred: switch over to an oral contraceptive containing higher dose (50 pg) of estrogen or use alternative method of contraception. (Essentials of medical pharmacology, K.D Tripathi, page 741)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Rifampin is a microsomal enzyme inducer-increases several CYP450 isoenzymes, including CYP3A4, CYP2D6, CYP1A2 and CYP2C subfamily.",
+      "Contraceptive failures have occurred: switch over to an oral contraceptive containing higher dose (50 pg) of estrogen or use alternative method of contraception.",
+      "(Essentials of medical pharmacology, K.D Tripathi, page 741)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

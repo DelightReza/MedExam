@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6158",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "cellular_pathology",
+  "topicName": "Cellular Pathology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A tissue preparation is experimentally subjected to a hypoxic environment. The cells in this tissue begin to swell, and chromatin begins to clump in cell nuclei. ATPases are activated, and ATP production decreases. Which of the following ions accumulating in mitochondria and the cytosol contributes most to these findings and to eventual cell death?",
+  "options": [
+    "Ca2+",
+    "Cl-",
+    "HCO3-",
+    "K+"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Irreversible cellular injury is likely to occur when cytoplasmic calcium increases. Calcium can enter cells and also accumulate in mitochondria and endoplasmic reticulum. The excess calcium activates ATPases, phospholipases, proteases, and endonucleases, which injure cell components. Mitochondrial permeability is increased to release cytochrome c, which activates caspases leading to apoptosis. Of the other ions listed, sodium enters the cell, while potassium diffuses out when the sodium pump fails as ATP levels fall; but this is potentially reversible.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cellular Pathology",
+    "keyPoints": [
+      "Irreversible cellular injury is likely to occur when cytoplasmic calcium increases.",
+      "Calcium can enter cells and also accumulate in mitochondria and endoplasmic reticulum.",
+      "The excess calcium activates ATPases, phospholipases, proteases, and endonucleases, which injure cell components."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

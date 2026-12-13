@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7626",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42 year old man has recurrent duodenal ulceration with bleeding despite omeprazole therapy use. H. pylori serology has been negative on three occasions. An abnormality is noticed on imaging of his pancreas. What other health problems might this man have?",
+  "options": [
+    "Marfan's syndrome",
+    "Phaeochromocytoma",
+    "Medullary thyroid cancer",
+    "Pituitary adenoma"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This man gives a history of acute pancreatitis, probably secondary to alcohol, and now presents with ascites. His liver function tests show a normal liver synthetic function (bilirubin and INR), which makes portal hypertension due to chronic liver disease an unlikely cause of the ascites. Ruptured pancreatic pseudocyst is a recognised complication of acute pancreatitis and leads to an elevated ascitic fluid amylase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "This man gives a history of acute pancreatitis, probably secondary to alcohol, and now presents with ascites.",
+      "His liver function tests show a normal liver synthetic function (bilirubin and INR), which makes portal hypertension due to chronic liver disease an unlikely cause of the ascites.",
+      "Ruptured pancreatic pseudocyst is a recognised complication of acute pancreatitis and leads to an elevated ascitic fluid amylase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

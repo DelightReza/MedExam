@@ -2,7 +2,7 @@
   "qid": "MedMCQID_RADIOLOGY_0117",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
@@ -13,22 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "For cephalometric projection, what should be the distance between source and the subject?",
+  "stem": "Ionoising radiation most sensitive in – a) Hypoxiab) S phagec) G2M phased) Activating cell",
   "options": [
-    "5 feet",
-    "6 feet",
-    "7 feet",
-    "9 feet"
+    "ac",
+    "cd",
+    "ad",
+    "bc"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Distance between source and the subject = 5 feet. Distance between film and the subject = 15 cm.",
+  "explanationSummary": "Cells that are rapidly growing and dividing are radiosensitive. G2M phase is most radiosensitive.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Distance between source and the subject = 5 feet.",
-      "Distance between film and the subject = 15 cm."
+      "Cells that are rapidly growing and dividing are radiosensitive.",
+      "G2M phase is most radiosensitive."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

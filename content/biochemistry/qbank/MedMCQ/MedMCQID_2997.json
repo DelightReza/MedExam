@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2997",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "transcription",
+  "topicName": "Transcription",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following eukaryotic transcription factor recognises the promoter?",
+  "options": [
+    "Rho",
+    "Pribnow box",
+    "Sigma",
+    "TFIID"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "= TFIID (option d) TFII is the transcription factor for RNA Polymerase II in eukaryotes. TFIID is required for initiation at promoters lacking the TATA box. = Sigma factor (option c) Recognizes the Pribnow box in Prokaryotes. It forms a complex with RNA polymerase (a2bb 'w) to form the holoenzyme. Different types of subunits recognize different promoters. = Rho (option a)- Help in transcription termination in prokaryotes can be either rho factor or rho GTPase. Rho factor Rho family of GTPases ATP-dependent hexameric helicase Involved in vesicular trafficking = Pribnow box (option b) is the consensus sequence of six nucleotides (TATAAT) that forms the prokaryoticpromoter.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Transcription",
+    "keyPoints": [
+      "= TFIID (option d) TFII is the transcription factor for RNA Polymerase II in eukaryotes.",
+      "TFIID is required for initiation at promoters lacking the TATA box.",
+      "= Sigma factor (option c) Recognizes the Pribnow box in Prokaryotes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

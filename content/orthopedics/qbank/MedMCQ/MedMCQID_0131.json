@@ -2,32 +2,33 @@
   "qid": "MedMCQID_ORTHOPEDICS_0131",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "thigh_knee_leg_foot_ankle_injuries",
-  "topicName": "Thigh, Knee,Leg,Foot & Ankle injuries",
+  "topicId": "orthopedics_high_yield",
+  "topicName": "Orthopedics High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Insal-Salvati index is used for",
+  "stem": "False about nerve entrapment syndromes",
   "options": [
-    "Olecranon",
-    "Patella",
-    "Talus",
-    "Scaphoid"
+    "Guyon's canal syndrome - ulnar nerve",
+    "Cubital tunnel syndrome - ulnar nerve",
+    "Cheiralgia paresthetica - femoral nerve",
+    "Tarsal tunnel syndrome - posterior tibial nerve"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "a-length of patellar ligament b-length of patella INSAL-SALVATI index=a/b Normal range is 0.8 -1.2 If ratio increases it suggests patella is at a higher level-PATELLA ALTA If ratio decreases it suggests patella is at a lower level -PATELLA BAHA ref:apley's 9th edition pg no.565",
+  "explanationSummary": "Nerve entrapment syndromes Carpal tunnel syndrome - Median nerve Cubital tunnel syndrome - Ulnar nerve Guyon's canal syndrome - Ulnar nerve Pyriformis syndrome - Sciatic nerve Meralgia Paresthetica - Lateral cutaneous nerve of thigh Cheiralgia Paresthetic - Superficial Radial nerve Tarsal tunnel syndrome - Posterior tibial nerve",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Thigh, Knee,Leg,Foot & Ankle injuries",
+    "title": "Orthopedics High-Yield",
     "keyPoints": [
-      "Key answer: Patella"
+      "Key answer: Cheiralgia paresthetica - femoral nerve"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

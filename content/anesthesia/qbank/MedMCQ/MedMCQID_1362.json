@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1362",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a typical blood gas analyser",
+  "options": [
+    "Oxygen tension will be overstimulated in hypothermia",
+    "pH is a derived measurement",
+    "Standard bicarbonate can be used to indicate the respiratory component",
+    "The oxygen tension can be measured using Clarke electrode."
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Oxygen tension falls with hypothermia. The pH electrode directly measure pH. The standard bicarbonate measured in sample titrated to pCO2 of 5.3 kPa, which eliminates respiratory component.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Oxygen tension falls with hypothermia.",
+      "The pH electrode directly measure pH.",
+      "The standard bicarbonate measured in sample titrated to pCO2 of 5.3 kPa, which eliminates respiratory component."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

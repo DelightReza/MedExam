@@ -2,34 +2,33 @@
   "qid": "MedMCQID_MICROBIOLOGY_0059",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Lipoarabinomannan (LAM) assay in urine is used for screening of?",
+  "stem": "All parasites are in hepatocytes Except ?",
   "options": [
-    "Mycobacterium tuberculosis",
-    "Pneumocystis jirovecii",
-    "Histoplasm capsulatum",
-    "Cryptococcus neoformans"
+    "Toxoplasma",
+    "P. falciparium",
+    "Leishmania",
+    "Babesia"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Lipoarabinomannan (LAM) is a virulence factor for Mycobacterium tuberculosis. It prevents phagolysosomal fusion. It is secreted in urine so can be used for screening purposes.",
+  "explanationSummary": "Answer- D. Babesia* Babesia is an parasite which parasitizes RBCs like Plasmodium* visceral leishmaniasis is an infection in hepatocytes ,* Malaria especially with Plasmodium falciparum hepatomegaly can develop early and subsides with treatment.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Lipoarabinomannan (LAM) is a virulence factor for Mycobacterium tuberculosis.",
-      "It prevents phagolysosomal fusion.",
-      "It is secreted in urine so can be used for screening purposes."
+      "Key answer: Babesia"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

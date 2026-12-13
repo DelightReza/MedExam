@@ -2,35 +2,36 @@
   "qid": "MedMCQID_SURGERY_0054",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not a cause of clubfoot in newborns?",
+  "stem": "A patient presents to the ER after a A with multiple rib injuries. He is conscious, speaking single words.RR= 40/ minute, BP= 90/40mm Hg. What is the next immediate step in management?",
   "options": [
-    "CTEV",
-    "Ahogryposis multiplex cngenita",
-    "Polio",
-    "Spina bifida"
+    "Intubate the patient",
+    "Urgent fluid infusion",
+    "Chest X- ray",
+    "Needle inseion in 2nd ICS"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. PolioEtiology of club footIdiopathic (MC) or CTEVSecondary club foot:Neurological disorders and neural tube defects (myelomeningocele, spinal dysraphism)Paralytic disorders as spina bifida, myelodysplasia and Freidreich's ataxiaAhrogryposis multiplex congenitaLarsen syndromeFreeman-Sheldon (Mobius) syndromeDiastrophic dwarfismSacral agenesis, tibial deficiency, constriction rings and amniotic bandsFetal alcohol syndromeDown's syndromeLarsen syndrome",
+  "explanationSummary": "Answer- D. Needle inseion in 2nd ICSThis is a case of pneumothorax. Although the new ATLS update is 5th intercostal space in mid axillary line but in this question we will go with a time tested method of needle in the 2nd ICS.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Polio"
+      "Needle inseion in 2nd ICSThis is a case of pneumothorax.",
+      "Although the new ATLS update is 5th intercostal space in mid axillary line but in this question we will go with a time tested method of needle in the 2nd ICS."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

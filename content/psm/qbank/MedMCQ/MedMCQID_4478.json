@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4478",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Test used to compare two qualitative data is -",
+  "options": [
+    "Paired T-test",
+    "Unpaired T-test",
+    "Chi-square test",
+    "AVOVA"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Chi-square test Commonly used Statistical tests Data || | Qualitative(Proportions, percentage, fractions) Quantitative(mean & SD. of BP, Sugar, cholesterol etc) | | | || |Large sample size < 20% of cells have expected value below 5Small sample size > 20% of cells have expected values below 5Two sample group comparisonMore than 2 sample groups ||||||||||||||||||||||||||||| | |Sample is smallSample is large (n > 30)|||||Chi-squaretest Fisher's exact testStudent't-test' Z-testANOVA",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "Chi-square test Commonly used Statistical tests Data || | Qualitative(Proportions, percentage, fractions) Quantitative(mean & SD."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

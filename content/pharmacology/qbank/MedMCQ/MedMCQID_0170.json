@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0170",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "anesthesia",
-  "topicName": "Anesthesia",
+  "topicId": "central_nervous_system",
+  "topicName": "Central Nervous system",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "HARD",
@@ -14,21 +14,23 @@
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "All statements are true except remifentanil is true except",
+  "stem": "All of the following can be used to treat alcohol dependence except",
   "options": [
-    "Useful for sho painful procedures",
-    "Metabolized by plasma esterases",
-    "Equipotent as fentanyl",
-    "Long acting anesthetic"
+    "Naltrexone",
+    "Acamprosate",
+    "Flumazenil",
+    "Disulfiram"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Refer Goodman Gilman 11/e p 572 Remifentanil is shoest acting opioid due to its metabolism by plasma esterases Due to its sho duration of action, it is indicated for sho term painful procedures Intravenous bolus dosing is not practical Potency is equal to fentanyl",
+  "explanationSummary": "Naltrexone is orally effective opiod antagonist useful in alcohol withdrawal. Acamprosate an NMDA receptor antagonist is useful in preventing relapse. Disulfiram is used to make alcohol consumption an unpleasant experience. It inhibit the enzyme aldehyde dehydrogenase. Ref: KD Tripathi 8th ed.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anesthesia",
+    "title": "Central Nervous system",
     "keyPoints": [
-      "Key answer: Long acting anesthetic"
+      "Naltrexone is orally effective opiod antagonist useful in alcohol withdrawal.",
+      "Acamprosate an NMDA receptor antagonist is useful in preventing relapse.",
+      "Disulfiram is used to make alcohol consumption an unpleasant experience."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

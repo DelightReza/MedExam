@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0650",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An investigator finds out that 5 independent factors influence the occurrence of a disease. Comparison of multiple factors that are responsible for the disease can be assessed by:",
+  "options": [
+    "ANOVA",
+    "Multiple linear regression",
+    "Chi-square test",
+    "Multiple logistic regression"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ANOVA: Analysis of variance is a parametric test used for polyotomous independent variable Chi-square test: is non-parametric test used for testing association between 2 or more qualitative variables Multiple linear regression: Is used if the target variables are dimensional having multiple possible values Multiple logistic regression: Is used if the target variables are binary having only two possible values In the given question, the investigator finds out that 5 independent factors influence the occurrence of a disease. So to compare these 5 factors one should use multiple logistic regressions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "So to compare these 5 factors one should use multiple logistic regressions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

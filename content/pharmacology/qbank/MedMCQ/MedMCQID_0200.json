@@ -2,35 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0200",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "anti_fungal_drugs",
-  "topicName": "Anti-Fungal Drugs",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#DrugOfChoice"
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following statements about fluconazole is most accurate?",
+  "stem": "All of the following cephalosporins have good activity against Pseudomonas aeruginosa EXCEPT :",
   "options": [
-    "It is highly effective in the treatment of aspergillosis",
-    "It does not penetrate the blood-brain barrier",
-    "Its oral bioavailability is less than that of ketoconazole",
-    "It inhibits demethylation of lanosterol"
+    "Cefadroxil",
+    "Cefepime",
+    "Cefoperazone",
+    "Ceftazidime"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "* Fluconazole (Azoles) act by inhibiting the enzyme lanosterol-14-a-demethylase resulting in reduced ergosterol synthesis. * It has very good CNS penetration and oral bioavailability. * It is not very effective against aspergillosis (voriconazole is the drug of choice).",
+  "explanationSummary": "First generation cephalosporins like cefadroxil are mainly effective against gram +ve organisms and possess little activity against Pseudomonas.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anti-Fungal Drugs",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "* Fluconazole (Azoles) act by inhibiting the enzyme lanosterol-14-a-demethylase resulting in reduced ergosterol synthesis.",
-      "* It has very good CNS penetration and oral bioavailability.",
-      "* It is not very effective against aspergillosis (voriconazole is the drug of choice)."
+      "First generation cephalosporins like cefadroxil are mainly effective against gram +ve organisms and possess little activity against Pseudomonas."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,36 +2,36 @@
   "qid": "MedMCQID_SURGERY_0200",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 70 - year old male presents with a C/O fatigue & jaundice. There is no H/O alcohol or liver disease. The liver and spleen are nonpalpable. He has a normocytic, normochromic anemia. The first step in evaluation of this patient is",
+  "stem": "If GCS score is 8, head injury is classified as:",
   "options": [
-    "CT scan of the abdomen",
-    "Hepatitis profile",
-    "LFT",
-    "Abdominal ultrasound"
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Very severe"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The first step in evaluating patient with asymptomatic jaundice is to determine whether the increased bilirubin, as evidenced by scleral icterus, is conjugated or unconjugated hyperbilirubinemia. Patients with unconjugated hyperbilirubinemia do not have bilirubin in their urine because unconjugated bilirubin (bound to albumin) is not excreted in the urine; these patients usually have either hemolysis or an enzyme deficiency in the path way for excretion of bilirubin. Conjugated hyperbilirubinemia suggests liver dysfunction and requires fuher assessment",
+  "explanationSummary": "Head injury can be classified as mild, moderate, or severe. For patients with a history of head trauma, classification is as follows: severe head injury if the GCS score is 3 to 8, moderate head injury if the GCS score is 9 to 12, and mild head injury if the GCS score is 13 to 15. Ref: Schwaz's principle of surgery 9th edition, chapter 42.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "The first step in evaluating patient with asymptomatic jaundice is to determine whether the increased bilirubin, as evidenced by scleral icterus, is conjugated or unconjugated hyperbilirubinemia.",
-      "Conjugated hyperbilirubinemia suggests liver dysfunction and requires fuher assessment"
+      "Head injury can be classified as mild, moderate, or severe.",
+      "Ref: Schwaz's principle of surgery 9th edition, chapter 42."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

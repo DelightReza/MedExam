@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3218",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "sensitivity_specificity_ppv_npv",
+  "topicName": "Sensitivity, Specificity, PPV, NPV",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If Two screening tests are used in Series, then there will be",
+  "options": [
+    "Increased sensitivity and decreased specificity",
+    "Increased specificity and decreased sensitivity",
+    "Increased sensitivity and increased specificity",
+    "Decreased sensitivity and decreased specificity"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Screening tests in series: A population is subjected to one screening test followed by a second screening test ; 2nd screening test is applied only in those in which the 1st screening test is positive. - In this, Combined values of Sensitivity decreases Specificity increases PPV increases NPV decreases",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sensitivity, Specificity, PPV, NPV",
+    "keyPoints": [
+      "- In this, Combined values of Sensitivity decreases Specificity increases PPV increases NPV decreases"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

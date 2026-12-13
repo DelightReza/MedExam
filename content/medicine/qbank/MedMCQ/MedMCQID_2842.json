@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_2842",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "hepatitis",
+  "topicName": "Hepatitis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35-year-old male patient presented with history of jaundice for 15 days. The onset was preceded by a prodromal illness. His serum tested positive for HbsAg. A clinical diagnosis of acute hepatitis B was made. What should be the next best confirmatory investigation?",
+  "options": [
+    "Anti-HbeAg antibody",
+    "Hbe antigen",
+    "Anti-Hbe IgM antibody",
+    "Anti-HbsAg antibody"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Since IgM anti-HBcAg is not given in the choices, HBeAg, appears concurrently with or sholy after HBsAg. Its appearance coincides with high levels of virus replication & reflects presence of circulating intact virions and detectable HBV DNA In self-limited HBV infections, HBeAg becomes undetectable sholy after peak elevations in aminotransferase activity, before the disappearance of HBsAg, and anti-HBe then becomes detectable, coinciding with a period of relatively lower infectivity. Its principal clinical usefulness is as an indicator of relative infectivity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hepatitis",
+    "keyPoints": [
+      "Since IgM anti-HBcAg is not given in the choices, HBeAg, appears concurrently with or sholy after HBsAg.",
+      "Its principal clinical usefulness is as an indicator of relative infectivity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

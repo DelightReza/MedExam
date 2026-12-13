@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0225",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In Cone Beam Radiography, raw digital data for reconstruction is obtained from:",
+  "options": [
+    "120 exposures / projections",
+    "240 exposures / projections",
+    "360 exposures / projections",
+    "480 exposures / projections"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "All computed tomographic (CT) scanners consist of an X-ray source and detector mounted on a rotating gantry. During rotation of the gantry, the X-ray source produces radiation, while the receptor records the residual X-rays after attenuation by the patient’s tissues. These recordings constitute the “raw data” that is reconstructed by a computer algorithm to generate cross-sectional images. The basic component of these grayscale images is the picture element (pixel) values. The grayscale value or intensity of each pixel is related to the intensity of the photons incident on the detector. Although providing similar images, CBCT imaging represents a separate evolutionary arm to CT imaging employing multidetector computed tomographic (MDCT) imaging equipment.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "All computed tomographic (CT) scanners consist of an X-ray source and detector mounted on a rotating gantry.",
+      "During rotation of the gantry, the X-ray source produces radiation, while the receptor records the residual X-rays after attenuation by the patient’s tissues.",
+      "These recordings constitute the “raw data” that is reconstructed by a computer algorithm to generate cross-sectional images."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

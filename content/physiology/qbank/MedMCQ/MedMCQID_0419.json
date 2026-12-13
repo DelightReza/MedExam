@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0419",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In muscle cells, resting membrane potential is equal to the isoelectric potential of",
+  "options": [
+    "Na+",
+    "Cl-",
+    "K+",
+    "Mg++"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The isoelectric potential of Cl- is -70mV and of K+ is -90mV. According to ‘Ganong’ and ‘Principles of Medical Physiology’, the actual measured RMP of a nerve fibre is -70mV rather than the calculated value of -90mV. So in nerve fibres, the RMP is equal to or closer to the isoelectric potential of Cl-. Whereas in muscle cells, the RMP is -90mV, which is equal to the isoelectric potential of K+.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The isoelectric potential of Cl- is -70mV and of K+ is -90mV.",
+      "According to ‘Ganong’ and ‘Principles of Medical Physiology’, the actual measured RMP of a nerve fibre is -70mV rather than the calculated value of -90mV.",
+      "So in nerve fibres, the RMP is equal to or closer to the isoelectric potential of Cl-."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

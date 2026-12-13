@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1742",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "To improve contrast of an X-ray film in a morbidly obese patient, what should be done?",
+  "options": [
+    "Increase KVP",
+    "Increase MAS",
+    "Decrease KVP",
+    "Decrease MAS"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Contrast depends on Kvp, Current and exposure time. Contrast can be improved mainly by decreasing kVp. To improve contrast either decrease kVp or increase mAs. In morbidly obese patients, Kvp cannot be decreased as it determines the penetration, so Increasing mAs is a better answer here.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "Contrast depends on Kvp, Current and exposure time.",
+      "Contrast can be improved mainly by decreasing kVp.",
+      "To improve contrast either decrease kVp or increase mAs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

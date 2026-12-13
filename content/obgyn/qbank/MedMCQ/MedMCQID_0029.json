@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OBGYN_0029",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "16 year girl, Not sexually active, came for vaccination against cervical cancer. Which vaccine to be given",
+  "stem": "The one measurement of fetal maturity that is not affected by a 'bloody tap' during amniocentesis is:",
   "options": [
-    "Gardasil",
-    "Rubavac",
-    "Biovac",
-    "Tdap"
+    "L/S ratio",
+    "Phosphatidyl glycerol",
+    "α-fetoprotein",
+    "Bilirubin as a measured by DOD 450"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Quadrivalent Gardasil and the bivalent Cervarix against HPV subtypes 16 and 18. 97% to 100% efficacy for preventing cervical intraepithelial neoplasia (C1N) grades 2 and 3 caused by HPV 16 or 18 in females who were not previously infected However, efficacy was only 44% in those who were infected prior to vaccination. A third HPV vaccine, Gardasil-9, an additional five high-risk subtypes (HPV 31/33/45/52/58)",
+  "explanationSummary": "The best test to detect fetal lung maturity in diabetic mothers is presence of phophatidyl glycerol (PG) in amniotic fluid. If PG is present in amniotic fluid fetal lungs are considered mature and vice versa.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Quadrivalent Gardasil and the bivalent Cervarix against HPV subtypes 16 and 18.",
-      "A third HPV vaccine, Gardasil-9, an additional five high-risk subtypes (HPV 31/33/45/52/58)"
+      "The best test to detect fetal lung maturity in diabetic mothers is presence of phophatidyl glycerol (PG) in amniotic fluid.",
+      "If PG is present in amniotic fluid fetal lungs are considered mature and vice versa."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0654",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ultrasound",
+  "topicName": "ULTRASOUND",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Pulse echo principle is used by which modality?",
+  "options": [
+    "USG",
+    "CT",
+    "X-ray",
+    "MRI"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Pulse Echo Technique is used in Ultrasound, which sho-duration Ultrasound pulses are transmitted into the region to be studied, and Echo signals resulting from scattering and reflection are detected and displayed. The depth of a reflective structure is inferred from the delay between pulse transmission and echo reception. CT scan is based on Linear Attenuation of X Rays. MRI is based on Gyromagnetic propey of H+ ions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ULTRASOUND",
+    "keyPoints": [
+      "The depth of a reflective structure is inferred from the delay between pulse transmission and echo reception.",
+      "CT scan is based on Linear Attenuation of X Rays.",
+      "MRI is based on Gyromagnetic propey of H+ ions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

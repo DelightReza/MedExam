@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0887",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following statements is NOT TRUE about NSAIDs?",
+  "options": [
+    "Acetyl salicylic acid is an irreversible inhibitor of COX enzyme.",
+    "Acetyl salicylic acid reduces in vivo synthesis of prostaglandins.",
+    "Its clearance is independent of plasma concentration.",
+    "Antiplatelet effect of low dose aspirin is related to pre-systemic COX inhibition."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Aspirin follows zero order kinetics at higher doses. (Pseudo zero order drug). Therefore at high dose, amount of drug excreted will be constant. That means clearance is not constant.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Aspirin follows zero order kinetics at higher doses.",
+      "(Pseudo zero order drug).",
+      "Therefore at high dose, amount of drug excreted will be constant."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

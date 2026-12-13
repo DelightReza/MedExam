@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2157",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following best represents de novo fatty acid biosynthesis starting with cytosolic citrate?",
+  "options": [
+    "NADH is Required - no; Major Product is - Palmitic acid; Occurs at a Glucagon-to-insulin Ratio Best Described as - low; Required Cofactors - Biotin",
+    "NADH is Required - no; Major Product is - Stearic acid; Occurs at a Glucagon-to-insulin Ratio Best Described as - high; Required Cofactors - Coenzyme A",
+    "NADH is Required - no; Major Product is - Palmitic acid; Occurs at a Glucagon-to-insulin Ratio Best Described as - low; Required Cofactors - Biotin and Coenzyme A",
+    "NADH is Required - yes; Major Product is - Stearic acid; Occurs at a Glucagon-to-insulin Ratio Best Described as - high; Required Cofactors - Biotin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This enzyme contains a phosphopantetheine residue, derived from the vitamin pantothenic acid, and a cysteine residue; both contain sulfhydryl groups that can form thioesters with acyl groups. The growing fatty acyl chain moves from one to the other of these sulfhydryl residues as it is elongated.a. Addition of C-2 units(1). Initially, acetyl-CoA reacts with the phosphopantetheinyl residue and then the acetyl group is transferred to the cysteinyl residue. This acetyl group provides the o-carbon of the fatty acid produced by the fatty acid synthase complex.(2). A malonyl group from malonyl-CoA forms a thioester with the phosphopantetheinyl sulfhydryl group.(a). Malonyl-CoA is formed from acetyl-CoA by a carboxylation reaction that requires biotin and ATP.(b).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "This enzyme contains a phosphopantetheine residue, derived from the vitamin pantothenic acid, and a cysteine residue; both contain sulfhydryl groups that can form thioesters with acyl groups.",
+      "The growing fatty acyl chain moves from one to the other of these sulfhydryl residues as it is elongated.a.",
+      "Addition of C-2 units(1)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

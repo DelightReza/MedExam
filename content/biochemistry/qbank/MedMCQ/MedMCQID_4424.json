@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4424",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "basics_of_amino_acids",
+  "topicName": "Basics of amino acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When the following amino acids are separated by running them on agarose gel, at pH 7, which one of them will migrate slowest to the anodic end?",
+  "options": [
+    "Glycine",
+    "Valine",
+    "Aspaic acid",
+    "Lysine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Anode is the positively charged electrode in electrophoresis cell. pI is that pH at which there is no net charge on amino acid. We can use the rule that an amino acid above its pI will be negatively charged while below its pI will be positively charged At pH 7, aspaic acid (pI= 2.77), Glycine (pI= 5.97) and Valine (pI = 5.96) will all be negatively charged and they will move fast - option b, c, d are excluded However, At pH 7, lysine (pI= 9.74) will be positively charged will move slower compared to all the three - option d is the answer",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Basics of amino acids",
+    "keyPoints": [
+      "Anode is the positively charged electrode in electrophoresis cell.",
+      "pI is that pH at which there is no net charge on amino acid."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

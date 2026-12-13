@@ -2,32 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0083",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "drugs",
-  "topicName": "Drugs",
+  "topicId": "vitreous_and_retina",
+  "topicName": "Vitreous and retina",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Drugs causing macular toxicity when given intravitreally-",
+  "stem": "Temporal pallor in optic disc seen in all except",
   "options": [
-    "Gentamycin",
-    "Vancomycin",
-    "Dexamethasone",
-    "Ceftazidime"
+    "Optic neuritis",
+    "Compression of optic nerve",
+    "Leber's hereditary optic neuritis",
+    "Glaucoma"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Gentamycino Intravitreal aminoglycosides (gentamycin, amikacin) are a reported cause of macular toxicity.o Aminoglycosides induced macular toxicity is thought to be partially due to the gravity-induced settling of drugs on the macula in supine position.o This may result in a higher concentration of drug locally at the macula.",
+  "explanationSummary": "Optic atrophy, pallor of the optic nerve head, is a sign found in patients with visual loss due to pathology of the optic nerve or retinal ganglion cells. ... It refers topallor of the optic disc which results from irreversible damage to the retinal ganglion cells and axons. It is commonly seen in Optic neuritis Compress of optic nerve Leber's hereditary optic neuritis Ref AK khurana 6/e p459",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Drugs",
+    "title": "Vitreous and retina",
     "keyPoints": [
-      "Key answer: Gentamycin"
+      "Optic atrophy, pallor of the optic nerve head, is a sign found in patients with visual loss due to pathology of the optic nerve or retinal ganglion cells.",
+      "It refers topallor of the optic disc which results from irreversible damage to the retinal ganglion cells and axons.",
+      "It is commonly seen in Optic neuritis Compress of optic nerve Leber's hereditary optic neuritis Ref AK khurana 6/e p459"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

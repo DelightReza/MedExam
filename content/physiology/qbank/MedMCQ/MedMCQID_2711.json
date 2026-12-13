@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2711",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Normal anion gap metabolic acidosis is seen in:",
+  "options": [
+    "Diarrhoea",
+    "Renal failure",
+    "Lactic acidosis",
+    "Diabetic ketoacidosis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Law of electroneutrality = Number of cations & anions should be equal in ICF and ECF In ECF, Na+ is main cation, Cl- & HCO3- are main anions. We do not measure all cations & anions, it is measured as + + = + + we can measure all cations but we cannot measure all anions. So, there is a gap created b/w these two sides. This is called Anion gap. Anion gap is calculated as -{ + } = 141 - = 141 - 129 = 12meq/lit +-4(K+) Thus, normal anion gap is 12+- 4 meq/lit. In acidosis conditions; HCO3- decreases & thus anion gap increases except in acidosis conditions in which anion of the acid is Cl- where anion gap will remain normal. In G.I fluid loss, anion gap remains normal.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "Law of electroneutrality = Number of cations & anions should be equal in ICF and ECF In ECF, Na+ is main cation, Cl- & HCO3- are main anions.",
+      "We do not measure all cations & anions, it is measured as + + = + + we can measure all cations but we cannot measure all anions.",
+      "So, there is a gap created b/w these two sides."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

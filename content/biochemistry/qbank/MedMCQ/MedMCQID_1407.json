@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1407",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_biology",
+  "topicName": "Molecular Biology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Tell the bond (X, Y, Z) in the structure of DNA:",
+  "options": [
+    "X-Hydrogen bond, Y-beta N glycosidic bond, Z-3' 5' phosphodiester bond",
+    "X-Hydrogen bond, Y-beta O glycosidic bond, Z-2' 5' phosphodiester bond",
+    "X-Hydrogen bond, Y-beta N glycosidic bond, Z-2' 3' phosphodiester bond",
+    "X-Hydrogen bond, Y-phosphodiester bond, Z-3' 5' beta N glycosidic bond"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "X is the bond between the two nitrogenous bases. This is hydrogen bond.There is double bond between A and T, triple bond between G and C. Y is the bond between nitrogenous base and sugar. This is beta-N glycosidic bond, which is a covalent bond. This bond is between C1 of sugar and N9 of purines and N1 of pyrimidines. Z is the bond between sugar and phosphate. This is 3' 5' phosphodiester bond.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Biology",
+    "keyPoints": [
+      "X is the bond between the two nitrogenous bases.",
+      "This is hydrogen bond.There is double bond between A and T, triple bond between G and C.",
+      "Y is the bond between nitrogenous base and sugar."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

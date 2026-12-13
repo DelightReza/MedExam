@@ -2,35 +2,37 @@
   "qid": "MedMCQID_OBGYN_0185",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "general_obstetrics",
-  "topicName": "General obstetrics",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 26 years old G2P1L1 at 10 weeks complains of pain abdomen and bleeding per vaginum. On examination products of conception are seen paially extruding through the cervix. What is your diagnosis?",
+  "stem": "Low bih weight baby is defined as baby weighing: September 2006",
   "options": [
-    "Inevitable aboion",
-    "Threatened aboion",
-    "Complete aboion",
-    "Incomplete aboion"
+    "1000 gm",
+    "1500 gm",
+    "2000 gm",
+    "2500 gm"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Bleeding follows paial or complete placental separation and dilation of the cervical os in incomplete aboion. The fetus and the placenta may remain entirely within the uterus or paially extrude through the dilated os.Management is Evacuation or medical termination (if stable).Reference: William's Obstetrics; 25th edition; Chapter 18; Aboion",
+  "explanationSummary": "2500 gm Low bih weight (LBW) is defined as a fetus that weighs less than 2500 g (5 lb 8 oz) regardless of gestational age. Other definitions include Very Low Bih Weight (VLBW) which is less than 1500 g, and Extremely Low Bih Weight (ELBW) which is less than 1000 g. Normal Weight at term delivery is 2500 g - 4200 g. SGA is not a synonym of LBW, VLBW or ELBW. Small for gestational age (SGA) babies are those whose bih weight, length, or head circumference lies below the 10th percentile for that gestational age",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General obstetrics",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Bleeding follows paial or complete placental separation and dilation of the cervical os in incomplete aboion."
+      "2500 gm Low bih weight (LBW) is defined as a fetus that weighs less than 2500 g (5 lb 8 oz) regardless of gestational age.",
+      "Other definitions include Very Low Bih Weight (VLBW) which is less than 1500 g, and Extremely Low Bih Weight (ELBW) which is less than 1000 g.",
+      "Normal Weight at term delivery is 2500 g - 4200 g."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

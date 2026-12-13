@@ -2,33 +2,35 @@
   "qid": "MedMCQID_ENT_0137",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Infection of CNS spreads to inner ear through",
+  "stem": "Most common mode of treatment for laryngomalacia is:",
   "options": [
-    "Cochlear aqueduct",
-    "Endolymphatic sac",
-    "Vestibular aqueduct",
-    "Hyle fissure"
+    "Reassurance",
+    "Medical",
+    "Surgery",
+    "Wait and watch"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The scala tympani is closed by a secondary tympanic membrane. It is also connected with subarachnoid space through aqueduct of cochlea Reference: Dhingra 6th edition.",
+  "explanationSummary": "In most patients laryngomalacia is a self-limiting condition. Treatment of laryngomalacia is reassurance to the parents and early antibiotic therapy for upper respiratory tract infections. Tracheostomy is required only in severe respiratory obstruction. Surgical intervention (supraglottoplasty i.e. reduction of redundant laryngeal mucosa) is indicated for 10% of patients. Main indications for surgery are: Severe stridor Apnea Failure to thrive Pulmonary hypeension Cor pulmonale",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "The scala tympani is closed by a secondary tympanic membrane.",
-      "It is also connected with subarachnoid space through aqueduct of cochlea Reference: Dhingra 6th edition."
+      "In most patients laryngomalacia is a self-limiting condition.",
+      "Treatment of laryngomalacia is reassurance to the parents and early antibiotic therapy for upper respiratory tract infections.",
+      "Tracheostomy is required only in severe respiratory obstruction."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

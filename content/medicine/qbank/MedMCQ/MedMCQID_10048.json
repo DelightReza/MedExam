@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_10048",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-year-old patient presents with features of poor perfusion following MI. On examination, hea rate is 40/min with BP of 60 mmHg systolic. Atropine was given twice over 5 minutes, but the condition of the patient is not improving. What is the next best step?",
+  "options": [
+    "Transvenous Pacing",
+    "Transcutaneous Pacing",
+    "Implantable cardioveer defibrillator",
+    "Repeat atropine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "ACLS 2015 guidelines: Case of symptomatic bradycardia with signs of poor perfusion--> Transcutaneous pacing is recommended.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "ACLS 2015 guidelines: Case of symptomatic bradycardia with signs of poor perfusion--> Transcutaneous pacing is recommended."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

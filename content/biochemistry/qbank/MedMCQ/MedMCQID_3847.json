@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3847",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A scientist has developed an adipocyte cell line that, at 42degC, cannot degrade triglycerides to glycerol and free fatty acids. At 25degC, the triglyceride degradation is normal. Which one of the following best reflects enzymes in which a temperature-sensitive mutation may lead to this phenotype?",
+  "options": [
+    "Protein Kinase A - yes; Adenylate Kinase - no; Insulin Receptor - no; Glucagon Receptor - yes; Glycerol Kinase - yes",
+    "Protein Kinase A - no; Adenylate Kinase - no; Insulin Receptor - yes; Glucagon Receptor - no; Glycerol Kinase - yes",
+    "Protein Kinase A - yes; Adenylate Kinase - no; Insulin Receptor - no; Glucagon Receptor - yes; Glycerol Kinase - no",
+    "Protein Kinase A - no; Adenylate Kinase - yes; Insulin Receptor - yes; Glucagon Receptor - no; Glycerol Kinase - no"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Insulin levels decrease, and glucagon levels rise, stimulating lipolysis. (Epinephrine and other hormones promote lipolysis by the same mechanism.)a. cAMP levels rise, and PKA is activated.b. PKA phosphorylates perilipin-1, which then dissociates from the enzyme ATGL.c. When free of perilipin-1, ATGL is active and converts triacylglycerol to a free fatty acid and DAG.d. PKA directly phosphorylates and activates hormone sensitive lipase, which converts DAG to a free fatty acid and monoacylglycerol.e. Monoglyceride lipase then converts the monoacylglycerol to a free fatty acid and glycerol.The hormone-sensitive lipase of adipose tissue is responsible for degrading diacylglycerol to a free fatty acid and monoacylglycerol. The enzyme is activated by glucagon via a cAMP-mediated process (the activation of protein kinase A).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Insulin levels decrease, and glucagon levels rise, stimulating lipolysis.",
+      "(Epinephrine and other hormones promote lipolysis by the same mechanism.)a.",
+      "cAMP levels rise, and PKA is activated.b."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

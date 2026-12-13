@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2316",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "neuroradiology",
+  "topicName": "Neuroradiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "28 yr old man presented with headache. CT head shows a low attenuation mass in left temporoparietal region which has similar density to CSF and shows no enhancement following contrast administration. Diffusion weighted MRI shows high signal. Which of the following is most probable diagnosis?",
+  "options": [
+    "Migraine",
+    "Arachnoid cyst",
+    "Epidermoid cyst",
+    "Multiple sclerosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "When there is Diffusion Restriction, DW-MRI gives a bright signal and has low apparent Diffusion Coefficient(ADC value). Lesions showing Diffusion Restriction Infarct(Acute Infarct)- IOC Abscess Medulloblastoma & Other Cellularity Tumours Epidermoid Cyst There is free diffusion of water within arachnoid cysts therefore DW-MRI is useful to differentiate b/w arachnoid and epidermoid cyst. Clinical history not suppoive of Migraine. Option D: Multiple sclerosis shows Dawson's fingers.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neuroradiology",
+    "keyPoints": [
+      "When there is Diffusion Restriction, DW-MRI gives a bright signal and has low apparent Diffusion Coefficient(ADC value).",
+      "Clinical history not suppoive of Migraine.",
+      "Option D: Multiple sclerosis shows Dawson's fingers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

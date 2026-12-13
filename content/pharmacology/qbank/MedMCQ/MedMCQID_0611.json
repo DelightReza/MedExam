@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0611",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ram Prashad is admitted to Guru Teg Bahadur Hospital with respiratory infection for which antibiotic tobramycin is ordered. The clearance and Vd of tobramycin in him are 160 ml/min and 40 L, respectively. If you wish to give Ram Prashad an intravenous loading dose to achieve the therapeutic plasma concentration of 4 mg/L rapidly, how much should be given?",
+  "options": [
+    "0.1 mg",
+    "10 mg",
+    "115.2 mg",
+    "160 mg"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Loading dose = Vd x target plasma cone. = 40 L x 4 mg/L = 160 mg Clearance plays no role in the determination of loading dose. It is given to confuse you.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Loading dose = Vd x target plasma cone.",
+      "= 40 L x 4 mg/L = 160 mg Clearance plays no role in the determination of loading dose.",
+      "It is given to confuse you."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

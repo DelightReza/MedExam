@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_3645",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 3 year old child suffers from burn injury with the following body pas involved: face including scalp, both buttocks and circumferentially around both thighs. How much is TBSA involved?",
+  "options": [
+    "0.25",
+    "0.26",
+    "0.35",
+    "0.45"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "0.35 Using Modified Lund-Browder cha: Area Percentage Face 8.5 Scalp 8.5 Both buttocks 2.5 + 2.5 = 5 Both thighs circumferentially 3.25 x 2 + 3.5 x 2 = 13 Total body surface area 35",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "0.35 Using Modified Lund-Browder cha: Area Percentage Face 8.5 Scalp 8.5 Both buttocks 2.5 + 2.5 = 5 Both thighs circumferentially 3.25 x 2 + 3.5 x 2 = 13 Total body surface area 35"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

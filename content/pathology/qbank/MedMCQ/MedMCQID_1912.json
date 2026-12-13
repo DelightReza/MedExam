@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1912",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "miscellaneous",
+  "topicName": "miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 49-year-old female presents with signs of anemia and states that every morning her urine is dark. Workup reveals that her red blood cells lyse in vitro with acid (positive Ham's test). What is the best diagnosis for this patient?",
+  "options": [
+    "Warm autoimmune hemolytic anemia",
+    "Paroxysmal nocturnal hemoglobinuria",
+    "Paroxysmal cold hemoglobinuria",
+    "Cold-agglutinin autoimmune hemolytic anemia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Paroxysmal nocturnal hemoglobinuria (PNH) is an acquired clonal stem cell disorder that is characterized by abnormal red cells, granulocytes, and platelets. The red blood cells (RBCs) are abnormally sensitive to the lytic activity of complement due to a deficiency of glycosyl phosphatidyl inositol (GPI) linked proteins, namely decay-accelerating factor (DAF, or CD 55), membrane inhibitor of reactive lysis (CD55), or CD59 (a C8 binding protein). Complement is normally activated by acidotic states, such as occur with exercise or sleep. In patients with PNH, the acidotic condition that develops during sleep (which is usually at night) causes hemolysis of red blood cells and results in red urine in the morning. The erythrocytes of these patients lyse in vitro with acid (Ham's test) or sucrose (sucrose lysis test).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "miscellaneous",
+    "keyPoints": [
+      "Paroxysmal nocturnal hemoglobinuria (PNH) is an acquired clonal stem cell disorder that is characterized by abnormal red cells, granulocytes, and platelets.",
+      "Complement is normally activated by acidotic states, such as occur with exercise or sleep.",
+      "In patients with PNH, the acidotic condition that develops during sleep (which is usually at night) causes hemolysis of red blood cells and results in red urine in the morning."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

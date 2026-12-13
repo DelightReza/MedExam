@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0106",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Homonymous hemianopsia is associated with lesion at",
+  "stem": "Complications of cataract surgery –a) Endophthalmitisb) Optic neuropathyc) Retinal detachmentd) Vitreous losse) Lagophthalmos",
   "options": [
-    "Visual cortex",
-    "Optic radiation",
-    "Optic tract",
-    "Optic chiasma"
+    "abcd",
+    "bcde",
+    "abde",
+    "acd"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "(C) Optic tract > It is difficult to localize a postchiasmal lesion accurately, because injury anywhere in the optic tract, lateral geniculate body, optic radiations, or visual cortex can produce a homonymous hemianopia, i.e., a temporal hemifield defect in the contralateral eye and a matching nasal hemifield defect in the ipsilateral eye",
+  "explanationSummary": "Important complications of cataract surgery After cataract (opacification of the capsule) Vitreous prolapse & loss Cystoid macular edema Endophthalmitis Aphakic glaucoma Retinal detachment Fibrous & endothelial growth Neovascular glaucoma Iris prolapse Anterior uveitis (iridocyclitis) Strait keratopathy & pseudophakic bullous keratopathy Corneal endothelial damage",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Key answer: Optic tract"
+      "Key answer: acd"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

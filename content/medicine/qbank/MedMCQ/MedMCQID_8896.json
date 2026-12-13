@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_8896",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following condition is associated with QRS duration greater than 0.16 seconds ?",
+  "options": [
+    "Bundle branch block",
+    "Sick sinus syndrome",
+    "Mobitz type 1 hea block",
+    "Mobitz type 2 hea block"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Normal QRS duration: 0.06 - 0.1 seconds RAISED QRS DURATION IS SEEN IN: *Ventricular tachycardia (Assume any wide QRS-complex tachycardia is VT until proven otherwise) *Right bundle branch blocks (up to 0.14 sec) *Right bundle branch blocks with VT (> 0.14 sec) *Left bundle branch blocks (up to 0.16) *Left bundle branch blocks with VT(> 0.16) *Intraventricular block (as seen in Hyperkalemia, quinidine, procainamide) *Implanted ventricular pacemaker",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Key answer: Bundle branch block"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

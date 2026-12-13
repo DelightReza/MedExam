@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PATHOLOGY_0090",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
@@ -11,25 +11,26 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "In OKC which is more aggressive and has more recurrence potential",
+  "stem": "Fibrous histiocytoma involves most commonly:",
   "options": [
-    "Orthokeratinized",
-    "Parakeratinized",
-    "Non keratinized",
-    "None"
+    "Eyelid",
+    "Epibular",
+    "Intraocular",
+    "Orbit"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "60% OKCs have Primordial origin (Dental lamina/cell rests of Serees). these are called primordial origin OKCs. They are Parakeratinized with thin friable lining and daughter/satellite cysts in their CT wall, hence great tendency to recur (1. multiplicative nature of primordial cells, thin lining that tears, 3. satellite cysts). rest of the 40% OKCs are Dentigerous origin OKCs (arise from Reduced enamel epithelium like dentigeous cysts). Since the proliferative potential of REE is lost, they dont have tendency to recur when their Orthokeratinized epithelial lining is left behind.",
+  "explanationSummary": "Fibrous histiocytoma is the most common primary mesenchymal orbital tumor in adults. It may involve ocular structures such as the orbit, lids, conjunctiva, and ocular limbus. Most fibrous histiocytomas are benign, but some are locally aggressive and malignant.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "60% OKCs have Primordial origin (Dental lamina/cell rests of Serees).",
-      "these are called primordial origin OKCs.",
-      "They are Parakeratinized with thin friable lining and daughter/satellite cysts in their CT wall, hence great tendency to recur (1."
+      "Fibrous histiocytoma is the most common primary mesenchymal orbital tumor in adults.",
+      "It may involve ocular structures such as the orbit, lids, conjunctiva, and ocular limbus.",
+      "Most fibrous histiocytomas are benign, but some are locally aggressive and malignant."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

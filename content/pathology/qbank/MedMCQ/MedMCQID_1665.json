@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1665",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "carcinogenesis",
+  "topicName": "Carcinogenesis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are inhibitors of cell cycle except: (PGI Dec 2007)",
+  "options": [
+    "P21",
+    "P27",
+    "P16 INK4A",
+    "CDK2"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "\"CDK2 is not inhibitor of cell cycle (it is Cydin-Dependent Kinases). It forms a complex with cyclin E in late Gl, which is involved in the G,/S transition. It also forms a complex with cyclin at the S phse that facilitates the G2/M transition\"- Bobbin's 7th/292Cell Cycle inhibitors: Two Main Classes# Cip/Kip family: p21, p27 & P57They block the cell cycle by binding to cyclin - CDK complex.P21 is induced by the tumour suppressor P53.P27 responds to growth suppression such as transforming growth factor beta.# INK4 / APFfamily: p16 INK4A ; p14 ARF.P16 INK4a binds to cyclin D i.e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carcinogenesis",
+    "keyPoints": [
+      "\"CDK2 is not inhibitor of cell cycle (it is Cydin-Dependent Kinases).",
+      "It forms a complex with cyclin E in late Gl, which is involved in the G,/S transition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

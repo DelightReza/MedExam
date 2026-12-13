@@ -2,36 +2,37 @@
   "qid": "MedMCQID_MICROBIOLOGY_0076",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "all_india_exam",
-  "topicName": "All India exam",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Which of the following iodinated compound is present in a maximum concentration in the thyroid?",
+  "stem": "A 12-year-old girl presents to the casualty with symptoms of fever, shoness of breath, and cough. A chest X-ray reveals complete consolidation of the lower lobe of the left lung. Cultures of the lower lobe of the left lung would most likely reveal which organism?",
   "options": [
-    "Monoiodotyrosine (MIT)",
-    "Diiodotyrosine (DIT)",
-    "T3",
-    "Reverse T3"
+    "Streptococcus pneumoniae",
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Pseudomonas aeruginosa"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "THYROID HORMONE SYNTHESIS AND SECRETIONThyroid hormones are synthesized in the colloid, near the apical cell membrane of the follicular cells. Catalyzed by the enzyme thyroidal peroxidase, iodide in the thyroid cell is oxidized to iodine.The iodine enters the colloid and is rapidly bound at the 3 position to tyrosine molecules attached to thyroglobulin, forming monoiodotyrosine (MIT).MIT is next iodinated at the 5 position, forming diiodotyrosine (DIT).Two DIT molecules then condense in an oxidative process (\"coupling reaction\") to form one thyroxine (T4) molecule.Some T3 is probably formed within the thyroid gland by condensation of MIT with DIT. A small amount of reverse T3 (rT3) is also formed.In the normal thyroid, the average distribution of iodinated compounds is 23% MIT, 33% DIT, 35% T4, 7% T3, and 2% reverse T3.",
+  "explanationSummary": "The history and findings are consistent with a lobar pneumonia. The most common etiologic agent of lobar pneumonia is Streptococcus pneumoniae. ESSENTIALS OF DIAGNOSIS Productive cough, fever, rigors, dyspnea, early pleuritic chest pain Consolidating lobar pneumonia on chest radiograph Lancet-shaped gram-positive diplococci on Gram stain of sputum Ref: Papadakis MA, McPhee SJ, \"Pneumonia, Pneumococcal.\" Quick Medical Diagnosis & Treatment",
   "distractorExclusions": [],
   "pearl": {
-    "title": "All India exam",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "THYROID HORMONE SYNTHESIS AND SECRETIONThyroid hormones are synthesized in the colloid, near the apical cell membrane of the follicular cells.",
-      "A small amount of reverse T3 (rT3) is also formed.In the normal thyroid, the average distribution of iodinated compounds is 23% MIT, 33% DIT, 35% T4, 7% T3, and 2% reverse T3."
+      "The history and findings are consistent with a lobar pneumonia.",
+      "The most common etiologic agent of lobar pneumonia is Streptococcus pneumoniae."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

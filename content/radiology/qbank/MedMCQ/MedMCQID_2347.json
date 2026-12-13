@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2347",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Maximum permissible radiation dose in pregnancy is –",
+  "options": [
+    "0.5 rad",
+    "1.0 rad",
+    "1.5 rad",
+    "2 rad"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Maximum permissible dose in pregnancy is 5 mSv (0.5 rem). Rem = Rad x Quality factor. Main radiation exposure during pregnancy can be by X-rays (radiography or CT), and the quality factor of X-rays is 1. That means Rem = Rad. Therefore, the maximum permissible dose in pregnancy is 0.5 rem or 0.5 rad.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Maximum permissible dose in pregnancy is 5 mSv (0.5 rem).",
+      "Rem = Rad x Quality factor.",
+      "Main radiation exposure during pregnancy can be by X-rays (radiography or CT), and the quality factor of X-rays is 1."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

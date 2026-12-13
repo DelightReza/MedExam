@@ -2,37 +2,38 @@
   "qid": "MedMCQID_ENT_0136",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ent_high_yield",
   "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Choanal atresia is due to the persistence of",
+  "stem": "A middle-aged male comes to the outpatient depament (OPD) with the only complaint of hoarseness of voice for the past 2 years. He has been a chronic smoker for 30 years. On examination, a reddish area of mucosal irregularity overlying a poion of both cords was seen. Management would include all except:",
   "options": [
-    "Bucconasal membrane",
-    "Oropharyngeal membrane",
-    "Laryngotracheal fold",
-    "Tracheoesophageal fold"
+    "Cessation of smoking",
+    "Bilateral cordectomy",
+    "Microlaryngeal surgery for biopsy",
+    "Regular follow-up"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Choanal atresia Choana, also called posterior nares, is an opening in the posterior part of each nasal cavity, through which the nasal cavity communicates with nasopharynx. Choanal atresia is a congenital anomaly characterized by closure of one or both posterior nasal cavies (i.e., choana). It is due to the persistence of bucconasal membrane. Approximately 60- 70% of cases are unilateral and are more common on the right side. Bilateral cases occur in 20-30% of patients and 50% of these patients are associated with other congenital anomaly, i.e., CHARGE syndrome → Coloboma, Heart defects, Choanal atresia, Retarded growth, Genitourinary abnormalies and Ear defects. Diagnosis - Unilateral lesions go unnoticed until the child presents with persistent unilateral nasal discharge. There is the absence of air bubbles in nasal discharge.",
+  "explanationSummary": "The mentioned symptoms indicate that either it is pachydermia laryngitis or it can be early carcinoma: Both the conditions can be distinguished by biopsy only In either conditions: smoking is a causative factor and should be stopped. Regular follow up is a must in either of the conditions. Bilateral cordectomy is not required even if it is glottic cancer because early stages of glottic cancer are treated by radiotherapy. Management of pachydermia is microsurgical excision of hyperplastic epithelium (cordectomy has no role).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ent High-Yield",
     "keyPoints": [
-      "Choanal atresia Choana, also called posterior nares, is an opening in the posterior part of each nasal cavity, through which the nasal cavity communicates with nasopharynx.",
-      "Choanal atresia is a congenital anomaly characterized by closure of one or both posterior nasal cavies (i.e., choana).",
-      "It is due to the persistence of bucconasal membrane."
+      "Regular follow up is a must in either of the conditions.",
+      "Bilateral cordectomy is not required even if it is glottic cancer because early stages of glottic cancer are treated by radiotherapy.",
+      "Management of pachydermia is microsurgical excision of hyperplastic epithelium (cordectomy has no role)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

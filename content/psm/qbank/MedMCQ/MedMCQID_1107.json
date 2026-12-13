@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1107",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "After applying a statistical test, an investigator gets the `p value' as 0.01. It means that:",
+  "options": [
+    "The probability of finding a significant difference is 1%",
+    "The probability of declaring a significant difference, when there is truly no difference, is 1%",
+    "The difference is not significant 1% times and significant 99% times",
+    "The power of the test used is 99%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The difference is not sigificant 1% times and significant 99% times [Ref Park, I8/e, p 650-6511 Repeat May 2005 While comapring two samples first we set up a hypothesis called Null hypothesis. Null hypothesis states that there is no significant difference betwee the two samples e.g. there is no difference between the effects of two diff. drugs. Whatever difference we see is due to chance only and is not significant. The P' value indicates the probability of the null hypothesis being true (i.e. probability of the difference b/w two samples occuring due to chance). i.e. the 'p' value of .01 (i.e. 1%) means that there is 1% chance of null hypothesis being true and 99% chance of it being false. hence it means that the probability of difference between two samples (or effect of two drugs) being insignificant is only 1%.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The difference is not sigificant 1% times and significant 99% times [Ref Park, I8/e, p 650-6511 Repeat May 2005 While comapring two samples first we set up a hypothesis called Null hypothesis.",
+      "Null hypothesis states that there is no significant difference betwee the two samples e.g.",
+      "there is no difference between the effects of two diff."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

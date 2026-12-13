@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_0417",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 12 year old boy has a productive cough characterized by large volumes of foul-smelling sputum. Three years ago, the patient was diagnosed with pancreatic insufficiency, as evidenced by repetitive gastrointestinal symptoms of steatorrhea. After culture of the sputum, colorless, oxidase-positive colonies with a fruity aroma develop on the agar. The function of which of the following proteins is most likely inhibited by the bacteria responsible for this boy's infection?",
+  "options": [
+    "A CFTR protein lacking a phenylalanine in exon 10 at position 508",
+    "A GTP-binding protein involved in the elongation step of protein synthesis",
+    "A GTP-binding protein similar to the one coupled with & alpha 2-adrenergic receptors",
+    "A GTP-binding protein similar to the one coupled with & beta-adrenergic receptors"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The boy is displaying the characteristic symptoms of cystic fibrosis with bronchiectasis (accounting for the foul-smelling sputum) and pancreatic insufficiency, producing steatorrhea. However, the question directly relates to the infectious agent causing the pneumonia, Pseudomonas aeruginosa, an oxidase-positive bacteria with a fruity aroma. P. aeruginosa is a strictly aerobic gram-negative rod that produces an exotoxin (exotoxin A) that ADP-ribosylates, and therefore inhibits, eukaryotic elongation factor 2 (eEF-2), which is a G-protein involved in the eukaryotic translation of proteins. The cystic fibrosis transmembrane conduction regulator (CFTR) protein is the product of the cystic fibrosis gene, a large 24 exon gene located on the long arm of chromosome 7 (7q31). This protein has two nucleotide binding domains.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The boy is displaying the characteristic symptoms of cystic fibrosis with bronchiectasis (accounting for the foul-smelling sputum) and pancreatic insufficiency, producing steatorrhea.",
+      "However, the question directly relates to the infectious agent causing the pneumonia, Pseudomonas aeruginosa, an oxidase-positive bacteria with a fruity aroma.",
+      "The cystic fibrosis transmembrane conduction regulator (CFTR) protein is the product of the cystic fibrosis gene, a large 24 exon gene located on the long arm of chromosome 7 (7q31)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

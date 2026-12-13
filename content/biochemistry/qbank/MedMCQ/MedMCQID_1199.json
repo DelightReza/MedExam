@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1199",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following observations would rule out a sex- linked trait in an extended family pedigree?",
+  "options": [
+    "Males expressing the disease",
+    "Females expressing the disease",
+    "Female-to-male transmission",
+    "Male-to-male transmission"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Sex-linked traits are passed via the X chromosome. Males transmit their Y chromosome to their sons and their X chromosomes to their daughters. Thus, an affected male cannot transmit a mutated X allele to his son, so the presence of male-to-male transmission in a pedigree categorically eliminates X-linked transmission as the genetic pattern of inheritance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "Sex-linked traits are passed via the X chromosome.",
+      "Males transmit their Y chromosome to their sons and their X chromosomes to their daughters."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

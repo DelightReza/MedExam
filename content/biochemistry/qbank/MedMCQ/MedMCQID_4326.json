@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4326",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_lipid",
+  "topicName": "Metabolism of lipid",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The enzyme ^9 desaturase catalyzes the conversion of stearic acid into?",
+  "options": [
+    "Linolenic acid",
+    "Linoleic acid",
+    "Oleic acid",
+    "All of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The enzyme ^9 desaturase, in endoplasmic reticulum, catalyzes conversion of stearic acid to oleic acid, which is a MUFA. ^9 desaturase is a mixed-function oxidase, requiring NADPH and O2. Humans cannot introduce double bonds beyond ^9 position (between C10 and terminal methyl group). Hence, linoleic (D9,12 ) and linolenic acid (D 9,12,15) are considered essential fatty acids. Reference: Harper's Illustrated Biochemistry 30th Edition Pg 239",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of lipid",
+    "keyPoints": [
+      "The enzyme ^9 desaturase, in endoplasmic reticulum, catalyzes conversion of stearic acid to oleic acid, which is a MUFA.",
+      "^9 desaturase is a mixed-function oxidase, requiring NADPH and O2.",
+      "Humans cannot introduce double bonds beyond ^9 position (between C10 and terminal methyl group)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

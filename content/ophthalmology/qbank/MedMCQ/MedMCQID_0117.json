@@ -2,32 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0117",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "conjunctiva",
-  "topicName": "Conjunctiva",
+  "topicId": "inflammations_of_conjunctiva_allergic_and_granul",
+  "topicName": "Inflammations of Conjunctiva - Allergic and Granulomatous",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Cobblestone appearance is seen in",
+  "stem": "Feature(s) of Allergic conjunctivitis is/are all except:",
   "options": [
-    "Spring Catarrh",
-    "Viral conjunctivitis",
-    "Bacterial conjunctivitis",
-    "Phlyctenular conjunctivitis"
+    "Itching",
+    "Papillary'hyperplasia",
+    "Presence of abundant eosinophils in the discharge",
+    "Usually present throughout year"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Cobblestone appearance is severe papillary hyperplasia in upper palpebral conjunctiva Refer: Khurana 6th edition page number 73",
+  "explanationSummary": "(UsuaIly..) SIMPLE ALLERGIC CONJUNCTIVITISIt is a mild, non-specific allergic conjunctivitis characterized by itching, hyperaemia and mild papillary response. Basically, it is an acute or subacute urticarial reaction.EtiologyIt is seen in following forms:Hay fever conjunctivitis. It is commonly associated with hay fever (allergic rhinitis). The common allergens are pollens, grass and animal dandruff.Seasonal allergic conjunctivitis (SAC). SAC is a response to seasonal allergens such as grass pollens. It is of very common occurrence,Perennial allergic conjunctivitis (PAC) is a response to perennial allergens such as house dust and mite. It is not so common, results.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Conjunctiva",
+    "title": "Inflammations of Conjunctiva - Allergic and Granulomatous",
     "keyPoints": [
-      "Cobblestone appearance is severe papillary hyperplasia in upper palpebral conjunctiva Refer: Khurana 6th edition page number 73"
+      "(UsuaIly..) SIMPLE ALLERGIC CONJUNCTIVITISIt is a mild, non-specific allergic conjunctivitis characterized by itching, hyperaemia and mild papillary response.",
+      "Basically, it is an acute or subacute urticarial reaction.EtiologyIt is seen in following forms:Hay fever conjunctivitis.",
+      "It is commonly associated with hay fever (allergic rhinitis)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

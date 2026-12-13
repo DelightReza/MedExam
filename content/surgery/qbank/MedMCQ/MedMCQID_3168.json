@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_3168",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "small_intestine",
+  "topicName": "Small intestine",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#ExceptTrap"
+  ],
+  "stem": "A 29 year old lady complains of an episode of fresh bleed per rectum and abdominal pain. She underwent an upper GI endoscopy and colonoscopy which didn't reveal any pathology except for some blood in the right colon and ileocecal valve. What is the best investigation in this case?",
+  "options": [
+    "Small-bowel enteroclysis",
+    "Angiography",
+    "Small-bowel endoscopy",
+    "Tc-99 peechnetate scan"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Since both upper GI endoscopy and colonoscopy are not able to identify any lesion, this implies that the bleeding is likely from the small bowel Also, the clinical presentation points towards the diagnosis of Meckel diveiculum. This may contain ectopic gastric mucosa which secrets acid leading to small-bowel ulcerations. 99mTc peechnetate scan is the investigation of choice for Meckel diveiculum.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Small intestine",
+    "keyPoints": [
+      "This may contain ectopic gastric mucosa which secrets acid leading to small-bowel ulcerations.",
+      "99mTc peechnetate scan is the investigation of choice for Meckel diveiculum."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

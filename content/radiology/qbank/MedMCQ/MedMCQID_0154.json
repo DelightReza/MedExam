@@ -2,32 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0154",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Target sign on USG is seen in",
+  "stem": "What is the MOST common radiographic manifestation of acute papillary muscle rupture?",
   "options": [
-    "Congenital hypertrophic pyloric Stenosis",
-    "Gastric ulcers",
-    "Achalasia",
-    "All the above"
+    "Pulmonary edema",
+    "Left atrial enlargement",
+    "Left ventricular enlargement",
+    "Pericardial effusion"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Target sign - hypoechoic ring and hypertrophied pyloric muscle around echogenic mucosa Centrally on transverse Scan - Seen in CHPS.",
+  "explanationSummary": "The papillary muscles are connected to the mitral valve leaflets by the chordae tendinae. When there is rupture of the chordae tendinae or the papillary muscle itself, the mitral valve is unable to function properly, resulting in mitral regurgitation. Because this is an acute process, accommodation does not occur, resulting in acute pulmonary edema. Edema predominantly affecting the right upper lobe can be seen if the jet of regurgitant blood is directed into the right superior pulmonary vein, which drains the right upper lobe. The left atrium will enlarge over time in the setting of mitral valve regurgitation due to the increased volume of blood that is directed into the left atrium during systole. However, this change occurs over time and will not be seen in the setting of acute papillary muscle rupture.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Cardiovascular system",
     "keyPoints": [
-      "Target sign - hypoechoic ring and hypertrophied pyloric muscle around echogenic mucosa Centrally on transverse Scan - Seen in CHPS."
+      "The papillary muscles are connected to the mitral valve leaflets by the chordae tendinae.",
+      "When there is rupture of the chordae tendinae or the papillary muscle itself, the mitral valve is unable to function properly, resulting in mitral regurgitation.",
+      "Because this is an acute process, accommodation does not occur, resulting in acute pulmonary edema."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

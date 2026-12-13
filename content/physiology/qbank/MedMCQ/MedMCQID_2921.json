@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2921",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "membrane_potiential",
+  "topicName": "Membrane potiential",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Contribution of Na+/K+ pump to the development of RMP is:",
+  "options": [
+    "- 90 mV",
+    "- 89 mV",
+    "- 86 mV",
+    "- 4 mV"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Na+/K+-pump is electrogenic. It causes 3 positive charges (Na+) to be pumped out for 2 positive charges (K+) pumped into the cell. Thus, with the activity of the pump, the number of positive charges becomes less. Relatively, the number of negative charges become more. Thus, the pump on its own, contributes about - 4 mV to the membrane potential. The pump contributes a small potential directly. However, the remaining major potential can be said to be an indirect contribution of the pump. The pump causes concentration gradients of Na+ and K+ to be established across the membrane. These concentration gradients, in turn, cause the diffusion of these ions across the membrane. The diffusion of ions is responsible for development of major fraction of RMP.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Membrane potiential",
+    "keyPoints": [
+      "Na+/K+-pump is electrogenic.",
+      "It causes 3 positive charges (Na+) to be pumped out for 2 positive charges (K+) pumped into the cell.",
+      "Thus, with the activity of the pump, the number of positive charges becomes less."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2142",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An investigator observes that five independent risk factors influence the occurance of a disease. Which of the following statistical tests should be applied to assess the relationship between these 5 risk factors and the occurance of disease?",
+  "options": [
+    "ANOVA",
+    "Multiple Linear Regression",
+    "Multiple Logistic Regression",
+    "One way analysis of Variance"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A multiple logistic regression model is used to study the effects of multiple predictor variables (e.g. risk factors and treatments) on categorical outcomes and the outcome is normally binary, such as the presence or absence of disease. Logistic models are regularly applied when studying the relationships between risk factors and the occurrence of disease in epidemiological studies. Ref: Topics in Biostatistics, By Walter T. Ambrosius, 2007 Humana Press Inc. Page 273, 274; Medical Statistics at a Glance, By Aviva Petrie & Caroline Sabin, Third Edition, Page 84; Medical Statistics from A-Z: A Guide for Clinicians and Medical Students, By Brian Everitt, Second Edition, Page 10",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "A multiple logistic regression model is used to study the effects of multiple predictor variables (e.g.",
+      "risk factors and treatments) on categorical outcomes and the outcome is normally binary, such as the presence or absence of disease.",
+      "Logistic models are regularly applied when studying the relationships between risk factors and the occurrence of disease in epidemiological studies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

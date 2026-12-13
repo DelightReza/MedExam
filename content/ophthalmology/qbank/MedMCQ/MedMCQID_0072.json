@@ -2,37 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0072",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "anatomy",
+  "topicName": "Anatomy",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Baby born prematurely at 29 wks, on examination at 42 weeks with ROP, both eyes shows stage 2 zone 1 `plus' disease, how will you manage the patient ?",
+  "stem": "Normal axial length of the eye -",
   "options": [
-    "Examine the patient after 1 week",
-    "Laser photocoagulation of both eyes",
-    "Laser photocoagulation of worse eye, follow up of other eye",
-    "Vitreoretinal surgery"
+    "18mm",
+    "20 mm",
+    "24mm",
+    "28 mm"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The hallmark of retinopathy of prematurity (ROP) is abnormal retinal vasculature. Ophthalmologists diagnose and make decisions about the initial treatment of ROP based on the appearance of the retinal blood vessels. Dilatation and tortuosity of the retinal vessels at the posterior pole is termed plus' disease. It is a sign of rapidly progressive ROP and is an indication for early laser ablation of the peripheral avascular retina.",
+  "explanationSummary": "24 mm o The length of the eyeball is approximately 24 mm, So the distances from the cornea / crystalline lens to the retina and the focal length of optical rays focused by the comea/crystalline lens propagating in the vitreous humor and imaging on the retina, are also about 24 mm.Dimensiosn of an adult eyeAnteroposterior diameter (Length)24 mmHorizontal diameter23-5mmVertical diameter23 mmCircumference75 mmVolume6-5 mlWeight7 gm",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Anatomy",
     "keyPoints": [
-      "The hallmark of retinopathy of prematurity (ROP) is abnormal retinal vasculature.",
-      "Ophthalmologists diagnose and make decisions about the initial treatment of ROP based on the appearance of the retinal blood vessels.",
-      "Dilatation and tortuosity of the retinal vessels at the posterior pole is termed plus' disease."
+      "Key answer: 24mm"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

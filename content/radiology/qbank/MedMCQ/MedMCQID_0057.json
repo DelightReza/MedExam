@@ -2,35 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0057",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "fundamentals_in_radiology",
   "topicName": "Fundamentals in Radiology",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following statements about contrast in radiography is true -",
+  "stem": "A 22 years old man presents with a solitary 2 cm space occupying lesion of mixed echogenecity in the right lobe of the liver on USG. The rest of the liver is normal. Which of the following test should be done next?",
   "options": [
-    "Ionic monomers have three iodine atoms per two paicles in solution",
-    "High osmolar contrast agents may be ionic or non ionic",
-    "Gadolinum may cross the blood brain barrier",
-    "Iohexol is a high osmolar contrast media"
+    "Ultrasound guided biopsy of the lesion",
+    "Hepatic scintigraphy",
+    "Hepatic angiography",
+    "Contrast enhanced CT scan of the liver"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "option A is correct : Ionic monomers have three iodine atoms per two paicles in solution Ionic dimers and non ionic monomers have three iodine atoms per one paicle in solution Non ionic dimers have six iodine atoms per one paicle in solution option B is incorrect : High osmolar agents (ionic monomers) are only ionic low osmolar agents may be ionic or non ionic iso osmolar agents are only non ionic option C is incorrect : Gadolinium does not cross Blood brain barrier (BBB) option D is incorrect : Iohexol is low osmolar (non ionic monomer)",
+  "explanationSummary": "MRI as the diagnostic test of choice for hepatic hemangioma at most centers. Nuclear medicine studies may be used to confirm the diagnosis when a probable hemangioma is detected on ultra-sonography. Nuclear medicine studies may also help to clarify the nature of a lesion when the diagnosis is equivocal on CT or MRI. Percutaneous biopsy of a hepatic hemangioma carries an increased risk of hemorrhage. Liver biopsy is contraindicated in most circumstances where a hemangioma is high in the differential diagnosis of a hepatic mass. Hepatic angiography: The diagnostic accuracy of noninvasive tests has obted the need for hepatic aeriography in most cases.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Fundamentals in Radiology",
     "keyPoints": [
-      "Key answer: Ionic monomers have three iodine atoms per two paicles in solution"
+      "MRI as the diagnostic test of choice for hepatic hemangioma at most centers.",
+      "Nuclear medicine studies may be used to confirm the diagnosis when a probable hemangioma is detected on ultra-sonography.",
+      "Nuclear medicine studies may also help to clarify the nature of a lesion when the diagnosis is equivocal on CT or MRI."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

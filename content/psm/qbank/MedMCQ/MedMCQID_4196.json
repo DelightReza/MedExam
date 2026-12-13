@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4196",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study found Odd's ratio of maternal hypeension to have IUGR fetus to be 1:5. What is the interpretation drawn ?",
+  "options": [
+    "Positive association",
+    "Common association",
+    "Inverse association",
+    "Rare outcome"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Framework of a case control study (The 2 x 2 contigency table) Suspected or risk factors Cases (Disease present) Control (Disease absent) Present Absent a c b d a+c b+d Odds Ratio used to calculate strength of association between risk factor and outcome in case of case control studies. Odds Ratio (OR) = (a x d)/(b x c) Interpretation: OR >1 --> Positive association OR =1 --> No association OR <1 --> Negative/inverse association In this question, OR is 1:5, i.e, 1/5 = 0.2 hence inverse association.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: Inverse association"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

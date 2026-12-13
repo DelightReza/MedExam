@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4402",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A diagnostic test for a paicular disease has a sensitivity, of a 0.90 and a specificity of 0.80. A single test is applied to each subject in the population in which the diseased population is 30%. What is the probability that a person, negative to this test, has no disease -",
+  "options": [
+    "Less than 50%",
+    "70%",
+    "95%",
+    "72%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "95% o The probability of not having a disease after a negative screening test is measured by negative predictive value.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "95% o The probability of not having a disease after a negative screening test is measured by negative predictive value."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

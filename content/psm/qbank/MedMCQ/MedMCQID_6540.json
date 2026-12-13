@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6540",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Square root of detion is also called as ?",
+  "options": [
+    "Standard detion",
+    "Standard error",
+    "Mean detion",
+    "Range"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Standard detion o Standard detion is square root of mean detion, so it is also known as \"Root - means - square - detion\". o The steps for calculating SD are ? a) First calculate mean (y) b) Then deduct this mean from each value to obtain detion from mean (x - .T) as we did in calculating mean detion (see above). c) Now square, each detion (x - )7)2 d) Add up the squared detions --> S (x - 7)2 e) Divide the result by the number of values (observations), i.e. n . f) At the end, take square root, which gives the standard detion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Standard detion o Standard detion is square root of mean detion, so it is also known as \"Root - means - square - detion\".",
+      "o The steps for calculating SD are ?",
+      "a) First calculate mean (y) b) Then deduct this mean from each value to obtain detion from mean (x - .T) as we did in calculating mean detion (see above)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

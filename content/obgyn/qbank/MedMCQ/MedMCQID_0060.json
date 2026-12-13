@@ -2,37 +2,38 @@
   "qid": "MedMCQID_OBGYN_0060",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A female of 36 weeks gestation presents with hypertension, blurring of vision and headache. Her blood pressure reading was 180/120 mm Hg and 174/110 mm Hg after 20 minutes. How will you manage the patient?",
+  "stem": "All are true about polycystic ovarian disease except:",
   "options": [
-    "Admit the patient and observe",
-    "Admit the patient, start antihypertensives and continue pregnancy till term.",
-    "Admit the patient, start antihypertensives, MgSO4 and terminate the pregnancy",
-    "Admit oral antihypertensives and follow up in out-patient department"
+    "Persistently elevated LH",
+    "Increased LH/FSH ratio",
+    "Increased Dheas",
+    "Increased prolactin"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "In the question, patient is pres enting with Headache Blurring of vision B/P = 180/120 mm of Hg (later 174/110 mm of Hg) i.e. she is a case of severe pregnancy induced hypertension. First step in the management of this case would be to prevent seizures i.e. give MgSO4. Her B/P should be controlled with antihypertensive and since pregnancy is >34 weeks, therefore terminate pregnancy (which is the definitive management).",
+  "explanationSummary": "In patients of PCOS: Alterations in gonadotropin releasing hromone pulsatality leads to preferential production of LH, as compared to FSH. Also estrogen has a positive feedback on LH and negative feedback on FSH which leads to increase in LH and decrease in FSH such that LH/FSH is > 2.1. Now the question arises whether this increase in LH is persistent. Most of the books do not state anything clearly except that there is an increase in the LH pulse amplitude and frequency. So I had to look up in Leon Speroff (which is the BAAP of all problems related to endocrinology and infertility in Gynae).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "In the question, patient is pres enting with Headache Blurring of vision B/P = 180/120 mm of Hg (later 174/110 mm of Hg) i.e.",
-      "she is a case of severe pregnancy induced hypertension.",
-      "First step in the management of this case would be to prevent seizures i.e."
+      "In patients of PCOS: Alterations in gonadotropin releasing hromone pulsatality leads to preferential production of LH, as compared to FSH.",
+      "Also estrogen has a positive feedback on LH and negative feedback on FSH which leads to increase in LH and decrease in FSH such that LH/FSH is > 2.1.",
+      "Now the question arises whether this increase in LH is persistent."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

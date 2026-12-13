@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0178",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "general_pathology",
-  "topicName": "General pathology",
+  "topicId": "basic_concepts",
+  "topicName": "Basic Concepts",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Why fetal cells continue to divide but terminally differentiated adult cells do not divide -",
+  "stem": "All of the following are features of Hemophagocytic Lymphohistiocytosis (HLH), except:",
   "options": [
-    "There are many cyclin inhibitors which prevent cell to enter into S phase in adult",
-    "Phosphatase absent in fetal cells",
-    "Proteinase is absent in fetus",
-    "Absence of CD kinase"
+    "Fever",
+    "Splenomegaly",
+    "Hyperferritinemia",
+    "Hyperfibrinogenemia"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "A cyclin-dependent kinase inhibitor protein is a protein which inhibits cyclin-dependent kinase. Several function as tumor suppressor genes. Cell cycle progression is negatively controlled by cyclin-dependent kinases inhibitors (called CDIs, CKIs or CDKIs). CDIs are involved in cell cycle arrest at the G1 phase.",
+  "explanationSummary": "Hemophagocytic lymphohistiocytosis (HLH) is a reactive condition marked by cytopenias and signs and symptoms of systemic inflammation related to macrophage activation. For this reason, it is also sometimes referred to as macrophage activation syndrome. Some forms are familial and may appear early in life, even in infants, while other forms are sporadic and may affect people of any age. The common feature of all forms of HLH is systemic activation of macrophages and CD8+ cytotoxic T cells.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General pathology",
+    "title": "Basic Concepts",
     "keyPoints": [
-      "A cyclin-dependent kinase inhibitor protein is a protein which inhibits cyclin-dependent kinase.",
-      "Several function as tumor suppressor genes.",
-      "Cell cycle progression is negatively controlled by cyclin-dependent kinases inhibitors (called CDIs, CKIs or CDKIs)."
+      "Hemophagocytic lymphohistiocytosis (HLH) is a reactive condition marked by cytopenias and signs and symptoms of systemic inflammation related to macrophage activation.",
+      "For this reason, it is also sometimes referred to as macrophage activation syndrome.",
+      "Some forms are familial and may appear early in life, even in infants, while other forms are sporadic and may affect people of any age."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4600",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "gluconeogenesis",
+  "topicName": "Gluconeogenesis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "During gluconeogenesis, oxaloacetate is transpoed from mitochondria to cytoplasm by:",
+  "options": [
+    "Malate",
+    "Pyruvate",
+    "Glutamate",
+    "Phosphoenol Pyruvate"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "During gluconeogenesis: Pyruvate to oxaloacetate conversion occurs in mitochondria But next step i.e. oxaloacetate to Phospho-enol Pyruvate(PEP) formation occurs in cytoplasm. So there is a need for the transpo of oxaloacetate from mitochondria to cytoplasm but oxaloacetate cannot cross inner mitochondrial membrane, so malate is formed. malate can then give rise to OAA which can enter Gluconeogenesis in cytoplasm (See fig). Note: This is different from Malate shuttle. Malate shuttle transfers NADH from cytoplasm to mitochondria Malate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Gluconeogenesis",
+    "keyPoints": [
+      "During gluconeogenesis: Pyruvate to oxaloacetate conversion occurs in mitochondria But next step i.e.",
+      "oxaloacetate to Phospho-enol Pyruvate(PEP) formation occurs in cytoplasm.",
+      "So there is a need for the transpo of oxaloacetate from mitochondria to cytoplasm but oxaloacetate cannot cross inner mitochondrial membrane, so malate is formed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5093",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_nucleic_acids",
+  "topicName": "Metabolism of nucleic acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "BAse substitution mutations can have been following molecular consequence except",
+  "options": [
+    "Changes one codon for an amino acid into another codon for that same amino acid",
+    "Codon for one amino acid is change into a codon of another amino acid",
+    "Reading frame changes downstream to the mutant site",
+    "Codon for one amino acid is changed into a translation termination codon"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A substitution is a mutation that exchanges one base for another (i.e., a change in a single \"chemical letter\" such as switching an A to a G). Such a substitution could:Change a codon to one that encodes a different amino acid and causes a small change in the protein produced. For example, sickle cell anemia is caused by a substitution in the beta-hemoglobin gene, which alters a single amino acid in the protein produced.Change a codon to one that encodes the same amino acid and causes no change in the protein produced. These are called silent mutations.Change an amino-acid-coding codon to a single \"stop\" codon and cause an incomplete protein. This can have serious effects since the incomplete protein probably won&;t function.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of nucleic acids",
+    "keyPoints": [
+      "A substitution is a mutation that exchanges one base for another (i.e., a change in a single \"chemical letter\" such as switching an A to a G).",
+      "Such a substitution could:Change a codon to one that encodes a different amino acid and causes a small change in the protein produced.",
+      "These are called silent mutations.Change an amino-acid-coding codon to a single \"stop\" codon and cause an incomplete protein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

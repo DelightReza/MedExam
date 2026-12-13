@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1500",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anaesthesia",
+  "topicName": "General anaesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is NOT TRUE regarding PROPOFOL?",
+  "options": [
+    "It is used in day care anesthesia",
+    "It is contraindicated in porphyria",
+    "Commercial preparation contains egg extract",
+    "It does not cause airway irritation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Propofol is a drug of choice in porphyria as it does not have any role in enzymatic pathways related to it. Sodium thiopental is contraindicated in porphyria as it is an enzyme inducer. Barbiturates promote aminolevulinic acid synthetase, which stimulates the formation of porphyrin (an intermediary in heme synthesis). This may precipitate acute intermittent porphyria or variegate porphyria in susceptible individuals. Ref: Morgan & Mikhail's clinical anesthesiology 6e",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anaesthesia",
+    "keyPoints": [
+      "Propofol is a drug of choice in porphyria as it does not have any role in enzymatic pathways related to it.",
+      "Sodium thiopental is contraindicated in porphyria as it is an enzyme inducer.",
+      "Barbiturates promote aminolevulinic acid synthetase, which stimulates the formation of porphyrin (an intermediary in heme synthesis)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

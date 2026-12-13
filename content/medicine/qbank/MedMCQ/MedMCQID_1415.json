@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_1415",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "nutrition",
+  "topicName": "Nutrition",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The drug used in both Hepatitis B & HIV",
+  "options": [
+    "Telbivudine",
+    "Tenofovir",
+    "Entecavir",
+    "Ribavarin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Tenofovir belongs to nucleoside reverse transcriptase inhibitors (NIs) class of anti-HIV drug.The HBV genome is a paially double-strand DNA genome that is repaired in infected cells to a fully double-strand circular DNA by the virion polymerase. ViralmRNAs are transcribed from the closed circular viral episome by the cellular RNA polymerase II and are translated to yield HBV proteins. In addition, a full-genome-length mRNA is packaged into viral core paicles in the cytoplasm of infected cells as an intermediate for viral DNA replication.This RNA associates with the viral polymerase, which also has reverse transcriptase activity and conves the full-length encapsidated RNA genome into paially double-strand DNA. Thus, nucleos(t)ide analogs that inhibit reverse transcription (e.g., tenofovir) are commonly used to treat HBV infection.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nutrition",
+    "keyPoints": [
+      "ViralmRNAs are transcribed from the closed circular viral episome by the cellular RNA polymerase II and are translated to yield HBV proteins.",
+      "Thus, nucleos(t)ide analogs that inhibit reverse transcription (e.g., tenofovir) are commonly used to treat HBV infection."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

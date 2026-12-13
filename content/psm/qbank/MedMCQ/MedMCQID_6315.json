@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6315",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Probability of a person with positive test result having the disease is given by",
+  "options": [
+    "Negative predictive value",
+    "Positive predictive value",
+    "Sensitivity",
+    "Specificity"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Sensitivity:- It is defined as the ability of a test to identify correctly all those who have the disease (True positives) Specificity:- It is defined as the ability of a test to identify correctly those who do not have the disease (True Negatives) Diagnostic power of the test . Positive predictive value:- Indicates the probability of a person with a positive test result having the disease. It depends on sensitivity, specificity of the test and prevalence of the disease. It is directly propoional with the prevalence of the disease. Negative predictive value:- Probability a person with a negative test result not having the disease Ref:- K Park, 24th ed; pg num:- 149-150",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Positive predictive value:- Indicates the probability of a person with a positive test result having the disease.",
+      "It depends on sensitivity, specificity of the test and prevalence of the disease.",
+      "It is directly propoional with the prevalence of the disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

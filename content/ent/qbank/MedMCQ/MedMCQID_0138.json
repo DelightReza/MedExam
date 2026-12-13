@@ -2,32 +2,35 @@
   "qid": "MedMCQID_ENT_0138",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "ear",
+  "topicName": "Ear",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Syndrome associated with anosmia is:",
+  "stem": "The most common cause of conductive deafness in children is",
   "options": [
-    "Goldenhar syndrome",
-    "Kallmann syndrome",
-    "Prader Willi syndrome",
-    "All of the above"
+    "ASOM",
+    "Wax",
+    "Serous otitis media",
+    "Otosclerosis"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The most well-known type of congenital anosmia is Kallmann syndrome, an X-linked disorder. Caused by mutation in the KAL gene, Kallmann syndrome is characterized by hypogonadotropic hypogonadism, which results when olfactory receptor neurons and neurons synthesizing gonadotropin-releasing hormone fail to migrate from the olfactory placode.",
+  "explanationSummary": "SEROUS OTITIS MEDIA, SECRETORY OTITIS MEDIA, MUCOID OTITIS MEDIA, \"GLUE EAR\" This is an insidious condition characterized by accumulation of nonpurulent effusion in the middle ear cleft. The fluid is nearly sterile. The disease affects children of 5-8 years of age. Hearing loss. This is the presenting and sometimes the only symptom. It is insidious in onset and rarely exceeds 40 dB. Deafness may pass unnoticed by the parents and may be accidentally discovered during audiometric screening tests. Ref : Diseases of ENT by Dhingra 6th edition Pgno : 64",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Ear",
     "keyPoints": [
-      "The most well-known type of congenital anosmia is Kallmann syndrome, an X-linked disorder."
+      "SEROUS OTITIS MEDIA, SECRETORY OTITIS MEDIA, MUCOID OTITIS MEDIA, \"GLUE EAR\" This is an insidious condition characterized by accumulation of nonpurulent effusion in the middle ear cleft.",
+      "The fluid is nearly sterile.",
+      "The disease affects children of 5-8 years of age."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

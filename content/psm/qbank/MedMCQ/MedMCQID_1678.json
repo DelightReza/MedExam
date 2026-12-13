@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_1678",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is ideal to ensure similarity between experimental & control groups",
+  "options": [
+    "Randomization",
+    "Stratified randomization",
+    "Matching",
+    "Cross over study"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Stratified randomization: Study population is ‘first stratified’ by each variable which is considered important, and then randomization is done to each treatment groups within each stratum. - Comparison groups become similar as possible as regards participant characteristics that might influence the response to the intervention - Equal numbers of participants with a characteristic thought to affect prognosis or response to the intervention will be allocated to each comparison group. - Stratification increase the likelihood that two groups will be more comparable.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Stratified randomization: Study population is ‘first stratified’ by each variable which is considered important, and then randomization is done to each treatment groups within each stratum.",
+      "- Stratification increase the likelihood that two groups will be more comparable."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

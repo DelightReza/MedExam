@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7541",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "hemoglobinopathies_sickle_cell_anemia",
+  "topicName": "Hemoglobinopathies: Sickle cell anemia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 23-year-old female presented with jaundice and pallor for 2 months. Her peripheral blood smear shows the presence of spherocytes. The most relevant investigation to arrive at a diagnosis is which of the following?",
+  "options": [
+    "Tests for PNH",
+    "Osmotic fragility test",
+    "Coombs test",
+    "Reticulocyte count"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Coombs test going to be positive in autoimmune hemolytic anemia; negative in hereditary spherocytosis. Thus, a differentiation between these conditions can be done.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hemoglobinopathies: Sickle cell anemia",
+    "keyPoints": [
+      "Coombs test going to be positive in autoimmune hemolytic anemia; negative in hereditary spherocytosis.",
+      "Thus, a differentiation between these conditions can be done."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

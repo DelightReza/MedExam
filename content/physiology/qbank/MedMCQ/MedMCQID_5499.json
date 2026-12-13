@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5499",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 62-year-old woman eats a high carbohydrate meal. Her plasma glucose concentration rises, and this results in increased insulin secretion from the pancreatic islet cells. The insulin response is an example of",
+  "options": [
+    "Chemical equilibrium",
+    "End-product inhibition",
+    "Feed forward control",
+    "Negative feedback"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Negative feedback mechanisms ensure a proper level of hormone activity at the target tissue. After a stimulus (plasma glucose) causes a release of the hormone (insulin), conditions or products resulting from the action of the hormone (decrease sugar) tend to suppress its fuher release. In other words, the hormone (or one of its products) has a negative feedback effect to prevent oversecretion of the hormone or overactivity at thetarget tissueThe increase in plasma insulin lowers the plasma glucose concentration which in turn results in decreased insulin secretion",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "Negative feedback mechanisms ensure a proper level of hormone activity at the target tissue.",
+      "After a stimulus (plasma glucose) causes a release of the hormone (insulin), conditions or products resulting from the action of the hormone (decrease sugar) tend to suppress its fuher release."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_4280",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "immunology",
+  "topicName": "Immunology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Termination processor protein synthesis is performed by all except: (PGI May 2010)",
+  "options": [
+    "Releasing factor",
+    "Stop codon",
+    "Peptidyl transferase",
+    "UAA codon"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "(Peptidyl transferase) & E(AUG codon) AUG is initiation codon while UAA,UAG & UGA are termination codon\"- Chatterjea & Shinde 7th/249-50\"Peptidyl transferase catalyses peptide bond formation\"- Harper 28th/362\"In most of cases, AUG acts as initiator codon. AUG also acts as codon for methionine. In a few proteins, GUG may be initiator codon -Vasudevan 5th/431Termination Process of Protein Synthesis Vasudevan 5th/433After successive addition of AA, ribosome reaches the terminator codon sequence on mRNA. Since there is no tRNA bearing the corresponding anticodon sequence, the \"A\" site remains freeReleasing factor(RF) enters the site along with hydrolysis of GTP to GDP. The RF hydrolyses the peptide chain from the tRNA at P site. The completed peptide chain is now released.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunology",
+    "keyPoints": [
+      "AUG also acts as codon for methionine.",
+      "Since there is no tRNA bearing the corresponding anticodon sequence, the \"A\" site remains freeReleasing factor(RF) enters the site along with hydrolysis of GTP to GDP.",
+      "The RF hydrolyses the peptide chain from the tRNA at P site."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

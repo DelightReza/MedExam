@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0721",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a chronic smoker with mild haemoptysis. He also gave a history of hypertension and obesity. Lab data showed raised ACTH levels, which were not suppressed by dexamethasone. The cause for the Cushing's syndrome in the patient is -",
+  "options": [
+    "MEN I",
+    "Pituitary adenoma",
+    "Adrenal cortical adenoma",
+    "Ectopic ACTH secreting tumor"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Remember this In normal person → Low dose dexamethasone suppresses cortisol secretion. In Cushing's syndromes → Low dose dexamethasone is unable to suppress cortisol secretion. When Cushing's syndrome is caused due to ectopic ACTH production → Even high dose dexamethasone is unable to suppress cortisol secretion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Remember this In normal person → Low dose dexamethasone suppresses cortisol secretion.",
+      "In Cushing's syndromes → Low dose dexamethasone is unable to suppress cortisol secretion.",
+      "When Cushing's syndrome is caused due to ectopic ACTH production → Even high dose dexamethasone is unable to suppress cortisol secretion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

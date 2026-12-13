@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_7703",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The ECG of a patient with an aificial pacemaker in the right ventricle shows-",
+  "options": [
+    "Right bundle branch block with narrow QRS complex",
+    "Right bundle branch block with broad QRS complex",
+    "Left bundle branch block with broad QRS complex",
+    "Left bundle branch block with narrow QRS complex"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Bundle branch block Damage to the right or left bundle branch of the conducting system can occur as a result of many pathologies, including ischaemic hea disease, hypeensive hea disease and cardiomyopathy. However, right bundle branch block (RBBB) can occur as a normal variant in healthy individuals . In left bundle branch block (LBBB) and RBBB, depolarisation proceeds through a slow myocardial route in the affected ventricle rather than through the rapidly conducting Purkinje tissues that constitute the bundle branches. This causes delayed conduction into the LV or RV, broadens the QRS complex (>=0.12 sec) and produces characteristic alterations in QRS morphology loss of consciousness that occurs without warning and results in collapse. A brief anoxic seizure (due to cerebral ischaemia) may occur if there is prolonged asystole.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "However, right bundle branch block (RBBB) can occur as a normal variant in healthy individuals .",
+      "A brief anoxic seizure (due to cerebral ischaemia) may occur if there is prolonged asystole."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7265",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Loss of heterozygosity means",
+  "options": [
+    "Loss of single arm of chromosome.",
+    "Loss of mutant allele in mutant gene",
+    "Loss of normal allele in normal gene",
+    "Loss of normal allele in mutant gene"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "“A child with inherited mutant RB allele in somatic cells is perfectly normal. Because such a child is a heterozygous at the Rb locus, it implies that heterozygosity for the Rb gene does not affect cell behavior. Cancer develops when the cell becomes homozygous for the mutant allele or in other words when the cell loses heterozygosity for the normal Rb gene (a condition known as LOH loss of heterozygosity)” Thus, from these lines we interpret that loss of heterozygosity means loss of normal allele in mutant gene.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "“A child with inherited mutant RB allele in somatic cells is perfectly normal.",
+      "Because such a child is a heterozygous at the Rb locus, it implies that heterozygosity for the Rb gene does not affect cell behavior."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

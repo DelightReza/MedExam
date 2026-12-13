@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1877",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "concepts_in_physiology",
+  "topicName": "Concepts in physiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cold exposure which is expected to bring the body temperature from 37degC to 20degC, actually brings it down to only 36.5degC. Calculate the 'Gain' of the thermoregulatory system.",
+  "options": [
+    "0.54",
+    "1.03",
+    "33",
+    "24"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Gain = Correction/Error Cold exposure causes body temperature to fall from 37 to 36.5degC in presence of thermoregulatory system, so error is 37-36.5=0.5degC If thermoregulatory system would not be working the body temperature would have become 20degC. But due to thermoregulatory system body temperature was 36.5degC on exposure to cold. So, the correction done by thermoregulatory mechanisms: 36.5-20=16.5degC Gain = 16.5/0.5 = 33",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Concepts in physiology",
+    "keyPoints": [
+      "But due to thermoregulatory system body temperature was 36.5degC on exposure to cold.",
+      "So, the correction done by thermoregulatory mechanisms: 36.5-20=16.5degC Gain = 16.5/0.5 = 33"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

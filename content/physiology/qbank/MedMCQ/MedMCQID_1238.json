@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1238",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Small airways have laminar air flow because",
+  "options": [
+    "Reynold's number>2000",
+    "Very small diameter",
+    "Extremely low velocity",
+    "Low cross sectional area."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The probability of turbulence is determined by Reynold's number. When it is more than 3000, the flow is almost always turbulent. When it is less than 2000, the flow is usually non-turbulent (laminar). Reynold's number is directly propoional to Density of fluid Diameter of vessel Velocity of flow Ref: guyton and hall textbook of medical physiology 12 edition page number:321,321,322",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "The probability of turbulence is determined by Reynold's number.",
+      "When it is more than 3000, the flow is almost always turbulent.",
+      "When it is less than 2000, the flow is usually non-turbulent (laminar)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

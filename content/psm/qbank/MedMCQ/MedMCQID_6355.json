@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6355",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Secondary attack rate is defined as-",
+  "options": [
+    "Number of total cases developing disease within maximum incubation period",
+    "Number of case developing disease within incubation period following exposure to primary care",
+    "Number of cases developing diseare after exposure to primary case in any period of time",
+    "Number of cases developing after exposure to secondary case"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Number of cases developing disease within incubation period following exposure to primary case * SAR is defined as \"the number of exposed persons developing the disease within the range of incubation period, following exposure to primary case\".SAR=No of exposed persons developing disease within the range of the incubation period----------------------------------------Total number of exposed/susceptible contactx 100",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: Number of case developing disease within incubation period following exposure to primary care"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

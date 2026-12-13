@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0885",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year-old man with a history of COPD and old TB is seen with mild hemoptysis and chronic cough. He is HIV negative and has been ill for about 2 wk. Vital signs: pulse 110 bpm; temperature 101degF; respirations 24/min; blood pressure 108/70 mm Hg. No skin lesions are noted. Laboratory data: Hb 14 g/dL; HCA 42%; WBCs 8.7/uL; BUN 24 mg/dL; creatinine 0.8 mg/dL; sodium 131 mEq/L; potassium 4.3 mEq/L. ABGs on RA: pH 7.37; PCO2 43 mm Hg; PO2 87 mm Hg. Sputum tests reveal numerous AFBpositive organisms on smear. Spirometry shows an obstructive ventilatory impairment with marginal reversibility. CXR is shown . Among the choices listed, the most likely diagnosis is",
+  "options": [
+    "Lung abscess",
+    "Non-TB mycobacteria",
+    "Actinomycosis",
+    "Aspiration pneumonia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This chest x-ray shows hyperlucent lung fields with flattened diaphragm. Areas of vascular attenuation are noted especially in the upper zones, consistent with central lobar emphysema. A 3.5 x 3-cm circular cavitary shadow is seen in the right upper zone with elevation of the horizontal fissure and the right hilum. An upper lobe cavitary lesion in a patient with underlying COPD suggests TB or NTM (MOTT). AFB-positive smears may culture out Mycobacterium kansasii or M. avium-intracellulare complex (MAC). Another possibility is nocardia infection. Actinomyces can present as upper lobe cavitary disease but is not acid-fast-positive on smear and is commonly seen with skin infection and fistula formation. The diagnosis of M. avium disease (MAC) is established by fulfilling clinical radiographic and culture criteria.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "This chest x-ray shows hyperlucent lung fields with flattened diaphragm.",
+      "Areas of vascular attenuation are noted especially in the upper zones, consistent with central lobar emphysema.",
+      "A 3.5 x 3-cm circular cavitary shadow is seen in the right upper zone with elevation of the horizontal fissure and the right hilum."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

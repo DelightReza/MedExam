@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7951",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A client with a subarachnoid hemorrhage is prescribed a 1,000-mg loading dose of Dilantin IV. Which consideration is most important when administering this dose?",
+  "options": [
+    "Therapeutic drug levels should be maintained between 20 to 30 mg/ml.",
+    "Rapid Dilantin administration can cause cardiac arrhythmias.",
+    "Dilantin should be mixed in dextrose in water before administration.",
+    "Dilantin should be administered through an IV catheter in the client’s hand."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Dilantin IV shouldn’t be given at a rate exceeding 50 mg/minute. Rapid administration can depress the myocardium, causing arrhythmias. Option A: Therapeutic drug levels range from 10 to 20 mg/ml. Option C: Dilantin shouldn’t be mixed in solution for administration. However, because it’s compatible with normal saline solution, it can be injected through an IV line containing normal saline. Option D: When given through an IV catheter hand, Dilantin may cause purple glove syndrome.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Dilantin IV shouldn’t be given at a rate exceeding 50 mg/minute.",
+      "Rapid administration can depress the myocardium, causing arrhythmias.",
+      "Option A: Therapeutic drug levels range from 10 to 20 mg/ml."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

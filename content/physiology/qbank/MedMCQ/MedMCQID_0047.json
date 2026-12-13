@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0047",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following nucleus has cardio inhibitory function?",
+  "stem": "Patient's lab value of Na+ 137, K+4, Urea 54, Bicarbonate 15, Phosphate 3, Chloride 110, Calcium 10. Calculate the Anion gap?",
   "options": [
-    "Nucleus Ambiguus",
-    "Nucleus Tractus Solitarius",
-    "Rostral Ventrolateral Medulla",
-    "Dorsal motor nucleus of vagus"
+    "12",
+    "16",
+    "10",
+    "8"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Nucleus AmbiguusThe nucleus ambiguus in its \"external formation\" contains cholinergic preganglionic parasympathetic neurons for the hea.These neurons are cardioinhibitory.This cardioinhibitory effect is one of the means by which quick changes in blood pressure are achieved by the central nervous system (the primary means being changes in sympathetic nervous system activity, which constricts aerioles and makes the hea pump faster and harder).",
+  "explanationSummary": "Anion gap - All Cations can be measured but some of the anions can't be measured, this creates a viual GAP, called as - Anion gap Measured by: - (Na+) + (unmeasured cations) = (CL-) + (HCO-3) + Unmeasured anions - Since cations do not remain unmeasured, all cations gets measured, therefore :- Anion gap = Na minus - - - 137 - 125 - 12",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Nucleus Ambiguus"
+      "Key answer: 12"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

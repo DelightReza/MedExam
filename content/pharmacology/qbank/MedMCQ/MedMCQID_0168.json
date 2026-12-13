@@ -2,35 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0168",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "central_nervous_system",
-  "topicName": "Central Nervous system",
+  "topicId": "antimetabolites_and_quinolones",
+  "topicName": "Antimetabolites and Quinolones",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following can be used to treat alcohol dependence except",
+  "stem": "Mechanism of action of ciprofloxacin in gram negative bacteria:-",
   "options": [
-    "Naltrexone",
-    "Acamprosate",
-    "Flumazenil",
-    "Disulfiram"
+    "Inhibition of mycolic acid",
+    "Inhibition of topoisomerase IV",
+    "Inhibition of DNA gyrase",
+    "Inhibition of helicase"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Naltrexone is orally effective opiod antagonist useful in alcohol withdrawal. Acamprosate an NMDA receptor antagonist is useful in preventing relapse. Disulfiram is used to make alcohol consumption an unpleasant experience. It inhibit the enzyme aldehyde dehydrogenase. Ref: KD Tripathi 8th ed.",
+  "explanationSummary": "MECHANISM OF FLUOROQUINOLONES (FQ) In gram negative bacteria, FQ inhibit DNA gyrase by binding to its A subunit and interfere with cutting and resealing function. In gram positive bacteria, FQ inhibit similar enzyme DNA topoisomerase IV.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Central Nervous system",
+    "title": "Antimetabolites and Quinolones",
     "keyPoints": [
-      "Naltrexone is orally effective opiod antagonist useful in alcohol withdrawal.",
-      "Acamprosate an NMDA receptor antagonist is useful in preventing relapse.",
-      "Disulfiram is used to make alcohol consumption an unpleasant experience."
+      "MECHANISM OF FLUOROQUINOLONES (FQ) In gram negative bacteria, FQ inhibit DNA gyrase by binding to its A subunit and interfere with cutting and resealing function.",
+      "In gram positive bacteria, FQ inhibit similar enzyme DNA topoisomerase IV."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

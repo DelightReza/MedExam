@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_0715",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70-year-old male underwent a choledochoduodenostomy for multiple common duct stones. The patient now presents with RUQ abdominal pain. What should be the initial test (least invasive with the best yield) to determine patency of the choledochoduodenostomy?",
+  "options": [
+    "ERCP",
+    "Percutaneous transhepatic cholangiogram (PTC)",
+    "HIDA scan",
+    "CT scan of the abdomen"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A HIDA scan will show excretion of the radiolabeled isotope into the biliary tree, but there will be no flow into the duodenum, indicating that the biliary-enteric anastomosis is occluded. If an upper GI study with barium is performed, visualization of the common bile duct would indicate patency of the choledochoduodenal anastomosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "A HIDA scan will show excretion of the radiolabeled isotope into the biliary tree, but there will be no flow into the duodenum, indicating that the biliary-enteric anastomosis is occluded.",
+      "If an upper GI study with barium is performed, visualization of the common bile duct would indicate patency of the choledochoduodenal anastomosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

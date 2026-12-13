@@ -2,36 +2,37 @@
   "qid": "MedMCQID_SURGERY_0186",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 43-year-old man suddenly develops odynophagia. Which organism is most likely to be isolated on throat culture?",
+  "stem": "Feature of osteoahritis is -",
   "options": [
-    "Mononucleosis",
-    "S. aureus",
-    "Normal pharyngeal flora",
-    "Group A streptococci"
+    "Heberden node",
+    "Increased ESR",
+    "Onycholysis",
+    "Z deformity"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Odynophagia is a sensation of sharp retrosternal pain on swallowing. It is usually caused by severe erosive conditions such as Candida, herpes virus, and corrosive injury following caustic ingestion.",
+  "explanationSummary": "Heberden node Joint involvement in OA Common joints : Knee, Hip, Spine (cervical, lumbosacral), Hand (PIP, DIP, first carpometacarpal), first tarsometatarsal. Uncommon joint : Shoulder Spared : Wrist, elbow, ankle, metacarpophalangeal. In osteoahritis of hand : Distal interphalangeal joint :- Heberden's node. Proximal interphalangeal joint :- Bouchard's node",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Odynophagia is a sensation of sharp retrosternal pain on swallowing.",
-      "It is usually caused by severe erosive conditions such as Candida, herpes virus, and corrosive injury following caustic ingestion."
+      "Heberden node Joint involvement in OA Common joints : Knee, Hip, Spine (cervical, lumbosacral), Hand (PIP, DIP, first carpometacarpal), first tarsometatarsal.",
+      "Uncommon joint : Shoulder Spared : Wrist, elbow, ankle, metacarpophalangeal.",
+      "In osteoahritis of hand : Distal interphalangeal joint :- Heberden's node."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

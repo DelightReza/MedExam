@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_7867",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "trauma",
+  "topicName": "Trauma",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient had a road traffic accident and was put on mechanical ventilation. He is opening his eyes on verbal command and is able to move all his 4 limbs spontaneously. What will be his GCS score?",
+  "options": [
+    "12",
+    "11",
+    "9",
+    "10"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "10Ideally it should have been 9NT according to the new update but this question was based on the old concept of verbal score being considered as one in an intubated patient. So the answer would be 9T or 10.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Trauma",
+    "keyPoints": [
+      "10Ideally it should have been 9NT according to the new update but this question was based on the old concept of verbal score being considered as one in an intubated patient.",
+      "So the answer would be 9T or 10."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

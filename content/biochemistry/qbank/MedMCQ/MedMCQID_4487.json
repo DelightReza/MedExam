@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4487",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_carbohydrate",
+  "topicName": "Metabolism of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fluoride, used in the collection of blood samples for glucose estimation, inhibits the enzyme",
+  "options": [
+    "Glucokinase",
+    "Hexokinase",
+    "Enolase",
+    "Glucose-6-phosphatase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Enolase requires Mg+ +, and by removing magnesium ions, fluoride will irreversibly inhibit this enzyme. Thus, fluoride will stop the whole glycolysis. So when blood collecting for sugar estimation, fluoride is added to the blood. If not, glucose is metabolized by the blood cells, so that lower blood sugar values are obtained.Ref: DM Vasudevan, 7th edition, page no: 111",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of carbohydrate",
+    "keyPoints": [
+      "Enolase requires Mg+ +, and by removing magnesium ions, fluoride will irreversibly inhibit this enzyme.",
+      "Thus, fluoride will stop the whole glycolysis.",
+      "So when blood collecting for sugar estimation, fluoride is added to the blood."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

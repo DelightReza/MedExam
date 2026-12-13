@@ -2,34 +2,33 @@
   "qid": "MedMCQID_PSM_0098",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
+  "topicId": "communicable_diseases",
+  "topicName": "Communicable diseases",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The number of doses recommended for oral Ty21a typhoid vaccine is:",
+  "stem": "Which of the following is not false about annual risk of TB",
   "options": [
-    "14",
-    "5",
-    "3",
-    "1"
+    "ARI of 1% = 75 new cases",
+    "Current ARI in India is 1.7%",
+    "It is represents new cases of TB",
+    "It is assessed by tuberculin conversion in previously non-vaccinated children"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The Ty21a vaccine is licensed for use in individuals > 5 years. A three dose regimen is recommended. Vaccine is administered on alternate days: 0n days 1, 3 and 5. Ref: Park 21st edition, page 215.",
+  "explanationSummary": "Incidence of TB infection (Annual infection rate, Annual risk of Infection ARI) : Percentage of population under study who will be newly infected (not diseased or cases) with TB among Non-infected in 1 year. Expresses attacking force of TB in community In developing countries 1% ARI corresponds to: 50 SS +ve cases per 100,000 general population Tuberculin conversion index is the \"best indicator for evaluation of TB problem and its trend\" in the community. Current ARI in India : 1.5% Ref: Park 25th edition Pgno : 190-191",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "Communicable diseases",
     "keyPoints": [
-      "The Ty21a vaccine is licensed for use in individuals > 5 years.",
-      "A three dose regimen is recommended.",
-      "Vaccine is administered on alternate days: 0n days 1, 3 and 5."
+      "Current ARI in India : 1.5% Ref: Park 25th edition Pgno : 190-191"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

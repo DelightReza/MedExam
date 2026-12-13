@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7003",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Bleeding disorders with ↑ APTT and ↑PT:a) Factor 13 deficiencyb) Severe liver diseasec) Immune thrombocytopenic purpurad) Leiden (Factor V) deficiency",
+  "options": [
+    "c",
+    "bd",
+    "ab",
+    "ac"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Prothrombin time assesses factor V, VII, X & II ; all of which are synthesized in liver. PTT assess measures activity of factor V, VIII, IX, X, XI, XII & II some of which (II, VIII, VII, X, V) are synthesized in liver. So, in liver diseases both aPTT as well as PT are increased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Prothrombin time assesses factor V, VII, X & II ; all of which are synthesized in liver.",
+      "PTT assess measures activity of factor V, VIII, IX, X, XI, XII & II some of which (II, VIII, VII, X, V) are synthesized in liver.",
+      "So, in liver diseases both aPTT as well as PT are increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

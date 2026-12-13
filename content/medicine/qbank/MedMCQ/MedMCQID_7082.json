@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_7082",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "flow_volume_curve_spirometry_and_dlco",
+  "topicName": "Flow Volume curve, Spirometry and DLCO",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Alveolar-aerial tension gradient increases in all except?",
+  "options": [
+    "Diffusion defects",
+    "Central Hypoventilation",
+    "R-L Shunt",
+    "Ventilation-Perfusion abnormality"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Alveolar aeriolar gradient = pAO2- pAO2 Choices A, C, D will alter only pa02 leading to an increase in gradient. Higher the gradient more severe is the disease and would require ventilator suppo. Causes of increase alveolar aeriolar mismatch are: 1. V/Q Mismatch (e.g. PNA, CHF, ARDS, atelectasis) 2. Shunt (e.g. PFO, ASD, PE, pulmonary AVMs) 3. Alveolar Hypoventilation (e.g. interstitial lung disease, environmental lung disease) Remember that hypoventilation due to CNS diseases or neuromuscular disease will reduce the ventilatory drive and will lead to thereduction in both pAO2 and pAO2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Flow Volume curve, Spirometry and DLCO",
+    "keyPoints": [
+      "Alveolar aeriolar gradient = pAO2- pAO2 Choices A, C, D will alter only pa02 leading to an increase in gradient.",
+      "Higher the gradient more severe is the disease and would require ventilator suppo.",
+      "Causes of increase alveolar aeriolar mismatch are: 1."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

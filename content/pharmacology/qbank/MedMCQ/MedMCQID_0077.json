@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PHARMACOLOGY_0077",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "aiims_2018",
   "topicName": "AIIMS 2018",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following drug must be sold by retail only on production of a prescription by a registered medical practitioner?",
+  "stem": "Which of the following hormone is/are under inhibitory of hypothalamus?",
   "options": [
-    "Schedule H",
-    "Schedule G",
-    "Schedule X",
-    "Schedule M"
+    "Prolactin",
+    "Only prolactin",
+    "Only growth hormone",
+    "Both prolactin and growth hormone"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Schedule H: Drugs which can be sold only with prescription. On the strip of drug a long red line is present. Rx is written on the top right corner. NRx- is written on Narcotic (habit forming) drugs. XRx- not available for general market, only given under special conditions where health care provider can give the drug. OTC- Over The Counter drugs can be given without prescription.",
+  "explanationSummary": "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine. Somatostatin inhibits GH, ACTH, TSH. Dopamine inhibits prolactin. GH is under both stimulatory (GHRH) and inhibitory control (Somatostatin) Prolactin is only under inhibitory control (dopamine). Note: Read the question carefully; if they ask which hormones of anterior pituitary are under inhibitory control (as in this question), answer should be both prolactin and GH. However, if they ask the question, which hormone is ONLY under inhibitory control, then answer should be only prolactin.",
   "distractorExclusions": [],
   "pearl": {
     "title": "AIIMS 2018",
     "keyPoints": [
-      "Schedule H: Drugs which can be sold only with prescription.",
-      "On the strip of drug a long red line is present.",
-      "Rx is written on the top right corner."
+      "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine.",
+      "Somatostatin inhibits GH, ACTH, TSH.",
+      "Dopamine inhibits prolactin."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_1850",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "vaccination_schedule",
+  "topicName": "Vaccination schedule",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An eight-months-old child had history of unusual crying, altered sensorium & convulsions following previous vaccination after BCG, DPT & OPV (first dose) & Hepatitis B. Now parents have brought child for next doses of vaccination. Which vaccine is contraindicated in this situation?",
+  "options": [
+    "Measles",
+    "DPT",
+    "Hepatitis B",
+    "DT"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Absolute contraindications to any peussis vaccination (including DTwP vaccine) are: - Anaphylaxis after previous dose. - Development of encephalopathy within 7 days following previous DTwP vaccination. - Progressive neurological disease - Relative contraindication . - Precautions: Previous dose associated with Persistent inconsolable crying of > 3 hrs, < 48hrs Hyperpyrexia (fever > 40.5degC) hypotonic hyporesponsive episodes (HHE) within 48 hours of DTwP administration seizures with or without fever within 72 hours of administration of DTwP - These are considered as precautions but not contraindications to future doses of DTwP because these events generally do not reoccur with the next dose and they haven't been proven to cause permanent sequelae. But in case an event recurs with a subsequent dose, then fuher doses are contraindicated.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Vaccination schedule",
+    "keyPoints": [
+      "Absolute contraindications to any peussis vaccination (including DTwP vaccine) are: - Anaphylaxis after previous dose.",
+      "- Development of encephalopathy within 7 days following previous DTwP vaccination.",
+      "- Progressive neurological disease - Relative contraindication ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

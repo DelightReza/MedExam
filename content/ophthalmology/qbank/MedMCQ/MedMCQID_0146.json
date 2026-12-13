@@ -2,37 +2,36 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0146",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "ocular_motility_and_squint",
+  "topicName": "Ocular motility and squint",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A 19 year old young girl with previous history of repeated pain over medial canthus and chronic use of nasal decongestants, presented with abrupt onset of fever with chills & rigor, diplopia on lateral gaze, moderate proptosis & chemosis. On examination optic disc is congested. Most likely diagnosis is:",
+  "stem": "Basal cell carcinoma is seen in most commonly in which pa of the eyelid?",
   "options": [
-    "Cavernous sinus thrombosis",
-    "Orbital cellulitis",
-    "Acute Ethmoidal sinusitis",
-    "Orbital apex syndrome"
+    "Upper medial",
+    "Upper lateral",
+    "Lower medial",
+    "Lower lateral"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Patient is suffering from cavernous venous thrombosis, as a complication of chronic ethmoidal sinusitis. The facial veins make clinically impoant connections with the cavernous sinus through the superior ophthalmic veins. Cavernous sinus thrombosis usually results from infections in the orbit, nasal sinuses, and superior pa of the face. Think Detail: Cavernous sinus: is located on the side of the body of sphenoid. The cavernous sinuses consist of extradural venous plexuses surrounded by a dural fold.",
+  "explanationSummary": "(Refer: AK Khurana Comprehensive Ophthalmology, 6th edition, pg no. 384)*Basal cell carcinoma is the commonest malignant tumor to the lids (90%) usually seen in elderly people *It is locally malignant and involves most commonly lower lid (50%) followed by medial canthus (25%), upper lid (10-15%) and outer canthus\"Basal cell carcinoma is seen in the lower lid near the inner canthus usually",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Ocular motility and squint",
     "keyPoints": [
-      "Patient is suffering from cavernous venous thrombosis, as a complication of chronic ethmoidal sinusitis.",
-      "The facial veins make clinically impoant connections with the cavernous sinus through the superior ophthalmic veins.",
-      "Cavernous sinus thrombosis usually results from infections in the orbit, nasal sinuses, and superior pa of the face."
+      "(Refer: AK Khurana Comprehensive Ophthalmology, 6th edition, pg no."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

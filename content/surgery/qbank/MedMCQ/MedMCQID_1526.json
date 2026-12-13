@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1526",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Selective toxicity of zindovudine for HIV is based on inhibition of",
+  "options": [
+    "Viral genomic RNA replication",
+    "Complementary DNA synthesis",
+    "Incorporation of complementary DNA into the host genome",
+    "Transcription of viral DNA by host RNA polymerase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "HIV binds to a surface molecule on CD4 lymphocytes and enters the cell, where viral RNA serves as a template for both positive and negative strands of complementary DNA. Reverse transcriptase (RNA-dependent DNA polymerase) transcribes the viral RNA. The double- stranded complementary DNA is then spliced into the host cell genome by a virus-encoded integrase. The mtegrated complementary DNA is then transcribed and translated into viral proteins. The dideoxy nucleosides including zidovudine, selectively inhibit revers transcriptase. Host cell DNA polymerase is more than 100 times less sensitive than the HIV polymerase to zidovudine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "HIV binds to a surface molecule on CD4 lymphocytes and enters the cell, where viral RNA serves as a template for both positive and negative strands of complementary DNA.",
+      "Reverse transcriptase (RNA-dependent DNA polymerase) transcribes the viral RNA.",
+      "The double- stranded complementary DNA is then spliced into the host cell genome by a virus-encoded integrase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

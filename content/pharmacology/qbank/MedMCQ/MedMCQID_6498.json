@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6498",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "chemotherapy",
+  "topicName": "Chemotherapy",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient diagnosed as having ventilator associated pneumonia, is on treatment with ceftriaxone and amikacin. Culture and sensitivity turned out to be positive for ESBL producing Klebsiella infection. The most appropriate next action should be:",
+  "options": [
+    "Continue same antibiotic but at higher dose",
+    "Replace ceftazidime for ceftriaxone",
+    "Remove amikacin and add quinolone",
+    "Change over to imipenem"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Klebsiella organisms are resistant to multiple antibiotics. This is thought to be a plasmid-mediated propey. Length of hospital stay and performance of invasive procedures are risk factors for acquisition of these strains. Treatment depends on the organ system involved. In general, initial therapy of patients with possible bacteremia is empirical. The choice of a specific antimicrobial agent depends on local susceptibility patterns. Once bacteremia is confirmed, treatment may be modified. Agents with high intrinsic activity against K pneumoniae should be selected for severely ill patients. Examples of such agents include third-generation cephalosporins (eg, cefotaxime, ceftriaxone), carbapenems (eg, imipenem/cilastatin), aminoglycosides (eg, gentamicin, amikacin), and quinolones.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Chemotherapy",
+    "keyPoints": [
+      "Klebsiella organisms are resistant to multiple antibiotics.",
+      "This is thought to be a plasmid-mediated propey.",
+      "Length of hospital stay and performance of invasive procedures are risk factors for acquisition of these strains."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

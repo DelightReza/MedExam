@@ -2,34 +2,33 @@
   "qid": "MedMCQID_OBGYN_0178",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obstetrics",
-  "topicName": "Obstetrics",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following test is used to estimate the amount of fetal maternal hemorrhage:",
+  "stem": "Cryosurgery is used in treatment of cervical intraepithelial neoplasia. It is appropriate in all except",
   "options": [
-    "Coomb's test",
-    "Apt test",
-    "Liley's spectrophotometer",
-    "Kleihauer betke test"
+    "Transformation zone lying entirely on ectocervix.",
+    "Smooth cervical surface without deep crevices.",
+    "Cervical intraepithelial neoplasia -3.",
+    "CIN limited to two quadrants of the cervix."
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "KLEIHAUER BETKE TEST or ACID ELUTION TEST done to measure the amount of feto maternal hemorrhage usually in an Rh negative mother to calculate the dose of anti D required This method is based on the fact that an acid solution (citric acid phosphate buffer, pH 3.5) elutes the adult but not the fetal hemoglobin from the red cells; can detect as little as 0.2 ml of fetal blood diluted in 5 L of maternal blood. More accurate tests are immunofluorescence and flow cytometry. Schiller test:- Schiller's iodine solution is applied to the uterine cervix under direct vision. Normal mucosa contains glycogen and stains brown, whereas abnormal areas, such as early CIN, do not take up the stain and appear white/yellow.",
+  "explanationSummary": "Cryosurgery is generally not favoured for treatment of CIN-3 due to higher rates of disease persistence following treatment, and lack of histologic specimen to exclude occult invasive cancer.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obstetrics",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "More accurate tests are immunofluorescence and flow cytometry.",
-      "Schiller test:- Schiller's iodine solution is applied to the uterine cervix under direct vision.",
-      "Normal mucosa contains glycogen and stains brown, whereas abnormal areas, such as early CIN, do not take up the stain and appear white/yellow."
+      "Cryosurgery is generally not favoured for treatment of CIN-3 due to higher rates of disease persistence following treatment, and lack of histologic specimen to exclude occult invasive cancer."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

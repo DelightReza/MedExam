@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0781",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which event will NOT occur during depolarization phase?",
+  "options": [
+    "Na+ channels open",
+    "Ca+ channels open",
+    "K+ channels open",
+    "None of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Na+ channels open, increasing the permeability of the cell membrane to Na+. Sodiumions then diffuse into the cell, causing depolarization. This causes K+ channels to close quickly, decreasing the permeability of the cell membrane to K+. The decreased diffusion of K+out of the cell also causes depolarization. Ca2+ channels slowly open, increasing the permeability of cell membrane to Ca2+. Calcium ions then diffuse into the cell and cause depolarization.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Na+ channels open, increasing the permeability of the cell membrane to Na+.",
+      "Sodiumions then diffuse into the cell, causing depolarization.",
+      "This causes K+ channels to close quickly, decreasing the permeability of the cell membrane to K+."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

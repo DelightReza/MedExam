@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0169",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "nervous_system",
+  "topicName": "Nervous system",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is secreted by TRH stimulation?",
+  "stem": "Which of the following is true about colour vision",
   "options": [
-    "Prolactin only",
-    "TSH only",
-    "Both",
-    "None"
+    "Independent of wavelength of light",
+    "Depends on intensity discrimination",
+    "Involves opponent colour cells",
+    "Minimum at fixation point"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "TRH is derived from a pro-TRH peptide. Like other hypothalamic-releasing hormones, TRH reaches the anterior pituitary the hypothalamic-pituitary poal circulation. It interacts with specific receptors on pituitary thyrotrophs to release TSH and on mammotrophs to release prolactin. Ref: Textbook of Endocrine Physiology edited by William J. Kovacs, Sergio R. Ojeda, 2011, Page 324; Guyton's physiology, 22nd edition, Table 74-1 Page 907",
+  "explanationSummary": "Opponent theory for colour vision is proposed by Hering This theory states that the three primary colours red, blue and green oppose one another so that the opponent processing cells can't detect the presence of both colours at the same time Neurotransmitter stored in rods and cones is glutamate Ref: Ganong 25th ed/page 191",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "Nervous system",
     "keyPoints": [
-      "TRH is derived from a pro-TRH peptide.",
-      "Like other hypothalamic-releasing hormones, TRH reaches the anterior pituitary the hypothalamic-pituitary poal circulation.",
-      "It interacts with specific receptors on pituitary thyrotrophs to release TSH and on mammotrophs to release prolactin."
+      "Key answer: Involves opponent colour cells"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

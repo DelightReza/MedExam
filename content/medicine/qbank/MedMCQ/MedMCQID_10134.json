@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_10134",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "acute_coronary_syndrome",
+  "topicName": "Acute coronary syndrome",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "On the basis of given ECG what is the most probable diagnosis ?",
+  "options": [
+    "Anterolateral wall MI",
+    "Anteroseptal MI",
+    "Anterior wall MI",
+    "Extensive anterior wall MI"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The given ECG shows ST elevation in leads V1-V4 which suggest acute anteroseptal wall MI. Acute septal MI is associated with ST elevation, Q wave formation and T wave inversion in the leads overlying the septal region of the hea (V2 and V3).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Acute coronary syndrome",
+    "keyPoints": [
+      "The given ECG shows ST elevation in leads V1-V4 which suggest acute anteroseptal wall MI.",
+      "Acute septal MI is associated with ST elevation, Q wave formation and T wave inversion in the leads overlying the septal region of the hea (V2 and V3)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

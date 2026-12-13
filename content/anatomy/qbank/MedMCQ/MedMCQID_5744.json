@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANATOMY_5744",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "bacteriology",
+  "topicName": "Bacteriology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All the following species of Haemophillus show satellitism , except",
+  "options": [
+    "H. influenzae",
+    "H.aegypticus",
+    "H.haemolyticus",
+    "H.ducreyi"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Satellitism is seen when the organism lacks factor V that is provided by S.aureus. But H.ducreyi is needs only factor X for growth. Hence it does not show satellitism.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Bacteriology",
+    "keyPoints": [
+      "Satellitism is seen when the organism lacks factor V that is provided by S.aureus.",
+      "But H.ducreyi is needs only factor X for growth.",
+      "Hence it does not show satellitism."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

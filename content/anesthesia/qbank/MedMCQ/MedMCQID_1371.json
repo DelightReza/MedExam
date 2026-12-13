@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1371",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Characteristic of an ideal gas is –",
+  "options": [
+    "Volume is directly proportional to change in pressure",
+    "Volume is inversely proportional to change in temperature",
+    "At absolute temp. volume of gas is 1",
+    "Obeys Charles, Byles and Avagadro laws"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "An ideal gas is one which obeys Boyle's law, charle's law and Avogadro law :- The ideal gas equation is :- Volume (v) = (number of moles (n) × gas constant (R) × Temperature (T)) / Pressure P Byole's law :-At a constant temperature, volume of gas is inversely proportional to pressure (see ideal gas equation). Charle's law :- At a constant pressure, volume of gas is direct proportional to temperature (see ideal gas equation). Avogardo's low :- Equal volumes of gas at same temperature & pressure contains same number of moleules. At standard temperature the volume of a mole of gas is 22.4 liters.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Charle's law :- At a constant pressure, volume of gas is direct proportional to temperature (see ideal gas equation).",
+      "Avogardo's low :- Equal volumes of gas at same temperature & pressure contains same number of moleules.",
+      "At standard temperature the volume of a mole of gas is 22.4 liters."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

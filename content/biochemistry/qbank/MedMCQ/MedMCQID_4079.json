@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4079",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "techniques_in_molecular_biology",
+  "topicName": "Techniques in molecular biology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The enzyme used to \"flush\" the sticky ends of DNA is",
+  "options": [
+    "Klenow fragment",
+    "Polynucleotide kinase",
+    "Alkaline phosphatase",
+    "Primase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Flushing of sticky ends means to remove the sticky ends (3' overhangs) for producing blunt-ended DNA (no overhangs). The sticky ends has 3' overhangs which can be digested with Klenow fragment (has 3'-5' exonuclease activity) to produce blunt-end DNA. Tool Role Type II restriction enzymes Cleaves DNA at specific sites DNA ligase Phosphodiester bond formation between 2 fragments Klenow fragments (DNA polymerase I without 5' to 3' exonuclease activity) Used previously for polymerization in PCR reactions Polynucleotide kinase Catalyse the transfer of g phosphate from ATP Alkaline phosphatase Removes the phosphate group from 5' end to prevent self annealing of sticky ends of DNA Reverse transcriptase RNA dependent DNA polymerase for cDNA synthesis RNAase H Removes RNA from DNA-RNA hybrid Exonuclease III Removes nucleotide from 3' end Phage g…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Techniques in molecular biology",
+    "keyPoints": [
+      "Flushing of sticky ends means to remove the sticky ends (3' overhangs) for producing blunt-ended DNA (no overhangs).",
+      "The sticky ends has 3' overhangs which can be digested with Klenow fragment (has 3'-5' exonuclease activity) to produce blunt-end DNA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

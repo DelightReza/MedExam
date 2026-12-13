@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6096",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with Hb-6 gm%, TLC 1200, platelet-60,000, MCV-12 fl, what is the diagnosis?",
+  "options": [
+    "Aplastic anemia",
+    "Megaloblastic anemia",
+    "PNH",
+    "Myelofibrosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The ﬁndings in the given question are: Anemia (Hb = 6 gm%), Reduced leukocyte count (TLC=1200), Reduced platelet count (60000), Reduced MCV (12 fL). Normal value of MCV is 80-100 fL. It is the measure of size of RBC. Reduced MCV means microcytic and increased MCV means macrocytic RBCs. Normal TLC is 4000-11000, normal platelet count is 1,50,000 to 4,50,000 and normal Hb is above 12 g/dL. Now, considering the options one by one: Aplastic anemia has reduced RBC, WBC as well as platelet counts. Anemia is normocytic normochromic, thus it can be easily ruled out. Paroxysmal nocturnal hemoglobinuria (PNH) typically presents with anemia which is usually normocytic normochromic. If MCV is high, it is due to reticulocytosis. Neutropenia and thrombocytopenia may or may not be present. Therefore, this option also cannot be the answer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The ﬁndings in the given question are: Anemia (Hb = 6 gm%), Reduced leukocyte count (TLC=1200), Reduced platelet count (60000), Reduced MCV (12 fL).",
+      "Normal value of MCV is 80-100 fL.",
+      "It is the measure of size of RBC."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

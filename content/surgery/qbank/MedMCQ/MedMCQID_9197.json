@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_9197",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Test based on counting the direction of each within paired sample is-",
+  "options": [
+    ".'t' test",
+    "Z test",
+    "F test",
+    "Sign test"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "* The 'Sign test' is non parametric / distribution free test which can be utilized to analyze paired sample * It is based on counting the direction (or Sign) of each 'within-pair difference",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "* The 'Sign test' is non parametric / distribution free test which can be utilized to analyze paired sample * It is based on counting the direction (or Sign) of each 'within-pair difference"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

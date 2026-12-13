@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3367",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A ceain commuity has 100 children out of whom 28 are immunuzed against measles; 2 of them acquire measles simultaneously; Subsequently 14 get measles. Assuming the efficacy of vaccine to be 100%. What is the sec. Attack rate -",
+  "options": [
+    "5%",
+    "10%",
+    "20%",
+    "21.50%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "20% o The impoant features of SAR : - i) The primary case is excluded from both the numerator and denominator. ii) Denominator is restricted to susceptible contacts of primary case. iii) In denominator, person should be suscetible ---> Immune person (to disease) are not susceptible to develop the disease, So they are excluded. iv) Disease should develop within the range of incubation period.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "20% o The impoant features of SAR : - i) The primary case is excluded from both the numerator and denominator.",
+      "ii) Denominator is restricted to susceptible contacts of primary case.",
+      "iii) In denominator, person should be suscetible ---> Immune person (to disease) are not susceptible to develop the disease, So they are excluded."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

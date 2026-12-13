@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7380",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following therapeutic index (T.I.) values represent the greatest safety profile for a drug?",
+  "options": [
+    "100",
+    "1,000",
+    "500",
+    "2"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Although factors such as idiosyncratic reactions or allergic reactions can contribute to the overall safety profile of a drug, the therapeutic index gives a reliable indication of the drugs safety margin if other considerations are assumed to be equal. The therapeutic index represents the ratio between the median lethal dose (LD50) and the median effective dose ( ED50) of a drug. This calculation of LD50/ DD50 generates an index that is the therapeutic window between the dose that produces the desired effect and the dose that results in toxic effects. Like all indices, the T.I. is dimensionless since the dose units, usually express in \"mg-kg \", cancel each other. The therapeutic index conveniently represents the safety merger of a drug. The greater the therapeutic ratio, or spread, between the ED50 and LD50, the greater the drug safety.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The therapeutic index represents the ratio between the median lethal dose (LD50) and the median effective dose ( ED50) of a drug.",
+      "This calculation of LD50/ DD50 generates an index that is the therapeutic window between the dose that produces the desired effect and the dose that results in toxic effects.",
+      "Like all indices, the T.I."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

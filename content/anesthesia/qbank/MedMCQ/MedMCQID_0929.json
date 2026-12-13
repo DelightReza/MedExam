@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0929",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30-year-old man is scheduled for a laparoscopic cholecystectomy for biliary colic. He repos a family history of prolonged paralysis during general anesthesia. Which of the following medications should be avoided during his procedure?",
+  "options": [
+    "Succinylcholine",
+    "Vecuronium",
+    "Pancuronium",
+    "Etomidate"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The family history is suggestive of a pseudocholinesterase deficiency which prolongs the effects of succinylcholine, a depolarizing neuromuscular blocking agent, as well as of mivacurium, a non-depolarizing agent. Vecuronium, pancuronium, and cis-atracurium are other non-depolarizing agents that are not affected by this enzyme deficiency. Etomidate is used for rapid sequence induction and is not affected by pseudocholinesterase deficiency; etomidate does block steroid synthesis and has been associated with acute adrenal insufficiency",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Vecuronium, pancuronium, and cis-atracurium are other non-depolarizing agents that are not affected by this enzyme deficiency.",
+      "Etomidate is used for rapid sequence induction and is not affected by pseudocholinesterase deficiency; etomidate does block steroid synthesis and has been associated with acute adrenal insufficiency"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

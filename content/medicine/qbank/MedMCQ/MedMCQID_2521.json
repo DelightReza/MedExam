@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2521",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_3",
+  "topicName": "ECG and Arrhythmia 3",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a patient with history of recurrent syncope, Holter recording shows QT interval of 680msec. Which disease is suspected in this patient?",
+  "options": [
+    "Long QT syndrome",
+    "Brugada syndrome",
+    "Arrhythmogenic RV dysplasia",
+    "Lev's disease"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Normal QT interval= 360-440 msec. Option A: QT interval prolonged- predisposes to Torsades de Pointes , so Dx of this is Long QT syndrome. Option B: Channel defect (SCN5A defect) in hea-->depolarization is defective -->defective development of voltage gradient leads to arrhythmia which result in Brugada syndrome. Option C: ARVD is fibrofatty deposition in RV epicardium & in ECG presence of Epsilon wave Option D: Lev's disease characterized by fibrosis in conduction system, so will result in Bradyarrhythmia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 3",
+    "keyPoints": [
+      "Normal QT interval= 360-440 msec.",
+      "Option A: QT interval prolonged- predisposes to Torsades de Pointes , so Dx of this is Long QT syndrome.",
+      "Option B: Channel defect (SCN5A defect) in hea-->depolarization is defective -->defective development of voltage gradient leads to arrhythmia which result in Brugada syndrome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

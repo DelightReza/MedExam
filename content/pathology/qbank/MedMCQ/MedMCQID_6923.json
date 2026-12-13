@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6923",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "immunity_disorders",
+  "topicName": "Immunity disorders",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 31-year-old man with AIDS complains of difficulty in swallowing. Examination of his oral cavity demonstrates whitish membranes covering much of his tongue and palate. Endoscopy also reveals several whitish, ulcerated lesions in the esophagus. These pathologic findings are fundamentally caused by loss of which of the following immune cells in this patient?",
+  "options": [
+    "B lymphocytes",
+    "Helper T lymphocytes",
+    "Killer T lymphocytes",
+    "Monocytes/macrophages"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The fundamental lesion in such case is infection of CD4+ (helper) T lymphocytes There is depletion of this cell population and impaired immune function. As a result, patients with AIDS usually die of oppounistic infections. HIV does infect the monocyte/macrophage lineage (choice D), but infected cells exhibit little if any cytotoxicity. Diagnosis: AIDS",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunity disorders",
+    "keyPoints": [
+      "The fundamental lesion in such case is infection of CD4+ (helper) T lymphocytes There is depletion of this cell population and impaired immune function.",
+      "As a result, patients with AIDS usually die of oppounistic infections.",
+      "HIV does infect the monocyte/macrophage lineage (choice D), but infected cells exhibit little if any cytotoxicity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

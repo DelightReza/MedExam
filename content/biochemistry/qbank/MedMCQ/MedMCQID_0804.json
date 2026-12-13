@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0804",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzyme_kinetics",
+  "topicName": "Enzyme Kinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Enzyme specificity is given by -",
+  "options": [
+    "Km",
+    "Vmax",
+    "Both",
+    "None"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Km \"The of an enzyme is the concentration of the substrate that enables the enzyme to function at half maximum activity and is therefore a measure of the specificity of a substrate for the enzyme\"___________Clinical biochemistryo Actually enzyme specificity is not measured by Km alone.o It is measured by the ratio Kcat/Km which is a second order rate constant for the reaction between substrate and free enzyme.o This ratio is important, for it provides a direct measure of enzyme efficiency and specificity,o Note : Kcat is turnover number and measures the rate of the catalytic process.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzyme Kinetics",
+    "keyPoints": [
+      "Key answer: Km"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3360",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following would cause an immediate reduction in the amount of potassium leaking out of a cell?",
+  "options": [
+    "Increasing the permeability of the membrane to potassium",
+    "Increasing (hyperpolarizing) the membrane otential",
+    "Decreasing the extracellular potassium concentration",
+    "Reducing the activity of the sodium-potassium pump"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The amount of potassium leaking out of the cell depends on its driving forces and its membrane conductance. The driving forces are the membrane potential and the concentration gradient. Hyperpolarizing the membrane makes the inside of the cell more negative and therefore, makes it more difficult for potassium to flow out of the cell. Increasing the permeability of the membrane to potassium or decreasing the extracellular potassium concentration increases the flow of potassium out of the cell. Altering the activity of the sodium-potassium pump or the extracellular sodium concentration has no immediate effect on the flow of potassium across the membrane. However, decreasing the activity of the sodium-potassium pump will ultimately depolarize the membrane, increasing the flow of potassium out of the cell.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The amount of potassium leaking out of the cell depends on its driving forces and its membrane conductance.",
+      "The driving forces are the membrane potential and the concentration gradient.",
+      "Hyperpolarizing the membrane makes the inside of the cell more negative and therefore, makes it more difficult for potassium to flow out of the cell."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

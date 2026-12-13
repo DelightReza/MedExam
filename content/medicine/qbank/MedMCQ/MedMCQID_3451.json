@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_3451",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Glycemic status over the last 2 weeks is best reflected by:",
+  "options": [
+    "HbA1C",
+    "Fructosamine assay",
+    "Anhydroglucitol assay",
+    "All of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The fructosamine assay (measuring glycated albumin) reflects the glycemic status over the prior 2 weeks. Alternative assays of glycemic control (including the 1,5 anhydroglucitol assay) should not be routinely used since studies demonstrating that it accurately predicts the complications of DM are lacking. Ref: Harrison's principle of internal medicine 17th edition, chapter 338.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The fructosamine assay (measuring glycated albumin) reflects the glycemic status over the prior 2 weeks.",
+      "Ref: Harrison's principle of internal medicine 17th edition, chapter 338."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

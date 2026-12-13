@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1972",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory Chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Number of ATPs produced from adipose tissue from 1 NADH (NAD+/ NADH) through respiratory chain:",
+  "options": [
+    "0 ATP",
+    "1 ATP",
+    "2 ATP",
+    "2.6 ATP"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "(2.6 ATP) > and , .Because of these inequalities, the cellular reduction potentials of these two pyridine nucleotides are not equivalent, and under prevailing cellular conditions, the NADP+/NADPH couple is a much better electron donating system than the NAD/NADH couple. Because each NADH is worth 2.5-3 ATP, each NADPH can be assigned a value of 3.5-4 ATP.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory Chain",
+    "keyPoints": [
+      "Because each NADH is worth 2.5-3 ATP, each NADPH can be assigned a value of 3.5-4 ATP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

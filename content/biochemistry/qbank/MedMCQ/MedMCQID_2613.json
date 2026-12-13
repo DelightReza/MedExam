@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2613",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The differences between the liver and muscle in the glucose utilization from blood are due to the different regulatory propeies of:",
+  "options": [
+    "Hexokinase",
+    "Pyruvate kinase",
+    "Phosphoglucomutase",
+    "Aldolase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Glucokinase is an isozyme of hexokinase in the liver. It has a different affinity to glucose and different regulatory propeies. Muscle hexokinase is inhibited by its product, glucose-6-phosphate, while glucokinase in the liver is inhibited by fructose-6-phosphate. In the last case, the inhibition involves an additional regulator protein. Fructose-1-phosphate (direct product of the phosphorylation of fructose) can replace fructose-6-phosphate competitively and thus block its inhibitive influence. This explains why high levels of fructose in the blood stimulate glucose uptake by the liver. Ref: Bender D.A., Mayes P.A. (2011). Chapter 20. Gluconeogenesis & the Control of Blood Glucose. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Glucokinase is an isozyme of hexokinase in the liver.",
+      "It has a different affinity to glucose and different regulatory propeies.",
+      "Muscle hexokinase is inhibited by its product, glucose-6-phosphate, while glucokinase in the liver is inhibited by fructose-6-phosphate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

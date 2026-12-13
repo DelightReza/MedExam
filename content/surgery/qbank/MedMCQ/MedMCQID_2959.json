@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_2959",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "wounds_tissue_repair_scars",
+  "topicName": "Wounds, Tissue Repair & Scars",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the coagulation factor involved exclusively in the extrinsic coagulation system? SELECT ONE.",
+  "options": [
+    "Factor II (prothrombin)",
+    "Factor V",
+    "Factor VII",
+    "Factor VIII"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "There are two coagulation pathways - extrinsic and intrinsic. In the extrinsic system, tissue thromboplastin (a lipoprotein) interacts with factor VII. The intrinsic pathway requires factors XII, XI, IX, and VIII. Factor XII is the initial step in the coagulation cascade. Factor XII, activated by contact with a nonendothelial substance, will activate factor XI (plasma thromboplastin antecedent). However, factor XI can be activated even when factor XII is deficient. Calcium is required for nearly all of the enzyme reactions in both the intrinsic and extrinsic systems. The amount of ionized calcium required for these reactions is extremely small, and clinical hypocalcemia itself is not a cause of abnormal bleeding. Fibrin split products are not part of the normal pathway in either the intrinsic or extrinsic system.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Wounds, Tissue Repair & Scars",
+    "keyPoints": [
+      "There are two coagulation pathways - extrinsic and intrinsic.",
+      "In the extrinsic system, tissue thromboplastin (a lipoprotein) interacts with factor VII.",
+      "The intrinsic pathway requires factors XII, XI, IX, and VIII."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

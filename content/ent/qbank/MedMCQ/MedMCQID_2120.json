@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ENT_2120",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "An elderly patient with chronic otitis media (middle ear infection) might have all the following complications, EXCEPT:",
+  "options": [
+    "Inability to chew food due to injury to the mandibular division of the trigeminal nerve (CN V)",
+    "Loss of taste in the anterior pa of the tongue due to injury to the chorda tympani nerve",
+    "Mastoiditis",
+    "Paralysis of facial muscles due an injury to the facial nerve (CN VII)"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The mandibular division of the trigeminal nerve is not associated with the middle ear. So, chronic ear infections should have no effect on this structure.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "The mandibular division of the trigeminal nerve is not associated with the middle ear.",
+      "So, chronic ear infections should have no effect on this structure."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

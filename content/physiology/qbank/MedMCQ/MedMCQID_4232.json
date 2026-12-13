@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4232",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two vessels are compared as shown belorv. Assuming constant pressure along both the vessels and linear flow pattern, what will be the flow across the vessel 1 compared to vessel 2?",
+  "options": [
+    "2 times",
+    "4 times",
+    "8 times",
+    "16 times"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer- C. 8 timesPoiseuille Hagen FormulaF = (PA - PB) x (p /8) x (1/?) x (r4/L)Where,F= flowPA-PB = pressure difference between two ends of the tube? = viscosityr = radius of tubeL = length of tubeBecause flow is equal to pressure difference divided by resistance (R),R = 8?L/pr4",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "8 timesPoiseuille Hagen FormulaF = (PA - PB) x (p /8) x (1/?) x (r4/L)Where,F= flowPA-PB = pressure difference between two ends of the tube?",
+      "= viscosityr = radius of tubeL = length of tubeBecause flow is equal to pressure difference divided by resistance (R),R = 8?L/pr4"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

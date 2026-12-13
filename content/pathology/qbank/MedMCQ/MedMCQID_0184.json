@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0184",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "general_pathology",
-  "topicName": "General pathology",
+  "topicId": "miscellaneous",
+  "topicName": "miscellaneous",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Gaucher's disease is inherited as?",
+  "stem": "A 22-year-old African American male wants to know if he has sickle cell trait. He has no previous history of the signs or symptoms of sickle cell anemia. What laboratory method or test can be used to detect the presence of hemoglobin S?",
   "options": [
-    "Autosomal recessive",
-    "Autosomal dominant",
-    "X-linked recessive",
-    "X-linked dominant"
+    "Coombs' test",
+    "Osmotic fragility test",
+    "Metabisulfite test",
+    "Sucrose hemolysis test"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Gaucher disease results from mutation in the gene that encodes glucocerebrosidase. There are three autosomal recessive variants of Gaucher disease resulting from distinct allelic mutations. Common to all is variably deficient activity of a glucocerebrosidase that normally cleaves the glucose residue from ceramide. This deficit leads to an accumulation of glucocerebroside, an intermediate in glycolipid metabolism, in the mononuclear phagocytic cells and their transformation into so-called Gaucher cells. (Robbins Basic Pathology,9th edition,pg no. 231)",
+  "explanationSummary": "The metabisulfite test is used to detect the presence of hemoglobin S, but it does not differentiate the heterozygous sickle cell trait from the homozygous sickle cell disease. The test is based on the fact that erythrocytes with a large propoion of hemoglobin S sickle in solutions of low oxygen content. Metabisulfite is a reducing substance that enhances the process of deoxygenation. The osmotic fragility test is a diagnostic test for hereditary spherocytosis. Spherocytes lyse at a higher concentration of salt than do normal cells, thus causing an increased osmotic fragility. The direct antiglobulin test (DAT), or Coombs' test, is used to differentiate autoimmune hemolytic anemia (AIHA) due to the presence of anti-red cell antibodies from other forms of hemolytic anemia.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General pathology",
+    "title": "miscellaneous",
     "keyPoints": [
-      "Gaucher disease results from mutation in the gene that encodes glucocerebrosidase.",
-      "There are three autosomal recessive variants of Gaucher disease resulting from distinct allelic mutations.",
-      "Common to all is variably deficient activity of a glucocerebrosidase that normally cleaves the glucose residue from ceramide."
+      "The metabisulfite test is used to detect the presence of hemoglobin S, but it does not differentiate the heterozygous sickle cell trait from the homozygous sickle cell disease.",
+      "The test is based on the fact that erythrocytes with a large propoion of hemoglobin S sickle in solutions of low oxygen content.",
+      "Metabisulfite is a reducing substance that enhances the process of deoxygenation."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

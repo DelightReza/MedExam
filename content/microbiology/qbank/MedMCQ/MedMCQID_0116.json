@@ -2,33 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0116",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "virology",
-  "topicName": "Virology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Vaccination causing intussusception is",
+  "stem": "Which is false regarding Gram positive cocci ?",
   "options": [
-    "Rotavirus",
-    "Parvovirus",
-    "Poliovirus",
-    "BCG"
+    "Staph. saprophyticus causes UTI in females",
+    "Micrococci are oxidase positive",
+    "Most enterococci are sensitive to penicillin",
+    "Pneumococci are capsulated"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Rotavirus vaccination - there is a potentially high risk of intussusception with the first dose when this vaccine is given to infants aged more than 12weeks. Ref: Park&;s textbook of preventive and social medicine; 23rd edition.",
+  "explanationSummary": "Unlike streptococci enterococci are not reliably killed by penicillin or ampicillin alone at concentration acheived clinically in the blood or tissues. Antimicrobial susceptibility testing should be performed routinely on enterococcal isolates. Other options Option ‘a’ • Staph. saprophyiticus specially causes UTI in sexually active young women. Option ‘b’ • Micrococci are catalase and oxidase positive Gr (+ve) cocci. They are strict aerobes and are non pathogenic. Micrococci are differentiated from Staphylococci by Hugh and deifson oxidation fermentation test in which micrococci shows oxidative pattern while staphylococci show fermentive pattern.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Virology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Rotavirus vaccination - there is a potentially high risk of intussusception with the first dose when this vaccine is given to infants aged more than 12weeks.",
-      "Ref: Park&;s textbook of preventive and social medicine; 23rd edition."
+      "Unlike streptococci enterococci are not reliably killed by penicillin or ampicillin alone at concentration acheived clinically in the blood or tissues.",
+      "Antimicrobial susceptibility testing should be performed routinely on enterococcal isolates.",
+      "Other options Option ‘a’ • Staph."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,32 +2,34 @@
   "qid": "MedMCQID_ENT_0107",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "ear",
+  "topicName": "Ear",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Palpatory thud audible slap is seen in:",
+  "stem": "Cold caloric test stimulates",
   "options": [
-    "Tracheal foreign body",
-    "Bronchial foregion body",
-    "Laryngeal foreign body",
-    "None"
+    "Cochlea",
+    "Lateral semicircular canal",
+    "Posterior semicircular canal",
+    "All"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "A foreign body in trachea may move up and down the trachea between the carnia and the undersurface of vocal cords causing \"audible slap\" and \"palpatory thud.\"",
+  "explanationSummary": "Stimulation of semicircular canal produces nystagmus and the direction of nystagmus is determined by the plane of the canal being stimulated. In cold caloric test, the lateral semicircular canal is stimulated. (Ref: Diseases of EAR, NOSE AND THROAT by PL DHINGRA - 6th Edition)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Ear",
     "keyPoints": [
-      "A foreign body in trachea may move up and down the trachea between the carnia and the undersurface of vocal cords causing \"audible slap\" and \"palpatory thud.\""
+      "Stimulation of semicircular canal produces nystagmus and the direction of nystagmus is determined by the plane of the canal being stimulated.",
+      "In cold caloric test, the lateral semicircular canal is stimulated.",
+      "(Ref: Diseases of EAR, NOSE AND THROAT by PL DHINGRA - 6th Edition)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

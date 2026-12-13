@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5949",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "RAS gene is inhibited by:",
+  "options": [
+    "Cyclic GMP",
+    "Adenosine triphosphate",
+    "CD-kinase",
+    "GTPase activating protein"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Ras is a protein which acts a like a switch to regulate cell division. It is activated when bound to GTP while it is inactivated when bound to GDP. GAP (GTPase Activating protein) regulates the Ras protein by causing hydrolysis of GTP bound to Ras. This leads to inactivation of the Ras thus inhibiting the cell cycle.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Ras is a protein which acts a like a switch to regulate cell division.",
+      "It is activated when bound to GTP while it is inactivated when bound to GDP.",
+      "GAP (GTPase Activating protein) regulates the Ras protein by causing hydrolysis of GTP bound to Ras."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

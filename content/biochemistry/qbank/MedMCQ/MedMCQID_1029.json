@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1029",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Long chain fatty acid is transported into inner mitochondria membrane by",
+  "options": [
+    "Acyl carrier protein",
+    "Acyl carnitine",
+    "Simple diffusion",
+    "Energy mediated"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Acyl carnitine Activated long chain fatty acid (acyl CoA) cannot penetrate the inner mitochondrial membrane. Acyl group of acyl CoA is transferred to carnitine, resulting in the formation of acylcarnitine. Acylcarnitine is then transported across the inner mitochondrial membrane into the mitochondrial matrix by translocase. Once inside the mitochondrion, an acyl group of acylcarnitine is transferred back to CoA, resulting in the formation of acyl-CoA which undergoes β -oxidation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Acyl carnitine Activated long chain fatty acid (acyl CoA) cannot penetrate the inner mitochondrial membrane.",
+      "Acyl group of acyl CoA is transferred to carnitine, resulting in the formation of acylcarnitine.",
+      "Acylcarnitine is then transported across the inner mitochondrial membrane into the mitochondrial matrix by translocase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

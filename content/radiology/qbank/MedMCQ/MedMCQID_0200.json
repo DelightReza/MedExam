@@ -2,38 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0200",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "g_i_t",
-  "topicName": "G.I.T.",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Most sensitive investigation for diagnosis of Meckel's diverticulum is?",
+  "stem": "A 2 year old boy suffering from leukaemia, following are the X-ray finding – a) Osteolytic lesion in flat bonesb) Metaphysial osteoporosisc) Periosteal new bone formationd) Osteosclerosis of long bonee) Transverse line of dark band below the growth plate",
   "options": [
-    "USG",
-    "CT Scan",
-    "Barium enema",
-    "99m-Tc pertechnetate scan"
+    "bce",
+    "acde",
+    "abcd",
+    "abde"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Imaging wise Meckel diverticulum appears like normal bowel, however Meckel's bleeds because it has ectopic gastric mucosa - secretes acid - damages the mucosa. Most common presentation of Meckel's: GI bleedingQ with abdominal pain. Tc99m - pertechnate scan is most sensitive for diagnosisQ",
+  "explanationSummary": "Leukemia Dark bands above the metaphysis called Growth Arrest Lines. These translucent transverse metaphyseal bands are the earliest & characteristic findings. Metaphyseal lucencies affects maximum growth. Characterstically, there are zones of rerefaction with delicate subperiosteal new bone formation in the metaphysial regions of femur, humerus or spine and pelvis. X-ray reveals subepriosteal and subepiphyseal resorption of bones. Osteolytic lesions seen in half of the cases and is commonest in shaft of long bones. But any bone can be involved. Osteoblastic lesions are rare, occur in metaphysis → Metaphysial osteosclerosis. ALL may show following features on X-ray. Periosteal reaction (periosteal new bone formation) Metaphyseal cortical erosions Altered medullary trabeculations, subepiphyseal bone resorption.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "G.I.T.",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Imaging wise Meckel diverticulum appears like normal bowel, however Meckel's bleeds because it has ectopic gastric mucosa - secretes acid - damages the mucosa.",
-      "Most common presentation of Meckel's: GI bleedingQ with abdominal pain.",
-      "Tc99m - pertechnate scan is most sensitive for diagnosisQ"
+      "Leukemia Dark bands above the metaphysis called Growth Arrest Lines.",
+      "These translucent transverse metaphyseal bands are the earliest & characteristic findings.",
+      "Metaphyseal lucencies affects maximum growth."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

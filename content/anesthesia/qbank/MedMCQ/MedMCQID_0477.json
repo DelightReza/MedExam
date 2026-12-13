@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0477",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "monitoring_in_anesthesia",
+  "topicName": "Monitoring in Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All true about interaction of reading of spo2 and methemoglobinaemia, except-",
+  "options": [
+    "MetHb absorbs red and infrared wavelength of light in a 1:1 ratio corresponding",
+    "Increase in Methb produce an underestimation when spo2 > 70%",
+    "Increase in Met Hb produce an overestimation when spo2 <70%",
+    "Does not get affected in Methemoglobinaemia"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Met Hb absorb red and infrared wavelengths of light in a 1:1 ratio corresponding to an SpO2 of approximately 85%. Therefore, increases in Met Hb produce an underestimation when SpO2> 70% and an overestimation when SpO2 <70%.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Monitoring in Anesthesia",
+    "keyPoints": [
+      "Met Hb absorb red and infrared wavelengths of light in a 1:1 ratio corresponding to an SpO2 of approximately 85%.",
+      "Therefore, increases in Met Hb produce an underestimation when SpO2> 70% and an overestimation when SpO2 <70%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4729",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "hematology",
+  "topicName": "Hematology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True about low molecular weight heparin except:",
+  "options": [
+    "Predictable bioavailability",
+    "Inhibit factor Ela and Xa",
+    "Favorable pharmacokinetics",
+    "PT, apt monitoring not required."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Inhibit factor IIa and XaLow molecular weight is sensitive to factor Xa. It has better bioavailability. Its response is predictable therefore monitoring of PT is not required. Example are- dalteparin, enoxaparin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hematology",
+    "keyPoints": [
+      "Inhibit factor IIa and XaLow molecular weight is sensitive to factor Xa.",
+      "It has better bioavailability.",
+      "Its response is predictable therefore monitoring of PT is not required."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

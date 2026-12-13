@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0503",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a 4 nucleotide sequence code for an amino acid instead of 3 then theoretically how many unique amino acids could be coded by such a system?",
+  "options": [
+    "16",
+    "64",
+    "128",
+    "256"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "There are four types of nucleotides (A, T, G, C). Normally the codons are made up of 3 nucleotides. Thus there are 43 = 64 possible codon combinations. If the codons are made up of 4 nucleotides, then there would be 44 = 256 possible codon combinations. If the codons are made up of 2 nucleotides, there would be 42 = 16 possible codon combinations.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "There are four types of nucleotides (A, T, G, C).",
+      "Normally the codons are made up of 3 nucleotides.",
+      "Thus there are 43 = 64 possible codon combinations."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

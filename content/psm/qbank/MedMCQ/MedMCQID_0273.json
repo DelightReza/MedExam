@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0273",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "non_communicable_diseases",
+  "topicName": "Non communicable diseases",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The measure of variability indicating how many standard detions, an observation is above or below the mean is",
+  "options": [
+    "Z score",
+    "Standard error (S.E)",
+    "Standard detion (S.D)",
+    "Co-efficient of Variation"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A z-score is the number of standard detions from the mean. The coefficient of variation (CV) is a measure of relative variability. It is the ratio of the standard detion to the mean. Ref : Park 23rd edition Pgno : 849",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Non communicable diseases",
+    "keyPoints": [
+      "A z-score is the number of standard detions from the mean.",
+      "The coefficient of variation (CV) is a measure of relative variability.",
+      "It is the ratio of the standard detion to the mean."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

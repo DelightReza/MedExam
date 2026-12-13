@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_9105",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "shock",
+  "topicName": "Shock",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "During the treatment of septic shock, a 28-year-old male remains hypotensive despite adequate volume replacement; PA occlusion pressure is 18 mm Hg. When dopamine is staed , ventricular tachycardia develops and this is unresponsive to lidocaine. The V-tach conves back to sinus rhythm once the dopamine is stopped. At this point, which of the following treatments are most appropriate for this hypotensive patient?",
+  "options": [
+    "Amrinone",
+    "Dobutamine",
+    "Epinephrine",
+    "Phenylephrine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Dopamine activates b1-receptors and this was probably the reason for the arrhythmia. Amrinone will inhibit phosphodiesterase and result in an increased cyclic AMP level, producing the same result as b-receptor stimulation. Dobutamine and epinephrine also stimulate the b- receptors. The only choice which stimulates only a-adrenergic receptors is phenylephrine. Intraaoic balloon pump is invasive, therefore, less appropriate as a choice.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Shock",
+    "keyPoints": [
+      "Dopamine activates b1-receptors and this was probably the reason for the arrhythmia.",
+      "Amrinone will inhibit phosphodiesterase and result in an increased cyclic AMP level, producing the same result as b-receptor stimulation.",
+      "Dobutamine and epinephrine also stimulate the b- receptors."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

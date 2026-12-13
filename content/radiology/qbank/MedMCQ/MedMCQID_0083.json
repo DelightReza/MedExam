@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0083",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "cardiovascular_radiology",
+  "topicName": "Cardiovascular Radiology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The symmetrical radiopacities marked with arrow are most likely:",
+  "stem": "Red Color on color doppler suggests?",
   "options": [
-    "Genial tubercle",
-    "Mental ridges",
-    "Mylohyoid ridges",
-    "Both 1 and 2"
+    "Aerial Blood",
+    "Venous Blood",
+    "Flow towards the transducer",
+    "Flow Away from the transducer"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "On periapical radiographs of the mandibular central incisors, the mental ridge (protuberance) may occasionally be seen as two radiopaque lines sweeping bilaterally forward and upward toward the midline. They are of variable width and density and may be found to extend from low in the premolar area on each side up to the midline, where they lie just inferior to or are superimposed on the mandibular incisor roots. The image of the mental ridge is most prominent when the beam is directed parallel with the surface of the mental tubercle (as when using the bisecting-angle technique). Ref: White and Pharoah, pg- 145",
+  "explanationSummary": "Color Doppler Imaging: Doppler imaging illustrates only the direction of flow, color coded mean velocities and the range of the mean velocities. Blood flowing towards the ultrasound transducer is conventionally depicted in a band of colors ranging from deep red (low velocity) to bright yellow (high velocity). Flow in direction away from the transducer is indicated by band of colors ranging progressively from deep blue (low velocity) to cyan (high velocity).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Cardiovascular Radiology",
     "keyPoints": [
-      "The image of the mental ridge is most prominent when the beam is directed parallel with the surface of the mental tubercle (as when using the bisecting-angle technique).",
-      "Ref: White and Pharoah, pg- 145"
+      "Color Doppler Imaging: Doppler imaging illustrates only the direction of flow, color coded mean velocities and the range of the mean velocities.",
+      "Blood flowing towards the ultrasound transducer is conventionally depicted in a band of colors ranging from deep red (low velocity) to bright yellow (high velocity).",
+      "Flow in direction away from the transducer is indicated by band of colors ranging progressively from deep blue (low velocity) to cyan (high velocity)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

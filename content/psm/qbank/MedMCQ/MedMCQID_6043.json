@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6043",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a group of 100 children, the weight of a child is 15 kg. The standard error is 1.5 kg. Which one of the following is TRUE -",
+  "options": [
+    "95% of all children weigh between 12 and 18 kg",
+    "95% of all children weigh between 13.5 and 16.5 kg",
+    "99% of all children weigh between 12 and 18 kg",
+    "99% of all children weigh between 13.5 and 16.5kg"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Here the examiner himself has given us the value of standard error = 1.5 So, we can directly apply sample data to the population. 95% of data will be covered by 2 standard error = 15 ± 2 SE = 12 ± 3 = 12 to 18",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Here the examiner himself has given us the value of standard error = 1.5 So, we can directly apply sample data to the population.",
+      "95% of data will be covered by 2 standard error = 15 ± 2 SE = 12 ± 3 = 12 to 18"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0835",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are impoant pathological features noted in ATP 7B gene mutation, EXCEPT:",
+  "options": [
+    "Low serum ceruloplasmin",
+    "Low serum free copper",
+    "Low serum copper",
+    "Positive copper balance"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "ATP7B protein deficiency impairs Biliary copper excretion resulting in positive copper balance Hepatic copper accumulation Copper toxicity from oxidant damage It leads to low serum ceruloplasmin due to excess catabolism of apoceruloplasmin. Low serum copper is due to low ceruloplasmin level. Non ceruloplasmin bound copper level will be high-free copper. Ref: Harrison, E-18, P-3188.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Low serum copper is due to low ceruloplasmin level.",
+      "Non ceruloplasmin bound copper level will be high-free copper.",
+      "Ref: Harrison, E-18, P-3188."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

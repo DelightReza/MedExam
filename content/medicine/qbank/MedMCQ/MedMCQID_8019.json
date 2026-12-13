@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8019",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diabetes_mellitus",
+  "topicName": "Diabetes Mellitus",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30 year old female presented with complaints of increased thirst & polyuria. Her random plasma glucose is 230 mg/dL confirms the diagnosis of diabetes mellitus. Which of the following tests differentiates type 1 diabetes from type 2?",
+  "options": [
+    "Anti-GAD-65 antibody",
+    "Peroxisome proliferator-activated receptor g-2 polymorphism testing",
+    "Plasma insulin level",
+    "Testing for human leukocyte antigen (HLA) DR3"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Islet cell antibodies directed against GAD, insulin, IA/ICA-512, and ZnT-8 represents autoimmune process in type 1 diabetes. GAD-65 autoantibodies are widely available and can demonstrate antibodies in >85% of patients. HLA DR3 preference exist for type 1 diabetes but most individuals with predisposing halotypes do not develop disease. In early type 1 diabetes, some residual insulin can be present in plasma thus it is not useful to differentiate the two conditions Polymorphism of the peroxisome proliferator activated receptor g-2 is associated with type 2 diabetes but cannot distinguish the two conditions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes Mellitus",
+    "keyPoints": [
+      "Islet cell antibodies directed against GAD, insulin, IA/ICA-512, and ZnT-8 represents autoimmune process in type 1 diabetes.",
+      "GAD-65 autoantibodies are widely available and can demonstrate antibodies in >85% of patients.",
+      "HLA DR3 preference exist for type 1 diabetes but most individuals with predisposing halotypes do not develop disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

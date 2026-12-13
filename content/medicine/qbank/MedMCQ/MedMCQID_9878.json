@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9878",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_n_s",
+  "topicName": "C.N.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 16year old boy presents with symptoms similar to parkinsonism, on examination found to have dytonia and had no abnormalities on FD-PET scan, had clinical response to treatment with levodopa. What is the likely diagnosis?",
+  "options": [
+    "Dementia with lewy bodies",
+    "Atypical parkinsomism",
+    "Dopa-responsive dystonia",
+    "Multiple system atrophy - parkinsonism type"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Parkinsonism can also be seen in Dopa-Responsive Dystonia, a condition that results from a mutation in the GTP-Cyclohydrolase 1 gene which can lead to a defect in a cofactor for tyrosine hydroxylase and the impaired manufacture of dopa and dopamine. While it typically presents as dystonia. it can present as a biochemically based form of parkinsonism (due to reduced synthesis of dopamine) which closely resembles PD and responds to levodopa, but is not associated with abnormalities on fluoro-dopa positron emission tomography (FD-PET) nor neurodegeneration. This diagnosis should be considered in individuals aged <20 years who present with a clinical picture resembling PD. Ref Harrison 20th edition page 3123",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.N.S",
+    "keyPoints": [
+      "While it typically presents as dystonia.",
+      "This diagnosis should be considered in individuals aged <20 years who present with a clinical picture resembling PD.",
+      "Ref Harrison 20th edition page 3123"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

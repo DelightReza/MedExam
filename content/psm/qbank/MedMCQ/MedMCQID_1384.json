@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_1384",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "10 babies were born in a hospital 5 were less than 2.5 kg. And 5 were greater than 2.5 kg the average is -a) Arithmetic averageb) Geometric averagec) Median disposal d) Mode average",
+  "options": [
+    "ac",
+    "bc",
+    "ad",
+    "b"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "From the given data it can be mean or it can be median. Lets see :- Suppose the weight of 10 newborn are :­1.8, 2.7, 2.9, 2.1, 1.8, 3.0, 3.2, 2.3, 3.2, 2.0 5 values are less than 2.5 and 5 values are more than 2.5 Mean mean = 1.8 + 2.7 + 2.9 + 2.1 + 1.8 + 3.0 + 3.2 + 2.0 / 10 = 25/10 = 2.5 Median Arrange the data in ascending order :- 1.8, 1.8, 2.0, 2.1, 2.3, 2.7, 2.9, 3.0, 3.2, 3.2 Now there are two mid values → 2.3 & 2.7 So, median = 2.3 + 2.7 / 2 = 5/2 = 2.5",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "From the given data it can be mean or it can be median."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

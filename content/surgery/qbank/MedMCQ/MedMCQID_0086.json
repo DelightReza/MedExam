@@ -2,7 +2,7 @@
   "qid": "MedMCQID_SURGERY_0086",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
@@ -11,25 +11,23 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "False statement about Thyroglossal Duct cyst is-",
+  "stem": "Best diagnostic investigation for acute appendicitis in children is:",
   "options": [
-    "Infected thyroglossal cyst from sinus",
-    "Lined by pseudostratified columnar epithelium",
-    "40% cases have sub hyoid location",
-    "It is due to congenital"
+    "MRI",
+    "CECT",
+    "USG",
+    "X-ray."
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. Infected thyroglossal cyst from sinusThyroglossal cysts are the most common cause of midline neck masses and are generally located caudal to (below) the hyoid bone.Thyroglossal Duct Cysts are a bih defect.A thyroglossal cyst is lined by pseudostratified, ciliated columnar epithelium while a thyroglossal fistula is lined by columnar epithelium.A thyroglossal duct cyst may rupture unexpectedly, resulting in a draining sinus known as a thyroglossal fistula.",
+  "explanationSummary": "USGUltrasonography has a sensitivity of approximately 85% and a specificity of more than 90% for the diagnosis of acute appendicitis.Ultrasonography has the advantages of being a noninvasive modality requiring no patient preparation that also avoids exposure to ionizing radiation.Thus, it is commonly used in children and in pregnant patients with equivocal clinical findings suggestive of acute appendicitis.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Infected thyroglossal cyst from sinus"
+      "Key answer: USG"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

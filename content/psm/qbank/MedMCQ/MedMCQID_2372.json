@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2372",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Estimated mean Hemoglobin (I-lb) of 100 women is 10g%. Standard detion (a) is lgm%. Standard error of estimate will be -",
+  "options": [
+    "0.001",
+    "1",
+    "10",
+    "0.1"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "0.1 o Standard error of mean is calculated as Standard Detion/ VT1; where 'n' is the total number of values within the sample. Thus the standard error of mean hemoglobin from the above sample would be (1.0/ Vioo ) or 1/10 or 0.1.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "0.1 o Standard error of mean is calculated as Standard Detion/ VT1; where 'n' is the total number of values within the sample.",
+      "Thus the standard error of mean hemoglobin from the above sample would be (1.0/ Vioo ) or 1/10 or 0.1."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

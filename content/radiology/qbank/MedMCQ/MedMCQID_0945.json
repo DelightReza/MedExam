@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0945",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals in Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "In MRI the commonly field used is -",
+  "options": [
+    "0.05 tesla",
+    "100 tesla",
+    "1.1 tesla",
+    "11 tesla"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In MR examination, a large static magnetic field is applied. Field strengths for clinical equipment can vary between 0.2 and 7 T Most commonly used current MRI machines in diagnostic use are of 1.1 and 1.5T. Hence the single best answer would be 1.1 T The field strength of the magnet will influence the quality of the MR image regarding: * chemical shift aifacts * the signal to noise ratio (SNR) * motion sensitivity and susceptibility aifacts.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals in Radiology",
+    "keyPoints": [
+      "In MR examination, a large static magnetic field is applied.",
+      "Field strengths for clinical equipment can vary between 0.2 and 7 T Most commonly used current MRI machines in diagnostic use are of 1.1 and 1.5T."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,35 @@
   "qid": "MedMCQID_SURGERY_0057",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "Chronic alcoholic comes with pain epigastrium and recurrent vomiting. On examination guarding in upper epigastrium. Chest X-ray normal. What to do next?",
+  "stem": "Tumor marker for seminoma:",
   "options": [
-    "UGI endoscopy",
-    "Serum lipase",
-    "CECT",
-    "Alcohol breath test"
+    "PLAP",
+    "LDH",
+    "AFP",
+    "HCG"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. Serum lipaseSerum amylase and lipases are the initial investigations done in patients with acute pancreatitis.CECT is the investigation of choice but the initial investigation in such patients.",
+  "explanationSummary": "Answer- A. PLAPPLAP (Placental alkaline phosphatase):Elevated levels present in as many as 40% patients with advanced disease.Most useful as a marker for bulk disease.Elevated in seminomaa",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Serum lipaseSerum amylase and lipases are the initial investigations done in patients with acute pancreatitis.CECT is the investigation of choice but the initial investigation in such patients."
+      "PLAPPLAP (Placental alkaline phosphatase):Elevated levels present in as many as 40% patients with advanced disease.Most useful as a marker for bulk disease.Elevated in seminomaa"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

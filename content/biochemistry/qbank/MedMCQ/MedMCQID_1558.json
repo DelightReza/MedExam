@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1558",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Patient with HNPCC (hereditary nonpolyposis colon cancer) has genes with microsatellite instability. This is due to failure of which repair mechanism of DNA",
+  "options": [
+    "Mismatch repair",
+    "Base excision repair",
+    "Homologous end joining repair",
+    "Non homologous end joining repair"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Mismatch repair: It is one of the repair mechanisms in DNA replication. It operates when there is mismatched base paining. For eg: when A pairs with C. This repair mechanism is defective in HNPCC.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Mismatch repair: It is one of the repair mechanisms in DNA replication.",
+      "It operates when there is mismatched base paining.",
+      "For eg: when A pairs with C."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

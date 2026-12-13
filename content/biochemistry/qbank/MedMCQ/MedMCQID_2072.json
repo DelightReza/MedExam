@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2072",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "translation",
+  "topicName": "Translation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What sequence on the template strand of DNA corresponds to the first amino acid inseed into a protein?",
+  "options": [
+    "3' TAC 5'",
+    "3' UAA 5'",
+    "3' UAG 5'",
+    "3' AUG 5'"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "3' TAC 5' corresponds to the first amino acid inseed into a protein AUG is the codon for the 1st amino acid Template strand Strand of DNA which is being copied by the RNA polymerase. So, it will be complementary to the AUG. Complementary sequence of AUG is 3' TAC 5' hence the answer. Also, DNA does not contain Uracil. Thus options b, c and d can be easily ruled out.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Translation",
+    "keyPoints": [
+      "3' TAC 5' corresponds to the first amino acid inseed into a protein AUG is the codon for the 1st amino acid Template strand Strand of DNA which is being copied by the RNA polymerase.",
+      "So, it will be complementary to the AUG.",
+      "Complementary sequence of AUG is 3' TAC 5' hence the answer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

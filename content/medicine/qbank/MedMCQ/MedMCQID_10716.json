@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10716",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 63-year-old woman presents with symptoms of palpitations and atrial flutter on the ECG. Which of the following is the most likely mechanism of this arrhythmia?",
+  "options": [
+    "atrial asystole",
+    "atrial bigeminy",
+    "right atrial macro-reentry",
+    "AV nodal reentry"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Atrial flutter is characterized by regular atrial activation with an atrial rate of > 240 beats/min. The ventricular response depends on the conduction of the AV node, usually there is 2:1 or 3:1 conduction. It is now known that the predominant mechanism for atrial flutter is right atrial macro reentry with circular activation. Atrial flutter typically originates from the right atrium and most often involves a large circuit that travels around the area of the tricuspid valve. This type of atrial flutter is referred to a typical atrial flutter. Less commonly, atrial flutter can result from circuits in other areas of the right or left atrium.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "Atrial flutter is characterized by regular atrial activation with an atrial rate of > 240 beats/min.",
+      "The ventricular response depends on the conduction of the AV node, usually there is 2:1 or 3:1 conduction.",
+      "It is now known that the predominant mechanism for atrial flutter is right atrial macro reentry with circular activation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

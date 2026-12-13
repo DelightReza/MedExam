@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6104",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 30-year-old man undergoes a lung biopsy, which shows multiple nodular lesions consisting of large epithelioid cells surrounded by lymphocytes and fibroblasts. There is an area of necrosis in the center of some nodules. Numerous acid-fast bacilli are demonstrated by Ziehl-Neelsen staining within the cytoplasm of epithelioid cells. Silver stains for fungi are negative. Which of the following is the MOST likely condition that predisposed the patient to this pulmonary disease?",
+  "options": [
+    "Acquired immunodeficiency syndrome (AIDS)",
+    "Common variable immunodeficiency",
+    "Cystic fibrosis",
+    "Depressed level of consciousness"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The lesion shown is a necrotizing granuloma developing as a result of infection by acid-fast bacilli (most likely mycobacteria). Granulomatous inflammation is a specialized form of chronic inflammation, which begins with the uptake of foreign antigens by macrophages. These cells process and present the antigen to helper T lymphocytes, which in turn activate macrophages by interferon-g secretion. Granulomas may be due to infectious and noninfectious causes. Usually, infectious granulomas are necrotizing and non-infectious granulomas are non-necrotizing, but there are many exceptions to this rule. Among the infectious causes, mycobacterial infections are of the utmost impoance, especially in patients with AIDS. Fungi may also cause granulomas, which may be of the necrotizing or non-necrotizing type.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The lesion shown is a necrotizing granuloma developing as a result of infection by acid-fast bacilli (most likely mycobacteria).",
+      "Granulomatous inflammation is a specialized form of chronic inflammation, which begins with the uptake of foreign antigens by macrophages.",
+      "These cells process and present the antigen to helper T lymphocytes, which in turn activate macrophages by interferon-g secretion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

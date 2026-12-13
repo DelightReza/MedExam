@@ -2,32 +2,34 @@
   "qid": "MedMCQID_ENT_0010",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ent_high_yield",
   "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "Which focal length in the objective piece of microscope is commonly used for ear surgery?",
+  "stem": "All of the following are true regarding tonsillectomy in children except:",
   "options": [
-    "100mm",
-    "250 mm",
-    "450mm",
-    "950 mm"
+    "Extracapsular approach is best for cold approach",
+    "Sleep apnea is an indication",
+    "Adenoids should also be removed if significantly involved",
+    "Cricothyroid region is high and anterior in children than adults"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Focal length of objective lens: For ear surgery - 200 mm/ 250 mm For Nose / Paranasal sinus surgery - 300 mn For Laryngeal surgery-400 mn",
+  "explanationSummary": "Answer- A. Extracapsular approach is best for cold approachIntracapsular approach is prefened over exlracapsular approach in tonsillectomyfor cold opproach.'Intracapsular tonsillectomy with bipolar scissors results in less postoperative pain than extracapsular tonsillectomywith bipolar scissors in children age 5 to 19 years.Obstructive sleep apnea is the most common indicationfor T and A.'The most common indication for Tonsillectomy and Adenoidectomy (T and A) was for infectious etiology.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ent High-Yield",
     "keyPoints": [
-      "Focal length of objective lens: For ear surgery - 200 mm/ 250 mm For Nose / Paranasal sinus surgery - 300 mn For Laryngeal surgery-400 mn"
+      "Key answer: Extracapsular approach is best for cold approach"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

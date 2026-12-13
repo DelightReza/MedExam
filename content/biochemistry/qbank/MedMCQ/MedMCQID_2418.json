@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2418",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In an embryo with a complete deficiency of pyruvate kinase, how many net moles of ATP are generated in the conversion of 1 mole of glucose through the glycolytic pathway?",
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Normally, 1 mole of ATP is used to convert 1 mole of glucose to 1 mole of glucose-6-phosphate and a second to convert 1 mole of fructose-6-phosphate to the bisphosphate. Two those phosphates are produced by cleavage of fructose-1,6-bisphosphate. Because the two those phosphates are converted to pyruvate, four ATPs are generated: two by phosphoglycerate kinase and two by pyruvate kinase. Net, two ATPs are produced. If pyruvate kinase is completely deficient, two less ATPs will be produced, and thus, the net ATP production will be zero. It is unlikely that the embryo would survive with a complete deficiency of this enzyme.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "Normally, 1 mole of ATP is used to convert 1 mole of glucose to 1 mole of glucose-6-phosphate and a second to convert 1 mole of fructose-6-phosphate to the bisphosphate.",
+      "Two those phosphates are produced by cleavage of fructose-1,6-bisphosphate.",
+      "Because the two those phosphates are converted to pyruvate, four ATPs are generated: two by phosphoglycerate kinase and two by pyruvate kinase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

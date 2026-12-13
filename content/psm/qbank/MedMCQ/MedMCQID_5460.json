@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5460",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cardiologist found a highly significant correlation coefficient (r = 0.90) between systolic BP and serum cholesterol values of the patients attending his clinic. Which of the following statements is a wrong interpretation of the correlation coefficient observed?",
+  "options": [
+    "Since there is a high correlation, the magnitude of both the measurements are likely to be close to each other",
+    "A patient with a high level of systolic BP is also likely to have a high level of serum cholesterol.",
+    "A patient with a low level of systolic BP is also likely to have a low level of serum cholesterol",
+    "About 80% of the variation in systolic BP among his patients can be explained by their serum cholesterol values"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Since there is a high correlation, the magnitude of both the measurements are likely to be close to each other It has already been explained that correlation coefficient tells about the strength of association between two variables, but does not tell about the magnitude (quantity). Correlation coefficient in this question is 0.9 (r = 0.90), i.e. there is strong positive correlation between systolic BP and serum cholesterol; therefore, a patient with high level of systolic BP is likely to have high level of serum cholesterol and a patient with low level of systolic BP is likely to have low level of serum cholesterol (option b and c are correct).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Correlation coefficient in this question is 0.9 (r = 0.90), i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

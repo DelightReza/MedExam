@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4544",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Order for the Margin of error in the graph given above is?",
+  "options": [
+    "3>2>1",
+    "3>1>2",
+    "1>3>2",
+    "1=2=3"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(a) 3>2>1* Margin of Error: Amount of random sampling error in a survey's results* Margin of error is simply the \"radius\" (or half the width) of a confidence interval* Margin of error = Critical value x Standard error* Standard error is inversely related to sample size (SEmean = SD/[?]Sample size)* Margin of error is inversely related to the Sample size",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Key answer: 3>2>1"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

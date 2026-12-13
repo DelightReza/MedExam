@@ -2,35 +2,34 @@
   "qid": "MedMCQID_PATHOLOGY_0200",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "haematology",
+  "topicName": "Haematology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following glomerular disease is associated with Crescent formation?",
+  "stem": "Compared to the other leukemias, hairy cell leukemia is associated with which of the following infections -",
   "options": [
-    "Minimal change disease",
-    "Rapidly progressive glomerulonephritis",
-    "Focal and segmental glomerulosclerosis",
-    "Rapidly non progressive glomerulonephritis"
+    "Parvovirus D19",
+    "Mycoplasma",
+    "HTLV2",
+    "Salmonella"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The most common histological picture of Rapidly progressive glomerulonephritis is the presence of crescents in most of glomeruli. Crescents are formed by proliferation of parietal cells and by migration of monocytes and macrophages in the Bowman's space. The prognosis can be roughly related to the number of crescents. Ref: Robbins Pathologic Basis of Disease, 6th Edition, Page 951",
+  "explanationSummary": "Hairy cell leukaemia is seen in patients susceptibility to infections with mycobacterium avium intracellulare. Nontuberculous mycobacteria, also known as environmental mycobacteria, atypical mycobacteria and mycobacteria other than tuberculosis, are mycobacteria which do not cause tuberculosis or leprosy. NTM do cause pulmonary diseases that resemble tuberculosis Reference: textbook of Pathology 6th edition Author Harsha Mohan page number 378.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "Haematology",
     "keyPoints": [
-      "The most common histological picture of Rapidly progressive glomerulonephritis is the presence of crescents in most of glomeruli.",
-      "Crescents are formed by proliferation of parietal cells and by migration of monocytes and macrophages in the Bowman's space.",
-      "The prognosis can be roughly related to the number of crescents."
+      "Hairy cell leukaemia is seen in patients susceptibility to infections with mycobacterium avium intracellulare.",
+      "Nontuberculous mycobacteria, also known as environmental mycobacteria, atypical mycobacteria and mycobacteria other than tuberculosis, are mycobacteria which do not cause tuberculosis or leprosy.",
+      "NTM do cause pulmonary diseases that resemble tuberculosis Reference: textbook of Pathology 6th edition Author Harsha Mohan page number 378."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

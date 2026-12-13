@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7333",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "breast",
+  "topicName": "Breast",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42-year-old woman presents with a swollen, painful, erythematous left breast which does not respond to a 10-day course of oxacillin. Ultrasound reveals no abscess. The next step in management should be:",
+  "options": [
+    "Begin a 10-day course of vancomycin",
+    "Workup the patient for an immunosuppressive disease",
+    "Incise and drain the area",
+    "Biopsy the skin and parenchyma of the breast"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient should have a biopsy of the skin and breast tissues. The most likely diagnosis is inflammatory breast cancer. The skin should be included in order to assess for invasion of the dermal lymphatics. Dermal lymphatic invasion is not mandatory for the diagnosis of inflammatory breast cancer. Incision and drainage is not indicated as no abscess was seen on ultrasound. This is not likely to be caused by methicillin-resistant S. aureus; therefore a course of vancomycin would not be indicated. The other answers are not appropriate even if the problem was an infection.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Breast",
+    "keyPoints": [
+      "The patient should have a biopsy of the skin and breast tissues.",
+      "The most likely diagnosis is inflammatory breast cancer.",
+      "The skin should be included in order to assess for invasion of the dermal lymphatics."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

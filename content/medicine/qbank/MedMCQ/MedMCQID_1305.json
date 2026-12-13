@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1305",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with human immunodeficiency virus (HIV) infection has progressed to developing AIDS (clinical category C). Which of the following conditions is considered an AIDS-defining illness?",
+  "options": [
+    "antibodies to HIV",
+    "palpable lymphadenopathy",
+    "Kaposi sarcoma",
+    "oral candidiasis (thrush)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The current case definition of AIDS in a patient with HIV infection is done by symptoms and CD4+ T-lymphocyte cell count. Any category C symptoms (e.g., cervical cancer, mycobacterium avium infection, CMV, retinitis, Kaposi sarcoma, etc.) indicates frank AIDS as does a CD4+ T-cell count <200/mL regardless of symptoms. Shingles and thrush are category B symptoms.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "The current case definition of AIDS in a patient with HIV infection is done by symptoms and CD4+ T-lymphocyte cell count.",
+      "Any category C symptoms (e.g., cervical cancer, mycobacterium avium infection, CMV, retinitis, Kaposi sarcoma, etc.) indicates frank AIDS as does a CD4+ T-cell count <200/mL regardless of symptoms.",
+      "Shingles and thrush are category B symptoms."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

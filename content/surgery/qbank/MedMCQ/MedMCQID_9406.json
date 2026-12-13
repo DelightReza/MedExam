@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_9406",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A young man weighing 65 kg was admitted to the hospital with severe burns in a severe catabolic state. An individual in this state requires 40 kcal per kg body weight per day, 1 gm of protein/kg body weight/day. This young man was given a solution containing 20% glucose and 4.25% protein. If 3000 ml of solution in infused per day:",
+  "options": [
+    "The patient would not be getting sufficient protein",
+    "The calories supplied would be inadequate",
+    "Both protein and calories would be adequate",
+    "Too much protein is being infused"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Calories are calculated by catabolism of glucose (not proteins). Glucose: Amount of glucose in 20% glucose in 3000 ml of solution: 3000 x 20/100 = 600 gms 1 gm glucose on catabolism produces: 4.2 kcal 600 gms of glucose would produce: 600 x 4.2 = 2520 kcal Protein: Percentage of protein in fluid: 4.25% Percentage of protein in 3000 ml of fluid: 3000 x 4.25/100 = 127.5 gms Calories required for the patient: 40x65 = 2600 kcal Proteins required for the patient: 2 x65 = 130 gms",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Calories are calculated by catabolism of glucose (not proteins)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

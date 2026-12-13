@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2478",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 4-month-old child exhibited extreme tiredness, irritable moods, poor appetite, and fasting hypoglycemia associated with vomiting and muscle weakness. Blood test showed elevated levels of free fatty acids, but low levels of acylcarnitine. A muscle biopsy demonstrated a significant level of fatty acid infiltration in the cytoplasm. The most likely molecular defect in this child is in which one of the following enzymes?",
+  "options": [
+    "MCAD",
+    "Carnitine transporter",
+    "Acetyl-CoA carboxylase",
+    "CAT II"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The child has the symptoms of primary carnitine deficiency. Carnitine cannot be transported from the blood into the liver and muscle, and fatty acid oxidation in those tissues is severely impaired. The inability to utilize fatty acids for energy gives rise to muscle weakness, and an accumulation of fatty acids can occur within the muscle tissue. The inability of the liver to oxidize fatty acids will lead to fasting hypoglycemia because there is insufficient energy for gluconeogenesis. An MCAD deficiency would not show fatty infiltration in the muscle, nor elevated levels of free fatty acids (the presence of medium- chain dicarboxylic acids, or acylglycines, would be observed instead). A defect in CAT II would result in acylearnitines in the circulation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "The child has the symptoms of primary carnitine deficiency.",
+      "Carnitine cannot be transported from the blood into the liver and muscle, and fatty acid oxidation in those tissues is severely impaired.",
+      "The inability to utilize fatty acids for energy gives rise to muscle weakness, and an accumulation of fatty acids can occur within the muscle tissue."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

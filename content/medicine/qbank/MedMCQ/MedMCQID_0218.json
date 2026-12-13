@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0218",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "cushing_syndrome",
+  "topicName": "Cushing Syndrome",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following tests is best for differentiating ACTH secreting pituitary tumour from Ectopic ACTH production?",
+  "options": [
+    "24 hour Urinary free coisol",
+    "Overnight dexamethasone suppression test",
+    "Low dose dexamethasone suppression test",
+    "High dose dexamethasone suppression test"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "24 hour urinary coisol levels are elevated in both subsets: ACTH secreting pituitary tumour and Ectopic ACTH secretion. Overnight Dexamethasone suppression test involves overnight 1mg dexamethasone tablet and measurement of 8am morning serum or urinary coisol. It is used to diagnose hypercoisolism but cannot identify etiology of Cushing syndrome. High dose dexamethasone suppression test involves giving 6 hourly dexamethasone 2mg, which leads to etiological diagnosis.( differentiates between ACTH secreting pituitary tumor from Ectopic ACTH ) Serum Coisol> 5mg/dl: Ectopic ACTH production.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cushing Syndrome",
+    "keyPoints": [
+      "24 hour urinary coisol levels are elevated in both subsets: ACTH secreting pituitary tumour and Ectopic ACTH secretion.",
+      "Overnight Dexamethasone suppression test involves overnight 1mg dexamethasone tablet and measurement of 8am morning serum or urinary coisol.",
+      "It is used to diagnose hypercoisolism but cannot identify etiology of Cushing syndrome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0554",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anaesthesia",
+  "topicName": "General anaesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following inhalational anesthetic should be avoided in middle ear surgery?",
+  "options": [
+    "Ether",
+    "Nitrous oxide",
+    "Halothane",
+    "Isoflurane"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Nitrous oxide is more soluble than nitrogen in blood and diffuses into air-filled cavities quicker than nitrogen diffuses out. The ensuing increased middle ear pressure may be problematic, including potential dislodgement of tympanoplasty grafts. Fuhermore, acute discontinuation of high concentrations of nitrous oxide markedly decreases cavity pressure and may cause serous otitis. Basics of anesthesia 7e pg: 536",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anaesthesia",
+    "keyPoints": [
+      "Nitrous oxide is more soluble than nitrogen in blood and diffuses into air-filled cavities quicker than nitrogen diffuses out.",
+      "The ensuing increased middle ear pressure may be problematic, including potential dislodgement of tympanoplasty grafts.",
+      "Fuhermore, acute discontinuation of high concentrations of nitrous oxide markedly decreases cavity pressure and may cause serous otitis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

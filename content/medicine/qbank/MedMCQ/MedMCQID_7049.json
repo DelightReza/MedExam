@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_7049",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Zidovudine toxicity is increased by all except -",
+  "options": [
+    "Azithromycin",
+    "Probenecid",
+    "Cisplatin",
+    "Paracetamol"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Paracetamol increases zidovudine toxicity ,probably by competing for glucuronidation. Azole antifungals also inhibit AZT metabolism. Other nephrotoxic & myelosuppressive drugs & probenecid enhance toxicity . Reference :Tripathi textbook of pharmacology 7th edition pg no 807.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Paracetamol increases zidovudine toxicity ,probably by competing for glucuronidation.",
+      "Azole antifungals also inhibit AZT metabolism.",
+      "Other nephrotoxic & myelosuppressive drugs & probenecid enhance toxicity ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

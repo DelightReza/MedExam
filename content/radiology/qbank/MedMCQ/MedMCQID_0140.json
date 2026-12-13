@@ -2,35 +2,38 @@
   "qid": "MedMCQID_RADIOLOGY_0140",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "git_and_hepatobiliary_system",
+  "topicName": "GIT and hepatobiliary system",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Minimal Ascites can be best detected by:",
+  "stem": "What is the MOST likely diagnosis for this 25-year-old man with sickle cell trait?",
   "options": [
-    "USG",
-    "Plain X-ray abdomen",
-    "MRI",
-    "CT scan"
+    "Non-Hodgkin lymphoma",
+    "Angiomyolipoma",
+    "Renal medullary carcinoma",
+    "Transitional cell carcinoma"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "A i.e. USG Earliest detection Investigation Ascites USGQ Pericardial effusion EchocardiographyQ Bronchiectasis CT-ScanQ Fetal life DopplerQ Pleural effusion IA lateral decubitus viewQ Pneumoperitonum Erect chest X-ray or left lateral decubitus abdominal X-rayQ",
+  "explanationSummary": "A large infiltrative mass is present in the right kidney with extension of mass into the renal pelvic fat, the right renal vein and IVC. There is also retroperitoneal lymphadenopathy and splenomegaly. A. Non-Hodgkin's lymphoma can involve the kidney but is seen on presentation in only 5.8% of cases. Although it can involve the kidney as a single mass, renal lymphoma most commonly presents as multiple lymphomatous masses. Additionally, renal vein and IVC invasion would be distinctly unusual for lymphoma. B. Angiomyolipoma is a benign tumor of the kidney that is characterized by regions of macroscopic fat (seen in 95% of cases). No areas of fat density are seen in the images provided with this case. Additionally, renal vein and IVC invasion and lymphadenopathy would not be a characteristic of this benign tumor. C.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "GIT and hepatobiliary system",
     "keyPoints": [
-      "Key answer: USG"
+      "A large infiltrative mass is present in the right kidney with extension of mass into the renal pelvic fat, the right renal vein and IVC.",
+      "There is also retroperitoneal lymphadenopathy and splenomegaly.",
+      "Non-Hodgkin's lymphoma can involve the kidney but is seen on presentation in only 5.8% of cases."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

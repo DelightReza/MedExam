@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_7771",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a 60Kg man with 40% burns what is the amount of ringer lactate given in first 8 hours",
+  "options": [
+    "9600 ml",
+    "6400 ml",
+    "4800 ml",
+    "3200 ml"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Parkland formula calculates the fluid to be replaced in the first 24 hours by the following formulatotal percentage body surface area x weight (kg) x 4 = volume (mL). Half this volume is given in the first 8 hours and the second half is given in the subsequent 16 hours.So 40*60*4 = 9600 half of that in first 8 hrs ie; 4800 ml.Fluid in parkland formula is Ringer lactateBailey and Love 26th edition pg: 392",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "Parkland formula calculates the fluid to be replaced in the first 24 hours by the following formulatotal percentage body surface area x weight (kg) x 4 = volume (mL)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

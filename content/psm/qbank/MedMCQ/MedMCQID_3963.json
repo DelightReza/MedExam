@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_3963",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A test has high false positive rate in a community. True is",
+  "options": [
+    "High specificity",
+    "High sensitivity",
+    "High prevalence",
+    "Low prevalence"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Low prevalence \"In a population with a low prevalence of a particular disease, it is likely that most of the positive results in a screening program for that disease would be falsely positive.\"- Epidemiology, biostatistics, and preventive medicine By James F. Jekel, David L. Katz, Joann G. Elmore 2/e p120\"In a high-prevalence population, the absolute number of false-positives is small in comparison with the absolute numbers of true positives. In a low-prevalence population, the absolute number of false-positives is large in comparison with the absolute number of true positives.\" -The basic science of oncology By Ian Tannock 4/e p486, 487The no. of false positive varies inversely with the prevalence of disease in population. This means that when the same test is applied to two populations with differing prevalence;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "Elmore 2/e p120\"In a high-prevalence population, the absolute number of false-positives is small in comparison with the absolute numbers of true positives.",
+      "of false positive varies inversely with the prevalence of disease in population.",
+      "This means that when the same test is applied to two populations with differing prevalence;"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

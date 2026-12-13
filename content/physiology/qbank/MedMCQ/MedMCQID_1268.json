@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1268",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If the plasma concentration of a freely filterable substance is 2 mg/mL, GFR is 100 mL/min, urine concentration of the substance is 10 mg/mL, and urine flow rate is 5 mL/min, we can conclude that the kidney tubules",
+  "options": [
+    "Reabsorbed 150 mg/min",
+    "Reabsorbed 200 mg/min",
+    "Secreted 50 mg/min",
+    "Secreted 150 mg/min"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Reabsorbed 150 mg/minThe filtered load of the substance is P x GFR = 2 mg/mL x 100 mL/min = 200 mg/min. The rate of excretion is UxV=10 mg/mL x5 mL/min = 50 mg/min. Hence, more substance X was filtered than was excreted, and the difference, 200 mg/min - 50 mg/min = 150 mg/min, gives the rate of tubular reabsorption of substance X.(Note : amount or quantity = volume x concentration)Ref: Ganong - Review of Medical Physiology 23rd Ed Page 888",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "Reabsorbed 150 mg/minThe filtered load of the substance is P x GFR = 2 mg/mL x 100 mL/min = 200 mg/min.",
+      "The rate of excretion is UxV=10 mg/mL x5 mL/min = 50 mg/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

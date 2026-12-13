@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_7824",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A 59-year-old man undergoes coronary bypass surgery. He receives vancomycin prophylactically for 24 hours. On the ninth postoperative day, he develops a fever of 39.8degC (103degF) with a heart rate of 115 beats/min and a blood pressure of 105/65 mm Hg. The surgical site is healing well with no redness or discharge. His white blood cell count is 14,000/mm3 and urinalysis reveals many white blood cells per high-power field. Blood and urine cultures grow a non-lactose-fermenting oxidase-positive gram-negative rod. Which of the following antibiotics is most appropriate to treat this infection?",
+  "options": [
+    "Moxifloxacin",
+    "Ceftriaxone",
+    "Imipenem",
+    "Trimethoprim-sulfamethoxazole"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has a health care-associated UTI complicated by gram-negative bacteremia. The complete identification of gram-negative rods might take 48 hours. Knowing the ability of the growing bacteria to ferment lactose might help in the early prediction of the likely pathogen at hand. Among lactose fermenting gram-negative rods, Enterobacteriaceae such as E coli are most common. Among non-lactose-fermenting oxidase-positive gram-negative bacteria, Pseudomonas aeruginosa is most common. Ceftriaxone, imipenem, and trimethoprim- sulfamethoxazole can be used to treat UTIs while moxifloxacin and tigecycline do not achieve high enough concentration in urine to be used for this indication. Of the listed antibiotics, imipenem, which is a carbapenem beta-lactam antibiotic, is the only one with anti-pseudomonal activity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "The patient has a health care-associated UTI complicated by gram-negative bacteremia.",
+      "The complete identification of gram-negative rods might take 48 hours.",
+      "Knowing the ability of the growing bacteria to ferment lactose might help in the early prediction of the likely pathogen at hand."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

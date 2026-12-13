@@ -2,37 +2,36 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0047",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Most serious complication seen in other eye after traumatic injury to one eye: March 2005, September 2008",
+  "stem": "Child with mild squint. Intrauterine, bih history, developmental history till date all normal. Corneal reflex normal. All other eye parameters normal except exaggerated epicanthal fold. Diagnosis ?",
   "options": [
-    "Subconjunctival hemorrhage",
-    "Corneal edema",
-    "Sympathetic ophthalmia",
-    "Sudden loss of vision"
+    "Pseudostrabismus",
+    "Accomodative squint",
+    "Exophoria",
+    "Esophoria"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Sympathetic ophthalmia Sympathetic ophthalmia (SO) is a condition in which serious inflammation attacks the sound eye after injury (including intraocular surgeries) to the other. It is the most dreaded complication of unilateral severe eye injury, as it can leave the patient completely blind. Symptoms may develop from days to several years after a penetrating eye injury. Sympathetic ophthalmia is thought to be an autoimmune inflammatory response toward ocular antigens, specifically a delayed hypersensitivity to melanin-containing structures from the outer segments of the photoreceptor layer of the retina. It is thought that Louis Braille, who injured his left eye as a child, lost vision in his right eye due to SO Floating spots and loss of accommodation are among the earliest symptoms.",
+  "explanationSummary": "Pseudostrabismus Epicantnic fold causes Pseudoesotropia (Pseudostrabismus).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Sympathetic ophthalmia Sympathetic ophthalmia (SO) is a condition in which serious inflammation attacks the sound eye after injury (including intraocular surgeries) to the other.",
-      "It is the most dreaded complication of unilateral severe eye injury, as it can leave the patient completely blind.",
-      "Symptoms may develop from days to several years after a penetrating eye injury."
+      "Pseudostrabismus Epicantnic fold causes Pseudoesotropia (Pseudostrabismus)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

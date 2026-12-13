@@ -2,35 +2,36 @@
   "qid": "MedMCQID_PHARMACOLOGY_0154",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "anti_microbial",
-  "topicName": "Anti Microbial",
+  "topicId": "penicillin_cephalosporin",
+  "topicName": "Penicillin & Cephalosporin",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which is NOT a third generation Cephalosporin",
+  "stem": "A 70 - year- old man was administered penicilline intravenously. Within 5 minutes, he developed genralised urticaria, swelling of lips, hypotension and bronchospasm. The first choice of treatment is to administer:",
   "options": [
-    "Ceftriaxone",
-    "Cefotaxime",
-    "Ceftizoxime",
-    "Cefuroxime"
+    "chlorphenitramine inj.",
+    "Epinephrine inj.",
+    "High dose hydrocortisone tablet",
+    "nebulised salbutamol"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Cefuroxime Third generation cephalosporins include Parenteral OralCefotaxime - CefiximeCeftizoxime - Cefpodoxime proxetilCeftriaxone - CefdinirCeftazidime - Ceftibuten Cefoperazone Also knowFourth generation cephalosporinsCefepimeCefaparole",
+  "explanationSummary": "epinephrine injection Urticaria, swelling of lips, hypotension and bronchospasm within 5 minutes of i.v penicillin suggests anaphylactic reaction. It's a major problem with the use of penicillin.The t/t of choice for anaphylaxis is i.v epinephrine.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anti Microbial",
+    "title": "Penicillin & Cephalosporin",
     "keyPoints": [
-      "Key answer: Cefuroxime"
+      "epinephrine injection Urticaria, swelling of lips, hypotension and bronchospasm within 5 minutes of i.v penicillin suggests anaphylactic reaction.",
+      "It's a major problem with the use of penicillin.The t/t of choice for anaphylaxis is i.v epinephrine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

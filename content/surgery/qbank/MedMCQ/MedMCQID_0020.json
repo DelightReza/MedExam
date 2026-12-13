@@ -2,32 +2,32 @@
   "qid": "MedMCQID_SURGERY_0020",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "ABCDE mnemonic is used for which disease?",
+  "stem": "A patient sustained A and endotracheal intubation was done. Most likely GCS score of such a patient would be:March 2013 (b, c, d)",
   "options": [
-    "SCC",
-    "Melanoma",
-    "Basal Cell carcinoma",
-    "Verrucous carcinoma"
+    "8",
+    "10",
+    "12",
+    "15"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. MelanomaABCDE rule: Asymmetry (one half of the mole doesn't match the other), Border irregularity, Color that is not uniform, Diameter greater than 6 mm (about the size of a pencil eraser), and Evolving size, shape or color",
+  "explanationSummary": "8Patients with severe head injury, an altered level of consciousness, or a Glasgow Coma Scale (GCS) score of 8 or less usually require placement of a definitive airway.Orotracheal or nasotracheal intubation can be attempted with cervical spine precautions if a second person maintains axial immobilization of the head to prevent destabilization of the spine.In this patient, GCS score was 8, so endotracheal intubation was done to secure airway.You don't have to calculate the GCS score of this patient after intubation.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Melanoma"
+      "Key answer: 8"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

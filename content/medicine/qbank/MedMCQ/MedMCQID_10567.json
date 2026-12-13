@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10567",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is not a cause of PEA (Pulseless Electrical Activity)?",
+  "options": [
+    "Low pO2 < 60mm Hg",
+    "Hydrogen ion depletion",
+    "Hypokalemia",
+    "Hypovolemia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The 5 H and 5 T of pulseless electrical activity - PEA implies that electrical activity is seen on ECG but the pulse is absent. The leading cause of PEA is hypoxia secondary to respiratory failure (40-50% cases) and hypovolemia. Hydrogen ion depletion implies alkalosis whereas PEA occurs with acidosis. H Hypovolemia Hypoxia Hydrogen Ion (acidosis) Hypo / Hyperkalemia Hypothermia T Toxins Tamponade Tension Pneumothorax Thrombosis (hea: acute, massive MI) Thrombosis (lungs: massive PEE)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "The 5 H and 5 T of pulseless electrical activity - PEA implies that electrical activity is seen on ECG but the pulse is absent.",
+      "The leading cause of PEA is hypoxia secondary to respiratory failure (40-50% cases) and hypovolemia.",
+      "Hydrogen ion depletion implies alkalosis whereas PEA occurs with acidosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

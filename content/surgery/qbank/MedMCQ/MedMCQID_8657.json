@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8657",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient underwent fine needle aspiration cytology for multinodular goiter. The repo was suspicious for papillary thyroid carcinoma. What is the percentage of risk malignancy in this patient?",
+  "options": [
+    "20%",
+    "57%",
+    "30%",
+    "41%"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "For multinodular goiters, the four largest nodules (>/= 1 cm diameter) should be biopsied to minimize the risk of missing a malignancy. When FNA cytology is \"suspicious\" for papillary thyroid carcinoma or Huhle cell neoplasm, the risk of malignancy is 57%. When FNA cytology is a \"suspicious\" for follicular carcinoma, the overall risk of malignancy is about 20-25%, and higher for patients who are much younger or older than age 50. Most patients with suspicious FNA cytology are advised to have surgery. Ref: Fitzgerald P.A. (2013). Chapter 26. Endocrine Disorders. In M.A. Papadakis, S.J. McPhee, M.W. Rabow, T.G. Berger (Eds), CURRENT Medical Diagnosis & Treatment 2014.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "For multinodular goiters, the four largest nodules (>/= 1 cm diameter) should be biopsied to minimize the risk of missing a malignancy.",
+      "When FNA cytology is \"suspicious\" for papillary thyroid carcinoma or Huhle cell neoplasm, the risk of malignancy is 57%.",
+      "When FNA cytology is a \"suspicious\" for follicular carcinoma, the overall risk of malignancy is about 20-25%, and higher for patients who are much younger or older than age 50."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1640",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetics",
+  "topicName": "Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 12-year-old boy has a cough and earache for the past 2 days. He has a history of recurrent infections, including otitis media, diarrhea, and pneumonia. Physical examination shows an erythematous right tympanic membrane, a cleft palate, and murmur suggestive of congenital heart disease. A thoracic CT scan shows a small thymus. Results of laboratory studies suggest mild hypoparathyroidism. Which of the following diagnostic studies is most likely to be helpful in diagnosing this patient's condition?",
+  "options": [
+    "Adenosine deaminase assay in lymphocytes",
+    "Branched DNA assay for HIV-1 RNA level",
+    "FISH analysis with a probe for chromosome 22q11.2",
+    "Lymph node biopsy"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "DiGeorge syndrome is an immunodeficiency characterized by infection, a small thymus, congenital malformations, and hypoparathyroidism. This cluster is characteristic of the 22q11.2 deletion syndrome, readily diagnosed by FISH. Adenosine deaminase deficiency can cause immunodeficiency, but it is not associated with congenital malformations. Branched DNA assay can detect HIV infection that can lead to AIDS, but no congenital anomalies are associated with this condition. A lymph node biopsy may show a reduction in T cells or B cells associated with various forms of immunodeficiency, but this is not a specific test that can aid in confirming a specific diagnosis. Trinucleotide repeats of the X chromosome, detected by PCR, are seen in fragile X syndrome, which manifests with mental retardation in males.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetics",
+    "keyPoints": [
+      "DiGeorge syndrome is an immunodeficiency characterized by infection, a small thymus, congenital malformations, and hypoparathyroidism.",
+      "This cluster is characteristic of the 22q11.2 deletion syndrome, readily diagnosed by FISH.",
+      "Adenosine deaminase deficiency can cause immunodeficiency, but it is not associated with congenital malformations."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

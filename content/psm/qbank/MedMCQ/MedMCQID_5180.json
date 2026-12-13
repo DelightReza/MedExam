@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5180",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Kata thermometer measures",
+  "options": [
+    "Air temperature only",
+    "Air temperature, humidity and air movement",
+    "Air temperature and humidity",
+    "Air velocity only"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Kata thermometer measures ‘cooling power of air’: Cooling power of air comprises of – Air temperature – Humidity – Air movement Kata thermometer readings as indices of thermal comfort: – Dry kata reading > 6 (Thermal comfort) – Wet kata reading > 20 (Thermal comfort) Nowadays it is used to record low air velocity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Air temperature, humidity and air movement"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

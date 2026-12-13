@@ -2,36 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0185",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "uveal_tract",
+  "topicName": "Uveal Tract",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 60-years old male patient operated for cataract 6 months back now complains of floaters and sudden loss of vision. The diagnosis is –",
+  "stem": "What is phacoanaphylactic Uveitis?",
   "options": [
-    "Vitreous hemorrhage",
-    "Retinal detachment",
-    "Central retinal artery occlusion",
-    "Cystoid macular edema"
+    "Uveitis as a result of lens tissue induced inflam mation following cataract surgery",
+    "Uveitis following cataract extraction in automiimune diseases like rheumatoid arthritis",
+    "Uveitis seen with phacoemulsification cataract surgery",
+    "Uveitis associated with fungal comeal ulcer"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Late complications of cataract surgery are cystoid macular oedema, retinal detachment, epithelial in growth, fibrous in growth, vitreous touch syndrome, after cataract. Retinal detachment (rhegmatogenous) presents with sudden painless loss of vision with floaters and photopsia.",
+  "explanationSummary": "Uveitis as a result of lens tissue induced inflam mation following cataract surgery o Due to cataract extraction or lens trauma, lens matter induces inflammation in the uveal tissue, called phacoanaphylactic/phacotoxic uveitis:# Phacoanaphylaxis/lens-induced uveitis occurs in the setting of a ruptured or degenerative lens capsule and is characterized by a granulomatous antigenic reaction to lens protein.# Lens proteins are most likely immunologically privileged, and they may initiate an immunologic sensitization only after entering the aqueous humor. This privilege is probably because of numerous factors, as follows: lens proteins are isolated from the fetal circulation early in embryonic life, the lens is devoid of innervation, and the adult lens is completely avascular.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Uveal Tract",
     "keyPoints": [
-      "Late complications of cataract surgery are cystoid macular oedema, retinal detachment, epithelial in growth, fibrous in growth, vitreous touch syndrome, after cataract.",
-      "Retinal detachment (rhegmatogenous) presents with sudden painless loss of vision with floaters and photopsia."
+      "Key answer: Uveitis as a result of lens tissue induced inflam mation following cataract surgery"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

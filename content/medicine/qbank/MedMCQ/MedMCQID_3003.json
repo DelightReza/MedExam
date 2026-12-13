@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_3003",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 24-year-old man with a history of depression is brought to the emergency room because of a drug overdose. He is experiencing some nausea and vomiting, but no other symptoms. Physical examination and vital signs are normal. Six hours prior to presentation, he intentionally took 40 tablets of acetaminophen (500 mg/tablet). Which of the following is the most appropriate next step in management?",
+  "options": [
+    "give ethanol to compete with the parent drug for metabolism, therefore preventing formation of toxic metabolites",
+    "give Narcan to block its actions directly",
+    "give intravenous prostacyclin's to maintain cellular integrity",
+    "give N-acetylcysteine to allow binding of the toxic metabolite"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "N-acetylcysteine probably acts by providing a reservoir of sulfhydryl groups to bind the toxic metabolite of acetaminophen. Narcan is effective for narcotic overdose, and ethanol is the antidote for methanol intoxication.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "G.I.T.",
+    "keyPoints": [
+      "N-acetylcysteine probably acts by providing a reservoir of sulfhydryl groups to bind the toxic metabolite of acetaminophen.",
+      "Narcan is effective for narcotic overdose, and ethanol is the antidote for methanol intoxication."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

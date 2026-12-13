@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7188",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Indomethacin can antagonize the diuretic action of loop diuretics by:",
+  "options": [
+    "Preventing prostaglandin mediated intrarenal-hemodynamic actions",
+    "Blocking the action in ascending limb of loop of Henle",
+    "Enhancing salt and water reabsorption in distal tubules",
+    "Increasing aldosterone secretion"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Loop diuretics release PGs that induce intrarenal hemodynamic changes which secondarily affect salt output. Indomethacin and other NSAIDs inhibit the formation of PG. Therefore, NSAIDs blunt the action of loop diuretics.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "Loop diuretics release PGs that induce intrarenal hemodynamic changes which secondarily affect salt output.",
+      "Indomethacin and other NSAIDs inhibit the formation of PG.",
+      "Therefore, NSAIDs blunt the action of loop diuretics."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

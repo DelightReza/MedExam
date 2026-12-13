@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8022",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 12 week anomaly scan of 29 year old lady,revealed foetal malformation. On fuher investigation it was found she had taken some vitamin supplements. Which of the following is most likely to be responsible for the foetal defects?",
+  "options": [
+    "Vit A",
+    "Vit B",
+    "Vit E",
+    "Vit C"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Retinoic acid is a known human teratogen. There is extreme susceptibility for teratogenicity in 3rd to 9th week. Retinoic acid causes changes in HOX gene expression. Note: Valproate also cause disruption of HOX gene expression. Ref: Robbins Basic Pathology, Edition 8, Page 256",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Retinoic acid is a known human teratogen.",
+      "There is extreme susceptibility for teratogenicity in 3rd to 9th week.",
+      "Retinoic acid causes changes in HOX gene expression."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

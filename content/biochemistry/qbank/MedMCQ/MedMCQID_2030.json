@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2030",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "translation",
+  "topicName": "Translation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Aminoacyl tRNA synthetase is required for all except:",
+  "options": [
+    "Lysine",
+    "Cysteine",
+    "Methionine",
+    "Hydroxyproline"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Some proteins contain additional amino acids that arise due to post-translational modification of existing amino acyl residues. Examples: Vitamin C mediated hydroxylation of proline and peptidyl lysine to 4-hydroxyproline and 5-hydroxylysine Vitamin K mediated g-carboxylation of glutamate Methylation Formylation Acetylation Prenylation (addition of fatty acid residues) Glypiation (addition of Glycosyl PI anchor) Phosphorylation Therefore Aminoacyl tRNA synthetase is not required by these.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Translation",
+    "keyPoints": [
+      "Some proteins contain additional amino acids that arise due to post-translational modification of existing amino acyl residues."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0695",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ultrasound",
+  "topicName": "ULTRASOUND",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Doppler effect results from change in-",
+  "options": [
+    "Amplitude of sound",
+    "Frequency of sound",
+    "Direction of sound",
+    "None of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Doppler effect: change in frequency because of relative motion between moving source of sound and observer. Example: Sound waves hitting resting parenchyma Sound wave hitting moving RBC The difference gives color coding doppler effect. Color coding: based on direction of flow Flow TOWARDS probe: RED Flow AWAYfrom probe:BLUE Color does NOT depend on aery or vein Intensity of color depends on velocity of flow",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ULTRASOUND",
+    "keyPoints": [
+      "Doppler effect: change in frequency because of relative motion between moving source of sound and observer.",
+      "Example: Sound waves hitting resting parenchyma Sound wave hitting moving RBC The difference gives color coding doppler effect.",
+      "Color coding: based on direction of flow Flow TOWARDS probe: RED Flow AWAYfrom probe:BLUE Color does NOT depend on aery or vein Intensity of color depends on velocity of flow"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

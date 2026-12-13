@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_2765",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the angle subtended by the topmost letter in the Snellen's chart at the Nodal point of the eye when the person seeing it at 6m from the chart?",
+  "options": [
+    "5 min",
+    "10 min",
+    "40 min",
+    "50 min"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The topmost letter subtends 5 min at Nodal point of the eye when viewed from 60 m. So the same letter subtends 50 min at Nodal point of the eye when viewed from 6 m (By cross multiplication).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "The topmost letter subtends 5 min at Nodal point of the eye when viewed from 60 m.",
+      "So the same letter subtends 50 min at Nodal point of the eye when viewed from 6 m (By cross multiplication)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

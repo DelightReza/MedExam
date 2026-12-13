@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_0945",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A one year old child having leukocoria was detected to be having a unilateral, large retinoblastoma filling half the globe. Current therapy would involve –",
+  "options": [
+    "Enucleation",
+    "Chemotherapy followed by local dyes",
+    "Direct Laser ablation using photodynamic cryotherapy",
+    "Scleral radiotherapy followed by chemotherapy."
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Tumor involving less than half of the globe → Multimodal therapy (Chemoreduction followed by local destruction). Tumor involving half or more of the globe → Enucleation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "Tumor involving less than half of the globe → Multimodal therapy (Chemoreduction followed by local destruction).",
+      "Tumor involving half or more of the globe → Enucleation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

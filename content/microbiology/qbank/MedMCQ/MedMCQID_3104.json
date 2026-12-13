@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_3104",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "parasitology",
+  "topicName": "parasitology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A pregnant woman is able to transfer oxygen to her fetus because fetal hemoglobin has a greater affinity for oxygen than does adult hemoglobin. Why is the affinity of fetal hemoglobin for oxygen higher",
+  "options": [
+    "The oxygen-binding curve of fetal hemoglobin is shifted to the right.",
+    "Fetal hemoglobin binds 2,3-BPG with fewer ionic bonds than the adult form.",
+    "There is less 2,3-BPG in the fetal circulation as compared to maternal circulation",
+    "The tense form of hemoglobin is more prevalent in the circulation of the fetus"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In adult hemoglobin 2,3-BPG binds to ionized residues in the interface between the two b-chains, thus decreasing the oxygen affinity. The g-chains of fetal hemoglobin have fewer ionized residues in the corresponding interface and bind 2,3-BPG with less affinity, which allows for a greater binding affinity for oxygen. Ref:- Lippincott textbook of Biochemistry",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "parasitology",
+    "keyPoints": [
+      "In adult hemoglobin 2,3-BPG binds to ionized residues in the interface between the two b-chains, thus decreasing the oxygen affinity.",
+      "The g-chains of fetal hemoglobin have fewer ionized residues in the corresponding interface and bind 2,3-BPG with less affinity, which allows for a greater binding affinity for oxygen.",
+      "Ref:- Lippincott textbook of Biochemistry"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OBGYN_0148",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Hormone Replacement therapy is not indicated in:",
+  "stem": "Which of the following is not true about latent phase of labour?",
   "options": [
-    "Hot flashes",
-    "Prevention of CAD",
-    "Osteoporosis",
-    "Vaginal atrophy"
+    "According to ACOG it stas after 3-4 cm cervical dilatation but they are planning to increase it to 5 cm",
+    "Begins at the end of active phase and is a pa of 1st stage of labour",
+    "Patient may present with false labour due to mild cramps",
+    "Stas with contractions of the uterus"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "H indicated in menopausal women to overcome the sho term and long term consequences of estrogen deficiency. Indications of hormone replacement therapy in a menopausal woman Relief of vasomotor symptoms: hot flushes Prevention and treatment of osteoporosis Urogenital atrophy Premature Menopause Hormone Replacement Therapy is NOT indicated for prevention or treatment of cardiovascular disease. Natural estrogens produced in the body till menopause are cardioprotective, however Hormone Replacement Therapy (containing exogenous estrogens and progesterones)is not cardioprotective, n fact it is detrimental to hea when used for long term.",
+  "explanationSummary": "Answer- C. Patient may present with false labour due to mild crampsIt stas at the point at which mother perceives true labour pains and ends when cervix is 3cm dilated and 1.5 cm/hour for parous cervix.Duration in nulliparous is 6-8 hours and 5.3 hours in multiparous (average 4-6 hours).Mainly concerned with cervical effacement",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "H indicated in menopausal women to overcome the sho term and long term consequences of estrogen deficiency."
+      "Key answer: Patient may present with false labour due to mild cramps"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

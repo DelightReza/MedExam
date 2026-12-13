@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3937",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which is not true regarding superantigen",
+  "options": [
+    "Bind T cells irrespective of antigen specificity of TCR",
+    "Bind directly to both MHC II and T cell receptor causing T cell activation",
+    "Bind to cleft (antigen binding groove) in the MHC II molecule",
+    "Binds directly to lateral aspect of T cell receptor"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Superantigens are polyclonal T-lymphocyte activators that induce the release of high levels of cytokines that result in a variety of clinical manifestations, ranging from a diffuse rash to vasodilation, hypotension, shock, and death.Superantigens are bacterial toxins that stimulate a very large number of T lymphocytes by binding to conserved poions of the T-cell receptor, leading to massive T-lymphocyte proliferation and cytokine release. The high levels of cytokines can lead to capillary leak and shock. Superantigens made by S. aureus and S. pyogenes cause toxic shock syndrome (TSS).Superantigens do not require processing and therefore are able to bind to MHC II molecules outside the peptide-binding cleft.TSST-1 stimulates most T-cells by binding directly to MHC-II and T-cell receptors.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "The high levels of cytokines can lead to capillary leak and shock."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

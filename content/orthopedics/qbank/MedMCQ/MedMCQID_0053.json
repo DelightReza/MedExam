@@ -2,37 +2,35 @@
   "qid": "MedMCQID_ORTHOPEDICS_0053",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "all_india_exam",
-  "topicName": "All India exam",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Inferior tibiofibular joint is which type of joint",
+  "stem": "In an RTA, a patient sustained soft tissue and Brachial plexus injuries with nerve affected in weakness of extensors of entire arm, forearm, hand with shoulder flexion, and extension. This is suggestive of involvement of",
   "options": [
-    "Gomphosis",
-    "Condylar",
-    "Syndesmosis",
-    "Synchondrosis"
+    "Middle and lower cord",
+    "C5,6,7",
+    "C5 to T1",
+    "Posterior trunk"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "syndesmosis is a fibrous joint between two bones and linked by ligaments and a strong membrane. The distal tibiofibular syndesmosis is asyndesmotic joint. Ref: Maheshwari 6e pg 159,162,163.",
+  "explanationSummary": "(C) C5 to T1 # Preganglionic lesions have a poor prognosis as these do not recover and are surgically irreparable.> Postganglionic lesions have better prognosis than preganglionic lesions and histamine test is useful in making the distinction> Postganglionic lesions: Disruption proximal to the dorsal root ganglion Avulsion of nerve root from the spinal cord Cannot Recover Surgically irreparable Histamine test is positive Pseudomeningoceles on CT myelography or MRI due to root avulsion may be seen (positive result is unreliable during first few days). Sensory conduction from anaesthetic dermatome on nerve conduction studies suggests a preganglionic lesion (i.e.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "All India exam",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "syndesmosis is a fibrous joint between two bones and linked by ligaments and a strong membrane.",
-      "The distal tibiofibular syndesmosis is asyndesmotic joint.",
-      "Ref: Maheshwari 6e pg 159,162,163."
+      "Sensory conduction from anaesthetic dermatome on nerve conduction studies suggests a preganglionic lesion (i.e."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5508",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "body_fluid_compaments",
+  "topicName": "Body fluid compaments",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "1.5 mL of a solution containing 20 mg/mL of Evans blue dye is injected into plasma, the final concentration of the dye is 0.015 mg/mL, the volume of the plasma is:",
+  "options": [
+    "1 L",
+    "2 L",
+    "3 L",
+    "4 L"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Volume of plasma = volume of dye injected / final concentration of the dye Volume of dye injected = 1.5 * 20 = 30 mg Volume of plasma = 30/0.015 = 2000 mL",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Body fluid compaments",
+    "keyPoints": [
+      "Volume of plasma = volume of dye injected / final concentration of the dye Volume of dye injected = 1.5 * 20 = 30 mg Volume of plasma = 30/0.015 = 2000 mL"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

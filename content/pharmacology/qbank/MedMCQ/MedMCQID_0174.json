@@ -2,33 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0174",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "endocrinology",
-  "topicName": "Endocrinology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#DrugOfChoice"
+    "#ExceptTrap"
   ],
-  "stem": "Drug of choice for pregnant female suspected of having a baby with congenital adrenal hyperplasia",
+  "stem": "Pentamidine therapy causes all, EXCEPT ?",
   "options": [
-    "Dexamethasone",
-    "Betamethasone",
-    "Hydrocoisone",
-    "Prednisolone"
+    "Upper lobe infiltrates",
+    "Cavitation",
+    "Extrathoracic manifestation",
+    "None"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Refer Goodman Gilman 12/e p 123 To suppress fetal androgen production effectively band consequent virilization Dexamethasone must be initiated before 10 weeks of gestation To treat congenital adrenal hyperplasia is baby hydrocoisone is used.",
+  "explanationSummary": "Ans. is None o Patients who receive aerosolized pentamidine have increased frequency of upper lobe infiltrates. Pneumothorax also occurs. o Risk factor for extrapulmonary spread in patients with HIV is the administration of aerosolized pentamidine. o In patients with PCP who have been receiving aerosolized pentamidine for prophylaxis, one may see an X-ray picture of upper lobe cavitary disease.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrinology",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Key answer: Dexamethasone"
+      "is None o Patients who receive aerosolized pentamidine have increased frequency of upper lobe infiltrates.",
+      "Pneumothorax also occurs.",
+      "o Risk factor for extrapulmonary spread in patients with HIV is the administration of aerosolized pentamidine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8739",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A known sputum positive pulmonary tuberculosis patient currently on INH, rifampicin, pyrizinamide and ethambutol is found to be HIV positive. His CD4 count is 100 /dl and viral load is more than 50,000 copies/ml. Which of the following antiretroviral drug should be avoided in this patient?",
+  "options": [
+    "Indinavir",
+    "Lamivudin",
+    "Ritonavir",
+    "Eirenz"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Ritonavir a protease inhibitor should be avoided from the treatment of HIV, in a patient receiving rifampicin as a pa of antituberculosis treatment regime. Rifampin is a potent hepatic enzyme inducer. When this is co administered with a protease inhibitor, it decrease the availability of the drug upto 80%. This resulting low concentration of the drug promotes the development of drug resistance and treatment failure. Ref: Antiretroviral Therapy By Erik De Clercq, Page 347",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Ritonavir a protease inhibitor should be avoided from the treatment of HIV, in a patient receiving rifampicin as a pa of antituberculosis treatment regime.",
+      "Rifampin is a potent hepatic enzyme inducer.",
+      "When this is co administered with a protease inhibitor, it decrease the availability of the drug upto 80%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

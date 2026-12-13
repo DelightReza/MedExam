@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3086",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A mother is diagnosed to have sickle cell disease, her husband is normal. What is the chances of having children with sickle cell disease and sickle cell trait respectively?",
+  "options": [
+    "0 and 100%",
+    "25 and 25%",
+    "50 and 50%",
+    "10 and 50%"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Sickle cell anemia is an autosomal recessive disease. If mother has sickle cell disease (SS) and father is normal (AA), all of the offspring will be sickle cell trait (SA). Thus percentage of sickle cell disease (SS) will be zero and that of sickle cell trait (SA) will be 100%. Ref: Robbins Pathologic Basis of Disease, 7th Edition, Page 628 ; Children and Their Families: The Continuum of Care By Vicky R. Bowden, Page 1207",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Sickle cell anemia is an autosomal recessive disease.",
+      "If mother has sickle cell disease (SS) and father is normal (AA), all of the offspring will be sickle cell trait (SA).",
+      "Thus percentage of sickle cell disease (SS) will be zero and that of sickle cell trait (SA) will be 100%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

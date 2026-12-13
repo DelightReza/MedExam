@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5206",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetics",
+  "topicName": "Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 32-year-old woman has had three pregnancies, all ending in stillbirths in the first trimester. On physical examination, she and her only spouse for all pregnancies have no abnormalities. Which of the following laboratory tests is most appropriate to perform on this woman for elucidating potential causes for recurrent fetal loss?",
+  "options": [
+    "Genome-wide association study",
+    "Fluorescence in situ hybridization",
+    "Karyotyping",
+    "PCR analysis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Recurrent fetal loss suggests a parental cause. A chromosomal abnormality such as a Robertsonian translocation may account for stillbirths, particularly in the first trimester, when many fetal losses result from chromosomal abnormalities. A genome-wide associations study applies to populations, not individuals, and establishes linkages of common diseases such as hypertension and diabetes mellitus to polygenic risks. Fluorescence in situ hybridization (FISH) analysis is useful for establishing chromosome number and morphology, such as translocations, inversions, and deletions, but is not as definitive as a karyotype. PCR analysis is useful for identifying specific gene defects, not whole chromosomal abnormalities. Tandem mass spectroscopy is used in newborn screening for biochemical inborn errors of metabolism, such as phenylketonuria.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetics",
+    "keyPoints": [
+      "Recurrent fetal loss suggests a parental cause.",
+      "A chromosomal abnormality such as a Robertsonian translocation may account for stillbirths, particularly in the first trimester, when many fetal losses result from chromosomal abnormalities.",
+      "A genome-wide associations study applies to populations, not individuals, and establishes linkages of common diseases such as hypertension and diabetes mellitus to polygenic risks."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

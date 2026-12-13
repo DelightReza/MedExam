@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_OBGYN_5525",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "carcinoma_ovary",
+  "topicName": "Carcinoma Ovary",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Most specific marker of neural tube defects is:",
+  "options": [
+    "Alpha fetoprotein",
+    "Pseudocholinesterase",
+    "Acetylcholinesterase",
+    "Inhibin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Acetylcholinesterase * NTD is suspected if the maternal serum AFP is elevated, and if the ultrasonographic examination is nondiagnostic, then amniotic fluid AFP levels are measured.* An elevated amniotic fluid AFP level prompts assay of the same sample for acetylcholinesterase. The presence of this enzyme 100% confirms that exposed neural tissue or another open fetal defect is present. AFP is not specific & is elevated in many conditions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carcinoma Ovary",
+    "keyPoints": [
+      "The presence of this enzyme 100% confirms that exposed neural tissue or another open fetal defect is present.",
+      "AFP is not specific & is elevated in many conditions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

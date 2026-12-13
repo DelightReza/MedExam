@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1580",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which one of the following statements about Hemoglobin S (HbS) is not true -",
+  "options": [
+    "Hemoglobin HbS differs from hemoglobin HbA by the substitution of Val for Glu in position 6 of the beta chain",
+    "One altered peptide of HbS migrates faster towards the cathode (-) than the corresponding peptide of HbA",
+    "Binding of HbS to the deoxygenated HbA can extend the polymer and cause sickling of the red blood cells",
+    "Lowering the concentration of deoxygenated HbS can prevent sickling"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Sickle cell anemia is caused by replacement of normal Hemoglobin by sickled hemoglobin (HbS). HbS is formed by replacement of Glutamine by Valine at position 6 This substitution replaces the polar Glutamine residue with a nonpolar Valine. The replacement of Glutamine by Valine generates a sticky patch on the surface of HBS. The sticky patch is present on both oxygenated and deoxygenated HbS The deoxygenated HbS also contains a complementary site for the sticky patch. In oxygenated hemoglobin this complementary site is masked. When HbS is deoxygenated the sticky patch present on its surface binds to the complementary patch on another deoxygenated HbS molecules. This binding leads to polymerization of deoxyhemoglobin S forming long fibrous precipitates.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Sickle cell anemia is caused by replacement of normal Hemoglobin by sickled hemoglobin (HbS).",
+      "HbS is formed by replacement of Glutamine by Valine at position 6 This substitution replaces the polar Glutamine residue with a nonpolar Valine.",
+      "The replacement of Glutamine by Valine generates a sticky patch on the surface of HBS."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

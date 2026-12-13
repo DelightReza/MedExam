@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3057",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "proteins_and_amino_acids",
+  "topicName": "Proteins and Amino Acids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An obese patient undergoes a gastric bypass procedure in order to lose weight but never returns for follow-up or continuing care. Three years later, he presents to an emergency room with fatigue, a glossy tongue, and a macrocytic and hyperchromic anemia. Which one of the following is deficient or malfunctioning in this patient, leading to this anemia?",
+  "options": [
+    "Intrinsic factor",
+    "Gastrin",
+    "Iron",
+    "Lead"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has developed a vitamin B12 deficiency, causing a megaloblastic anemia. Intrinsic factor is produced by gastric parietal cells (bypassed by this operation), which are required for vitamin B12 absorption by the terminal ileum. Without intrinsic factor, vitamin B12 cannot be absorbed. Because vitamin B12 is stored and efficiently recycled by the body, it can take a year or more to show deficiency. Vitamin B12 is routinely supplemented after this operation for life. Iron deficiency and lead poisoning would give a microcytic, hypochromic anemia. Valine is an essential amino acid, but if the patient is eating appropriately, the levels of valine should be sufficient for protein synthesis. Gastrin deficiency would decrease acid production in the stomach, but not lead to an anemia (a reduction in red blood cell count).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Proteins and Amino Acids",
+    "keyPoints": [
+      "The patient has developed a vitamin B12 deficiency, causing a megaloblastic anemia.",
+      "Intrinsic factor is produced by gastric parietal cells (bypassed by this operation), which are required for vitamin B12 absorption by the terminal ileum.",
+      "Without intrinsic factor, vitamin B12 cannot be absorbed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2142",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is not safe in pregnancy?",
+  "options": [
+    "USG",
+    "Doppler",
+    "MRI",
+    "CT"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "CT uses X-rays so it is not safe during pregnancy. CT scan while pregnant first trimester has the highest risk to the developing foetus due to the carcinogenic and teratogenic effects of the ionizing radiation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "CT uses X-rays so it is not safe during pregnancy.",
+      "CT scan while pregnant first trimester has the highest risk to the developing foetus due to the carcinogenic and teratogenic effects of the ionizing radiation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

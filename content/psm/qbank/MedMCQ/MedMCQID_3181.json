@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_3181",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All the following are true in a randomized control trial (RCT) except -",
+  "options": [
+    "Baseline characteristics of intervention and control groups should be similar",
+    "Investigator's bias is minimized by double blinding",
+    "The sample size required depends on the hypothesis",
+    "The drop-outs from the trial should be excluded from the analysis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The dropouts from the trial should be excluded from the analysis There is confusion about option c and d. But after reading following text you will not have any confusion. Option 'c' o As I have explained in previous explanation sample size depends upon underlying expected event rate in the control group. o The underlying expected event rate is established usually from previous studies, including observational coho study. So, the expected event rate will depends on the hypothesis made by previous study e.g., Coho study. o As the expected event rate is one of the component to calculate sample size, previously made hypothesis will determine the sample size (see above explanation). Option `d' Many subjects under study do not come for follow up, i.e., they dropout. This may cause misleading aifacts.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The dropouts from the trial should be excluded from the analysis There is confusion about option c and d.",
+      "But after reading following text you will not have any confusion.",
+      "Option 'c' o As I have explained in previous explanation sample size depends upon underlying expected event rate in the control group."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

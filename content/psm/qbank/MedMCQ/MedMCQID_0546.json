@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0546",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "ECG was performed on a total of 700 subjects with complaints of acute chest pain. Of these, 520 patients had myocardial infarction. Calculate the positive predictive value of ECG is: MYOCARDIAL INFARCTION ECG PRESENT ABSENT TOTAL POSITIVE 416 9 425 NEGATIVE 104 171 275 TOTAL 520 180 700",
+  "options": [
+    "40%",
+    "55%",
+    "95%",
+    "98%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Positive predictive value=true positive/(true positive+ false positive) 416/425 x 100= 98% Ref: Medical biostatistics, 1st edition pg: 201",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Positive predictive value=true positive/(true positive+ false positive) 416/425 x 100= 98% Ref: Medical biostatistics, 1st edition pg: 201"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

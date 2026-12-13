@@ -2,37 +2,38 @@
   "qid": "MedMCQID_PSM_0159",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A collection of information in a table has been arranged as satisfied, very satisfied and dissatisfied. Which of the following will be the right term for such information?",
+  "stem": "Demography deals with all except-",
   "options": [
-    "Interval data",
-    "Ratio data",
-    "Nominal data",
-    "Ordinal data"
+    "Mortality",
+    "Fertility",
+    "Morbidity",
+    "Marriage"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Ordinal data is that data which has a meaningful arrangement of order but no valuable data or information can be obtained from the order arrangement. For example in the above question, though the data is arranged as satisfied, very satisfied and dissatisfied no information is obtainable as to what is the difference between satisfied and very satisfied and the difference between very satisfied and dissatisfied and so on. Thus this data is a ordinal data. Ref: High-Yield Bio statistics By Anthony N. Glaser; 3rd Edition; Page 4; Statistics for Management and Economics By Gerald Keller; Pages 13 - 16",
+  "explanationSummary": "Demography is the scientific study of human population. It focuses its attention on three readily observable human phenomena :- Change in the population size (growth or decline). The composition of population. The distribution of population. It deals with five \"demographic processes\", namely fertility, mortality, marriage, migration and social mobility. These five processes are continuously at work within a population determining size, composition and distribution.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Ordinal data is that data which has a meaningful arrangement of order but no valuable data or information can be obtained from the order arrangement.",
-      "Thus this data is a ordinal data.",
-      "Ref: High-Yield Bio statistics By Anthony N."
+      "Demography is the scientific study of human population.",
+      "It focuses its attention on three readily observable human phenomena :- Change in the population size (growth or decline).",
+      "The composition of population."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0414",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The Hb-O2 dissociation curve is shifted to left by",
+  "options": [
+    "Metabolic acidosis",
+    "Increased temperature",
+    "Increased PCO2",
+    "Decreased 2, 3 DPG"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "2,3-BPG is very plentiful in red cells. It is formed from 3phosphoglyceraldehyde, which is a product of glycolysis the Embden-Meyerhof pathway (Figure 36-4). It is a highly charged anion that binds to the bchains of deoxyhemoglobin. One mole of deoxyhemoglobin binds 1 mol of 2,3-BPG. In effectHbO2 + 2,3-BPG =Hb - 2,3-BPG + O2In this equilibrium, an increase in the concentration of 2,3BPG shifts the reaction to the right, causing more O2 to be liberated. So decrease in 2,3 BPG shift the reaction to leftMetabolic acidosis (or nonrespiratory acidosis) occurs when strong acids are added to blood.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiovascular system",
+    "keyPoints": [
+      "2,3-BPG is very plentiful in red cells.",
+      "It is formed from 3phosphoglyceraldehyde, which is a product of glycolysis the Embden-Meyerhof pathway (Figure 36-4).",
+      "It is a highly charged anion that binds to the bchains of deoxyhemoglobin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PHYSIOLOGY_0019",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Find faulty statement regarding muscle spindle:",
+  "stem": "Considering the latent period of muscle twitch to be 10 ms, contraction time 40 ms and relaxation time 50 ms, what will be the tetanizing frequency for this muscle?",
   "options": [
-    "Central zone has no actin and myosin",
-    "Type 1 nuclear bag fibres has low myosin ATPase activity",
-    "Peripheral zone has no actin and myosin",
-    "Type 2 nuclear bag has high level of myosin ATPase activity"
+    "25 Hz",
+    "50 Hz",
+    "100 Hz",
+    "75 Hz"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Each muscle spindle has three essential elements: (1) A group of specialized intrafusal muscle fibers with contractile polar ends and a noncontractile center. (2) Large diameter myelinated afferent nerves (types Ia and II) originating in the central portion of the intrafusal fibers. (3) Small diameter myelinated efferent nerves supplying the polar contractile regions of the intrafusal fibers.",
+  "explanationSummary": "25 HzStimulation frequency at which summation of contractions occurs -Determined by twitch duration of the paicular muscle under study.Example:If twitch duration = 10 ms.Frequencies less than 1/10 ms (100/s) - Cause discrete responses interrupted by complete relaxation.Frequencies greater than 100/s cause summation.Tetany:Continuous contraction of muscle fibers, without latent period & relaxation time.Hence tetanizing frequency depends only on contraction time, i.e. twitch duration.Twitch duration = 40 milliseconds = 0.04 secTetanizing frequency = 1/0.04 = 25 Hz",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "Each muscle spindle has three essential elements: (1) A group of specialized intrafusal muscle fibers with contractile polar ends and a noncontractile center.",
-      "(2) Large diameter myelinated afferent nerves (types Ia and II) originating in the central portion of the intrafusal fibers.",
-      "(3) Small diameter myelinated efferent nerves supplying the polar contractile regions of the intrafusal fibers."
+      "twitch duration.Twitch duration = 40 milliseconds = 0.04 secTetanizing frequency = 1/0.04 = 25 Hz"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

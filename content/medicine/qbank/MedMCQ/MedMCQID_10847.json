@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_10847",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "False statement about bilirubin is",
+  "options": [
+    "Bilirubin circulating in plasma by covalently binding with albumin",
+    "Bilirubin is taken up across the sinusoidal (basolateral) membrane of hepatocytes by a carrier-mediated mechanism",
+    "Conjugated bilirubin in plasma undergoes stool elimination",
+    "Conjugated bilirubin is then directed primarily toward the canalicular (apical) membrane"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Bilirubin transpo: Bilirubin circulates in plasma noncovalently, bound to albumin. It is taken up across the sinusoidal membrane of hepatocytes by a carrier-mediated mechanism. Bilirubin uptake is mediated by a liver-specific sinusoidal organic anion transpo protein, (OATP1B1, SLC21A6) Then bilirubin is directed by cytosolic binding proteins (e.g., glutathione S-transferase B, fatty acid binding protein) to the ER. It is conjugated with uridine diphosphate (UDP)-glucuronic acid by the enzyme bilirubin UDP-glucuronyl transferase (B-UGT). Conjugated bilirubin is directed toward the canalicular membrane, and it is transpoed into the bile canaliculus by an adenosine triphosphate (ATP)-dependent pump.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Bilirubin transpo: Bilirubin circulates in plasma noncovalently, bound to albumin.",
+      "It is taken up across the sinusoidal membrane of hepatocytes by a carrier-mediated mechanism.",
+      "It is conjugated with uridine diphosphate (UDP)-glucuronic acid by the enzyme bilirubin UDP-glucuronyl transferase (B-UGT)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_8975",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 35 year old male presented to you with h/o persistent elevation of ALT lasting for more than 6 months. He remains asymptomatic during this period. Other parameters in LFT was normal including ALP, bilirubin and albumin. Diagnostic evaluation in this scenario includes all the given tests, EXCEPT:",
+  "options": [
+    "% Saturation of Iron",
+    "ANA",
+    "Anti HCV",
+    "Antimitochondrial antibody (AMA)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Here LFT is abnormal for 6 months. So it is chronic. So hemochromatosis, autoimmune hepatitis, chronic HCV etc are to be ruled out. AMA is an autoimmune marker used to diagnose primary biliary cirrhosis, which will present with elevation in ALP. So the correct answer is AMA. Ref: Harrisons Principles of Internal Medicine, 18th Edition, Page 2524-25",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Here LFT is abnormal for 6 months.",
+      "So hemochromatosis, autoimmune hepatitis, chronic HCV etc are to be ruled out.",
+      "AMA is an autoimmune marker used to diagnose primary biliary cirrhosis, which will present with elevation in ALP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

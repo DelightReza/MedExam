@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4412",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hypothesised null value for confidence interval of relative risk",
+  "options": [
+    "Zero",
+    "One",
+    "Two",
+    "Five"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "RELATIVE RISK Relative risk (RR) is the ratio of the incidence of the disease (or death) among exposed and the incidence among non-exposed. Some authors use the term \"risk ratio\" to refer to relative risk. Estimation of relative risk (RR) is impoant in aetiological enquiries. It is a direct measure (or index) of the \"strength\" of the association between suspected cause and effect. A relative risk of one indicates no association; relative risk greater than one suggests \"positive'.' association between exposure and the disease under study.Hypothesised null value for confidence value is arbitrarily taken as 1. A relative risk of 2 indicates that the incidence rate of disease is 2 times higher in the exposed group as compared with the unexposed. Equivalently, this represents a 100 per cent increase in risk.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "RELATIVE RISK Relative risk (RR) is the ratio of the incidence of the disease (or death) among exposed and the incidence among non-exposed.",
+      "Some authors use the term \"risk ratio\" to refer to relative risk.",
+      "Estimation of relative risk (RR) is impoant in aetiological enquiries."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

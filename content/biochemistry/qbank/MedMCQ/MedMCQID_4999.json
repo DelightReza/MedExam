@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4999",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Human serum albumin, the most abundant blood protein, has multiple roles, including acting as a buffer to help maintain blood pH. Albumin can act as a buffer because of which one of the following?",
+  "options": [
+    "The protein contains a large number of amino acids.",
+    "The protein contains many amino acid residues with different pKa values.",
+    "The amino and carboxyl ends of albumin can donate and accept protons in the range of physiologic pH.",
+    "Albumin contains peptide bonds that readily hydrolyze, consuming hydrogen and hydroxyl ions."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The side chains of the amino acid residues in proteins contain functional groups with different pKa values. Therefore, they can donate and accept protons at various pH values and act as buffers over a broad pH spectrum. There is only one N-terminal amino group (pKa 9) and one C-terminal carboxyl group (pKa 3) per polypeptide chain. At physiologic pH, these groups would not be accepting or donating protons because the amino terminal group would always be protonated, and the carboxyl terminal carboxylic acid would always be deprotonated. Peptide bonds are not readily hydrolyzed, and such hydrolysis would not provide buffering action. Hydrogen bonds have no buffering capacity because the hydrogen in these bonds is not donated or accepted once the bond is formed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "The side chains of the amino acid residues in proteins contain functional groups with different pKa values.",
+      "Therefore, they can donate and accept protons at various pH values and act as buffers over a broad pH spectrum.",
+      "There is only one N-terminal amino group (pKa 9) and one C-terminal carboxyl group (pKa 3) per polypeptide chain."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

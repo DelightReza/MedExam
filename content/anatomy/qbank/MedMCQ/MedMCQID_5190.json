@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_5190",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "thorax",
+  "topicName": "Thorax",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "During cardiac catheterization of a 6-year-old child, the radiologist notes that the contrast medium released into the arch of the aorta is visible immediately in the left pulmonary artery. What is the most likely explanation for this finding?",
+  "options": [
+    "Atrial septal defect",
+    "Mitral stenosis",
+    "Patent ductus arteriosus",
+    "Patent ductus venosus"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The ductus arteriosus is an embryologic structure that acts as a communication between the pulmonary trunk and the aorta. If it remains patent, the injected contrast medium would flow from the aorta through this communication and into the pulmonary artery. An atrial septal defect is a communication between the atria. Mitral stenosis is a narrowing of the AV valve between the left atrium and left ventricle. The ductus venosus transports blood from the left umbilical vein to the inferior vena cava, bypassing the liver. A ventricular septal defect is a communication between the ventricles.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Thorax",
+    "keyPoints": [
+      "The ductus arteriosus is an embryologic structure that acts as a communication between the pulmonary trunk and the aorta.",
+      "If it remains patent, the injected contrast medium would flow from the aorta through this communication and into the pulmonary artery.",
+      "An atrial septal defect is a communication between the atria."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

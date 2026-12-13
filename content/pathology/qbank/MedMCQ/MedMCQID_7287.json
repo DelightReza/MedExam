@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7287",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "immunity",
+  "topicName": "Immunity",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 31-year-old man with AIDS complains of difficulty swallowing. Examination of his oral cavity demonstrates whitish membranes covering much of his tongue and palate. Endoscopy also reveals several whitish, ulcerated lesions in the esophagus. These pathologic findings are fundamentally caused by loss of which of the following immune cells in this patient?",
+  "options": [
+    "B lymphocytes",
+    "Helper T lymphocytes",
+    "Killer T lymphocytes",
+    "Monocytes/macrophages"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Helper T lymphocytes. The relentless progression of HIV infection is now recognized as a continuum that extends from an initial asymptomatic state to the immune depletion that characterizes patients with overt AIDS. The fundamental lesion is infection of CD4+ (helper) T lymphocytes, which leads to the depletion of this cell population and impaired immune function. As a result, patients with AIDS usually die of opportunistic infections. HIV does infect the monocyte/macrophage lineage (choice D), but infected cells exhibit little if any cytotoxicity. NK cell activity (choice E) is also decreased in AIDS. This defect may contribute to the appearance of malignant tumors and the viral infections that plague these patients.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunity",
+    "keyPoints": [
+      "The relentless progression of HIV infection is now recognized as a continuum that extends from an initial asymptomatic state to the immune depletion that characterizes patients with overt AIDS.",
+      "The fundamental lesion is infection of CD4+ (helper) T lymphocytes, which leads to the depletion of this cell population and impaired immune function.",
+      "As a result, patients with AIDS usually die of opportunistic infections."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

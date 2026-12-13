@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2506",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A randomized trial comparing the efficacy of two drugs showed a differebce between the two (p value < 0.005). However, in reality the two drug do not differ. This is an example of-",
+  "options": [
+    "Type I error",
+    "Type II error",
+    "Both type I and II error",
+    "Random error"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "<p> Type 1 error (alpha error ). A test with a high specificity has a low Type 1 error rate. False positive rate (a)=1- specificity False negative rate(ss)=1-sensitivity Reference: Simple Biostatistics by Indeayan & Indrayan ,1st edition, pg.155-57 and Methods in Biostatistics by Mahajan,7th edition,pg no.111-113. <\\p>",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "<p> Type 1 error (alpha error ).",
+      "A test with a high specificity has a low Type 1 error rate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

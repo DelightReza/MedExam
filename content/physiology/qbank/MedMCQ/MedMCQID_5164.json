@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5164",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_1",
+  "topicName": "Respiratory System Pa 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a data collected from nitrogen wash-out method in a patient, volume of nitrogen was found to be 800 mL in his residual volume (RV). How much is the RV in this patient?",
+  "options": [
+    "400 mL",
+    "800 mL",
+    "1000 mL",
+    "1600 mL"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In all the respiratory volumes, 80% fraction is of nitrogen. Thus, if total nitrogen volume in the RV is 800 mL, then RV is 1000 mL. (80% of 1000 mL is 800 mL.)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 1",
+    "keyPoints": [
+      "In all the respiratory volumes, 80% fraction is of nitrogen.",
+      "Thus, if total nitrogen volume in the RV is 800 mL, then RV is 1000 mL.",
+      "(80% of 1000 mL is 800 mL.)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

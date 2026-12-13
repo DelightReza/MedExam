@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2572",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Through which of the following mechanism does glucose mediated insulin release occur?",
+  "options": [
+    "cAMP",
+    "Carrier modulators",
+    "Receptor phosphorylation",
+    "ATP dependent K+ channels"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Glucose enters the beta cells of pancreas GLUT 2 transpoers and is phosphorylated by glucokinase and then metabolized to pyruvate in the cytoplasm. The pyruvate enters the mitochondria and is metabolized to CO2 and H2O the citric acid cycle with the formation of ATP by oxidative phosphorylation. The ATP enters the cytoplasm, where it inhibits ATP-sensitive K+ channels, reducing K+ efflux. This depolarizes the beta cell, and Ca2+ enters the cell voltage-gated Ca2+ channels. The influx of calcium causes exocytosis of insulin-containing secretory granules, resulting in insulin secretion. Ref: Ganong's Review of Medical Physiology, 22nd Edition, Chapter 19, Pages 337-8",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Glucose enters the beta cells of pancreas GLUT 2 transpoers and is phosphorylated by glucokinase and then metabolized to pyruvate in the cytoplasm.",
+      "The pyruvate enters the mitochondria and is metabolized to CO2 and H2O the citric acid cycle with the formation of ATP by oxidative phosphorylation.",
+      "The ATP enters the cytoplasm, where it inhibits ATP-sensitive K+ channels, reducing K+ efflux."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

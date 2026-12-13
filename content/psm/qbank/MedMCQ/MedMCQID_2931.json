@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2931",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "For Mrs Rekha, probability of having a baby of BW < 2500 gms is 0.50 and of having a BW 2500-2999 gms is 0.20. So the probability for Mrs. Rekha to have a baby of BW < 3 kg is",
+  "options": [
+    "0.3",
+    "1",
+    "0.1",
+    "0.7"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Here, for Mrs Rekha, probability of having a baby of BW < 2500 gms, P(A) is 0.50 and of having a BW 2500-2999 gms, P(B) is 0.20 Thus, the probability for Mrs. Rekha to have a baby of BW < 3 kg is P(Total) = P(A) + P(B) = 0.50 + 0.20 = 0.70 (70%) There is one more possibility, i.e. probability of having a baby of BW > 3 kg, whose probability P(C) will be 1 – (P(A) + P(B)) = 0.30 (30%).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Here, for Mrs Rekha, probability of having a baby of BW < 2500 gms, P(A) is 0.50 and of having a BW 2500-2999 gms, P(B) is 0.20 Thus, the probability for Mrs.",
+      "Rekha to have a baby of BW < 3 kg is P(Total) = P(A) + P(B) = 0.50 + 0.20 = 0.70 (70%) There is one more possibility, i.e.",
+      "probability of having a baby of BW > 3 kg, whose probability P(C) will be 1 – (P(A) + P(B)) = 0.30 (30%)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

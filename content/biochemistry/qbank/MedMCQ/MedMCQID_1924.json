@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1924",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycolysis",
+  "topicName": "Glycolysis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Lactate is formed in all except -",
+  "options": [
+    "RBCs",
+    "Lens",
+    "Brain",
+    "Testis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Braino Lactate is formed in anaerobic glycolysis.o Brain utilizes glucose only aerobically (there is no anaerobic glycolysis).o Anaerobic glycolysis: - It occurs in the absence of oxygen. The pyruvate is fermented (reduced) to lactate in single stagedQ The reoxidation of NADH (formed in the glvceraldehyde-3-phosphate dehydrogenase step) by respiratory- chain is prevented as same NADH is utilized at lactate dehydrogenase step. So, there is no net production of NADH. Thus, there is net gain of 2 ATP only. Unlike pyruvate which is converted to acetyl Co A to enter into krebs cycle, lactate cannot be further utilized by further metabolic pathways. Thus, lactate can be regareded as dead end in glycolysisQ. Anaerobic glycolysis occurs in exercising skeletal muscle, RBCs, lens, some region of retina, renal medulla, testis and leucocytes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycolysis",
+    "keyPoints": [
+      "Braino Lactate is formed in anaerobic glycolysis.o Brain utilizes glucose only aerobically (there is no anaerobic glycolysis).o Anaerobic glycolysis: - It occurs in the absence of oxygen.",
+      "So, there is no net production of NADH.",
+      "Thus, there is net gain of 2 ATP only."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

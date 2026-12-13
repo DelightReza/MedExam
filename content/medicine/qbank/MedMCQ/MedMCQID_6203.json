@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6203",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "hepatitis",
+  "topicName": "Hepatitis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Why pre-transfusion testing does not decrease the incidence of hepatitis?",
+  "options": [
+    "Most carriers do not have HBsAg",
+    "Post transfusions hepatitis is caused by CMV",
+    "Present screening test is not sensitive for HBsAg",
+    "HCV not screened"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Possible reasons for post transfusion hepatitis by CMV in spite of screening: CMV persists in blood monocytes and 50-60% of adults are lifelong carriers of the virus. Hence it can be transmitted by transfusion of cellular blood components. Transfusion transmitted CMV can cause problems in premature neonates, allograft recipients, splenectomized patients. Problem with Hepatitis B testing and our strategy to bypass it HBsAg is not detected during the window period between disappearance of HBsAg and appearances of IgM Ab HBs. Anti HBc IgM is detected in this window period which is hence used in screening methods.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hepatitis",
+    "keyPoints": [
+      "Possible reasons for post transfusion hepatitis by CMV in spite of screening: CMV persists in blood monocytes and 50-60% of adults are lifelong carriers of the virus.",
+      "Hence it can be transmitted by transfusion of cellular blood components.",
+      "Transfusion transmitted CMV can cause problems in premature neonates, allograft recipients, splenectomized patients."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

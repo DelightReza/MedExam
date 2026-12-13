@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1222",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A Patient has hypersensitivity to neostigmine. He has to undergo upper abdominal surgery. Muscle relaxant of choice is:",
+  "options": [
+    "Pancuronium",
+    "Ropacuronium",
+    "Vecuronium",
+    "Atracurium"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "AtracuriumAtracurium undergo spontaneous degradation in plasma called as Hoffman degradation.Atracurium is relaxant of choice if reversal agent is contraindicated.Other muscle relaxants:(mentioned in question) require reversal with neostigmine (but Ne can not use neostigmine due to hypersensitivity), so can not use in this patient",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Key answer: Atracurium"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

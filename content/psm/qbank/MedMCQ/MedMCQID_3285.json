@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_3285",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "analytical_epidemiology",
+  "topicName": "Analytical Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are true about case control study, EXCEPT:",
+  "options": [
+    "Relatively cheap",
+    "Relative risk can be calculated",
+    "Used for rare cases",
+    "Odd's ratio can be calculated"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Relative risk can be calculated Relative Risk = (Incidence among exposed / Incidence among non-exposed ) x 100A typical case control study does not provide incidence rates from which Relative Risk can be calculated directly because there is no appropriate denominator or population at risk to calculate these rates.In General, the Relative Risk can be exactly determined only from a cohort study.From case control we can derive what is known as odd's ratio which is a measure of strength of association between Risk factor and outcome.Advantages and disadvantages of case control studiesAdvantagesRelatively easy to carry outRapid and inexpensiveRequire comparatively few subjectsParticularly suitable to investigate rare diseaseNo Risk to subjectsAllow study of several aetiological factorsRisk factors can be identifiedDoes not require follow upEth…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Analytical Epidemiology",
+    "keyPoints": [
+      "Key answer: Relative risk can be calculated"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

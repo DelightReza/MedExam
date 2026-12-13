@@ -2,35 +2,34 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0114",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "cataract_surgery",
-  "topicName": "Cataract Surgery",
+  "topicId": "glaucoma",
+  "topicName": "Glaucoma",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Not true regarding suprachoroidal hemorrhage:",
+  "stem": "Haabs striae are seen in-",
   "options": [
-    "Shallowing of anterior chamber",
-    "Expulsion of intraocular contents",
-    "Bleeding from sho posterior ciliary aery into suprachoroidal space",
-    "Self resolving"
+    "Buphthalmos",
+    "Keratoglobus",
+    "Trachoma",
+    "Keratoconus"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Suprachoroidal hemorrhage needs immediate management. Suprachoroidal Hemorrhage Rare dreaded complication of intraocular surgery. Bleeding from long or sho posterior ciliary aery into suprachoroidal space. Risk Factors: Uncontrolled hypeension, advancing age, systemic cardiovascular disease, glaucoma, vitreous loss, increased axial length. Signs Shallowing of AC. Vitreous extrusion. Posterior segments contents may extrude through incision. Tense eyeball. Management Immediate termination of surgery AC is filled with viscoelastic IV mannitol Close the incision Systemic steroids Drainage of suprachoroidal bleed",
+  "explanationSummary": "Haabs striae -Tears and breaks in descemets membrane . These occur because Descemt's membrane is less elastic than the corneal stroma. Tears are usually peripheral, concentric with the limbus and appear as lines with double contour. Ref:Comprehensive ophthalmology-AK Khurana 6th edition chapter-10 page no:226",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cataract Surgery",
+    "title": "Glaucoma",
     "keyPoints": [
-      "Suprachoroidal hemorrhage needs immediate management.",
-      "Suprachoroidal Hemorrhage Rare dreaded complication of intraocular surgery.",
-      "Bleeding from long or sho posterior ciliary aery into suprachoroidal space."
+      "Haabs striae -Tears and breaks in descemets membrane .",
+      "These occur because Descemt's membrane is less elastic than the corneal stroma.",
+      "Tears are usually peripheral, concentric with the limbus and appear as lines with double contour."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

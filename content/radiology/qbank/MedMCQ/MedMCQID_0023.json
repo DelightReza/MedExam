@@ -2,33 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0023",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "head_and_neck_imaging",
-  "topicName": "Head and Neck Imaging",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "Carotid artery stenosis screening invivo choice is -",
+  "stem": "The speed with which the electrons travel from the\nfilament of cathode to the anode depends upon",
   "options": [
-    "USG",
-    "CT",
-    "MRI",
-    "Doppler"
+    "Potential difference between the two electrodes",
+    "Number of milliamperes in the tube circuit",
+    "Angle between the filament and target",
+    "Voltage of the filament"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Doppler o Color doppler ultrasonography is the screening method of choice (not simple USG : option a is incorrect),o Carotid angiography is the investigation of choice for diagnosis,o MRI is the investigation of choice for demyelinating disorder, e.g. multiple sclerosis.Investigations in nervous systemo Investigation of choice for white matter disease - MRI (CT is second choice),o Investigation of choice of acoustic neuroma - GD enhanced MRIo Best investigation for all brain tumors - Contrast enhanced MRIo Investigation of choice for meningeal carcinomatosis - Contrast (gadolinium) enhanced MRI.o Investigation of choice for posterior fossa tumor - MRIo Investigation of choice for para meningeal rhabdomyosarcoma - MRIo Investigation of choice for nasopharyngeal angiofibroma - Contrast enhanced CT.o Investigation of choice for hydrocephalus…",
+  "explanationSummary": "The primary functions of the power supply of an X-ray machine are to: Provide a low-voltage current to heat the X-ray tube filament. Generate a high potential difference to accelerate electrons from the cathode to the focal spot on the anode. The X-ray tube and two transformers lie within an electrically grounded metal housing called the head of the X-ray machine. White and Pharoah, pg-6",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Head and Neck Imaging",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Key answer: Doppler"
+      "The primary functions of the power supply of an X-ray machine are to: Provide a low-voltage current to heat the X-ray tube filament.",
+      "Generate a high potential difference to accelerate electrons from the cathode to the focal spot on the anode.",
+      "The X-ray tube and two transformers lie within an electrically grounded metal housing called the head of the X-ray machine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

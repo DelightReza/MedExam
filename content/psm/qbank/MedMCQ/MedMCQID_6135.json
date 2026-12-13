@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6135",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Intraocular pressure (IOP) was measured in 400 people. Mean was found to be 25 mm Hg and Standard detion was recorded 10 mm Hg. 95% Confidence Interval would be?",
+  "options": [
+    "22-28",
+    "23-27",
+    "24-26",
+    "21-29"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, Mean (u) = 25 mm Hg standard detion = 10 mm Hg, Z95 = 1.96 (as we are asked 95% CI) Sample size, n =400 Confidence intervals (CI 95) = Mean +- Z95 (SE) CI-95 = 25 +- 1.96 (10/ [?]400) = 24-26 mm Hg",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Key answer: 24-26"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

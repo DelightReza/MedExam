@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_0810",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are used in diagnosis of HIV in a 2 month old child except:",
+  "options": [
+    "HIV ELISA",
+    "p24 antigen assay",
+    "DNA PCR",
+    "Viral culture"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "HIV ELISAHIV ELISA cannot be used in diagnosis of HIV in a child up to 18 months of age.* This is because all neonates born to HIV infected mothers will have IgG antibody in their blood regardless of their infection status.* So up until 18 months of age they will continue to test positive. Hence HIV ELISA should not be used.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Hence HIV ELISA should not be used."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

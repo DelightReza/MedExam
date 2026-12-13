@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_2653",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-year old male presents with large bowel type diarrhea and rectal bleeding. On sigmoidoscopy, a cauliflower-like growth is seen in the rectum. Colectomy specimen on histopathology shows adenocarcinoma. Which of the following prognostic investigations is not required?",
+  "options": [
+    "Microsatellite instability",
+    "myc mutations",
+    "EGFR mutations",
+    "k-RAS mutations"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "EGFR mutations Epidermal growth factor receptor (EGFR) is overexpressed in many types of cancers, especially colorectal cancer (CRC), and seems to reflect more aggressive histological and clinical behaviours. It was observed that EGFR was significantly associated with TNM (tumor-node-metastasis) stage T3. In the context of a new therapeutic strategy using EGFT-targeted therapies (e.g. cetuximab), although EGFR remains a controversial prognostic factor, this expression-stage association may play a crucial role in a decision to initiate an adjuvant treatment.\"- Deng Y, Jurland B, Wang .1, Bi .1, Li W, Rao S, Lan P, Lin T and Lin E. High epidermal growth factor receptor expression in metastatic colorectal cancer lymph nodes may be more prognostic of poor survival than in primary tumor. Am J Clin Oncol.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "It was observed that EGFR was significantly associated with TNM (tumor-node-metastasis) stage T3.",
+      "In the context of a new therapeutic strategy using EGFT-targeted therapies (e.g.",
+      "High epidermal growth factor receptor expression in metastatic colorectal cancer lymph nodes may be more prognostic of poor survival than in primary tumor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4851",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "muscle",
+  "topicName": "Muscle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is NOT true for a smooth muscle?",
+  "options": [
+    "no Z-discs present",
+    "Actin : myosin ratio = 2 : 1",
+    "The contraction is \"thick filament-driven\"",
+    "\"Latch bridge\" observed."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "There are no Z-lines in smooth muscle. Z-lines are replaced with dense bodies. Thin : thick filament ratio is 15 : 1. When Ca2+ combines with calmodulin, there is activation of the enzyme myosin light chain kinase (MLCK), and the actin-myosin interaction can begin. Myosin light chains in the thick filament thus regulates the contraction. \"Latch-bridge\" phenomenon causes smooth muscle to develop sustained tension for a lesser energy consumption.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle",
+    "keyPoints": [
+      "There are no Z-lines in smooth muscle.",
+      "Z-lines are replaced with dense bodies.",
+      "Thin : thick filament ratio is 15 : 1."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0661",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60 year old woman comes for pre-anaesthetic evaluation for cataract repair. She is known diabetic, and hypertensive on medications. She also history of dyspnea while walking upstairs. Her ecg shows normal sinus rhythm with left axis deviation. What is your approach towards the patient",
+  "options": [
+    "Order treadmill test for further cardiac evaluation",
+    "Perform 2d echocardiography",
+    "No need of further testing , proceed with the surgery",
+    "Declare patient to be unfit for surgery."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient does not have an acute cardiac condition and moreover cataract is a low risk surgery. Thus one can proceed with surgery without further testing.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "This patient does not have an acute cardiac condition and moreover cataract is a low risk surgery.",
+      "Thus one can proceed with surgery without further testing."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

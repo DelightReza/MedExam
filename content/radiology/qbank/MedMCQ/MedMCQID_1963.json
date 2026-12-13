@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1963",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 55 year old man who has been on bed rest for the past 10 days, complain of breathlessness and chest pain. The chest X-ray is normal. The next step in the investigation should be –",
+  "options": [
+    "Lung ventilation – perfusion scan",
+    "Pulmonary arteriography",
+    "Pulmonary venous wedge angiography",
+    "Echocardiography"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has a high clinical likelihood of pulmonary embolism because clinical assessment score is more than 4:- Signs & symptoms of PE (Breathlessness & chest pain) → score 3.0 Immobilization (bed rest) > 3 days → score 1.5 So, the total score is 4.5. Therefore, imaging test should be done. CT contrast is the imaging test of choice.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Therefore, imaging test should be done.",
+      "CT contrast is the imaging test of choice."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

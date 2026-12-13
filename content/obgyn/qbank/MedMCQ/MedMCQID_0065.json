@@ -2,36 +2,37 @@
   "qid": "MedMCQID_OBGYN_0065",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following are used for screening cancers in females except",
+  "stem": "A 20 years old woman has been brought to casualty with BP 70/40 mm Hg, pulse rate 120/min. and a positive urine pregnancy test. She should be managed by:",
   "options": [
-    "CA-125: Ovarian cancer",
-    "Office endometrial aspirate: Endometrial carcinoma",
-    "Pap smear: Cervical cancer",
-    "Mammography: Breast cancer"
+    "Immediate laparotomy",
+    "Laparoscopy",
+    "Culdocentesis",
+    "Resuscitation and Medical management"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Office endometrial aspirate: Endometrial carcinomaOffice endometrial aspirate is not used for screening of Endometrial carcinoma.Transvaginal ultrasound and endometrial sampling have been advocated as screening tests for endometrial cancer but benefit from routine screening have not been shown.`Screening for endometrial cancer should currently not be undeaken because of a lack of an appropriate, cost-effective and acceptable test that reduces moality. Routine PAP testing is an inadequate test that reduces moality.",
+  "explanationSummary": "Patient is being brought to the casualty with - BP = 70/40mm, P/R = 120/min (i.e. she is in shock). Her urine pregnancy test is positive i.e. she is a case of ruptured ectopic.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Routine PAP testing is an inadequate test that reduces moality."
+      "Patient is being brought to the casualty with - BP = 70/40mm, P/R = 120/min (i.e.",
+      "Her urine pregnancy test is positive i.e.",
+      "she is a case of ruptured ectopic."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

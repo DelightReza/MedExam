@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6101",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetics",
+  "topicName": "Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Effective polymerase reaction was repeated for 3 cycles on a DNA molecule. What will be the resulting formation of the copies?",
+  "options": [
+    "Double number of copies",
+    "Three times the number of DNA molecule",
+    "Four times the number of DNA molecule",
+    "Eight times"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Polymerase Chain Reaction The number of copies of the paicle after 'n' cycles of Polymerase Chain Reaction is given by the formula 2n times the original copies. So, the number of copies after 3 cycles would be 23 =8 times the original copies. PCR is used to amplify DNA but - PCR (reverse transcriptase PCR) can be used for studying mRNA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetics",
+    "keyPoints": [
+      "Polymerase Chain Reaction The number of copies of the paicle after 'n' cycles of Polymerase Chain Reaction is given by the formula 2n times the original copies.",
+      "So, the number of copies after 3 cycles would be 23 =8 times the original copies.",
+      "PCR is used to amplify DNA but - PCR (reverse transcriptase PCR) can be used for studying mRNA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

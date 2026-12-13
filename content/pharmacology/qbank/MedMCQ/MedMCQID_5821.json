@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5821",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The pharmacokinetic propeies of a new antihistamine are being studied in normal volunteers during phase I clinical trials. The clearance and half-life of the drug are determined to be 4.0 L/hour and 10 hours, respectively. Which of the following values is the approximate volume of distribution for this drug?",
+  "options": [
+    "0.06 L",
+    "14 L",
+    "45 L",
+    "60 L"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The volume of distribution of a drug can be determined using the following equation: t1/2 = (0.693 x Vd)/CL Therefore, 10 hours = (0.693 x Vd)/(4.0 L/hour), 40 hours = 0.693 x Vd, Vd = 58 L which is approximately 60 L.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Key answer: 60 L"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

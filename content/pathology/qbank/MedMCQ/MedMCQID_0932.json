@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0932",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A study of persons receiving emergent medical services is conducted. It is observed that 5% of persons with sudden cardiac arrest who receive cardiopulmonary resuscitation survive. Which of the following is the most likely mechanism for cardiac arrest in these survivors?",
+  "options": [
+    "Arrhythmia",
+    "Infarction",
+    "Inflammation",
+    "Valve failure"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The most common cause of sudden cardiac arrest is ischemic heart disease. The risk of sudden death is increased with worsening atherosclerotic coronary arterial narrowing. However, the first event with an acute coronary syndrome is typically an arrhythmia, and this is why resuscitation, including defibrillation, can be successful, and survivors may have no ECG or enzyme changes to suggest myocardial infarction has occurred. Inflammation with infarction or infection takes days to develop. Sudden valvular incompetence from papillary muscle rupture, or wall rupture, may complicate an infarction 3 to 7 days following the initial event.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "The most common cause of sudden cardiac arrest is ischemic heart disease.",
+      "The risk of sudden death is increased with worsening atherosclerotic coronary arterial narrowing.",
+      "Inflammation with infarction or infection takes days to develop."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7134",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "electrolyte_imbalance",
+  "topicName": "Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient of Chronic Kidney disease is having protracted vomiting. ABG repo is pH= 7.4, pCO2 =40 mm Hg, HCO3= 25 meq, Na= 145 meq and Chloride s 100 meq. Diagnosis is?",
+  "options": [
+    "Normal anion gap metabolic acidosis",
+    "High anion gap metabolic acidosis",
+    "No acid base abnormality",
+    "High anion gap metabolic acidosis and metabolic alkalosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "CKD leads to metabolic acidosis while vomiting leads to metabolic alkalosis. The key to the answer is anion gap which is elevated to 25 implying unmeasured anions. (Normal average of 10 meq). It points to mixed etiology of metabolic acidosis and alkalosis. Normal values of pH, pCO2 and HCO3 does not ensure absence of acid base imbalance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Electrolyte Imbalance",
+    "keyPoints": [
+      "CKD leads to metabolic acidosis while vomiting leads to metabolic alkalosis.",
+      "The key to the answer is anion gap which is elevated to 25 implying unmeasured anions.",
+      "(Normal average of 10 meq)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

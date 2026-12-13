@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0993",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "basics_of_dna",
+  "topicName": "Basics of DNA",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "DNase hypersensitive regions are",
+  "options": [
+    "Methylated DNA",
+    "Heterochromatin region",
+    "Transcriptionally active chromatin",
+    "RNA bound DNA region"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "DNase I (deoxyribonuclease I) Can digest the DNA. Can't act when the DNA is bound to proteins, i.e, heterochromatin state. Can act only when the chromatin is decondensed, So, sensitivity to DNase enzyme is indirectly propoional to the degree of compaction of chromatin. Regions of DNA which are actively transcribed are hypersensitive to DNase I digestion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Basics of DNA",
+    "keyPoints": [
+      "DNase I (deoxyribonuclease I) Can digest the DNA.",
+      "Can't act when the DNA is bound to proteins, i.e, heterochromatin state.",
+      "Can act only when the chromatin is decondensed, So, sensitivity to DNase enzyme is indirectly propoional to the degree of compaction of chromatin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

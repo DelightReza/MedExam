@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0599",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Among the following, the maximum redox potential is for:",
+  "options": [
+    "NADH/NAD",
+    "Succinate/Fumarate",
+    "Ubiquinone",
+    "Fe+3/ Fe+2"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "D i.e. Fe2+ Because electrons tend to flow spontaneously from carries of lower redox potential (Edeg) to carries of higher redox potential. The order (sequence) of electron carriers in ETC of mitochondria (and so the increasing order of redox potential) is Substrate --> NADP+ /NADPH --> NADVNADH --> NADH dehydrogenase (FMN) / NADH dehydrogenase (FMNH2) --> FAD/FADH2 --> Ubiquinone or Coenzyme Q --> Fe3+ / Fee* in cytochromes b --> C --> a -+ a3 --> 02",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Fe2+ Because electrons tend to flow spontaneously from carries of lower redox potential (Edeg) to carries of higher redox potential."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

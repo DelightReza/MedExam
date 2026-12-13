@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3956",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "trauma",
+  "topicName": "Trauma",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 56-year-old man has been admitted to the ICU in respiratory distress. An endotracheal tube is placed for mechanical ventilation at a tidal volume of 900 mL, a rate of 12 breaths/min, and FiO2 50%. PEEP is 10 cm of water. Medications include subcutaneous heparin and aspirin. He now develops tachycardia and a blood pressure of 70/palpation mm Hg. Cardiac examination reveals multiple premature contractions. His aerial blood gas reveals a PO2 of 40 mm Hg. Most likely cause of this condition is?",
+  "options": [
+    "Cardiac arrhythmia",
+    "Bronchial secretions",
+    "Myocardial infarction",
+    "Pneumothorax"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The sudden onset of tachycardia and hypotension indicates an acute process. Since the patient is being mechanically ventilated with positive pressure, he is at increased risk of a bullous rupture from barotrauma, leading to a pneumothorax.Cardiac arrhythmia could lead to tachycardia and hypotension. Ventricular tachycardia and atrial fibrillation with a rapid ventricular response may cause this from decreased ventricular filling. An ECG would aid in this diagnosis. In the setting of mechanical ventilation, however, a pneumothorax must be excluded first. Bronchial secretions usually have a progressively worsening presentation. Fuhermore, the patient would exhibit desaturation, but not necessarily hypotension. Myocardial infarction may lead to cardiogenic shock from failure.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Trauma",
+    "keyPoints": [
+      "The sudden onset of tachycardia and hypotension indicates an acute process.",
+      "Ventricular tachycardia and atrial fibrillation with a rapid ventricular response may cause this from decreased ventricular filling.",
+      "An ECG would aid in this diagnosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

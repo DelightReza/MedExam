@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0585",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "structure_and_function_of_protein",
+  "topicName": "Structure and function of protein",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "NADPH actions in RBC are all except",
+  "options": [
+    "Produce ATP",
+    "Stabilizes the membrane",
+    "Reductive biosynthesis",
+    "GP6D deficiency causes decreased synthesis of NADPH"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "*ATP is not produced by NADPH. ATP is produced by reducing equivalents like NADH, FADH2. *When NADH and other reducing equivalents transfer their electrons through Electron transpo chain in the Mitochondrial inner membrane, it generates proton motive force which brings about the ATP synthesis by the ATP synthase complex. * NADP-linked dehydrogenases are found characteristically in reductive bio-syntheses, as in the extramitochondrial pathway of fatty acid synthesis and steroid synthesis, pentose phosphate pathway which is cytosolic. *In red blood cells, the pentose phosphate pathway is the sole source of NADPH for the reduction of oxidized glutathione catalyzed by glutathione reductase, and helps maintain RBC integrity by stabilizing the membrane.Since there are no Mitochondria in RBC;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Structure and function of protein",
+    "keyPoints": [
+      "*ATP is not produced by NADPH.",
+      "ATP is produced by reducing equivalents like NADH, FADH2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1416",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 45-year-old man develops end-stage renal disease due to diabetic nephropathy. He undergoes a renal transplant with a kidney donated from his sister. Which of the following immune suppression therapies are usually used to prevent rejection in renal transplant patients?",
+  "options": [
+    "splenectomy and irradiation",
+    "plasmapheresis and steroids",
+    "cyclosporine and steroids",
+    "azathioprine and plasmapheresis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Cyclosporine A blocks production of inter-leukin-2 (IL-2) by helper-inducer (CD4+) T cells. It works alone but is more effective in combination with glucocorticoids. The use of cyclosporine has improved 1-year cadaveric survival rates to the 80%-85% range. Side effects include hepatotoxicity, hirsutism, tremor, and gingival hyperplasia, but only the nephrotoxicity presents a serious management problem.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "Cyclosporine A blocks production of inter-leukin-2 (IL-2) by helper-inducer (CD4+) T cells.",
+      "It works alone but is more effective in combination with glucocorticoids.",
+      "The use of cyclosporine has improved 1-year cadaveric survival rates to the 80%-85% range."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

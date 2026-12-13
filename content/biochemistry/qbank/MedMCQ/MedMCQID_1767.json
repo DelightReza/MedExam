@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1767",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "basics_of_dna",
+  "topicName": "Basics of DNA",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following base is usually not present in DNA?",
+  "options": [
+    "Adenine",
+    "Guanine",
+    "Cytosine",
+    "Uracil"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Uracil is not usually present in DNA, instead thymine is present. However in DNA, spontaneous deamination of cytosine can produce uracil. But, this uracil is promptly recognized by Uracil DNA-glycosylase and replaced with cytosine. If uracil were present in DNA, DNA machinery could not differentiate the original uracil and the deaminated cytosine. Thus, presence of thymine/absence of uracil gives stability to DNA. Uracil is present in RNA in place of Thymine in DNA",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Basics of DNA",
+    "keyPoints": [
+      "Uracil is not usually present in DNA, instead thymine is present.",
+      "However in DNA, spontaneous deamination of cytosine can produce uracil.",
+      "But, this uracil is promptly recognized by Uracil DNA-glycosylase and replaced with cytosine."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

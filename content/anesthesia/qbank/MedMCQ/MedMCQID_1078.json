@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1078",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "neuromuscular_blocker",
+  "topicName": "Neuromuscular Blocker",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Train of four response is shown by all of the following neuromuscular blockers except:-",
+  "options": [
+    "Succinyl choline",
+    "Mivacurium",
+    "Vacuronium",
+    "Rocuronium"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Depolarizing neuromuscular blockers show no fade on Train of Four stimulus thus with succinylcholine there would be no train of four response. Non depolarizing neuromuscular blocker shows fade on train of four stimulus.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neuromuscular Blocker",
+    "keyPoints": [
+      "Depolarizing neuromuscular blockers show no fade on Train of Four stimulus thus with succinylcholine there would be no train of four response.",
+      "Non depolarizing neuromuscular blocker shows fade on train of four stimulus."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

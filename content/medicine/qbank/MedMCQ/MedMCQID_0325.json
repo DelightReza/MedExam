@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0325",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "chronic_kidney_disease_diabetic_nephropathy",
+  "topicName": "Chronic Kidney Disease & Diabetic Nephropathy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is not a variable of MDRD (Modification of Diet in Renal Disease) formula?",
+  "options": [
+    "Age",
+    "Gender",
+    "Race",
+    "Weight"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "TEST : 1. CKD - EPI - cystatin C method (BEST) ; Cystatin - C is produced by nucleated cells 2. Modification of diet in renal disease formula GFR= 186.3 x (serum creatinine level ( mg/dl))-1.154 x age-0.203 x ( 0.742 if female ) x (1.21 if black) 3. Cockroft Gault formula 4. Creatinine clearance 5. Inulin clearance",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Chronic Kidney Disease & Diabetic Nephropathy",
+    "keyPoints": [
+      "CKD - EPI - cystatin C method (BEST) ; Cystatin - C is produced by nucleated cells 2.",
+      "Modification of diet in renal disease formula GFR= 186.3 x (serum creatinine level ( mg/dl))-1.154 x age-0.203 x ( 0.742 if female ) x (1.21 if black) 3.",
+      "Cockroft Gault formula 4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

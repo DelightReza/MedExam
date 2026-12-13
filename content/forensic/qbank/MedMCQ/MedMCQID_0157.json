@@ -2,35 +2,37 @@
   "qid": "MedMCQID_FORENSIC_0157",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
-  "topicId": "forensic_high_yield",
-  "topicName": "Forensic High-Yield",
+  "topicId": "medico_legal_procedures",
+  "topicName": "Medico legal procedures",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In which of the following poisoning abdominal colic is a presenting feature?",
+  "stem": "A 45 year old victim of head Injury from an accident Who is unconscious requires an emergency surgical Intervention. In the absence of any consenting pay, the doctor should",
   "options": [
-    "Arsenic poisoning",
-    "Cyanide poisoning",
-    "Mercuric poisoning",
-    "Lead poisoning"
+    "Not operate at all",
+    "Obtain consent from the police",
+    "Operate without consent",
+    "Obtain consent from the magistrate"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Abdominal colic in lead poisoning is called saturnine colic.It is usually noctural colic and is a late symptom of lead poisening.",
+  "explanationSummary": "No duty to inform arises in an emergency in which the patient is unconscious or otherwise incapable of giving valid consent and harm from failure to treat is imminent. However, an emergency does not give the doctor a license to do whatever he deems advisable for the patient; it suppos only limited measures to save patient's life and/or preserve function. Ref - Krishan Vij 5th edition pg: 373",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Forensic High-Yield",
+    "title": "Medico legal procedures",
     "keyPoints": [
-      "Abdominal colic in lead poisoning is called saturnine colic.It is usually noctural colic and is a late symptom of lead poisening."
+      "No duty to inform arises in an emergency in which the patient is unconscious or otherwise incapable of giving valid consent and harm from failure to treat is imminent.",
+      "However, an emergency does not give the doctor a license to do whatever he deems advisable for the patient; it suppos only limited measures to save patient's life and/or preserve function.",
+      "Ref - Krishan Vij 5th edition pg: 373"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

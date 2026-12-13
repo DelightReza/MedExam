@@ -2,34 +2,33 @@
   "qid": "MedMCQID_PATHOLOGY_0164",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "non_hodgkin_iymphoma",
+  "topicName": "Non Hodgkin Iymphoma",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Increased osmotic fragility is characteristic of:September 2009",
+  "stem": "Which is the most common lymphoma in adults?",
   "options": [
-    "Hereditary spherocytosis",
-    "Sickle cell anemia",
-    "Thalassemia",
-    "Iron deficiency anemia"
+    "Adult T-cell leukemia/lymphoma (ATLL)",
+    "Hodgkin lymphoma",
+    "Diffuse large B-cell lymphoma (DLBCL)",
+    "Follicular lymphoma"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Hereditary spherocytosisThe normal red blood cell is a relatively impermeable biconcave disc which maintains osmotic equilibrium with the surrounding medium. As the surrounding medium becomes hypotonic, fluid will be taken into the cell to maintain stability. Eventually under very hypotonic conditions the cell will fill to capacity and rupture. Spherocytic red blood cells have a decreased capacity to expand, and will rupture in mildly hypotonic conditions that fail to lyse normal red cells. They thus exhibit increased osmotic fragility.Osmotic fragility is determined by measuring the degree of hemolysis in hypotonic saline solution. With the unincubated test, red cell osmotic fragility is considered to be increased if hemolysis occurs in a sodium chloride concentration > 0.5%.",
+  "explanationSummary": "DLBCL - Most common lymphoma in adults Follicular lymphoma - Most common indolent lymphoma in adults Chronic lymphocytic leukemia - Most common leukemia in adults",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "Non Hodgkin Iymphoma",
     "keyPoints": [
-      "Hereditary spherocytosisThe normal red blood cell is a relatively impermeable biconcave disc which maintains osmotic equilibrium with the surrounding medium.",
-      "As the surrounding medium becomes hypotonic, fluid will be taken into the cell to maintain stability.",
-      "Eventually under very hypotonic conditions the cell will fill to capacity and rupture."
+      "DLBCL - Most common lymphoma in adults Follicular lymphoma - Most common indolent lymphoma in adults Chronic lymphocytic leukemia - Most common leukemia in adults"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

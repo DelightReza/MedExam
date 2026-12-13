@@ -2,36 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0044",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A known HIV patient on anti - retroviral therapy presented with diarrhea of six months duration. Stoll microscopy was done in which 10-30 micrometer cysts were seen, Kinyoun stain was positive. What is the most likely diagnosis?",
+  "stem": "(gd) T cell is associated with?",
   "options": [
-    "Cystoisospora",
-    "Cryptosporidium",
-    "Balantidium coli",
-    "Strongyloides"
+    "CD4",
+    "CD5",
+    "Cd8",
+    "First line defense against bacterial peptides"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The identification of the parasite is based on the size of oocyst since the size of oocyst is 20 to 30 Micron the most likely parasite is Isospora. If the size was 4-8 micron the parasite would have been Cryptosporidium parvum.",
+  "explanationSummary": "First line defense against bacterial peptides(gd) T cell: Gamma delta (gd) T cells have a TCR that is made up of one g (gamma) chain and one d (delta) chain.This group of T cells is usually much less common than ab T cells, but are at their highest abundance in the gut mucosa, within a population of lymphocytes known as intraepithelial lymphocytes (IELs).Constitute 5% of total cells, express y/6 chains of TCR chains; instead of ?/b chains.They lack both CD4 and CD8 molecules.They do not require antigen processing and MHC presentation of peptides.They lack both CD4 and CD8 molecules.They do not require antigen processing and MHC presentation of peptides.They are pa of innate immunity as the(gd) receptors exhibit limited diversity for the antigen.They are usually found in the gut mucosa, as intraepithelial lymphocytes (IELs).The function of…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "The identification of the parasite is based on the size of oocyst since the size of oocyst is 20 to 30 Micron the most likely parasite is Isospora.",
-      "If the size was 4-8 micron the parasite would have been Cryptosporidium parvum."
+      "Key answer: First line defense against bacterial peptides"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

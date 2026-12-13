@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0981",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "genetic_disorders",
+  "topicName": "Genetic Disorders",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Barr body is not present in female having- (PGMEE 2012-13)",
+  "options": [
+    "46 XX genome",
+    "45 XO genome",
+    "47 XXX",
+    "All of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In Turner syndrome (45, XO),one of the X-chromosome is missing in a female. This is the most lethal karyotype. It is only monosomy of sex chromosome in humans. There are 45 chromosomes instead of 46 in a normal individual. Phenotype Genotype Barr bodies Normal Male XY 0 (Normal) Normal Female XX 1 (Normal) Turner Syndrome X0 0 (Female with no Barr Body) Klinfelter Syndrome XXY 1 (Male with Barr Body) Super Female XXX 2 (Female with two Barr Bodies) No. of Barr bodies = no. of x chromosome - 1 Since in XO genotype there is 1 x chromosome. Therefore, no. of barr bodies is 1-1=0",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetic Disorders",
+    "keyPoints": [
+      "In Turner syndrome (45, XO),one of the X-chromosome is missing in a female.",
+      "This is the most lethal karyotype.",
+      "It is only monosomy of sex chromosome in humans."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

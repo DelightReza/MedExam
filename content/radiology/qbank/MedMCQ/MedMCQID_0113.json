@@ -2,37 +2,36 @@
   "qid": "MedMCQID_RADIOLOGY_0113",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "cardiovascular_radiology",
+  "topicName": "Cardiovascular Radiology",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following statements best describes 'Background Radiation'?",
+  "stem": "A 69 year old male presents with an episode of slurring of speech which lasted for 12 hours and then resolved.He is heavy smoker having smoked 60 cigarettes per day for 40 years. He had a single episode of haemoptysis 4 weeks previously and has underlying lung cancer with brain metastases and is referred for an urgent CT chest. An ECG was performed which showed new AF. All blood tests including cardiac biomarkers were normal. Chest CT is shown. Which of the following is most probable diagnosis?",
   "options": [
-    "Radiation in the background of nuclear reactors",
-    "Radiation in the background during radiological investigations",
-    "Radiation present constantly from natural sources",
-    "Radiation from nuclear fall out"
+    "Left atrial myxoma",
+    "Left atrial thrombus",
+    "Infective endocarditis",
+    "Rhabdomyoma"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Background radiation refers to those coming from the environment of natural radioactivity at the eahs surface and the those from direct cosmic radiation that arrives at the eahs surface. Ref: Radiation Biophysics By Edward L. Alpen, Page 432; The Biological Basis of Nursing : Cancer By William T. Blows, Page 54, 56",
+  "explanationSummary": "The axial image from a contrast enhanced CT scan, in aerial phase, shows a filling defect in the left atrial appendage layered along the anterior wall. Given the clinical history and the CT appearance, the most likely diagnosis is of thrombus in the LA as a consequence of AF. Myxomas generally arise from interatrial septum projecting into the left atrium Vegetation, abscess and new dehiscence of a prosthetic valve are the three major echocardiographic criteria for the diagnosis of infective endocarditis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Cardiovascular Radiology",
     "keyPoints": [
-      "Background radiation refers to those coming from the environment of natural radioactivity at the eahs surface and the those from direct cosmic radiation that arrives at the eahs surface.",
-      "Ref: Radiation Biophysics By Edward L.",
-      "Alpen, Page 432; The Biological Basis of Nursing : Cancer By William T."
+      "The axial image from a contrast enhanced CT scan, in aerial phase, shows a filling defect in the left atrial appendage layered along the anterior wall.",
+      "Given the clinical history and the CT appearance, the most likely diagnosis is of thrombus in the LA as a consequence of AF."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

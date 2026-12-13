@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3783",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "confidence limits can be calculated using -",
+  "options": [
+    "Mean and range",
+    "Mean and standard error",
+    "Median and range",
+    "Median and standard detion"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "- the area of either side of mean in normal distribution curve gives the confidence limit. - confidence limit is calculated from mean and standard detion. - 95 percent confidence limits is 2 standard detion added and subtracted from the mean. Reference : Park's textbook of preventive and social medicine, 23rd edition, pg no:849",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "- the area of either side of mean in normal distribution curve gives the confidence limit.",
+      "- confidence limit is calculated from mean and standard detion.",
+      "- 95 percent confidence limits is 2 standard detion added and subtracted from the mean."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

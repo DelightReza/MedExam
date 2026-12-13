@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5016",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Choose the one best answer that most accurately describes some properties of acetyl-CoA carboxylase.",
+  "options": [
+    "Required Cofactor - Biotin; Intracellular Location - Mitochondrial; Allosteric Modifier - Citrate; Enzyme That Catalyzes a Covalent Modification - PKA",
+    "Required Cofactor - Biotin; Intracellular Location - Cytoplasmic; Allosteric Modifier - Citrate; Enzyme That Catalyzes a Covalent Modification - AMP-activated protein kinase",
+    "Required Cofactor - Thiamin; Intracellular Location - Mitochondrial; Allosteric Modifier - Acetyl-CoA; Enzyme That Catalyzes a Covalent Modification - PKA",
+    "Required Cofactor - Thiamin; Intracellular Location - Cytoplasmic; Allosteric Modifier - Acetyl-CoA; Enzyme That Catalyzes a Covalent Modification - AMP-activated protein kinase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Biotin is required for the acetyl-CoA carboxylase reaction in which the substrate, acetyl-CoA, is carboxylated by the addition of CO2 to form malonyl-CoA. This reaction occurs in the cytosol. Malonyl-CoA provides the C-2 units that add to the growing fatty acid chain on the fatty acid synthase complex. As the growing chain is elongated, malonyl-CoA is decarboxylated. Citrate is an allosteric activator of the enzyme, and the enzyme is inhibited by phosphorylation by the AMP-activated protein kinase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "Biotin is required for the acetyl-CoA carboxylase reaction in which the substrate, acetyl-CoA, is carboxylated by the addition of CO2 to form malonyl-CoA.",
+      "This reaction occurs in the cytosol.",
+      "Malonyl-CoA provides the C-2 units that add to the growing fatty acid chain on the fatty acid synthase complex."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

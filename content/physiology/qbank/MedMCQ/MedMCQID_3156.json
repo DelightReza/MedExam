@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3156",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "membrane_potiential",
+  "topicName": "Membrane potiential",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Highest trans-membrane voltage difference exists for which of the following cells?",
+  "options": [
+    "Smooth muscle cell",
+    "Hair cell",
+    "Purkinje fiber",
+    "Skeletal muscle fiber"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "When membrane potential is said to be - 70 mV for nerve, it is a relative term, with exterior taken to be zero. The transmembrane voltage difference is thus 70 mV in this case. hair cells are surrounded by endolymph, the fluid with high concentration of K+. The high K+ causes a potential of +80 mV in endolymph - the endocochlear potential, surrounding the hair cells. Thus, a total of 150 mV potential difference exists across hair cell membrane (80 - ), highest for any cell in the body.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Membrane potiential",
+    "keyPoints": [
+      "When membrane potential is said to be - 70 mV for nerve, it is a relative term, with exterior taken to be zero.",
+      "The transmembrane voltage difference is thus 70 mV in this case.",
+      "hair cells are surrounded by endolymph, the fluid with high concentration of K+."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

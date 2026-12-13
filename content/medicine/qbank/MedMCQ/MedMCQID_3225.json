@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3225",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "cushing_syndrome",
+  "topicName": "Cushing Syndrome",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with hypeension and hypokalemia. CT abdomen was performed. What is the diagnosis?",
+  "options": [
+    "Pheochromocytoma",
+    "Conn syndrome",
+    "Liddle syndrome",
+    "Secondary hyperaldosteronism"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "- The image shows mass on top of kidney, indicative of adrenal pathology. Since hypeension is present with hypokalemia, increased aldosterone from adrenal adenoma is diagnostic of Conn syndrome. - Pheochromocytoma has hypeension but hypokalemia is not seen. - Liddle syndrome is autosomal dominant disorder with over activity of epithelial sodium channel, but does not present as an adrenal mass.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cushing Syndrome",
+    "keyPoints": [
+      "- The image shows mass on top of kidney, indicative of adrenal pathology.",
+      "Since hypeension is present with hypokalemia, increased aldosterone from adrenal adenoma is diagnostic of Conn syndrome.",
+      "- Pheochromocytoma has hypeension but hypokalemia is not seen."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

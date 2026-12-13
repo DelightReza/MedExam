@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0632",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Rate limiting step in fatty acid synthesis is ?",
+  "options": [
+    "Production of acetyl CoA",
+    "Production of oxaloacetate",
+    "Production of malonyl-CoA",
+    "Production of citrate"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Production of malonyl-CoA is the initial and rate limiting step in fatty acid synthesis.Acetyl-CoA needs to be conveed to activated form, which will serve as the donor of carbon units to growing fatty acid chain.Malonyl-CoA) a 3- carbon compound is such activated form.It is produced by carboxylation of acetyl-CoA, a reaction catalyzed by acetyl-CoA caroxylase.Acetyl-CoA carboxylase requires biotin as a cofactor.Acetyl-CoA carboxylase is a multienzyme protein containing variable number of identical subunits, each containing biotin carboxylase, biotin carboxyl carrier protein and transcarboxylase.The reaction also requires HCO3- (as a source of CO) and ATPThe reaction takes place in two steps:(i) Carboxylation of biotin involving HCO3 and ATP(ii) transfer of the carboxyl group to acetyl-CoA to form malonyl-CoA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Key answer: Production of malonyl-CoA"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

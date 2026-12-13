@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0068",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "mycology",
-  "topicName": "Mycology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "What is the most probable poal of entry of Aspergillus?",
+  "stem": "The following is characteristic feature of staphylococcus food poisoning except:",
   "options": [
-    "Puncture wound",
-    "Blood",
-    "Lungs",
-    "Gastrointestinal tract"
+    "Optimum temperature for toxin production is 370C",
+    "Intradietic toxin are responsible for intestinal symptoms",
+    "Toxin can be destroyed by boiling for 30 minutes",
+    "Incubation period is 1-6 hours"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Aspergillus species are widely distributed on decaying plants, producing chains of conidia. Aspergillus species unlike Candida species do not form the pa of normal flora of humans. They are ubiquitous in the environment; hence transmission of infection is mostly exogenous. Aspergillus transmission occurs by inhalation of airborne conidia. Risk Factors for invasive aspergillosis are: Glucocoicoid use (the most impoant risk factor) Profound neutropenia or Neutrophil dysfunction Underlying pneumonia or COPD, tuberculosis or sarcoidosis Antitumor necrosis factor therapy.",
+  "explanationSummary": "Staphylococcal food poisoning: Staphylococcal food poisoning is due to heat-stable preformed toxin mostly after consuming milk products. Toxin is produced optimally at 350C to 370C. Mechanism - Acts by stimulating vagus nerve and vomiting centre of brain. No antibiotics are given for Staphylococcal food poisoning.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Mycology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Aspergillus species are widely distributed on decaying plants, producing chains of conidia.",
-      "Aspergillus species unlike Candida species do not form the pa of normal flora of humans.",
-      "They are ubiquitous in the environment; hence transmission of infection is mostly exogenous."
+      "Staphylococcal food poisoning: Staphylococcal food poisoning is due to heat-stable preformed toxin mostly after consuming milk products.",
+      "Toxin is produced optimally at 350C to 370C.",
+      "Mechanism - Acts by stimulating vagus nerve and vomiting centre of brain."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

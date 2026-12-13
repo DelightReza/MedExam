@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8919",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diseases_of_thyroid",
+  "topicName": "Diseases of Thyroid",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A young lady presents with tremors, diarrhea and elevated T4. TSH levels were 8.5 m lU/L. Fuher examination reveals bi-temporal hemianopia. What is the next step of management?",
+  "options": [
+    "Sta anti-thyroid drugs, and do urgent MRI Brain",
+    "Sta beta blockers",
+    "Conservative management",
+    "Sta anti-thyroid drugs and wait for symptoms to resolve"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The clinical setting of high TSH and T4 with tremors and diarrhea signifies hypehyroidism due to either a TSH secreting pituitary tumor (secondary hypehyroidism) or elevated TRH secretion from hypothalamus (teiary hypehyroidism). But the presence of \"Bi-temporal hemianopia\" localizes the lesion to Pituitary mass compressing the optic chiasma. Hence, the diagnosis is most likely TSH secreting Pituitary Adenoma. Radioiodine or anti-thyroid drugs can be used to control thyrotoxicosis and do urgent MRI to confirm the diagnosis. A combination of trans-sphenoidal surgery, sella irradiation, and octreotide may be required to normalize TSH, because many of these tumors are large and locally invasive at the time of diagnosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diseases of Thyroid",
+    "keyPoints": [
+      "But the presence of \"Bi-temporal hemianopia\" localizes the lesion to Pituitary mass compressing the optic chiasma.",
+      "Hence, the diagnosis is most likely TSH secreting Pituitary Adenoma.",
+      "Radioiodine or anti-thyroid drugs can be used to control thyrotoxicosis and do urgent MRI to confirm the diagnosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

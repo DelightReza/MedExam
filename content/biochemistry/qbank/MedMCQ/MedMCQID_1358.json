@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1358",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Malate shuttle is important in",
+  "options": [
+    "Glycogenolysis",
+    "Glycolysis",
+    "Gluconeogenesis",
+    "HMP shunt"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Most of the guides have given glycolysis as the answer. According to me, which is incorrect. The most important function of malate shuttle is to transport cytosolic reducing equivalents (generated in glycolysis) into the mitochondria. But, malate shuttle has no direct role in the occurrence of any reaction of glycolysis, i.e. malate shuttle does not take part in the glycolytic process itself. Its role is to generate ATP by transporting NADH into the mitochondria. You can easily understand this by the fact that anaerobic glycolysis occurs without any participation of the malate shuttle. Hence, presence or absence of malate shuttle has no direct effect on the glycolytic process itself. On the other hand, the malate shuttle is directly involved in gluconeogenesis by transporting malate out of the mitochondria into the cytosol.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Most of the guides have given glycolysis as the answer.",
+      "According to me, which is incorrect.",
+      "The most important function of malate shuttle is to transport cytosolic reducing equivalents (generated in glycolysis) into the mitochondria."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

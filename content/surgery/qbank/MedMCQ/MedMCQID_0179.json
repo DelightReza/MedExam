@@ -2,32 +2,33 @@
   "qid": "MedMCQID_SURGERY_0179",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A female undergone surgery for left breast cancer 3 yrs back now developed blue nodule on same side",
+  "stem": "All are risk factors of squamous cell carcinoma except",
   "options": [
-    "Lymphangiosarcoma",
-    "Recurrence",
-    "Hemangioma",
-    "Cellulitis"
+    "Ultraviolet radiation",
+    "Tar",
+    "Tobacco",
+    "HPV 18"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. LymphangiosarcomaAngiosarcoma is a vascular tumor which may arise de novo in the breast or as a complication of the radiation therapy.",
+  "explanationSummary": "Ultraviolet radiation, chronic inflammation, and chemical carcinogens (arsenicals, tar) and infection with HPV 5 and 16.There is also evidence that current and previous tobacco use doubles the relative risk of SCC.Ref: Bailey and Love, 27e, page: 606",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "General surgery",
     "keyPoints": [
-      "LymphangiosarcomaAngiosarcoma is a vascular tumor which may arise de novo in the breast or as a complication of the radiation therapy."
+      "Key answer: HPV 18"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

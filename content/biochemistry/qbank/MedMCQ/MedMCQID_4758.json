@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4758",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In the following partial sequence of mRNA, a mutation of the template DNA results in a change in codon 91 to UAA. The type of mutation is:888990GUCGACCAG 9192UAGGGC9394UAACCG",
+  "options": [
+    "Missene",
+    "Silent",
+    "Nonsense",
+    "Frame shit"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "SilentMutations are permanent changes in DNA sequence. When mutation occur at a single base, are called as point mutations. When no detectable defect is there -Silent mutation, occurs due to degeneracy of Genetic Code. When a different amino acid is incorporated into a protein-- Missense mutation. When a terminating or stop codon is there-- Nonsense mutation. Frame shift mutation occurs when insertion or deletion of nucleotide from coding strand results in altered reading frame in mRNA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "SilentMutations are permanent changes in DNA sequence.",
+      "When mutation occur at a single base, are called as point mutations.",
+      "When no detectable defect is there -Silent mutation, occurs due to degeneracy of Genetic Code."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_10001",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 77-year-old man with a mass in the lung develops asymptomatic hyponatremia. His JVP is 4 cm, heart sounds are normal, and the lungs are clear. The urine sodium is 64 mEq/L and osmolality 550 mOsm/kg. Which of the following is the most likely diagnosis?",
+  "options": [
+    "nephrotic syndrome",
+    "syndrome of inappropriate antidiuretic hormone (SIADH) production",
+    "renal metastases from lung cancer",
+    "lung metastases from hypernephroma"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The urine osmolality in patients with SIADH need not be hypertonic to plasma, but only inappropriately high compared with serum. The major characteristics of SIADH include hyponatremia, volume expansion without edema, natriuresis, hypouricemia, and normal or reduced serum creatinine level, with normal thyroid and adrenal function.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "The urine osmolality in patients with SIADH need not be hypertonic to plasma, but only inappropriately high compared with serum."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

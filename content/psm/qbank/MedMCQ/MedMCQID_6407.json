@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6407",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mean Hb values are compared in two population groups. The best test is -",
+  "options": [
+    "Paired T test",
+    "Unpaired T test",
+    "Chi-square test",
+    "Fisher'stest"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Unpaired T test Student t-testo Small samples do not follow normal distribution as large ones do. To overcome this problem T test was devised by W.S. Cassette whose pen name was 'student' and hence this test was called student't' test.Application of test :o It is applied to find the significance of difference between two means, when sample size is less than 30.o It is applied on a standard population either as :Unpaired 't'test: Applied when data is unpaired, i.e. when separate observations are made on individuals of two separate groups, and these need to be compared :Null hypothesis is assumedObserved diference between means of two samples is found.Standard error or difference between two means is calculated.t value is estimated.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "Unpaired T test Student t-testo Small samples do not follow normal distribution as large ones do.",
+      "To overcome this problem T test was devised by W.S."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

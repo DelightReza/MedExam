@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANATOMY_4047",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "bacteriology",
+  "topicName": "Bacteriology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following serological tests would be helpful in diagnosis of chronic brucellosis except",
+  "options": [
+    "Standard agglutination test",
+    "Mercaptoethanol test",
+    "Complement fixation test",
+    "ELISA detecting IgG"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "As isolation is difficult, serological tests are of paramount impoance in the diagnosis of brucellosis.several tests have been developed such as standard agglutination test, complement fixation, and ELISA. SAT detects antibodies against antigens of smooth LPS. In acute infection, IgM antibodies appear early followed by IgG and IgA antibodies. The SAT does not differentiate between immunoglobulin isotypes. As the disease progresses IgM levels decline and avidity and subclass distribution of IgG and IgA change. Thus SAT becomes negative in chronic brucellosis. The complement fixation test is more useful in chronic cases as it detects the IgG antibody also. ELISA is sensitive and specific and detects IgM and IgG antibodies separately. It is therefore useful for differentiation between acute and chronic infection.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Bacteriology",
+    "keyPoints": [
+      "SAT detects antibodies against antigens of smooth LPS.",
+      "In acute infection, IgM antibodies appear early followed by IgG and IgA antibodies.",
+      "The SAT does not differentiate between immunoglobulin isotypes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

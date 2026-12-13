@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7652",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is true regarding random error:",
+  "options": [
+    "Systematic differences in characteristic between cases and control",
+    "Cases and controls are asked questions about their past history",
+    "Error in sampling",
+    "Different rates of admission in hospital"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "sampling error Berkesonian bias is a special example of bias. It is named after Dr. Joseph Berkson who recognized this problem. The bias arises because of the different rates of admission to hospitals for people with different diseases (hospital cases and controls). Recal bias: differential recall ability between the cases and the controls Neyman bias: differential moality between groups, which is not accounted for.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "sampling error Berkesonian bias is a special example of bias.",
+      "Joseph Berkson who recognized this problem.",
+      "The bias arises because of the different rates of admission to hospitals for people with different diseases (hospital cases and controls)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

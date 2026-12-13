@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0797",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Anaerobic glycolysis occurs in all places except",
+  "options": [
+    "Muscles",
+    "RBCs",
+    "Brain",
+    "Kidney"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Brain There are two types of glycolysis : - Aerobic glycolysis : - It occurs when oxygen is plentiful and the final product is pyruvate, i.e., final step is catalyzed by pyruvate kinase (see the cycle above). Which is later conveed to acetyl CoA by oxidative decarboxylation. There is net gain of 7 ATPs. Acetyl CoA enters TCA cycle. Anaerobic glycolysis : - It occurs in the absence of oxygen. The pyruvate is fermented (reduced) to lactate in single stage. The reoxidation of NADH (formed in the glyceraldehyde-3-phosphate dehydrogenase step) by respiratory chain is prevented as same NADH is utilized at lactate dehydrogenase step. So, there is no net production of NADH. Thus, there is net gain of 2 ATP only. Unlike pyruvate which is conveed to acetyl CoA to enter into krebs cycle, lactate cannot be fuher utilized by fuher metabolic pathways.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Which is later conveed to acetyl CoA by oxidative decarboxylation.",
+      "There is net gain of 7 ATPs.",
+      "Acetyl CoA enters TCA cycle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_6193",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "immunology",
+  "topicName": "Immunology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 25-year-old man has a negative Dick test and a positive Schick test. These results indicate that he has",
+  "options": [
+    "Neutralizing antibodies against diphtheria",
+    "Neutralizing antibodies against scarlet fever",
+    "A defect in cellular immunity",
+    "Had the full complement of diphtheria penussis tetanus (DPT) shots as a child"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has a negative Dick test and a positive Schick test, which indicates that he has neutralizing antibodies against the group A streptococcus that causes scarlet fever. In both tests, the antigen that is injected is the toxin. If neutralizing antibodies are present, they neutralize the toxin and skin reactions do not occur. This indicates that the patient is immune to the specific strain of bacteria producing the disease. For example, the patient&;s negative Dick test means that he has neutralizing antibodies that will protect him against the strain of streptococcus that produces scarlet fever, but not against strains that may be associated with pharyngitis or other infections. Absence of the antibodies allows the toxin to host an inflammatory reaction, which indicates a lack of immunity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunology",
+    "keyPoints": [
+      "The patient has a negative Dick test and a positive Schick test, which indicates that he has neutralizing antibodies against the group A streptococcus that causes scarlet fever.",
+      "In both tests, the antigen that is injected is the toxin.",
+      "If neutralizing antibodies are present, they neutralize the toxin and skin reactions do not occur."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

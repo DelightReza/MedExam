@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4910",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Haemoglobin unlike myoglobin shows -",
+  "options": [
+    "Parabolic curve of oxygen association",
+    "Co-operative effect of combine O2",
+    "Co-operative index of 81",
+    "Hill's coefficient of 1"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Hemoglobin shows Co-operative binding kinetics i.e. binding of one O2 facilitates binding of other O2 molecules. Hb-O2 dissociation curve is sigmoid (not parabolic). Hill coefficient for hemoglobin is 2.8, whereas it is 1 for myoglobin. There is no term like cooperative index.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Hemoglobin shows Co-operative binding kinetics i.e.",
+      "binding of one O2 facilitates binding of other O2 molecules.",
+      "Hb-O2 dissociation curve is sigmoid (not parabolic)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

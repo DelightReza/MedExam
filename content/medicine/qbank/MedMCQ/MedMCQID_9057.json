@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9057",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 2 month old baby presented with acute icteric viral hepatitis. The mother is a known hepatitis B carrier. Mother's hepatitis B virus serological profile is MOST likely to be:",
+  "options": [
+    "HBsAg positive only",
+    "HBsAg and HBeAg positive",
+    "HBsAg and HBe antibody positive",
+    "HBV DNA positive"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In this situation mother to child transmission occured and is more likely when mother is HBsAg and HBeAg positive. The likelihood of perinatal transmission of HBV correlates with the presence of HBeAg and high-level viral replication; 90% of HBeAg-positive mothers but only 10-15% of anti-HBe-positive mothers transmit HBV infection to their offspring. In most cases, acute infection in the neonate is clinically asymptomatic, but the child is very likely to remain chronically infected. Ref: Harrisons principles of internal medicine, 18th edition, Chapter 304",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "In this situation mother to child transmission occured and is more likely when mother is HBsAg and HBeAg positive.",
+      "In most cases, acute infection in the neonate is clinically asymptomatic, but the child is very likely to remain chronically infected.",
+      "Ref: Harrisons principles of internal medicine, 18th edition, Chapter 304"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

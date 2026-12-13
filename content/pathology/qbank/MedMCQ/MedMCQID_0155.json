@@ -2,34 +2,33 @@
   "qid": "MedMCQID_PATHOLOGY_0155",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "haematology",
+  "topicName": "Haematology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All the following malignancies are associated with HIV, except-",
+  "stem": "Reed sternberg cells are found in-",
   "options": [
-    "Kaposi's Ca.",
-    "Non Hodgkin's lymphoma",
-    "Astrocytoma",
-    "Gastric adeno Ca."
+    "Hodkin's disease",
+    "Sickle cell anaemia",
+    "Thalassemia",
+    "CML"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Astrocytoma Neoplastic disease in AIDS o Kaposi sarcoma (most common tumor) o Non Hodgkin lymphoma Immunoblastic lymphoma (most common lymphoma) Primary CNS lymphoma (associated with EBV) Burkitt's lymphoma Other less common neoplasm are Hodgkin's disease Leukemia Cervical Ca Brain tumor Testicular Ca Multiple myeloma Melanoma Lung Ca Anal Ca Oral Ca o Not sure about option",
+  "explanationSummary": "Hodgkin&;s lymphoma is characterised by the presence of neoplastic giant cells called Reed Sternberg cells.These cells release factors that induce the accumulation of reactive lymphocytes, macrophages, and granulocytes, which typically make up greater than 90% of tumour cellularity. RS cells are derived from the germinal centre or post germinal centre B cells. Reference : Robbins and Cotran Pathologic basis of disease.South Asia Edition volume 1.page no. 607",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "Haematology",
     "keyPoints": [
-      "Key answer: Astrocytoma"
+      "RS cells are derived from the germinal centre or post germinal centre B cells.",
+      "Reference : Robbins and Cotran Pathologic basis of disease.South Asia Edition volume 1.page no."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

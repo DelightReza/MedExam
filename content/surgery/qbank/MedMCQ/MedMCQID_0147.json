@@ -2,38 +2,39 @@
   "qid": "MedMCQID_SURGERY_0147",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
+    "#MostCommon",
     "#ExceptTrap"
   ],
-  "stem": "Ramachandran is on the surgical ward with non-seminomatous tumor of testis and more than 4 retroperitoneal lymph nodes involved. You are the resident who is making a decision about fuher management. The treatment include all of the following, except:",
+  "stem": "Hereditary non-polyposis colorectal cancer (HNPCC) has an increased risk of all the following except",
   "options": [
-    "Retroperitoneal Lymph Node Dissection (RPLND)",
-    "Inguinal orchiectomy",
-    "Chemotherapy",
-    "Radiotherapy"
+    "Endometrium",
+    "Ovary",
+    "Stomach",
+    "Pancreas"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Inguinal orchiectomy with high ligation of the cord at the internal ring is the initial management of testicular tumour. Multi Agent chemotherapy and followed by surgical resection is one modality of treatment. Ref: Bailey & Love, 25th Edition, Page 1269.",
+  "explanationSummary": "Hereditary non-polyposis colorectal cancer (Lynch syndrome)Hereditary non-polyposis colorectal cancer (HNPCC) is characterised by an increased risk of colorectal cancer and also cancers of the endometrium, ovary, stomach and small intestine.It is an autosomal dominant condition caused by a mutation in one of the DNA mismatch repair genes. The most commonly affected genes are MLH1 and MSH2. The lifetime risk of developing colorectal cancer is 80%, and the mean age of diagnosis is 45 years. Most cancers develop in the proximal colon. Females have a 30-50% lifetime risk of developing endometrial cancerRef: Bailey and Love, 27e, page: 1260",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "G.I.T",
     "keyPoints": [
-      "Inguinal orchiectomy with high ligation of the cord at the internal ring is the initial management of testicular tumour.",
-      "Multi Agent chemotherapy and followed by surgical resection is one modality of treatment.",
-      "Ref: Bailey & Love, 25th Edition, Page 1269."
+      "The most commonly affected genes are MLH1 and MSH2.",
+      "The lifetime risk of developing colorectal cancer is 80%, and the mean age of diagnosis is 45 years.",
+      "Most cancers develop in the proximal colon."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

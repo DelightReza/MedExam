@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4995",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a cystometrogram, LaPlace's law has application at:",
+  "options": [
+    "Phase Ia (less than 100 mL in bladder)",
+    "Phase Ib (100-400 mL in bladder)",
+    "Phase II (more than 450 mL in bladder)",
+    "All the phases (any volume of urine in bladder)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Since bladder is hollow viscous, Laplace law is applicable at any volume in the bladder But to be precise, the real applicability of Laplace's law is in phase-Ib Cystometrogram, is pressure volume relationship in urinary bladder. Phase Ia = bladder is filled up to 100ml Phase Ib = bladder is filled up to 100-400ml = Laplace's law is applicable. From 100-400ml | in vol, tension of the bladder wall increases so does the radius, So the pressure remain the same. Beyond that point is Phase II, radius cannot increase fuher but bladder wall tension goes on increasing beyond 400ml thus, pressure increases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "Phase Ia = bladder is filled up to 100ml Phase Ib = bladder is filled up to 100-400ml = Laplace's law is applicable.",
+      "From 100-400ml | in vol, tension of the bladder wall increases so does the radius, So the pressure remain the same.",
+      "Beyond that point is Phase II, radius cannot increase fuher but bladder wall tension goes on increasing beyond 400ml thus, pressure increases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0202",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2012,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "c_n_s",
-  "topicName": "C.N.S",
-  "repeatTags": [
-    "NEET PG 2012"
-  ],
+  "topicId": "anti_fungal_drugs",
+  "topicName": "Anti-Fungal Drugs",
+  "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#DrugOfChoice"
   ],
-  "stem": "Shortest acting benzodiazepine is -",
+  "stem": "Which of the following statements about fluconazole is most accurate?",
   "options": [
-    "Flurazepam",
-    "Alprazolam",
-    "Triazolam",
-    "Diazepam"
+    "It is highly effective in the treatment of aspergillosis",
+    "It does not penetrate the blood-brain barrier",
+    "Its oral bioavailability is less than that of ketoconazole",
+    "It inhibits demethylation of lanosterol"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "TriazolamLong actingT 1/2 Clinical UsesFlurazepam50-100 (Longest)Chronic Insomnia, short - term insomnia with anxiety; Frequent nocturnal awakening; Night before operation.Diazepam30-60 Nitrazepam30Short acting Alprazolam12Individuals who react unfavourably to unfamiliar surroundings or unusual timings of sleep. Sleep onset difficulties.Temazolam8-12 Triazolam2-3 (shortest)o This question is a direct repeat from NEET 2012-13.",
+  "explanationSummary": "* Fluconazole (Azoles) act by inhibiting the enzyme lanosterol-14-a-demethylase resulting in reduced ergosterol synthesis. * It has very good CNS penetration and oral bioavailability. * It is not very effective against aspergillosis (voriconazole is the drug of choice).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "C.N.S",
+    "title": "Anti-Fungal Drugs",
     "keyPoints": [
-      "Sleep onset difficulties.Temazolam8-12 Triazolam2-3 (shortest)o This question is a direct repeat from NEET 2012-13."
+      "* Fluconazole (Azoles) act by inhibiting the enzyme lanosterol-14-a-demethylase resulting in reduced ergosterol synthesis.",
+      "* It has very good CNS penetration and oral bioavailability.",
+      "* It is not very effective against aspergillosis (voriconazole is the drug of choice)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

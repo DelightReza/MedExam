@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0065",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not a provisional entity as per WHO 2016 classification of Acute leukemia?",
+  "stem": "Streptococci have the ability to adhere to the tooth surfaces and contribute to caries development as they?",
   "options": [
-    "AML with hyperploidy",
-    "ALL with BCR - ABL like mutatio",
-    "AML with BCR - ABL",
-    "Early T - cell precursor leukemia / Lymphoma"
+    "Are penicillinase resistant",
+    "Produce acid during metabolism",
+    "Produce extracellular polysachharides",
+    "Ferment carbohydrates"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In Myeloid/lymphoid neoplasms with eosinophilia nad rearrangement of PDGFRA, PDGFRB, OR FGFR1, or with PCM1-JAK2 Provisional entity: Myeloid/ lymphoid neoplasms with PCM1-JAK2 In MDS Provisional entity: Refractory cytopenia of childhood In AML and related neoplasms Provisional entity: AML with BCR-ABL1 Provisional entity: AML with mutated RUNX1 In B cell lymphoblastic leukemia Provision entity: B-lymphoblastic leukemia/ lymphoma, BCR-ABL1-like Provision entity: B-lymphoblastic leukemia/ lymphoma with iAMP21 In T cell lymphoblastic leukemia Provisional entity: Early T-cell precursor lymphoblatic leukemia Provisional entity: Natural killer (NK) cell lymphoblastic leukemia/ lymphoma",
+  "explanationSummary": "Dental plaque is the prerequisite for the development of smooth surface caries. The presence of extracellular polysaccharides (like glucans and levans) have been clearly demonstrated in dental plaque. Glucans, especially their water-insoluble fraction, can serve as a structural component of plaque matrix and help in adhering certain bacteria to the teeth. Even though the ability to produce acid may be a prerequisite for caries induction, but not all acid producing organism are cariogenic.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: AML with hyperploidy"
+      "Dental plaque is the prerequisite for the development of smooth surface caries.",
+      "The presence of extracellular polysaccharides (like glucans and levans) have been clearly demonstrated in dental plaque.",
+      "Glucans, especially their water-insoluble fraction, can serve as a structural component of plaque matrix and help in adhering certain bacteria to the teeth."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

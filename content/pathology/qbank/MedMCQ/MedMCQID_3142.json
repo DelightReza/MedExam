@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3142",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "33 years old alcoholic on ATT presents with increased serum iron & increased transferrin saturation. Diagnosis ?",
+  "options": [
+    "Iron deficiency anemia",
+    "Sideroblastic anemia",
+    "Megaloblastic anemia",
+    "Anemia of chronic disease"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Sideroblastic anemia This patient is taking anti-tubercular treatment (ATT) which includes INH. o INH can cause pyridoxine deficiency which can result in sideroblastic anemia. o In sideroblastic anemia, serum ferritin, serum iron and transferrin saturation are increased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Sideroblastic anemia This patient is taking anti-tubercular treatment (ATT) which includes INH.",
+      "o INH can cause pyridoxine deficiency which can result in sideroblastic anemia.",
+      "o In sideroblastic anemia, serum ferritin, serum iron and transferrin saturation are increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

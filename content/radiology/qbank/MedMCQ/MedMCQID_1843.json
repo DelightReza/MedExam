@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1843",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ion which scatters X-ray most is -",
+  "options": [
+    "Ca++",
+    "Hg",
+    "Pb",
+    "H+"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The scattering is proportional to the outer shell electrons available in the medium. i) Calcium has 2 electrons in the outer shell. But the option is calcium ion (Ca++), that means, it has donated both electrons, i.e. Ca++ ion has no outer shell electron. ii) Mercury has 2 electrons in the outer shell. iii) Lead has 4 electrons in outer shell iv) H+ ion has no electron in outer shell as it has donated the only electron of its outer shell. Amongst the given options lead has maximum electrons in its outer shell. Therefore, the lead will cause maximum scattering of X-rays.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "The scattering is proportional to the outer shell electrons available in the medium.",
+      "i) Calcium has 2 electrons in the outer shell.",
+      "But the option is calcium ion (Ca++), that means, it has donated both electrons, i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

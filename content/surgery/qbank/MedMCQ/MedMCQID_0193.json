@@ -2,37 +2,37 @@
   "qid": "MedMCQID_SURGERY_0193",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "arterial_disorders",
+  "topicName": "Arterial Disorders",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "False about osteoahritis is ?",
+  "stem": "A 55-year-old man with recent onset of atrial fibrillation presents with a cold, pulseless left lower extremity. He complains of left leg paresthesia and is unable to dorsiflex his toes. Following a successful popliteal embolectomy, with restoration of palpable pedal pulses, the patient is still unable to dorsi- flex his toes. The next step in management should be",
   "options": [
-    "Involves synol joints",
-    "Progressive softening of the aicular cailage",
-    "It is an inflammatory ahritis",
-    "Marginal osteophytes are produced"
+    "Electromyography (EMG)",
+    "Measurement of anterior compartment pressure",
+    "Elevation of the left leg",
+    "Immediate fasciotomy"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "It is an inflammatory ahritis Osteoahritis (OA) is a chronic disorder of synol joints in which there is progressive softening and disintegration of aicular cailage accompanied by new growth of cailage and bone at the joint margins (osteophytes), cyst formation and sclerosis in the subchondral bone, mild synovitis and capsular fibrosis. The term osteoahritis is a misnomer as it is a non-inflammatory condition. The right term is osteoahrosis or degenerative joint disorder because it is a degenerative wear - and - tear process occuring in joints.",
+  "explanationSummary": "This case illustrates two (among many) conditions that lead to the anterior compartment syndrome, namely, acute arterial occlusion without collateral inflow and rapid reperfusion of ischemic muscle. Treatment for a compartment syndrome is prompt fasciotomy Assessing a compartment syndrome and proceeding with fasciotomy are generally based on clinical judgment. Inability to dorsiflex the toes is a grave sign of anterior compartment ischemia. EMG studies and compartment pressure measurements would probably be abnormal but are unnecessary in view of the known findings and would delay treatment. Mere elevation of the leg would be an ineffective means of relieving compartment pressure, although elevation should accompany fasciotomy. Application of a splint has no role in the acute management of this problem.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "Arterial Disorders",
     "keyPoints": [
-      "The term osteoahritis is a misnomer as it is a non-inflammatory condition.",
-      "The right term is osteoahrosis or degenerative joint disorder because it is a degenerative wear - and - tear process occuring in joints."
+      "This case illustrates two (among many) conditions that lead to the anterior compartment syndrome, namely, acute arterial occlusion without collateral inflow and rapid reperfusion of ischemic muscle.",
+      "Treatment for a compartment syndrome is prompt fasciotomy Assessing a compartment syndrome and proceeding with fasciotomy are generally based on clinical judgment.",
+      "Inability to dorsiflex the toes is a grave sign of anterior compartment ischemia."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

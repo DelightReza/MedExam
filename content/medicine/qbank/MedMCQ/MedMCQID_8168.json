@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8168",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "pneumothorax",
+  "topicName": "Pneumothorax",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "50 year old male known case of emphysema presents to OPD with complaint of shoness of breath for 2 weeks. Chest X Ray revealed 3 cm pneumothorax on the right side. What shall be the management approach for the patient ?",
+  "options": [
+    "Repeated aspirations as chest drain inseion is dangerous if bullae are present",
+    "High flow oxygen and carefully monitor the patient",
+    "Inseion of Seldinger intercostal chest drain to cause resolution of pneumothorax",
+    "Inse a large bore chest drain as there may be a significant Air leak"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient is having secondary Pneumothorax due to presence of underlying lung disease. Cut off used for large vs small pneumothorax is 3 cm distance from Apex. So this is a large symptomatic Pneumothorax and is treated with Seldinger chest drain. Choice A is used for small pneumothorax and can damage other bulla too Choice B is ruled out as we need to intervene actively in this case Choice D, Wide bore Chest drain is used for drainage of empyema, Hemothorax and Malignant pleural effusions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pneumothorax",
+    "keyPoints": [
+      "This patient is having secondary Pneumothorax due to presence of underlying lung disease.",
+      "Cut off used for large vs small pneumothorax is 3 cm distance from Apex.",
+      "So this is a large symptomatic Pneumothorax and is treated with Seldinger chest drain."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

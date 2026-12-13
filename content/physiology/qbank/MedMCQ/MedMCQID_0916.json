@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0916",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "circulation",
+  "topicName": "Circulation",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When capillary and interstitial hydrostatic pressures are 30 mm Hg and 10 mm Hg, respectively, and colloid oncotic pressure in capillaries and in interstitium are 22 mm Hg and 5 mm Hg, respectively, how much is the net filtration pressure?",
+  "options": [
+    "+ 3 mm Hg",
+    "- 3 mm Hg",
+    "+ 13 mm Hg",
+    "- 13 mm Hg"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Forces oring filtration out of the capillaries ~ (1) Capillary hydrostatic pressure (30 mm Hg) (2) Interstitial fluid colloid oncotic pressure (5 mm Hg). Thus, total force that ors filtration = 30 + 5 = 35 mm Hg. Forces that pull the fluid back into the capillaries ~ (1) Plasma colloid oncotic pressure (22 mm Hg) (2) Interstitial fluid hydrostatic pressure (10 mm Hg). Thus, total force that opposes filtration = 22 + 10 = 32 mm Hg. Hence, net filtration pressure = 35 - 33 = + 3 mm Hg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Circulation",
+    "keyPoints": [
+      "Forces oring filtration out of the capillaries ~ (1) Capillary hydrostatic pressure (30 mm Hg) (2) Interstitial fluid colloid oncotic pressure (5 mm Hg).",
+      "Thus, total force that ors filtration = 30 + 5 = 35 mm Hg.",
+      "Forces that pull the fluid back into the capillaries ~ (1) Plasma colloid oncotic pressure (22 mm Hg) (2) Interstitial fluid hydrostatic pressure (10 mm Hg)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

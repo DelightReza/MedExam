@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_OBGYN_3794",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "operative_obs",
+  "topicName": "Operative Obs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Trial of scar is contraindicated in all except:",
+  "options": [
+    "History of previous classical cesarean section",
+    "History of previous CS due to contracted pelvis",
+    "Previous 3 LSCS",
+    "Previous history of LSCS (Indication malpresentation)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "i.e. Previous history of LSCS (Indication malpresentation)Ref Williams 24/e, p 611As discussed:If there is history of previous LSCS due to contracted pelvis next pregnancy, LSCS has to be done. VBAC cannot be tried.If there is history of previous classical cesarean section--again VBAC is contraindicated.History of previous 3LSCS also means VBAC is contraindicated. But if there is history of previous LSCS done because of fetal distress or malpresentation, next time VBAC can be tried.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Operative Obs",
+    "keyPoints": [
+      "Previous history of LSCS (Indication malpresentation)Ref Williams 24/e, p 611As discussed:If there is history of previous LSCS due to contracted pelvis next pregnancy, LSCS has to be done.",
+      "VBAC cannot be tried.If there is history of previous classical cesarean section--again VBAC is contraindicated.History of previous 3LSCS also means VBAC is contraindicated.",
+      "But if there is history of previous LSCS done because of fetal distress or malpresentation, next time VBAC can be tried."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

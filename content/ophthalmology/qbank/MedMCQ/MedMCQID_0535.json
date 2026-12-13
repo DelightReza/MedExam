@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_0535",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Eyelid drooping is / are seen in a) Damage to edinger - westphal nucleus b) Damage to motor part of facial nerve c) Damage to sympathetic nerve supply d) Damage to motor root of occulomotor nerve e) Damage to lacrimal nerve",
+  "options": [
+    "ad",
+    "ab",
+    "cd",
+    "bd"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Neurogenic ptosis occurs due to damage to 3rd (oculomotor nerve) supplying the LPS and sympathetic nerves supplying the muller's muscle. It is worth noting that Edinger- Westphal nucleus is an accessory parasympathetic nucleus for oculomotor nerve and carries general visceral efferent fibres for pupillary constrictor (sphinctor pupillae) and ciliary muscle, i.e., parasympathetic pupil constrictor fibers from EWN travel within occulomotor nerve. General somatic efferent fibers which innervate most of the extraoculor muscles (LPS, SR, IR, MR, IO) do not come from EWN. Therefore damage to EWN does not cause ptosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "Neurogenic ptosis occurs due to damage to 3rd (oculomotor nerve) supplying the LPS and sympathetic nerves supplying the muller's muscle.",
+      "General somatic efferent fibers which innervate most of the extraoculor muscles (LPS, SR, IR, MR, IO) do not come from EWN.",
+      "Therefore damage to EWN does not cause ptosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

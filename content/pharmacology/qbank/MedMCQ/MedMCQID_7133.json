@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7133",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "nsaids_gout_and_rheumatoid_ahritis",
+  "topicName": "NSAIDs, Gout and Rheumatoid Ahritis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Aspirin in low doses produces long lasting inhibition of platelet cyclooxygenase because:",
+  "options": [
+    "Platelet contain low quantity of COX",
+    "Platelets cannot synthesize fresh COX molecules",
+    "Platelets bind aspirin with high affinity",
+    "Platelet COX is inducible"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Aspirin in low doses irreversibly inhibits COX enzyme in platelets and the endothelium. Platelets lack nucleus and thus cannot regenerate COX whereas endothelium can synthesize fresh enzyme. Net effect of this process is the inhibition of platelet cox and thus, TXA2 synthesis. Low TXA2 level results in the anti-aggregation of platelets.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "NSAIDs, Gout and Rheumatoid Ahritis",
+    "keyPoints": [
+      "Aspirin in low doses irreversibly inhibits COX enzyme in platelets and the endothelium.",
+      "Platelets lack nucleus and thus cannot regenerate COX whereas endothelium can synthesize fresh enzyme.",
+      "Net effect of this process is the inhibition of platelet cox and thus, TXA2 synthesis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

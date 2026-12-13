@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4839",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is involved in formation of d-TMP from d-UMP?",
+  "options": [
+    "N5, N10-methylene tetra hydrofolate",
+    "Form imino folate",
+    "N5 formyl folate",
+    "Dihydro folate"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A i.e. N5 - N10 methylene tetrahydrofolated-UMP (deoxy-uridine monophosphate) is conveed to d-TMP (deoxy-thymidine monophosphate) which uses N5, N10 -methylene tetra hydrofolate as a source of methyl group (1 carbon & 2 hydrogen)Q.). This is an unusual reaction in that THF (tetrahydrofolate) contributes not only 1 carbon unit but also 2 hydrogen atoms from pteridine ring , which causes oxidation of THF to DHF. Disorders of folate & vitamin B12 metabolism cause deficiency of TMP.Thymine analog, antitumor drug 5-flurouracil (5Fu) is conveed to 5-F dUMP, which becomes permanently bound to the inactive thymidylate synthaseQ. So 5FU is a suicide inhibitor. Methotrexate (Mtx) and antibacterial trimethoprim inhibits dihydrofolate reductase, an enzyme which reduces DHF to THFQ.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "This is an unusual reaction in that THF (tetrahydrofolate) contributes not only 1 carbon unit but also 2 hydrogen atoms from pteridine ring , which causes oxidation of THF to DHF.",
+      "So 5FU is a suicide inhibitor.",
+      "Methotrexate (Mtx) and antibacterial trimethoprim inhibits dihydrofolate reductase, an enzyme which reduces DHF to THFQ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

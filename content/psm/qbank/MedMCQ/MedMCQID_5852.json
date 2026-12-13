@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5852",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Formula to calculate sensitivity of a screening test -",
+  "options": [
+    "True positive/true positive + false negative",
+    "True negative/true positive + false negative",
+    "True positive/true negative - false positive",
+    "True negative/true negative + false positive"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "True positive/true positive + false negative Number of true positiveSensitivity = --------------------------------------------------------------------------------------Number of true positives + Number of false negative.N umber of true negativesSpecificity = ------------------------------------------------------------------------------------Number of true negative + number of false positives.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "Key answer: True positive/true positive + false negative"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

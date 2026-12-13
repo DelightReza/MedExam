@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2850",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "tca_cycle",
+  "topicName": "TCA Cycle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following TCA cycle enzymes are located in the mitochondrial matrix, EXCEPT",
+  "options": [
+    "Alpha-ketoglutarate dehydrogenase",
+    "Isocitrate dehydrogenase",
+    "Succinate dehydrogenase",
+    "Malate dehydrogenase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Succinate dehydrogenase * All the TCA cycle enzymes are present in the mitochondrial matrix except succinate dehydrogenase (complex II of ETC) * Succinate dehydrogenase is embedded in the inner mitochondrial membrane. NOTE: Complex I pumps 4 protons. Complex II doesn't pump any proton. Complex III pumps 4 protons. Complex IV pumps 2 protons.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "TCA Cycle",
+    "keyPoints": [
+      "NOTE: Complex I pumps 4 protons.",
+      "Complex II doesn't pump any proton.",
+      "Complex III pumps 4 protons."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

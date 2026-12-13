@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8020",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cord red blood cells from an infant suspected of having hemolytic disease of the newborn is most likely to be tested by which of the following?",
+  "options": [
+    "Passive hemagglutination test",
+    "Hemagglutination inhibition test",
+    "Nephelometry",
+    "Direct coombs test"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The direct version of the Coombs test would be performed to determine if the infant has maternal IgG (anti-Rh) already bound to the erythrocytes in the cord Blood. IgG antibodies are relatively small. When they coat large paicles or cells, such as erythrocytes, they do not readily agglutinate them. In the direct Coombs test, anti- immunoglobulin (antibody against the Fc region of human IgG) is directly added to the infant's erythrocytes. The anti-immunoglobulin (also known as Coombs reagent) spans the distance between cells to form an agglutinating lattice that can be visualized in the test tube.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The direct version of the Coombs test would be performed to determine if the infant has maternal IgG (anti-Rh) already bound to the erythrocytes in the cord Blood.",
+      "IgG antibodies are relatively small.",
+      "When they coat large paicles or cells, such as erythrocytes, they do not readily agglutinate them."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

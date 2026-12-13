@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_5171",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Ideally, an antibiotic should focus on a microbial target not found in mammalian cells. By this standard, which of the following antibiotic agents would be expected to be most toxic to humans?",
+  "options": [
+    "Penicillin",
+    "Mitomycin",
+    "Cephalosporin",
+    "Bacitracin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ideally, antibiotics should attack a microbial structure or function not found in human cells. Except for mitomycin, all the antibiotics listed in the question interfere with cell-wall synthesis in bacteria. Mitomycin inhibits DNA synthesis in both mammalian and microbial systems; viral DNA synthesis, however, is relatively resistant to mitomycin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Ideally, antibiotics should attack a microbial structure or function not found in human cells.",
+      "Except for mitomycin, all the antibiotics listed in the question interfere with cell-wall synthesis in bacteria.",
+      "Mitomycin inhibits DNA synthesis in both mammalian and microbial systems; viral DNA synthesis, however, is relatively resistant to mitomycin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

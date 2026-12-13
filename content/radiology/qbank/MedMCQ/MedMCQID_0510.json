@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0510",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals in Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hounsfield units depends on -",
+  "options": [
+    "Electron density",
+    "Mass density",
+    "Effective atomic number",
+    "Attenuation coefficient"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Hounsfield units are used to measure the X ray attenuation in CT scan. Depends on absorption/attenuation coefficient. Water is assigned a HU value of 0.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals in Radiology",
+    "keyPoints": [
+      "Hounsfield units are used to measure the X ray attenuation in CT scan.",
+      "Depends on absorption/attenuation coefficient.",
+      "Water is assigned a HU value of 0."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

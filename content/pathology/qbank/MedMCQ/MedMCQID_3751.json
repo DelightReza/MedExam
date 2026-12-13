@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3751",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cell surface molecules involved in peripheral tolerance induction are",
+  "options": [
+    "B7 and CD28",
+    "CD40 and CD40L",
+    "CD34 and CD51",
+    "B7 and CD3"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Immunological tolerance in peripheral lymphoid organs is called as peripheral tolerance. It requires signal to (interaction between CD28 and B7). CD28 molecules (co-stimulatory molecule) bind to their ligands-CD80 (B7-l) and/or CD86 (B7-2) and activates T-cell. If the antigen presented by cell do not bear CD28 ligand, a negative signal is delivered and cell become tolerant and anergic.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Immunological tolerance in peripheral lymphoid organs is called as peripheral tolerance.",
+      "It requires signal to (interaction between CD28 and B7).",
+      "CD28 molecules (co-stimulatory molecule) bind to their ligands-CD80 (B7-l) and/or CD86 (B7-2) and activates T-cell."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

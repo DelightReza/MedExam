@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6258",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A chronic smoker presents with mild haemoptysis. He also gives a history of hypeension and obesity. Lab data showed raised ACTH levels, which were not suppressed by dexamethasone. A diagnosis of Cushing's syndrome is made. Which among the following is the cause of Cushing's syndrome in the patient ?",
+  "options": [
+    "MEN I",
+    "Pituitary adenoma",
+    "Adrenal coical adenoma",
+    "Ectopic ACTH secreting tumor"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The main clues in this question are that the patient is a smoker with hemoptysis, has high ACTH level which is not suppressed by dexamethasone. Cushings syndrome could be due to ACTH hypersecretion by the pituitary in 40%, non pituitary ACTH producing neoplasm in 10% and in 30% due to excessive autonomous secretion of coisol by the adrenals independent of ACTH. Since this patient has high ACTH levels the underlying cause could be either pituitary adenoma or non pituitary neoplasm producing ACTH like small cell lung cancer. As this patient is a symptomatic smoker the most likely cause would be a small cell lung cancer. And this ACTH cannot be suppressed by dexamethasone. ACTH produced by pituitary neoplasm can be suppressed by dexamethasone. Ref: CURRENT Medical Diagnosis & Treatment 2014 chapter 26.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The main clues in this question are that the patient is a smoker with hemoptysis, has high ACTH level which is not suppressed by dexamethasone.",
+      "Since this patient has high ACTH levels the underlying cause could be either pituitary adenoma or non pituitary neoplasm producing ACTH like small cell lung cancer.",
+      "As this patient is a symptomatic smoker the most likely cause would be a small cell lung cancer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

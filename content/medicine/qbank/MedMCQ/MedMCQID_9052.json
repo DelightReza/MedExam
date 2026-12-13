@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9052",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cardiac Biomarker of Choice for diagnosis of Re-infarction 8 days after the initial ischemic event is:",
+  "options": [
+    "Troponins",
+    "CK-MB",
+    "Myoglobin",
+    "LDH"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is B (CK-MB) CK-MB is the Cardiac Biomarker of Choice for diagnosis of Re-infarction 8 days after the initial ischemic event. The CK-MB level will increase approximately 4-8 hours after a myocardial infarction and return to normal after 72 hours (3 days). This makes it useful for the detection of re-infarction in the 4-10 day time window after the initial insult since troponins may remain elevated for 10-14 days making it less useful for this purpose.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is B (CK-MB) CK-MB is the Cardiac Biomarker of Choice for diagnosis of Re-infarction 8 days after the initial ischemic event.",
+      "The CK-MB level will increase approximately 4-8 hours after a myocardial infarction and return to normal after 72 hours (3 days).",
+      "This makes it useful for the detection of re-infarction in the 4-10 day time window after the initial insult since troponins may remain elevated for 10-14 days making it less useful for this purpose."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

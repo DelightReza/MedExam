@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0025",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "What among the following is the use of this?",
+  "stem": "A new marker for mantle cell lymphoma especially useful in Cyclin DI negative cases is:",
   "options": [
-    "Prevent viral infections",
-    "Prevent transfusion related reactions",
-    "Prevent bacterial contamination",
-    "Prevent blood mismatch"
+    "SOX 11",
+    "Annexin V",
+    "MYD88",
+    "ITRA I"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The picture given above shows the WBC filter. | WBC's entering the body of the recipient | are the chances of development of transfusion related reactions. Purpose of having this kind of filter is that: - lesser chances of entry of WBC inside the body of the host. - Prevent the entry of (Cell) aggregates inside the body of the recipient. The size of the WBC filters can range from 170- 200m. The size of the transfusion needle is 18-19 gauge.",
+  "explanationSummary": "Answer- A. SOX 11SOXII expression h a highly specific for mantle cetl lymphoma and identifies the cyclin Dl-negative subtype.Mantle Cell Lymphoma (MCL)Immunophenotype:CD20 CD79a & PAX-5 positive establish B lineageCD5, CD43, FMC-7, cyclin Dl & SOX11 positiveSurface IgM & IgD positiveCDS+ve & CD23 -ve which help to distinguish it from CLL/SLL.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "The picture given above shows the WBC filter.",
-      "| WBC's entering the body of the recipient | are the chances of development of transfusion related reactions.",
-      "Purpose of having this kind of filter is that: - lesser chances of entry of WBC inside the body of the host."
+      "Key answer: SOX 11"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

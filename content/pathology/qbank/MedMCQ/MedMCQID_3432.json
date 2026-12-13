@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3432",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "miscellaneous",
+  "topicName": "miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The flipped pattern of LDH isoenzymes occur in -",
+  "options": [
+    "Myositis",
+    "Myocardial infarction",
+    "Grave's disease",
+    "Myasthenia gravis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "LDH-2 is usually the predominant form in the serum. An LDH-1 level higher than the LDH-2 level (a \"flipped pattern\") suggests myocardial infarction (damage to hea tissues releases hea LDH, which is rich in LDH-1, into the bloodstream). The use of this phenomenon to diagnose infarction has been largely superseded by the use of Troponin I or T measurement Ref: https://en.wikipedia.org/wiki/Lactate_dehydrogenase",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "miscellaneous",
+    "keyPoints": [
+      "LDH-2 is usually the predominant form in the serum.",
+      "An LDH-1 level higher than the LDH-2 level (a \"flipped pattern\") suggests myocardial infarction (damage to hea tissues releases hea LDH, which is rich in LDH-1, into the bloodstream).",
+      "The use of this phenomenon to diagnose infarction has been largely superseded by the use of Troponin I or T measurement Ref: https://en.wikipedia.org/wiki/Lactate_dehydrogenase"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

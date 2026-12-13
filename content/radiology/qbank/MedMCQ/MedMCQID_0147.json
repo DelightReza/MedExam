@@ -2,36 +2,32 @@
   "qid": "MedMCQID_RADIOLOGY_0147",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "radiotherapy",
+  "topicName": "Radiotherapy",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "HRCT is investigation of choice for diagnosing all of the following conditions, EXCEPT:",
+  "stem": "Direct action of radiation is the dominant process for",
   "options": [
-    "Sarcoidosis",
-    "Miliary tuberculosis",
-    "Interstitial fibrosis",
-    "Pulmonary aery aneurysm"
+    "X-rays",
+    "Neutrons and alpha paicles",
+    "Electrons",
+    "Gamma rays"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "CT/MRI aeriography is used for investigation of pulmonary aery aneurysms. HRCT findings in Sarcoidosis: Common findings are: Small nodules in a perilymphatic distribution (i.e. along subpleural surface and fissures, along interlobular septa and the peribronchovascular bundle). Upper and middle zone predominance. Lymphadenopathy in left hilus, right hilus and paratracheal (1-2-3 sign). Often with calcifications. HRCT findings in Miliary TB: It is characterized by uniform small nodules (2-3 mm) with a random distribution. Characteristic high-resolution CT (HRCT) findings of idiopathic pulmonary fibrosis (IPF) includes reticulation, architectural distoion, and honeycombing involving mainly the lung periphery and the lower lobes.",
+  "explanationSummary": "Ionizing radiation acts by two methods: Direct and IndirectDirect action is radiation directly causing DNA damage; example: neutrons and alpha paiclesIndirect action is radiation causing free radical production which acts on DNA; example: photons and gamma raysReference: Khan Physics of Radiation therapy; 5th edition",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Radiotherapy",
     "keyPoints": [
-      "CT/MRI aeriography is used for investigation of pulmonary aery aneurysms.",
-      "HRCT findings in Sarcoidosis: Common findings are: Small nodules in a perilymphatic distribution (i.e.",
-      "along subpleural surface and fissures, along interlobular septa and the peribronchovascular bundle)."
+      "Key answer: Neutrons and alpha paicles"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

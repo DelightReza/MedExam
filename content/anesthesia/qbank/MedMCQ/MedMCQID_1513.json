@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1513",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True about d–TC is all except – a) Excreted unchanged by kidneyb) Causes hypotension by ganglion blocking actionc) Vagolytic actiond) Effects lasts for 2–3 hours",
+  "options": [
+    "ab",
+    "cd",
+    "bd",
+    "ac"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "D-tubocurarine has maximum ganglion blockade and histamine releasing propensity → Can cause hypotension. It does not have vagolytic action (non-depolarizing blocker causing vagal block are Pancuronium, Gallamine and Rocuronium). Duration of action is around 80 minutes. d-TC is primarily excreted by kidney.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "D-tubocurarine has maximum ganglion blockade and histamine releasing propensity → Can cause hypotension.",
+      "It does not have vagolytic action (non-depolarizing blocker causing vagal block are Pancuronium, Gallamine and Rocuronium).",
+      "Duration of action is around 80 minutes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

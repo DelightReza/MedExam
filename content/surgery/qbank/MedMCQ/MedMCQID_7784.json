@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_7784",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A 22-year-old man comes to the emergency depament because of dyspnea, palpitations, and a headache. These symptoms came on soon after he took trimethoprim-sulfamethoxazole for a urinary tract infection. Laboratory studies show a normochromic, normocytic anemia. A peripheral blood smear reveals Heinz bodies. Which of the following is the most likely cause of this patient's anemia?",
+  "options": [
+    "Lead poisoning",
+    "Folate deficiency",
+    "Glucose-6-phosphate dehydrogenase deficiency",
+    "Hereditary spherocytosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has glucose-6-phosphate dehydrogenase (G6PD) deficiency, which is an X-linked disorder that leads to hemolytic crises within hours of exposure to oxidant stress. The most common stressors are viral and bacterial infections, sulfa drugs, quinines, and a beans. During an acute hemolytic crisis, hemoglobin becomes denatured and leads to the formation of Heinz bodies. The diagnosis is made by the demonstration of Heinz bodies during an acute crisis, and low levels of G6PD during normal times. The treatment includes maintaining adequate urine output and the prevention of future episodes. Lead poisoning (choice A) leads to a normochromic, normocytic anemia with basophilic stippling. The clinical features include abdominal pain, headache, irritability, and peripheral motor neuropathy. Treatment includes the use of chelating agents.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "This patient has glucose-6-phosphate dehydrogenase (G6PD) deficiency, which is an X-linked disorder that leads to hemolytic crises within hours of exposure to oxidant stress.",
+      "The most common stressors are viral and bacterial infections, sulfa drugs, quinines, and a beans.",
+      "During an acute hemolytic crisis, hemoglobin becomes denatured and leads to the formation of Heinz bodies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

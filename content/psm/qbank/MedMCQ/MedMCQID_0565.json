@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0565",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "obstetric_care_in_rch_visits_ifa_tt_mch_indicato",
+  "topicName": "Obstetric Care in RCH: Visits, IFA, TT, MCH Indicators",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a given population, total bihs in a year are 4050. There are 50 still bihs. 50 neonates die within first 7 days of life whereas the number of deaths within 8-28 days of life is 150. What is the Neonatal moality rate in the population?",
+  "options": [
+    "12.5",
+    "50",
+    "49.4",
+    "62.5"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, Total neonatal deaths = Total early neonatal deaths + Total late neonatal deaths = 50 + 150 = 200 Total live bihs = Total bihs - Total stillbihs = 4050 - 50 = 4000 NMR= Neonatal death/Live bihs*1000 Thus, Neonatal moality rate, NMR = 200/4000 X 1000 = 50 per 1000 live bihs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obstetric Care in RCH: Visits, IFA, TT, MCH Indicators",
+    "keyPoints": [
+      "Key answer: 50"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

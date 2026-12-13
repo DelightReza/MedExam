@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0100",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following Glomerulonephritis has Nephrotic syndrome except -",
+  "stem": "A patient presented with intermittent fever, no weight loss, no anorexia, but with a retroperitoneal mass. Peripheral smear findings were normal. Microscopy of the mass is given. What's the diagnosis?",
   "options": [
-    "FSGS",
-    "Post-infectious Glomerulonephritis",
-    "MPGN",
-    "Minimal Change Disease"
+    "NHL",
+    "Castleman disease",
+    "Angiolymphoid hyperplasia",
+    "Ig G4 disease"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. Post-infectious GlomerulonephritisFocal segmental glomerulosclerosis is characterised by a sclerosis of segments of some glomerules. It is likely to present as a nephrotic syndrome.Membranous glomerulonephritis may cause either nephrotic or a nephritic syndrome.Post-infectious glomerulonephritis- present with malaise, a slight fever, nausea and a mild nephritic syndrome of moderately increased blood pressure, gross haematuria, and smoky-brown urine.Membranoproliferative GN (MPGN), also known as mesangiocapillary glomerulonephritis- present with the nephritic syndrome, hypocomplementemia.",
+  "explanationSummary": "Onion skin appearance of lymph node is characteristic for Castleman disease It is alympho proliferative disorder. It has 2 variants: Unicentric Has 2 variants: 1)Highly vasculara More common , patients are asymptomatic Histology: -Twinning- Presence of two germinal centers -Onion skin pattern-Lymphocytes causes thickening of mantle zone -Lollipop lesions- Sclerosed blood vessel that infiltrate lymph node germinal center Multicentric ?Associated with immune suppression ?Presents as : Hepatomegaly Splenomegaly Night sweats Fever 2)Plasma cell varianta Less common, patients are symptomatic: - Weight loss -Night sweats -Fever Histology: Plasma cells in interfollicular areas causing hyperplasia of germinal center Lymph node architecture is distoed but LN is preserved in unicentric variant",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Post-infectious GlomerulonephritisFocal segmental glomerulosclerosis is characterised by a sclerosis of segments of some glomerules."
+      "Onion skin appearance of lymph node is characteristic for Castleman disease It is alympho proliferative disorder."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

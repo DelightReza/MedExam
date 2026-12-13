@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5570",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about proton-pump inhibitor omeprazole is",
+  "options": [
+    "Not bind to plasma protein",
+    "CYP2C19 predicts efficacy",
+    "Oral bioavailability is 80%",
+    "All of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CYP 2C19 is the principal enzyme that metabolizes omeprazole to an inactive metabolite. The efficacy of drug-influenced by the CYP 2C19 genotype. Reduced CYP2C19 enzyme activity (poor metabolizers) may lead to higher exposure to the drug and improve outcome at standard doses. In contrast, increased CYP2C19 activity (ultrarapid metabolizers) may have an insufficient response to treatment as the drug is inactivated faster. Omeprazole is highly plasma protein bound drug, It has oral bioavailability around 50%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "CYP 2C19 is the principal enzyme that metabolizes omeprazole to an inactive metabolite.",
+      "The efficacy of drug-influenced by the CYP 2C19 genotype.",
+      "Reduced CYP2C19 enzyme activity (poor metabolizers) may lead to higher exposure to the drug and improve outcome at standard doses."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

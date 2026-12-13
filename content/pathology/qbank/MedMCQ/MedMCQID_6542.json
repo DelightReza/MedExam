@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6542",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "myocardial_infraction",
+  "topicName": "Myocardial Infraction",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Why is Troponin C not used for MI diagnosis?",
+  "options": [
+    "Ttroponin C binds to calcium",
+    "Troponin C is present in both cardiac and smooth muscle",
+    "Troponin C is present in both cardiac and skeletal muscle",
+    "It elevates late after onset of MI."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "troponin C is present in both cardiac and smooth muscleRef: Harrison 19th ed. /265e-7* Troponins of cardiac origin are regulatory proteins that control the calcium mediated interaction of Actin and Myosin.* The troponin complex consists of three subunits: Troponin T, which binds to Tropomyosin and facilitates contractions; Troponin I, which binds to Actin and inhibits Actin/Myosin interaction; and Troponin C, which binds the calcium ions* The amino acid sequence of the skeletal and cardiac isoforms of Troponin T and Troponin I are sufficiently dissimilar and therefore detectable by monoclonal antibody assay.* Troponin C is not used clinically because both cardiac and smooth muscle share Troponin C isoforms",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Myocardial Infraction",
+    "keyPoints": [
+      "troponin C is present in both cardiac and smooth muscleRef: Harrison 19th ed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

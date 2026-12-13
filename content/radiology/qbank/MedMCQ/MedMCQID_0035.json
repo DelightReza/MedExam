@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0035",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "g_i_t",
-  "topicName": "G.I.T.",
+  "topicId": "neuroradiology",
+  "topicName": "Neuroradiology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "'Bird beak' appearance on barium swallow is feature of?",
+  "stem": "Tigroid white matter on MRI is seen in?",
   "options": [
-    "Achalasia cardia",
-    "Diffuse esophageal spasm",
-    "Caustic stricture",
-    "Carcinoma of the esophagus"
+    "Pantothenate kinase deficiency",
+    "Pelizaeus-merzbacher disease",
+    "Neuroferritinopathy",
+    "Aceruloplasminemia"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Achalasia cardia. (Harrison's Medicine, 18th ch. 292; /Fig. 292-5).Achalasia cardia- Megaesophagus/sigmoid esophagus- \"Bird beak\" deformity- Absence of primary peristalsis below level of cricopharyngeus- Hurst phenomenon (temporary transit through cardia when hydrostatic pressure of barium column is above toxic LES pressure)- Vigorous achalasia (numerous tertiary contractions in non-dilated distal esophagus of early achalasia).Hiatus hernia- Epiphrenic bulge- >4 longitudinal coarse thick gastric folds above gastroesophageal junction or in the suprahiatal pouch- A Schatzki or B ring if present, is pathognomonic of a hiatal hernia because it marks the junction between squamous and columnar epithelium and represents the Z line.- Distance between B ring and hiatal margin > 2 cm- Peristalsis causes above hiatus.Schatzki ring (B ring/Lower esop…",
+  "explanationSummary": "The tigroid pattern/ leopard skin sign occurs on MRI head is seen in Pelizaeus-merzbacher disease, due to creation of islands of perivascular myelin due patchy myelin deficiency. It is a rare hypomyelination syndrome caused by mutation in proteolipid protein, PLP 1 gene at chromosome Xq22. Child will show slow psychomotor development with nystagmus(pendular eye movements), hypotonia, extrapyramidal symptoms and spasticity. Tigroid pattern is also seen in metachromatic leucodystrophy.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "G.I.T.",
+    "title": "Neuroradiology",
     "keyPoints": [
-      "(Harrison's Medicine, 18th ch."
+      "The tigroid pattern/ leopard skin sign occurs on MRI head is seen in Pelizaeus-merzbacher disease, due to creation of islands of perivascular myelin due patchy myelin deficiency.",
+      "It is a rare hypomyelination syndrome caused by mutation in proteolipid protein, PLP 1 gene at chromosome Xq22.",
+      "Child will show slow psychomotor development with nystagmus(pendular eye movements), hypotonia, extrapyramidal symptoms and spasticity."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

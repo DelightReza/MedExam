@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7209",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 62-year-old man with underlying COPD develops a viral upper respiratory infection and begins taking an over-the-counter decongestant. Shortly thereafter he experiences palpitations and presents to the emergency room, where the following rhythm strip is obtained. What is the most likely diagnosis?",
+  "options": [
+    "Normal sinus rhythm",
+    "Junctional rhythm",
+    "Atrial flutter with 4 :1 atrioventricular block",
+    "Paroxysmal supraventricular tachycardia (SVT) with 2 :1 atrioventricular block"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The rhythm strip reveals atrial flutter with 4:1 atrioventricular (AV) block. Atrial flutter is characterized by an atrial rate of 250 to 350/min; the electrocardiogram typically reveals a sawtooth baseline configuration characteristic of flutter waves. In this strip, every fourth atrial depolarization is conducted through the AV node, resulting in a ventricular rate of 75/min (although 2:1 conduction is more commonly seen). The rapid atrial rate excludes sinus rhythm (where the atrial and ventricular rates are the same) and junctional rhythm In SVT the atrial rate is around 150, and inverted P waves usually follow the QRS complexes because of retrograde atrial conduction from the AV node. Regular atrial depolarizations at a rate of 300/min (as in this case) would exclude SVT.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "The rhythm strip reveals atrial flutter with 4:1 atrioventricular (AV) block.",
+      "Atrial flutter is characterized by an atrial rate of 250 to 350/min; the electrocardiogram typically reveals a sawtooth baseline configuration characteristic of flutter waves.",
+      "In this strip, every fourth atrial depolarization is conducted through the AV node, resulting in a ventricular rate of 75/min (although 2:1 conduction is more commonly seen)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

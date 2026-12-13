@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2478",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a normal curve, the area of one standard detion around the mean includes which of the following percent of values in a distribution-",
+  "options": [
+    "48.60%",
+    "68.30%",
+    "95.40%",
+    "99.70%"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "- the area of either side of mean in normal distribution curve gives the confidence limit. - confidence limit is calculated from mean and standard detion. - In a normal curve, the area of one standard detion around the mean includes 68 percent of values in a distribution approximately. Reference : Park's textbook of preventive and social medicine, 23rd edition, pg no:849",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "- the area of either side of mean in normal distribution curve gives the confidence limit.",
+      "- confidence limit is calculated from mean and standard detion.",
+      "- In a normal curve, the area of one standard detion around the mean includes 68 percent of values in a distribution approximately."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

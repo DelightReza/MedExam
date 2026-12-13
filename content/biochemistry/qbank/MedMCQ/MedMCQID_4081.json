@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4081",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The base sequence of the strand of DNA used as a template has the sequence 5'GATCTAC 3'. What would be the base sequence of RNA product?",
+  "options": [
+    "5'CTAGATG 3'",
+    "5'GAUCUAC3'",
+    "5'GTAGATC3'",
+    "5'GUAGAUC3'"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "5'GUAGAUC3'Read the strand in 3' to 5' direction. Write the complementary sequence in 5' to 3' direction obeying base pairing rule, except in the case of T replaced by U.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "5'GUAGAUC3'Read the strand in 3' to 5' direction.",
+      "Write the complementary sequence in 5' to 3' direction obeying base pairing rule, except in the case of T replaced by U."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

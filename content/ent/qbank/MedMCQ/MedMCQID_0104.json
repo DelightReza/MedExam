@@ -2,7 +2,7 @@
   "qid": "MedMCQID_ENT_0104",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ear",
   "topicName": "Ear",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Cold caloric test stimulates",
+  "stem": "Hearing loss of 65dB, what is the grade of deafness-",
   "options": [
-    "Cochlea",
-    "Lateral semicircular canal",
-    "Posterior semicircular canal",
-    "All"
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Moderately severe"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Stimulation of semicircular canal produces nystagmus and the direction of nystagmus is determined by the plane of the canal being stimulated. In cold caloric test, the lateral semicircular canal is stimulated. (Ref: Diseases of EAR, NOSE AND THROAT by PL DHINGRA - 6th Edition)",
+  "explanationSummary": "Moderately severe o WHO recommended the following classification on the basis of pure tone audiogram.Hearing threshold in better ear (average of 500,1000,2000Hz)Degree of impairment (WHO classification)Ability to understand speech0-25Not significantNo significant difficulty with faint speech2640MildDifficulty with faint speech.41-55ModerateFrequent difficulty with normal speech.56-70Moderately severeFrequent difficulty even with loud speech71-91SevereCan understand only shouted or amplified speechAbove 91ProfoundUsually cannot understand even amplified speech",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ear",
     "keyPoints": [
-      "Stimulation of semicircular canal produces nystagmus and the direction of nystagmus is determined by the plane of the canal being stimulated.",
-      "In cold caloric test, the lateral semicircular canal is stimulated.",
-      "(Ref: Diseases of EAR, NOSE AND THROAT by PL DHINGRA - 6th Edition)"
+      "Key answer: Moderately severe"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

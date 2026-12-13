@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1179",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a test of significance, p value is 0.023 the observed difference in study can be considered as -",
+  "options": [
+    "Null hypothesis accepted and the study is rejected",
+    "Null hypothesis rejected and the study accepted",
+    "Null hypothesis accepted and the study is accepted",
+    "Null hypothesis rejected and the sutdy is also rejected"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Null hypothesis rejected and the study accepted By convention, a Null hypothesis is rejected when P S 0.05, i.e. the difference between two samples is true (statistically significant) and not by chance p 50.05 is considered as statistically significant. In the question p = 0.023 (less than 0.05) ---> Null hypothesis is rejected and the difference seen in study is true (study is accepted). Also know P value 0.05 is considered as statistically significant P value 5 0.001 is considered as statistically highly significant.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Null hypothesis rejected and the study accepted By convention, a Null hypothesis is rejected when P S 0.05, i.e.",
+      "the difference between two samples is true (statistically significant) and not by chance p 50.05 is considered as statistically significant.",
+      "In the question p = 0.023 (less than 0.05) ---> Null hypothesis is rejected and the difference seen in study is true (study is accepted)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

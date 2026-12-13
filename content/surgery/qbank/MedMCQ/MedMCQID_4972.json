@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_4972",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "DNA fingerprinting is used for paternity testing and forensic identification of suspects. Which of the following is the most accurate description of DNA fingerprinting?",
+  "options": [
+    "DNA can be isolated from blood, skin, or sperm and analyzed for variable patterns of restriction fragments arising from tandemly repeated sequences (microsatellites)",
+    "DNA is copied from blood, skin, or sperm RNA using reverse transcriptase and analyzed for the pattern of complementary DNAs",
+    "DNA is isolated from blood, skin, or sperm and its fragment size distribution is analyzed by gel electrophoresis",
+    "DNA is isolated from blood, skin, or sperm and hybridized with probes from the HLA locus to visualize HLA gene patterns"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Restriction fragment length polymorphisms (RFLPs) arising from variable numbers of tandem repeats (VNTRs) are the basis of the DNA fingerprinting technique. The process is: (1) isolation of DNA from parent/child or forensicspecimens using blood, skin, or semen; (2) PCR amplification and radioactive labeling of DNA from variable regions in each sample; (3) separation of the variable DNA fragments by gel electrophoresis; and (4) comparison of the DNA fragment patterns among samples. Since numbers of arrays of repeats of two, three, or four base pairs (microsatellites) may vary from 5 to 100 at a paicular chromosome locus, paicular alleles may occur in less than 1% of the population.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Restriction fragment length polymorphisms (RFLPs) arising from variable numbers of tandem repeats (VNTRs) are the basis of the DNA fingerprinting technique."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

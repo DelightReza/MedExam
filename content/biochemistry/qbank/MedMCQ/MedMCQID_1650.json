@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1650",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_nucleic_acids",
+  "topicName": "Metabolism of nucleic acids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Termination of the synthesis of the RNA molecule is signaled by a sequence in the template strand of the DNA molecule, a signal that is recognized by a termination protein, the",
+  "options": [
+    "s factor",
+    "d factor",
+    "e factor",
+    "Rho (r) factor"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "There are two major termination strategies found in bacteria: Rho-dependent and Rho-independent. In Rho-dependent termination, the RNA contains a binding site for a protein called Rho factor. Rho factor binds to this sequence and stas \"climbing\" up the transcript towards RNA polymerase. When it catches up with the polymerase at the transcription bubble, Rho pulls the RNA transcript and the template DNA strand apa, releasing the RNA molecule and ending transcription. Another sequence found later in the DNA, called the transcription stop point, causes RNA polymerase to pause and thus helps Rho catch up.^4 Rho-independent termination depends on specific sequences in the DNA template strand. As the RNA polymerase approaches the end of the gene being transcribed, it hits a region rich in C and G nucleotides.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of nucleic acids",
+    "keyPoints": [
+      "There are two major termination strategies found in bacteria: Rho-dependent and Rho-independent.",
+      "In Rho-dependent termination, the RNA contains a binding site for a protein called Rho factor.",
+      "Rho factor binds to this sequence and stas \"climbing\" up the transcript towards RNA polymerase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

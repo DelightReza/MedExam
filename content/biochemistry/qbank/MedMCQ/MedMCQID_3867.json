@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3867",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Unaltered final product of TCA cycle ?",
+  "options": [
+    "Oxaloacetate",
+    "Acetyl CoA",
+    "CO2",
+    "Pyrovate"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "TCA cycle consists of sequential reactions. It begins with condensation of four carbon oxaloacetate molecule with 2 carbon acetyl CoA molecule to form six carbon citrate molecule. In subsequent reaction two carbon atoms are lost in the form of CO2 at two different reactions. A series of modifications occur in the remaining four carbon atoms to ultimately form oxaloacetate. Thus the last substrate (oxaloacetate) of one cycle is ready for use as a substrate in the next cycle. In this way, there is no net generation of OAA, or of any of the cycle intermediates.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "TCA cycle consists of sequential reactions.",
+      "It begins with condensation of four carbon oxaloacetate molecule with 2 carbon acetyl CoA molecule to form six carbon citrate molecule.",
+      "In subsequent reaction two carbon atoms are lost in the form of CO2 at two different reactions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0360",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A young man weighing 65 Kg was admitted to the hospital with severe burns in a severe catabolic state. An individual in this slate requires 40 KCal per Kg body weight per day 1 gm of protein/Kg body weight/da. This young man was given a solution containing 20% glucose and 4.25% protei. If 3000 ml of solution in infused per day.",
+  "options": [
+    "The patient would not be getting sufficient protein",
+    "The calories supplied would be inadequate",
+    "Both Protein and calories would be inadequate",
+    "Too much protein is being infused"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Calories are calculated by catabolism of glucose (not proteins) Glucose: Amount of glucose in 20% glucose in 3000 ml of solution: 3000*20/100 = 600 gms. 1 gm glucose on catabolism produces: 4.2 KCal. 600 gms of glucose would produce: 600*4.2 = 2520 KCal. Protein: Percentage of protein in fluid: 4.25% Percentage of protein in 3000ml of fluid: 3000*4.25/100= 127.5 gms. Calories required for the patient: 40*65 = 2600 KCal Proteins required for the patient: 2*65 = 130 gms. Required amount Supplied by solution Calories 2600 KCal 2520KCal Proteins 130 gms 127.5 gm Ref: Sabiston 20th edition Pgno: 119",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "Calories are calculated by catabolism of glucose (not proteins) Glucose: Amount of glucose in 20% glucose in 3000 ml of solution: 3000*20/100 = 600 gms.",
+      "1 gm glucose on catabolism produces: 4.2 KCal.",
+      "600 gms of glucose would produce: 600*4.2 = 2520 KCal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1585",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 28-year-old female with folliculitis is not responsive to a 10-day treatment course with penicillin. An enzyme produced by the etiologic agent is most likely responsible for this treatment failure. At which site on the molecule shown does this enzyme act to destroy penicillin?",
+  "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The structural integrity of the b-lactam ring in penicillin is essential for their antimicrobial activity. Many resistant strains of staphylococci produce a b-lactamase (penicillinase) that cleaves the b-lactam ring of penicillin at the carbon-nitrogen bond (4 in diagram). Other organisms, including coliform bacteria and Pseudomonas, produce cephalosporinases, metallo-b-lactamases, and carbapenamases that cleave the b-lactam rings of cephalosporins and/or carbapenems, as well as penicillin, at the same site. Penicillin amidase inactivates penicillin by disrupting the bond between the radical and nitrogen in the free amino group (1 in diagram). Bonds 2, 3, and 5 are not commonly broken by bacterial enzymes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The structural integrity of the b-lactam ring in penicillin is essential for their antimicrobial activity.",
+      "Many resistant strains of staphylococci produce a b-lactamase (penicillinase) that cleaves the b-lactam ring of penicillin at the carbon-nitrogen bond (4 in diagram).",
+      "Penicillin amidase inactivates penicillin by disrupting the bond between the radical and nitrogen in the free amino group (1 in diagram)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

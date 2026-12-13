@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_9097",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 54-year-old man presents with 7 weeks of facial flushing and diarrhea. His symptoms began intermittently but are becoming more constant. A 24-hour urine collection reveals an elevated level of 5-hydroxyindoleacetic acid (5-HIAA), a metabolite of serotonin. An abdominal CT scan shows a 2-cm mesenteric mass in the ileum and likely metastatic tumors in the liver. What is the likely diagnosis?",
+  "options": [
+    "Serotonin syndrome",
+    "Malignant carcinoid syndrome",
+    "Cushing syndrome",
+    "Phaeochromocytoma"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "One of the main secretory products of carcinoid tumors involved in the carcinoid syndrome is serotonin , which is synthesized from tryptophan. Serotonin production is characteristic of gut carcinoid tumors. Serotonin is metabolized to 5-HIAA. Therefore, finding high levels of 5-HIAA in a 24-hour urine collection in a patient with flushing or other symptoms is highly suggestive of the diagnosis. Serotonin has numerous biologic effects, including stimulating intestinal secretion with inhibition of absorption, stimulating increases in intestinal motility, and stimulating fibrogenesis. In various studies 56-88% of all carcinoid tumors were associated with serotonin overproduction; however, 12-26% of the patients did not have the carcinoid syndrome.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "One of the main secretory products of carcinoid tumors involved in the carcinoid syndrome is serotonin , which is synthesized from tryptophan.",
+      "Serotonin production is characteristic of gut carcinoid tumors.",
+      "Serotonin is metabolized to 5-HIAA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0422",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "False about Diffusion-weighted MRI :",
+  "options": [
+    "High apparent Diffusion Coefficient",
+    "Based on brownian motion",
+    "Detects cytotoxic edema before a vasogenic edema develops",
+    "High cellularity tumours can be detected"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Diffusion-weighted imaging (DWI) Based on Brownian motion of water molecules within a voxel of tissue. When there is Diffusion Restriction-MRI gives a bright signal on DWI images and has low apparent Diffusion Coefficient(ADC value). DW-MRI detects Cytotoxic edema before a Vasogenic edema develops. Lesions showing Diffusion Restriction Infarct(Acute Infarct)- IOC Abscess Medulloblastoma & Other High Cellularity Tumours . Epidermoid Cyst",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "Diffusion-weighted imaging (DWI) Based on Brownian motion of water molecules within a voxel of tissue.",
+      "When there is Diffusion Restriction-MRI gives a bright signal on DWI images and has low apparent Diffusion Coefficient(ADC value).",
+      "DW-MRI detects Cytotoxic edema before a Vasogenic edema develops."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

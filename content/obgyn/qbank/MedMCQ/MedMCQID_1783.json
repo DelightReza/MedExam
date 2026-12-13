@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_OBGYN_1783",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "45-year-old female complains of lower abdominal pain and vaginal discharge. On examination, there is cervicitis along with a mucopurulent cervical discharge. The Gram smear of the discharge shows presence of abundant pus cells, but no bacteria. The best approach to isolate the possible causative agent would be:",
+  "options": [
+    "Culture on chocholate agar supplemented with hemin",
+    "Culture on McCoy cells",
+    "Culture on a bilayer human blood agar",
+    "Culture on Vero cell lines"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Patient is complaining of abdominal pain and vaginal discharge. On examination, cervicitis and mucopurulent discharge is seen—which indicates she is having PID. The presence of pus cells in absence of organism indicates chlamydial infection (most common STD today). It is an intracellular organism that grows only on McCoy or HeLa cell cultures. It cannot be grown on other media and hence, often goes unnoticed, later leading to infertility. Culture in Mc Coy cells is 100% specific for chlamydia but is inexpensive, technically difficult and takes 3-7 days to obtain the result.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "Patient is complaining of abdominal pain and vaginal discharge.",
+      "On examination, cervicitis and mucopurulent discharge is seen—which indicates she is having PID.",
+      "The presence of pus cells in absence of organism indicates chlamydial infection (most common STD today)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

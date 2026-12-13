@@ -2,34 +2,33 @@
   "qid": "MedMCQID_ENT_0046",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "nose_and_paranasal_sinuses",
+  "topicName": "Nose and paranasal sinuses",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Heamorrhagic external otitis media is caused by",
+  "stem": "All are major symptoms of sinusitis except",
   "options": [
-    "Influenza",
-    "Proteus",
-    "Streptococcus",
-    "Staphylococcus"
+    "Nasal blockage",
+    "Facial congestion",
+    "Nasal congestion",
+    "Halitosis"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Otitis externa haemorrhagica It is characterized by for mation of haemorrhagic bullae on the tympanic membrane and deep meatus. It is probably viral in origin and may be seen in influenza epidemics. The condition causes severe pain in the ear and blood-stained discharge when the bullae rupture. Treatment: with analgesics is directed to give relief from pain. Antibiotics are given for secondary infection of the ear canal, or middle ear if the bulla has ruptured into the middle ear. Ref:- Dhingra; pg num:-52",
+  "explanationSummary": "According to Rhinosinusitis task force definition of sinusitis,Major criteria-Facial pain, pressure, congestion, nasal obstruction, nasal/postnasal discharge, hyposmia and feverMinor criteria- Headache, halitosis, and dental painRef: Hazarika; 3rd ed; Pg 328",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Nose and paranasal sinuses",
     "keyPoints": [
-      "Otitis externa haemorrhagica It is characterized by for mation of haemorrhagic bullae on the tympanic membrane and deep meatus.",
-      "It is probably viral in origin and may be seen in influenza epidemics.",
-      "The condition causes severe pain in the ear and blood-stained discharge when the bullae rupture."
+      "Key answer: Halitosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

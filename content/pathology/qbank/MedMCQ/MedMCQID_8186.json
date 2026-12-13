@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8186",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 17 year old female patient has hirsutism, hyperglycemia, obesity, muscle wasting, and increased circulating levels of ACTH. The most likely cause of her symptoms is:",
+  "options": [
+    "Primary adrenocoical insufficiency",
+    "Primary overproduction of ACTH",
+    "Exogenous steroids",
+    "Hypophysectomy"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This female patient's symptoms are classic for a primary elevation of ACTH (Cushing's Disease). Exogenous steroids would produce similar symptoms, except that circulating ACTH would be low because of negative feedback suppression at both hypothalamic (CRF) and anterior pituitary levels (ACTH). Addison's Disease is caused by glucocoicoid deficiency, not excess. Hypophysectomy would lead to a decrease in ACTH or remove the source of it.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "This female patient's symptoms are classic for a primary elevation of ACTH (Cushing's Disease).",
+      "Exogenous steroids would produce similar symptoms, except that circulating ACTH would be low because of negative feedback suppression at both hypothalamic (CRF) and anterior pituitary levels (ACTH).",
+      "Addison's Disease is caused by glucocoicoid deficiency, not excess."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

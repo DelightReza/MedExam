@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5221",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In case-control study there weve 35 cases of lung cancer and 82 controls (without lung cancer). Among cases 33 had positive history of smoking and among controls 55 had positive history of smoking. Odds ratio in this study is -",
+  "options": [
+    "8",
+    "20",
+    "50",
+    "100"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "8 o Odds ratio is cross product of entries in the table. o So, it is very impoant to make a correct table construct - i) History of exposure (risk factor) is arranged on left column (row). ii) Disease is arranged on the top ? a) Cases in middle column (row) b) Controls in right column (row)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "8 o Odds ratio is cross product of entries in the table.",
+      "o So, it is very impoant to make a correct table construct - i) History of exposure (risk factor) is arranged on left column (row).",
+      "ii) Disease is arranged on the top ?"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

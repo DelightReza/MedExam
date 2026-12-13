@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0009",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In female adrenal gland secretes which hormone?",
+  "stem": "Hormones which is/are under inhibitory control of hypothalamus:",
   "options": [
-    "Progesterone",
-    "Testosterone",
-    "Estrogen",
-    "DHEA"
+    "Prolactin",
+    "Prolactin only",
+    "GH",
+    "Both GH and prolactin"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "DHEADHEA is an endogenous steroid hormone. This means it is naturally made by the body, and it spurs specific tissues or cells into action.It is also known as androstenolone, 3b-hydroxyandrost-5-en-17-one and 5-androsten-3b-ol-17-one.DHEA is one of the most abundant steroid hormones in the human body. It is produced by the adrenal glands, the gonads, and the brain.It is normally found in the form of dehydroepiandrosterone sulfate (DHEAS).The body holds DHEAS in reserve and conves it to specific hormones when needed.It is impoant for creating estrogen and androgen sex hormones and contributes to the development of so-called androgenic effects, or masculinization.These changes include the production of oilier skin, changes in body odor, and the growth of armpit and pubic hair.",
+  "explanationSummary": "Prolactin - predominantly under inhibitory control by the hypothalamus GH - hypothalamus exes inhibitory as well as stimulatory effect on GH secretion (GHIH = somatostatin has inhibitory effect on GH) (GHRH = stimulates GH secretion) Almost all secretions by the pituitary are controlled by either hormonal (anterior pituitary) or nervous (posterior pituitary) from the hypothalamus.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "DHEADHEA is an endogenous steroid hormone."
+      "Key answer: Both GH and prolactin"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

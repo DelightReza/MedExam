@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1428",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is a true statement regarding transcription of a gene in human cells?",
+  "options": [
+    "Always begins at an AUG codon (which codes for methionine)",
+    "Does not require local unwinding of two DNA strands",
+    "Always \"reads\" the DNA template strand in the 3' to 5' direction",
+    "Occurs on only one of the two copies of each chromosome found in each cell"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Prokaryotic gene transcription always begins at an AUG codon, resulting in methionine (formylated) as the first amino acid in the newly synthesized protein, but human gene transcription does not. The two DNA strands must be unwound locally (where transcription is occurring). Both copies of each chromosome can serve as a template for RNA synthesis. RNA polymerase does not require a primer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Prokaryotic gene transcription always begins at an AUG codon, resulting in methionine (formylated) as the first amino acid in the newly synthesized protein, but human gene transcription does not.",
+      "The two DNA strands must be unwound locally (where transcription is occurring).",
+      "Both copies of each chromosome can serve as a template for RNA synthesis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0594",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a completely radioactive double stranded DNA molecule undergoes two rounds of replication in a solution free of radioactive label. What is the radioactivity status of the resulting four double stranded DNA molecules",
+  "options": [
+    "50% of the DNA molecules have no radioactivity",
+    "2 DNA molecules have radioactivity in both strands",
+    "I DNA molecule has radioactivity in both strands",
+    "All 4 DNA molecules have radioactivity"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "DNA replication is semi conservative. Thus 2 DNA molecules have one strand with radioactivity and other 2 DNA molecules have no radioactivity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "DNA replication is semi conservative.",
+      "Thus 2 DNA molecules have one strand with radioactivity and other 2 DNA molecules have no radioactivity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

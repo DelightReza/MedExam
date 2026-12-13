@@ -2,38 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0161",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "Slice of tissue X-rays is:",
+  "stem": "A patient is to undergo angiography for unstable angina. His routine evaluation revealed his serum creatinine to be elevated. All of the following can be used to prevent contrast nephropathy, EXCEPT:",
   "options": [
-    "Tomography",
-    "Mammography",
-    "Contrast studies",
-    "All of the above"
+    "Haemofiltration",
+    "Fenoldopam",
+    "N-acetylcysteine",
+    "1/2 N saline"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "A i.e. Tomography Hounsfield units (CT number) represent average linear attenuation coefficientQ. The Hounsfield scale is an arbitray one with air at-1000 and water at 0 units as fixed pointsQ. Fat which is less dense than water also has a negative value (- 20 to - 100 range). CT has been designated a high dose procedure as it exposes 50-500 times higher radiation doses than a conventional radiograph. Lead shielding or coating (1/16 inch) is most common way of protectionQ. Other protective agents include concrete (4-6 inch standard density i.e. 147 pounds/cubic foot), brick blocks and barium plaster. Narrow beam collimation, high spatial reconstruction algorhythm like bone algorhythm and small field of view improve spatial resolution of HRCTQ.",
+  "explanationSummary": "Strategies for the Prevention of Contrast-Induced Nephropathy: Strategies that do not work: Mannitol Furosemide Dopamine Atrial natriuretic factor Fenoldopam Hemodialysis Strategies that may work: Calcium channel blockers Theophylline N-Acetylcysteine Hemofiltration Sodium bicarbonate Ascorbic acid Iso-osmolar contrast media Current recommended strategies: Employ non iodinated contrast studies Avoid nonsteroidal anti-inflammatory agents Space between contrast administrations Minimize contrast volume Hydration Low osmolar contrast media Ref: Brunelli S., Rudnick M.R. (2009). Chapter 12. Contrast-Induced Nephropathy. In E.V. Lerma, J.S. Berns, A.R. Nissenson (Eds), CURRENT Diagnosis & Treatment: Nephrology & Hypeension.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Tomography Hounsfield units (CT number) represent average linear attenuation coefficientQ.",
-      "The Hounsfield scale is an arbitray one with air at-1000 and water at 0 units as fixed pointsQ.",
-      "Fat which is less dense than water also has a negative value (- 20 to - 100 range)."
+      "Contrast-Induced Nephropathy.",
+      "Nissenson (Eds), CURRENT Diagnosis & Treatment: Nephrology & Hypeension."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

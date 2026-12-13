@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_6662",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "nutrition",
+  "topicName": "Nutrition",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ABG of a patient shows following findings Ph 7.0 Pco2 -80 HCO3- 24. What is your inference",
+  "options": [
+    "Metabolic acidosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Normal pH is 7.35 - 7.45: So this patient is in acidosis Normal PaCo2 is 35-45 mm of Hg: Increased PaCO2 means respiratory acidosis Normal HCO3- is 22-26 mEq/L: this is in the normal range So the patient has Respiratory acidosis with no metabolic compensation. ** If HCO3- is elevated, then we can say there is metabolic compensation. ref - harrisons internal medicine 20e pg322",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nutrition",
+    "keyPoints": [
+      "** If HCO3- is elevated, then we can say there is metabolic compensation.",
+      "ref - harrisons internal medicine 20e pg322"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

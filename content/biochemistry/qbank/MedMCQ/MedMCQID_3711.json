@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3711",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Substrate affinity to enzyme in Competitive inhibition",
+  "options": [
+    "Decreases",
+    "Increases",
+    "Any of the above",
+    "Does not change"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Significance of Km (Michaelis Constant): Km is substrate concentration at 1/2 Vmax Constant for an enzyme substrate pair It is called signature of the enzyme Higher the Km, lower is the affinity of the enzyme towards the substrate Lower the Km, higher is the affinity of the enzyme towards the substrate. Features of competitive inhibition: Km increases, hence the affinity is lowered Vmax remains the same. Features of noncompetitive inhibition: Km remains the same Vmax decreases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Features of competitive inhibition: Km increases, hence the affinity is lowered Vmax remains the same.",
+      "Features of noncompetitive inhibition: Km remains the same Vmax decreases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

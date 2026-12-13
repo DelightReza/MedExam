@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_0431",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "neuro_ophthalmology",
+  "topicName": "Neuro Ophthalmology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with homonymous hemianopia is found to have asymmetric optokinetic nystagmus. The location of the lesion is",
+  "options": [
+    "Parietal lobe",
+    "Occipital lobe",
+    "Temporal lobe",
+    "Lateral geniculate body"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Optokinetic nystagmus (OKN), elicited with a rotating striped optokinetic drum, useful in localizing cause of an isolated homonymous hemianopia. Physiological OKN involves smooth pursuit of a target, followed momentarily by a saccade in the opposite direction to fixate on the next target. If a homonymous hemianopia is due to a lesion in the parietal lobe, smooth pursuit pathways towards the side of the lesion are likely to be affected, making this component of OKN defective. OKN will therefore be asymmetrical: erratic when the drum is rotated towards the side of the lesion, but regular when the drum is rotated away from the side of the lesion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neuro Ophthalmology",
+    "keyPoints": [
+      "Optokinetic nystagmus (OKN), elicited with a rotating striped optokinetic drum, useful in localizing cause of an isolated homonymous hemianopia.",
+      "Physiological OKN involves smooth pursuit of a target, followed momentarily by a saccade in the opposite direction to fixate on the next target.",
+      "If a homonymous hemianopia is due to a lesion in the parietal lobe, smooth pursuit pathways towards the side of the lesion are likely to be affected, making this component of OKN defective."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

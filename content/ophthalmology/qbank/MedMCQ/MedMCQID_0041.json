@@ -2,33 +2,34 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0041",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "anatomy",
-  "topicName": "Anatomy",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is true statement regarding human eye",
+  "stem": "Hypersecretory glaucoma is seen in –",
   "options": [
-    "Cornea cut off wavelength upto 400 nm",
-    "Normal eye medium will permit wavelength of 400- 700 nm",
-    "Even after cataract surgery UV rays are not penetrated",
-    "Lens will not reflect light"
+    "Epidemic dropsy",
+    "Marfan's syndrome",
+    "Hypertension",
+    "Diabetes"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(normal rye medium will permit wavelength of 400- 700 ntn) Ref: yanoff 3rd ed p 383, internet sitesCornea and lens act as special filters absorbing the more energetic wavelength of the electromagnetic spectrum that can damage the retina. Cornea absorbs wavelength below 295nm where as lens absorbs strongly in the long U V B (300 - 315) and most of the UV A (315 - 400) wave-lengths. Eye light transmittance is relatively high in the 400nm-700nm range.",
+  "explanationSummary": "\"In epidemic dropsy, glaucoma is wide angle glaucoma, with normal chamber and angle. Outflow is within normal limits. The queous shows raised level of histamin, prostaglandin and protein suggesting that glaucoma is hypersecretory\". _ Mukherjee",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Cornea absorbs wavelength below 295nm where as lens absorbs strongly in the long U V B (300 - 315) and most of the UV A (315 - 400) wave-lengths.",
-      "Eye light transmittance is relatively high in the 400nm-700nm range."
+      "\"In epidemic dropsy, glaucoma is wide angle glaucoma, with normal chamber and angle.",
+      "Outflow is within normal limits.",
+      "The queous shows raised level of histamin, prostaglandin and protein suggesting that glaucoma is hypersecretory\"."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

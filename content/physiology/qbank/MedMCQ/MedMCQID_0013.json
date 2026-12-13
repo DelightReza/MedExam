@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0013",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Sodium iodide sympoer is not present in",
+  "stem": "Acetyl choline release can be increased from presynaptic membrane by:",
   "options": [
-    "Pituitary gland",
-    "Placenta",
-    "Parotid",
-    "Thyroid"
+    "Blocking voltage gated Na+ channels on presynaptic membrane",
+    "Blocking voltage gated Ca+ channels on presynaptic membrane",
+    "Blocking voltage gated K+ channels on presynaptic membrane",
+    "Blocking voltage gated CI- channels on presynaptic membrane"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Pituitary gland Sodium iodide sympoer - Not present in the pituitary gland.Sodium-Iodide Sympoer (NIS) is present inThyroiddegSalivary glandsdegGastric mucosadegPlacentaoCiliary body of the eyedegChoroid plexusdegMammary glandsdegCeain cancers derived from these",
+  "explanationSummary": "Blocking voltage gated K+ channels on presynaptic membrane | K+ exit stops | Membrane does not get hyperpolarized |Continued Ach release When an AP depolarizes the presynaptic membrane=Ca++ channel open=allow release of neurotransmitter=from terminal=into synaptic cleft=forming bridge for the vesicles and release sites of a depolarized membrane. Blocking voltage gated Na++ channels will block the AP propagation Chloride channels are present=on the post synaptic membrane.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Pituitary gland"
+      "Blocking voltage gated Na++ channels will block the AP propagation Chloride channels are present=on the post synaptic membrane."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

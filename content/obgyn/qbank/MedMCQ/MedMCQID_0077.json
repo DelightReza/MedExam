@@ -2,35 +2,35 @@
   "qid": "MedMCQID_OBGYN_0077",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 25-year-old lady with submucosal fibroid was undergoing myomectomy. The surgeon was using 1.5 yo glycine as irrigating fluid for the cavity. During the surgery the nurse informs the surgeon that there is a 500m1 fluid deficit. What is the next step to be done?",
+  "stem": "Staging of GTN with lung metastasis.",
   "options": [
-    "Stop the'surgery",
-    "Change the fluid to normal saline",
-    "Continue the surgery with careful monitoring of fluid status",
-    "Give furosemide to the patient and continue surgery"
+    "Stage 1",
+    "Stage 2",
+    "Stage 3",
+    "Stage 4"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Continue the surgery with careful monitoring of fluid statusRef. BSGE/ESGE guideline on manage,nent of fluid disrension metlia in operative hysteroscopy.Asymptomatic hypervolemia can be managed by fluid restriction with or without diuretics.Patient should be observed for symptoms of hyponatremia and continued electrolyte monitoring should be done.",
+  "explanationSummary": "Stage 1 Disease confined to uterus Stage 2 GTN extending outside uterus but limited to genital structure (adnexa, vagina, broad ligament) Stage 3 GTN extending to lungs with or without known genital tract involvement Stage 4 All other metastatic sites 0 1 2 4 Age (years) <= 39 > 39 Antecedent pregnancy Hydatidiform mole Aboion Term Interval between end of antecedent pregnancy sta of chemotherapy (month) <4 4-6 7-12 >12 Human chronic gonadotropin (IU/L) at the time of GTN diagnosis <103 103 - 104 104 - 105 >105 ABO groups 0 or A B or AB Largest tumor, including uterine (cm) <3 3 - 5 > 5 Site of metaslases Spleen, kidney GI tract Brain, liver Number of metastases 1 drug >= 2 drug",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Continue the surgery with careful monitoring of fluid statusRef."
+      "Key answer: Stage 3"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

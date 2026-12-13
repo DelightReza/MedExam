@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6215",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "variables_scales",
+  "topicName": "Variables, Scales",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A physician, after examining a group of patients of a ceain disease, classifies the condition of each one as 'Normal', 'Mild', 'Moderate' or 'Severe'. Which one of the following is the scale of measurement that is being adopted for classification of the disease condition?",
+  "options": [
+    "Normal",
+    "Interval",
+    "Ration",
+    "Ordinal"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, a physician, after examining a group of patients of a ceain disease, classifies the condition of each one as 'Normal', 'Mild', 'Moderate' or 'Severe'. 'Normal-mild-moderate-severe' is a continuum of outcome for a variable, thus is measured on an Ordinal scale.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Variables, Scales",
+    "keyPoints": [
+      "In the given question, a physician, after examining a group of patients of a ceain disease, classifies the condition of each one as 'Normal', 'Mild', 'Moderate' or 'Severe'.",
+      "'Normal-mild-moderate-severe' is a continuum of outcome for a variable, thus is measured on an Ordinal scale."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

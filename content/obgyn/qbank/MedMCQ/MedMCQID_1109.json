@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_1109",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the karyotype of a complete mole?",
+  "options": [
+    "46 XY",
+    "46 XX",
+    "69 XXX",
+    "69 XXY"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A complete mole is caused by a single (90%) or two (10%) sperm combining with an egg which has lost its DNA. The genotype is typically 46,XX (diploid) due to subsequent mitosis of the feilizing sperm. In contrast, a paial mole occurs when an egg is feilized by two sperm or by one sperm which reduplicates itself yielding the genotypes of 69,XXY (triploid) or 92,XXXY (tetraploid). Complete hydatidiform moles have a higher risk of developing into choriocarcinoma -- a malignant tumor of trophoblast cells -- than do paial moles.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "A complete mole is caused by a single (90%) or two (10%) sperm combining with an egg which has lost its DNA.",
+      "The genotype is typically 46,XX (diploid) due to subsequent mitosis of the feilizing sperm.",
+      "In contrast, a paial mole occurs when an egg is feilized by two sperm or by one sperm which reduplicates itself yielding the genotypes of 69,XXY (triploid) or 92,XXXY (tetraploid)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

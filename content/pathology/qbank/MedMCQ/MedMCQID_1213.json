@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1213",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood_vessels",
+  "topicName": "Blood Vessels",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cohort study is performed involving healthy adult men and women born 20 years ago. They are followed to assess the development of atherosclerotic cardiovascular diseases. Multiple laboratory tests are performed yearly during this study. An increase in which of the following is most likely to indicate the greatest relative risk for the development of one of these diseases?",
+  "options": [
+    "Anti-proteinase 3 (PR3)",
+    "reactive protein (CRP)",
+    "Cryoglobulin",
+    "Erythrocyte sedimentation rate (ESR)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CRP is an acute-phase reactant that increases in response to inflammation. It causes endothelial cell activation, promotes thrombosis, and increases leukocyte adhesiveness in developing atheroma. Because atherogenesis is partly an inflammatory process, CRP is an independent predictor of cardiovascular risk. PR3 is one type of anti-neutrophil cytoplasmic autoantibody (ANCA) associated with some vasculitides such as microscopic polyangiitis. Cryoglobulins may be found with some forms of immune complex-mediated vasculitis. The ESR (\"sed rate\") is a nonspecific indicator of inflammation and therefore the internist's least favorite test; the ESR is best known to be markedly elevated with giant cell arteritis. Though platelets play a role in atheroma formation, the actual number of platelets is not a predictor of atherogenesis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood Vessels",
+    "keyPoints": [
+      "CRP is an acute-phase reactant that increases in response to inflammation.",
+      "It causes endothelial cell activation, promotes thrombosis, and increases leukocyte adhesiveness in developing atheroma.",
+      "Because atherogenesis is partly an inflammatory process, CRP is an independent predictor of cardiovascular risk."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

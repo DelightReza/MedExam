@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2916",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a village of 1 lakh population, among 2,000 exposed to smoking, 20 developed lung cancer and among 8,000 unexposed people, 8 developed lung cancer. What is attributable risk-",
+  "options": [
+    "10%",
+    "50%",
+    "90%",
+    "100%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This is a coho study. Attributable risk = (incidence in exposed -incidence in nonexposed) /incidence in exposed *100 Incidence in exposed=20/2000 Incidence in nonexposed=8/8000 Attributable risk=(0.01-0.001/.01)*100 = 90% 90% of lung cancer among smokers can be attributed to their smoking Ref: Parks textbook of preventive and social medicine, 23rd Edition Pg no: 78",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: 90%"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

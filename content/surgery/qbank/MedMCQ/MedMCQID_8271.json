@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_SURGERY_8271",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "urology",
+  "topicName": "Urology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
+  ],
+  "stem": "Gleason score: all are true except",
+  "options": [
+    "Used for grading prostate cancer",
+    "Scores range from 1-10",
+    "Higher the score, poorer the prognosis",
+    "Helps in planning management"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The Gleason grading system is used to help evaluate the prognosis of men with prostate cancer using samples from a prostate biopsy. Together with other parameters, it is incorporated into a strategy of prostate cancer staging which predicts prognosis and helps guide therapy. A Gleason score is given to prostate cancer based upon its microscopic appearance. Cancers with a higher Gleason score are more aggressive and have a worse prognosis. Pathological scores range from 1 through 10, with higher the number, indicating greater risks and higher the moality. A total score is calculated based on how cells look under a microscope, with half the score based on the appearance of the most common cell morphology (scored 1--5), and the other half based off the appearance of the second most common cell morphology (scored 1--5).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Urology",
+    "keyPoints": [
+      "The Gleason grading system is used to help evaluate the prognosis of men with prostate cancer using samples from a prostate biopsy.",
+      "Together with other parameters, it is incorporated into a strategy of prostate cancer staging which predicts prognosis and helps guide therapy.",
+      "A Gleason score is given to prostate cancer based upon its microscopic appearance."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

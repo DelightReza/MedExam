@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_0770",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "drugs_in_pregnancy",
+  "topicName": "Drugs in Pregnancy",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient at 22 weeks pregnancy is on warfarin for oral anticoagulation for a known cardiac condition. Heparin is re-introduced at what gestation?",
+  "options": [
+    "32 weeks",
+    "36 weeks",
+    "40 weeks",
+    "At the time of labor"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Heparin is given in first trimester to ease the mother from deep vein thrombosis but it cannot be continued as an injection after 12 weeks. After 12 weeks of gestation, oral warfarin tablets are given; if the warfarin is given before 12 weeks then warfarin related anomalies can happen to the fetus. Around 36 weeks, warfarin is stopped and we should resta heparin because continuing warfarin leads to increased bleeding during delivery.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Drugs in Pregnancy",
+    "keyPoints": [
+      "Heparin is given in first trimester to ease the mother from deep vein thrombosis but it cannot be continued as an injection after 12 weeks.",
+      "After 12 weeks of gestation, oral warfarin tablets are given; if the warfarin is given before 12 weeks then warfarin related anomalies can happen to the fetus.",
+      "Around 36 weeks, warfarin is stopped and we should resta heparin because continuing warfarin leads to increased bleeding during delivery."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

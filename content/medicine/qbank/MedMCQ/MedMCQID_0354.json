@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0354",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An old lady was brought to the ER in an unconscious state. She has a history of previous such attacks in the past months. An ECG was done and the graph obtained is given below. Which of the following is most probable cause?",
+  "options": [
+    "PSVT",
+    "Atrial flutter",
+    "Ventricular bigeminy",
+    "2 :1 block"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "2:1 blockElectrocardiography and Electrophysiology of AV conduction blockAV conduction block typically is diagnosed electrocardiographically, which characterizes the severity of the conduction disturbances and allows one to draw inferences about the location of the block. AV conduction block manifests as slow conduction in its mildest forms and failure to conduct, either intermittent of persistently, in more severe varieties.a. First degree AV block (PR interval >200ms) is a slowing of conduction through the AV junction. The site of delay is typically in the AV node but may be in the atria, bundle of his, or his Purkinje system. A wide QRS is suggestive of delay in the AV node proper or less commonly in the bundle of His.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "AV conduction block manifests as slow conduction in its mildest forms and failure to conduct, either intermittent of persistently, in more severe varieties.a.",
+      "First degree AV block (PR interval >200ms) is a slowing of conduction through the AV junction.",
+      "The site of delay is typically in the AV node but may be in the atria, bundle of his, or his Purkinje system."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

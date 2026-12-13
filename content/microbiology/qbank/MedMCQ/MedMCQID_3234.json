@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_3234",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "immunology",
+  "topicName": "Immunology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following hypotheses may be sufficient to explain non precipitation in antigen-antibody system?",
+  "options": [
+    "The antigen has a multivalent determinant",
+    "The antigen has a single, non-repeated determinant",
+    "The antibody has been cleaved to divalent Fab' ligands",
+    "The antibody has been cleaved to divalent Fab'2 ligands"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Neither monovalent antigen nor monovalent antibody (Fab:) can form a precipitin lattice. An antigen molecule containing closely repeating antigen determinants (e.g., a polysaccharide or a multi chained polymeric protein), can bind antibody to two determinants on a single particle; this \"monogamous bivalency\" inhibits precipitation. Fab2 divalent antibodies can precipitate antigens, though they lack Fc portions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunology",
+    "keyPoints": [
+      "Neither monovalent antigen nor monovalent antibody (Fab:) can form a precipitin lattice.",
+      "Fab2 divalent antibodies can precipitate antigens, though they lack Fc portions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

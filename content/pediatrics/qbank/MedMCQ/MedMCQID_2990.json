@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_2990",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "genetics_and_genetic_disorders",
+  "topicName": "Genetics And Genetic Disorders",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which chromosome is involved in Angelman syndrome?",
+  "options": [
+    "chr 13",
+    "chr 15",
+    "chr 18",
+    "chr 21"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "chr 15 Genomic imprinting* A person inherits two copies of their genes, one from mother and one from father. Usually both allels of gene are active in cells. However, in some cases, one of the allel (either maternal or paternal) is silenced and only the counterpart remains active.* When the allel inherited from mother is silenced/inactivated (paternal allel is active), it is called maternal genomic imprinting. When paternal allel is silenced (maternal allel is active) it is called paternal genomic imprinting.* Thus genomic imprinting leads to preferential expression of an allel depending on its parental origin.* Important examples of genomic imprinting are1) Prader Willi syndrome# It is due to paternal genomic imprinting in which there is deletion on paternal chromosome 15.# They are characterized by hypotonia, obesity, short stature, men…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetics And Genetic Disorders",
+    "keyPoints": [
+      "chr 15 Genomic imprinting* A person inherits two copies of their genes, one from mother and one from father.",
+      "Usually both allels of gene are active in cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

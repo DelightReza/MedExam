@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2670",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "techniques_in_molecular_biology",
+  "topicName": "Techniques in molecular biology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is necessarily to be present in expression vector but not in cloning vector?",
+  "options": [
+    "Origin of replication",
+    "Restriction site",
+    "Selectable marker",
+    "Ribosomal entry site"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cloning vector Expression vector DNA of interest is replicated and cloned into multiple copies. No transcription or translation happens with the cloning vector. The DNA of interest is expressed as RNA and proteins. The promoter is needed for transcription Shine-Dalgarno sequence (ribosomal entry site) is there to be recognized by ribosomal RNAs. eg: Synthesis of insulin All the other three components mentioned in question are present in both vector.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Techniques in molecular biology",
+    "keyPoints": [
+      "Cloning vector Expression vector DNA of interest is replicated and cloned into multiple copies.",
+      "No transcription or translation happens with the cloning vector.",
+      "The DNA of interest is expressed as RNA and proteins."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

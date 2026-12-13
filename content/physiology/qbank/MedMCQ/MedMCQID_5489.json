@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5489",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "membrane_potiential",
+  "topicName": "Membrane potiential",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Movement and eventual equilibrium of Na+, K+and Cl- across the muscle membrane would develop a potential of:",
+  "options": [
+    "- 94 mV",
+    "- 89 mV",
+    "+ 61 mV",
+    "- 86 mV"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The question is for skeletal muscle; RMP = - 90 mV. When Na+, K+and Cl- are considered to diffuse together and reach equilibrium, the membrane potential at which all of them reach equilibrium can be calculated by Goldman's constant field equation. The equation takes into account the concentration gradients of the respective ions, relative permeability of the membrane for the ions and polarity of the electrical charge. When all the 3 ions reach equilibrium, charge on the membrane would be- 86 mV.An additional - 4 mV is contributed by Na+/K+-pump.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Membrane potiential",
+    "keyPoints": [
+      "The question is for skeletal muscle; RMP = - 90 mV.",
+      "When Na+, K+and Cl- are considered to diffuse together and reach equilibrium, the membrane potential at which all of them reach equilibrium can be calculated by Goldman's constant field equation.",
+      "The equation takes into account the concentration gradients of the respective ions, relative permeability of the membrane for the ions and polarity of the electrical charge."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

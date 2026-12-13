@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_6729",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "32 year old female presents with 15% burns following cylinder blast. How much fluid should be administered in first 8 hours of admissions, if she weighs 60 kg",
+  "options": [
+    "500 mL",
+    "600 mL",
+    "800 mL",
+    "900 mL"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "As per modified parkland formula : Volume = TBSA × Weight × 2 = 15 × 60× 2 = 1800 mL. Half of this volume is infused in first 8 hours.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "As per modified parkland formula : Volume = TBSA × Weight × 2 = 15 × 60× 2 = 1800 mL.",
+      "Half of this volume is infused in first 8 hours."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2494",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "haematology",
+  "topicName": "Haematology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mutation of which of the following gene is most impoant in paroxysmal nocturnal hemaglobinuria-",
+  "options": [
+    "Decay accelerating factor (DAF)",
+    "Membrane inhibitor of reactive lysis (MIRL)",
+    "Glycosyl phosphatidyl inositol (GPI)",
+    "CD8 binding protein"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "in PNH ,these GPI(Glycosyl Phosphatidyl Inositol) -linked proteins are deficient because of somatic mutations that inactivate PIGA.PIGA is X linked and subject to lyonisation.PNH stems from acquired mutations in gene PIGA, which is required for the synthesis of phosphatidylinositol glycan (PIG), a membrane anchor that is a component of many proteins. Without the \"PIG-tail,\" these proteins cannot be expressed on the cell surface. The affected proteins include several that limit the activation of complement. As a result, PIGA-deficient precursors give rise to red cells that are inordinately sensitive to complement-mediated lysis. Leukocytes are also deficient in these protective pro- teins, but nucleated cells are generally less sensitive to com- plement than are red cells, and as a result the red cells take the brunt of the attack.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Haematology",
+    "keyPoints": [
+      "Without the \"PIG-tail,\" these proteins cannot be expressed on the cell surface.",
+      "The affected proteins include several that limit the activation of complement.",
+      "As a result, PIGA-deficient precursors give rise to red cells that are inordinately sensitive to complement-mediated lysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

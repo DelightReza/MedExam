@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5419",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "classification_coho_study",
+  "topicName": "Classification, Coho Study",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a coho study conducted, out of those exposed to risk factor 10 are diseased and out of those non - exposed to risk factor only 5 are diseased. What is the Relative risk?",
+  "options": [
+    "1.33",
+    "2",
+    "0.5",
+    "50"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Relative risk = Incidence among exposed / incidence among non - exposed Incidence among exposed is 10, Incidence among non - exposed is 5 Thus, relative risk is 10/5 = 2 Relative risk 2 implies that association is present; and risk of development of disease among exposed is twice as common as compared to non - exposed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Classification, Coho Study",
+    "keyPoints": [
+      "Key answer: 2"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

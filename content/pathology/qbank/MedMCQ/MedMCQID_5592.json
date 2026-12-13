@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5592",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "organ_transplant_graft",
+  "topicName": "Organ Transplant / Graft",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following regarding acute graft rejection are true, except:",
+  "options": [
+    "CD8+ T-cells directly destroy the graft",
+    "It is the principal cause of early graft failure",
+    "Preformed antibodies against graft are the main causative factor",
+    "Cytokines secreted by CD4+ T-cells cause inflammation which destroys the graft"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Hyperacute rejection is mediated by preformed antibodies specific for antigens on graft endothelial cells. Acute graft rejection: It occurs within days or weeks after transplantation and is the principal cause of early graft failure. Divided into two types: In acute cellular rejection, CD8+ CTLs may directly destroy graft cells, or CD4+ cells secrete cytokines and induce inflammation, which damages the graft. In acute antibody-mediated (vascular, or humoral) rejection, antibodies bind to vascular endothelium and activate complement the classical pathway",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Organ Transplant / Graft",
+    "keyPoints": [
+      "Hyperacute rejection is mediated by preformed antibodies specific for antigens on graft endothelial cells.",
+      "Acute graft rejection: It occurs within days or weeks after transplantation and is the principal cause of early graft failure.",
+      "Divided into two types: In acute cellular rejection, CD8+ CTLs may directly destroy graft cells, or CD4+ cells secrete cytokines and induce inflammation, which damages the graft."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_6152",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "2x102 Streptococcus viridans are inoculated into a flask containing one liter of enriched broth. If the lag time is 30 minutes and the generation time is 20 minutes. How many bacteria will there be in the culture after two and a half hours?",
+  "options": [
+    "6 x 10^2",
+    "1.2 x 10^3",
+    "1.6 x 10^3",
+    "1.28 x 10^4"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "During the lag time, by definition, bacteria newly introduced into a culture will undergo metabolic changes necessary for use of the medium, but will NOT increase in number. Therefore, at the end of the first 30 minutes elapsed time, the number of bacteria in the culture will be 2 x 10^2. Thereafter, the number of bacteria will double every 20 minutes (the definition of generation time). This means that after 2 1/2 hours of total elapsed time, 6 generations will have occurred, so the original inoculum number is multiplied by 2, 6 times. 6 x 10^2 (1st Choice) is not the correct answer. If this was your answer, you forgot that lag periods occur only once per culture, and also incorrectly multiplied the staing inoculum number by an incorrect number of generations (three).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "During the lag time, by definition, bacteria newly introduced into a culture will undergo metabolic changes necessary for use of the medium, but will NOT increase in number.",
+      "Therefore, at the end of the first 30 minutes elapsed time, the number of bacteria in the culture will be 2 x 10^2.",
+      "Thereafter, the number of bacteria will double every 20 minutes (the definition of generation time)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

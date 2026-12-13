@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0008",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Case control study was done regarding breast cancer & risk factors & odds ratio was obtained. Which of the following are causative factors ?ParameterCaseControlORAge at menarche>12171423291.04Menopause177124081.53OCP use93511051.02Smoking932140.97Family history5135021.10BMI>27.51654930.53Breastfeeding94225140.56Multiparity(2)277833661.05",
+  "stem": "Denominator in perinatal moality rate",
   "options": [
-    "6",
-    "5",
-    "3",
-    "2"
+    "Total bihs",
+    "Total live bihs",
+    "Live bihs + Still bih",
+    "Total number of newborns"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "5An odds ratio (OR) is a statistic that quantifies the strength of the association between two events, A and B.Two events are independent if and only if the OR equals 1: the odds of one event are the same in either the presence or absence of the other event.If the OR is greater than 1, then A and B are associated (correlated) in the sense that, compared to the absence of B, the presence of B raises the odds of A, and symmetrically the presence of A raises the odds of B.Conversely, if the OR is less than 1, then A and B are negatively correlated, and the presence of one event reduces the odds of the other event.Most Impoantly Odds ratio does not demonstrate causality .But we can say that they are positively correlated. Since 5 Factors have odds ratio more than 1 so the answer will be B",
+  "explanationSummary": "Total bihs* PERINATAL MOALITY RATE is the sum of the number of resident fetal deaths of 28 or more weeks gestation plus the number of resident newborns dying under 7 days of age in a specified geographic area (country, state, county, etc.) divided by TOTAL BIHS includes the sum of the number of resident live bihs plus the number of resident fetal deaths of 28 or more weeks gestation for the same geographic area (for a specified time period, usually a calendar year) and multiplied by 1,000.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Since 5 Factors have odds ratio more than 1 so the answer will be B"
+      "Key answer: Total bihs"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

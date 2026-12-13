@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3859",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35 year old lady with following skin lesion and repeated episodes of syncope on sudden change of position. ECG shows?",
+  "options": [
+    "Complete hea Block",
+    "First degree hea block",
+    "Second degree hea block",
+    "2:1 hea block"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The rhythm strip shows lack of relation between P wave and QRS complexes. Notice a P wave followed by another P wave. (RED). P-P interval is about 100/min (BLUE). RR interval is 40/min (ORANGE). PR interval is changing with every beat. These findings are seen in complete hea block. The picture of nose of patient indicates lupus pernio. The patient is suffering from cardiac complications of sarcoidosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "The rhythm strip shows lack of relation between P wave and QRS complexes.",
+      "Notice a P wave followed by another P wave.",
+      "P-P interval is about 100/min (BLUE)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

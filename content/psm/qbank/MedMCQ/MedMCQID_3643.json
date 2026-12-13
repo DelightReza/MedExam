@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3643",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statements about confidence limits/ interval is TRUE?",
+  "options": [
+    "Smaller the confidence level larger will be the confidence interval",
+    "Less variable the data, wider will be the confidence interval",
+    "Sample size does not affect the confidence interval",
+    "95% confidence interval will cover 2 standard errors around the mean"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The confidence interval is derived from the standard error of the mean. It is used to measure the dispersion of distribution. The confidence interval is often called as percentage confidence. The 95% critical value of confidence limit/interval covers +/- 1.96 (approx 2 S.E.) around the mean. Ref: Choosing and Using Statistics : A Biologist's Guide By Calvin Dytham, Pages 56-57; Introductory Econometrics : A Modern Approach By Jeffrey M. Wooldridge, Pages 138-140; Schaum's Outline of Theory and Problems of Probability and Statistics By Murray R. Spiegel, John J. Schiller, R. Alu Srinivasan, Pages 205-208.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The confidence interval is derived from the standard error of the mean.",
+      "It is used to measure the dispersion of distribution.",
+      "The confidence interval is often called as percentage confidence."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

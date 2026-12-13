@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0765",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with intestinal malabsorption is found to markedly improve when flour products (bread, noodles, etc.) are removed from his diet. At the height of the patient's disease, marked histologic changes would be seen at which of the following sites?",
+  "options": [
+    "Distal large bowel",
+    "Distal small bowel",
+    "Entire large bowel",
+    "Proximal small bowel"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has celiac disease, which is apparently an acquired hypersensitivity to the gluten (such as gliadin) in wheat. Unlike tropical sprue (which may be related to enterotoxigenic E. coli infection), which involves the entire small bowel, celiac sprue is usually limited to the proximal small bowel. This may occur because the gluten antigens have not yet been digested at this point in their journey through the bowel. A gluten-free diet usually restores the small bowel mucosa.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The patient has celiac disease, which is apparently an acquired hypersensitivity to the gluten (such as gliadin) in wheat.",
+      "Unlike tropical sprue (which may be related to enterotoxigenic E.",
+      "coli infection), which involves the entire small bowel, celiac sprue is usually limited to the proximal small bowel."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

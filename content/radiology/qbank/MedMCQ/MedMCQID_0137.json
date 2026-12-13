@@ -2,37 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0137",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which among the following appears as spinal cord edema in MRI scan?",
+  "stem": "A 22 year old man presents with a solitary 2 cm space occupying lesion of mixed echogenicity in the right lobe of the liver on ultrasound examination. The rest of the liver is normal. Which of the following tests should be done next –",
   "options": [
-    "Myelodysplasia",
-    "Spinal cord infarctions",
-    "Myeloschisis",
-    "Cord tumors"
+    "Ultrasound guided biopsy of the lesion",
+    "Hepatic scintigraphy",
+    "Hepatic angiography",
+    "Contrast enhanced CT scan of the liver"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Most spinal cord infarctions are detected by MRI. After a few days, there are obvious lesions on the T2 sequences, presumably reflecting edema that extends over several levels. There may be slight enhancement after infusion of gadolinium. MRI taken in the first hours or day is often normal. In the chronic stages, the infarcted region collapses and has an attenuated signal on MRI. Ref: Ropper A.H., Samuels M.A. (2009). Chapter 44. Diseases of the Spinal Cord. In A.H. Ropper, M.A. Samuels (Eds), Adams and Victor's Principles of Neurology, 9e.",
+  "explanationSummary": "Lesion in right hepatic lobe with mixed echogenicity on USG suggests the diagnosis of hemangioma. MRI is the most accurate method of diagnosing liver hemangioma and is indicated when liver hemangioma is suspected on USG and the diameter of the lesion is smaller than 2.5 cm. However, MRI is not provided in the options. A second most accurate method of diagnosing liver hemangioma is SPECT RBC scintigraphy (hepatic scintigraphy). It is indicated to confirm the diagnosis when hemangioma is suspected on USG and the diameter of the lesion is greater than 2.5 cm. Suspected hemangioma on USG:- Lesion smaller than 2.5 cm in diameter → MRI Lesion greater than 2.5 cm in diameter → hepatic scintigraphy",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Most spinal cord infarctions are detected by MRI.",
-      "After a few days, there are obvious lesions on the T2 sequences, presumably reflecting edema that extends over several levels.",
-      "There may be slight enhancement after infusion of gadolinium."
+      "Lesion in right hepatic lobe with mixed echogenicity on USG suggests the diagnosis of hemangioma.",
+      "MRI is the most accurate method of diagnosing liver hemangioma and is indicated when liver hemangioma is suspected on USG and the diameter of the lesion is smaller than 2.5 cm.",
+      "However, MRI is not provided in the options."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

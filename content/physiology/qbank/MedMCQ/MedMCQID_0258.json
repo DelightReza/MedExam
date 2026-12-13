@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0258",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a study, dye ABC is used to measure cardiac output and blood volume. The dye is replaced with a new dye XYZ which diffuses more rapidly out of the capillaries. This would affect the study by",
+  "options": [
+    "Normal cardiac output, altered blood volume",
+    "Altered cardiac output, normal blood volume estimation",
+    "Both altered",
+    "Both normal"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In estimation of cardiac output by the dye, the dye is injected through a vein and then blood is collected from the artery after a single cycle through the heart. So there is no diffusion out through the capillaries in between. Hence the cardiac output is unchanged in the given scenario. But the measured blood volume is affected because the measurement is done after it passes through the capillaries.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "In estimation of cardiac output by the dye, the dye is injected through a vein and then blood is collected from the artery after a single cycle through the heart.",
+      "So there is no diffusion out through the capillaries in between.",
+      "Hence the cardiac output is unchanged in the given scenario."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

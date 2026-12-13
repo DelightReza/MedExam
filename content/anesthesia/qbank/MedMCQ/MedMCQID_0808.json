@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0808",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You are administering anesthesia in a location that does not have an oxygen supply line. The E-cylinder that you are using reads 500 psig. Your oxygen flows are 10 L/min. Approximately how long does it take for your E-cylinder to empty",
+  "options": [
+    "5 minutes",
+    "15 minutes",
+    "50 minutes",
+    "100 minutes"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A full E-cylinder of oxygen contains 600 L of gas at a pressure of 2000 psig. Using Boyle law (P1 V1 = P2 V2 ) the volume of the paially depleted cylinder can be calculated, V2 = (P1 V1 )/P2 or V2 = (P1 /P2 ) x V1 . There is a quaer tank left, and therefore a quaer of 600 L, or 150 L. At 10 L/min, this volume of gas would last 15 minutes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "A full E-cylinder of oxygen contains 600 L of gas at a pressure of 2000 psig.",
+      "Using Boyle law (P1 V1 = P2 V2 ) the volume of the paially depleted cylinder can be calculated, V2 = (P1 V1 )/P2 or V2 = (P1 /P2 ) x V1 .",
+      "There is a quaer tank left, and therefore a quaer of 600 L, or 150 L."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

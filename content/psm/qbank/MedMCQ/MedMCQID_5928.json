@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5928",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a study done to establish smoking as a risk factor for a disease. 30 out of 50 smokers developed the disease while 10 out of 50 non smokers developed the disease. Odd&;s ratio is?",
+  "options": [
+    "3",
+    "6",
+    "5",
+    "10"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": ".<p>odd&;s ratio (cross product ratio)is calculated as the ratio between total no of people exposed who developed disease(a) by people exposed and no disese(b) with that of people who had no exposure ,but developed the disease(c),by people without exposure,without disease(d).here it is 30by 50 divided by 10 by 50 .equals 3</p><p>ref;park&;s textbook of preventive and social medicine,22 nd edition,pg no 70</p>",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: 6"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

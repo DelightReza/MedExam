@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1049",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "To which of the following, milliamperes-second is not related to?",
+  "options": [
+    "Quantity",
+    "Blackening of film",
+    "Contrast",
+    "Quality"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "mAs is directly propoional to quantity(number) of X-rays , blackening of film and contrast. Milliampere-seconds more commonly known as mAs is a measure of radiation produced (milliamperage) over a set amount of time (seconds) an x-ray tube. It directly influences the radiographic density, when all other factors are constant.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "mAs is directly propoional to quantity(number) of X-rays , blackening of film and contrast.",
+      "Milliampere-seconds more commonly known as mAs is a measure of radiation produced (milliamperage) over a set amount of time (seconds) an x-ray tube.",
+      "It directly influences the radiographic density, when all other factors are constant."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

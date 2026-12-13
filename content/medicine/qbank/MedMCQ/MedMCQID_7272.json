@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_7272",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 12-year old child with renal tubular acidosis type I is having muscle cramps and weakness. ECG shows all except:",
+  "options": [
+    "T wave inversion with U waves",
+    "ST depression",
+    "Hea rate of 75 beats per minute",
+    "Absent P waves"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ECG findings with h/o renal tubular acidosis with c/o muscle cramps and weakness s/o Hypokalemia Hypokalemia ECG Increased width of the P waves Prolongation of the PR interval T wave flattening and inversion ST depression Prominent U waves Long QT interval due to fusion of the T and U wave = long QU interval",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "Key answer: Absent P waves"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

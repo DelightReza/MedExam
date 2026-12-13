@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_10814",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year-old industrial worker presents with shortness of breath for the past week. Blood withdrawn shows thick brownish red Color. Diagnosis?",
+  "options": [
+    "Sickle cell anemia",
+    "Hemolytic anemia",
+    "Meth-hemoglobinemia",
+    "G-6-P-deficiency"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Meth-hemoglobinemia* Sickle cell anemia has a pediatric presentation.* Hemolytic anemia will cause pallor and not brown discoloration of blood.* In G6PD in event of intravascular hemolysis the hemoglobinuria will cause a black urine. Therefore, by exclusion the answer is meth-hemoglobinuria.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Therefore, by exclusion the answer is meth-hemoglobinuria."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

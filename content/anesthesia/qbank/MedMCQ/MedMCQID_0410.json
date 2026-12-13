@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0410",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Pulse oximetry – a) Locates the isobestic point of hemoglobin and measure oxygen saturationb) Is inaccurate in the presence of fetal hemoglobinc) Is inaccurate in the presence of caboxyhemoglobind) Measures oxygen content",
+  "options": [
+    "a",
+    "bc",
+    "ac",
+    "b"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Pulse oximetry is used to determine :- i) Hb concentration by isobetric points location, and ii) Oxygen saturation (But not oxygen content). Carboxy-hymoglobin can cause inaccurate reading but not the fetal hemoglobin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Pulse oximetry is used to determine :- i) Hb concentration by isobetric points location, and ii) Oxygen saturation (But not oxygen content).",
+      "Carboxy-hymoglobin can cause inaccurate reading but not the fetal hemoglobin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

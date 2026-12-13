@@ -2,36 +2,36 @@
   "qid": "MedMCQID_SURGERY_0062",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#ExceptTrap"
+    "#InvestigationOfChoice"
   ],
-  "stem": "About giant cell tumor, all are true except:",
+  "stem": "Chronic alcoholic comes with pain epigastrium and recurrent vomiting. On examination guarding in upper epigastrium. Chest X-ray normal. What to do next?",
   "options": [
-    "Commonly presents in the 20-40 year age group",
-    "Matrix consists of proliferating mononuclear cells",
-    "Osteoclast giant cells constitute the proliferative component of the tumor",
-    "It is a benign tumor which may have lung metastasis"
+    "UGI endoscopy",
+    "Serum lipase",
+    "CECT",
+    "Alcohol breath test"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Osteoclast giant cells constitute the proliferative component of the tumor(Ref: Robbins 9Ie p1204; Apley's 9Ie p202).In giant cell tumors, osteoclast giant cells are the malignant cells, which induce the proliferation of mononuclear macrophage lineage cells, hence the dividing cell population is the mononuclear cells which form the matrix.Osteoclast giant cells do not constitute the proliferative component of the tumor.",
+  "explanationSummary": "Answer- B. Serum lipaseSerum amylase and lipases are the initial investigations done in patients with acute pancreatitis.CECT is the investigation of choice but the initial investigation in such patients.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Osteoclast giant cells constitute the proliferative component of the tumor"
+      "Serum lipaseSerum amylase and lipases are the initial investigations done in patients with acute pancreatitis.CECT is the investigation of choice but the initial investigation in such patients."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

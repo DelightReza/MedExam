@@ -2,33 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0166",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "antimetabolites_and_quinolones",
-  "topicName": "Antimetabolites and Quinolones",
+  "topicId": "kidney",
+  "topicName": "Kidney",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Mechanism of action of ciprofloxacin in gram negative bacteria:-",
+  "stem": "All of the following are true regarding diuretics except:-",
   "options": [
-    "Inhibition of mycolic acid",
-    "Inhibition of topoisomerase IV",
-    "Inhibition of DNA gyrase",
-    "Inhibition of helicase"
+    "Spironolactone is a potassium sparing drug",
+    "Mannitol is an osmotic diuretic",
+    "Thiazides act by inhibiting sodium-potassium chloride co-transpo",
+    "Acetazolamide inhibits carbonic anhydrase enzyme"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "MECHANISM OF FLUOROQUINOLONES (FQ) In gram negative bacteria, FQ inhibit DNA gyrase by binding to its A subunit and interfere with cutting and resealing function. In gram positive bacteria, FQ inhibit similar enzyme DNA topoisomerase IV.",
+  "explanationSummary": "Name Site of action Example Mechanism Loop diuretics Thick ascending limb of Loop of Henle Furosemide Torsemide Na-K-2Cl sympoer inhibition Carbonic anhydrase inhibitors PCT Acetazolamide Dorzolamide Brinzolamide Carbonic anhydrase inhibition Thiazides DCT Hydrochlohiazide Chlohalidone Na-Cl sympoer inhibition Osmotic diuretics Non-specific Mannitol By osmotic effect Epithelial sodium channel blockers Collecting duct Amiloride Triamterene eNa channel blockade Aldosterone antagonists Collecting duct Spironolactone Epleronone Antagonism of aldosterone receptors",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Antimetabolites and Quinolones",
+    "title": "Kidney",
     "keyPoints": [
-      "MECHANISM OF FLUOROQUINOLONES (FQ) In gram negative bacteria, FQ inhibit DNA gyrase by binding to its A subunit and interfere with cutting and resealing function.",
-      "In gram positive bacteria, FQ inhibit similar enzyme DNA topoisomerase IV."
+      "Key answer: Thiazides act by inhibiting sodium-potassium chloride co-transpo"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

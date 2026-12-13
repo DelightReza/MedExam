@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSYCHIATRY_1901",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psychiatry",
+  "topicId": "pharmacotherapy_in_psychiatry",
+  "topicName": "Pharmacotherapy in psychiatry",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following SSRIs can affect the blood levels of other drugs Except",
+  "options": [
+    "Seraline",
+    "Fluoxetine",
+    "Fluvoxamine",
+    "Paroxetine"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Fluoxetine and paroxetine are potent inhibitors of the CYP2D6 isoenzyme, and this contributes to potential drug interactions. In contrast, fluvoxamine is an inhibitor of CYP3A4, whereas citalopram, escitalopram, and seraline have more modest CYP interactions Reference: Katzung Pharmacology 13th edition pg: 528",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacotherapy in psychiatry",
+    "keyPoints": [
+      "Fluoxetine and paroxetine are potent inhibitors of the CYP2D6 isoenzyme, and this contributes to potential drug interactions.",
+      "In contrast, fluvoxamine is an inhibitor of CYP3A4, whereas citalopram, escitalopram, and seraline have more modest CYP interactions Reference: Katzung Pharmacology 13th edition pg: 528"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

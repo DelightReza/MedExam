@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4921",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The Hb level is healthy women has mean 13.5 g/dl and standard detion 1.5 g/dl, what is the Z score for a woman with Hb level 15.0 g/dl :",
+  "options": [
+    "9",
+    "10",
+    "2",
+    "1"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Z-score indicates how much an observation is bigger or smaller than mean in units of S.D. Z = (Observation - Mean)/S.D Z = (15-13.5)/1.5 = 1 Ref: Park's Textbook Of Preventive And Social Medicine By K. Park, 19th Edition, Page 702; Park's Textbook Of Preventive And Social Medicine By K. Park, 18th Edition, Page 647; Methods in Biostatistics: For Medical Students and Research Workers By BK Mahajan, Page 82; High-Yield Biostatistics, By Anthony N. Glaser, Page 15",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Z-score indicates how much an observation is bigger or smaller than mean in units of S.D.",
+      "Z = (Observation - Mean)/S.D Z = (15-13.5)/1.5 = 1 Ref: Park's Textbook Of Preventive And Social Medicine By K.",
+      "Park, 19th Edition, Page 702; Park's Textbook Of Preventive And Social Medicine By K."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

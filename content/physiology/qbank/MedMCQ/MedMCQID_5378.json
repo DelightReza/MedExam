@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5378",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70-year-old woman had an ECG at her annual checkup. Using her lead II recording below calculate her hea rate",
+  "options": [
+    "70",
+    "92",
+    "84",
+    "104"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The hea rate can be calculated by 60 divided by the R-R interval, which is 0.86 second. This results in a hea rate of 70 beats/min. (1500/No of small squares between R-R interval - but R-R interval should be regular)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "The hea rate can be calculated by 60 divided by the R-R interval, which is 0.86 second.",
+      "This results in a hea rate of 70 beats/min.",
+      "(1500/No of small squares between R-R interval - but R-R interval should be regular)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

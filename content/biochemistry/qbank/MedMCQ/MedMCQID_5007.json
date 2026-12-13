@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5007",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The fraternal twin sisters are presenting with episodes of fasting hypoglycemia, hypoketonemia, and muscle weakness occurring only during periods of calorific deprivation. One twin dies at 5 months of age. The surviving twin develops a cardiomyopathy, which is diagnosed at 3 years of age. Carnitine esters are elevated in muscle tissue and in serum. Which of the following is the most likely diagnosis?",
+  "options": [
+    "L-Iduronidase deficiency",
+    "Acid maltase deficiency (a 1,4-glucosidase deficiency)",
+    "Carnitine uptake deficiency",
+    "Long-chain acyl CoA dehydrogenase (LCAD) deficiency"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Each of the genetic deficiencies listed may present with cardiomyopathy in childhood. LCAD affects the first step in b-oxidation of fatty acids in the mitochondria. Cardiac muscle and resting skeletal muscle use fatty acids and ketones as a primary energy source, thus in LCAD deficiency, muscle weakness and eventually cardiomyopathy develop. Fasting hypoglycemia and hypoketosis occurring together are strongly suggestive of a block in fatty acid oxidation. Only a carnitine uptake deficiency (choice : Carnitine uptake deficiency) or LCAD deficiency (choice : LCAD) are related to fatty acid oxidation. Since carnitine esters (long chain acyl carnitines) are accumulating in serum and in muscle tissue, a carnitine uptake deficiency is ruled out.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Each of the genetic deficiencies listed may present with cardiomyopathy in childhood.",
+      "LCAD affects the first step in b-oxidation of fatty acids in the mitochondria.",
+      "Cardiac muscle and resting skeletal muscle use fatty acids and ketones as a primary energy source, thus in LCAD deficiency, muscle weakness and eventually cardiomyopathy develop."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

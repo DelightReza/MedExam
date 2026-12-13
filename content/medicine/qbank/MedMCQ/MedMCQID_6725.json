@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6725",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 54 year old man comes to the emergency room four hours after the onset of severe chest pain radiating to the left arm. Examination of the levels of which of the following serum markers would best aid in the evaluation of this individual's chest pain?",
+  "options": [
+    "Aspaate aminotransferase (AST)",
+    "Creatine kinase-MB isoenzyme (CK-MB)",
+    "Lactate dehydrogenase-1 isozyme (LDH1)",
+    "Troponin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cardiac-specific forms of troponin-T and troponin-I are not normally detectable in the blood, but may increase 20-fold following a myocardial infarction. Slight amino acid differences between cardiac and skeletal muscle forms of troponin allow specific association of the troponin with hea muscle damage, rather than skeletal muscle damage. Troponin is the best serum marker for myocardial infarction for the first eight hours, and because levels of the cardiac troponins remain elevated for 7-10 days, it may be useful for evaluation of small, CK-negative infarctions for several days after the event. AST is a nonspecific marker for cardiac, liver, and skeletal muscle. Due to its lack of specificity, it is much less useful as a marker of myocardial infarction than CK-MB or troponin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Cardiac-specific forms of troponin-T and troponin-I are not normally detectable in the blood, but may increase 20-fold following a myocardial infarction.",
+      "Slight amino acid differences between cardiac and skeletal muscle forms of troponin allow specific association of the troponin with hea muscle damage, rather than skeletal muscle damage.",
+      "AST is a nonspecific marker for cardiac, liver, and skeletal muscle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,35 +2,34 @@
   "qid": "MedMCQID_ENT_0081",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "The most common causative organism for external otitis in adults is:",
+  "stem": "A person present with cribriform plate fracture with CSF rhinorrhea. What will be immediate treatment?",
   "options": [
-    "Streptococcus viridans",
-    "Staphylococcus epidermidis",
-    "Pseudomonas aeruginosa",
-    "E. coli"
+    "Frequent blowing of nose",
+    "Plugging of nose with paraffin",
+    "Craniotomy",
+    "Antibiotics with wait for 7 days"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Otitis externa is an inflammatory and infectious process of the external auditory canal. Pseudomonas aeruginosa and Staphylococcus aureus are the most commonly isolated organisms. Less commonly isolated organisms include Proteus species, Staphylococcus epidermidis, diphtheroids, and Escherichia coli.",
+  "explanationSummary": "TREATMENT OF CSF RHINORRHEA Early cases of post-traumatic CSF rhinorrhoea can be managed by conservative measures such as bed rest, elevating the head of the bed, stool softeners, and avoidance of nose blowing, sneezing and straining. Prophylactic antibiotics can be used to prevent meningitis. Acetazolamide decreases CSF formation. These measures can be combined with lumbar drain if indicated. Surgical repair can be done by the following: 1. Neurosurgical intracranial approach. 2. Extradural approaches such as external ethmoidectomy for cribriform plate and ethmoid area, trans-septal sphenoidal approach for sphenoid and osteoplastic flap approach for frontal sinus leak. 3. Transnasal endoscopic approach.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "All India exam",
     "keyPoints": [
-      "Otitis externa is an inflammatory and infectious process of the external auditory canal.",
-      "Pseudomonas aeruginosa and Staphylococcus aureus are the most commonly isolated organisms.",
-      "Less commonly isolated organisms include Proteus species, Staphylococcus epidermidis, diphtheroids, and Escherichia coli."
+      "Prophylactic antibiotics can be used to prevent meningitis.",
+      "Acetazolamide decreases CSF formation.",
+      "These measures can be combined with lumbar drain if indicated."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

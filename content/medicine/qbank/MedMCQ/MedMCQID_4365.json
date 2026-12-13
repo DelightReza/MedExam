@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_4365",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In all of the following conditions Troponin-T is preferable to CPK-MB in the diagnosis of acute myocardial infarction (MI) except in diagnosing:",
+  "options": [
+    "Small infarcts",
+    "Bedside diagnosis of MI",
+    "Postoperative infarct (after CABG)",
+    "Reinfarction after 4 days"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Troponin-T levels remain elevated for 10 days following myocardial infarction so it cannot be used to assess reinfarction 4 days after an acute MI. The amino acid sequence of cardiac-specific troponin I and T are different from skeletal muscle forms of these proteins. It is the preferred biochemical marker for myocardial infarction. It is useful in diagnosing small infarcts and to distinguish unstable angina from NSTEMI. Levels of cTnI and cTnT remain elevated for 7-10 days following STEMI. Ref: Harrison's Internal Medicine, 18th Edition, Chapter 245",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Troponin-T levels remain elevated for 10 days following myocardial infarction so it cannot be used to assess reinfarction 4 days after an acute MI.",
+      "The amino acid sequence of cardiac-specific troponin I and T are different from skeletal muscle forms of these proteins.",
+      "It is the preferred biochemical marker for myocardial infarction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

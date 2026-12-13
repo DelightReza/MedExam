@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3084",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 67-year-old man has had increasing weakness, fatigue, and weight loss over the past 5 months. He now has decreasing vision in both eyes and has headaches and dizziness. His hands are sensitive to cold. On physical examination, he has generalized lymphadenopathy and hepatosplenomegaly. Laboratory studies indicate a serum protein level of 15.5 g/dL and albumin concentration of 3.2 g/dL. A bone marrow biopsy is performed, and microscopic examination of the specimen shows infiltration by numerous small plasmacytoid lymphoid cells with Russell bodies in the cytoplasm. Which of the following additional laboratory findings is most likely to be reported for this patient?",
+  "options": [
+    "Bence Jones proteinuria",
+    "Hypercalcemia",
+    "Karyotype with t (14;18) translocation",
+    "Monoclonal IgM spike in serum"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Hyperviscosity syndrome includes visual disturbances, dizziness, headache, and Raynaud phenomena. His bone marrow is infiltrated with plasmacytoid lymphocytes that have stored immunoglobulins in their cytoplasm (Russell bodies). All of these findings are consistent with lymphoplasmacytic lymphoma (Waldenstrom macroglobulinemia). In this disorder, neoplastic B cells differentiate to IgM-producing cells; there is a monoclonal IgM spike in the serum. These IgM molecules aggregate and produce hyperviscosity, and some of them agglutinate at low temperatures and produce cold agglutinin disease. Myeloma, which is typically accompanied by a monoclonal gammopathy, most often does not cause liver and spleen enlargement, and morphologically, the cells resemble plasma cells.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Hyperviscosity syndrome includes visual disturbances, dizziness, headache, and Raynaud phenomena.",
+      "His bone marrow is infiltrated with plasmacytoid lymphocytes that have stored immunoglobulins in their cytoplasm (Russell bodies).",
+      "All of these findings are consistent with lymphoplasmacytic lymphoma (Waldenstrom macroglobulinemia)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

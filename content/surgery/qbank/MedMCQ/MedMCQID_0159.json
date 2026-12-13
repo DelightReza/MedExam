@@ -2,34 +2,33 @@
   "qid": "MedMCQID_SURGERY_0159",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "endocrinology_and_breast",
+  "topicName": "Endocrinology and breast",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Hypotension in acute spinal injury is due to:",
+  "stem": "Prognostic stage groups in carcinoma breast include all except",
   "options": [
-    "Loss of sympathetic tone",
-    "Loss of parasympathetic tone",
-    "Orthostatic hypotension",
-    "Vasovagal attack"
+    "Tumour size",
+    "Grade",
+    "HER-2 status",
+    "Age"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "• High spinal cord injuries can also result in systemic hypotension because of loss of sympathetic tone. • The patient will usually have hypotension and relative bradycardia and will show evidence of good peripheral perfusion on physical examination. • The term neurogenic shock is used but is somewhat of a misnomer because these patients are typically hyperdynamic, with high cardiac output secondary to loss of sympathetic vascular tone. Treatment • Hypotension associated with high spinal injury can be treated by alpha-agonist phenylephrine.",
+  "explanationSummary": "Prognostic stage groups include TNM plus grading, and status of biomarkers HER-2, ER, and PR Ref: AJCC 8th edition",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "Endocrinology and breast",
     "keyPoints": [
-      "• High spinal cord injuries can also result in systemic hypotension because of loss of sympathetic tone.",
-      "• The patient will usually have hypotension and relative bradycardia and will show evidence of good peripheral perfusion on physical examination.",
-      "• The term neurogenic shock is used but is somewhat of a misnomer because these patients are typically hyperdynamic, with high cardiac output secondary to loss of sympathetic vascular tone."
+      "Prognostic stage groups include TNM plus grading, and status of biomarkers HER-2, ER, and PR Ref: AJCC 8th edition"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

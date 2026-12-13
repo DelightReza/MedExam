@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0145",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "mycobacterial_diseases_tb_leprosy_and_mac",
-  "topicName": "Mycobacterial Diseases (TB, Leprosy and MAC)",
+  "topicId": "prostaglandins",
+  "topicName": "Prostaglandins",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 9-year-old boy diagnosed as uncomplicated pulmonary tuberculosis. He is put on isoniazid, rifampin, and ethambutol at home after initial treatment given at hospital. Which is accurate statement for this scenario?",
+  "stem": "Gastric irritation is least with following NSA1D: (PGI June 2008)",
   "options": [
-    "His 3-year-old sibling should receive INH prophylaxis",
-    "A baseline test of auditory function test is essential before drug treatment is initiated",
-    "Polyahralgia is a potential adverse effect of the drugs the boy is taking",
-    "His mother, who takes care of him, does not need INH prophylaxis"
+    "Diclofenac",
+    "Acetaminophen",
+    "Ibuprofen",
+    "Naproxen"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Prophylaxis with INH is always advisable for family members and close contacts in active cases. None of the drugs prescribed is associated with nephrotoxicity. Polyahralgia is a side effect of pyrazinamide that's not given in this case. Routine LFTs should be done in younger patients if INH plus rifampin given in higher doses. Ocular Function test should be done before staing ethambutol.",
+  "explanationSummary": "(Acetaminophen) \"Gastric mucosal damageQ: Gastric pain, mucosal erosion/ ulceration and blood loss are produced by all MSAIDs to varying extents: relative gastric toxicity is a major consideration in the choice of MSAIDs. Paracetamol\", a very weak inhibitor of COX is practically free of gastric toxicity and selective (misoprosto) administered concurrently with NSAIDsanatgonise their gastric toxicity\"- KDT 6th/186Aspirin is acetylsalicylic acid KDT 6th/187",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Mycobacterial Diseases (TB, Leprosy and MAC)",
+    "title": "Prostaglandins",
     "keyPoints": [
-      "Prophylaxis with INH is always advisable for family members and close contacts in active cases.",
-      "None of the drugs prescribed is associated with nephrotoxicity.",
-      "Polyahralgia is a side effect of pyrazinamide that's not given in this case."
+      "Key answer: Acetaminophen"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

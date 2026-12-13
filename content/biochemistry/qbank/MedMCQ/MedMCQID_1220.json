@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1220",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If chymotrypsin molecule undergoes a ser-195-ala mutation then -",
+  "options": [
+    "Chymotrypsin will not bind the substrate",
+    "Chymotrypsin will bind the substrate as well as cause cleavage",
+    "Chymotrypsin will bind the substrate but will not cause cleavage",
+    "No affect will be observed"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The substrate binds but does not cleave Serine-195 is involved in catalytic activity but not in binding. Serine-195 is the highly reactive residue of chymotrypsin. The peptide bond is hydrolyzed through the acid-catalyzed nucleophilic attack, utilizing the serine 195 residue of the enzyme. The enzyme-substrate complex is formed by the binding of the aromatic amino acid residue with the hydrophilic pocket on the active site of the enzyme (ser-195 has no role in binding). Binding of substrate initiates proton shifts that in effect transfer the hydroxyl proton of ser 195 to Asp 102. This results in the formation of a covalent acyl-enzyme intermediate. Further proton on Asp 102 then shuttles through His 57 to the amino group and the peptide bond is cleaved.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The substrate binds but does not cleave Serine-195 is involved in catalytic activity but not in binding.",
+      "Serine-195 is the highly reactive residue of chymotrypsin.",
+      "The peptide bond is hydrolyzed through the acid-catalyzed nucleophilic attack, utilizing the serine 195 residue of the enzyme."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

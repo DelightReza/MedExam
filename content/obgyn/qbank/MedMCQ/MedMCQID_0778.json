@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_0778",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 38 year old nullipara is on treatment for infeility. Inhibin B levels are tested to assess ovarian reserve. Inhibin B level is best measured which day of menstruation:",
+  "options": [
+    "Day 2 of menstruation",
+    "Day 3 of menstruation",
+    "Day 4 of menstruation",
+    "Day 5 of menstruation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Inhibins are produced by Seoli cells in males and by granulosa cells in females. Serum inhibin levels vary widely across the menstrual cycle. During the early follicular phase, FSH stimulates the secretion of inhibin B by the granulosa cells. However, increasing levels of circulating inhibin B blunt FSH secretion later in the follicular phase. A low level of inhibin B on day 3 may indicate a declining ovarian reserve which is helpful for assessing reproductive ageing and ovarian reserve. During the luteal phase, regulation of inhibin production comes under the control of LH and switches from inhibin B to inhibin A. Inhibin B levels peak during the midluteal phase, decrease with the loss of luteal function, and remain low during the luteal-follicular transition and early follicular phase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "Inhibins are produced by Seoli cells in males and by granulosa cells in females.",
+      "Serum inhibin levels vary widely across the menstrual cycle.",
+      "During the early follicular phase, FSH stimulates the secretion of inhibin B by the granulosa cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

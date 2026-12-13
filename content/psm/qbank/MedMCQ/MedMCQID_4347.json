@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4347",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a village of 100 children, 60% are immunized against measles. One child travelled and returned with measles and infected other 26 children. What is the secondary attack rate -",
+  "options": [
+    "67%",
+    "27%",
+    "50%",
+    "80%"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "67% Total children = 100 o Immunized children = 60 o Primary case =1 o Total no. of susceptible contacts = 100 - (60+1) = 39 o No. of Susceptible developed disease = 26 26 SAR = _______________ x 100 = 67% 39",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "67% Total children = 100 o Immunized children = 60 o Primary case =1 o Total no.",
+      "of susceptible contacts = 100 - (60+1) = 39 o No.",
+      "of Susceptible developed disease = 26 26 SAR = _______________ x 100 = 67% 39"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

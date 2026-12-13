@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0745",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "liver_biliary_tract",
+  "topicName": "Liver & Biliary Tract",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42-year-old man experiences malaise and increasing icterus for 2 weeks. Physical examination shows jaundice, but there are no other significant findings. Serologic test results are positive for IgM anti-HAV and negative for anti-HCV, HBsAg, and IgM anti-HBc. Which of the following outcomes is most likely to occur in this man?",
+  "options": [
+    "Chronic active hepatitis",
+    "Complete recovery",
+    "Fulminant hepatitis",
+    "Hepatocellular carcinoma"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The detection of IgM anti-HAV indicates acute infection. Progression of HAV infection to chronic hepatitis does not occur, but a few cases are complicated by fulminant hepatitis. HAV viremia is transient, so blood-borne transmission of HAV is rare. HAV is spread by the fecal-oral route, such as raw shellfish from a bay in which raw sewage is dumped.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Liver & Biliary Tract",
+    "keyPoints": [
+      "The detection of IgM anti-HAV indicates acute infection.",
+      "Progression of HAV infection to chronic hepatitis does not occur, but a few cases are complicated by fulminant hepatitis.",
+      "HAV viremia is transient, so blood-borne transmission of HAV is rare."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

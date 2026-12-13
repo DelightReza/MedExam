@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6297",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 45-year-old Nobel Prize-winner in chemistry has recently been the recipient of a heart transplant. Patient education has included both verbal and written descriptions of the potential cardiovascular effects of pharmacologic agents. Which one of the following drugs is least likely to cause tachycardia in this patient?",
+  "options": [
+    "Amphetamine",
+    "Dobutamine",
+    "Epinephrine",
+    "Isoproterenol"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "This question is to remind you that indirect-acting sympathomimetics require innervation of the effector organ to exert effects. In this case, amphetamine would not be effective because the transplanted heart lacks sympathetic innervation; thus, there is no \"mobile pool\" of NE capable of being released by a drug. However, transplanted hearts retain receptors, including those (b1 ) responsive to direct-acting sympathomimetics. Heart transplants are not responsive to AChE inhibitors because they, too, are indirect acting and require vagal innervation to exert effects on the heart.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "This question is to remind you that indirect-acting sympathomimetics require innervation of the effector organ to exert effects.",
+      "In this case, amphetamine would not be effective because the transplanted heart lacks sympathetic innervation; thus, there is no \"mobile pool\" of NE capable of being released by a drug.",
+      "However, transplanted hearts retain receptors, including those (b1 ) responsive to direct-acting sympathomimetics."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

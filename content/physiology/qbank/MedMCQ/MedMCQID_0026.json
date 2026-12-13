@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0026",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Maximum area in homunculus signifies?",
+  "stem": "Golgi tendon organ function is?",
   "options": [
-    "Low control and skilled movements",
-    "More muscle fibers are present",
-    "Increased precisiveness of movements",
-    "None of the above"
+    "Detects the dynamic change in muscle length",
+    "Detects the muscle tension",
+    "Detects the muscle stretch",
+    "Detects the muscle strength"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "1. Solutions: - Motor homunculus - Area controlling muscles for speech - Muscles of thumb | Increased precision of movements - fine motor activities Ref: CH 56, page no. 707. 2. Sensory homunculus - Lips (greatest area) - Face & thumb | Size of area of represented directly propoional to the number of specialized sensory receptors in the respective peripheral area of the body. Ref: Guyton and Hall Ed 13,CH 48, page no. 612.",
+  "explanationSummary": "There are two proprioceptors in a muscle: - Muscle spindle Golgi tendon organ - Situated in belly or muscle - Formed by intra-fusal fibres - Detects the length of muscle when muscle is stationary - Detect rate of change of length - Present in tendon - Made up of tendon fibres - Detects the muscle tension. - Detects rate of change of tension.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Solutions: - Motor homunculus - Area controlling muscles for speech - Muscles of thumb | Increased precision of movements - fine motor activities Ref: CH 56, page no.",
-      "Sensory homunculus - Lips (greatest area) - Face & thumb | Size of area of represented directly propoional to the number of specialized sensory receptors in the respective peripheral area of the body.",
-      "Ref: Guyton and Hall Ed 13,CH 48, page no."
+      "- Detects rate of change of tension."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

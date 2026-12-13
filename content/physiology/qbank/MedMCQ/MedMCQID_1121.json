@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1121",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old mine worker is brought to the emergency room with a suspected carbon monoxide poisoning. What will be expected in the blood ABG?",
+  "options": [
+    "PO2 normal, O2 saturation less with slightly decreased PCO2",
+    "PO2 less, O2 saturation normal",
+    "PO2 high, O2 saturation normal",
+    "PO2 less, O 2 saturation decreased"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "CO2 has 210 times more affinity to Hb than O2 so O2 saturation is less. PO2 is normal since dissolved O2 is normal.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "CO2 has 210 times more affinity to Hb than O2 so O2 saturation is less.",
+      "PO2 is normal since dissolved O2 is normal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

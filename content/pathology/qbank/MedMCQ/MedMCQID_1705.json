@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1705",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following disorders mimic each other",
+  "options": [
+    "Iron deficiency anemia and sickle cell anemia",
+    "Sickle cell anemia and Thalassemia",
+    "Thalassemia and Iron deficiency anemia",
+    "Iron deficiency anemia and vitamin B12 deficiency anemia."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Both present with microcytic hypochromic anemia. Mentzer index is used to diffeentiate between the two. It is less than 13 in Thalassemia. (MCV / RBC Count).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Both present with microcytic hypochromic anemia.",
+      "Mentzer index is used to diffeentiate between the two.",
+      "It is less than 13 in Thalassemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1197",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient has a systolic/diastolic blood pressure of 130/70 mmHg and a cardiac output of 5 L/min. What is his total peripheral resistance?",
+  "options": [
+    "18 mm Hg.min/L",
+    "20 mm Hg.min/L",
+    "22 mm Hg.min/L",
+    "0.5 L/min.mm Hg"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Flow=pressure difference/resistance. If central venous pressure is negligibly small compared to mean aerial pressure, we can calculate the peripheral resistance from the data given. The key in obtaining a correct answer is being able to determine mean aerial pressure from systolic pressure Ps and diastolic blood pressure PD. Because of the paicular shape of the pressure curve, this is not simply the arithmetic mean, but rather PD+1/3(Ps-PD), ie, 70+20=90 mm Hg Therefore, resistance+90 mm Hg/5 L/min=18 mm Hg.min/L",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Flow=pressure difference/resistance.",
+      "If central venous pressure is negligibly small compared to mean aerial pressure, we can calculate the peripheral resistance from the data given.",
+      "The key in obtaining a correct answer is being able to determine mean aerial pressure from systolic pressure Ps and diastolic blood pressure PD."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

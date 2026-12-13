@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_1244",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following instrument is not required to calculate the power of IOL?",
+  "options": [
+    "Amplitude scan",
+    "Keratometer",
+    "Pachymetry",
+    "Biometer"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Amplitude scan gives Axial length. Keratometer gives corneal curvature. Biometer is used to calculate the power of IOL. Axial length and corneal curvature are substituted in SRK formula for calculation of IOL. Pachymetry is used to calculate thickness of Cornea which is not used in SRK formula for calculation of IOL.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "Amplitude scan gives Axial length.",
+      "Keratometer gives corneal curvature.",
+      "Biometer is used to calculate the power of IOL."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

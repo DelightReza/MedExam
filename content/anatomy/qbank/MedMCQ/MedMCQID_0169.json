@@ -2,35 +2,38 @@
   "qid": "MedMCQID_ANATOMY_0169",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "g_i_t",
-  "topicName": "G.I.T",
+  "topicId": "urology",
+  "topicName": "Urology",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Pain relief in chronic pancreatitis can be obtained by destruction of",
+  "stem": "A 70-year-old man comes to casualty with urinary retention and back pain. Which investigation should be performed -",
   "options": [
-    "Celiac ganglia",
-    "Vagus nerve",
-    "Anterolateral column of spinal cord",
-    "None of the above"
+    "Serum acid phosphatase",
+    "Serum Calcium",
+    "Serum alkaline phosphatase",
+    "Serum electrophoresis"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Chronic pancreatitis Pain from the pancreas is carried in sympathetic fibres that traverse the Celiac ganglion, reach the sympathetic chain through the splanchnic nerves, and then ascend to the coex Celiac plexus nerve blocks performed either percutaneously or endoscopically have been employed to abolish this pain with inconsistent results Ref: Sabiston 20th edition Pgno :1534",
+  "explanationSummary": "pt. is suspected to have Ca Prostate as Prostatic Ca is the most common malignant tumor in men over 65 yrs. of age. Symptoms of Bladder outlet obstruction and back pains (due to bony metastasis in the pelvis & lumbar veebra) indicate towards prostate Ca. Serum acid phosphates is a tumor marker of prostate Ca. But now serum acid phosphates assay has been superseded by PSA assay (Prostate specific antigen). Prostate-specific antigen It is a glycoprotein produced only in the prostatic cells (both benign & malignant). It facilitates liquefaction of semen. It is neither sensitive nor specific for early prostate carcinoma (it is prostate specific and not prostate cancer specific), neveheless it gives some help in making a diagnosis. Normal serum level - less than 4 mg/ml 4 - 10 mg/ml - this range is common for both BHP and Ca.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "G.I.T",
+    "title": "Urology",
     "keyPoints": [
-      "Key answer: Celiac ganglia"
+      "is suspected to have Ca Prostate as Prostatic Ca is the most common malignant tumor in men over 65 yrs.",
+      "Symptoms of Bladder outlet obstruction and back pains (due to bony metastasis in the pelvis & lumbar veebra) indicate towards prostate Ca.",
+      "Serum acid phosphates is a tumor marker of prostate Ca."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

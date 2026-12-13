@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2836",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is the main cell involved in antibody-dependent cell-mediated cytotoxicity (ADCC)?",
+  "options": [
+    "Natural killer cells",
+    "CD 4+ T cells",
+    "Cytotoxic T lymphocytes",
+    "B lymphocytes"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "NK cells bind to antibody-coated cells by Fc receptors and destroy these cells. This process is called antibody-dependent cell-mediated cytotoxicity (ADCC). It was first described as a function of NK cells, which use their Fc receptor, FcgRIII, to bind to antibody-coated cells. FcgRIII/CD16 is a low-affinity receptor that binds clustered IgG molecules displayed on cell surfaces but does not bind circulating monomeric IgG. Therefore, ADCC occurs only when the target cell is coated with antibody molecules. Engagement of FcgRIII by antibody-coated target cells activates the NK cells to synthesize and secrete cytokines such as IFN-g as well as to discharge the contents of their granules, which mediate the killing functions of this cell type. NK cells are the major cell type that carries out antibody-dependent cellular cytotoxicity (ADCC).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "NK cells bind to antibody-coated cells by Fc receptors and destroy these cells.",
+      "This process is called antibody-dependent cell-mediated cytotoxicity (ADCC).",
+      "It was first described as a function of NK cells, which use their Fc receptor, FcgRIII, to bind to antibody-coated cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,35 +2,32 @@
   "qid": "MedMCQID_RADIOLOGY_0089",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Radiolucent periapical lesions have the following except",
+  "stem": "Best imaging study for the earliest diagnosis of cerebral infarct-",
   "options": [
-    "Absence of lamina dura",
-    "Hanging drop of oil effect",
-    "Opaque diffuse appearance",
-    "No movement on cone shift"
+    "FLAIR MRI",
+    "Non-contrast CT",
+    "CECT",
+    "Diffusion-weighted MRI"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The features of periapical inflammatory lesions vary depending on the time course of the lesion. More chronic lesions may show lytic (radiolucent) or sclerotic (radiopaque) changes, or both. The lamina dura around the apex of the tooth usually is lost. In most instances, the periphery of periapical inflammatory lesions is ill defined, showing a gradual transition from the surrounding normal trabecular pattern into the abnormal bone pattern of the lesion. In chronic cases, the new bone formation may result in a very dense sclerotic region of bone, obscuring individual trabeculae. Oral radiology ; White and Pharaoh 7th edition page no 316-317",
+  "explanationSummary": "Diffusion-weighted MRIDiffusion-weighted MRI detects cytotoxic edema in just a few hours of infarction.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "The features of periapical inflammatory lesions vary depending on the time course of the lesion.",
-      "More chronic lesions may show lytic (radiolucent) or sclerotic (radiopaque) changes, or both.",
-      "The lamina dura around the apex of the tooth usually is lost."
+      "Diffusion-weighted MRIDiffusion-weighted MRI detects cytotoxic edema in just a few hours of infarction."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

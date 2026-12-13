@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4004",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 75-year-old female with a long history of cigarette smoking is found to have a small tumor at the periphery of her right upper lobe. Initially, the tumor was believed to be a Stage I carcinoma (T1 NO MO), but after surgery it is found to be Stage II (T1 N1 MO). What is found at surgery that changed the staging?",
+  "options": [
+    "Involvement of the chest wall",
+    "Positive bronchial lymph nodes",
+    "Small cell histology",
+    "Tumor at the carina"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Although it is nearly impossible to memorize the staging rules for all the different kinds of tumors, there are several basic principles common to all. The TNM stage of a tumor is determined by the tumor size and extent (T for tumor), lymph node involvement (N for nodes), and metastasis (M for metastasis). N0 always means no lymph nodes are involved. An NI lesion has positive nodes, and only 2nd choice, positive bronchial lymph nodes, changes the patient's nodal status. Involvement of the chest wall is a feature of tumor size and extent-thus, it is a component of the T in TNM-staging. T2 lesions involve the chest wall. Histological features of the tumor, such as small cell morphology are not considered in tumor stage, but rather in tumor grade. Small cell tumors are considered high-grade carcinomas.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Although it is nearly impossible to memorize the staging rules for all the different kinds of tumors, there are several basic principles common to all.",
+      "The TNM stage of a tumor is determined by the tumor size and extent (T for tumor), lymph node involvement (N for nodes), and metastasis (M for metastasis).",
+      "N0 always means no lymph nodes are involved."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

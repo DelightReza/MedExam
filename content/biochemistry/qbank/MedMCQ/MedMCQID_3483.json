@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3483",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "structure_and_function_of_protein",
+  "topicName": "Structure and function of protein",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The nucleotide triplet CTC in the sixth position of the l3-chain in DNA forms the complementary nucleotide on (mRNA) that codes for glutamic acid. A point mutation on the l3-chain resulting in the nucleotide triplet CAC forms a complementary nucleotide on mRNA that codes for valine. In sickle cell anemia, you would expect the complementary nucleotide triplet on mRNA from 5&; to 3&; to read",
+  "options": [
+    "GAG",
+    "CTC",
+    "GTG",
+    "GUG"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Note that by changing the CTC triplet to a CAC, the messenger RNA (mRNA) changes from GAG, which normally codes for glutamic acid in the sixth position of the -chain of hemoglobin, to GUG, which now codes for valine. This point mutation of a single base pair is responsible for sickle cell anemia. Ref : Biochemistry by U. Satyanarayana 3rd edition Pgno : 202,203",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Structure and function of protein",
+    "keyPoints": [
+      "This point mutation of a single base pair is responsible for sickle cell anemia.",
+      "Satyanarayana 3rd edition Pgno : 202,203"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

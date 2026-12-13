@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1279",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "flow_volume_curve_spirometry_and_dlco",
+  "topicName": "Flow Volume curve, Spirometry and DLCO",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with breathlessness. He has bilateral basal crepitations, lung function tests reveal a decrease in total lung capacity (TLC) and vital capacity (VC) with normal FEV1 /FVC ratio. What is the most likely diagnosis?",
+  "options": [
+    "Chronic bronchitis",
+    "Idiopathic pulmonary fibrosis",
+    "Cystic fibrosis",
+    "Allergic bronchopulmonary aspergillosis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The presence of reduced TLC & VC points to Restrictive pattern and is confirmed by normal FEV1/FVC ratio. Cystic fibrosis & Chronic Bronchitis leads to Obstructive airway disease. ABPA causes central bronchiectasis and is a suppurative lung disease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Flow Volume curve, Spirometry and DLCO",
+    "keyPoints": [
+      "The presence of reduced TLC & VC points to Restrictive pattern and is confirmed by normal FEV1/FVC ratio.",
+      "Cystic fibrosis & Chronic Bronchitis leads to Obstructive airway disease.",
+      "ABPA causes central bronchiectasis and is a suppurative lung disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

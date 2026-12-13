@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2218",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals In Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hounsfield number for water is-",
+  "options": [
+    "0",
+    "100",
+    "-100",
+    "-80"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "0 * Water is arbitrarily assigned a value of zero (0) Hounsfield units (HU).Hounsfield's number (CT number)* Hounsfield's contribution is memorialized in the Hounsfield scale, which is used to measure the X-ray attenuation in CT scanning.* The basic parameter in a CT image is CT number. The CT number is defined with respect to water X-ray absorption and is dependent on absorption / attenuation coefficient.* When an X-ray beam (used in CT) passes through the body, there is a logarithmic attenuation of its intensity over distance. A measurement of the intensity of the exiting beam is known as the linear attenuation coefficient when the attenuation thickness is 1 cm. The linear attenuation coefficient is related to the absorption in the material. This depends upon the energy of the X-ray beam and the type of material being irradiated.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals In Radiology",
+    "keyPoints": [
+      "A measurement of the intensity of the exiting beam is known as the linear attenuation coefficient when the attenuation thickness is 1 cm.",
+      "The linear attenuation coefficient is related to the absorption in the material.",
+      "This depends upon the energy of the X-ray beam and the type of material being irradiated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

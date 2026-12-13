@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0773",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "urinary_tract",
+  "topicName": "Urinary tract",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "ENaC mutation is associated with",
+  "options": [
+    "Liddle syndrome",
+    "Gordon syndrome",
+    "Baer syndrome",
+    "Giltleman syndrome"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ENac (Epithelial sodium channel)*ENac is a sodium transpo channel that is produced in the apical surface of all exocrine epithelial cells (All tracts and ducts)*The channel absorbs sodium from the luminal secretions and sent it back to the circulation thus maintaining the sodium level in blood and hence normal blood pressure.*Mutation of this ENaC channel will cause loss of sodium through luminal secretions and causes hyponatremia and hypovolemia. This in turn stimulates Renin angiotensin system causing hypeension through aldosterone. This condition is called \"Liddle syndrome\"*ENac is downregulated by CFTR gene in normal individuals. In cystic fibrosis, loss of CFTR causes increased expression of ENaC in all the tracts and ducts except sweat ducts.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Urinary tract",
+    "keyPoints": [
+      "This in turn stimulates Renin angiotensin system causing hypeension through aldosterone.",
+      "This condition is called \"Liddle syndrome\"*ENac is downregulated by CFTR gene in normal individuals.",
+      "In cystic fibrosis, loss of CFTR causes increased expression of ENaC in all the tracts and ducts except sweat ducts."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

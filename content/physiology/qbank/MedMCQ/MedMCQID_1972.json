@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1972",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Falsely prolonged QT interval may be a feature of which one of the following conditions?",
+  "options": [
+    "Hypokalemia",
+    "Hyperkalemia",
+    "Hypocalcemia",
+    "Hypercalcemia"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Hypokalemia (plasma K+ ~ 3.5 mEq/L) causes a widened concentration gradient for K+ (inside & outside). This results in altered repolarization of ventricles and there would be prominent U wave now, which will immediately follow the T wave. The actual QT interval remains normal (~ 0.4 sec); however, the U wave is erroneously considered a pa of the T wave, and a falsely prolonged QT interval of 0.6 sec is measured.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "Hypokalemia (plasma K+ ~ 3.5 mEq/L) causes a widened concentration gradient for K+ (inside & outside).",
+      "This results in altered repolarization of ventricles and there would be prominent U wave now, which will immediately follow the T wave.",
+      "The actual QT interval remains normal (~ 0.4 sec); however, the U wave is erroneously considered a pa of the T wave, and a falsely prolonged QT interval of 0.6 sec is measured."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

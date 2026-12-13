@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_6481",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A young man weighing 65 kg was admitted to the hospital with severe burns in a severe catabolic state. An individual in this state requires 40 kcal per kg body weight per day and 2 gms of protein/kg body weight/day. This young man was given a solution containing 20% glucose and 4.25% protein. If 3000 ml of solution is infused per day -",
+  "options": [
+    "The patient would not be getting sufficient protein",
+    "The calories supplied would be inadequate",
+    "Both protein and calories would be adequate",
+    "Too much protein is being infused"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Let's see the amount of calories and proteins supplied by the infused solution. First the calories Note here that the calories are calculated by catabolism of glucose, not proteins. (Proteins are given for anabolic processes of the body, it's not meant for catabolic production of energy). So calories are produced from 20% glucose in 3000 ml of solution. Percentage of glucose in solution → 20% Amount of glucose in 3000 ml → 3000 x 20/100 = 600 gms. 1 gm of Glucose on catabolism produces → 4.2 kcal. 600 gms of glucose would produce → 600 x 4.2 = 2520 kcal. Now the amount of protein provided by the solution. Percentage of protein in fluid 4.25% Percentage of protein in 3000 ml of fluid → 3000 x (4.25/100)=127.5 gm Now, let's find out the amount of calories and proteins required by the patient per day.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Let's see the amount of calories and proteins supplied by the infused solution.",
+      "First the calories Note here that the calories are calculated by catabolism of glucose, not proteins.",
+      "(Proteins are given for anabolic processes of the body, it's not meant for catabolic production of energy)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

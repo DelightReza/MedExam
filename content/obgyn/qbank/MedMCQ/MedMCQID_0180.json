@@ -2,34 +2,35 @@
   "qid": "MedMCQID_OBGYN_0180",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "all_india_exam",
-  "topicName": "All India exam",
+  "topicId": "general_obstetrics",
+  "topicName": "General obstetrics",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which is true regarding Savage syndrome?",
+  "stem": "The germinal cell layer surrounding the oocyte before ovulation is known as :",
   "options": [
-    "Receptor defect to gonadotrophic hormones",
-    "Sho stature",
-    "Ovaries do not contain follicles",
-    "FSH is normal"
+    "Zona pellucida",
+    "Zona reticularis",
+    "Cumulous oophorus",
+    "Zona glomerulosa"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In Savage syndrome, there is receptor defect to gonadotrophic hormones. The clinical features resemble autoimmune disease. Height is normal. The ovaries contain follicles. FSH is raised. Ref: Shaw's Textbook of Gynaecology, 18th edition, p286",
+  "explanationSummary": "In one area , the granulosa cells are collected together to form a projection into the cavity of graffian follicle. This projection is referred to as the discus proligerus or cumulus oophorus. The ovum itself lies within it.With the exception of area around the discus, the peripheral granulosa cells form a layer only a few cells in thickness.,whereas at the discus the cells are between 12 and 20 layers thick. Reference: Shaw's Textbook of Obstetrics 15th edition page 28",
   "distractorExclusions": [],
   "pearl": {
-    "title": "All India exam",
+    "title": "General obstetrics",
     "keyPoints": [
-      "In Savage syndrome, there is receptor defect to gonadotrophic hormones.",
-      "The clinical features resemble autoimmune disease.",
-      "The ovaries contain follicles."
+      "In one area , the granulosa cells are collected together to form a projection into the cavity of graffian follicle.",
+      "This projection is referred to as the discus proligerus or cumulus oophorus.",
+      "Reference: Shaw's Textbook of Obstetrics 15th edition page 28"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4084",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A phenotypically normal woman underwent a karyotype analysis for difficulties in conceiving. She was found to contain three Barr bodies, but no translocations or large deletions. Her karyotype would be best represented by which one of the following?",
+  "options": [
+    "48 XXXXY",
+    "46 XX",
+    "48 XXXX",
+    "48 XXXY"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "If the woman is expressing three Barr bodies, then she has four X chromosomes per cell, three of which have been inactivated. This would give her a total of 48 chromosomes, and four of those would be X chromosomes, for a karyotype of 48 XXXX. Any karyotype with a Y chromosome would be a male.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "If the woman is expressing three Barr bodies, then she has four X chromosomes per cell, three of which have been inactivated.",
+      "This would give her a total of 48 chromosomes, and four of those would be X chromosomes, for a karyotype of 48 XXXX.",
+      "Any karyotype with a Y chromosome would be a male."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1961",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "immunology",
+  "topicName": "Immunology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Relative to the primary immunological response, secondary and later booster responses to a given hapten-protein complex can be associated with which one of the following?",
+  "options": [
+    "Lower titers of antibody",
+    "Increased antibody affinity for the hapten",
+    "Decreased antibody avidity for the original hapten-protein complex",
+    "Maintenance of the same subclass, or idiotype, of antibody produced"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "With repeated immunization, higher titers of all antibodies are observed, and, as priming is repeated, the immune response recruits B cells of progressively greater affinity. The affinity of antibody for a hapten-protein complex rises, cross-reactivity also rises, and the response becomes wider in specificity. As the number of antigenic sites detected per reacting particle increases, the avidity increases. In addition to shifts in the class of immunoglobulin synthesized in response to an antigen (IgM to IgG), shifts also may occur in the idiotype of antibody.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunology",
+    "keyPoints": [
+      "With repeated immunization, higher titers of all antibodies are observed, and, as priming is repeated, the immune response recruits B cells of progressively greater affinity.",
+      "The affinity of antibody for a hapten-protein complex rises, cross-reactivity also rises, and the response becomes wider in specificity.",
+      "As the number of antigenic sites detected per reacting particle increases, the avidity increases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PATHOLOGY_0080",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
@@ -11,23 +11,24 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Which of the following is a negative acute phase reactant?",
+  "stem": "Which of the following is the most consistent feature of rapidly progressing glomerulonephritis (RPGN)?",
   "options": [
-    "Ferritin",
-    "Haptoglobin",
-    "Albumin",
-    "reactive protein"
+    "Crescent formation",
+    "Mesangial cell proliferation",
+    "IgAdeposition",
+    "Loss offoot processes"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. AlbuminAlbumin is a negative acute phase reactant whereas ferritin, CRP and haptoglobin are positive phase reactants.\"The serum levels of most proteins either increase or decrease during the acute phase response. Serum proteins that decrease levels during inflammation are called negative acute phase reactants.C-reactive protein, fibrinogen, protein S, and fibronectin are examples of positive acute phase reactants.Positive Acute Phase ReactantsC-reactive protein (CRP)Serum amyloid AHaptoglobinCeruloplasminalpha 2-Macroglobulinalpha l-Acid glycoproteinFibrinogenComplement (C3, C4)",
+  "explanationSummary": "Crescent formationRapidly Progressive (Crescentic) Glomerulonephritis:Most common histologic - Presence of crescents in most glomeruli (crescentic glomerulonephritis).Crescents:Produced by proliferation of parietal cells & infiltration of monocytes & macrophages.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Albumin"
+      "Key answer: Crescent formation"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

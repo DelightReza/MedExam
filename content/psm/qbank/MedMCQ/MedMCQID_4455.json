@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4455",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A doctor order 6 tests for SLE. Which of the follo wing is needed for inference?",
+  "options": [
+    "Incidence of SLE and predictivity of each test",
+    "Prior probability of SLE, sensitivity and specificity of test",
+    "Incidence and prevalence of SLE",
+    "Relative risk of SLE in the patient"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "• Post-test probability of a disease in a population (PTP) IS SAME AS PPV • Pre-test probability of a disease in a population (pTP) IS SAME AS Prevalence",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "• Post-test probability of a disease in a population (PTP) IS SAME AS PPV • Pre-test probability of a disease in a population (pTP) IS SAME AS Prevalence"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

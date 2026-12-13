@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3967",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_3",
+  "topicName": "Respiratory System Pa 3",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Administration of which of the following will allete respiratory depression caused by opioids, without blocking their analgesic effect?",
+  "options": [
+    "Kappa-opioid antagonist",
+    "Delta-opioid antagonist",
+    "5-HT agonist",
+    "Adrenergic agonist"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Neurons in the pre-Botzinger complex (medulla) are said to be the pacemaker cells for spontaneous breathing. There are NK1 receptors (for neurokinin 1) and mu-opioid receptors on these neurons. Substance P is known to stimulate these neurons (and hence stimulate respiration; opioids inhibit respiration their action on the mu-receptors. Depression of respiration becomes a limitation for the use of opioids in the management of pain. (mu-receptor antagonist would block the effect of respiratory depression, but it will also block the analgesic effect of opioids.) 5-HT4 receptors have been shown to be present on the Pre-Botzinger neurons. Treatment with 5-HT4 agonists will block the respiratory depressant effect of opioids, without inhibiting their analgesic effect.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 3",
+    "keyPoints": [
+      "Neurons in the pre-Botzinger complex (medulla) are said to be the pacemaker cells for spontaneous breathing.",
+      "There are NK1 receptors (for neurokinin 1) and mu-opioid receptors on these neurons.",
+      "Substance P is known to stimulate these neurons (and hence stimulate respiration; opioids inhibit respiration their action on the mu-receptors."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0487",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "nervous_system",
+  "topicName": "Nervous system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The myocardial contraction is stimulated by",
+  "options": [
+    "Influx of Ca++ ions",
+    "Influx of Na ions",
+    "Efflux of K ions",
+    "Efflux of Na ions"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The initial depolarisation is due to Na+ influx through rapidly opening Na+channels. The inactivation of Na+ channels contributes to rapid repolarization phase. Ca2+ influx through more slowly opening Ca2+ channels produces plateau phase, and depolarization is due to net K+ efflux through multiple types of K+ channels. Ref: Ganong&;s review of medical physiology; 23rd edition; pg:491.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nervous system",
+    "keyPoints": [
+      "The initial depolarisation is due to Na+ influx through rapidly opening Na+channels.",
+      "The inactivation of Na+ channels contributes to rapid repolarization phase.",
+      "Ca2+ influx through more slowly opening Ca2+ channels produces plateau phase, and depolarization is due to net K+ efflux through multiple types of K+ channels."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

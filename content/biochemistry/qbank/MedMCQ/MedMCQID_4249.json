@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4249",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient has total cholesterol 300, TG 150, and HDL 25. What would be the LDL value? (All values in mg/dL)",
+  "options": [
+    "245",
+    "125",
+    "55",
+    "35"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "245According to Friedewald's equation to calculate LDL-CLDLC=TC-HDLC-TG/5=300-25-150/5=245Also remember VLDL-C=TG/5",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "245According to Friedewald's equation to calculate LDL-CLDLC=TC-HDLC-TG/5=300-25-150/5=245Also remember VLDL-C=TG/5"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

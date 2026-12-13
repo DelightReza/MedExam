@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3623",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Total cholesterol level = a+ b (calorie intake) + c (physical activity) + d (body mass index); is an example of -",
+  "options": [
+    "Simple linear regression",
+    "Simple curvilinear regression",
+    "Multiple linear regression",
+    "Multiple logistic regression"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Multiple linear regression o The total cholesterol level in the given question is shown to depend on several (multiple) independent variables viz. calorie intake, physical activity and body mass index. It is thus an example of multiple regression. Also the relationship depicted in the equation is not logarithmic (log) but linear and hence multiple linear regression is the answer here. Note ? o Now you have read about both correlation and regression. Here I am explaining the difference between two in brief. o While correlation indicates the degree (strength) of association between two variables, regression does quantification of this relationship i.e. regression indicates the nature of the relationship Algebraically.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Multiple linear regression o The total cholesterol level in the given question is shown to depend on several (multiple) independent variables viz.",
+      "calorie intake, physical activity and body mass index.",
+      "It is thus an example of multiple regression."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,33 +2,34 @@
   "qid": "MedMCQID_MICROBIOLOGY_0020",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "A young male complains of burning sensation upon urination and a purulent urethral discharge. Gram stain of the specimen shows pus cells with Gram negative diplococci. What is not true about the organism?",
+  "stem": "A 22 years old male presented with history of fever, sore throat and enlarged neck lymph nodes. He was ordered a Paul-Bunnell test with a suspicion of Infectious mononucleosis. What is the immunological basis behind the use of this test?",
   "options": [
-    "Pili is a virulence factor",
-    "Intracellular obligate",
-    "Show twitching motility",
-    "It is both catalase and oxidase positive"
+    "Heterophile antibody test",
+    "Complement mediated agglutination reaction",
+    "Homophile antibody test",
+    "Latex agglutination test"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The picture depicts Neisseria gonorrhea which have pili as a virulence factor and are both catalase and oxidase positive and show slow twitching (false kind of motility) But are not strict intracellular aerobes.it could be extracellular.",
+  "explanationSummary": "Answer- A. Heterophile antibody testEpstein-Bat virus (EBV) infection includes specific antibodies to EBV and various unrelated non-EBV heterophile antibodies. These heterophile antibodies reuct to antigens from animal RBCs. Sheep RBCs agglutinate in the presence of heterophile antibodies and are the basis for the Paul-Butrnell test.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Key answer: Intracellular obligate"
+      "Heterophile antibody testEpstein-Bat virus (EBV) infection includes specific antibodies to EBV and various unrelated non-EBV heterophile antibodies.",
+      "These heterophile antibodies reuct to antigens from animal RBCs.",
+      "Sheep RBCs agglutinate in the presence of heterophile antibodies and are the basis for the Paul-Butrnell test."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

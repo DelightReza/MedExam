@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0011",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Patient's cross infection with bite block of orthopantamograph machine is prevented by",
+  "stem": "Empty Thecal sac sign in:",
   "options": [
-    "Cover with autoclaved cloth with each use",
-    "Using disposable bite blocks",
-    "Clean with 5.25% sodium hypochlorite in each patient",
-    "Cover with impervious barrier"
+    "Arachnoiditis",
+    "Tethered Cord syndrome",
+    "Veebral osteomyelitis",
+    "Discitis"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Panoramic and cephalometric equipment should receive the same maintenance for decontamination and disinfection as other equipment. Panoramic bite-blocks, chin rest, and patient handgrips should be cleaned with detergent-iodine disinfectant and covered with a plastic bag. Disposable bite-blocks may be used. The head-positioning guides, control panel, and exposure switch should be carefully wiped with a paper towel that is well moistened with disinfectant. Note: disposable bite-blocks are the preferred method, although they may not be cost effective. Oral radiology ; White and Pharaoh 7th edition page no: 256",
+  "explanationSummary": "* Arachnoiditis is chronic inflammation of meninges and can occur after intrathecal injection of contrast agent, infections, drugs leading to nerve root getting adhered into peripheral meninges giving the appearance of EMPTY THECAL SAC sign on T2 weighted MRI * Tethered Cord Syndrome is when the spinal cord extends below the elbow level due to lipoma of Filum terminal or post op scarring/ adhesions that prevent spinal cord from ascending upward and it remains below L2 level.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Panoramic and cephalometric equipment should receive the same maintenance for decontamination and disinfection as other equipment.",
-      "Panoramic bite-blocks, chin rest, and patient handgrips should be cleaned with detergent-iodine disinfectant and covered with a plastic bag.",
-      "Disposable bite-blocks may be used."
+      "Key answer: Arachnoiditis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

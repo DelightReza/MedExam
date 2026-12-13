@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0877",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "While calculating the incubation period for measles in a group of 25 kids, standard detion is 2 and the mean incubation period is 8 days, calculate Standard error.",
+  "options": [
+    "0.4",
+    "1",
+    "2",
+    "0.5"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "STANDARD ERROR OF MEAN (SEMEAN) SEmean is the measure of difference between sample and population mean values whatever be the sampling procedure or the care taken while selecting sample, the sample estimates (statistics) will differ from population values (parameters) * SE is a 'measure of chance variation', and IT DOES NOT mean an error or mistake. In the given question, n =25 kids, Standard detion (s) = 2, Mean incubation period (u) = 8 days, * Thus, standard error = 2/5 = 0.4",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "In the given question, n =25 kids, Standard detion (s) = 2, Mean incubation period (u) = 8 days, * Thus, standard error = 2/5 = 0.4"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

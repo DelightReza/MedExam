@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3277",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In terms of the leads \"looking at\" the hea walls, which of the following is an odd one out?",
+  "options": [
+    "Lead II",
+    "Lead III",
+    "Lead aVL",
+    "Lead aVF"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Leads II, III, and aVF are called \"inferior leads\". These leads have their positive (or exploring) electrode on the foot. These 3 leads look to the hea from below; i.e., they are directly looking at the inferior wall of the hea. Any ECG changes in these 3 leads will be reflective of pathology of the inferior wall (e.g., inferior wall MI). avL looks at the hea from left side, hence it is the odd one out.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "Leads II, III, and aVF are called \"inferior leads\".",
+      "These leads have their positive (or exploring) electrode on the foot.",
+      "These 3 leads look to the hea from below; i.e., they are directly looking at the inferior wall of the hea."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

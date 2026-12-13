@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8298",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "stroke_and_tia",
+  "topicName": "Stroke and TIA",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hemiparesis is not seen with?",
+  "options": [
+    "Posterior inferior cerebellar aery stroke",
+    "Middle cerebral aery stroke",
+    "Posterior cerebral aery stroke",
+    "Anterior spinal aery stroke"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "PICA supplies the lateral pa of the medulla and spares the coicospinal pathway. Hence no hemiparesis is seen. MCA occlusion will damage motor coex leading to hemiplegia. PCA occlusion will damage coicospinal pathway traveling midbrain. Coicospinal pathway traverses the medial pa of medulla which is supplied by the anterior spinal aery.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Stroke and TIA",
+    "keyPoints": [
+      "PICA supplies the lateral pa of the medulla and spares the coicospinal pathway.",
+      "Hence no hemiparesis is seen.",
+      "MCA occlusion will damage motor coex leading to hemiplegia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

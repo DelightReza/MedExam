@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_9398",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In tetany the increased membrane excitability is caused by:",
+  "options": [
+    "Decreased release of inhibitory neurotransmitter from nerve terminals",
+    "Depolarization of the nerve and muscle membranes",
+    "Spontaneous release of calcium from the sarcoplasmic reticulum",
+    "Activation of sodium channels at more negative membrane potentials"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Membrane excitability is related to the ease with which depolarization opens Na+ channels. The opening of the Na+ channel in response to depolarization is, in pa, related to the extracellular Ca2+ concentration; the lower the extracellular Ca2+ concentration, the easier it is for Na + channels to open when the membrane depolarizes. Hyperventilation (lowering aerial CO2 tension) decreases extracellular Ca+ concentration by increasing aerial pH. When pH rises, H+ is released from plasma proteins in exchange for Ca and ionized Ca+ concentration decreases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Membrane excitability is related to the ease with which depolarization opens Na+ channels.",
+      "Hyperventilation (lowering aerial CO2 tension) decreases extracellular Ca+ concentration by increasing aerial pH.",
+      "When pH rises, H+ is released from plasma proteins in exchange for Ca and ionized Ca+ concentration decreases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

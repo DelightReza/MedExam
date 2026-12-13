@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4621",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Serial interval is a measure of",
+  "options": [
+    "Sensitivity",
+    "Specificity",
+    "Incubation period",
+    "Positive predictive value"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The gap in time between the onset of primary case and the secondary case is known as serial interval. By collecting information of the whole series of onset, we get a distribution of secondary cases from which we can guess the incubation period. Ref: 25th edition, Park's Textbook of Preventive and Social Medicine, Page no. 108",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "The gap in time between the onset of primary case and the secondary case is known as serial interval.",
+      "By collecting information of the whole series of onset, we get a distribution of secondary cases from which we can guess the incubation period.",
+      "Ref: 25th edition, Park's Textbook of Preventive and Social Medicine, Page no."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

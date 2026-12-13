@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5365",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "replication",
+  "topicName": "Replication",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cell is placed in a medium containing radioactively labelled thymidine. After the cells undergo replication 3 times, what percentage of the cells will have both strands of DNA labelled?",
+  "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Keep in mind that question asks about cells with label on both strands. Question is based on the Meselson & Stahl experiment. Due to semiconservative mode of replication, In each round of replication, one strand is old and one is synthesized new in newly replicated DNA (see fig below). Red strand represents the labeled strand.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Replication",
+    "keyPoints": [
+      "Keep in mind that question asks about cells with label on both strands.",
+      "Question is based on the Meselson & Stahl experiment.",
+      "Due to semiconservative mode of replication, In each round of replication, one strand is old and one is synthesized new in newly replicated DNA (see fig below)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

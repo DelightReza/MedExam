@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5098",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Microcytotoxicity is used for -",
+  "options": [
+    "Tissue typing",
+    "Drug allergy",
+    "Infection susceptibility",
+    "Substance toxicity"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Tissue typing A micro-cytotoxicity assay, utilizes serum with known anti-HLA antibodies that recognize paicular HLA loci (HLA-A, HLA-B, HLA-C, HLA-DP, HLA-DQ, HLA-DR) in order to match genetically similar individuals in hopes of performing a tissue transplantation.In this technique a donor's blood cells are MHC typed by mixing them with serum containing the anti-HLA antibodies. If the antibodies recognize their epitope on the MHC then complement activation occurs and the cell will be osmotically lysed.Another technique of tissue typing, \"mixed leukocyte reaction\", is performed by culturing lymphocytes from the donor together with those from the recipient. It tests cell mediated response against the tumor cells.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "It tests cell mediated response against the tumor cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

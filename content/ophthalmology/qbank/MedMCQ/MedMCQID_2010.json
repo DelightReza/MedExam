@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_2010",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A middle-aged woman comes to her physician's office with complaints of visual difficulties. A review of systems and physical examination are unremarkable except for her eye exam. When a light is shined in her right eye, there is no pupillary response in either eye. However, upon shining a light in her left eye, both ipsilateral and contralateral pupillary responses are apparent. Her extraocular movements are intact. What is the MOST likely location of her lesion?",
+  "options": [
+    "Oculomotor nerve, left side",
+    "Oculomotor nerve, right side",
+    "Optic nerve, left side",
+    "Optic nerve, right side"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This woman has a \"Marcus-Gunn pupil,\" with a defect in the afferent pathway of the optic nerve (in this case on the right side). Recall that the afferent limb of the pupillary light reflex is the optic nerve (CN II); the efferent limb is the oculomotor nerve (CN III; parasympathetic fibers). When light is shined into her right eye, because her right optic nerve is not functioning properly, the light signal is not transmitted to the CNS, resulting in no pupillary response. As light is shined into her left eye, the left optic nerve transmits the signal to the CNS, which then sends an outbound signal through both the right and left oculomotor nerves to cause pupillary constriction in both eyes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "This woman has a \"Marcus-Gunn pupil,\" with a defect in the afferent pathway of the optic nerve (in this case on the right side).",
+      "Recall that the afferent limb of the pupillary light reflex is the optic nerve (CN II); the efferent limb is the oculomotor nerve (CN III; parasympathetic fibers).",
+      "When light is shined into her right eye, because her right optic nerve is not functioning properly, the light signal is not transmitted to the CNS, resulting in no pupillary response."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

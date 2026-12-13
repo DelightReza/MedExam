@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0248",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statement is TRUE about NPU (net protein utilization), used in protein quality assessment?",
+  "options": [
+    "It is the ratio of energy from protein to total energy in diet",
+    "It is the ratio between nitrogen retained by the body and total nitrogen intake multiplied by 100",
+    "It is the amount of one amino acid per gram of a protein divided by the amount of same amino acid per gram of egg protein",
+    "If the NPU is high the amount of protein requirement in diet is high"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Net Protein Utilization (NPU) is the ratio between nitrogen retained by the body and total nitrogen intake multiplied by 100. It is a product of digestibility coefficient and biological value divided by 100. It gives a more complete expression of protein quality than the amino acid score. In calculating protein quality, 1 gram of protein is assumed to be equivalent to 6.25 g of N. Ref: Park's Textbook of Preventive and Social medicine, 19th Edition, Page 503.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Net Protein Utilization (NPU) is the ratio between nitrogen retained by the body and total nitrogen intake multiplied by 100.",
+      "It is a product of digestibility coefficient and biological value divided by 100.",
+      "It gives a more complete expression of protein quality than the amino acid score."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

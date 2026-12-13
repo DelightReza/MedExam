@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1922",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Machine used noninvasively to monitor an external chest compression during cardiopulmonary resuscitation is ?",
+  "options": [
+    "Zoll AED - plus automatic external defibrillator",
+    "Zoll depth synchronizer",
+    "Zoll strength sensor",
+    "Zoll pA02 monitor"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Zoll automatic external defibrillator Monitor for chest compressions in cardio pulmonary resuscitation A novel monitor for the chest compressions is a device incorporated into the chest compression pad of the ZOLL AED - PLUS automatic external defeibrillator. The sternal compression pad located between the stick on defibrillating electrodes includes an accelerometer. The signal from this device is doubly integrated to produce a measure of compression depth monitored by the device. Auditory feedback can be provided to the rescuer if chest compression depth so monitored falls outside the recommended range. Such technical aids improve the efficacy of external chest compressions and thus the rescue of patients.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "The sternal compression pad located between the stick on defibrillating electrodes includes an accelerometer.",
+      "The signal from this device is doubly integrated to produce a measure of compression depth monitored by the device.",
+      "Auditory feedback can be provided to the rescuer if chest compression depth so monitored falls outside the recommended range."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

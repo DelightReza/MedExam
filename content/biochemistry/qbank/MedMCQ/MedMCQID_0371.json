@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0371",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Source of ATP in RBCs is -",
+  "options": [
+    "Glucose",
+    "Fatty acid",
+    "Aminoacid",
+    "Ketone body"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Glucose* RBCs don't have mitochondria* RBC membrane integrity is maintained by Na+K+ATPase. This pump pumps out 3 sodium ions and reciprocally pumps in 2 potassium ions. In other words, this pump helps in maintaining low sodium concentration within RBCs. Sodium accumulation is avoided, as sodium attracts water, cells swell and rupture. This pump needs ATP.* The required ATP is to be provided by anaerobic metabolism* The only pathway that provides ATP even in anaerobic conditions is glycolysis.* The only fuel which can be utilized in glycolysis is glucose.* Hence RBCs utilize glucose as their fuel through glycolysis.* This is principally why glycolytic enzyme defects present with hemolytic anemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "Glucose* RBCs don't have mitochondria* RBC membrane integrity is maintained by Na+K+ATPase.",
+      "This pump pumps out 3 sodium ions and reciprocally pumps in 2 potassium ions.",
+      "In other words, this pump helps in maintaining low sodium concentration within RBCs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

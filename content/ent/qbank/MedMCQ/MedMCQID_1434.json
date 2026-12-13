@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ENT_1434",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Tuning fork frequency used MOST commonly in the ENT clinic is likely to be which of the following?",
+  "options": [
+    "256 Hz",
+    "512 Hz",
+    "1024 Hz",
+    "2048 Hz"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ideally 3 frequencies are used 256 Hz, 512 Hz, and 1024 Hz. These three frequencies are used because they fall within speech frequency range. The most preferred and commonly used is 512 Hz since tuning forks of higher frequency have shoer decay time and those with lower frequency produce a sense of bone vibration. It is a frequency common in human speech.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "Ideally 3 frequencies are used 256 Hz, 512 Hz, and 1024 Hz.",
+      "These three frequencies are used because they fall within speech frequency range.",
+      "The most preferred and commonly used is 512 Hz since tuning forks of higher frequency have shoer decay time and those with lower frequency produce a sense of bone vibration."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

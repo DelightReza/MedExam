@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0183",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "respiration",
-  "topicName": "Respiration",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Curschmann spirals are found in",
+  "stem": "Pathological feature of pyogenic granuloma",
   "options": [
-    "Broncitis",
-    "Asthma",
-    "Bronchiectasis",
-    "Lung abscesses"
+    "Epitheloid cells",
+    "Cavernous hemangioma",
+    "Granulation tissue",
+    "Giant cells"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "(Asthma) (726- Robbins 7th) (485- 492- HM 5,h) (492- Basic pathology 8th)* Bronchial Asthma - Histologically the mucous plugs contain whorls of shed epithelium. Which give rise to the well known Curschmann spirals*, Numerous eosinophils and charcot Leyden crystals* are present* The other characteristic histologic findings of asthma collectively called \"airway remodeling\"* REID INDEX is the ratio between thickness of the submucosal mucous glands (i.e, hypertrophy and hyper plasia) in the cartilage containg large airway to that of the total bronchial wall seen in chronic bronchitis**",
+  "explanationSummary": "Pyogenic granulomas) are pedunculated masses usually found on the gingiva of children, young adults, and pregnant women. These lesions are richly vascular and typically are ulcerated, which gives them a red to purple color. In some cases, growth can be rapid and raise fear of a malignant neoplasm. However, histologic examination demonstrates a dense proliferation of immature vessels similar to that seen in granulation tissue. Pyogenic granulomas can regress, mature into dense fibrous masses, or develop into a peripheral ossifying fibroma. Complete surgical excision is definitive treatment. (Robbins basic pathology,9th edition,pg no.553)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Respiration",
+    "title": "Cardiovascular system",
     "keyPoints": [
-      "(Asthma) (726- Robbins 7th) (485- 492- HM 5,h) (492- Basic pathology 8th)* Bronchial Asthma - Histologically the mucous plugs contain whorls of shed epithelium."
+      "Pyogenic granulomas) are pedunculated masses usually found on the gingiva of children, young adults, and pregnant women.",
+      "These lesions are richly vascular and typically are ulcerated, which gives them a red to purple color.",
+      "In some cases, growth can be rapid and raise fear of a malignant neoplasm."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

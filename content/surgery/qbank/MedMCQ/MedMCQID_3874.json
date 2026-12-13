@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3874",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "breast",
+  "topicName": "Breast",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 53-year-old waitress inquiries about the implications of positive estrogen receptors (ER+) in an invasive carcinoma that is excised from her left breast.She should be informed of what?",
+  "options": [
+    "They are more often positive in patients under 50 years of age.",
+    "If the receptors are positive, antiestrogen therapy is not indicated.",
+    "If the receptors are positive, the prognosis is more unfavorable.",
+    "ER and progesterone receptor (PR) status should be determined in all cases of breast carcinoma."
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ER and PR status should be determined in all cases of breast carcinoma. Positive ER and PR are indicative of an improved outlook and likelihood of response with antiestrogen medication. PR+ do not predict negative ER status.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Breast",
+    "keyPoints": [
+      "ER and PR status should be determined in all cases of breast carcinoma.",
+      "Positive ER and PR are indicative of an improved outlook and likelihood of response with antiestrogen medication.",
+      "PR+ do not predict negative ER status."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

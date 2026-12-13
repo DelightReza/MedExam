@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5432",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "jipmer_2019",
+  "topicName": "JIPMER 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Rejection of True Null Hypothesis is known as:-",
+  "options": [
+    "Type II error",
+    "Type I error",
+    "Both",
+    "None"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ho true, Rejected - Type I error Ho false , Accepted - Type II error Ho true , accepted - No Error Ho false , rejected - No Error.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "JIPMER 2019",
+    "keyPoints": [
+      "Ho true, Rejected - Type I error Ho false , Accepted - Type II error Ho true , accepted - No Error Ho false , rejected - No Error."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

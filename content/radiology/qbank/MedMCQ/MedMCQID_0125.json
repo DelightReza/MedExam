@@ -2,34 +2,33 @@
   "qid": "MedMCQID_RADIOLOGY_0125",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "musculoskeletal_radiology",
-  "topicName": "Musculoskeletal Radiology",
+  "topicId": "endocrine_system",
+  "topicName": "Endocrine System",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "What could be the possible diagnosis as per the given X-ray?",
+  "stem": "ACRTI-RADS scan for thyroid nodule characteristics include all except:",
   "options": [
-    "Osgood schattler disease",
-    "Pellegrinl Stieda lesion",
-    "SLAP tear",
-    "Segond Fracture"
+    "Margin",
+    "Echogenicity",
+    "Vascularity",
+    "Shape"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Osgood-Schlatter disease(OSD)is a chronic fatigue injury due to repeated microtrauma at the patellar ligament inseion onto the tibial tuberosity, usually affecting boys between ages 10-15 years. Osgood-Schlatter disease is seen in active adolescents, especially those who jump and kick, which is why it is seen more frequently in boys. Clinically, patients present with pain and swelling over the tibial tuberosity exacerbated with exercise. Illustration of Osgood-Schlatter disease.",
+  "explanationSummary": "VascularityColl Radiol 2017 May, 14(5), Page 587-595ACR TI-RADS is a reporting system for thyroid nodules on ultrasound proposed by the American College of Radiology.It is based on the following characteristic of the lesion:CompositionEchogenicityShapeMarginEchogenic fociRecommendationsTR1: No FNAC requiredTR2: No FNAC requiredTR3: >=1.5 cm follow up, >=2.5 cm FNACFollow up: 1, 3 and 5 yearsTR4: >=1.0 cm follow up, >=1.5 cm FNACFollow up: 1,2,3 and 5 yearsTR5: >=0.5 cm follow up, >=1.0 cm FNACAnnual follow up for up to 5 years",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Musculoskeletal Radiology",
+    "title": "Endocrine System",
     "keyPoints": [
-      "Osgood-Schlatter disease(OSD)is a chronic fatigue injury due to repeated microtrauma at the patellar ligament inseion onto the tibial tuberosity, usually affecting boys between ages 10-15 years.",
-      "Osgood-Schlatter disease is seen in active adolescents, especially those who jump and kick, which is why it is seen more frequently in boys.",
-      "Clinically, patients present with pain and swelling over the tibial tuberosity exacerbated with exercise."
+      "Key answer: Vascularity"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

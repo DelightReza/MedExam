@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5830",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about chi-square test-",
+  "options": [
+    "Parametric test",
+    "Used for Gaussian distribution",
+    "Measure the strength of association",
+    "Used when there are more than 2 group"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Used when there are more than 2 group Chi-square test* It is a non-parametric test to measure the association between two or more qualitative variables, i.e. when observations are in proportions, percentage or fractions. It tests the significance of difference between two proportions. As with all non-parametric tests, it is used for non-Normal (non-Gaussian) distribution.* The chi square test has an added advantage. It can be applied to find association or relationship between two discrete attributes when there are more than two class orgroupsas happens in multinomial samples.* Studies often collect data on categorial (qualitative) variables that can be summarized as a series of counts. These counts are commonly arranged in a tubular format known as a contingency table.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Used when there are more than 2 group Chi-square test* It is a non-parametric test to measure the association between two or more qualitative variables, i.e.",
+      "when observations are in proportions, percentage or fractions.",
+      "It tests the significance of difference between two proportions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

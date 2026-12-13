@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OBGYN_0020",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A midwife at a PI-IC is monitoring pregnancy and maintaining the paograph of pregnancy progression. At how much cervical dilation should the paograph plotting be staed?",
+  "stem": "A 32 weeks pregnant female presented with labor pains and minimal vaginal discharge, on analysis of the cervicovaginal discharge showed presence of fetal fibronectin. What is the probable diagnosis?",
   "options": [
-    "4 cm",
-    "5 cm",
-    "6 cm",
-    "8 cm"
+    "Preterm labour",
+    "IUGR",
+    "IUD",
+    "Cervical infection"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. 4 cmPaograph recording is usually staed after a cervical dilation of 3 cm (not the 4 cm), i.e. the active stage of labor As 3 cm is not given in the option, we have to choose 4 cm.",
+  "explanationSummary": "Fibronectin is a glycoprotein that binds amnion and chorion to the decidua of uterus. Normally present in the cervicovaginal secretions before 22 weeks and after 37 weeks of pregnancy. Presence of Fibronectin (>50ng/ml) in between these weeks is suggestive of preterm labor. When the test is negative it reassures that delivery will not occur within next 7 days.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "4 cmPaograph recording is usually staed after a cervical dilation of 3 cm (not the 4 cm), i.e.",
-      "the active stage of labor As 3 cm is not given in the option, we have to choose 4 cm."
+      "Fibronectin is a glycoprotein that binds amnion and chorion to the decidua of uterus.",
+      "Normally present in the cervicovaginal secretions before 22 weeks and after 37 weeks of pregnancy.",
+      "Presence of Fibronectin (>50ng/ml) in between these weeks is suggestive of preterm labor."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

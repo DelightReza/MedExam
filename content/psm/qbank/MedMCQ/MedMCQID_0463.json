@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0463",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Sensitivity is a measure of",
+  "options": [
+    "True positive",
+    "False positive",
+    "True negative",
+    "False negative"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(A) True positive # Term Sensitivity was introduced by Yarushalmy in 1940s as a statistical index of diagnostic accuracy.> It has been defined as the ability of a test to identify correctly all those who have the disease, that is \"True positive\".> A 90% sensitivity means that 90% of the diseased people screened by the test will give a \"true positive\" result and remaining 10% a \"false negative\" result.> Sensitivity has been defined as the ability of a test to identify correctly all those who have the disease, that is \"true positive\".> Sensitivity: the ability of a test to identify correctly all those who have the disease, i.e. true positive ... a/a + c x 100> Specificity: The ability of a test to identify correctly those who do not have the disease i.e. true negative ...d/(b+d) x 100",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "a/a + c x 100> Specificity: The ability of a test to identify correctly those who do not have the disease i.e.",
+      "true negative ...d/(b+d) x 100"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

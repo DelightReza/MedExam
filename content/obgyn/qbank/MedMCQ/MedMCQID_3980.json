@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_3980",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "35 year old female patient Radha having children aged 5 and 6 years has history of amenorrhea and galactorrhea. Blood examination reveals increased prolactin. CT of head is likely to reveal:",
+  "options": [
+    "Pituitary adenoma",
+    "Craniopharyngioma",
+    "Sheehan's syndrome",
+    "Pinealoma"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Patient is presenting with amenorrhea; galactorrhea with raised prolactin levels. So lets rule out some of the options: Sheehan's Syndrome • In Sheehan's syndrome there is failure of lactation (due to ischemic necrosis of anterior pituitary) and not galactorrhea (so, option \"c\" ruled out). Pinealoma: • If you go through the list of causes of hyperprolactinemia given in Harrison 17th/ed p 2205; Table 333-8 - Pinealoma is not one of the causes. (as there is no reason for a pineal gland tumor to raise prolactin levels), ruling out option \"d\". That leaves us with 2 options: Pituitary adenoma and craniopharyngiorma: Both are pituitary tumors which can present with amenorrhea galactorrhea, and raised prolactin levels.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "Patient is presenting with amenorrhea; galactorrhea with raised prolactin levels.",
+      "Pinealoma: • If you go through the list of causes of hyperprolactinemia given in Harrison 17th/ed p 2205; Table 333-8 - Pinealoma is not one of the causes.",
+      "(as there is no reason for a pineal gland tumor to raise prolactin levels), ruling out option \"d\"."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

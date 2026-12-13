@@ -2,32 +2,35 @@
   "qid": "MedMCQID_OBGYN_0145",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "IV loading dose of MgSo4 prophylaxis in pre-eclampsia?",
+  "stem": "All are true about aneuploidy except:",
   "options": [
-    "8ml MgSo4+10ml of NS",
-    "10ml MgSo4+10ml of NS",
-    "8ml MgSo4+12ml of NS",
-    "12ml MgSo4+8 ml of NS"
+    "30% of trisomy 21 fetus die in utero",
+    "80% of trisomy 18 fetus die in uero",
+    "Occurrence of aneuploidy has no relation with the progression of mother's age",
+    "The recurrence risk for nondysjunctional aneuploidy is 1% higher"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "8ml MgSo4+12ml of NSDose: 4-5 g (diluted in 250 mL NS/D5W) IV in combination with either :Up to 10 g (10 mL of undiluted 50% solution) divided and administered IM into each buttock orAfter initial IV dose, 1-3 g/hr IV.MgSO4 is continued 24 hours after delivery to prevent postpaum eclampsia",
+  "explanationSummary": "Aneuploidy Each human cell consists of 23 pair of chromosomes i.e., the normal chromosome number is 46 Aneuploidy is a deviation from the normal number of 46 chromosome. Which could be be 47 or 45 chromosomes or it can be defined as state of having chromosome number that is not multiple of 23. Nondisjunction Nondisjunction is failure of paired homologus chromosomes to separate during the first meiotic division that leads to the production of gametes (ova and spermatozoa). Thus, some gametes receive two and other receive none of the involved pair. After the second meiotic division the resulting gametes will have 24 and 22 chromosomes respectively. Such gametes are aneuploid. Anaphase lag In anaphase lag, one homologus chromosome in meiosis or one chromatid in mitosis lags behind and is left out of the cell nucleus.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: 8ml MgSo4+12ml of NS"
+      "Aneuploidy Each human cell consists of 23 pair of chromosomes i.e., the normal chromosome number is 46 Aneuploidy is a deviation from the normal number of 46 chromosome.",
+      "Which could be be 47 or 45 chromosomes or it can be defined as state of having chromosome number that is not multiple of 23.",
+      "Nondisjunction Nondisjunction is failure of paired homologus chromosomes to separate during the first meiotic division that leads to the production of gametes (ova and spermatozoa)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

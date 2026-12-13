@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2206",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The most indicative test for prostate cancer is:",
+  "options": [
+    "A thorough digital rectal examination",
+    "Magnetic resonance imaging (MRI)",
+    "Excretory urography",
+    "Prostate-specific antigen"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "An elevated prostate-specific antigen level indicates prostate cancer, but it can be falsely elevated if done after the prostate gland is manipulated. Option A: A digital rectal examination should be done as part of the yearly screening, and then the antigen test is done if the digital exam suggests cancer. Option B: MRI is used in staging the cancer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "An elevated prostate-specific antigen level indicates prostate cancer, but it can be falsely elevated if done after the prostate gland is manipulated.",
+      "Option A: A digital rectal examination should be done as part of the yearly screening, and then the antigen test is done if the digital exam suggests cancer.",
+      "Option B: MRI is used in staging the cancer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

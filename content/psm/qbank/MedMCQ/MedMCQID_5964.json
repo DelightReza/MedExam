@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5964",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study revealed lesser incidence of carcinoma colon in pure vegetarians than non vegetarians by which it was concluded that (-carotene is protective against cancer. This may not be true because the vegetarian subjects may be consuming high fibre diet which is protective against cancer. This is an example of:",
+  "options": [
+    "Multifactorial causation",
+    "Causal association",
+    "Confounding factor",
+    "Common association"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Confounding factor In an epidemiological study, in addition to the exposures that the study is investigating, there may be other factors that is associated with the exosure and independently affects the risk of developing disease. If the prevalence of these other factors differ between groups being compared, they will disto the observed association between the disease and exposure under study. These distoing factors are called confounding factors or variables. In the study given, protective factor is being studied. But as high fibre content of vegeterian food is protective against CA colon. it can confound or disto the observed protective role of 13-carotene present in vegetarian food. Thus this is an example of confounding factor.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "If the prevalence of these other factors differ between groups being compared, they will disto the observed association between the disease and exposure under study.",
+      "These distoing factors are called confounding factors or variables.",
+      "In the study given, protective factor is being studied."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

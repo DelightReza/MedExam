@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0027",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 60-year-old has got severe bulla and target lesion which erythema around halo and genital lesions:",
+  "stem": "What among the following is the use of this?",
   "options": [
-    "Stevens Jhonson syndrome",
-    "Herpes zoster",
-    "Herpes simplex",
-    "Herpangina"
+    "Prevent viral infections",
+    "Prevent transfusion related reactions",
+    "Prevent bacterial contamination",
+    "Prevent blood mismatch"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Stevens — Johnson syndrome is very severe bullous form of erythema multiformae and is characterized by oral, ocular and genital lesions.",
+  "explanationSummary": "The picture given above shows the WBC filter. | WBC's entering the body of the recipient | are the chances of development of transfusion related reactions. Purpose of having this kind of filter is that: - lesser chances of entry of WBC inside the body of the host. - Prevent the entry of (Cell) aggregates inside the body of the recipient. The size of the WBC filters can range from 170- 200m. The size of the transfusion needle is 18-19 gauge.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Stevens — Johnson syndrome is very severe bullous form of erythema multiformae and is characterized by oral, ocular and genital lesions."
+      "The picture given above shows the WBC filter.",
+      "| WBC's entering the body of the recipient | are the chances of development of transfusion related reactions.",
+      "Purpose of having this kind of filter is that: - lesser chances of entry of WBC inside the body of the host."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

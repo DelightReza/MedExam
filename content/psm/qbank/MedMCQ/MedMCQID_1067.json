@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_1067",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "In an agreement between SpO2 of two groups with and without micropore in a pediatric population the values spotted is as below. Which of the following is true?",
+  "options": [
+    "There is no agreement between the two groups",
+    "The two groups have a constant relation with a variation of 3%",
+    "The is no association between the two groups",
+    "The curve shows a regression line means co-relation"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "(d) The curve shows a regression line means co-relationBLAND-ALTMAN PLOT* Difference plot* A graphical method to compare two measurements techniques* The differences/ratios between the two techniques are plotted against the averages of the two techniques* Alternatively the differences can be plotted against one of the two methods, if this method is a reference or \"Gold standard\" method* Horizontal lines are drawn at the mean difference, and at the limits of agreement, which are defined as the mean difference plus and minus 1.96 times the standard deviation of the differences* Interpretation of Bland-Altman Plot:- Perfect correlation if the points lie perfectly along any straight line- Regression line indicates Correlation: (See previous page)- Perfect agreement only if they lie perfectly along the line of equality- Line of equality does n…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Key answer: The curve shows a regression line means co-relation"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

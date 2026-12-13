@@ -2,38 +2,36 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0160",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following may be used to differentiate Central Retinal Venous Occlusion (CRVO) from ocular Ischemic syndrome due to carotid artery stenosis, Except –",
+  "stem": "Commonest cause of cataract",
   "options": [
-    "Dilated retinal vein",
-    "Tortuous retinal vein",
-    "Retinal artery pressure",
-    "Opthalmodynamometry"
+    "Hereditary",
+    "DM",
+    "Trauma",
+    "Age related"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Dilated retinal vein is seen both in CRVO and ocular ischemic syndrome; therefore, this feature cannot differentiate these two. However, in CRVO vein is tortuous while in ocular ischemic syndrome it is non-tortuous. Retinal artery perfusion pressure is decreased in ocular ischemic syndrome and is normal in CRVO. Ophthalmodynamometry shows low ophthalmic artery pressure in ocular ischemic syndrome and normal to high pressure in CRVO.",
+  "explanationSummary": "D i.e. Age related Radiation cataract is caused by exposure to almost all types of radiation energy such as infrared or heat (in glass-blowers or glass-workers, and iron-workers), irradiation caused by X-rays, gamma-rays or neutrons (in workers in atomic energy plant, survivors of atomic bomb and in patients inadequately protected during treatment for malignant conditions near eye) and sunlight (especially the ultraviolet A and UV-B components). Microwave radiation has shown to cause cataract in animals. But MRI has no radiation exposure. - Cataract may be caused by chloroquine, coicosteroids, copper metabolism error (Wilson's disease), Calcium decrease (hypocalcemia or hypoparathyroidism or parathyroid tetany), galactosemia, hypo glycemia and diabetes mellitusQ.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Dilated retinal vein is seen both in CRVO and ocular ischemic syndrome; therefore, this feature cannot differentiate these two.",
-      "However, in CRVO vein is tortuous while in ocular ischemic syndrome it is non-tortuous.",
-      "Retinal artery perfusion pressure is decreased in ocular ischemic syndrome and is normal in CRVO."
+      "Microwave radiation has shown to cause cataract in animals.",
+      "But MRI has no radiation exposure."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

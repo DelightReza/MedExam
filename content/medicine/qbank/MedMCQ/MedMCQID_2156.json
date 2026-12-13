@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2156",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A family suffering a hereditary form of severe emphysema, with some family members also showing hepatic disease. Liver biopsy in one of the family members demonstrates increased reactivity with antibodies directed against a-1-antitrypsin. Serum levels of the enzyme are low, leading to increased activity of a number of serine proteases. Increased activity of which of the following serine proteases has been most closely tied to the emphysema that develops in these patients?",
+  "options": [
+    "Chymotrypsin",
+    "Elastase",
+    "Plasmin",
+    "Thrombin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The autosomal recessive disease is a-1-antitrypsin deficiency, in which an abnormal form of a-1-antitrypsin can be produced by, but not released from, liver cells. This enzyme was named when it was found in vivo to function as a good inhibitor of the pancreatic protease trypsin. However, it actually inactivates a wide variety of enzymes with protease activity that have an essential serine residue in the catalytic centers. Examples of these serine proteases include all of the question choices, and additionally, cathepsin G and plasminogen. Surprisingly, a-1-antitrypsin disease specifically targets only the liver and the lungs. The liver disease, which can be mild to life-threatening (either due to cirrhosis or, rarely, massive acute hepatic failure), is related to retained a-1-antitrypsin with residual enzymatic activity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The autosomal recessive disease is a-1-antitrypsin deficiency, in which an abnormal form of a-1-antitrypsin can be produced by, but not released from, liver cells.",
+      "This enzyme was named when it was found in vivo to function as a good inhibitor of the pancreatic protease trypsin.",
+      "However, it actually inactivates a wide variety of enzymes with protease activity that have an essential serine residue in the catalytic centers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

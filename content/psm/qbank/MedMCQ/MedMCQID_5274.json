@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5274",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The relative risk of 1 indicates that",
+  "options": [
+    "There is no cause effect relationship",
+    "Effect may be due to type 1 error",
+    "Strong correlation",
+    "Effect may be due to type 2 error"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Relative risk is the ratio of the incidence of the disease (or death) among exposed and the incidence among non-exposed. A relative risk of 1 means the incidence in exposed and non-exposed is same. So there is no relation between disease and cause (exposure). Park, pg: 79",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Relative risk is the ratio of the incidence of the disease (or death) among exposed and the incidence among non-exposed.",
+      "A relative risk of 1 means the incidence in exposed and non-exposed is same.",
+      "So there is no relation between disease and cause (exposure)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

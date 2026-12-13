@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_2101",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Chloroquine is a weak base that neutralizes acidic organelles. In a pancreatic beta cell, which of the following would be a direct effect of chloroquine treatment?",
+  "options": [
+    "Increase proinsulin content in secretory vesicles",
+    "Increased release of C peptide",
+    "Increased number of amylase-containing secretory vesicles",
+    "Reduced translation of glucagon mRNA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Increased proinsulin content in secretory vesicles * Chloroquine neutralizes acidic compaments such as the sectetory vesicles. * Chloroquine treatment inhibits the conversion of proinsulin to insulin, resulting in decreased formation of insulin within secretory vesicles. * Acidification causes concentration of the contents of secretory vesicles, facilitates breakdown of the contents of phagosomes and lysosomes, and is involved in the cleavage of prohormones to their active forms (e.g., proinsulin to insulin).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Increased proinsulin content in secretory vesicles * Chloroquine neutralizes acidic compaments such as the sectetory vesicles.",
+      "* Chloroquine treatment inhibits the conversion of proinsulin to insulin, resulting in decreased formation of insulin within secretory vesicles."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0035",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A patient is taking drugs for rheumatoid ahritis and has a history of cataract surgery 1 year back, the patient presented with sudden painless loss of vision, probable diagnosis is?",
+  "stem": "Maximum contribution to the refractive power of the eye is by which pa of the eye?",
   "options": [
-    "CME",
-    "Macularhole",
-    "Chloroquine toxicity",
-    "Chronic choroiditis"
+    "Anterior surface of cornea",
+    "Posterior surface of cornea",
+    "Anterior surface of lens",
+    "Posterior surface of lens"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Patient of rheumatoid ahritis are given hydroxychloroquine which cause painless loss of vision due to bull's eye maculopathy characterized by a foveolar island of pigment surrounded by a depigmented zone of RPE atrophy, which is itself encircled by a hyperpigmented ring (A). There is moderate to severe reduction in VA (6/36-6/60). A more substantial macular lesion follows, with widespread RPE atrophy surrounding the fovea (B). Later retinal aerioles may become attenuated, and pigment clumps can form in the peripheral retina.(C)",
+  "explanationSummary": "Anterior surface of cornea Maximum contribution to refractive power of eye - By anterior surface of cornea.Cornea's anterior surface is approximately spherical with a radius of curvature that is typically 8 mm.This surface is responsible for about two-thirds of the eye's refractive power.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "There is moderate to severe reduction in VA (6/36-6/60).",
-      "A more substantial macular lesion follows, with widespread RPE atrophy surrounding the fovea (B).",
-      "Later retinal aerioles may become attenuated, and pigment clumps can form in the peripheral retina.(C)"
+      "Key answer: Anterior surface of cornea"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

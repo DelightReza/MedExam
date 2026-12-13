@@ -2,38 +2,36 @@
   "qid": "MedMCQID_OBGYN_0187",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Forceps delivery is done in all except:",
+  "stem": "A 38-year-old woman complains to her physician of chronic pelvic pain that is much worse during her menstrual periods. Pelvic examination demonstrates an enlarged uterus with multiple palpable masses. Ultrasound shows that a large number of ball-like masses up to 6 cm diameter are present in the uterus. Most cases of this type of tumor are found at which of the following sites?",
   "options": [
-    "Mentoposterior",
-    "Deep transverse arrest",
-    "After coming head",
-    "Maternal heart disease"
+    "Intramurally in the cervix of the uterus",
+    "Intramurally in the fundus or body of the uterus",
+    "Submucosally in the cervix of the uterus",
+    "Submucosally in the fundus or body of the uterus"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Option ‘a’ Mentoposterior: Before going on to mentoposterior, lets see mentoanterior. Mentoanterior ​Dutta Obs. 7/e, p 390 In mentoanterior face presentation there is place for spontaneous vaginal delivery and liberal episiotomy is all that is required. In case of delay, forceps delivery is done. In mentoposterior: 20 to 30% cases rotate anteriorly through 3/8 of circle and deliver as mento anterior, there fore trial of labour may be given in hope of anterior rotation of chin, followed by spontaneous/forceps delivery. In the rest 70-80%, incomplete anterior rotation/ non rotation occurs. In these persistent mentoposterior: cesarean section is the only management. Therefore in mentoposterior per se forceps is not applied, only when it rotates anteriorly and becomes mentoanterior, forceps are applied.",
+  "explanationSummary": "The vast majority of leiomyomas are found in the uterine fundus or body; with only 3% being found in the cervix. Of the leiomyomas in the fundus or body, 95% are intramural, with the remainder being located subserosally or submucosally.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Option ‘a’ Mentoposterior: Before going on to mentoposterior, lets see mentoanterior.",
-      "Mentoanterior ​Dutta Obs.",
-      "7/e, p 390 In mentoanterior face presentation there is place for spontaneous vaginal delivery and liberal episiotomy is all that is required."
+      "The vast majority of leiomyomas are found in the uterine fundus or body; with only 3% being found in the cervix.",
+      "Of the leiomyomas in the fundus or body, 95% are intramural, with the remainder being located subserosally or submucosally."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

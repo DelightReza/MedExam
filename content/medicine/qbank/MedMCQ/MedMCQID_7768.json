@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7768",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "fluids_and_electrolyte_imbalance",
+  "topicName": "Fluids and Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70 year old man with history of CHF presents with increased shoness of breath and leg swelling. ABG: pH 7.24, pC02 = 60 mmHg, P02 = 52, HC03 =27. Interpret:",
+  "options": [
+    "Metabolic acidosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "If there is acute respiratory acidosis, expected compensation is rise of HCO3 by 1 mEq/L for every 10 mm Hg rise of pCO2. In this question change in pCO2 = 60 -40 = 20mmHg Therefore expected elevation in = 2 m Eq. Since the actual HCO3- is close to the calculated HCO3, the diagnosis is respiratory acidosis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fluids and Electrolyte Imbalance",
+    "keyPoints": [
+      "If there is acute respiratory acidosis, expected compensation is rise of HCO3 by 1 mEq/L for every 10 mm Hg rise of pCO2.",
+      "In this question change in pCO2 = 60 -40 = 20mmHg Therefore expected elevation in = 2 m Eq.",
+      "Since the actual HCO3- is close to the calculated HCO3, the diagnosis is respiratory acidosis"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

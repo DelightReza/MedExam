@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1294",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Not true about chi-square test is ?",
+  "options": [
+    "Tests the significance of difference between two propoions",
+    "Tells about presence or absence of an association between two variables",
+    "Directly measures the strength of association",
+    "Can be used when more than two groups are two be compared"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Directly measures the strength of association Advantages of chi-square test o It can be applied to find the association or relationship between two discrete attributes when there are more than two class or groups as happens in multinominal samples. o It can also measure the significance of difference between two propoion. o Chi square goodness offit\" (one sample test) --> this allows us to compare a collection of categorical data with some theoretical expected distributions. This test is used in genetics to compare the results of a cross with the theoretical distribution based on genetic theory. Disadvantage o Chi - square test tells about the presence or absence of association, but it does not measure the strength of association.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "o It can also measure the significance of difference between two propoion.",
+      "o Chi square goodness offit\" (one sample test) --> this allows us to compare a collection of categorical data with some theoretical expected distributions.",
+      "This test is used in genetics to compare the results of a cross with the theoretical distribution based on genetic theory."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

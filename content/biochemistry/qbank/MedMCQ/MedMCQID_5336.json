@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5336",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following statements about Km value is true?",
+  "options": [
+    "Km is substrate concentration at maximal velocity",
+    "Numerical value of km is propoional to affinity of enzyme for substrate",
+    "Km is independent of enzyme concentration",
+    "Km denotes that 100% of enzyme molecules are bound with substrat molecules at that concentration"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Substrate Concentration, A small Km indicates that the enzyme requires only a small amount of substrate to become saturated. Hence, the maximum velocity is reached at relatively low substrate concentrations. A large Km indicates the need for high substrate concentrations to achieve maximum reaction velocity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "Substrate Concentration, A small Km indicates that the enzyme requires only a small amount of substrate to become saturated.",
+      "Hence, the maximum velocity is reached at relatively low substrate concentrations.",
+      "A large Km indicates the need for high substrate concentrations to achieve maximum reaction velocity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

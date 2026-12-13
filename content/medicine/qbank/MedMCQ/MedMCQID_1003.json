@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_1003",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 17-year-old man presents to the clinic with new symptoms of fatigue, malaise, fever, and a sore throat. He has no significant past medical history and is not on any medications. Physical examination is entirely normal except for enlarged, palpable cervical lymph nodes. He reports no weight loss or night sweats. Laboratory investigations include a normal chest x-ray, negative throat swab, but abnormal blood film with atypical lymphocytes. The hemoglobin is 15.5 g/dL; hematocrit 42%; platelets 290,000/mL; WBC 10500/mL, with 45% segmented neutrophils, 1% eosinophils, and 54% lymphocytes, of which 36% were atypical. Which of the following is the most appropriate initial diagnostic test?",
+  "options": [
+    "lymph node biopsy",
+    "bone marrow",
+    "erythrocyte sedimentation rate (ESR)",
+    "heterophil antibody (Monospot) test"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Heterophil antibodies are present in 50% of children and 90%-95% of adolescents and adults with infectious mononucleosis. Monospot tests are the best diagnostic tools but may not turn positive until the second or third week of the illness. The presence of IgG antibodies by the indirect immunofluorescence test indicates recent or prior EBV infection. IgM antibodies indicate recent infection only. Specific EBV antibodies and cultures are rarely used.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Heterophil antibodies are present in 50% of children and 90%-95% of adolescents and adults with infectious mononucleosis.",
+      "Monospot tests are the best diagnostic tools but may not turn positive until the second or third week of the illness.",
+      "The presence of IgG antibodies by the indirect immunofluorescence test indicates recent or prior EBV infection."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

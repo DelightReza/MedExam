@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1777",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following pairs of enzymes is required for the process of gluconeogenesis?",
+  "options": [
+    "Fructose-1,6-bisphosphatase and pyruvate carboxylase",
+    "Glucose-6-phosphatase and phosphofructokinase-1",
+    "Glucose-6-phosphatase and pyruvate dehydrogenase",
+    "Phosphoenolpyruvate carboxykinase and glucokinase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The three irreversible steps of glycolysis are catalyzed by hexokinase, phosphofructokinase-1 (choice B), and pyruvate kinase. In gluconeogenesis, other enzymes are needed to bypass these key steps. Pyruvate cannot be directly conveed to phosphoenolpyruvate in gluconeogenesis. Therefore, pyruvate carboxylase (a mitochondrial enzyme;) conves pyruvate to oxaloacetate, which can be conveed to phosphoenolpyruvate by phosphoenolpyruvate carboxykinase using two ATP equivalents per molecule of phosphoenolpyruvate. Fructose-1,6-bisphosphataseis the enzyme that splits fructose-1,6-bisphosphate into fructose-6-phosphate and inorganic phosphate. It is also required for gluconeogenesis. Glucose-6-phosphatase is a liver enzyme that hydrolyzes glucose-6-phosphate to glucose.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The three irreversible steps of glycolysis are catalyzed by hexokinase, phosphofructokinase-1 (choice B), and pyruvate kinase.",
+      "In gluconeogenesis, other enzymes are needed to bypass these key steps.",
+      "Pyruvate cannot be directly conveed to phosphoenolpyruvate in gluconeogenesis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

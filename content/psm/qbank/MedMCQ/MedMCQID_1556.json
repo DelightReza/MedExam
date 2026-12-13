@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1556",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Confidence limit includes:-",
+  "options": [
+    "Range and standard detion",
+    "Median and standard error",
+    "Mean and standard error",
+    "Mode and standard detion"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "- Confidence limit includes Mean and standard error. - Confidence limits are the upper and lower boundaries of a confidence interval. Confidence interval is the interval within which a parameter value is expected to lie with ceain confidence levels, as could be revealed by repeated samples. CI= Mean +/- (Z x Standard error), Where Z= critical value, and S.E. =Standard detion/ [?]sample size= S.D./[?]n",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "- Confidence limit includes Mean and standard error.",
+      "- Confidence limits are the upper and lower boundaries of a confidence interval.",
+      "Confidence interval is the interval within which a parameter value is expected to lie with ceain confidence levels, as could be revealed by repeated samples."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

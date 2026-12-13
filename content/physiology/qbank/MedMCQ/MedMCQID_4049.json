@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4049",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "membrane_potiential",
+  "topicName": "Membrane potiential",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "X, Y and Z are three permeable ions. If at resting potential, X and Y are - 50 and - 30 respectively. What is the value of Z?",
+  "options": [
+    "20",
+    "-20",
+    "80",
+    "-80"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Now in this question: The ions are freely permeable their conductance can be considered as same or simply 1. There is no mention of impermeant ion (negative impermeant protein along with selective permeability of cell membrane is responsible for negative RMP in cells), hence at rest or equilibrium, an electrical neutrality will be established resulting in the potential across membrane to become zero. Thus, Ex + Ey + Ez = 0; i.e; Ez = +80mV",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Membrane potiential",
+    "keyPoints": [
+      "Now in this question: The ions are freely permeable their conductance can be considered as same or simply 1.",
+      "Thus, Ex + Ey + Ez = 0; i.e; Ez = +80mV"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3173",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_protein_and_amino_acid",
+  "topicName": "Metabolism of protein and amino acid",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 6-month-old boy was admitted with failure to thrive. Laboratory tests showed hypoglycemia and high glutamine and uracil levels in urine. Gastric tube feeding was not tolerated. The child became comatose and then parenteral dextrose was given. The child recovered from coma within 24 hrs. Which of the following enzyme is defective?",
+  "options": [
+    "Argininosuccinate synthase",
+    "Carbamoyl phosphate synthase I",
+    "Argininosuccinate lyase",
+    "Ornithine transcarbamoylase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "From the given clinical and laboratory data, the diagnosis is hyperammonemia type 2, which is due to the deficiency of the enzyme ornithine transcarbamoylase. There is an accumulation of carbamoyl phosphate, which then enters into pyrimidine synthesis producing orotic acid and uracil and leading to orotic aciduria and high uracil in blood and urine. High glutamine: Since the ammonia from glutamine is not conveed into urea, its level raises. Hypoglycemia: Since glutamate is not available for transamination, amino acids cannot be used for gluconeogenesis. Treatment: Limiting intake of ammonia and increasing its excretion. Dietary protein, a metabolic source of ammonium, is restricted and caloric intake is provided by glucose and fat.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of protein and amino acid",
+    "keyPoints": [
+      "From the given clinical and laboratory data, the diagnosis is hyperammonemia type 2, which is due to the deficiency of the enzyme ornithine transcarbamoylase.",
+      "There is an accumulation of carbamoyl phosphate, which then enters into pyrimidine synthesis producing orotic acid and uracil and leading to orotic aciduria and high uracil in blood and urine.",
+      "High glutamine: Since the ammonia from glutamine is not conveed into urea, its level raises."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

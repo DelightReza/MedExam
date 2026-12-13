@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1309",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Denominator of negative predictive value is",
+  "options": [
+    "TP + FP",
+    "TP + FN",
+    "TN + FN",
+    "TN + FP"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Predictive value reflects the diagnostic power of the test. It&;s accuracy depends on sensitivity, specificity and disease prevalence. Predictive value of a negative test = d/(c+d)x100 Ref: 25th edition, Park&;s Textbook of Preventive and Social Medicine, Page no. 152",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Predictive value reflects the diagnostic power of the test.",
+      "It&;s accuracy depends on sensitivity, specificity and disease prevalence.",
+      "Predictive value of a negative test = d/(c+d)x100 Ref: 25th edition, Park&;s Textbook of Preventive and Social Medicine, Page no."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

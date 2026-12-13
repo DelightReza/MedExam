@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10055",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "oncology",
+  "topicName": "Oncology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42-year-old man is on amitriptyline for depression. Recently he has been feeling more lethargic and unwell. His clinical examination is normal. Serum sodium is 125 mEq/L and osmolality is 260 mOsm/kg, and urine sodium is 40 mEq/L and osmolality is 450 mOsm/kg.For the above patient with hyponatremia, select the most likely diagnosis.",
+  "options": [
+    "congestive heart failure (CHF)",
+    "extrarenal sodium and fluid losses",
+    "SIADH",
+    "polydipsia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Amitriptyline is one of the psychoactive drugs that cause SIADH. Others include phenothiazines, serotonin reuptake inhibitors, and monoamine oxidase inhibitors (MAOIs). Antineoplastic drugs such as vincristine and cyclophosphamide also cause SIADH, as does the hypoglycemic agent chlorpropamide.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oncology",
+    "keyPoints": [
+      "Amitriptyline is one of the psychoactive drugs that cause SIADH.",
+      "Others include phenothiazines, serotonin reuptake inhibitors, and monoamine oxidase inhibitors (MAOIs).",
+      "Antineoplastic drugs such as vincristine and cyclophosphamide also cause SIADH, as does the hypoglycemic agent chlorpropamide."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

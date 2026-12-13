@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_0675",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "When a patient is admitted with severe upper abdominal pain, the diagnosis of acute pancreatitis should not be accepted until each of the following conditions has been ruled out except:",
+  "options": [
+    "Acute cholecystitis",
+    "Acute renal colic",
+    "Adhesive small bowel obstruction",
+    "Mesenteric embolization"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Acute pancreatitis is a diagnosis of exclusion. Its symptoms and signs are not readily distinguishable from other severe upper abdominal problems. Adhesive small bowel obstruction does not present marked peritoneal signs unless bowel gangrene is also present.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Acute pancreatitis is a diagnosis of exclusion.",
+      "Its symptoms and signs are not readily distinguishable from other severe upper abdominal problems.",
+      "Adhesive small bowel obstruction does not present marked peritoneal signs unless bowel gangrene is also present."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

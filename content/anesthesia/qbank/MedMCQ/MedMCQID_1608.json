@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1608",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "monitoring_in_anesthesia",
+  "topicName": "Monitoring in Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Most of the anaesthetic drugs are detectable by entropy monitoring except:",
+  "options": [
+    "Isoflurane",
+    "Halothane",
+    "Nitrous oxide",
+    "Sevoflurane"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Entropy monitoringis a method of assessing the effect of ceain anaesthetic drugs on the brain's EEG. It was commercially developed by Datex-Ohmeda, which is now pa of GE Healthcare. Entropy is a quantitative EEG device which captures a single-lead frontal EEG a 3-electrode sensor applied to the patient's forehead. The system relies on a method of assessing the degree of irregularity in electroencephalogram(EEG) signals. The principle is that the irregularity of an EEG signal decreases with increasing brain levels of anaesthetic drugs and that the entropy is a measure of that irregularity. Entropy monitors generate two numbers that are derived from different to frequency bands used. The State Entropy (SE) is calculated from the 0.8Hz to 32Hz range, whereas the Response Entropy (RE) uses frequencies up to 47Hz.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Monitoring in Anesthesia",
+    "keyPoints": [
+      "Entropy monitoringis a method of assessing the effect of ceain anaesthetic drugs on the brain's EEG.",
+      "It was commercially developed by Datex-Ohmeda, which is now pa of GE Healthcare.",
+      "Entropy is a quantitative EEG device which captures a single-lead frontal EEG a 3-electrode sensor applied to the patient's forehead."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

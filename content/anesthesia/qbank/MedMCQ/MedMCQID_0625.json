@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0625",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "inhalational_anesthetic_agents",
+  "topicName": "Inhalational Anesthetic Agents",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True statement/ s regarding sevoflurane are all except",
+  "options": [
+    "Ideal agent for pediatric anaesthesia",
+    "Can interact with sodalime and forms compound A",
+    "Can be used safely in malignant hyperpyrexia",
+    "Causes tachycardia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "All potent inhalational agents are contraindicated in malignant hypehermia. It has sweet smell so very useful in pediatrics for induction. Sevoflurane reacts with strong bases like sodium hydroxide and potassium hydroxide present in soda lime and baralyme leading to the formation of a haloalkene (fluoromethyl-2,2-difluoro-1- vinyl ether), known as compound A. Compound A has the potential to cause proximal tubular necrosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Inhalational Anesthetic Agents",
+    "keyPoints": [
+      "All potent inhalational agents are contraindicated in malignant hypehermia.",
+      "It has sweet smell so very useful in pediatrics for induction.",
+      "Compound A has the potential to cause proximal tubular necrosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

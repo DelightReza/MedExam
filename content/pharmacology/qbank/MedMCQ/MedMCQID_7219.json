@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7219",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following chemotherapeutic agents is specific for the M phase of the cell cycle?",
+  "options": [
+    "Cytarabine",
+    "Daunorubicin",
+    "Hydroxyurea",
+    "Vincristine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Vincristine (and vinblastine) are Vinca alkaloids that bind to tubulin, a component of cellular microtubules. This leads to disruption of the mitotic spindle apparatus and results in metaphase arrest since the chromosomes are unable to segregate. Since these drugs interfere with mitosis, they are considered cell-cycle specific for the M phase. Cytarabine belongs to the class of antineoplastics that are antimetabolites. This drug class interferes with normal metabolic pathways by competing for enzymatic sites. Specifically, cytarabine (Ara-C) is a pyrimidine nucleoside analog. It interrupts DNA synthesis and function by inhibiting DNA polymerase and incorporating into the DNA or RNA of the cell. As you would expect, this drug is cell-cycle specific for the S phase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Vincristine (and vinblastine) are Vinca alkaloids that bind to tubulin, a component of cellular microtubules.",
+      "This leads to disruption of the mitotic spindle apparatus and results in metaphase arrest since the chromosomes are unable to segregate.",
+      "Since these drugs interfere with mitosis, they are considered cell-cycle specific for the M phase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

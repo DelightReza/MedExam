@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6961",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "chemotherapy",
+  "topicName": "Chemotherapy",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Methotrexate is often used as a chemotherapeutic agent to treat patients with leukemia. This drug is effective because it inhibits cells in which pa of the cell cycle",
+  "options": [
+    "G1 phase",
+    "S phase",
+    "G2 phase",
+    "M phase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Methotrexate inhibits the synthesis of deoxythymidine by preventing the regeneration of THF by inhibiting the enzyme DHFR. Inhibiting the synthesis of deoxythymidylate prevents the cell from synthesizing its DNA. DNA synthesis occurs exclusively during S phase of the cell cycle. Ref:- KD Tripathi",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Chemotherapy",
+    "keyPoints": [
+      "Methotrexate inhibits the synthesis of deoxythymidine by preventing the regeneration of THF by inhibiting the enzyme DHFR.",
+      "Inhibiting the synthesis of deoxythymidylate prevents the cell from synthesizing its DNA.",
+      "DNA synthesis occurs exclusively during S phase of the cell cycle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

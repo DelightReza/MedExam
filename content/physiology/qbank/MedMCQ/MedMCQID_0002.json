@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PHYSIOLOGY_0002",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The clot formed is not stable unless extensive cross-linking occurs. This extensive cross-linking of blood clot is done by:",
+  "stem": "Which of the following is not true about glomerular capillaries",
   "options": [
-    "Plasmin",
-    "Thrombin",
-    "HMWK",
-    "Factor XIII"
+    "The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it",
+    "Glucose concentration in the capillaries is the same as that in glomerular filtrate",
+    "Constriction of afferent aeriole decreases the blood flow to the glomerulas",
+    "Hematocrit of the fluid leaving the capillaries is less than that of the fluid entering it"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Factor XIIIConversion of fibrinogen into cross-linked fibrin:Thrombin directly conves soluble fibrinogen into fibrin monomers.Fibrin monomers polymerize into an insoluble clot & also amplifies coagulation process - By activating factor XI, factors V & VIII.Also stabilizes secondary hemostatic plug - By activating factor XIII.Factor XIII - Covalently cross-links fibrin.Ref: Robbing 9/e 11 9",
+  "explanationSummary": "The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it Guyton I LpJ1 4-.;anong 23/e p653-6_)Glomerular oncotic pressure (due to plasma protein content) is higher than that of filtrate oncotic pressure in Bowman's capsule\"Since glucose is freely filtered and the fluid in the Bowman's capsule is isotonic with plasma, the concentration of glucose in the filtrate is the same as in the capillaries",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "Key answer: Factor XIII"
+      "Key answer: The oncotic pressure of the fluid leaving the capillaries is less than that of fluid entering it"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

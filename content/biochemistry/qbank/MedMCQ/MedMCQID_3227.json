@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3227",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_nucleic_acids",
+  "topicName": "Metabolism of nucleic acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Termination is caused by all except",
+  "options": [
+    "Peptidyl transferase",
+    "48s complex",
+    "RF-1",
+    "UAA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Termination Process of Translation After successive addition of amino acids , ribosome reaches the trerminator codon sequence (UAA ,UAG or UGA ) on the mRNA. Since , there is no tRNA bearing the corresponding anticodon sequence , the \"A\" site remains free. The release factor (RF) enters the site.The RF binds with rf3 NAD GTP. Theis complexalong hydrolyzes the peptide chain from the tRNA at the P site.This needs hydrolysis of GTP to GDP. The completed peptide chainis now released. Finally,80S ribosome dissociates into its component units of 60S and 40S. REF : DM VASUDEVAN TEXTBOOK , EIGHTH EDITION , Page no :583.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of nucleic acids",
+    "keyPoints": [
+      "Termination Process of Translation After successive addition of amino acids , ribosome reaches the trerminator codon sequence (UAA ,UAG or UGA ) on the mRNA.",
+      "Since , there is no tRNA bearing the corresponding anticodon sequence , the \"A\" site remains free.",
+      "The release factor (RF) enters the site.The RF binds with rf3 NAD GTP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

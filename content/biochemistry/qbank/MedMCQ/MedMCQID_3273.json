@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3273",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "DNA estimation can be done by -",
+  "options": [
+    "Spirometer",
+    "Spectrophotometer",
+    "pH meter",
+    "Sphygmometer"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A spectrophotometer measures the amount of light that a sample absorbs. The instrument operates by passing a beam of light through a sample and measuring the intensity of light reaching a detector. When a photon in the beam of light encounters an analyte molecule (the analyte is the molecule being studied), there is a chance the analyte will absorb the photon. This absorption reduces the number of photons in the beam of light, thereby reducing the intensity of the light beam. This is measured by the spectrophotometer. Nucleic acids absorb UV light at 260 nm because of nitrogenous bases purine/pyrimidines present in them. Thus the amount of DNA/RNA can be quantified using a spectrophotometer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "A spectrophotometer measures the amount of light that a sample absorbs.",
+      "The instrument operates by passing a beam of light through a sample and measuring the intensity of light reaching a detector.",
+      "When a photon in the beam of light encounters an analyte molecule (the analyte is the molecule being studied), there is a chance the analyte will absorb the photon."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

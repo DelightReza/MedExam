@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3650",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The most specific immunohistochemical marker to rule out invasive ductal carcinoma would be?",
+  "options": [
+    "Ki-67",
+    "p 63",
+    "Desmin",
+    "HER 2 / neu"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "p63 is a marker for myoepithelial cells. When neoplastic cells are identified outside the myoepithelial layer around the ducts, the lesion is said to be invasive. So p63 is most specific marker.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "p63 is a marker for myoepithelial cells.",
+      "When neoplastic cells are identified outside the myoepithelial layer around the ducts, the lesion is said to be invasive.",
+      "So p63 is most specific marker."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

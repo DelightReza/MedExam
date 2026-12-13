@@ -2,7 +2,7 @@
   "qid": "MedMCQID_ENT_0192",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ear",
   "topicName": "Ear",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Rollover phenomenon in audiometry is seen in",
+  "stem": "True about central nystagmus is",
   "options": [
-    "Cochlear lesions",
-    "Retro-cochlear lesions",
-    "Lesion in inferior colliculus",
-    "Lesion in medial geniculate body"
+    "Changing direction",
+    "Not suppressed by optic fixation",
+    "Horizontal or veical",
+    "All of the above"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Roll over phenomenon:- it is seen in retro cochlear hearing loss . With increase in intensity above paicular level phonetically balanced score (PB score) falls rather than maintain a plateau as in cochlear type of sensineural hearing loss .",
+  "explanationSummary": "Nystagmus is central when the lesion is in the central neural pathways. It cannot be suppressed by optic fixation. The direction of nystagmus is changing and is non-fatiguable. (Ref: Diseases of EAR, NOSE AND THROAT by PL DHINGRA - 6th Edition)",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ear",
     "keyPoints": [
-      "Roll over phenomenon:- it is seen in retro cochlear hearing loss .",
-      "With increase in intensity above paicular level phonetically balanced score (PB score) falls rather than maintain a plateau as in cochlear type of sensineural hearing loss ."
+      "Nystagmus is central when the lesion is in the central neural pathways.",
+      "It cannot be suppressed by optic fixation.",
+      "The direction of nystagmus is changing and is non-fatiguable."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

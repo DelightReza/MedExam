@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5711",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "miscellaneous_pharmacology",
+  "topicName": "Miscellaneous (Pharmacology)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a patient was given 1000 mg of a drug {1st order kinetics} initially and after 2 hours the drug level in plasma is 500 mg, after 8 hours what will be the level in plasma?",
+  "options": [
+    "125 mg",
+    "62.5 mg",
+    "0 mg",
+    "31 mg"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "(B) 62.5> If we measure the slope of this curve at a number of times we are actually measuring the rate of change of concentration at each time point, ACp/A, represented by the straight line tangents in Figure.# First order kinetics: Constant Fraction of drug is eliminated at constant interval of time i.e.., 50% of drug is eliminated at every t1/2.> Rate of elimination is directly proportional to drug administered.> In this case the drug is following first order kinetics, drug administered is 1000 mg, t1/2 is 120 min.> So, 1000 mg - 500 mg (in 2hrs) - 250 mg (in 2hrs) -125 mg (in 2hrs).> Totally after 8 hours the drug remained is 62.5 mg",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Pharmacology)",
+    "keyPoints": [
+      "Key answer: 62.5 mg"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

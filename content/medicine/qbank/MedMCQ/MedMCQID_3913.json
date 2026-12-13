@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3913",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "arrhythmias",
+  "topicName": "Arrhythmias",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient after thrombolysis for MI develops missed beats. ECG shows?",
+  "options": [
+    "Mobitz I heart block",
+    "Mobitz II heart block",
+    "Complete heart block",
+    "Sick sinus syndrome"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Mobitz II heart block.In 30 seconds you get in the examination for this rhythm strip compare the PR interval preceding the missed/arrow marked qRS complex with the subsequent one. If both the preceding and subsequent PR intervals are equal then, it is diagnostic of Mobitz II heart block. This usually occurs secondary to septal MI and needs pacing.In case the PR interval preceding the missed beat is longer in duration than the PR interval subsequent to the missed beat, it is diagnostic of Mobitz 1 heart block.* Mobitz II is usually due to failure of conduction at the level of the His-Purkinje system (i.e. below the AV node).* While Mobitz I is usually due to a functional suppression of AV conduction (e.g. due to drugs, reversible ischemia), Mobitz II is more likely to be due to structural damage to the conducting system (e.g.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Arrhythmias",
+    "keyPoints": [
+      "Mobitz II heart block.In 30 seconds you get in the examination for this rhythm strip compare the PR interval preceding the missed/arrow marked qRS complex with the subsequent one.",
+      "If both the preceding and subsequent PR intervals are equal then, it is diagnostic of Mobitz II heart block.",
+      "below the AV node).* While Mobitz I is usually due to a functional suppression of AV conduction (e.g."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

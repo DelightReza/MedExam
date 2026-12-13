@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2782",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35-year-old woman presents with fatigue, weakness, and weight gain. Her blood pressure is 155/90 mm Hg, pulse 80/min, and there is central obesity with skin striae. Investigations are shown in Table given below. Which of the following is the most likely diagnosis?Table given below is the case work-up NormalPatientPlasma ACTH pg/mL< 150< 50Plasma cortisol m/dL1735Urine 17-OH mg/24 h2 to 1025Urine 17-Ks mg/24 h5 to 1510Urine 17-OH response to:ACTH IVIncreasex5No responseDexamethasone 0.5 mg< 3.0No response2.0 mg< 3.0No responseMetyrapone 750 mgIncreasex 2No responseAbbreviation: ACTH--adrenocorticotropic hormone",
+  "options": [
+    "adrenal hyperplasia secondary to hypothalamic dysfunction",
+    "adrenal adenoma with complete autonomy",
+    "exogenous steroids, iatrogenic",
+    "pituitary tumor"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Autonomous adrenal tumors are adrenocorticotropic hormone (ACTH) insensitive and fail to demonstrate a brisk rise in urinary 17-hydroxycorticoids. Androgenic effects, such as hirsutism, are usually absent. In Cushing's syndrome, secondary to an autonomous adrenal tumor, onset is usually gradual, and hirsutism, other androgenic effects, and hyperpigmentation are absent.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Autonomous adrenal tumors are adrenocorticotropic hormone (ACTH) insensitive and fail to demonstrate a brisk rise in urinary 17-hydroxycorticoids.",
+      "Androgenic effects, such as hirsutism, are usually absent.",
+      "In Cushing's syndrome, secondary to an autonomous adrenal tumor, onset is usually gradual, and hirsutism, other androgenic effects, and hyperpigmentation are absent."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

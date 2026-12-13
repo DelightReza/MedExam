@@ -1,39 +1,37 @@
 {
   "qid": "MedMCQID_SURGERY_0201",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2007,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
-  "repeatTags": [
-    "AIIMS May 2007"
-  ],
-  "format": "CLINICAL_VIGNETTE",
+  "topicId": "urology",
+  "topicName": "Urology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A new bom presents with discharge of urine from the umbilicus for 3 days. Diagnosis is",
+  "stem": "Most common cause of urethral stricture is",
   "options": [
-    "Meckel's diverticulum",
-    "Mesenteric cysts",
-    "Urachal fistula",
-    "Omphalocele"
+    "Trauma",
+    "Infection",
+    "Congenital",
+    "Post endoscopy"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(Urachal fistula) (211,1289- B & L 24th) (776- Nelson 18th) (986-Baily 25th)A persistent urachus (Urachal cyst, sinus, patient urachus or diverticulum) is due to failure of closure of the allantoic duct and is associated with bladder outlet obstruction* Patency should be suspected if a clear, light, yellow urine- like fluid is being discharged from the umbilicus* Symptoms include drainage, a mass or cyst, abdominal pain, local erythema or infectionCongenital Omphalocele - is a herniation or protrusion of the abdominal contents into the base of the umbilical cord, the sac is covered with peritoneum without overlying skin.Bleeding from umbilical stump suggests - factor XIII deficiency** (AIIMS - May - 2007)",
+  "explanationSummary": "Urethral stricture CAUSES The common causes of urethral stricture are: * Inflammatory * Secondary to urethritis * Secondary to balanitis xerotica obliterans (BXO) * Traumatic (MC) * Bulbar urethral injury * Pelvic fracture urethral disruption injury * Iatrogenic * Secondary to urethral instrumentation including cath- eterisation and transurethral prostatectomy * Secondary to radical prostatectomy * Secondary to radiotherapy for prostate cancer * Idiopathic CLINICAL FEATURES Symptoms are usually hesitancy of micturition, straining to void and a poor urinary stream. The relative youthfulness of the patient often rules out prostatic enlargement, which characteristically occurs after the age of 50.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Urology",
     "keyPoints": [
-      "Key answer: Urachal fistula"
+      "The relative youthfulness of the patient often rules out prostatic enlargement, which characteristically occurs after the age of 50."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

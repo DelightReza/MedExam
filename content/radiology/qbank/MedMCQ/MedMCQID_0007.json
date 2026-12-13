@@ -1,35 +1,37 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0007",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2015,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
-  "repeatTags": [],
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [
+    "AIIMS 2015"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The radiopacity that frequently obliterate the root apices of maxillary molars is",
+  "stem": "The most likely cause of persistent snoring and mouth breathing in this child is:(AIIMS 2015)",
   "options": [
-    "Maxillary sinus",
-    "Palatine bone",
-    "Zygoma and Zygomatic process of Maxilla",
-    "Orbital process of Zygomatic bone"
+    "Tonsillar enlargement",
+    "Adenoid enlargement",
+    "Croup",
+    "Paranasal sinus polyp"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "FigureA shows the inferior border of the zygomatic process of the maxilla over the molars. This structure lies buccal to the teeth and appears to move mesially as the x-ray beam is oriented more from the distal. Similarly, as the angulation of the beam is increased vertically, the zygomatic process is projected occlusally over the teeth.",
+  "explanationSummary": "Adenoid enlargementLateral radiograph of neck shows soft tissue opacity in posterosuperior nasopharynx causing moderate narrowing of the nasopharyngeal airway. Similar appearance in adult is seen in nasopharyngeal neoplasms.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "FigureA shows the inferior border of the zygomatic process of the maxilla over the molars.",
-      "This structure lies buccal to the teeth and appears to move mesially as the x-ray beam is oriented more from the distal.",
-      "Similarly, as the angulation of the beam is increased vertically, the zygomatic process is projected occlusally over the teeth."
+      "Adenoid enlargementLateral radiograph of neck shows soft tissue opacity in posterosuperior nasopharynx causing moderate narrowing of the nasopharyngeal airway.",
+      "Similar appearance in adult is seen in nasopharyngeal neoplasms."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

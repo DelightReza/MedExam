@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4516",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Aerial blood gas of a 5-year-old child done at sees level gives the following results: pH 7.41, PaO2 100 mgHg, and PaCO2 40 mm Hg. The child is being ventilated with 80% oxygen. What is the (A-a) PO2?",
+  "options": [
+    "570.4 mm Hg",
+    "520.4 mm Hg",
+    "470.4 mm Hg",
+    "420 mm Hg"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The alveolar gas equation is a formula used to approximate the paial pressure of oxygen in the alveolus (PAO2):PAO2=(PB-PH2O)FiO2-(PaCO2/R)where PB is the barometric pressure, PH2O is the water vapor pressure (usually 47mmHg), FiO2 is the fractional concentration of inspired oxygen, and R is the gas exchange ratio. Ref: guyton and hall textbook of medical physiology 12 edition page number:331,332,333",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "Ref: guyton and hall textbook of medical physiology 12 edition page number:331,332,333"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

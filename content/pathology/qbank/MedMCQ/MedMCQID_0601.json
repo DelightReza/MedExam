@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0601",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with cervical lymphadenopathy. Biopsy demonstrates a nodular lymphoma with follicle formation. This lesion would most likely be associated with which of the following?",
+  "options": [
+    "bcr-abl hybrid",
+    "bcl-2 activation",
+    "myc activation",
+    "t(8, 14)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Nodular lymphomas of all types are derived from the B-cell line. The translocation t(14, 18), with bcl-2 activation, is associated with these lymphomas. Must know: An abl-bcr hybrid and t(9, 22) translocation are associated with chronic myeloid leukemia (CML). c-myc activation and t(8, 14) are associated with Burkitt's lymphoma. Ref: Robbins Basic Pathology, 8th Ed, page 20-21;198-199",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Nodular lymphomas of all types are derived from the B-cell line.",
+      "The translocation t(14, 18), with bcl-2 activation, is associated with these lymphomas.",
+      "Must know: An abl-bcr hybrid and t(9, 22) translocation are associated with chronic myeloid leukemia (CML)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

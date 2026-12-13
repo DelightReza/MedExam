@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1273",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "nerve",
+  "topicName": "Nerve",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Refractory period of a myelinated nerve is due to:",
+  "options": [
+    "Voltage-dependence of Na+ channels",
+    "Time-dependence of Na+ channels",
+    "Voltage-dependence of K+ channels",
+    "Time-dependence of K+ channels"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Only when the membrane has repolarized up to about - 40 mV to - 50 mV that the Na+ channels recover from their inactivated state and go into resting state. All this while, the membrane is refractory; that is, the membrane can excite again only when many of the Na+ channels have recovered (which itself depends on the membrane potential). Hence, refractory period is due to the voltage-dependance of the Na+ channels.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nerve",
+    "keyPoints": [
+      "Only when the membrane has repolarized up to about - 40 mV to - 50 mV that the Na+ channels recover from their inactivated state and go into resting state.",
+      "All this while, the membrane is refractory; that is, the membrane can excite again only when many of the Na+ channels have recovered (which itself depends on the membrane potential).",
+      "Hence, refractory period is due to the voltage-dependance of the Na+ channels."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

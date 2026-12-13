@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0035",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "EASY",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a patient with Hepatitis B infection. Which one of the markers will be increased?",
+  "stem": "Naive T cell get activated by:",
   "options": [
-    "HbsAg",
-    "HbcAg",
-    "Anti HbsAg IgG",
-    "Anti HbcAg IgG"
+    "NK cell",
+    "Dendritic cell",
+    "Macrophage",
+    "lymphocyte"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Anti HbcAg IgGBest marker for diagnosing acute hepatitis B is IgM anti-HBc as it is found only in the acute phase of hepatitis B (In chronic hepatitis IgG anti-HBc is found).",
+  "explanationSummary": "Naive T cell get activated by antigen presenting cells such as Dendritic cell Macrophage B-lymphocyte Most impoant APC in activating naive T cell is dendritic cell Dendritic cell on skin is called as Langerhans's cell. They have granules called as Bier beck's granules These granules have rod like appearance with a dilated end hence known to have tennis racquet appearance Markers of Langerhans's cell CD 1 A S-100 HLA-DR Dendritic cell in lymph node is known as follicular dendritic cell. Follicular dendritic cell acts as a reservoir for HIV",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Anti HbcAg IgGBest marker for diagnosing acute hepatitis B is IgM anti-HBc as it is found only in the acute phase of hepatitis B (In chronic hepatitis IgG anti-HBc is found)."
+      "Follicular dendritic cell acts as a reservoir for HIV"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

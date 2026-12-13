@@ -2,34 +2,33 @@
   "qid": "MedMCQID_SURGERY_0181",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "thyroid",
+  "topicName": "Thyroid",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Feature of osteoahritis is -",
+  "stem": "In case of hypothyroidism which investigation is most informative and most commonly used:",
   "options": [
-    "Heberden node",
-    "Increased ESR",
-    "Onycholysis",
-    "Z deformity"
+    "Serum TSH level",
+    "Serum T3 and T4 level",
+    "Serum calcitonin assay",
+    "Serum TRH assay"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Heberden node Joint involvement in OA Common joints : Knee, Hip, Spine (cervical, lumbosacral), Hand (PIP, DIP, first carpometacarpal), first tarsometatarsal. Uncommon joint : Shoulder Spared : Wrist, elbow, ankle, metacarpophalangeal. In osteoahritis of hand : Distal interphalangeal joint :- Heberden's node. Proximal interphalangeal joint :- Bouchard's node",
+  "explanationSummary": "TSH* Most informative among thyroid function test parameters because of ultra-sensitivity* Can detect subclinical hypothyroidism & subclinical hypehyroidism* Hypothyroidism - TSH |* Hypehyroidism - TSH |",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "Thyroid",
     "keyPoints": [
-      "Heberden node Joint involvement in OA Common joints : Knee, Hip, Spine (cervical, lumbosacral), Hand (PIP, DIP, first carpometacarpal), first tarsometatarsal.",
-      "Uncommon joint : Shoulder Spared : Wrist, elbow, ankle, metacarpophalangeal.",
-      "In osteoahritis of hand : Distal interphalangeal joint :- Heberden's node."
+      "Key answer: Serum TSH level"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

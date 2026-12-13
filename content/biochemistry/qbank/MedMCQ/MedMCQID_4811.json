@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4811",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about electron transport chaina) FADH gives 2 ATPb) Entry point of NADH is at complex IIc) NADH gives 3 ATPd) FADH gives 3 ATPe) NADH enters the step 1 of cycle",
+  "options": [
+    "ace",
+    "bc",
+    "bcd",
+    "ae"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "NADH enters the step 1 of cycle > FA gives 2 ATP & NADH gives 3 ATP NADH enters the ETC at complex I and FADH2 enters the ETC at complex II. According to old calculations one molecule of NADH produces 3 ATPs and molecule of FADH2 produces 2 ATP molecules. However, in recent studies it has been proved that NADH produces 2.5 ATPs and FADH2 produces 1.5 ATP s.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "NADH enters the step 1 of cycle > FA gives 2 ATP & NADH gives 3 ATP NADH enters the ETC at complex I and FADH2 enters the ETC at complex II.",
+      "According to old calculations one molecule of NADH produces 3 ATPs and molecule of FADH2 produces 2 ATP molecules.",
+      "However, in recent studies it has been proved that NADH produces 2.5 ATPs and FADH2 produces 1.5 ATP s."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

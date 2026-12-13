@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0034",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following anti-tubercular drug can cause ophthalmological toxicity?",
+  "stem": "All are used for postpaum hemorrhage except -",
   "options": [
-    "Isoniazid",
-    "Rifampicin",
-    "Ethambutol",
-    "Pyrazinamide"
+    "Misoprostol",
+    "Dinoprostone",
+    "Prostaglandin F2 alpha",
+    "Oxytocin"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Ethambutol side effect: causes Red Green color blindness (Ophthalmological toxicity) Isoniazid side effects: Neurotoxicity, Hepatotoxicity. Pyrazinamide side effects: Hyperuricemia (gouty ahritis). Rifampicin side effects: Hepatotoxicity, orange red urine and tears etc.",
+  "explanationSummary": "DinoprostonePostpaum hemorrhage, the loss of more than 500 mL of blood after delivery, occurs in up to 18 percent of bihs and is the most common maternal morbidity in developed countries. Dinoprostone:Naturally occurring prostaglandin E2 (PGE2). It has impoant effects in labour.It also stimulates osteoblasts to release factors which stimulates bone resorption by osteoclasts.As a prescription drug it is used as a vaginal suppository, to prepare the cervix for labour and to induce labour.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Ethambutol side effect: causes Red Green color blindness (Ophthalmological toxicity) Isoniazid side effects: Neurotoxicity, Hepatotoxicity.",
-      "Pyrazinamide side effects: Hyperuricemia (gouty ahritis).",
-      "Rifampicin side effects: Hepatotoxicity, orange red urine and tears etc."
+      "DinoprostonePostpaum hemorrhage, the loss of more than 500 mL of blood after delivery, occurs in up to 18 percent of bihs and is the most common maternal morbidity in developed countries.",
+      "Dinoprostone:Naturally occurring prostaglandin E2 (PGE2)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

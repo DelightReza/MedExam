@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2965",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A transpoer has a km for glucose of 45mM and a Vmas of 36 micromoles glucose sec/mg of transpoer. If the glucose concentration in peripheral blood is 15 mM, what will the rate of glucose transpo (in micromoles glucose/sec/mg transpoer) be?",
+  "options": [
+    "6",
+    "3",
+    "12",
+    "9"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Concentration of substrate is increased, the forward reaction K1 is increased, and so K3 as well as total velocity is correspondingly enhanced. The three different constants may be made into one equation, Km = K2 + K3 K1 Km is called as Michaelis Constant. It is fuher shown that Velocity (v) = Vmax Km + When concentration of substrate is made equal to Km, i.e. When = Km Velocity (v) = Vmax = Vmax = Vmax + 2 2 or v = 1/2 VmaxRef: DM Vasudevan, page no: 48",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "Concentration of substrate is increased, the forward reaction K1 is increased, and so K3 as well as total velocity is correspondingly enhanced.",
+      "The three different constants may be made into one equation, Km = K2 + K3 K1 Km is called as Michaelis Constant.",
+      "It is fuher shown that Velocity (v) = Vmax Km + When concentration of substrate is made equal to Km, i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

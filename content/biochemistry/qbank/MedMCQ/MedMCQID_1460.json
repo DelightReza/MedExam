@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1460",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Complex-I in electron transpo chain is",
+  "options": [
+    "NADH - CoQ reductase",
+    "CoQ - cytochrome C reductase",
+    "Cytochrome-C oxidase",
+    "None of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ETC Complex-I i. It is also called NADH-CoQ reductase or NADH dehydrogenase complex. It is tightly bound to the inner membrane of mitochondria. ii. It contains a flavoprotein (Fp), consisting of FMN as prosthetic group and an iron-sulfur protein (Fe-S). NADH is the donor of electrons, FMN accepts them and gets reduced to FMNH2 (Fig.19.8). Two electrons and one hydrogen ion are transferred from NADH to the flavin prosthetic group of the enzyme. NADH + H+ + FMN - FMNH2 Summary of Electron Flow in ETC Complex I: NADH NADH NADH -- - FMN FMN FMN - Complex II: Succinate Succinate Succinate - -- Fe-S Fe-S Fe-S - -- CoQ -- FAD FAD FAD - -- Fe-S Complex III: CoQ CoQ CoQ - -- Fe-S Fe-S Fe-S - Fe-S Fe-S - -- cyt.b cyt.b cyt.b - CoQ CoQ - - - -- CoQ CoQ CoQ - - - -- cyt.c1 cyt.c1 cyt.c1 - - - cyt. c Complex IV: Cyt. c Cyt. c Cyt.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory chain",
+    "keyPoints": [
+      "It is also called NADH-CoQ reductase or NADH dehydrogenase complex.",
+      "It is tightly bound to the inner membrane of mitochondria.",
+      "It contains a flavoprotein (Fp), consisting of FMN as prosthetic group and an iron-sulfur protein (Fe-S)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

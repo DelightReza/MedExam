@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_9083",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Following surgery, a patient develops oliguria.. You believe the patient is hypovolemic, but you seek corroborative data before increasing intravenous fluids. The best data is?",
+  "options": [
+    "Urine sodium of 28 meq/L",
+    "Urine chloride of 15 meq/L",
+    "Fractional excretion of sodium less than 1",
+    "Urinel Serum creatinine ratio of 20"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "When oliguria occurs postoperatively, it is impoant to differentiate between low output caused by the physiologic response to intravascular hypovolemia and that caus ed by acute tubular necrosis. The fractional excretion of sodium (FENa) is an especially useful test to aid in this differentiation. Values of FE < 1% in an oliquric setting indicate aggressive sodium reclamation in the tubules; values above this suggest tubular injury. Calculating the fractional excretion is simple: (urine Na x serum creatinine) + (serum sodium x urinary creatinine).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "When oliguria occurs postoperatively, it is impoant to differentiate between low output caused by the physiologic response to intravascular hypovolemia and that caus ed by acute tubular necrosis.",
+      "The fractional excretion of sodium (FENa) is an especially useful test to aid in this differentiation.",
+      "Values of FE < 1% in an oliquric setting indicate aggressive sodium reclamation in the tubules; values above this suggest tubular injury."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

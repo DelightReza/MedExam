@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_10680",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is TRUE/FALSE about weight loss? a) Psychiatric disorders are a major cause of involuntary weight loss. b) Up to 20% of all cancer deaths are caused directly by cachexia. c) Connective tissue diseases decreases metabolic demand. d) Hypehyroidism in the elderly have more prominent sympathomimetic features. e) Involuntary weight loss may be one of the earliest manifestations of Alzheimer's dementia.",
+  "options": [
+    "a,b,c,d,e-True None-False",
+    "a,b,c-True & d,e-False",
+    "a,b,c,d-True & e-False",
+    "a,b,e-True & c,d,-False"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Connective tissue diseases may increase metabolic demand and disrupt nutritional balance. Hypehyroidism in the elderly may have less prominent sympathomimetic features and may present as \"apathetic hypehyroidism\" or T3 toxicosis Ref:Harrisons Principles of Internal Medicine, 18th Edition, Pages 642- 44",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Connective tissue diseases may increase metabolic demand and disrupt nutritional balance."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

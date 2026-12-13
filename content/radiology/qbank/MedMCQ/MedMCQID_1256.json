@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1256",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_q_bank",
+  "topicName": "Radiology Q Bank",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A 75 - year - old lady with severe chronic obstructive pulmonary disease (COPD) presents with acute breathlessness. The chest X - ray shows there is no focal consolidation. She is afebrile, but D - dimers are markedly elevated. Which of the following is best investigation to diagnose this condition ?",
+  "options": [
+    "MRI",
+    "Ventilation - perfusion (V/Q) scan",
+    "High resolution CT thorax",
+    "CT pulmonary angiography"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has a possible Pulmonary embolus. Gold standard for diagnosis of PEa Pulmonary angiography V/Q is difficult to interpret in patients with cardiorespiratory disease. V/Q is IOC in iodine allergics and pregnancy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology Q Bank",
+    "keyPoints": [
+      "The patient has a possible Pulmonary embolus.",
+      "Gold standard for diagnosis of PEa Pulmonary angiography V/Q is difficult to interpret in patients with cardiorespiratory disease.",
+      "V/Q is IOC in iodine allergics and pregnancy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

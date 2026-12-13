@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2700",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 57-year-old man with MI is admitted in cardiac emergency. Which of the following drug might cause unexpected results based on CYP2C19 genotype of patient?",
+  "options": [
+    "Prasugrel",
+    "Clopidogrel",
+    "Warfarin",
+    "Ticagrelor"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CYP 2C19 shows pharmacogenetic variations. Some people are poor metabolizers and others extensive metabolizers Clopidogrel, a platelet inhibitor, is a prodrug that is metabolized by CYP2C19 to active form. Poor metabolizers cause inadequate platelet inhibition, Extensive metabolizers may result in bleeding. Prasugrel, warfarin and ticagrelor do not require CYP 2C19 activation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "CYP 2C19 shows pharmacogenetic variations.",
+      "Some people are poor metabolizers and others extensive metabolizers Clopidogrel, a platelet inhibitor, is a prodrug that is metabolized by CYP2C19 to active form.",
+      "Poor metabolizers cause inadequate platelet inhibition, Extensive metabolizers may result in bleeding."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

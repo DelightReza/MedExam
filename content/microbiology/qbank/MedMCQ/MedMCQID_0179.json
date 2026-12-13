@@ -2,32 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0179",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "general_microbiology",
-  "topicName": "general microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "The major constituents in agar are",
+  "stem": "Man is the only reservoir for",
   "options": [
-    "Fats",
-    "Aminoacids",
-    "Polysaccharides",
-    "Polypeptides"
+    "Salmonella",
+    "Campylobacter jejuni",
+    "E. histolytica",
+    "Y. enterocolitica"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Agar, a polysaccharide extract of a marine alga, is uniquely suitable for microbial cultivation because it is resistant to microbial action and becauseit dissolves at 100degC but does not gel until cooled below 45degC; cells can be suspended in the medium at 45degC and the medium quickly cooled to a gel without harming them.Ref: Jawetz, Melnick, & Adelberg's Medical Microbiology; Twenty-Seventh Edition; Chapter 5; Cultivation of Microorganisms",
+  "explanationSummary": "Entamoeba histolytica is predominantly found in primates (including humans) and occasionally in dogs, cats, cattle and pigs. The parasite has a worldwide distribution and is prevalent in tropical and subtropical countries. Salmonella - The most common are animal reservoirs are chickens, turkeys, pigs, and cows; dozens of other domestic and wild animals also harbor these organisms. Campylobacter jejuni - C. jejuni is carried by most of these animal reservoirs and is the predominant species isolated from chickens and cattle. Y. Enterocolitica - dogs, sheep, wild rodents, and environmental water may also be a reservoir of pathogenic Y. enterocolitica strains. Ref : http://parasite.org.au/para-site/text/entamoeba-text.html#:~:text=Host%20range%3A%20Entamoeba%20histolytica%20is,in%20tropical%20and%20subtropical%20countries",
   "distractorExclusions": [],
   "pearl": {
-    "title": "general microbiology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Key answer: Polysaccharides"
+      "Entamoeba histolytica is predominantly found in primates (including humans) and occasionally in dogs, cats, cattle and pigs.",
+      "The parasite has a worldwide distribution and is prevalent in tropical and subtropical countries.",
+      "Salmonella - The most common are animal reservoirs are chickens, turkeys, pigs, and cows; dozens of other domestic and wild animals also harbor these organisms."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

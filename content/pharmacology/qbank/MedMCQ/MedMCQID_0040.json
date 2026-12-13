@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PHARMACOLOGY_0040",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following cause an increase in ACh release from the presynaptic neuron?",
+  "stem": "Prolonged administration of streptomycin may result in damage to the:",
   "options": [
-    "Blocking calcium channels on presynaptic",
-    "Blocking chloride channel on presynaptic",
-    "Blocking Na channel",
-    "Blocking K channels"
+    "Optic nerve",
+    "Facial nerve",
+    "Auditory nerve",
+    "Trigeminal nerve"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Blocking K channels* Potassium channel blocker will cause an increase in ACh release from the presynaptic neuron.* Blockade of presynaptic potassium channels promotes activation of voltage-gated calcium channels leading to the increased release of acetylcholine in the neuromuscular junction. Aminopyridines used in the treatment of Lambe-Eaton myasthenic syndrome acts by this mechanism and improves the muscle strength in the patients",
+  "explanationSummary": "Streptomycin (antitubercular) causes vestibular damage on prolonged use. Adverse effects This class of drugs is notorious for their adverse effects like ototoxicity and nephrotoxicity. About 1/5th patients given streptomycin 1 gm BD i.m. experience vestibular disturbances although auditory disturbances are less common. Streptomycin has the lowest nephrotoxicity among aminoglycosides; probably because it is not concentrated in the renal cortex. Reference: Essentials of Medical Pharmacology Eighth Edition KD TRIPATHI page no 94,798",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Aminopyridines used in the treatment of Lambe-Eaton myasthenic syndrome acts by this mechanism and improves the muscle strength in the patients"
+      "Streptomycin (antitubercular) causes vestibular damage on prolonged use.",
+      "Adverse effects This class of drugs is notorious for their adverse effects like ototoxicity and nephrotoxicity.",
+      "About 1/5th patients given streptomycin 1 gm BD i.m."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

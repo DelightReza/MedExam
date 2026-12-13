@@ -2,38 +2,36 @@
   "qid": "MedMCQID_FORENSIC_0021",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
   "topicId": "forensic_high_yield",
   "topicName": "Forensic High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#ExceptTrap"
+    "#DrugOfChoice"
   ],
-  "stem": "A 14 years old rape victim with 22 weeks of gestation coming to hospital. All of the following can be done except:",
+  "stem": "A Patient is admitted with Insomnia, Agitation, Diarrhoea, Dilated pupils and Sweating, what is the type of poisoning?",
   "options": [
-    "Male doctor can examine her with female attendant",
-    "Gynecologist can abo the fetus upon the patient request",
-    "No need to collect vaginal swab",
-    "UPT not required"
+    "Heroin",
+    "Cocaine",
+    "Cannabis",
+    "Ecstasy"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Gynecologist can abo the fetus upon the patient requestConsent of woman is required before conducting aboion. Written consent of guardian is required if the woman is a minor (<18 years) or mentally ill person. In the question, age of patient is 14 years only, so the consent of the guardian is required for termination. Termination is permitted upto 20 weeks of pregnancy only. So, gynecologist cannot abo the fetus upon the patient request.",
+  "explanationSummary": "Heroin* Insomnia, Agitation,Diarrhea and Altered sensorium* There may be white froth from mouth, in PM examination * Methadone is the drug of Choice",
   "distractorExclusions": [],
   "pearl": {
     "title": "Forensic High-Yield",
     "keyPoints": [
-      "Gynecologist can abo the fetus upon the patient requestConsent of woman is required before conducting aboion.",
-      "Written consent of guardian is required if the woman is a minor (<18 years) or mentally ill person.",
-      "In the question, age of patient is 14 years only, so the consent of the guardian is required for termination."
+      "Heroin* Insomnia, Agitation,Diarrhea and Altered sensorium* There may be white froth from mouth, in PM examination * Methadone is the drug of Choice"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

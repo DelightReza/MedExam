@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3117",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Depth of inpsiration is increased by _______",
+  "options": [
+    "Pneumotaxic centre",
+    "Ventral group of neurons in medulla",
+    "Dorsal group of respiratory neurons",
+    "Apneustic centre"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Depth of inspiration is increased by the apneustic center. The apneustic centre sends signals to prevent switching off of inspiration maintained by the dorsal repsiratory group of neurons, thereby increasing depth of inspiration. In contrast to this, the pneumotaxic center primarily limits inspiration by controlling the &;Switch off&; point of the inspiratory ramp signal. A note on respiratory ramp signal: The neuron signals transmitted to the inspiratory muscle, mainly the diaphragm, is not the instantaneous burst of action potentials. Instead, it begins weakly and increases steadily in a ramped manner. The advantage of the ramp is that it causes a steady increase in the volume of the lungs during inspiration, rather than inspiratory gasps.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "Depth of inspiration is increased by the apneustic center.",
+      "The apneustic centre sends signals to prevent switching off of inspiration maintained by the dorsal repsiratory group of neurons, thereby increasing depth of inspiration.",
+      "In contrast to this, the pneumotaxic center primarily limits inspiration by controlling the &;Switch off&; point of the inspiratory ramp signal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

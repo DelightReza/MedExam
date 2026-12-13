@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0111",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "lens",
+  "topicName": "Lens",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is seen in iridodialysis: September 2009",
+  "stem": "In which of the following uveitic conditions is it contraindicated to put intraocular lens after cataract extraction",
   "options": [
-    "Biocular diplopia",
-    "Degenerative condition",
-    "Iris is torn away from its ciliary attachment",
-    "Normal pupil"
+    "Fuchs heterochromic cyclitis",
+    "Juvenile rheumatoid ahritis",
+    "Psoriatic ahritis",
+    "Reiters syndrome"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Iris is torn away from its ciliary attachment In iridodialysis there is rupture of the iris at its iris root and it frequently occurs following blunt trauma or penetrating injuries to the globe. Clinical features: A. Symptoms: Minimal with small iridodialyses With larger iridodyalises, patients may experience double pupil effect, monocular diplopia, glare and phophobia B. Signs: Commonly associated with hyphema and an irregular pupil (D-shaped pupil) May be single or multiple, small or extensive radially Damage of the trabecular meshwork and peripheral anterior synechiae may cause 10P elevation C. Management: Bed rest and observation. Sunglasses, tinted contact lenses or those with aificial pupil may help reduce the symptoms. Surgical repair may be considered in cases of large dialyses or persistent monocular diplopia",
+  "explanationSummary": "Inflammatory reaction in children is always serious and if the child is already suffering from uveitis IOL implantations can detoriate the condition Bewafa. REF:Khurana 6th edition page number 205",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Lens",
     "keyPoints": [
-      "Iris is torn away from its ciliary attachment In iridodialysis there is rupture of the iris at its iris root and it frequently occurs following blunt trauma or penetrating injuries to the globe.",
-      "Symptoms: Minimal with small iridodialyses With larger iridodyalises, patients may experience double pupil effect, monocular diplopia, glare and phophobia B.",
-      "Management: Bed rest and observation."
+      "Inflammatory reaction in children is always serious and if the child is already suffering from uveitis IOL implantations can detoriate the condition Bewafa.",
+      "REF:Khurana 6th edition page number 205"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7513",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following enzymes are responsible for generating 'oxygen burst' within neutrophils for killing intracellular bacteria?",
+  "options": [
+    "Superoxide dismutase",
+    "Glutathione peroxidase",
+    "NADPH Oxidase",
+    "Catalase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The final step in the microbial killing is due to reactive oxygen species called respiratory burst The generation of the oxygen metabolites is due to rapid activation of a leukocyte NADPH oxidase, called the phagocyte oxidase, which oxidizes NADPH and, in the process, conves oxygen to superoxide ion (O2 * ) The reactive oxygen species thus produced are toxic to bacteria and help the phagocyte kill them once they are ingested. ref robbins basic pathology 9th ed page 38",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "ref robbins basic pathology 9th ed page 38"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

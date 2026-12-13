@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3090",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which one of the following statement is NOT TRUE for an a-helix structure of a protein?",
+  "options": [
+    "It is one of the most impoant secondary structure",
+    "It has a net dipole moment",
+    "All hydrogen bonds are aligned in the same direction",
+    "Long stretches of left handed a-helices occur in proteins"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The hydrogen bonds in secondary structure of proteins are hydrogen bonds and disulfide bonds. The hydrogen bonds either form alpha helix or beta pleated sheet structure. Alpha helix can be either right handed or left handed. Left handed alpha helix is less stable than right handed alpha helix. Only right handed alpha helix has been found in protein structure. Beta pleated sheet structure is formed when hydrogen bonds are formed between the carbonyl oxygen and amide hydrogen of two or more adjacent extended polypeptide chains. Thus hydrogen bonding in beta pleated sheet structure is interchain. The structure is not absolutely planar due to the angles of bonds. Ref: Textbook of Medical Biochemistry By Chatterjea page 90.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The hydrogen bonds in secondary structure of proteins are hydrogen bonds and disulfide bonds.",
+      "The hydrogen bonds either form alpha helix or beta pleated sheet structure.",
+      "Alpha helix can be either right handed or left handed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

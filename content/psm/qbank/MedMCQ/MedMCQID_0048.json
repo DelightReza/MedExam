@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0048",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following diseases is NOT transmitted by it?",
+  "stem": "Statistical `Q' test is used for:",
   "options": [
-    "Kala Azar",
-    "Chandipura encephalitis",
-    "Babesiosis",
-    "Carrion's Disease"
+    "Comparing the propoion of means of 2 groups",
+    "To determine outliars",
+    "To determine normality distribution",
+    "Comparing the propoion of means of more than 2 groups"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The image is of SANDFLY, identifiable by the long, slender legs, lanceolate wings, branching of the second longitudinal vein, densely hairy antennae, legs, body and wings. Diseases transmitted: Kala Azar Sandfly fever Oriental sore Oroya fever Carrion's disease Chandipura virus Babesiosis is transmitted by the Hard Tick.",
+  "explanationSummary": "Answer- B. To determine outliarsDixon's Q test, or simply the Q test, is used for identification and rejection of outliers.In statistics, an outlier is an observation point that is distant from other observations.An outlier may be due to variability in the measurement or it may indicate experimental errorOutliers can occur by chance in any distribution, but they are often indicative either of measurement error or that the population has a heavy-tailed distribution.This test should be applied sparingly and never more than once to a single data set.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "The image is of SANDFLY, identifiable by the long, slender legs, lanceolate wings, branching of the second longitudinal vein, densely hairy antennae, legs, body and wings.",
-      "Diseases transmitted: Kala Azar Sandfly fever Oriental sore Oroya fever Carrion's disease Chandipura virus Babesiosis is transmitted by the Hard Tick."
+      "Key answer: To determine outliars"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

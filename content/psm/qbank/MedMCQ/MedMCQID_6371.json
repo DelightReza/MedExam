@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6371",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about a negatively skewed data",
+  "options": [
+    "Mode is Less than median",
+    "Mode is More than median",
+    "Mode is equal to median",
+    "No correlation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A left skewed distribution or negatively skewed distribution because it's long tail is in the negative direction on a number line. The mean is to the left of the peak.(mode) The tail is longer on the left. In most cases, the mean is to the left of the median. mean < median < mode",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "A left skewed distribution or negatively skewed distribution because it's long tail is in the negative direction on a number line.",
+      "The mean is to the left of the peak.(mode) The tail is longer on the left.",
+      "In most cases, the mean is to the left of the median."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3246",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 19-year-old athlete has been vigorously working on the tracks and begins to feel slightly light-headed from hypoglycemia. He drinks a can of soft drinks and is aware of the competition for the glucose to be stored in his liver as glycogen versus used as energy in his muscles. What is the best explanation regarding the fate of the glucose in the soft drink?",
+  "options": [
+    "The lower Km of hexokinase versus the Km of glucokinase will tilt the glucose toward glycolysis.",
+    "The bolus of glucose the soda will lead to a higher glucose level, inducing storage of the glucose into glycogen in the liver.",
+    "The muscle is using high levels of glucose, leading to an increased level of glucose 6-phosphate thus inhibiting glucokinase.",
+    "The glucose will be equally used by muscle for metabolism and liver for glycogen storage."
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The Michaelis constant (Km) is a means of characterising an enzyme's affinity for a substrate. The Km in an enzymatic reaction is the substrate concentration at which the reaction rate is half its maximum speed. Thus, a low Km value means that the enzyme has a high affinity for the substrate (as a \"little\" substrate is enough to run the reaction at half its max speed). Hexokinase has a low Km for glucose, and in the liver is saturated and acting at a constant rate under all normal conditions. Glucokinase has a considerably higher Km (lower affinity) for glucose, so that its activity increases with increases in the concentration of glucose in the hepatic poal vein. It promotes hepatic uptake of large amounts of glucose after a carbohydrate meal.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The Michaelis constant (Km) is a means of characterising an enzyme's affinity for a substrate.",
+      "The Km in an enzymatic reaction is the substrate concentration at which the reaction rate is half its maximum speed.",
+      "Thus, a low Km value means that the enzyme has a high affinity for the substrate (as a \"little\" substrate is enough to run the reaction at half its max speed)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3726",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Significant value of \"p\" is: March 2010",
+  "options": [
+    "0.01",
+    "0.02",
+    "0.04",
+    "0.05"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "0.05 In statistical hypothesis testing, the p-value is the probability of obtaining a test statistic at least as extreme as the one that was actually observed, assuming that the null hypothesis is true. The lower the p-value, the less likely the result is if the null hypothesis is true, and consequently the more \"significant\" the result is, in the sense of statistical significance. It has become customary to regard as significant when p is less than 0.05 (1 in 20) and more significant, when P is less than 0.01. One often accepts the alternative hypothesis, (i.e. rejects a null hypothesis) if the p-value is less than 0.05 or 0.01, corresponding to a 5% or 1% chance respectively of rejecting the null hypothesis when it is true (Type I error).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The lower the p-value, the less likely the result is if the null hypothesis is true, and consequently the more \"significant\" the result is, in the sense of statistical significance.",
+      "It has become customary to regard as significant when p is less than 0.05 (1 in 20) and more significant, when P is less than 0.01.",
+      "One often accepts the alternative hypothesis, (i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

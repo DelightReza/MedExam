@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4759",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Meaning of baby has 15th percentile of head circumference is -",
+  "options": [
+    "15% of children will have HC more than that",
+    "15% of HC, the child is having",
+    "15% of children will have HC less than that",
+    "All"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "15% of children will have HC less than that See table of above question. Centile (or percentile) divides the distribution into 100 equal pas for example 91 percentile means that 90% value below this and 9% value above this. So, the number of centile (percentile) inplies that the number - 1 value are below it, for example 40th percentile mean the 39% (40-1) values are below it. Now see the question, 15th percentile curve means that 85 percent of observations are expected to be above and 14 percent of observations are below it. Also know: o Median (middle most point in an ascending/descending distribution) divides a distribution in the ratio of 1 : 1. i) It is equivalent to second quaile (Q2) ii) It is equivalent to 50th centile (percentile). iii) Each segment (above and below the median) has n/2 subjects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "15% of children will have HC less than that See table of above question.",
+      "Centile (or percentile) divides the distribution into 100 equal pas for example 91 percentile means that 90% value below this and 9% value above this.",
+      "So, the number of centile (percentile) inplies that the number - 1 value are below it, for example 40th percentile mean the 39% (40-1) values are below it."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

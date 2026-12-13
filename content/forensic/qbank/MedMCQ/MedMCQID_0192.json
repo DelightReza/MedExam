@@ -2,10 +2,10 @@
   "qid": "MedMCQID_FORENSIC_0192",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
-  "topicId": "forensic_high_yield",
-  "topicName": "Forensic High-Yield",
+  "topicId": "poisoning",
+  "topicName": "Poisoning",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Harakari practiced in Japan is",
+  "stem": "Which of the following drugs is used for narcoanalysis -",
   "options": [
-    "Homicidal stab injury",
-    "Suicidal stab injury",
-    "Judicial hanging method",
-    "Suicidal hanging"
+    "Atropine",
+    "Phenobarbitone",
+    "Scopolamine",
+    "Pethidine"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Harakari practiced in Japan is suicidal stab injury. It is a form of ritual suicide by disembowelment.",
+  "explanationSummary": "Scopolamine is used as truth serum. Drugs commonly used in narcoanalysis are 1. Thiopentone sodium (Sodium pentothal) 2. Scopolamine hydrobromide 3. Sodium secnol 4. Benzodiazepines REF;THE SYNOPSIS OF FORENSIC MEDICINE:KS NARAYANA REDDY;28th EDITION",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Forensic High-Yield",
+    "title": "Poisoning",
     "keyPoints": [
-      "Harakari practiced in Japan is suicidal stab injury.",
-      "It is a form of ritual suicide by disembowelment."
+      "Scopolamine is used as truth serum.",
+      "Drugs commonly used in narcoanalysis are 1.",
+      "Thiopentone sodium (Sodium pentothal) 2."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

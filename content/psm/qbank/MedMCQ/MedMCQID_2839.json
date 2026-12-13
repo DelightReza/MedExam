@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2839",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Standard error of mean in a population is calculated by the formula:",
+  "options": [
+    "SD/n",
+    "SD/mean",
+    "SD/[?]n",
+    "Mean/SD"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Although the sampling distribution of the mean is approximately normally distributed, the sampling distributions of most other statistics are not. Therefore the population standard detion is estimated by the sample standard detion SD, and the SD is used in place of the population value in the calculation of the standard error; that is, the standard error in the population is estimated by, Ref: (2004). Chapter 4. Probability & Related Topics for Making Inferences About Data. In Dawson B, Trapp R.G. (Eds), Basic & Clinical Biostatistics, 4e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Although the sampling distribution of the mean is approximately normally distributed, the sampling distributions of most other statistics are not.",
+      "Probability & Related Topics for Making Inferences About Data.",
+      "(Eds), Basic & Clinical Biostatistics, 4e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

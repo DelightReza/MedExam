@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1384",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "structure_and_function_of_protein",
+  "topicName": "Structure and function of protein",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In what form do proteins cross the mitochondrial membranes?",
+  "options": [
+    "Bound to an impoin protein a signal sequence",
+    "In fully folded form",
+    "In unfolded extended form attached to Hsp 70 chaperones",
+    "In unfolded extended form without chaperones"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Mitochondrial proteins are not folded when they are synthesized in the cytosol. Instead, they are attached to Hsp 70 chaperone proteins which hold them in extended form for delivery to the mitochondria. On reaching the mitochondria the protein binds to an outer membrane translocase (TOM) protein. This binding is helped by Hsp70, but as the protein translocates across the membrane the chaperones are removed and do not enter the mitochondrion. Proteins transpoed to the matrix or inner membrane are passed straight from the TOM translocase to an inner membrane translocase (TIM) which transfers them, still in extended form, to the matrix, and to the inner membrane. In the matrix, they are finally folded by mitochondrial chaperones and chaperonins. Reference: Harper; 30th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Structure and function of protein",
+    "keyPoints": [
+      "Mitochondrial proteins are not folded when they are synthesized in the cytosol.",
+      "Instead, they are attached to Hsp 70 chaperone proteins which hold them in extended form for delivery to the mitochondria.",
+      "On reaching the mitochondria the protein binds to an outer membrane translocase (TOM) protein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

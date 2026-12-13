@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_3007",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following condition is associated with normal anion gap acidosis ?",
+  "options": [
+    "Lactic acidosis",
+    "Keto acidosis",
+    "Methanol Poisoning",
+    "Hyperchloremic acidosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "All evaluations of acid-base disorders should include a simple calculation of the AG; it represents those unmeasured anions in plasma (normally 10 to 12 mmol/L) and is calculated as follows: AG = Na+ - (CI- + HCOs ). When acid anions such as acetoacetate and lactate accumulate in extracellular fluid, the AG increases causing a high AG acidosis. An increase in the AG is most often due to an increase in unmeasured anions and less commonly is due to a decrease in unmeasured cations (calcium, magnesium, potassium). CAUSES OF HIGH-ANION-GAP METABOLIC ACIDOSIS: Lactic acidosis Toxins Ketoacidosis Ethylene glycol Methanol Propylene glycol Diabeticketoacidosis Alcoholic Salicylates Starvation Renal failure (acute and chronic)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "When acid anions such as acetoacetate and lactate accumulate in extracellular fluid, the AG increases causing a high AG acidosis.",
+      "An increase in the AG is most often due to an increase in unmeasured anions and less commonly is due to a decrease in unmeasured cations (calcium, magnesium, potassium)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

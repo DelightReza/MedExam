@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0612",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The force of a twitch is less than that in a tetanus, BECAUSE:",
+  "options": [
+    "One action potential does not release sufficient Ca++ to saturate the troponin binding sites",
+    "Ca++ reuptake into the sarcoplasmic reticulum is so rapid that there is insufficient time for all the troponin Ca++ -binding sites to be occupied",
+    "Crossbridge cycling is not fast enough to allow expression of the maximum possible force before Ca++ dissociates from troponin",
+    "All of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "There is enough elasticity in the structures transmitting force (crossbridges, thick and thin filaments, Z-disks, tendons) that the 10 nm shoening / half sarcomere produced by one cycle will not produce much force. Many cycles are needed to fully stretch these elastic elements. Ca++ must remain high as a result of a train of action potentials in a tetanus for some time to allow the full force to be developed. A is not correct because sufficient Ca++ is released after the transit of one action potential to saturate essentially all of the troponin binding sites and enable all the crossbridges to attach and cycle. Other factor(s) must explain the low twitch force. B is not correct because Ca++ reuptake is a very rapid process.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Many cycles are needed to fully stretch these elastic elements.",
+      "Ca++ must remain high as a result of a train of action potentials in a tetanus for some time to allow the full force to be developed.",
+      "Other factor(s) must explain the low twitch force."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

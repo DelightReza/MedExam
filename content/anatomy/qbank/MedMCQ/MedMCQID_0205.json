@@ -1,40 +1,36 @@
 {
   "qid": "MedMCQID_ANATOMY_0205",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2019,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "introduction_and_gametogenesis",
-  "topicName": "Introduction and gametogenesis.",
-  "repeatTags": [
-    "AIIMS May 2019"
-  ],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "topicId": "anatomy_high_yield",
+  "topicName": "Anatomy High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Arrange the steps of spermatogenesis in the sequence of their formation.(AIIMS May 2019) a) Spermatid b) Spermatocyte c) Spermatogonium d) Spermatozoa",
+  "stem": "The commonest site of surgical uretero-vaginal fistula is:",
   "options": [
-    "C>B >A>D",
-    "B>C >A>D",
-    "C>B>D>A",
-    "D>C >B>A"
+    "Below infudibulopelvic ligament",
+    "Below uterine aery in the mackenrodts ligament",
+    "Vaginal angle",
+    "Above uterine aery"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The sequence is as described in the image. Staing from primordial germ cell -spermatogonium - primary spermatocyte - secondary spermatocyte - spermatid - spermatozoa(sperm).",
+  "explanationSummary": "B. i.e. Below uterine aery in Mackenrodt's ligament Maximum chances of ureteric injury is in hysterectomy while ligating uterine vessels in mackenrodt's ligament Ureter is also vulnerable to injury when ovarian vessels are being ligated during ovariectomy.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Introduction and gametogenesis.",
+    "title": "Anatomy High-Yield",
     "keyPoints": [
-      "The sequence is as described in the image.",
-      "Staing from primordial germ cell -spermatogonium - primary spermatocyte - secondary spermatocyte - spermatid - spermatozoa(sperm)."
+      "Key answer: Below uterine aery in the mackenrodts ligament"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

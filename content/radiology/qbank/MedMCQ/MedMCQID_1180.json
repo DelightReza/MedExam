@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1180",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which sequence of MRI is used to detect microhemorrhages?",
+  "options": [
+    "T1WI",
+    "T2WI",
+    "SWI",
+    "DWI"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "SWI (Susceptibility-Weighted Imaging ) is a relatively new full-velocity compensated high-resolution 3-dimensional gradient echo sequence that accurately detects small hemorrhage (microhemorrhage) and calcification by exaggerating susceptibility signal intensity, which is more sensitive than T2 gradient echo.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "Key answer: SWI"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

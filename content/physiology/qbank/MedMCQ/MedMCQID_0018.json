@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHYSIOLOGY_0018",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Considering the latent period of muscle twitch to be 10 ms, contraction time 40 ms and relaxation time 50 ms, what will be the tetanizing frequency for this muscle?",
+  "stem": "Posterior pituitary insufficiency leads to:",
   "options": [
-    "25 Hz",
-    "50 Hz",
-    "100 Hz",
-    "75 Hz"
+    "Diabetes mellitus",
+    "Diabetes insipidus",
+    "Dwarfism",
+    "Cretinism"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "25 HzStimulation frequency at which summation of contractions occurs -Determined by twitch duration of the paicular muscle under study.Example:If twitch duration = 10 ms.Frequencies less than 1/10 ms (100/s) - Cause discrete responses interrupted by complete relaxation.Frequencies greater than 100/s cause summation.Tetany:Continuous contraction of muscle fibers, without latent period & relaxation time.Hence tetanizing frequency depends only on contraction time, i.e. twitch duration.Twitch duration = 40 milliseconds = 0.04 secTetanizing frequency = 1/0.04 = 25 Hz",
+  "explanationSummary": "ADH SYNTHESIS IN SUPRAOPTIC AND PARAVENTRICULAR NUCLEI OF THE HYPOTHALAMUS AND ADH RELEASE FROM THE POSTERIOR PITUITARY Figure shows the neuroanatomy of the hypothalamus and the pituitary gland, where ADH is synthesized and released. The hypothalamus contains two types of magnocellular (large) neurons that synthesize ADH in the supraoptic and paraventricular nuclei of the hypothalamus, about five sixths in the supraoptic nuclei and about one sixth in the paraventricular nuclei. Both of these nuclei have axonal extensions to the posterior pituitary. The most important renal action of ADH is to increase the water permeability of the distal tubule, collecting tubule, and collecting duct epithelia. This effect helps the body to conserve water in circumstances such as dehydration.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "twitch duration.Twitch duration = 40 milliseconds = 0.04 secTetanizing frequency = 1/0.04 = 25 Hz"
+      "Both of these nuclei have axonal extensions to the posterior pituitary.",
+      "The most important renal action of ADH is to increase the water permeability of the distal tubule, collecting tubule, and collecting duct epithelia.",
+      "This effect helps the body to conserve water in circumstances such as dehydration."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

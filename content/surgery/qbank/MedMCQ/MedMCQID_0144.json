@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0144",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "jipmer_2018",
-  "topicName": "JIPMER 2018",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "According to Spetzler-Main criteria, how much score is given for a 5 cm nidus with AV malformation?",
+  "stem": "Which of the following nerve is involved in Frey's syndrome?",
   "options": [
-    "3",
-    "4",
-    "2",
-    "5"
+    "Trigeminal",
+    "Mandibular",
+    "Ariculo temporal",
+    "Lingual"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Spetzler-Main AVM grading scale. Graded Feature Points Assigned Size of AVM < 3 cm 3-6 cm >6 cm 1 2 3 Eloquence1 of adjacent brain Noneloquent Eloquent 0 1 Venous drainage Superficial Deep 0 1 'Eloquent areas include: visual, language, and sensorimotor coex; the thalamus and hypothalamus; the internal capsule; the brainstem; the cerebellar peduncles; and the deep cerebellar nuclei.",
+  "explanationSummary": "Syndrome (Gustatory Sweating) aka auriculotemporal syndrome: Frey's syndrome arises as a complication of parotid surgery usually manifesting several months after the operation. lt is characterised by sweating and flushing of the preauricular skin during mastication causing nuisance to the person or social embarrassment. It is the result of damage to auriculotemporal nerve and aberrant innervation of sweat glands by parasympathetic secretomotor fibres which were destined for the parotid. Now instead of causing salivary secretion from the parotid, they cause secretion from the sweat glands. The condition can be treated by tympanic neurectomy which intercepts these parasympathetic fibres at the level of middle ear.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "JIPMER 2018",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Spetzler-Main AVM grading scale."
+      "Syndrome (Gustatory Sweating) aka auriculotemporal syndrome: Frey's syndrome arises as a complication of parotid surgery usually manifesting several months after the operation.",
+      "lt is characterised by sweating and flushing of the preauricular skin during mastication causing nuisance to the person or social embarrassment.",
+      "It is the result of damage to auriculotemporal nerve and aberrant innervation of sweat glands by parasympathetic secretomotor fibres which were destined for the parotid."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

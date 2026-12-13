@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7250",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Epigenetics deals with genetic modification that do not alter the sequence of DNA. All of the following can detect epigenetic modifications except",
+  "options": [
+    "Chip on chip",
+    "Bisulphite method",
+    "HPLC",
+    "Methylation specific PCR"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Methods to detect epigenetic modifications Sequencing Chip on chip (Microarray) Using Methylation specific primers in PCR Bisulphite method: Bisulphite conves unmethylated cytosine to uracil. This can be detected by sequence analysis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "Methods to detect epigenetic modifications Sequencing Chip on chip (Microarray) Using Methylation specific primers in PCR Bisulphite method: Bisulphite conves unmethylated cytosine to uracil.",
+      "This can be detected by sequence analysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1984",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "miscellaneous",
+  "topicName": "miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient admitted to an ICU is on a central venous line for the last one week. He is on ceftazidime and amikacin. After 7 days of antibiotics, he develops a spike of fever, and his blood culture is positive for gram-positive cocci in chains, which are catalase negative. Following this, vancomycin was staed, but the culture remained positive for the same organism even after 2 weeks of therapy. The most likely organism causing infection is",
+  "options": [
+    "Coagulase- negative staphylococcus",
+    "Staphylococcus aureus",
+    "Enterococcus faecalis",
+    "Viridans streptococci"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "From the case scenario, the most likely organism involved is Enterococcus faecalis. The organism is described as gram positive cocci in chains, which are catalase negative. This helps rule out Staphylocococcus aureus and coagulase-negative Staphylococcus. Streptococcus viridians is usually sensitive to penicillin and vancomycin hence it is ruled out. Here, even after treatment with aminoglycosides, cephalosporin, and vancomycin, the culture remains positive. So, this is a case of vancomycin-resistant enterococci. The mechanism is the alteration of the D-alanyl-D-alanine chain in cell wall. Reference: Ananthanarayan and Paniker&;s Textbook of Microbiology Tenth edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "miscellaneous",
+    "keyPoints": [
+      "From the case scenario, the most likely organism involved is Enterococcus faecalis.",
+      "The organism is described as gram positive cocci in chains, which are catalase negative.",
+      "This helps rule out Staphylocococcus aureus and coagulase-negative Staphylococcus."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

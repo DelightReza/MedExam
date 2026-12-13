@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_0877",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are true regarding R5 strain of HIV except",
+  "options": [
+    "Utilizes CCR5 Co-receptor",
+    "Predominates in late stages of HIV",
+    "Transmits HIV efficiently",
+    "Infects microglial cells"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "R5 Trophic Virus A strain of HIV that enters and infects a host CD4 cell by attaching to the CCR5 coreceptor on the CD4 cell. To enter a CD4 cell, HIV must first attach to a CD4 receptor, then attach to either the CCR5 or CXCR4 coreceptor, and finally fuse its membrane with the CD4 cell membrane. HIV is usually R5-tropic (uses CCR5) during the early stages of infection, but the virus may later switch to using either only CXCR4 (X4-tropic) or both CCR5 and CXCR4 (dual-tropic). An HIV drug called a CCR5 inhibitor blocks HIV from attaching to the CCR5 coreceptor, which prevents HIV entry into the CD4 cell. Ref:",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "R5 Trophic Virus A strain of HIV that enters and infects a host CD4 cell by attaching to the CCR5 coreceptor on the CD4 cell.",
+      "To enter a CD4 cell, HIV must first attach to a CD4 receptor, then attach to either the CCR5 or CXCR4 coreceptor, and finally fuse its membrane with the CD4 cell membrane.",
+      "HIV is usually R5-tropic (uses CCR5) during the early stages of infection, but the virus may later switch to using either only CXCR4 (X4-tropic) or both CCR5 and CXCR4 (dual-tropic)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

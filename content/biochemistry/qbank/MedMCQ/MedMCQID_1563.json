@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1563",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "transcription",
+  "topicName": "Transcription",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The base sequence of the strand of DNA used as the template for transcription has the base sequence GATCTAC. What is the base sequence of RNA product?",
+  "options": [
+    "CTAGATG",
+    "GTAGATC",
+    "GAUCUAC",
+    "GUAGAUC"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Remember when the polarity of given DNA or RNA strand is not given in question always assume it as a 5' - 3' direction according to convention. So the given The DNA template strand is 5' GATCTAC 3'. So, the complementary DNA strand will be 3' CTAGATG 5'. The sequence of RNA formed will be exactly same to this strand. So Now for RNA, change T to U. So, we get 3' CUAGAUG 5'. Now in the options, polarity is not given so assume they are asking you RNA sequence in 5' - 3' direction. Now we have to arrange the RNA sequence from 5' - 3' direction. So the answer is 5' GUAGAUC 3'.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Transcription",
+    "keyPoints": [
+      "Remember when the polarity of given DNA or RNA strand is not given in question always assume it as a 5' - 3' direction according to convention.",
+      "So the given The DNA template strand is 5' GATCTAC 3'.",
+      "So, the complementary DNA strand will be 3' CTAGATG 5'."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

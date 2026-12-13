@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0089",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A patient was given ampicillin 2 g intravenously. After that, the person developed rash on skin, hypotension and difficulty in breathing. The patient should be managed by",
+  "stem": "Which of the following drug has gameticidal action against all species of plasmodium?",
   "options": [
-    "0.5 ml of 1:1000 adrenaline by intramuscular route",
-    "0.5 ml of 1:1000 adrenaline by intravenous route",
-    "0.5 ml of 1:10000 adrenaline by intramuscular route",
-    "0.5 ml of 1:10000 adrenaline by intravenous route"
+    "Primaquine",
+    "Chloroquine",
+    "Quinine",
+    "None of these"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Penicillins are prone to cause allergic reactions features like rash on skin, hypotension ,difficulty in breathing are suggestive of anaphylactic shock. Drugs Frequently causing allergic reactions Penicillins Aspirin Cephalosporins Indomethacin Sulfonamides Carbamazepine Tetracyclines Allopurinol Quinolones ACE inhibitors Metronidazole Methyldopa Abacavir Hydralazine Antitubercular drugs Local anaesthetics Phenothiazines In case of anaphylactic shock the resuscitation council of UK has recommended the following measure : * Put the patient in reclining position, administer oxygen at high flow rate and perform cardiopulmonary resuscitation if required.* Inject adrenaline 0.5 mg (0.5 ml of I in I 000 solution for adult, 0.3 ml for child 6-12 years and 0.15 ml for child upto 6 years) i.m.;",
+  "explanationSummary": "Primaquine: It is gameticidal against all species of Plasmodium i.e. vivax, ovale, falciparum, malariae. Hence, it is DOC to prevent transmission of malaria. It is also used for Radical cure of vivax and ovale malaria as it can kill hypnozoites as well. Chloroquine and Quinine: Gameticidal against P. vivax species only",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Penicillins are prone to cause allergic reactions features like rash on skin, hypotension ,difficulty in breathing are suggestive of anaphylactic shock."
+      "Primaquine: It is gameticidal against all species of Plasmodium i.e.",
+      "vivax, ovale, falciparum, malariae.",
+      "Hence, it is DOC to prevent transmission of malaria."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

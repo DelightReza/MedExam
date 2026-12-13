@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0016",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Major determinant of loading dose of a drug is",
+  "stem": "Treatment of choice for anaphylactic shock is:",
   "options": [
-    "Half life",
-    "Clearance",
-    "Volume of distribution",
-    "Bioavailability"
+    "Adrenaline 0.5 mL of 1:1000 solution by intramuscular route",
+    "Adrenaline 1 mL of 1:10000 by intravenous route",
+    "Atropine 3 mg intravenously",
+    "Adenosine 12 mg intravenously"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "LOADING DOSE = Vd * target plasma concentration MAINTENANCE DOSE = Clearance * target plasma concentration",
+  "explanationSummary": "DOC is adrenaline.Route is intramuscular > subcutaneous.Dose: 0.5 ml of 1:1000(1mg/ml solution).This dose is repeated once gain within 10 minutes.If it's still not improving; then intravenous 1:10,000 dose is given.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "LOADING DOSE = Vd * target plasma concentration MAINTENANCE DOSE = Clearance * target plasma concentration"
+      "Key answer: Adrenaline 0.5 mL of 1:1000 solution by intramuscular route"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

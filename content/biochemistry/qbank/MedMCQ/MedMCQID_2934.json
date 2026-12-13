@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2934",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The reaction : Acetoacetyl CoA + succinate → succinyl CoA+acetoacetate occurs in all of the following except",
+  "options": [
+    "Brain",
+    "Striated muscle",
+    "Liver",
+    "Cardiac muscle"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Liver The first reaction in use of ketone bodies is activation of acetoacetate. Liver lacks the enzyme CoA transferase; hence cannot utilize ketone bodies.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Liver The first reaction in use of ketone bodies is activation of acetoacetate.",
+      "Liver lacks the enzyme CoA transferase; hence cannot utilize ketone bodies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

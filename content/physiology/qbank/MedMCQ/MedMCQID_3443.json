@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3443",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year old man, weighing 60 Kgs, has a plasma creatinine value of 3 mg/dL. How much is his creatinine clearance?",
+  "options": [
+    "22 mL/min",
+    "44 mL/min",
+    "66 mL/min",
+    "88 mL/min"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Cockroft & Gault formula :- Ccr = x 0.85 (in females)/(72 X Pcr) Putting the given values into the equation, Ccr = /(72 X 3) Ccr=22.22 mL/min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "Cockroft & Gault formula :- Ccr = x 0.85 (in females)/(72 X Pcr) Putting the given values into the equation, Ccr = /(72 X 3) Ccr=22.22 mL/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

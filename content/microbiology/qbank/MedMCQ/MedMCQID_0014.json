@@ -2,35 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0014",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Isolation period of measles:-",
+  "stem": "Postrenal transplant patient presents with diarrhoea after 3 months; it was showing organism measuring 2-6 micron meter and kinoyn stain positive. Most likely it is caused by:",
   "options": [
-    "Onset of prodromal stage until 7th day of rash",
-    "Eruptive stage until 2 days of rash",
-    "Onset of prodromal phase until 3rd day of rash",
-    "Eruptive stage until 7th day of rash"
+    "Balantidium coli",
+    "Clostridium difficile",
+    "Cystoisospora belli",
+    "Cryptosporidium hominis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Isolation period of measles is Onset of prodromal phase until 3rd day of rash. Maximum communicability occurs from onset of prodrome through the first 3-4 days of rash.Prodromal phase-stage last for 4 days(from 10th to 14th day of infection) characterized by Fever, Koplik spots , coryza, nasal discharge, redness .Incubation period of measles is 10 daysEruptive phase- Maculopapular rash appear after 4 days of fever (14day after infection)",
+  "explanationSummary": "Cryptosporidium hominisOppounistic infections are extremely common post-transplant in the period staing from 1 month post-transplant to 6 months post-transplant.Clostridium difficle is usually seen within 1 month post-transplant because of profound antibiotic use.Kinoyn stain (Modified acid fast) positivity rules out Balantidium.Now it is between cryptosporidium vs cycloisospora. Size (smaller i.e., 2-6 microns) tells us that the organism is undoubtedly cryptosporidium hominis (previously parvum).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Isolation period of measles is Onset of prodromal phase until 3rd day of rash."
+      "Size (smaller i.e., 2-6 microns) tells us that the organism is undoubtedly cryptosporidium hominis (previously parvum)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1678",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient was admitted to the hospital, and ECG lead III was recorded. It was found to contain no S wave. The P, R, and T waves appeared normal. What conclusions can you draw?",
+  "options": [
+    "Activationofpasofthebaseoftheheaareabnormal",
+    "Activation ofpas of the apex of the hea are abnormal",
+    "There has been cardiac depression",
+    "There are no indications of cardiac abnormalities"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The standard limb leads I, II, and III--each record the differences in potential between two limbs. Because current flows only in the body fluids, the records obtained are those that would be obtained if the electrodes were at the points of attachment of the limbs, no matter where on the limbs the electrodes are placed. In lead I, the electrodes are connected so that an upward deflection is inscribed when the left arm becomes positive relative to the right (left arm positive). In lead II, the electrodes are on the right arm and left leg, with the leg positive; and in lead III, the electrodes are on the left arm and left leg, with the leg positive. The P wave is produced by atrial depolarization, the QRS complex by ventricular depolarization, and the T wave by ventricular repolarization.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiovascular system",
+    "keyPoints": [
+      "The standard limb leads I, II, and III--each record the differences in potential between two limbs.",
+      "In lead I, the electrodes are connected so that an upward deflection is inscribed when the left arm becomes positive relative to the right (left arm positive).",
+      "In lead II, the electrodes are on the right arm and left leg, with the leg positive; and in lead III, the electrodes are on the left arm and left leg, with the leg positive."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

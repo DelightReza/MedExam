@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_2392",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "musculo_skeletal_disorders",
+  "topicName": "Musculo Skeletal Disorders",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 2-year-old boy has been doing well despite his diagnosis of tetralogy of Fallot. He presented to an outside ER a few days ago with a complaint of an acute febrile illness for which he was started on a \"pink, bubble-gum tasting antibiotic.\" His mother reports that for the past 12 hours or so he has been holding his head saying it hurts and he is less active than normal. On your examination, he seems to have a severe headache, nystagmus, and ataxia. Which of the following would be the most appropriate first test to order?",
+  "options": [
+    "Urine drug screen",
+    "Blood culture",
+    "Lumbar puncture",
+    "CT or MRI of the brain"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient in the question has a brain abscess, a condition more commonly seen in patients with cardiac defects that have right-to-left shunts associated with them. The antibiotics that he received from the ER kept the condition somewhat under control, but was unlikely to cure the condition, which ultimately progressed. The diagnostic tool of choice is imaging, and either CT or MRI is indicated. Lumbar puncture would be contraindicated in this patient until after imaging (the patient is at risk for brain herniation) and the CSF (and blood) cultures are usually negative. The patient is not experiencing new cardiac problems, so an echocardiogram is not indicated immediately. If the patient has negative imaging of the brain, then a urine drug screen might be indicated, but not as a test of first choice.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Musculo Skeletal Disorders",
+    "keyPoints": [
+      "The patient in the question has a brain abscess, a condition more commonly seen in patients with cardiac defects that have right-to-left shunts associated with them.",
+      "The antibiotics that he received from the ER kept the condition somewhat under control, but was unlikely to cure the condition, which ultimately progressed.",
+      "The diagnostic tool of choice is imaging, and either CT or MRI is indicated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

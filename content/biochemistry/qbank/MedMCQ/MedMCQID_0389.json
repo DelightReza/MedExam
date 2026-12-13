@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0389",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The following enzyme is required for the hexose monophosphate shunt pathway:",
+  "options": [
+    "Glucose-6-phosphatase",
+    "Phosphorylase",
+    "Aldolase",
+    "Glucose-6-phosphate dehydrogenase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Glucose-6-phosphate is oxidized by NADP+ dependent Glucose-6-phosphate dehydrogenase (GPD). 6-phospho glucono lactone is formed. One molecule of NADPH is formed in the reaction. This is the rate-limiting step. Regulation is effected by this enzyme Reference: Vasudevan 7th ed, pg 130",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Glucose-6-phosphate is oxidized by NADP+ dependent Glucose-6-phosphate dehydrogenase (GPD).",
+      "6-phospho glucono lactone is formed.",
+      "One molecule of NADPH is formed in the reaction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

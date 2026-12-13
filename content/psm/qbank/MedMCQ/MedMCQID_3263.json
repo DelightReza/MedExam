@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3263",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The interval time between receipt of infection and maximum infectivity of the host is known as:",
+  "options": [
+    "Secondary attack rate",
+    "Incubation period",
+    "Generation time",
+    "Serial interval"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Secondary attack rate: It is the number of exposed individuals who develop a disease within the incubation period following exposure to a primary case. Serial interval: It is the time gap between the detection of the primary case and the secondary case in a communicable disease. Generation time: It is the interval time between receipt of infection and maximum infectivity of the host. Ref: Park 21st edition, page 95.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Secondary attack rate: It is the number of exposed individuals who develop a disease within the incubation period following exposure to a primary case.",
+      "Serial interval: It is the time gap between the detection of the primary case and the secondary case in a communicable disease.",
+      "Generation time: It is the interval time between receipt of infection and maximum infectivity of the host."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0066",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Pegloticase used in which of the following conditions?",
+  "stem": "A nurse got accidental prick from the HIV infected needle. Which of the following is T/F regarding the management of this nurse?a. Lamivudine used as monotherapy in post-exposure prophylaxis (t/f)b. Washing hands advised(t/f)c. Viral markers at the time of prick(t/f)d. Repeat serology at 6 weeks (t/f)",
   "options": [
-    "Chronic Gout",
-    "Psoriatic ahritis",
-    "RA",
-    "Paralytic Ileus"
+    "b,c,d true a false",
+    "a, b true c,d false",
+    "b,c true a,d false",
+    "All true"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Chronic Gout* Pegloticase is a medication for the treatment of Severe, Treatment - Refractory, Chronic Gout.* It is a third line treatment in those in whom other treatments are not tolerated.* Drug is administered by infusion intravenously.",
+  "explanationSummary": "b,c,d true a false* Lamivudinemonotherapy is the incorrect option. Instead, dual drug therapy of Tenofovir 300mg + Lamivudine 300mg (FDC) is recommended.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Key answer: Chronic Gout"
+      "b,c,d true a false* Lamivudinemonotherapy is the incorrect option.",
+      "Instead, dual drug therapy of Tenofovir 300mg + Lamivudine 300mg (FDC) is recommended."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

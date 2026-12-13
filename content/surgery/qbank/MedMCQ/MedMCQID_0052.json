@@ -2,7 +2,7 @@
   "qid": "MedMCQID_SURGERY_0052",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
@@ -11,23 +11,24 @@
   "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Tumor marker for seminoma:",
+  "stem": "Most common functional tumors of endocrine pancreas?",
   "options": [
-    "PLAP",
-    "LDH",
-    "AFP",
-    "HCG"
+    "Vipoma",
+    "Gastrinoma",
+    "Glucagonoma",
+    "Somatostatinoma"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. PLAPPLAP (Placental alkaline phosphatase):Elevated levels present in as many as 40% patients with advanced disease.Most useful as a marker for bulk disease.Elevated in seminomaa",
+  "explanationSummary": "Answer- B. GastrinomaInsulinoma is the most common functional tumour but if that wasnt there in the optios then gastrinoma is the next answer.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "PLAPPLAP (Placental alkaline phosphatase):Elevated levels present in as many as 40% patients with advanced disease.Most useful as a marker for bulk disease.Elevated in seminomaa"
+      "GastrinomaInsulinoma is the most common functional tumour but if that wasnt there in the optios then gastrinoma is the next answer."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

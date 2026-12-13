@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0125",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "central_nervous_system",
-  "topicName": "Central Nervous system",
+  "topicId": "antiplatelets_and_fibrinolytics",
+  "topicName": "Antiplatelets and Fibrinolytics",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The drug used in petit mal seizures and has a narrow spectrum of antiepileptic activity is",
+  "stem": "Gp2b3A inhibitors are all except -",
   "options": [
-    "Lamotrigine",
-    "Ethosuximide",
-    "Phenytoin",
-    "Primidone"
+    "Abciximab",
+    "Eptifibatide",
+    "Tirofiban",
+    "Prasugrel"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Ethosuximide and valproate are the drugs of choice for absence seizures and are more effective than lamotrigineReference: Katzung Pharmacology; 12th edition; Page no: 418",
+  "explanationSummary": "Prasugrel Glycoproteins lIb / IIIa inhibitorso The platelet glycoprotein mediates platelet aggregation via binding of adhesive proteins such as fibrinogen and Von Willebrand factor.o GP lib / Ilia inhibitors, inhibit platelet aggregation by blocking GPIIb / IlIa.o They are more complete inhibitors than either aspirin or clopidogrel / ticlopidinejj because they inhibit final pathway in platelet aggregation (whether it is mediated by ADP or TXA2), while aspirin blocks only TXA2 pathway and clopidogrel blocks only ADP pathway,o Drugs are -o In addition to inhibiting Gp lib / Ilia receptor, abciximab also inhibits ay(33 receptor (which binds vitronectin) and amb2 (a leukocyte integerin). This action is responsible for anti-inflammatory and antiproliferative properties of abciximab.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Central Nervous system",
+    "title": "Antiplatelets and Fibrinolytics",
     "keyPoints": [
-      "Ethosuximide and valproate are the drugs of choice for absence seizures and are more effective than lamotrigineReference: Katzung Pharmacology; 12th edition; Page no: 418"
+      "This action is responsible for anti-inflammatory and antiproliferative properties of abciximab."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

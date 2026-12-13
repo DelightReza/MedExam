@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_5475",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A normal MCV would be expected in a patient with which one of the following conditions?",
+  "options": [
+    "Resection of the terminal ileum",
+    "thalassemia minor",
+    "2 days post-acute bleed",
+    "Chronic bleeding duodenal ulcer"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A patient who is 2 days post-acute bleed will have a normal MCV because the bone marrow has not had enough time to release reticulocytes into the peripheral blood. Reticulocytes are larger than a mature RBC and could potentially increase the MCV. The other choices in the question are conditions associated with either an increase or decrease in the MCV. A pregnant woman not taking vitamin supplements will very likely develop folate deficiency because she has only a 3-4 month supply of the vitamin in her liver. A patient with resection of the terminal ileum will develop vitamin B deficiency, since the terminal ileum has receptors for the vitamin B factor complex for reabsorption.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "A patient who is 2 days post-acute bleed will have a normal MCV because the bone marrow has not had enough time to release reticulocytes into the peripheral blood.",
+      "Reticulocytes are larger than a mature RBC and could potentially increase the MCV.",
+      "The other choices in the question are conditions associated with either an increase or decrease in the MCV."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

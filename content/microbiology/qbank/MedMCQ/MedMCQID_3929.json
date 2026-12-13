@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_3929",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "bacteria",
+  "topicName": "Bacteria",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following factors released by heating a suspension of sheep erythrocytes is required for the growth of Haemophilus Influenzae in chocolate agar?",
+  "options": [
+    "Hemin",
+    "Nicotinamide adenine dinucleotide (NAD)",
+    "Hemoglobin",
+    "Hemolysin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "NAD.a. Members of Hemophilus require for one or more of the accessory factors: X & V in bloodb. Factor X is heme whereas factor V is NAD/NADP.c. The V factor (NAD) is trapped in the RBC's in blood agar. Hence, on blood agar, Hemophilus influenzae shows poor growth.d. By heating blood agar, V factor is released into the medium.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Bacteria",
+    "keyPoints": [
+      "Members of Hemophilus require for one or more of the accessory factors: X & V in bloodb.",
+      "Factor X is heme whereas factor V is NAD/NADP.c.",
+      "The V factor (NAD) is trapped in the RBC's in blood agar."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

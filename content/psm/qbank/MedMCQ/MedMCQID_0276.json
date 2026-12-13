@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0276",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Numerator in negative predictive value -",
+  "options": [
+    "True positive",
+    "False positive",
+    "True negative",
+    "False negative"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "True negative o The results of a screening test can be arranged in following table : -Screening test resultsDiagnosisTotalDiseasedNot diseasedPositiveNegativeTrue positive (a)False negative (c)False positive (b)True negative (d)a + bc + dTotala + cb + d From this table following measure can be obtained : -i) Sensitivityo It is the percentage of diseased people that wrho are diagnosed as having disease,o Total number of diseased people = True positive + False negative.o Number of people (among diseased people) diagnosed as having disease = True positives,o So, percentage of truely diagnosed people : -Number of true positiveSensitivity = ---------------------------------------------------------------------------------Number of true positives - Number of false negative.Specificityo It is the percentage of healthy people who are identified as…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "Key answer: True negative"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

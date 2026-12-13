@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0166",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "ct_scan",
-  "topicName": "CT SCAN",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "One side weakness, On NCCT No hemorrhage seen, BP is 160/100 what you should do as clinician?",
+  "stem": "Which one of the following condition is not associated with cupping and fraying of metaphyses of long bones in children?",
   "options": [
-    "Manage BP",
-    "Do Nothing",
-    "Thrombolytics",
-    "Aspirin plus Clopidogril"
+    "Rickets",
+    "Lead poisoning",
+    "Metaphyseal dysplasia",
+    "Hypophosphatasia"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "- One sided weakness indicates stroke. Stroke - IOC for stroke - NCCT - IOC for acute infarct / ischemic stroke is MRI (Diffusion weighted MRI) NCCT Hyperdense Hypodense / normal Haemorrhagic stroke Ischemic stroke / acute infarct - If MRI cannot be done and ischemic stroke is suspected: Sta thrombolytics. - BP should not be managed unless more than 180/110- ONLY aspirin is proven to be useful as an antiplatelet in the management of acute infarcts.",
+  "explanationSummary": "Cupping and fraying of metaphysis of long bones does not occur in lead poisoning. In lead poisoning bone changes become radiologically evident 3 months after chronic lead poisoning. Changes include dense metaphyseal bands exceeding coical density of same bone, found in growing skeleton. Interference with normal modeling may result in splaying of the metaphysis resulting in Erlenmeyer flask deformity. Ref: Bone and Joint Disorders By Francis A. Burgener, Mati Kormano, Tomi Pudas, 2nd Edition, Pages 316, 332; Radiology Review Manual By Wolfgang Dahne, 7th Edition, Page 159; Pediatric Endocrine Disorders By Desai, Meena P, Page 73.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "CT SCAN",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "- One sided weakness indicates stroke.",
-      "- BP should not be managed unless more than 180/110- ONLY aspirin is proven to be useful as an antiplatelet in the management of acute infarcts."
+      "Cupping and fraying of metaphysis of long bones does not occur in lead poisoning.",
+      "In lead poisoning bone changes become radiologically evident 3 months after chronic lead poisoning.",
+      "Changes include dense metaphyseal bands exceeding coical density of same bone, found in growing skeleton."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

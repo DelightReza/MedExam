@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1980",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "CT or Hounsfield numbers depend upon:",
+  "options": [
+    "Mass density",
+    "Electron density",
+    "Atomic number",
+    "Atomic mass"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Mass density The essential physics of medical imaging By Jerrold T. Bushberg 2/e p3.56 writes? \"What do CT numbers correspond to physically in the patient? CT images are produced with a highly filtered, high-kV x-ray beam, with an average energy of about 75 keV. At this energy in muscle tissue, about 91% of x-ray interactions are Comptom scatter. For .fat and hone, Compton scattering interactions are 94% and 74%, respectively. Therefore, CT numbers and CT images derive their contrast mainly .from the physical propeies of tissue that influence Compton scatter. Density (g/cubic cm) is a very impoant discriminating propey of tissue, and the linear attenuation coefficient (p) tracks linearly with density.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Mass density The essential physics of medical imaging By Jerrold T.",
+      "Bushberg 2/e p3.56 writes?",
+      "\"What do CT numbers correspond to physically in the patient?"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,34 +2,35 @@
   "qid": "MedMCQID_SURGERY_0171",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "all_india_exam",
-  "topicName": "All India exam",
+  "topicId": "stomach_duodenum",
+  "topicName": "Stomach & Duodenum",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#InvestigationOfChoice"
+    "#ExceptTrap"
   ],
-  "stem": "Investigation of choice for esophageal rupture is",
+  "stem": "The most accurate diagnostic test for Zollinger-Ellison syndrome (ZES) is",
   "options": [
-    "Dynamic MRI",
-    "Rigid esophagoscopy",
-    "Barium contrast swallow",
-    "Water soluble low molecular weight contrast swallow"
+    "Fasting serum gastrin",
+    "Computed tomography (CT) scan",
+    "Endoscopy",
+    "Secretin stimulation test"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Gastrografin (water soluble) is preferred to prevent extravasation of barium into the mediastinum or pleura. If no leak is seen, a barium study should follow",
+  "explanationSummary": "-All patients with gastrinoma have an elevated gastrin level, and hypergastrinemia in the presence of elevated basal acid output (BAO) strongly suggests gastrinoma. -Patients with gastrinoma usually have a BAO >15 mEq/h or >5 mEq/h if they have had a previous procedure for peptic ulcer. -Acid secretory medications should be held for several days before gastrin measurement, because acid suppression may falsely elevate gastrin levels. 1). The diagnosis of Zollinger-Ellison syndrome (ZES) is confirmed by the secretin stimulation test. An intravenous (IV) bolus of secretin (2 U/kg) is given and gastrin levels are checked before and after injection. - An increase in serum gastrin of 200 pg/mL or greater suggests the presence of gastrinoma.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "All India exam",
+    "title": "Stomach & Duodenum",
     "keyPoints": [
-      "Gastrografin (water soluble) is preferred to prevent extravasation of barium into the mediastinum or pleura.",
-      "If no leak is seen, a barium study should follow"
+      "-All patients with gastrinoma have an elevated gastrin level, and hypergastrinemia in the presence of elevated basal acid output (BAO) strongly suggests gastrinoma.",
+      "-Patients with gastrinoma usually have a BAO >15 mEq/h or >5 mEq/h if they have had a previous procedure for peptic ulcer.",
+      "-Acid secretory medications should be held for several days before gastrin measurement, because acid suppression may falsely elevate gastrin levels."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

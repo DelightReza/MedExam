@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2974",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_nucleic_acids",
+  "topicName": "Metabolism of nucleic acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which type of mutations usually involves mutation of a gene coding for the following molecule?",
+  "options": [
+    "Silent mutation",
+    "Nonsence mutation",
+    "Missense mutation",
+    "Nonsense suppressor mutation"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "A nonsense suppressor mutation is a secondary mutation that reverses the effect of a primary nonsense or chain-termination mutation. Ordinarily, no transfer RNA (tRNA) molecule can recognize a nonsense codon; therefore, protein synthesis terminates when the ribosome reaches such a codon. A nonsense suppressor mutation usually involves the mutation of a tRNA gene, so that the anticodon of the tRNA is altered to a sequence that is complementary to a nonsense codon. The altered tRNA can then bind to the nonsense codon and inse an amino acid at that point in the protein sequence. Thus, protein synthesis is allowed to continue, and the nonsense mutation is suppressed. A silent mutation is one that causes no change in the amino acid sequence of a protein. A missense mutation causes a single amino acid change.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of nucleic acids",
+    "keyPoints": [
+      "A nonsense suppressor mutation is a secondary mutation that reverses the effect of a primary nonsense or chain-termination mutation.",
+      "Ordinarily, no transfer RNA (tRNA) molecule can recognize a nonsense codon; therefore, protein synthesis terminates when the ribosome reaches such a codon.",
+      "A nonsense suppressor mutation usually involves the mutation of a tRNA gene, so that the anticodon of the tRNA is altered to a sequence that is complementary to a nonsense codon."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

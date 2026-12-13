@@ -2,37 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0080",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "optics_and_refraction",
-  "topicName": "Optics and refraction",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Treatment of choice for Aniseikonia",
+  "stem": "A young patient presented with sudden painless loss of vision with systolic murmur over chest, ocular examination reveals - cherry red spot in macula with clear AC, with perception of light, diagnosis:",
   "options": [
-    "Ohoptic exercise",
-    "Spectacles",
-    "Surgery",
-    "Contact lens"
+    "Central retinal aery occlusion",
+    "Central retinal vein occlusion",
+    "Macular choroiditis with infective endocarditis",
+    "Central serous retinopathy"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Treatment 1. Optical aniseikonia may be corrected by aniseikonic glasses, contact lenses or intraocular lenses depending upon the situation. 2. For retinal aniseikonia treat the cause. 3. Coical aniseikonia is very difficult to treat. Image : Aniseikonia Reference : A K KHURANA OPHTALMOLOGY,Edition 4,Page-39",
+  "explanationSummary": "A i.e. Central retinal aery occlusion All the above can lead to sudden painless loss of vision, but Cherry-Red Spot is seen only in CRAO Sudden Painful Painless * Acute * Macular edema congestive * CRAO Q (central retinal aery (angle occlusion) closure) * CRVO Q (central retinal vein occlusion) glaucoma Q * Central serous retinopathy * Acute * Retinal detachment Q iridocyclitis * Exudative Age Related Macular (uveitis) Q Degeneration (ARMD) * Chemical & * Vitreous & retinal haemorrhage (eg mechanical Eale's disease) Q injury to * Optic neuritis Q eyeball * Methyl alcohol amblyopia * Subluxation or dislocation of lens Gradual Painful Painless * Corneal * Progressive pterygium ulceration * Corneal dystrophy * Chronic * Corneal degeneration simple * Cataract Q (developmental & senile) glaucoma * Chorioretinal degeneration * Chronic * Dry typ…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Optics and refraction",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Optical aniseikonia may be corrected by aniseikonic glasses, contact lenses or intraocular lenses depending upon the situation.",
-      "For retinal aniseikonia treat the cause.",
-      "Coical aniseikonia is very difficult to treat."
+      "Key answer: Central retinal aery occlusion"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

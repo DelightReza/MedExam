@@ -2,35 +2,36 @@
   "qid": "MedMCQID_PSM_0046",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "If the distribution of intraocular pressure (IOP) seen in 100 glaucoma patients has an average 30 mm with an SD of 1, what is the lower limit of the average that can be expected 95% of times -",
+  "stem": "Regarding Influenza, not true statement is",
   "options": [
-    "28",
-    "26",
-    "32",
-    "25"
+    "Secondary attack rate 5-15%",
+    "Virus shedding present before the patient presents with symptoms",
+    "1-5 years age is not a high risk age group",
+    "Aquatic birds are reservoir"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In the given question, Mean (μ) = 30 mm and SD (σ) = 1.0 mm Thus, 95% values are contained in the range of Mean ± 2 SD (µ ± 2s) or 30 ± 2 (1) So, 95% values are contained in the range 30 – 2 mm and 30 + 2 mm OR between 28 and 30 mm.",
+  "explanationSummary": "- High risk age group of influenza include, - those > 65 years & - those < 5 years",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: 28"
+      "- High risk age group of influenza include, - those > 65 years & - those < 5 years"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

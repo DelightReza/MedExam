@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0025",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Golgi tendon organ function is?",
+  "stem": "Which of the following is TRUE about propagated nerve action potential?",
   "options": [
-    "Detects the dynamic change in muscle length",
-    "Detects the muscle tension",
-    "Detects the muscle stretch",
-    "Detects the muscle strength"
+    "Decremental",
+    "Not affected by hypoxia",
+    "Fastest in C fibers",
+    "Not affected by membrane capacitance"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "There are two proprioceptors in a muscle: - Muscle spindle Golgi tendon organ - Situated in belly or muscle - Formed by intra-fusal fibres - Detects the length of muscle when muscle is stationary - Detect rate of change of length - Present in tendon - Made up of tendon fibres - Detects the muscle tension. - Detects rate of change of tension.",
+  "explanationSummary": "Acute and chronic hypoxias are associated with reduced nerve conduction velocity, neuronal action potential generation and axonal transport. In the central neurons, the reduction of nerve cell excitability in hypoxia is primarily because of increased K+ conductance. So, hypoxia also affects action potential. But compared to other statements, its can be the answer.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "- Detects rate of change of tension."
+      "Acute and chronic hypoxias are associated with reduced nerve conduction velocity, neuronal action potential generation and axonal transport.",
+      "In the central neurons, the reduction of nerve cell excitability in hypoxia is primarily because of increased K+ conductance.",
+      "So, hypoxia also affects action potential."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

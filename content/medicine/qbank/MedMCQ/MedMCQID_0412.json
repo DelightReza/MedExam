@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0412",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the best predictor for future risk of cardiovascular events?",
+  "options": [
+    "hs CRP",
+    "Interleukin 6",
+    "Lipoprotein 'a'",
+    "Homocysteine"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "CRP is made in the liver in response to excess triglyceride storage. Elevated CRP levels>3mg/l using a high sensitive assay is associated with an increased risk of CHD. Another useful marker is lipoprotein associated phospholipase A2(LpPLA2). It is made by macrophages in response to excess cholesterol storage. Its level when >270ng/ml is associated with CHD. Ideal value for CRP is <2mg/l and for LpPLA2 is < 200ng/ml. Ref: Glycemic Control in Hospitalized Patients By Lillian Lien, Page 38; High Density Lipoproteins, Dyslipidemia and Coronary Hea Disease By Ernst J. Schaefer, Pages 186-7",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "CRP is made in the liver in response to excess triglyceride storage.",
+      "Elevated CRP levels>3mg/l using a high sensitive assay is associated with an increased risk of CHD.",
+      "Another useful marker is lipoprotein associated phospholipase A2(LpPLA2)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

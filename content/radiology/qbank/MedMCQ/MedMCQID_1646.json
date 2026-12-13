@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1646",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A girl’s mandible radiograph shows soap bubble appearance of a lytic lesion. On aspiration, the lesion shows blood. Whirring sound is heard from the lesion, as if connected with the girl’s heart. The girl is also able to feel her heartbeat in the lesion. What should be the next investigation?",
+  "options": [
+    "Non contrast CT",
+    "CT Angiography",
+    "CBCT",
+    "MRI"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Although CT-angiography may reveal an underlying arteriovenous malformation (AVM) or arteriovenous fistula (AVF), other vascular malformations are not easily evaluated on CT and are better seen on magnetic resonance imaging. For the evaluation of AVMs and AVFs, formal digital subtraction angiography remains the gold standard.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "For the evaluation of AVMs and AVFs, formal digital subtraction angiography remains the gold standard."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

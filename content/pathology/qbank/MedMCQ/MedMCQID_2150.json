@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2150",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following enzymes may contribute in generating free oxygen radicals within neutrophils for killing intracellular bacteria, except:",
+  "options": [
+    "Superoxide Dismutase",
+    "Fenton's reaction",
+    "NADPH oxidase",
+    "Glutathione Peroxidase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Glutathione peroxidase is an enzyme which works as an antioxidant. It catalyses the reaction in which H2O2 is conveed into water. So it does not generate free radicals. Ref: Robbins pathologic basis of disease 6th edn/page 12,13,14.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Glutathione peroxidase is an enzyme which works as an antioxidant.",
+      "It catalyses the reaction in which H2O2 is conveed into water.",
+      "So it does not generate free radicals."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

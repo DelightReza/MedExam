@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3545",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In mass spectrometer, peptide are studied by projection of ?",
+  "options": [
+    "Helium",
+    "Hydrogen ion",
+    "Oxygen",
+    "None"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A mass spectrometer generates multiple ions from the sample under investigation, it then separates them according to their specific mass-to-charge ratio (m/z), and then records the relative abundance of each ion type.In positive ionisation made, a trace of formic acid is often added to aid protonation (addition of proton or hydrogen ion) of sample molecules. Proteins and peptides are usually analysed under positive ionisation conditions.In negative ionisation mode, a trace of ammonia solution or volatile amine is added to aid deprotonation (removal of proton or hydrogen ion) of the sample molecules. Saccharides and oligonucleotides are usually analysed under negative ionisation conditions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Saccharides and oligonucleotides are usually analysed under negative ionisation conditions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

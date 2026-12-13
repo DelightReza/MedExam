@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0032",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Extremely axle insecticide according to WHO classification, are coded as:",
+  "stem": "In a village of 20,000 population 456 bihs occurred in april, 56 showed no signs of life at bih, 56 died before 28 days of life, 34 died between 28 days- 1 year, 500 was total number of deaths in that year. Infant moality rate?",
   "options": [
-    "Red",
-    "Green",
-    "Yellow",
-    "Blue"
+    "197.4",
+    "320",
+    "225",
+    "125"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. RedExtremely toxic insecticide, according to WHO classification, is coded as Red.",
+  "explanationSummary": "225IMR = Number of deaths of children less than 1 year of age in a year X 1000/number of live bihs in the same year.IMR=56+34 X1000/400= 225",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "RedExtremely toxic insecticide, according to WHO classification, is coded as Red."
+      "225IMR = Number of deaths of children less than 1 year of age in a year X 1000/number of live bihs in the same year.IMR=56+34 X1000/400= 225"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1345",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "preoperative_assessment_and_monitoring_in_anaest",
+  "topicName": "Preoperative assessment and monitoring in anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Following surgery a patient develops oliguria. You believe the oliguria is due to hypovolemia, but you seek corroborative data before increasing intravenous fluids. Which of the following values suppos the diagnosis of hypovolemia?",
+  "options": [
+    "Urine sodium of 28 mEq/L",
+    "Urine chloride of 15 mEq/L",
+    "Fractional excretion of sodium less than 1",
+    "Urine/serum creatinine ratio of 20"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A fractional excretion of sodium (FENa) is calculated as (urine sodium x serum creatinine) / (serum sodium x urinary creatinine) x 100. A FENa less than 1% suppos a prerenal etiology for the patient's oliguria. When oliguria occurs postoperatively, it is impoant to differentiate between low output caused by the physiologic response to intravascular hypovolemia and that caused by acute tubular necrosis. A FENa of less than 1% in an oliguric setting indicates aggressive sodium reclamation in the tubules. Values above this suggest a tubular injury such that Na cannot be appropriately reclaimed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Preoperative assessment and monitoring in anaesthesia",
+    "keyPoints": [
+      "A fractional excretion of sodium (FENa) is calculated as (urine sodium x serum creatinine) / (serum sodium x urinary creatinine) x 100.",
+      "A FENa less than 1% suppos a prerenal etiology for the patient's oliguria.",
+      "When oliguria occurs postoperatively, it is impoant to differentiate between low output caused by the physiologic response to intravascular hypovolemia and that caused by acute tubular necrosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

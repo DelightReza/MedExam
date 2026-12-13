@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3451",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "anti_parasitic_drugs",
+  "topicName": "Anti-Parasitic Drugs",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient was being treated with a drug that interferes with the activity of enzyme pyruvate ferredoxin oxidoreductase. Which of the following is the most likely organism causing infection in this patient?",
+  "options": [
+    "Beef tapeworm",
+    "Whipworm",
+    "Cryptosporidium",
+    "Trypanosoma"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Pyruvate ferredoxin oxidoreductase (PFOR) enzyme dependent electron transfer is essential for anaerobic metabolism in many protozoa and bacterial species. The drug that acts by interfering with this reaction is nitazoxanide. It is the only drug available for cryptosporidiosis. It is also approved for treatment of Giardiasis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anti-Parasitic Drugs",
+    "keyPoints": [
+      "Pyruvate ferredoxin oxidoreductase (PFOR) enzyme dependent electron transfer is essential for anaerobic metabolism in many protozoa and bacterial species.",
+      "The drug that acts by interfering with this reaction is nitazoxanide.",
+      "It is the only drug available for cryptosporidiosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

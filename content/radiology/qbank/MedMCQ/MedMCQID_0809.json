@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0809",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which MRI sequence is used to detect brain edema?",
+  "options": [
+    "T1WI",
+    "FLAIR",
+    "SWI",
+    "DWI"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "FLAIR stands for Fluid Attenuation Inversion Recovery Sequence This sequence is similar to T2 with suppression of CSF/Fluid signal so the Brain Edema can be seen better. Figure: FLAIR image showing edema in bilateral occipital lobe in a case of PRES(posterior reversible encephalopathy syndrome).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "FLAIR stands for Fluid Attenuation Inversion Recovery Sequence This sequence is similar to T2 with suppression of CSF/Fluid signal so the Brain Edema can be seen better.",
+      "Figure: FLAIR image showing edema in bilateral occipital lobe in a case of PRES(posterior reversible encephalopathy syndrome)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

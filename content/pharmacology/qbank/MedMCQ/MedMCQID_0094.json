@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0094",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A Pediatrician was called for attending a new born baby in the labour ward. The serum unconjugated bilirubin of this baby was 33 mg/dL. Which of the following drug taken by mother in late 3rd trimester may have lead to this problem?",
+  "stem": "A female in labor ward was administered opioid analgesic. Which of the following drugs should be kept ready for emergency?",
   "options": [
-    "Cotrimoxazole",
-    "Azithromycin",
-    "Ampicillin",
-    "Chloroquine"
+    "Lignocaine",
+    "Naloxone",
+    "Diphenhydramine",
+    "Fentanyl"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Bilirubin given in question is very high; Bilirubin binds to Albumin in blood, so when any drug displaces bilirubin from albumin, it can lead to increased free bilirubin. Cotrimoxazole is a combination of trimethoprim and sulfamethoxazole (a sulfonamide). Sulfonamides (acidic drugs) can displace bilirubin from albumin resulting in excessive free bilirubin. This can cross blood brain barrier in newborn babies which can cause Kernicterus; hence avoided in pregnancy.",
+  "explanationSummary": "Naloxone is an opioid anatagonist given intravenously. It blocks mu, kappa and delta receptors. It is the DOC for opioid toxicity. Lignocaine is a local anaesthetic. Diphenhydramine is a first generation antihistaminic. Fentanyl is a synthetic opioid.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Bilirubin given in question is very high; Bilirubin binds to Albumin in blood, so when any drug displaces bilirubin from albumin, it can lead to increased free bilirubin.",
-      "Cotrimoxazole is a combination of trimethoprim and sulfamethoxazole (a sulfonamide).",
-      "Sulfonamides (acidic drugs) can displace bilirubin from albumin resulting in excessive free bilirubin."
+      "Naloxone is an opioid anatagonist given intravenously.",
+      "It blocks mu, kappa and delta receptors.",
+      "It is the DOC for opioid toxicity."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

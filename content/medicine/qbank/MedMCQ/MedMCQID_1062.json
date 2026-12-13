@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1062",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 20 year old male presented with jaundice for the past 2 weeks. His liver function tests revealed serum bilirubin to be 0.9 mg/dL, SGOT/SGPT to be 1240/1450 IU. He was found to be positive for HBsAg and IgM anti-HEV antibodies and negative for 1gM anti HBc. The most likely diagnosis is",
+  "options": [
+    "Acute hepatitis with mutant hepatitis B virus",
+    "Super infection of hepatitis E virus with chronic hepatitis B infection",
+    "Acute hepatitis with wild type hepatitis B virus",
+    "Co-infection of hepatitis B and E viruses"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Super infection of hepatitis E virus with chronic hepatitis B infection In the given question, patient presents with jaundice, deranged LFT (raised SGOT/SGPT), HBsAg positive, IgM anti-HEV antibodies positive and IgM antiHBc-negative. As the patient is IgM anti-HBc-negative, acute hepatitis B is ruled out. As the patient is IgM anti-HEV antibodies positive so patient is having acute Hepatitis E. In co-infection, both Hepatitis E and Hepatitis B infection occurs simultaneously. In the given question, hepatitis B is chronic and hepatitis E is acute, so it ors superinftction of hepatitis E on hepatitis B Serology of Hepatitis B Hbs Ag Indicates that the person is infected with the viruse.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "As the patient is IgM anti-HBc-negative, acute hepatitis B is ruled out.",
+      "As the patient is IgM anti-HEV antibodies positive so patient is having acute Hepatitis E.",
+      "In co-infection, both Hepatitis E and Hepatitis B infection occurs simultaneously."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

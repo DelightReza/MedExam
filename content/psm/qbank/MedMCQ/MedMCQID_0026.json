@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0026",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Pneumococcal vaccine PCV 23 polysaccharide has shown the best results in the following people",
+  "stem": "A patient with cough was sputum AFB negative but chest X-ray was suggestive of TB. What should be the next step according to RNTCP?",
   "options": [
-    "Sickle cell anemia",
-    "Cystic fibrosis",
-    "Child less than 2 year age",
-    "Recurrent otitis media and sinusitis"
+    "Line probe assay",
+    "Culture",
+    "Nucleic acid amplification test",
+    "Tuberculin test"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "- PCV 23 vaccine is recommended for, - Older people > 65 years age - 2-64 years age if they have, Chronic cardiovascular disease Chronic pulmonary disease Diabetes mellitus Alcoholic Chronic smokers Chronic liver disease / cirrhosis Asplenia like sickle cell disease or splenectomy Immunosuppressed like HIV Organ transplantation Renal disease / transplantation - For children < 2 years age, PCV- 23 is strictly contraindicated.",
+  "explanationSummary": "Answer- C. Nucleic acid amplification testCaridge Based Nucleic Acid Amplification Test (CB-NAAT): The CB'NAAT is known as the GeneXpeft in mostcountries other than India This is prefered first diagnostic test in children and people with TB and HIC co-infection",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Sickle cell anemia"
+      "Key answer: Nucleic acid amplification test"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

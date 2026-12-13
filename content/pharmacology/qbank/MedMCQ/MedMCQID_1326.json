@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1326",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statements about a drug having high plasma protein binding is true?",
+  "options": [
+    "Volume of distribution of the drug is very high",
+    "This drug will be filtered quickly by glomerulus",
+    "This drug is likely to have minimum chances of drug interactions",
+    "High plasma protein binding decreases the volume of distribution"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "* When a drug is highly bound to plasma proteins, it is more likely to stay in blood because protein bound drug does not cross membranes and thus Vd is less. * Glomerular filtration depends on renal blood flow and plasma protein binding. Highly protein bound drugs are less likely to be filtered by the glomerulus. * More than one drug can bind to the same site of plasma protein. This can give rise to displacement interactions among drugs bound to the same site. The drug bound with higher affinity will displace the drug with lower affinity and increase the concentration of its free form.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "* When a drug is highly bound to plasma proteins, it is more likely to stay in blood because protein bound drug does not cross membranes and thus Vd is less.",
+      "* Glomerular filtration depends on renal blood flow and plasma protein binding.",
+      "Highly protein bound drugs are less likely to be filtered by the glomerulus."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

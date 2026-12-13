@@ -2,32 +2,34 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0173",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "retina",
+  "topicName": "Retina",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which morphological type of cataract is most visually handicapping ?",
+  "stem": "Not true regarding retinal anatomy",
   "options": [
-    "Cortical",
-    "Nuclear",
-    "Posterior subcapsular",
-    "Zonular"
+    "Most of the layers of retina are absent at foveala",
+    "The layer of retina in contact with vitreous is retinal pigment epithelium",
+    "Posterior pole consists of optic nerve head and macula",
+    "Fovea has a zone where there is no blood supply"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Cupuliform (Posterior subcapsular) cataract lies right in the pathway of the axial rays and thus causes an early loss of visual acuity.",
+  "explanationSummary": "Layer in contact with vitreous is internal limiting membrane Foveal Avascular Zone- * No blood vessels in this zone * Geometric centre is centre of macula & Fixation point * Impoant landmark in FA * Ora serrata > Foveola: Thinnest pa of retina * Posterior Pole: Macula + Optic nerve head * Optic disc approx: 1.75 mm (H), 1.90 mm (V) * Macula: 5.5 mm (Temporal to optic disc) * Fovea - Centralis : Central depressed pa of Macula, 1.5 mm Foveola - 0.35 mm. * Thinnest pa of retina after ora serrata. * Contains no rods, only cone are there that are covered by internal limiting membrane * The axons are arranged horizontally and are called Henles layer",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Retina",
     "keyPoints": [
-      "Cupuliform (Posterior subcapsular) cataract lies right in the pathway of the axial rays and thus causes an early loss of visual acuity."
+      "* Thinnest pa of retina after ora serrata.",
+      "* Contains no rods, only cone are there that are covered by internal limiting membrane * The axons are arranged horizontally and are called Henles layer"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

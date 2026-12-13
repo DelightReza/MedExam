@@ -2,35 +2,35 @@
   "qid": "MedMCQID_SURGERY_0120",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not an etiological factor for pancreatitis?",
+  "stem": "On abdominal ultrasound gallbladder shows diffuse wall thickening with hyperechoic nodules at neck and comet tail aifacts. The most likely diagnosis will be:",
   "options": [
-    "Abdominal trauma",
-    "Hyperlipidemia",
-    "Islet cell hyperplasia",
-    "Germline mutations in the cationic trypsinogen gene"
+    "Adenomyomatosis",
+    "Adenocarcinoma of gallbladder",
+    "Xanthogranulomatous cholecystitis",
+    "Cholesterol crystals"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Islet cell hyperplasiaGallstones including microlithiasis (MC). Alcohol (2\"d MC). Hyperiglyceridemia. ERCPO. Blunt abdominal trauma",
+  "explanationSummary": "AdenomyomatosisAdenomyomatosis is a benign condition characterized by hyperplastic changes of unknown etiology involving the GB wall.It causes overgrowth of the mucosa, thickening of muscular wall, and formation of intramural diveicula or sinus tracts termed as Aschoff-Rokitansky sinuses.Investigations-USG- The presence of cholesterol crystals in these sinuses can result in \"diamond ring sign\", \"V-shaped\", or \"comet-tail\" aifacts on USG.Treatment- Cholecystectomy is indicated in symptomatic adenomyomatosis or when cholelithiasis is present.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Islet cell hyperplasiaGallstones including microlithiasis (MC)."
+      "Key answer: Adenomyomatosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

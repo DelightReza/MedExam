@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5277",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General Physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "By Fick's first law of diffusion, rate of simple diffusion is NOT propoional to:",
+  "options": [
+    "Surface area",
+    "Temperature",
+    "Concentration gradient",
+    "Thickness of the membrane"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Fick's first law for diffusion: Rate of simple diffusion = - D.A X /d Minus sign indicates downhill transpo D - Diffusion coefficient A - surface area available for diffusion C1 - C2 is the concentration gradient of the diffusing substance d - diffusion distance or thickness of the membrane through which the substance is diffusing. Simple diffusion occurs by viue of kinetic energy of the molecules, and hence is directly propoional to the temperature. However, in the case of Fick's law for describing the rate of simple diffusion, temperature is held constant (same) on either side of the membrane. Hence, in the context of this MCQ, the answer is temperature.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Physiology",
+    "keyPoints": [
+      "Simple diffusion occurs by viue of kinetic energy of the molecules, and hence is directly propoional to the temperature.",
+      "However, in the case of Fick's law for describing the rate of simple diffusion, temperature is held constant (same) on either side of the membrane.",
+      "Hence, in the context of this MCQ, the answer is temperature."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

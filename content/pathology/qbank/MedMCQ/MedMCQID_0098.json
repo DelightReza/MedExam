@@ -2,35 +2,39 @@
   "qid": "MedMCQID_PATHOLOGY_0098",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "A patient presented with intermittent fever, no weight loss, no anorexia, but with a retroperitoneal mass. Peripheral smear findings were normal. Microscopy of the mass is given. What's the diagnosis?",
+  "stem": "All of the following are true about the given instrument except",
   "options": [
-    "NHL",
-    "Castleman disease",
-    "Angiolymphoid hyperplasia",
-    "Ig G4 disease"
+    "Can be done in prone or lateral position",
+    "To find out infiltrative and granulomatous disorders",
+    "Breath holding not necessary",
+    "Platelet count of 40000 is a contraindication"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Onion skin appearance of lymph node is characteristic for Castleman disease It is alympho proliferative disorder. It has 2 variants: Unicentric Has 2 variants: 1)Highly vasculara More common , patients are asymptomatic Histology: -Twinning- Presence of two germinal centers -Onion skin pattern-Lymphocytes causes thickening of mantle zone -Lollipop lesions- Sclerosed blood vessel that infiltrate lymph node germinal center Multicentric ?Associated with immune suppression ?Presents as : Hepatomegaly Splenomegaly Night sweats Fever 2)Plasma cell varianta Less common, patients are symptomatic: - Weight loss -Night sweats -Fever Histology: Plasma cells in interfollicular areas causing hyperplasia of germinal center Lymph node architecture is distoed but LN is preserved in unicentric variant",
+  "explanationSummary": "Given instrument is Bone marrow biopsy needle Bone marrow biopsy can be done in prone or lateral position. Most common site is posterior iliac crest. In obese person, preferred site is anterior superior iliac spine In newly born, preferred site is superficial bone i.e. tibia. To find out infiltrative and granulomatous disorders. Breath holding is not necessary in bone marrow biopsy. During biopsy of other organs like liver , breath holding is necessary. During any bleeding disorder, RBC or WBC disorder or hypo activity of bone marrow, bone marrow biopsy is done . Even in severe thrombocytopenia , Bone marrow biopsy is done.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Onion skin appearance of lymph node is characteristic for Castleman disease It is alympho proliferative disorder."
+      "Given instrument is Bone marrow biopsy needle Bone marrow biopsy can be done in prone or lateral position.",
+      "Most common site is posterior iliac crest.",
+      "In obese person, preferred site is anterior superior iliac spine In newly born, preferred site is superficial bone i.e."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

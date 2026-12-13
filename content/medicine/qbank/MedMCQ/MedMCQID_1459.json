@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_1459",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Which is the most common mechanism of arrhythmia?",
+  "options": [
+    "Re-entry",
+    "Early after depolarization",
+    "Late after depolarization",
+    "Automaticity"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "MC arrhythmia mechanism is re-entry. Re-entry Circulation of an activation wave around an inexcitable obstacle. It is d/t non-homogeneity in myocardial conduction and recovery propeies. The presence of a unidirectional block with slow conduction to allow for retrograde recovery of the blocked myocardium allows the formation of a circuit Two classic examples of re-entry- VF due to acute myocardial ischemia Polymorphic VT in patients with ion channelopathies such as the Brugada syndrome, LQTS, or catecholaminergic polymorphic VT.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "MC arrhythmia mechanism is re-entry.",
+      "Re-entry Circulation of an activation wave around an inexcitable obstacle.",
+      "It is d/t non-homogeneity in myocardial conduction and recovery propeies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

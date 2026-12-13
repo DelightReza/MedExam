@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4651",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "For Significant results p-value should be:-",
+  "options": [
+    "< 0.1",
+    "< 0.5",
+    "< 0.01",
+    "< 0.05"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "P value should be <5% (0.05) for test results to be significant. - P - value - Probability of type I error - Alpha - Maximum threshold of type I error . Globally accepted value of alpha - 5% - Beta --Probability of type II error - If P< alpha- Significant results.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "P value should be <5% (0.05) for test results to be significant.",
+      "- P - value - Probability of type I error - Alpha - Maximum threshold of type I error .",
+      "Globally accepted value of alpha - 5% - Beta --Probability of type II error - If P< alpha- Significant results."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

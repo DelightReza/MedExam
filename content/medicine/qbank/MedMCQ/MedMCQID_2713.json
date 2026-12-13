@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_2713",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_3",
+  "topicName": "ECG and Arrhythmia 3",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 26-year-old man attends an occupational heath assessment in preparation for new employment. A 12 leads ECG is recorded as shown. He is feeling well and is experiencing no symptoms.He has no significant past medical history. Based on the ECG findings what is the most likely diagnosis?",
+  "options": [
+    "Right Bundle Branch Block",
+    "Wolff-Parkinson White Syndrome",
+    "Brugada Syndrome",
+    "Normal Variant"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "ECG=Broad QRS & characteristic delta wave present | Dx WPW Absent PR interval is due to Rapid conduction of electrical signals from atria to ventricles an aberrant pathway (Bundle of Kent). * As Electrical signals to ventricles doesn't come AV node so signals have to pass through myocytes ,not in the conduction pathways, that's why Wide QRS complex * Definitive Mx of WPW syndrome is Radio frequency Ablation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 3",
+    "keyPoints": [
+      "ECG=Broad QRS & characteristic delta wave present | Dx WPW Absent PR interval is due to Rapid conduction of electrical signals from atria to ventricles an aberrant pathway (Bundle of Kent)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

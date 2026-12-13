@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0082",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "An intubated patient with eye opening to pain with abnormal flexion. What is the GCS score?",
+  "stem": "A Patient presented to emergence after A with multiple rib fractures. He is conscious speaking single words. On examination, respiratory rate was 40/minute and BP was 90/40 mmHg. What is immediate next step?",
   "options": [
-    "E2VNTM3",
-    "E2VTM3",
-    "E2V1M3",
-    "E2VTM4"
+    "Urgent IV fluid administration",
+    "Intubate the patient",
+    "Chest X-ray",
+    "Needle inseion in 2nd intercostal space"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Revised Glasgow Coma Scale 2014 Revised GCS (2014) Eye Opening Verbal Response Best Motor Response(M) Spontaneous 4 Oriented 5 Obeying commands 6 To speech 3 Confused 4 Localizing 5 To pressure 2 Words 3 Normal flexion(withdraw) 4 None 1 Sounds 2 Abnormal flexion 3 None 1 Extension 2 None 1 GCS specifically recommends avoiding sternal rubs as it causes bruising & responses can be difficult to interpret. They also do not recommend routine use of retromandibular pressure.",
+  "explanationSummary": "A + Multiple Rib Hemothorax Pneumothorax Tension Pneumothorax Flail chest with pulmonary contusion Conscious + Speaking Single words Dyspnea Tachypnea - RR - 40 min - Tachypnea - BP - 90/40 mmHg - Low BP TENSION Pneumothorax Multiple Rib Dyspnea Tachypnea Low BP Tension Pneumothorax: d/t \"One-way valve\" air leak Complete collapse of punctured lung Mediastinum - opposite side displacement | venous return M/C Penetrating chest trauma. Blunt chest trauma with air leak Latrogenic Clinical Picture: Restlessness Tachypnea Dyspnea Distended neck veins. Management: Clinical dx with dire emergency T/t should be never delayed for radiological confirmation. Hence, CXR is not performed.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "They also do not recommend routine use of retromandibular pressure."
+      "Blunt chest trauma with air leak Latrogenic Clinical Picture: Restlessness Tachypnea Dyspnea Distended neck veins.",
+      "Management: Clinical dx with dire emergency T/t should be never delayed for radiological confirmation.",
+      "Hence, CXR is not performed."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

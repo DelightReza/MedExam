@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4003",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excitation_and_action_potiential",
+  "topicName": "Excitation and Action Potiential",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "At the end of repolarization, the nerve is hyperpolarized. How does the membrane potential return to RMP?",
+  "options": [
+    "Action of Na+/ K+ -pump",
+    "Inward leakage of Na+",
+    "Decrease in K+ efflux",
+    "None of the above mechanisms"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Simultaneously with the action of the pump, there is inward diffusion of Na+ through the leaky channels (not the voltage-gated channels that cause depolarization). This inward leakage of positive charges will take the membrane potential from - 90 mV to original RMP of - 70 mV. Both the pump and the inward leakage will balance out once the potential again reaches - 70 mV.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excitation and Action Potiential",
+    "keyPoints": [
+      "Simultaneously with the action of the pump, there is inward diffusion of Na+ through the leaky channels (not the voltage-gated channels that cause depolarization).",
+      "This inward leakage of positive charges will take the membrane potential from - 90 mV to original RMP of - 70 mV.",
+      "Both the pump and the inward leakage will balance out once the potential again reaches - 70 mV."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

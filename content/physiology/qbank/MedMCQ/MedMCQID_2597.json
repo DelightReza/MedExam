@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2597",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The GFR of a 26-year-old man with glomerulonephritis decreases by 50% and remains at that level. For which substance would you expect to find the greatest increase in plasma concentration?",
+  "options": [
+    "Creatinine",
+    "K+",
+    "Glucose",
+    "Na+"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A 50% reduction of GFR would approximately double the plasma creatinine concentration because creatinine is not reabsorbed or secreted and its excretion depends largely on glomerular filtration. Therefore, when GFR decreases, the plasma concentration of creatinine increases until the renal excretion of creatinine returns to normal. Plasma concentrations of glucose, potassium, sodium, and hydrogen ions are closely regulated by multiple mechanisms that keep them relatively constant even when GFR falls to very low levels.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "A 50% reduction of GFR would approximately double the plasma creatinine concentration because creatinine is not reabsorbed or secreted and its excretion depends largely on glomerular filtration.",
+      "Therefore, when GFR decreases, the plasma concentration of creatinine increases until the renal excretion of creatinine returns to normal.",
+      "Plasma concentrations of glucose, potassium, sodium, and hydrogen ions are closely regulated by multiple mechanisms that keep them relatively constant even when GFR falls to very low levels."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,34 +2,32 @@
   "qid": "MedMCQID_PATHOLOGY_0007",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "True about adult polycystic kidney disease is all, except:",
+  "stem": "Oil red '0' stain is used for:",
   "options": [
-    "Autosomal dominant inheritance",
-    "Hypertension is rare",
-    "Can be associated with cysts in liver, lungs and pancreas",
-    "Pyelonephritis is common"
+    "Glutaraldehyde fixed specimen",
+    "Alcohol fixed specimen",
+    "Formalin fixed specimen",
+    "Frozen specimen"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Hypertension is common in patients with autosomal dominant polycystic kidney disease. It is present in 75% of adult patients and 25% of children.",
+  "explanationSummary": "Frozen specimenFor Connective Tissue and LipidsName of stainElements stainedTrichrome StainCollagenVerhoeff-Van Gieson stain (Best for Elastin)Elastic fibersLuna stainElastin & Mast cellsSilver Methenamine stainReticulinOil red '0' stain (on Fresh specimen)Sudan black (on fixed specimen)FatMallory's PTAH stainMuscle striationsMaius scarlet blue (MSB)FibrinPAS, Silver Methenamine stainBasement membraneBielschowsky (silver stain)Neurofibrillary tangles senile plaquesLuxol fast blueMyelin(Ref Netter :s* Essential Histology 2/e p479)",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Hypertension is common in patients with autosomal dominant polycystic kidney disease.",
-      "It is present in 75% of adult patients and 25% of children."
+      "Key answer: Frozen specimen"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

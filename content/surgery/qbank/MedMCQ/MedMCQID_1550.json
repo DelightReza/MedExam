@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_1550",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "vascular_surgery",
+  "topicName": "Vascular surgery",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A patient presents with varicose veins. Color Doppler evaluation shows sapheno femoral junction incompetence and dilatation of GSV. Deep veins appear normal. Management options include all of the following except:",
+  "options": [
+    "Endovascular stripping",
+    "Amputation",
+    "Sclerotherapy",
+    "Saphenofemoral flush ligation with stripping"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Sclerotherapy is used for telangiectatic vessels and varicose veins less than 3 mm in diameter. -- Schwaz. So here in this case where great saphenous vein is insufficient along with SFJ incompetence sclerotherapy would be of no use. For incompetent SFJ and GSV, Flush ligation and stripping of the saphenous system is performed. This is traditionally performed by ligating the saphenofemoral junction and the major proximal saphenous vein branches through a small incision in the groin. Then the saphenous vein is removed to the point of clusters of varicosities. The saphenous vein can also be ablated by either radiofrequency ablation or endovenous laser treatment.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Vascular surgery",
+    "keyPoints": [
+      "Sclerotherapy is used for telangiectatic vessels and varicose veins less than 3 mm in diameter.",
+      "So here in this case where great saphenous vein is insufficient along with SFJ incompetence sclerotherapy would be of no use.",
+      "For incompetent SFJ and GSV, Flush ligation and stripping of the saphenous system is performed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

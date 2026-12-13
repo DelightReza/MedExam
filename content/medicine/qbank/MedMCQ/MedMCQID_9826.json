@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_9826",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A with tumor lysis syndrome (TLS) is taking allopurinol (Zyloprim). Which laboratory value should the nurse monitor to determine the effectiveness of the medication?",
+  "options": [
+    "Blood urea nitrogen (BUN)",
+    "Serum phosphate",
+    "Serum potassium",
+    "Uric acid level"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Allopurinol is used to decrease uric acid levels. BUN, potassium, and phosphate levels are also increased in TLS but are not affected by allopurinol therapy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Allopurinol is used to decrease uric acid levels.",
+      "BUN, potassium, and phosphate levels are also increased in TLS but are not affected by allopurinol therapy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

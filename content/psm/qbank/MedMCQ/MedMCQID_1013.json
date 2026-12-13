@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_1013",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A test for hepatitis C is performed for 200 patients with biopsy­proven disease and 200 patients known to be free of the disease. The test shows positive results on 180 of the patients with the disease, and negative results on 150 of the patients without the disease. Among those tested, this test therefore",
+  "options": [
+    "Has a positive predictive value of 90%",
+    "Has a sensitivity of 90%",
+    "Has a negative predictive value of 75%",
+    "Has a specificity of 82.5%"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "It is given in the question, a + c (cases) = 200; b + d (healthy) = 200 And also, test shows positive results on 180 of the patients with the disease (200), so a (TP) = 180 and c (FN) = 20; and negative results on 150 of the patients without the disease, so d (TN) = 150 and b (FP) = 50",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Has a sensitivity of 90%"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

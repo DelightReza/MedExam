@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4797",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The area under a normal distribution curve for SD of 2 is",
+  "options": [
+    "65%",
+    "75%",
+    "95%",
+    "99%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "(C) 95% # Normal distribution: In a normal curve the area between one standard deviation on either side of the mean (x+1s) will include approximately 68% of the values in the distribution> Area between two standard deviations on either side of the mean (x + 2s) will cover most of the values i.e., approximately 95% of the values, and> Area between (x + 3s) will include 99.7% of the values.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Key answer: 95%"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

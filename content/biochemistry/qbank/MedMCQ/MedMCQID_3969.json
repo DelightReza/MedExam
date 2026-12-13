@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3969",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "structure_and_function_of_protein",
+  "topicName": "Structure and function of protein",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In Wobble hypothesis, the true statement regarding variation is",
+  "options": [
+    "3' end of anticodon",
+    "5' end of anticondon",
+    "m-RNA",
+    "t-RNA"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The degeneracy of the genetic code resides mostly in the last nucleotide of the codon triplet, suggesting that the base pairing between this last nucleotide and the corresponding nucleotide of the anticodon is not strictly by the Watson-Crick rule. This is called wobble; the pairing of the codon and anticodon can \"wobble\" at this specific nucleotide-to-nucleotide pairing site . For example, the two codons for arginine, AGA, and AGG, can bind to the same anticodon having a uracil at its 5' end (UCU). Similarly, three codons for glycine can form a base pair from one anticodon, 3' CCI 5' (ie, I, inosine, can base pair with U, C, and A). Inosine is generatedby deamination of adenine. Ref: Harper&;s Biochemistry; 30th edition; Chapter 37; Protein Synthesis & the Genetic Code; Page no 417",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Structure and function of protein",
+    "keyPoints": [
+      "This is called wobble; the pairing of the codon and anticodon can \"wobble\" at this specific nucleotide-to-nucleotide pairing site .",
+      "For example, the two codons for arginine, AGA, and AGG, can bind to the same anticodon having a uracil at its 5' end (UCU).",
+      "Similarly, three codons for glycine can form a base pair from one anticodon, 3' CCI 5' (ie, I, inosine, can base pair with U, C, and A)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

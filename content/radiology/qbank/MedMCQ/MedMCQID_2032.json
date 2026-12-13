@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2032",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following technique is employed in radiotherapy to counteract the effect of tumour motion due to breathing?",
+  "options": [
+    "Gating",
+    "Shunting",
+    "Modulation",
+    "Arc technique"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The technique employed in radiotherapy to counteract the effect of tumour motion due to breathing is known as gating. In gated radiotherapy, beam is turned on only during a ceain phase of respiratory cycle, generally at the end of expiration. Respiration is monitored using external markers placed on the patients chest, which are assumed to move similarly to the tumor. This is done in patients who can breathe regularly and reproducibly. Advantage of this technique is that, it decreases the internal target volume and reduce the volume of normal tissue that is irradiated. Disadvantage of this approach is prolonged treatment time and lack of direct imaging of tumor position during treatment. Ref: Lung Cancer By Kemp H. Kernstine, Page 209; Biomedical Physics in Radiotherapy for Cancer By Barry Allen, 2012",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "The technique employed in radiotherapy to counteract the effect of tumour motion due to breathing is known as gating.",
+      "In gated radiotherapy, beam is turned on only during a ceain phase of respiratory cycle, generally at the end of expiration.",
+      "Respiration is monitored using external markers placed on the patients chest, which are assumed to move similarly to the tumor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

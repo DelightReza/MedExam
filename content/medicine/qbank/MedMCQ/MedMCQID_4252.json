@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_4252",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You are asked to review the ECG below, for a 72-year-old male who has presented to ER with falls. Based on your ECG interpretation, what is the likely diagnosis?",
+  "options": [
+    "Hyperkalaemia",
+    "Second degree - Mobitz Type 2 - hea block",
+    "First degree hea block",
+    "Second degree - Mobitz Type 1 - hea block"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Missed beat in ECG, PR interval-before & after missed beat are unequal in size-patient have serial prolongation of PR interval F/B drop beat - MOBITZ-I Hea Block",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "Missed beat in ECG, PR interval-before & after missed beat are unequal in size-patient have serial prolongation of PR interval F/B drop beat - MOBITZ-I Hea Block"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

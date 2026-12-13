@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_2255",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diabetes_mellitus",
+  "topicName": "Diabetes Mellitus",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following sulfonylureas cannot be used in patients with kidney failure?",
+  "options": [
+    "Glyburide",
+    "Glipizide",
+    "Gliclazide",
+    "Glimepiride"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Glyburide should not be used in patients with liver disease and CKD due to risk of hypoglycaemia. Glipizide, Gliclazide and Glimepiride are metabolised by liver and hence can be used in patients with CKD.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes Mellitus",
+    "keyPoints": [
+      "Glyburide should not be used in patients with liver disease and CKD due to risk of hypoglycaemia.",
+      "Glipizide, Gliclazide and Glimepiride are metabolised by liver and hence can be used in patients with CKD."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_1504",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "measurement_of_mortality_and_morbidity",
+  "topicName": "Measurement of Mortality and Morbidity",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Best method to compare vital statistics of two populations -",
+  "options": [
+    "Crude death rate",
+    "Age specific death rate",
+    "Age Standardized death rate",
+    "Multivariatie mortality rate"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Age standardize death rate o Standardization (or adjustment) of rates is used to unable the valid comparison of groups that differ regarding an important health determinant (most commonly age).o Age adjustment or age standardization removes the confounding effect of different age structures of two different population and yields a single standardized rate, by which the mortality experience can be compared directly.Direct standardizationIndirect standardizationo Age specific death rates of study population are applied to standard populationo Can not be used when age specific death rates are not available.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Measurement of Mortality and Morbidity",
+    "keyPoints": [
+      "Key answer: Age Standardized death rate"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

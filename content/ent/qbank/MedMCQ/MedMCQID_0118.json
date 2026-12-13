@@ -2,10 +2,10 @@
   "qid": "MedMCQID_ENT_0118",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "rhinitis",
+  "topicName": "Rhinitis",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following structures is not at immediate risk of erosion by cholesteatoma?",
+  "stem": "Allergic rhinitis is which type of hypersensitivity-",
   "options": [
-    "Long process of incus",
-    "Fallopian canal containing facial nerve",
-    "Horizontal semicircular canal",
-    "Basal plate of stapes"
+    "Type -1",
+    "Type-2",
+    "Type-3",
+    "Type-4"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Cholesteatoma has the propey to destroy the bone by viue of the enzymes released by it.Structures immediately at the risk of erosion are:-The long process of the incusFallopian canal containing facial nerveHorizontal/lateral semicircular canalRef: PL Dhingra, Diseases of Ear, Nose & Throat, 7th edition, pg no. 73 - 74",
+  "explanationSummary": "Type -1 Pathogenesis of allergic rhinitiso Allergic rhinitis is a type I hypersensitivityIt occurs in two phases:-1) Initial response/Acute or early phase# After first antigen exposure, this antigen is presented to CD-4 helper T cells (TH, type) by antigen presenting cells. These primed TH, cells release IL-4 that acts on B-cells to form Ig E specific for that particular antigen. The antigen specific Ig E antibodies then bind to the surface receptors of mast cells and basophils. The process from first antigen exposure to the coating of mast cells by Ig E acts as sensitization (prior sensitization) and first exposure is also called priming or sensitizing exposure (dose).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Rhinitis",
     "keyPoints": [
-      "Key answer: Basal plate of stapes"
+      "These primed TH, cells release IL-4 that acts on B-cells to form Ig E specific for that particular antigen.",
+      "The antigen specific Ig E antibodies then bind to the surface receptors of mast cells and basophils.",
+      "The process from first antigen exposure to the coating of mast cells by Ig E acts as sensitization (prior sensitization) and first exposure is also called priming or sensitizing exposure (dose)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

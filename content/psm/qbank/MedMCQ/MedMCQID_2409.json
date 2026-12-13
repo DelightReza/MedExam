@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2409",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Sensitivity measures the proportion of",
+  "options": [
+    "False positive",
+    "False negative",
+    "Actual positive",
+    "None"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "(C) Actual positive > Sensitivity (also called recall rate in some fields) measures the proportion of actual positives which are correctly identified as such (e.g. the percentage of sick people who are identified as having the condition).> Specificity measures the proportion of negatives which are correctly identified (e.g. the percentage of healthy people who are identified as not having the condition).# False positive rate> The false positive rate is the proportion of negative instances that were erroneously reported as being positive.> The false positive rate is equal to the significance level.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "(C) Actual positive > Sensitivity (also called recall rate in some fields) measures the proportion of actual positives which are correctly identified as such (e.g.",
+      "the percentage of sick people who are identified as having the condition).> Specificity measures the proportion of negatives which are correctly identified (e.g."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1500",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Determination of which statistical parameter requires quantities to be arranged in an ascending or descending order's -",
+  "options": [
+    "Mean",
+    "Median",
+    "Mode",
+    "S.D"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The median A median is described as the value separating the higher half of a data set from the lower half. It does not depend on the total, and number of items. To obtain the median, the data is first arranged in an ascending or descending order of magnitude, and then the value of the middle observation is located, which is called median. For example, diastolic BP of 9 individuals was as follows - 83, 75, 81, 79, 71, 95, 75, 77, 84 Now data is arranged in ascending order - 71, 75, 75, 77, 79, 81, 83, 84, 95 Here, 79 is the middle observation that is separating the upper four values from lower four values, so it is the median. If there are two values in the middle instead of one, the median is worked out by taking the average of the two middle values.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The median A median is described as the value separating the higher half of a data set from the lower half.",
+      "It does not depend on the total, and number of items.",
+      "To obtain the median, the data is first arranged in an ascending or descending order of magnitude, and then the value of the middle observation is located, which is called median."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

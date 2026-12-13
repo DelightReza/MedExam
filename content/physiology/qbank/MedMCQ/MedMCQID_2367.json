@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2367",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "muscle",
+  "topicName": "Muscle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A single contraction of skeletal muscle is most likely to be terminated by which of the following actions?",
+  "options": [
+    "Closure of the postsynaptic nicotinic acetylcholine receptor",
+    "Removal of acetylcholine from the neuromuscular junction",
+    "Removal of Ca++ from the terminal of the motor neuron",
+    "Removal of sarcoplasmic Ca++"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Skeletal muscle contraction is tightly regulated by the concentration of Ca++ in the sarcoplasm. Ca2+ influx causes the exocytosis of the synaptic vesicles and the release of neurotransmitter occurs. Neurotransmitter binds to ligand gated ion channels and opens it resulting in graded potentials. As long as sarcoplasmic Ca++ is sufficiently high, none of the remaining events as given in options -- would have any effect on the contractile state of the muscle.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle",
+    "keyPoints": [
+      "Skeletal muscle contraction is tightly regulated by the concentration of Ca++ in the sarcoplasm.",
+      "Ca2+ influx causes the exocytosis of the synaptic vesicles and the release of neurotransmitter occurs.",
+      "Neurotransmitter binds to ligand gated ion channels and opens it resulting in graded potentials."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PSM_0085",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A study is to be conducted with regards to the fat content in the expressed breast milk of pre-term infants as compared to term infants. Which study design is best suited?",
+  "stem": "Which of the following statements is true regarding for influenza vaccine",
   "options": [
-    "Case control",
-    "Prospective coho",
-    "Longitudinal study",
-    "Ambispective"
+    "Secondary attack rate 5 to 15%",
+    "Virus shedding present before the pt presents with symptoms",
+    "1 to 5 years is high risk age group",
+    "Aquatic birds are reservoirs"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Since there is a comparison between fat content of EBM in preterm vs term infant the best study design will be, Case control. Prospective Coho study will be appropriate if we want to see the change in the fat content of EBM in preterm infants.",
+  "explanationSummary": "Answer.D. Aquatic birds are reservoirs* RESERVOIR: Humans are the principle reservoir of human influenza A viruses. The an reservoir of influenza A viruses is wild birds, predominantly ducks, geese, and shorebirds.* Seasonal influenza tends to target children younger than 12 months of age and adults 65 years old or older.* Secondary attack rates were estimated at 10.3% (95% CI 6.8-14.7) for secondary cases with influenza-like illness and 20.2% (95% CI 15.4-25.6) for secondary cases with acute respiratory illness.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Since there is a comparison between fat content of EBM in preterm vs term infant the best study design will be, Case control.",
-      "Prospective Coho study will be appropriate if we want to see the change in the fat content of EBM in preterm infants."
+      "Aquatic birds are reservoirs* RESERVOIR: Humans are the principle reservoir of human influenza A viruses."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

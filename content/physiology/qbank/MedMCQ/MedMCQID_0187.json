@@ -2,36 +2,38 @@
   "qid": "MedMCQID_PHYSIOLOGY_0187",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Normal glomerular filtration rate is -",
+  "stem": "In transtentorial herniation, a pa of the brain is displaced from the supratentorial to the infratentorial compament through the tentorial opening. It results in all of the following, EXCEPT:",
   "options": [
-    "50 ml/min",
-    "125 ml/min",
-    "250 ml/min",
-    "500 ml/min"
+    "Cheyne stokes respiration",
+    "Decerebration",
+    "Ipsilateral hemiparesis",
+    "Ipsilateral oculomotor paresis"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In man, resting glomerular filtration rate is about 125 ml/min (lSOL/day), the renal plasma flow is about 600 ml/min. Thus about one-fish (20%) of plasma passing through kidney is filtered„ i.e., a fraction of renal plasma flow that is filtered (filtration fraction)",
+  "explanationSummary": "The uncus (on the medial aspect of the temporal lobe) herniates under the tentorium cerebelli. The uncus can compress the oculomotor nerve (CN III), compromising the parasympathetic fibers and resulting in ipsilateral pupillary dilation with associated ophthalmoplegia (\"down and out\"). Cheyne-Stokes respirations are commonly seen with mesial temporal transtentorial herniation. If the uncus is forced fuher medially, it compresses the cerebral peduncle, producing contralateral hemiparesis. After the brain herniates, the patients are decerebrate and comatose, have fixed and dilated pupils, and eye movements are absent. Ref: Cowan J.A., Thompson B. (2010). Chapter 36. Neurosurgery. In G.M. Dohey (Ed), CURRENT Diagnosis & Treatment: Surgery, 13e.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "In man, resting glomerular filtration rate is about 125 ml/min (lSOL/day), the renal plasma flow is about 600 ml/min.",
-      "Thus about one-fish (20%) of plasma passing through kidney is filtered„ i.e., a fraction of renal plasma flow that is filtered (filtration fraction)"
+      "The uncus (on the medial aspect of the temporal lobe) herniates under the tentorium cerebelli.",
+      "The uncus can compress the oculomotor nerve (CN III), compromising the parasympathetic fibers and resulting in ipsilateral pupillary dilation with associated ophthalmoplegia (\"down and out\").",
+      "Cheyne-Stokes respirations are commonly seen with mesial temporal transtentorial herniation."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2174",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Statistical Power of a trial is equal to:",
+  "options": [
+    "1 + a",
+    "1 - b",
+    "a + b",
+    "a / b"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Statistical power of a test Power of a statistical test = 1 - probability of type II error = 1 -b Is probability of rejecting a Null hypothesis when a predetermined clinically significant difference is a indeed present Power can be increased by increasing the no. of subjects in a trial",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "Key answer: 1 - b"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

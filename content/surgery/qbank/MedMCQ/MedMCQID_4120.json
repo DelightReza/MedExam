@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_4120",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are true of standardized moality ratio except:",
+  "options": [
+    "Expressed as rate per year",
+    "Can be adjusted for age",
+    "Can be used for events other than death",
+    "Ratio of observed deaths to expected deaths"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Expressed as rate per year Standardized moality ratio (SMR) = Expected death/ Observed deaths x 100 If the ratio had value greater than 100, the risk of moality rises. * SMR permit adjustment for age and it is of value if the event of interest is occurrence of disease rather than death. * Other standardization techniques * Life table * Regression techniques * Multivariate analysis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Expressed as rate per year Standardized moality ratio (SMR) = Expected death/ Observed deaths x 100 If the ratio had value greater than 100, the risk of moality rises.",
+      "* SMR permit adjustment for age and it is of value if the event of interest is occurrence of disease rather than death.",
+      "* Other standardization techniques * Life table * Regression techniques * Multivariate analysis"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0402",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_carbohydrate",
+  "topicName": "Metabolism of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ATP yield in Beta oxidation of palmitic acid ?",
+  "options": [
+    "106 ATP",
+    "102 ATP",
+    "120 ATP",
+    "110 ATP"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Energetics of Beta Oxidation (ATP Yield) - Palmitic acid (16 C) needs 7 cycles of beta oxidation. So, it gives rise to 8 molecules of acetyl CoA. Every molecule of acetyl CoA when oxidised in the TCA cycle gives 10 molecules of ATP. Each molecule of FADH2 produces 1.5 molecules of ATP and each NADH generates 2.5 molecules of ATP, when oxidised in the electron transpo chain. Hence, the energy yield from one molecule of palmitate may be calculated as: 8 acetyl CoA x 10 = 80 ATP 7 FADH2 x 1.5 = 10.5 ATP 7 NADH x 2.5 = 17.5 ATP Gross total = 108 ATP Net yield = 108-2 = 106 ATP. Ref: DM VASUDEVAN TEXTBOOK OF BIOCHEMISTRY, EIGHTH EDITION,PG.NO.,196.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of carbohydrate",
+    "keyPoints": [
+      "Energetics of Beta Oxidation (ATP Yield) - Palmitic acid (16 C) needs 7 cycles of beta oxidation.",
+      "So, it gives rise to 8 molecules of acetyl CoA.",
+      "Every molecule of acetyl CoA when oxidised in the TCA cycle gives 10 molecules of ATP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

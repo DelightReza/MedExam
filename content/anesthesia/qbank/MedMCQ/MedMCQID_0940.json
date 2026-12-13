@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0940",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "monitoring_in_anesthesia",
+  "topicName": "Monitoring in Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Diagnosis of arrhythmias is better shown by which ECG lead during intraoperative monitoring of their electrocardiogram (ECG).",
+  "options": [
+    "Lead v2",
+    "Lead III",
+    "Lead I",
+    "Lead II"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Electrical axis of lead II is approximately 60deg from the right arm to the left leg, which is parallel to the electrical axis of the atria, resulting in the largest P-wave voltages of any surface lead. This orientation enhances the diagnosis of arrhythmias and the detection of inferior wall ischemia. Esophageal leads are even better than lead II for arrhythmia diagnosis ( general acceptance is not yet gained)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Monitoring in Anesthesia",
+    "keyPoints": [
+      "This orientation enhances the diagnosis of arrhythmias and the detection of inferior wall ischemia.",
+      "Esophageal leads are even better than lead II for arrhythmia diagnosis ( general acceptance is not yet gained)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

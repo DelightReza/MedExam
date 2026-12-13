@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_5302",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 32-year-old man has a mild anemia diagnosed on routine testing. He has no symptoms and feels fine. His clinical examination is normal, and a blood film reveals some target cells with some red cells having intraerythrocytic crystals.For the above patient with a hemoglobin abnormality, select the most likely diagnosis.",
+  "options": [
+    "beta-thalassemia major",
+    "HbH disease",
+    "sickle cell disease",
+    "HbC disease"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patients with homozygous HbC disease have mild hemolysis, splenomegaly, target cells, and HbC crystals. Unlike sickle cell disease, the prognosis is favorable.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "The patients with homozygous HbC disease have mild hemolysis, splenomegaly, target cells, and HbC crystals.",
+      "Unlike sickle cell disease, the prognosis is favorable."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

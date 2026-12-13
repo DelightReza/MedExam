@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3919",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is not metabolized by acetylation:",
+  "options": [
+    "Hydralazine",
+    "Phenytoin",
+    "Isoniazid",
+    "Procainamide"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Phenytoin Phenytoin is extensively metabolised in the liver to 5-(4-hydroxypheny1)-5 phenyl-hydantoin, which is inactive. This para hydroxylation of phenytoin is carried out by cytochrome P450 2C9. This enzyme also hydroxylates tolbutamide and warfarin. This explains the interaction with these substances. The p-hydroxylated phenytoin is in turn conjugated to its glucuronide. Phenytoin hydroxylation is capacity-limited because of the saturable enzyme systems in the liver. At therapeutic doses, metabolism is nonlinear (first-order kinetics), while at toxic doses the metabolism is linear zero-order kinetics). Phenytoin undergoes entero-hepatic recycling.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Phenytoin Phenytoin is extensively metabolised in the liver to 5-(4-hydroxypheny1)-5 phenyl-hydantoin, which is inactive.",
+      "This para hydroxylation of phenytoin is carried out by cytochrome P450 2C9.",
+      "This enzyme also hydroxylates tolbutamide and warfarin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

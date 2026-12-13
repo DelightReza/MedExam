@@ -2,34 +2,32 @@
   "qid": "MedMCQID_PHARMACOLOGY_0026",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A diabetic and hypeensive patient taking several drugs presented with septicemia. Serum creatinine levels are 5.7 mg/dL. Which of the following drug should be stopped?",
+  "stem": "A patient presented with acute exacerbation of bronchial asthma. Salbutamol inhalation didn't improve the condition of the patient. So, intravenous coicosteroids and aminophylline were added and the condition improved. What is the mechanism of action of coicosteroids in this condition?",
   "options": [
-    "Insulin",
-    "Metoprolol",
-    "Linagliptin",
-    "Metformin"
+    "They cause bronchodilatation when given with xanthines",
+    "They increase bronchial responsiveness to salbutamol",
+    "They increase the action of aminophylline on adenosine receptors",
+    "They increase the mucociliary clearance"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Serum creatinine levels are raised indicating renal failure. In renal failure and hepatic failure --> Metformin is C/I as it |ses the risk of developing lactic acidosis. Contraindicated in patients with an eGFR below 30 mL/minute/1.73 m2. eGFR should be measured annually for patients taking metformin therapy. eGFR is preferred over serum creatinine concentration to assess renal function for a person taking metformin therapy Linagliptin is a DPP-4 inhibitor. Metoprolol is a b blocker.",
+  "explanationSummary": "They increase bronchial responsiveness to salbutamol Coicosteroids has a dual effect in acute asthma with an early facilitator effect on airway beta-2 adrenoreceptor sensitivity and a later effect on airway inflammation, which fuher emphasizes the need fir coicosteroids to he administered as early as possible during an acute asthma attack.\"he molecular mechanism of action of coicosteroids involves several effects on the inflammatory process. The major effect of coicosteroids is to switch off the transcription of multiple activated genes that encode inflammatory proteins such as cytokines, chemokines, adhesion molecules, and inflammatory enzymes.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Serum creatinine levels are raised indicating renal failure.",
-      "In renal failure and hepatic failure --> Metformin is C/I as it |ses the risk of developing lactic acidosis.",
-      "Contraindicated in patients with an eGFR below 30 mL/minute/1.73 m2."
+      "Key answer: They increase bronchial responsiveness to salbutamol"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

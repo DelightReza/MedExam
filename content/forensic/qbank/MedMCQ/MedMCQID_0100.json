@@ -2,36 +2,38 @@
   "qid": "MedMCQID_FORENSIC_0100",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
-  "topicId": "forensic_high_yield",
-  "topicName": "Forensic High-Yield",
+  "topicId": "mechanical_injuries",
+  "topicName": "Mechanical injuries",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "There is a case of infanticide. During the post-moem examination, the doctor performs Breslau's second life test. This test detects changes in which of the following organ",
+  "stem": "Organs first to be injured in blast -",
   "options": [
-    "Brain",
-    "Hea",
-    "Lung",
-    "Stomach and intestine"
+    "Ear, lung",
+    "Kidney, spleen",
+    "Pancreas, duodenum",
+    "Liver, muscle"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Stomach and intestine Breslau's Second Life Test (Stomach Bowel test) Principle: It assumes that a live born child would respire and therefore would also swallow some air into the stomach and bowelQ. Thus detecting the presence of air in stomach and intestine (positive test) proves live bih (even in absence of positive hydrostatic lung test if there had been some obstruction in respiratory However, negative test (absence of air in stomach and bowel) does not always mean still-bih since air does not necessarily enter stomach in adequate amounts during act of breathing. Procedure: The stomach and intestine are removed separately after tying double ligature at each end, place them both in water.",
+  "explanationSummary": "The synopsis of forensic medicine & toxicology ; Dr k.s narayan reddy ;28th edition ; pg.no. 138 Tympanic membrane rupture most commonly with hemorrhage in the ear . Blast lung is the other most common injury .",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Forensic High-Yield",
+    "title": "Mechanical injuries",
     "keyPoints": [
-      "Stomach and intestine Breslau's Second Life Test (Stomach Bowel test) Principle: It assumes that a live born child would respire and therefore would also swallow some air into the stomach and bowelQ.",
-      "Procedure: The stomach and intestine are removed separately after tying double ligature at each end, place them both in water."
+      "The synopsis of forensic medicine & toxicology ; Dr k.s narayan reddy ;28th edition ; pg.no.",
+      "138 Tympanic membrane rupture most commonly with hemorrhage in the ear .",
+      "Blast lung is the other most common injury ."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

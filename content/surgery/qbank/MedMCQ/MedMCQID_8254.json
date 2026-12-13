@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8254",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 24-year-old woman presents with a 3-day history of fever and cough with rust-colored sputum. He had splenectomy 1 year ago. CXR film indicates consolidation of right lower lobe. Blood cultures are positive for alpha hemolytic gram-positive diplococci. Immunity to the causative organism is based on",
+  "options": [
+    "Alternative complement pathway activation",
+    "Antibody to fimbriae",
+    "IgA antibodies to C carbohydrate",
+    "IgG antibodies to a surface acidic polysaccharide"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This is a history of pneumonia due to S. pneumoniae. The most impoant virulence factor of this organism is capsule. Therefore IgG antibodies to the capsular antigen are protective. Other virulence factors produced by pneumococcus include pneumolysin and amidase (also known as suicidal enzyme).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "This is a history of pneumonia due to S.",
+      "The most impoant virulence factor of this organism is capsule.",
+      "Therefore IgG antibodies to the capsular antigen are protective."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

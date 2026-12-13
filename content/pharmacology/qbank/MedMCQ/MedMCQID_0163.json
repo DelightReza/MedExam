@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0163",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "central_nervous_system",
+  "topicName": "Central Nervous system",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Daclizumab acts through ?",
+  "stem": "Ethanol is given in methyl alcohol poisoning because:",
   "options": [
-    "cGMP activation",
-    "Adenylcyclase inhibition",
-    "IL 2 receptor blocker",
-    "IL10 receptor blocker"
+    "It inhibit alcohol dehydrogenase",
+    "It inhibit aldehyde synthetase",
+    "It binds 100 times stronger than methanol",
+    "None"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "IL 2 receptor blocker Monoclonal antibodies (daclizumab and basiliximab) that block the interleukin 2 receptor and are used in prevention of graft rejection as immunosuppresant.",
+  "explanationSummary": "Ethanol is preferentially metabolised by alcohol dehydrogenase over methanol.At a concenteration 100mg/DL in blood it saturates alcohol dehydrogenase over methanol &retads methanol metabolism. This reduces formation of formaldehyde & formic acid. Ref KD Tripathi 8th ed.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "Central Nervous system",
     "keyPoints": [
-      "IL 2 receptor blocker Monoclonal antibodies (daclizumab and basiliximab) that block the interleukin 2 receptor and are used in prevention of graft rejection as immunosuppresant."
+      "Ethanol is preferentially metabolised by alcohol dehydrogenase over methanol.At a concenteration 100mg/DL in blood it saturates alcohol dehydrogenase over methanol &retads methanol metabolism.",
+      "This reduces formation of formaldehyde & formic acid."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6565",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When quinine was used as a treatment during a malaria outbreak, a small propoion of patients developed blackwater fever i.e. chronic kidney damage from the autoimmune effects of complement mediated hemolysis of quininized RBCs. In this case, what was the role of quinine?",
+  "options": [
+    "An autoantigen",
+    "A hapten",
+    "An immunogen",
+    "A carrier"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A hapten is an isolated (free) antigenic determinant, too small (by definition) to trigger an immune response on its own. Quinine binds to the surface of the infected and uninfected RBCs and is recognized in association with RBC surface antigens. Therefore, it is serving as a hapten, the RBCs are the carrier, and together they are an immunogen against which the immune response occurs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "A hapten is an isolated (free) antigenic determinant, too small (by definition) to trigger an immune response on its own.",
+      "Quinine binds to the surface of the infected and uninfected RBCs and is recognized in association with RBC surface antigens.",
+      "Therefore, it is serving as a hapten, the RBCs are the carrier, and together they are an immunogen against which the immune response occurs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

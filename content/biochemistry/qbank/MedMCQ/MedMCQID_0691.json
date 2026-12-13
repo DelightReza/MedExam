@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0691",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzyme_kinetics",
+  "topicName": "Enzyme kinetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An enzyme-catalyzed reaction was carried out with the initial substrate concentration 1,000 times greater than the Km for that substrate. After 9 minutes, 1% of the substrate had been conveed to the product, and the amount of product was 12 mmol. If, in a separate experiment, one-third as much enzyme and twice as much of the substrate is combined, how long it would to take for the same amount (12 mmol) of product to be formed?",
+  "options": [
+    "13.5 mins",
+    "27 mins",
+    "8 mins",
+    "9 mins"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Since we know that Enzyme is more impoant than substrate, so enzyme concentration we have to see first if that is reduced then it doesn't matter whether we increase substrate concentration or not time will increase only. So, since enzyme is decreased to 1/3 time will increase by 3 times irrespective of increase in substrate concentration By using Michaelis-Menten equation, that is, V0 = Vmax x / Km + and by definition Vmax = Kcat x Where is enzyme concentration, Kcat is turnover number So, Similarly, As velocity is 3 times slower than first velocity so same amount of product formation will require 3x more time. Hence, Time taken will be = 3 x t = 3 x 9 = 27 minutes",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzyme kinetics",
+    "keyPoints": [
+      "Hence, Time taken will be = 3 x t = 3 x 9 = 27 minutes"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

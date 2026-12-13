@@ -2,35 +2,34 @@
   "qid": "MedMCQID_PHARMACOLOGY_0191",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "cell_wall_synthesis_inhibitors",
-  "topicName": "Cell Wall Synthesis Inhibitors",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following are anti-Pseudomonal drugs except:-",
+  "stem": "NADPH actions in RBC are a/e",
   "options": [
-    "Piperacillin",
-    "Cefoperazone",
-    "Ceftazidime",
-    "Cefadroxil"
+    "Produce ATP",
+    "Stabilizes the membrane",
+    "Reductive biosynthesis",
+    "GP6D deficiency causes decreased synthesis of NADPH"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "DRUGS EFFECTIVE AGAINST PSEUDOMONAS Beta lactam antibiotics Carboxypenicillins i. Carbenicillin ii. Ticarcillin Ureidopenicillin i. Piperacillin ii. Azlocillin iii. Mezlocillin Carbapenems i. Imipenem ii. Doripenem iii. Meropenem Monobactams i. Aztreonam Cephalosporins i. Ceftazidime ii. Cefoperazone iii. Moxalactam iv. Cefepime v. Cefpirome Fluoroquinolones i. Ciprofloxacin ii. Levofloxacin Polypeptide Antibiotics i. Colistin ii. Polymixin B. Aminoglycosides",
+  "explanationSummary": "ATP is not produced by NADPH. ATP is produced by reducing equivalents like NADH, FADH2. W When NADH and other reducing equivalents transfer their electrons through Electron transpo chain in the Mitochondrial inner membrane and generate proton motive force which brings about the ATP synthesis by the ATP synthase complex. Both nicotinamide adenine dinucleotide (NAD+) or nicotinamide adenine dinucleotide phosphate (NADP+) are co-factors of vitamin niacin used by dehydrogenases. However NAD-linked dehydrogenases catalyse oxido-reduction reactions in the oxidative pathways of metabolism, paicularly in glycolysis, in the citric acid cycle and in the respiratory chain of mitochondria.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cell Wall Synthesis Inhibitors",
+    "title": "All India exam",
     "keyPoints": [
-      "DRUGS EFFECTIVE AGAINST PSEUDOMONAS Beta lactam antibiotics Carboxypenicillins i.",
-      "Ticarcillin Ureidopenicillin i.",
-      "Mezlocillin Carbapenems i."
+      "ATP is not produced by NADPH.",
+      "ATP is produced by reducing equivalents like NADH, FADH2.",
+      "Both nicotinamide adenine dinucleotide (NAD+) or nicotinamide adenine dinucleotide phosphate (NADP+) are co-factors of vitamin niacin used by dehydrogenases."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

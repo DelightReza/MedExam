@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1113",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_q_bank",
+  "topicName": "Radiology Q Bank",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Arrange the following radiation according to their tissue damaging propey from maximum to minimum:",
+  "options": [
+    "g-rays> X-rays > b - rays > a- rays",
+    "rays > b - rays > g-rays > X-rays",
+    "rays > b - rays > X-rays > g-rays",
+    "X-rays > g-rays >a- rays > b - rays"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Tissue damaging propey of any radiation from any radioactive material is solely dependent on the ionizing effect. The decreasing order of the ionizing activity is as follows: alpha > b > x-ray > g. Alpha paicles haveapproximately four times the mass of a proton or neutron and approximately 8,000 times the mass of a betapaicle. Because of the large mass of the-alphapaicle, it has the highest ionizing power and the greatest ability to damage tissue. gamma and x rays, which are electromagnetic, indirectlyionizing radiation. These are indirectlyionizingbecause they are electrically neutral (as are all electromagnetic radiations) and do not interact with atomic electrons through coulombic forces.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology Q Bank",
+    "keyPoints": [
+      "Tissue damaging propey of any radiation from any radioactive material is solely dependent on the ionizing effect.",
+      "The decreasing order of the ionizing activity is as follows: alpha > b > x-ray > g.",
+      "Alpha paicles haveapproximately four times the mass of a proton or neutron and approximately 8,000 times the mass of a betapaicle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

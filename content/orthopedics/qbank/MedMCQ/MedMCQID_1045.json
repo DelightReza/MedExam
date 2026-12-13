@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ORTHOPEDICS_1045",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "orthopedics",
+  "topicId": "pelvis_and_hip_injuries",
+  "topicName": "Pelvis and Hip injuries",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 44-year-old woman suffers a fall while rock climbing, landing on her but tocks and falling forward. Despite prolonged airlift to the ED, she is hemodynamically stable. She complains of bilateral pain in her legs, distal to her knees. She has profound weakness in her bilaterally extensor hallucis longi and gastrocsoleus complexes and has marked saddle anesthesia. MRI shows a large, midline herniated disc, compressing each of the traversing nerve roots and entire cauda equina below its level, but sparing the exiting nerve roots. Which disc is most likely involved in this injuryinjury",
+  "options": [
+    "L2-3",
+    "L3-4",
+    "L4-5",
+    "L5-S1"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has weak extensor hallucis longi (L5 nerve root), weak gas trocsoleus complexes (S1), and saddle anesthesia (S2-4). She has normal function above this level, suggesting that the L5 nerve roots and those below are affected. An injury at L4-5 that spares the exiting roots (L4) but affects the traversing roots (L5) and those below (S1-5) would be most consistent with these symptoms. Remember the sacral spine does not have interbody discs, as it is fused.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pelvis and Hip injuries",
+    "keyPoints": [
+      "This patient has weak extensor hallucis longi (L5 nerve root), weak gas trocsoleus complexes (S1), and saddle anesthesia (S2-4).",
+      "She has normal function above this level, suggesting that the L5 nerve roots and those below are affected.",
+      "An injury at L4-5 that spares the exiting roots (L4) but affects the traversing roots (L5) and those below (S1-5) would be most consistent with these symptoms."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

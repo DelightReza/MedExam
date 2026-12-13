@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2030",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study is planned to check stool occult blood positivity using hemoccult test among a group of paicipants aged 50 - 75 years. The test is repeated if result is positive. No repeating if the test is negative. What is the effect on sensitivity and specificity?",
+  "options": [
+    "Sensitivity increases specificity decreases",
+    "Sensitivity decreases specificity increases",
+    "Sensitivity unchanged specificity increases",
+    "Sensitivity increases specificity unchanged"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "SCREENING TESTS IN One test (after +ve result) after other Both tests applied together COMBINED SERIES PARALLEL SENSITIVITY Decreases Increases SPECIFICITY Increases Decreases PPV Increases Decreases NPV Decreases Increases",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      "Key answer: Sensitivity decreases specificity increases"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

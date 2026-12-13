@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3469",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In terms of the ability of drugs like digoxin to increase cardiac contractility, their primary action on cardiac cells is",
+  "options": [
+    "activation of adenylyl cyclase",
+    "inactivation of Na channels",
+    "activation of the slow Ca channel",
+    "inhibition of Na/K-ATPase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cardiac glycosides increase contractility by inhibiting the Na/K-ATPase pump, causing an increase in intracellular Na. This, in turn, increases intracellular Ca by slowing down Na/Ca exchange. The increase in intracellular Ca leads to its binding to the troponin-tropomyosin complex, causing an allosteric change and facilitating the interaction between actin and myosin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "Cardiac glycosides increase contractility by inhibiting the Na/K-ATPase pump, causing an increase in intracellular Na.",
+      "This, in turn, increases intracellular Ca by slowing down Na/Ca exchange.",
+      "The increase in intracellular Ca leads to its binding to the troponin-tropomyosin complex, causing an allosteric change and facilitating the interaction between actin and myosin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

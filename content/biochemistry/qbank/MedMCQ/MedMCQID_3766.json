@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3766",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "techniques_in_molecular_biology",
+  "topicName": "Techniques in molecular biology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What does the term nick translation refer to?",
+  "options": [
+    "Translation of RNA into polypeptide",
+    "Regulation of gene expression",
+    "Technique to label DNA",
+    "Technique to digest DNA"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A nick is a discontinuity in a double stranded DNA molecule where there is no phosphodiester bond. Nick is created by DNAse I Nick translation is done by DNA polymerase I Nick sealing is done by DNA ligase Nick translation removes DNA ahead of a nick, synthesizes DNA behind nick and as a net result, moves the nick in the 5' to 3' direction. This propey is used to incorporate radio labeled nucleotides in DNA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Techniques in molecular biology",
+    "keyPoints": [
+      "A nick is a discontinuity in a double stranded DNA molecule where there is no phosphodiester bond.",
+      "This propey is used to incorporate radio labeled nucleotides in DNA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

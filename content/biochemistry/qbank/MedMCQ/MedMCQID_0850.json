@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0850",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "False regarding HMP shunt",
+  "options": [
+    "NADPH is produced",
+    "Ribulose 5 phosphate is produced",
+    "ATP is produced",
+    "Occurs in cytosol"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ATP is produced HMP shunt does not produce ATP. HMP shunt HMP shunt is a multicyclic process in which 3 molecules of glucose-6-phosphate give rise to 3 molecules of CO2 and 3 molecules of 5-carbon sugars (ribulose-5-phosphate). The latter are rearranged to generate 2 molecules of glucose-6-phosphate (through fructose-6-phosphate) and l molecule glyceraldehyde-3-phosphate. HMP shunt does not generate ATP. 3 Glucose-6-phosphate + 6 NADP - 2 glucose-6-phosphate + 1 glyceraldehyde-3-phosphate + 6 NADPH 3CO2 The reaction of HMP shunt are divided into two phases : - i) Phase I (Oxidative irreversible phase) : - During this phase, 3 molecules of glucose-6-phosphate are oxidized with generation of 6 molecules of NADPH, and three molecules of pentose phosphate (ribulose?5-phosphate), with liberation of three molecules of CO2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "ATP is produced HMP shunt does not produce ATP.",
+      "HMP shunt HMP shunt is a multicyclic process in which 3 molecules of glucose-6-phosphate give rise to 3 molecules of CO2 and 3 molecules of 5-carbon sugars (ribulose-5-phosphate).",
+      "The latter are rearranged to generate 2 molecules of glucose-6-phosphate (through fructose-6-phosphate) and l molecule glyceraldehyde-3-phosphate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

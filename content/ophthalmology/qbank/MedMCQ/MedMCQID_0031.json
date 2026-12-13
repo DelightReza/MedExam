@@ -2,32 +2,34 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0031",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "Changes seen in conjunctiva after vitamti. A deficiency:",
+  "stem": "All are manifestation of dengue virus infection in eye except?",
   "options": [
-    "Actinic degeneration",
-    "Hyperplasia of goblet cells",
-    "Hyperkeratosis of squamous epithelium",
-    "Stromal infiltration"
+    "Cataract",
+    "Maculopathy",
+    "Vitreous hemorrhage",
+    "Optic neuritis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. Hyperkeratosis of squamous epitheliumChange seen in coniunctiva after vitamin A deficiency is hyperkeratosis of squamous epithelium.'Vitamin A is necessary for normal differentiation of nonsquamous epithelium; keratinization is a direct consequenceof its deficieny.Reduced aqueous tear production, and irregularities of the keratinized surface may all contribute to stromal melting, which can occur in the absence of inflammatory infiltration or bacterial invasion.Squamous metaplasia and keratinization.",
+  "explanationSummary": "The ocular manifestations of dengue include:- Maculopathy - most common Optic neuritis - 2nd most common Vitreous hemorrhage - rarely seen",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: Hyperkeratosis of squamous epithelium"
+      "The ocular manifestations of dengue include:- Maculopathy - most common Optic neuritis - 2nd most common Vitreous hemorrhage - rarely seen"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

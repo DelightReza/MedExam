@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8901",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "burns",
+  "topicName": "Burns",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50 years old female with 50 kg body weight suffered from burns after pressure cooker blast, involving 45% of total body surface area. How much fluid should be given in first 8 hours?",
+  "options": [
+    "4 litres",
+    "5 litres",
+    "6 litres",
+    "4.5 litres"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Resuscitation formulas Formula Crystalloid volume Colloid Volume Free water Parkland 4 mL / Kg per % TBSA None None Brooke 1.5 mL/Kg per % TBSA burn 0.5 mL/Kg per % TBSA burn 2.0 L Galveston (Pediatric) 5000 mL/m2 burned area + 1500 mL/m2 total area None None Parkland Formula: Calculates disease fluid to be replaced in first 24 hrs. 24 hrs. fluid requirement = 4 ml x Body wt. (kg) x % BSA (Burn surface Area) -Half in 1st 8 hours -Next half in subsequent 16 hours From the given question: % BSA= 45 %Body wt. (kg) = 50 kg- 4 x 50 x 45= 9,000 ml In first 8 hours = 4.5 litres",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Burns",
+    "keyPoints": [
+      "fluid requirement = 4 ml x Body wt.",
+      "(kg) x % BSA (Burn surface Area) -Half in 1st 8 hours -Next half in subsequent 16 hours From the given question: % BSA= 45 %Body wt.",
+      "(kg) = 50 kg- 4 x 50 x 45= 9,000 ml In first 8 hours = 4.5 litres"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

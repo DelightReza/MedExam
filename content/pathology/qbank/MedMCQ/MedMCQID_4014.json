@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4014",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "36 year old, Jemima, is sent for mediastinoscopy with biopsy. During this procedure, a small incision is made immediately above the sternum and a rigid tube is inseed into the chest cavity for visualization of the mediastinum by video camera. Several biopsies of lymph nodes are taken and sent for pathologic examination. In these biopsies, the normal lymphoid tissue has been replaced by a mixed population of morphologically normal cells including histiocytes, lymphocytes, monocytes, plasma cells, and eosinophils. Admixed with these cells are infrequent numbers of large binucleate cells with large prominent eosinophilic nucleoli. Immunophenotyping demonstrates that these cells are positive for CD15 and CD30. The CD15 and CD30 positive cells are most likely which of the following?",
+  "options": [
+    "Aschoff cells",
+    "Langhans giant cells",
+    "Megakaryocytes",
+    "Reed-Sternberg cells"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Reed-Sternberg (RS) cells are typically binucleate (or contain bilobed nuclei) with prominent \"owl's eyes\" nucleoli. These cells must be identified before the diagnosis of Hodgkin disease can be made. The RS cell and RS variants express CD30, a lymphoid activation antigen. CD15, a granulocyte antigen, is also uniformly positive in RS cells. Aschoff cells are modified histiocytes with a ribbon-like pattern of chromatin dispersal, which are seen in rheumatic fever. Langhans giant cells are cells with large numbers of nuclei seen in granulomatous diseases such as tuberculosis. Megakaryocytes contain many nuclei and are usually found in bone marrow.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Reed-Sternberg (RS) cells are typically binucleate (or contain bilobed nuclei) with prominent \"owl's eyes\" nucleoli.",
+      "These cells must be identified before the diagnosis of Hodgkin disease can be made.",
+      "The RS cell and RS variants express CD30, a lymphoid activation antigen."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

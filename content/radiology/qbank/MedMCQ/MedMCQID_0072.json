@@ -2,32 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0072",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "skeletal_system",
-  "topicName": "Skeletal system",
+  "topicId": "nervous_system",
+  "topicName": "Nervous System",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Bone with a bone appearance is seen in",
+  "stem": "Imaging tool of choice for GD?",
   "options": [
-    "Osteogenesis imperfecta",
-    "Osteopetrosis",
-    "Scurvy",
-    "Rickets"
+    "DWI MRI with ADC maps",
+    "HMPAO SPECT",
+    "MR Spectroscopy",
+    "PET"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Bone within bone appearance is seen in : Osteopetrosis Acromegaly Bisphophonate therapy sickle cell anemia Healed phase of rickets and scurvy. Normal neonate.",
+  "explanationSummary": "Creutzfeldt-Jacob disease is a spongiform encephalopathy caused by prions. On MRI T2 hyperintensity in basal ganglia, thalamus (Hockey stick sign), cortex and white matter with persistent diffusion restriction in considered most sensitive sign. On PET scan there can be hypometabolsim in affected area however it is less sensitive",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Skeletal system",
+    "title": "Nervous System",
     "keyPoints": [
-      "Bone within bone appearance is seen in : Osteopetrosis Acromegaly Bisphophonate therapy sickle cell anemia Healed phase of rickets and scurvy."
+      "Creutzfeldt-Jacob disease is a spongiform encephalopathy caused by prions.",
+      "On MRI T2 hyperintensity in basal ganglia, thalamus (Hockey stick sign), cortex and white matter with persistent diffusion restriction in considered most sensitive sign.",
+      "On PET scan there can be hypometabolsim in affected area however it is less sensitive"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

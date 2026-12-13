@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_9524",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The parameters used to calculate MELD Score include all, EXCEPT:",
+  "options": [
+    "Albumin",
+    "Creatinine",
+    "INR",
+    "Bilirubin"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Model for end stage liver disease score (MELD) used for assessing the need for liver transplantation. The variables used are INR, serum bilirubin and serum creatinine. Ref:Harrisons Principles of Internal Medicine, 18th Edition, Page 2526",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Model for end stage liver disease score (MELD) used for assessing the need for liver transplantation.",
+      "The variables used are INR, serum bilirubin and serum creatinine.",
+      "Ref:Harrisons Principles of Internal Medicine, 18th Edition, Page 2526"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

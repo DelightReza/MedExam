@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_4816",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "\\r\\nThe same screening test is applied to two comuunities X and Y; Y shows more false +ve cases as compared to X. The possibility is:",
+  "options": [
+    "High sensitivity",
+    "High specificity",
+    "Y community has high prevalence",
+    "Y community has low prevalence"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The number of false positives will be more, when the prevalence is less because, the predictive value of a test and hence its ability to identify the true positive is decreased. Therefore Y shows more false positives because the prevalence of disease in question in Y community is low. Ref: Park's Textbook of Preventive and Social Medicine By K. Park, 19th Edition, Page 119",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The number of false positives will be more, when the prevalence is less because, the predictive value of a test and hence its ability to identify the true positive is decreased.",
+      "Therefore Y shows more false positives because the prevalence of disease in question in Y community is low.",
+      "Ref: Park's Textbook of Preventive and Social Medicine By K."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

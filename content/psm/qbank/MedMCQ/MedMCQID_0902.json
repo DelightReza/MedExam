@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0902",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In the WHO recommended EPI Cluster sampling for assessing primary immunization coverage, the age group of children to be surveyed is:-",
+  "options": [
+    "0-12 months",
+    "6-12 months",
+    "9-12 months",
+    "12-23 months"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cluster random sampling: Used for immunization coverage evaluation Error rate for immunization coverage evaluation - +- 5% WHO recommended technique - 30 x 7 Total sample size - 210 Intercluster disparity - even the cluster are not comparable to each other; To remove intercluster disparity, we use DESIGN effect 30 clusters selected by systematic random sampling",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Key answer: 12-23 months"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

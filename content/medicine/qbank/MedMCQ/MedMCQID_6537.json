@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_6537",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 2 year old child is being evaluated for persistent metabolic acidosis. Blood tests show Na+ 140mEq/l. K+ 3mEq/l, Ca2+ 8mg/l, Mg+2 mEq/l. phosphate 3 mEq/l, pH 7.22, bicarbonate 16mEq/l and chloride 112mEq/l. The plasma anion gap is:",
+  "options": [
+    "9",
+    "15",
+    "22",
+    "25"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Anion gap is the unmeasured anions in plasmaAnion gap = (Na++K+) - (Cl-+HCO3-) = (140+3) - (16+112) = 15Normal is 10-12 mmol/LRef: Harrison's 18/e p365, 17/e p289,290",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Anion gap is the unmeasured anions in plasmaAnion gap = (Na++K+) - (Cl-+HCO3-) = (140+3) - (16+112) = 15Normal is 10-12 mmol/LRef: Harrison's 18/e p365, 17/e p289,290"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

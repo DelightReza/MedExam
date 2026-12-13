@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3695",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Study the following table of population in a district and the average population served per doctor. Calculate the harmonic mean:\\r\\n \\r\\n\\r\\n\\r\\n\\r\\nAREA\\r\\n\\r\\n\\r\\nPOPULATION SERVED PER DOCTOR\\r\\n\\r\\n\\r\\nPOPULATION\\r\\n\\r\\n\\r\\nNUMBER OF DOCTORS\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nRURAL\\r\\n\\r\\n\\r\\n1000\\r\\n\\r\\n\\r\\n50000\\r\\n\\r\\n\\r\\n50\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nURBAN\\r\\n\\r\\n\\r\\n500\\r\\n\\r\\n\\r\\n50000\\r\\n\\r\\n\\r\\n100\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nTOTAL\\r\\n\\r\\n \\r\\n\\r\\n100000\\r\\n\\r\\n\\r\\n150\\r\\n\\r\\n\\r\\n\\r\\n",
+  "options": [
+    "500",
+    "567",
+    "667",
+    "750"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Calculation of harmonic mean is as follows: (50000+50000)/(50000/100+50000/50)=667 Ref : Medical biostatistics, 1st edition pg: 118",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Calculation of harmonic mean is as follows: (50000+50000)/(50000/100+50000/50)=667 Ref : Medical biostatistics, 1st edition pg: 118"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

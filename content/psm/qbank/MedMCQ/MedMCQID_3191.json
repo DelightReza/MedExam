@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3191",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cardiologist waewnts to study the effect of an atrovastatin drug. He notes down the initial cholesterol levels of 50 patients and then administers the drug on them. After a month’s treatment, he measures the cholesterol level again. Which of the following is the most appropriate to test the statistical significance of the change in blood cholesterol?",
+  "options": [
+    "Paired t-test",
+    "Unpaired or independent t-test",
+    "Analysis of variance",
+    "Chi-square test"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, a cardiologist wants to study the effect of an atrovastatin drug; he notes down the initial cholesterol levels of 50 patients and then administers the drug on them and after a month’s treatment, he measures the cholesterol level again Since mean cholesterol levels are being measured in the same group of individuals before and after an intervention, this is PAIRED DATA Thus, the most appropriate to test the statistical significance of the change in blood cholesterol will be Students (paire(d) t-test.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Paired t-test"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

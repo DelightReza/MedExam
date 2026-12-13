@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6963",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Blood is flowing through a circuit with an inflow pressure of 100 mm Hg and an outflow pressure of 10 mm Hg. Each of the parallel circuits (R1, R2, R3, R4 and R5) has a resistance of 5 mm Hg/mL/min. What is the blood flow across this circuit?",
+  "options": [
+    "3.6 ml/min",
+    "45 ml/min",
+    "90 ml/min",
+    "135 ml/min"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In electrical theory, Ohm&;s law states that the resistance, R, equals the ratio of voltage drop, E, to current flow, I.R=E/ISimilarly, in fluid mechanics, the hydraulic resistance, R, may be defined as the ratio of pressure drop. Pi - Po, to flow, Q. P and P, are the pressures at the inflow and outflow ends, respectively, of the hydraulic system.R = P-PJOFor the resistance of vessels in parallel:1/R= l/R1 + 1/R2...... 1/R5Applying equation 3 to the given blood circuit, the resistance will be 1 mm Hg/mL/min. From Ohm&;s law (Equation 2), flow (Q) in a circuit would be,Q = P - Po/R By substituting corresponding values for inflow and outflow pressures, resistance of the given blood circuit in equation 4,Q= 100- 10/1 =90 mL/min(Refer: Ganong&;s Review of Medical physiology 23 edition, pg no: 602-604)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "P and P, are the pressures at the inflow and outflow ends, respectively, of the hydraulic system.R = P-PJOFor the resistance of vessels in parallel:1/R= l/R1 + 1/R2......",
+      "1/R5Applying equation 3 to the given blood circuit, the resistance will be 1 mm Hg/mL/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

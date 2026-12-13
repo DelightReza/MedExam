@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PSM_0012",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "aiims_2017",
   "topicName": "AIIMS 2017",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Crude Bih rate for a sub-center is 20. What the number of pregnant woman registered in sub-center?",
+  "stem": "Child Pugh score put patients into three categories of Score A (<7), Score B (7-9) and Score C (10-15). The following is a type of which scale?",
   "options": [
-    "80",
-    "100",
-    "110",
-    "60"
+    "Nominal",
+    "Ordinal",
+    "Quantitative",
+    "Continuous"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Population of a sub-centre =5000 Crude bih rate= 20 per 1000 mid-year population Therefore, no. of bihs= 20/1000 x 5000=100 Pregnancy wastage factor = 10% (i.e. not all pregnancies result in a live bih, and roughly 10% ANC women have a \"wastage\" of their pregnancy. Therefore, total ANC= 100+ =110 As a thumb rule, Minimum number of ANC that should be registered at a time= 50%. - Min. No. registered in the sub-centre= 110 x 50/100=55 ~ ~60",
+  "explanationSummary": "Child Pugh Score' divides the scores into 3 CATEGORIES, hence it is a CATEGORICAL scale. The variables are qualitative and arranged in an order of increasing severity, hence it is an example of ORDINAL scale. Other options: Nominal scale is also a type of categorical scale in which the variables are not arranged in any order. Metric scale is used for quantitative variables. Continuous is a type of variable and not a type of scale.",
   "distractorExclusions": [],
   "pearl": {
     "title": "AIIMS 2017",
     "keyPoints": [
-      "Population of a sub-centre =5000 Crude bih rate= 20 per 1000 mid-year population Therefore, no.",
-      "of bihs= 20/1000 x 5000=100 Pregnancy wastage factor = 10% (i.e.",
-      "not all pregnancies result in a live bih, and roughly 10% ANC women have a \"wastage\" of their pregnancy."
+      "Child Pugh Score' divides the scores into 3 CATEGORIES, hence it is a CATEGORICAL scale.",
+      "The variables are qualitative and arranged in an order of increasing severity, hence it is an example of ORDINAL scale.",
+      "Other options: Nominal scale is also a type of categorical scale in which the variables are not arranged in any order."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

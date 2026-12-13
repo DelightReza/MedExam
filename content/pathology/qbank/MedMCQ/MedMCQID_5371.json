@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5371",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of these genes promote epithelial-mesenchymal transition and are important metastatic genes in epithelial tumors?",
+  "options": [
+    "MYC",
+    "SNAIL",
+    "TWIST",
+    "Both 2 and 3"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Metasis oncogenes are SNAIL and TWIST, which encode transcription factors whose primary function is to promote epithelial-to-mesenchymal transition (EMT). In EMT, carcinoma cells downregulate certain epithelial markers (e.g., E-cadherin) and upregulate certain mesenchymal markers (e.g., vimentin, smooth muscle actin). EMT has been documented mainly in breast carcinoma. Reference-Robbins BASIC PATHOLOGY 10th edition pg-223",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Metasis oncogenes are SNAIL and TWIST, which encode transcription factors whose primary function is to promote epithelial-to-mesenchymal transition (EMT).",
+      "In EMT, carcinoma cells downregulate certain epithelial markers (e.g., E-cadherin) and upregulate certain mesenchymal markers (e.g., vimentin, smooth muscle actin).",
+      "EMT has been documented mainly in breast carcinoma."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_8453",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "general_anatomy",
+  "topicName": "General anatomy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following amino acids do not paicipate in the formation of an alpha helix?",
+  "options": [
+    "Leucine",
+    "Methionine",
+    "Proline",
+    "Lysine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Proline does not paicipate in the formation of alpha helix. The stability of an alpha helix arises primarily from hydrogen bonds formed between the oxygen of the peptide bond carbonyl and the hydrogen atom of the peptide bond nitrogen of the fouh residue down the polypeptide chain. since the peptide bond nitrogen of proline lacks a hydrogen atom,it is incapable of forming a hydrogen bond with carbonyl oxygen. Glycine induces bends within a helix, because of its small size. Reference: Harper illustrated Biochemistry 30th Edition page no. 35,38",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anatomy",
+    "keyPoints": [
+      "Proline does not paicipate in the formation of alpha helix.",
+      "since the peptide bond nitrogen of proline lacks a hydrogen atom,it is incapable of forming a hydrogen bond with carbonyl oxygen.",
+      "Glycine induces bends within a helix, because of its small size."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

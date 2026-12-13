@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6415",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "variables_scales",
+  "topicName": "Variables, Scales",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An investigator into the life expectancy of IV drug abusers divides a sample of patients into HIV-positive and HIV-negative groups. What type of data does this division constitute?",
+  "options": [
+    "Nominal",
+    "Ordinal",
+    "Interval",
+    "Ration"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Nominal data (also known as nominal scale) is a type of data that is used to label variables without providing any quantitative value. Given question is about HIV-positive and HIV-negative groups; since there is no order of characteristic and it cannot be measured directly. So,it can't be an ordinal data or metric data respectively. It is nominal data as its division is based only on names, i.e. HIV-positive and HIV-negative groups.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Variables, Scales",
+    "keyPoints": [
+      "Nominal data (also known as nominal scale) is a type of data that is used to label variables without providing any quantitative value.",
+      "Given question is about HIV-positive and HIV-negative groups; since there is no order of characteristic and it cannot be measured directly.",
+      "So,it can't be an ordinal data or metric data respectively."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

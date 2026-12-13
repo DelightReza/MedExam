@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1989",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Burst - suppression EEG pattern is seen in all of the following, Except?",
+  "options": [
+    "Hypoxic ischemic encephalopathy",
+    "Phenobarbital administration to lower ICP in traumatic brain injury",
+    "Severe Hypothermia",
+    "Creutzfeldt Jacob disease"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is D (Creutzfeldt Jakob disease): Creutzfeldt Jakob disease is associated with periodic sharp wave complexes of a frequency of about 1/second. CJD is typically not associated with Burst suppression pattern on EEG.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is D (Creutzfeldt Jakob disease): Creutzfeldt Jakob disease is associated with periodic sharp wave complexes of a frequency of about 1/second.",
+      "CJD is typically not associated with Burst suppression pattern on EEG."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

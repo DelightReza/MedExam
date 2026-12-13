@@ -2,32 +2,34 @@
   "qid": "MedMCQID_MICROBIOLOGY_0164",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "bacteriology",
+  "topicName": "Bacteriology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Irradiation can be used to sterilize A/E -",
+  "stem": "All of the following are true about bacillus anthrax except",
   "options": [
-    "Bone graft",
-    "Suture",
-    "Artificial tissue graft",
-    "Bronchoscope"
+    "Plasmid is responsible for toxin production",
+    "Cutaneous anthrax generally resolves spontatneously",
+    "Capsular polypeptide aids virulence by inhibiting phagocytosis",
+    "Toxin is a complex of two fractions"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "BronchoscopeEndoscopes are sterilized by chemical methods Methods for sterilization of endoscopes Rigid endoscope - Autoclave Flexible - Glutaraldehyde Peracetic acidNowadays musculoskeletal tissue allografts are being increasingly used for knee reconstructive procedures.The soft tissue allografts commonly being used are bone-patellar tendon-bone, Achilles tendon, fascia lata, anterior and posterior tibial tendon.Infections with allografts is a serious concern.Therefore these allografts need proper sterilization and disinfection.The proper sterilization procedure for these allografts is Gamma/Electron beam irradiation.",
+  "explanationSummary": "The anthrax toxin is encoded by a separate plasmid. It is a complex of three fractions: A)Edema factor B)Protective antigen factor and C)Lethal factor Reference: Textbook of Microbiology; Anathanarayan and panicker's; 10th edition; Page no: 249",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "Bacteriology",
     "keyPoints": [
-      "Key answer: Bronchoscope"
+      "The anthrax toxin is encoded by a separate plasmid.",
+      "It is a complex of three fractions: A)Edema factor B)Protective antigen factor and C)Lethal factor Reference: Textbook of Microbiology; Anathanarayan and panicker's; 10th edition; Page no: 249"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

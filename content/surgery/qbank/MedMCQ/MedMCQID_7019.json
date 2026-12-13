@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_7019",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "In an evaluation of an 8-year-old boy who has had recurrent infections since the first year of life, findings include enlargement of the liver and spleen, lymph node inflammation, and a superficial dermatitis resembling eczema. Microscopic examination of a series of peripheral blood smears taken during the course of a staphylococcal infection indicates that the bactericidal capacity of the boy's neutrophils is impaired or absent. What is the most likely cause of this child's illness?",
+  "options": [
+    "Defect in the enzyme NADPH oxidase",
+    "Defect in the enzyme adenosine deaminase (ADA)",
+    "Defect in the IL-2 receptor",
+    "Developmental defect at the pre-B stage"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Patients with chronic granulomatous disease have defective functioning of phagocytic neutrophils and monocytes due to an inability to produce hydrogen peroxide. That is, their phagocytic cells have a decreased oxidative or respiratory burst. The most common cause of chronic granulomatous disease is defective NADPH oxidase, which is an enzyme on the membrane of lysosomes that conves O2 to superoxide and stimulates oxygen burst. This deficiency results in recurrent infections with catalasepositive organisms, such as S. aureus. The classic form of chronic granulomatous disease usually affects boys and causes death before the age of 10.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Patients with chronic granulomatous disease have defective functioning of phagocytic neutrophils and monocytes due to an inability to produce hydrogen peroxide.",
+      "That is, their phagocytic cells have a decreased oxidative or respiratory burst.",
+      "The most common cause of chronic granulomatous disease is defective NADPH oxidase, which is an enzyme on the membrane of lysosomes that conves O2 to superoxide and stimulates oxygen burst."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

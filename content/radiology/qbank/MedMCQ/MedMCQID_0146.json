@@ -2,37 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0146",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "An asymptomatic old patient presents with bruit in the carotid artery. Which of the following is the investigation of choice?",
+  "stem": "Which among the following appears as spinal cord edema in MRI scan?",
   "options": [
-    "Doppler ultrasonography",
-    "Internal carotid angiography",
-    "Aortic arch angiography",
-    "Spiral CT angiography"
+    "Myelodysplasia",
+    "Spinal cord infarctions",
+    "Myeloschisis",
+    "Cord tumors"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Bruit over carotid artery suggests carotid artery stenosis. Duplex scanning (B-mode scan and doppler ultrasonic velocimetry) is the method of choice for assessing the degree of carotid stenosis.",
+  "explanationSummary": "Most spinal cord infarctions are detected by MRI. After a few days, there are obvious lesions on the T2 sequences, presumably reflecting edema that extends over several levels. There may be slight enhancement after infusion of gadolinium. MRI taken in the first hours or day is often normal. In the chronic stages, the infarcted region collapses and has an attenuated signal on MRI. Ref: Ropper A.H., Samuels M.A. (2009). Chapter 44. Diseases of the Spinal Cord. In A.H. Ropper, M.A. Samuels (Eds), Adams and Victor's Principles of Neurology, 9e.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Bruit over carotid artery suggests carotid artery stenosis.",
-      "Duplex scanning (B-mode scan and doppler ultrasonic velocimetry) is the method of choice for assessing the degree of carotid stenosis."
+      "Most spinal cord infarctions are detected by MRI.",
+      "After a few days, there are obvious lesions on the T2 sequences, presumably reflecting edema that extends over several levels.",
+      "There may be slight enhancement after infusion of gadolinium."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

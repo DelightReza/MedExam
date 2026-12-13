@@ -2,37 +2,37 @@
   "qid": "MedMCQID_ORTHOPEDICS_0112",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "injuries_around_shoulder",
-  "topicName": "Injuries Around Shoulder",
+  "topicId": "orthopedics_high_yield",
+  "topicName": "Orthopedics High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "A 40-year-old patient presents with an inability to keep the arm in contact with the chest. When the arm is forcibly brought into contact with the chest there is winging of the scapula. There is a history of repeated intramuscular injections into the deltoid muscle. What is the diagnosis?",
+  "stem": "All of the following are associated with supracondylar fracture of humerus, except-",
   "options": [
-    "Serratus anterior muscle palsy",
-    "Poliomyelitis",
-    "Deltoid contracture",
-    "Neglected anterior dislocation of shoulder"
+    "It is uncommon after 15 yrs of age",
+    "Extension type fracture is more common than the flexion type",
+    "Cubitus varus deformity commonly results following malunion",
+    "Ulnar nerve is most commonly involved"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Deltoid contractureThe above history and examination suggest a diagnosis of deltoid contracture.* Deltoid contracture can be congenital or acquired. Anatomical aberrations, repeated intramuscular injections into the deltoid, chronic infection due to the injected drugs and pressure ischemia are all causes of acquired contracture.* A patient with a deltoid contracture presents with inability to keep his arm in contact with the chest in the anatomical plane of the scapula. When the arm is forcibly brought into contact with the chest there is winging of the scapula. On palpation, a thick intermediate fibrotic deltoid is felt.",
+  "explanationSummary": "Median nerve, especially anterior interosseous branch, is injured most commonly.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Injuries Around Shoulder",
+    "title": "Orthopedics High-Yield",
     "keyPoints": [
-      "Deltoid contractureThe above history and examination suggest a diagnosis of deltoid contracture.* Deltoid contracture can be congenital or acquired.",
-      "When the arm is forcibly brought into contact with the chest there is winging of the scapula.",
-      "On palpation, a thick intermediate fibrotic deltoid is felt."
+      "Median nerve, especially anterior interosseous branch, is injured most commonly."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

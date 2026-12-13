@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7815",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The immune system in asthmatics is skewed to which of the following category?",
+  "options": [
+    "Th1 phenotype",
+    "Th2 phenotype",
+    "Th3 phenotype",
+    "Th0 phenotype"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CD4+ effector T cells form two subpopulations distinguished by the different panels of cytokines they secrete: 1. TH1 subset - secretes IL-2, IFN-gama, and TNF-alpha. The TH1 subset is responsible for classic cell-mediated functions, such as delayed-type hypersensitivity and the activation of cytotoxic T lymphocytes and for the production of opsonization-promoting IgG antibodies. 2. TH2 subset - secretes IL-4, IL-5, IL-6, IL-10 and IL-13. The TH2 subset stimulates eosinophil activation and differentiation, provides help to B cells, and promotes the production of relatively large amounts of IgM, IgE, and noncomplement-activating IgG isotypes. The TH2 subset also suppos allergic reactions. Asthma and atopic dermatis are examples of TH2 mediated diseases. Ref: Harrisons Principles of Internal Medicine, 18th Edition, Table 314-6.143.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "CD4+ effector T cells form two subpopulations distinguished by the different panels of cytokines they secrete: 1.",
+      "TH1 subset - secretes IL-2, IFN-gama, and TNF-alpha.",
+      "TH2 subset - secretes IL-4, IL-5, IL-6, IL-10 and IL-13."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

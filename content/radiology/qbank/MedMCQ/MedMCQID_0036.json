@@ -2,37 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0036",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Isotope (s) used in high dose rate brachytherapy – a) lr192b) Co–60c) Cs–l33d) Ra 226 e) Pd103",
+  "stem": "Advantage of brachytherapy – a) Non-invasiveb) Less radiation hazard to normal tissuec) Max.radiation to diseased tissued) Can be given in all malignanciese) Doesn't require trained personnel",
   "options": [
-    "ac",
     "a",
-    "ab",
+    "c",
+    "ac",
     "bc"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "\"Although cobalt - 60 and cesium - 137 have been used in the past, iridium - 192 is the most commonly used radioisotope in HDR brachytherapy\". — The physics of radiation therapy Note - Cs-137 is used in HDR brachytherapy, while option c i.e. Cs - 133 (not Cs - 137).",
+  "explanationSummary": "As the radiotherapy source is placed directly in contact with tumor, maximum radiation exposure occurs to tumor tissue with relative sparing of adjacent normal tissue. Brachytherapy is invasive and requires trained personnel. Brachytherapy can be used in most (not all) of the malignancies where radiotherapy is the component of treatment.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "\"Although cobalt - 60 and cesium - 137 have been used in the past, iridium - 192 is the most commonly used radioisotope in HDR brachytherapy\".",
-      "— The physics of radiation therapy Note - Cs-137 is used in HDR brachytherapy, while option c i.e."
+      "As the radiotherapy source is placed directly in contact with tumor, maximum radiation exposure occurs to tumor tissue with relative sparing of adjacent normal tissue.",
+      "Brachytherapy is invasive and requires trained personnel.",
+      "Brachytherapy can be used in most (not all) of the malignancies where radiotherapy is the component of treatment."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

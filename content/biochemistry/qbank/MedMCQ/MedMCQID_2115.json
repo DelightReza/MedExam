@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2115",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The active site of an enzyme will bind to which of the following set of molecules indicated?",
+  "options": [
+    "Substrate of the Reaction - Yes; Allosteric Inhibitors - Yes; Competitive Inhibitors - Yes; Non-competitive Inhibitors - Yes",
+    "Substrate of the Reaction - Yes; Allosteric Inhibitors - No; Competitive Inhibitors - Yes; Non-competitive Inhibitors - Yes",
+    "Substrate of the Reaction - No; Allosteric Inhibitors - No; Competitive Inhibitors - Yes; Non-competitive Inhibitors - No",
+    "Substrate of the Reaction - No; Allosteric Inhibitors - No; Competitive Inhibitors - No; Non-competitive Inhibitors - No"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The active site is formed when the enzyme folds into its three-dimensional configuration and may involve amino acid residues that are far apart in the primary sequence. Substrate molecules bind at the active site, as will competitive inhibitors (because the inhibitor reduces enzyme activity by competing with substrate for binding at the active site). Allosteric inhibitors bind at a site other than the active site, as do noncompetitive inhibitors (which reduce the Vmax without affecting the Km ).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "The active site is formed when the enzyme folds into its three-dimensional configuration and may involve amino acid residues that are far apart in the primary sequence.",
+      "Substrate molecules bind at the active site, as will competitive inhibitors (because the inhibitor reduces enzyme activity by competing with substrate for binding at the active site).",
+      "Allosteric inhibitors bind at a site other than the active site, as do noncompetitive inhibitors (which reduce the Vmax without affecting the Km )."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

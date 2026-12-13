@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4051",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "neoplasia",
+  "topicName": "Neoplasia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40-year-old man has a history of intravenous drug use. Physical examination shows needle tracks in his left antecubital fossa. He has mild scleral icterus. Serologic studies for HBsAg and anti-HCV are positive. He develops hepatocellular carcinoma 15 years later. Which of the following viral characteristics best explains why this patient developed hepatocellular carcinoma?",
+  "options": [
+    "Viral integration in the vicinity of proto-oncogenes",
+    "Viral capture of proto-oncogenes from host cellular DNA",
+    "Viral inflammatory changes with genomic damage",
+    "Viral inactivation of RB and p53 gene expression"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Although the hepatitis B virus (HBV) and hepatitis C virus (HCV) genomes do not encode for any transforming proteins, the regenerating hepatocytes are more likely to develop mutations, such as inactivation of p53. HBV does not have a consistent site of integration in the liver cell nuclei, and it does not contain viral oncogenes. Many DNA viruses, such as human papillomavirus (HPV), inactivate tumor suppressor genes, but there is no convincing evidence that HBV or HCV can bind to p53 or RB proteins. Also, the HBV-encoded regulatory element, called HBx, disrupts the normal growth of infected hepatocytes. Neither HBV nor HCV infects immune cells.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neoplasia",
+    "keyPoints": [
+      "HBV does not have a consistent site of integration in the liver cell nuclei, and it does not contain viral oncogenes.",
+      "Many DNA viruses, such as human papillomavirus (HPV), inactivate tumor suppressor genes, but there is no convincing evidence that HBV or HCV can bind to p53 or RB proteins.",
+      "Also, the HBV-encoded regulatory element, called HBx, disrupts the normal growth of infected hepatocytes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

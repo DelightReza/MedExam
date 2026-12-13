@@ -2,37 +2,38 @@
   "qid": "MedMCQID_ENT_0115",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "rhinitis",
-  "topicName": "Rhinitis",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Allergic rhinitis is which type of hypersensitivity-",
+  "stem": "True about Glomus- jugulare tumour -\na) Most common in male\nb) Arises from non- chromaffin cells\nc) Lymph node metastasis seen\nd) Multicentric\ne) Fluctuating tinnitus and conductive type of hearing loss seen",
   "options": [
-    "Type -1",
-    "Type-2",
-    "Type-3",
-    "Type-4"
+    "acde",
+    "abc",
+    "bde",
+    "bcde"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Type -1 Pathogenesis of allergic rhinitiso Allergic rhinitis is a type I hypersensitivityIt occurs in two phases:-1) Initial response/Acute or early phase# After first antigen exposure, this antigen is presented to CD-4 helper T cells (TH, type) by antigen presenting cells. These primed TH, cells release IL-4 that acts on B-cells to form Ig E specific for that particular antigen. The antigen specific Ig E antibodies then bind to the surface receptors of mast cells and basophils. The process from first antigen exposure to the coating of mast cells by Ig E acts as sensitization (prior sensitization) and first exposure is also called priming or sensitizing exposure (dose).",
+  "explanationSummary": "Glomus tumor is more common in females. Glomus tumor is also referred to as chemodectomy or nonchromaffin paraganglion. Glomus tumor is a benign tumor, therefore lymph node metastats is not present. Multicentric tumors are found in 3-10% of sporadic cases and in 25-50% of familial cases. Fluctuating (Pulsatile) tinnitus and conductive hearing loss are the earliest symptoms of glomus tumor.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Rhinitis",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "These primed TH, cells release IL-4 that acts on B-cells to form Ig E specific for that particular antigen.",
-      "The antigen specific Ig E antibodies then bind to the surface receptors of mast cells and basophils.",
-      "The process from first antigen exposure to the coating of mast cells by Ig E acts as sensitization (prior sensitization) and first exposure is also called priming or sensitizing exposure (dose)."
+      "Glomus tumor is more common in females.",
+      "Glomus tumor is also referred to as chemodectomy or nonchromaffin paraganglion.",
+      "Glomus tumor is a benign tumor, therefore lymph node metastats is not present."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

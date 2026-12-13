@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1015",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "nervous_system",
+  "topicName": "Nervous System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True regarding CSF on MRI:",
+  "options": [
+    "Hyper-intense on T1 W",
+    "Hyper-intense on T2 W",
+    "Hyper-intense on FLAIR",
+    "Hyper-intense on DWI"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Option aFalseNo, all water containing structures are hypointense on T1W (CSF, edema, most pathologies, etc.)Option bTrueYes, all water containing structures are hyperintense on T2W (CSF, edema, most pathologies, etc.)Option cFalseFLuid Attenuated Inversion Recovery sequence--as the name suggests, all fluids appear blackOption dFalseNo, CSF does not show diffusion restriction and is thus, dark on diffusion- weighted imagingOption eFalseFree diffusion showing structures appear bright on ADC (apparent diffusion coefficient) mapsRef.: Fundamentals of Diagnostic Radiology. 3rd EditionMRI images are commonly viewed in three planes: axial, coronal, and sagittal.The routine MRI is presented as black and white images, not color.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nervous System",
+    "keyPoints": [
+      "3rd EditionMRI images are commonly viewed in three planes: axial, coronal, and sagittal.The routine MRI is presented as black and white images, not color."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

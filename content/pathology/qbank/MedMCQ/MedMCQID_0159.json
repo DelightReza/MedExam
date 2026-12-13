@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0159",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "general_concepts",
-  "topicName": "General Concepts",
+  "topicId": "neoplasia",
+  "topicName": "Neoplasia",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Regarding Fanconi anemia, the wrong statement is:",
+  "stem": "A clinical study involves patients diagnosed with carcinoma whose tumor stage is T4N1M1. The patients' survival rate 5 years from the time of diagnosis is less than 50%, regardless of therapy. Which of the following clinical findings is most likely to be characteristic of this group of patients?",
   "options": [
-    "Autosomal dominant",
-    "Bone marrow show pancytopenia",
-    "Usually aplastic anemia",
-    "It is due to defective DNA repair"
+    "Cachexia",
+    "Cardiac murmur",
+    "Icterus",
+    "Loss of sensation"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Fanconi's anemia is an autosomal recessive disease Characterized:- Progressive pancytopenia Increased risk of malignancy (solid tumors and AML) Congenital developmental anomalies like sho stature, cafe au lait spots, abnormalities affecting thumb, radius and genitourinary tract. Fanconi's anemia is associated with BRCA gene.",
+  "explanationSummary": "Cachexia is a common finding in advanced cancers, and weight loss without dieting in an adult is a \"red flag\" for malignancy. The exact cause for this is unknown, but increases in circulating factors such as tumor necrosis factor (TNF) may play a role. Cardiac murmurs may occur in the development of nonbacterial thrombotic endocarditis, a feature of a hypercoagulable state that may occur with advanced malignancies. Icterus is most likely to occur when there is obstruction of the biliary tract by a mass (e.g., as in pancreatic cancer), but metastases are unlikely to cause such an obstruction. Neurologic abnormalities may occur in local tumor growth impinging on nerves, but dull constant pain is the most likely abnormality in malignant neoplasms that invade nerves. Metastases to the spleen are uncommon.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General Concepts",
+    "title": "Neoplasia",
     "keyPoints": [
-      "Fanconi's anemia is associated with BRCA gene."
+      "Cachexia is a common finding in advanced cancers, and weight loss without dieting in an adult is a \"red flag\" for malignancy.",
+      "The exact cause for this is unknown, but increases in circulating factors such as tumor necrosis factor (TNF) may play a role.",
+      "Cardiac murmurs may occur in the development of nonbacterial thrombotic endocarditis, a feature of a hypercoagulable state that may occur with advanced malignancies."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

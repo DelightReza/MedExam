@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5763",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Early morning hyperglycemia with increased blood glucose of 3.00 AM suggests:",
+  "options": [
+    "Insufficient Insulin",
+    "Dawn Phenomenon",
+    "Somogyi effect",
+    "None of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is A (insufficient Insulin): Early morning hyperglycemia with increased blood glucose at 3.00 Am typically suggests inadequate night time insulin dose (insufficient insulin). Dawn phenomenon also presents with early morning hyperglycemia but blood glucose is typically stable (normal) at 3.00AM. If insufficient insulin is not provided amongst the options. Dawn phenomenon may be selected as the Answer by exclusion since several textbooks do not make a distinction between Dawn phenomenon and insufficient insulin and include insufficient night time insulin as a mechanism for Dawn phenomenon.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is A (insufficient Insulin): Early morning hyperglycemia with increased blood glucose at 3.00 Am typically suggests inadequate night time insulin dose (insufficient insulin).",
+      "Dawn phenomenon also presents with early morning hyperglycemia but blood glucose is typically stable (normal) at 3.00AM.",
+      "If insufficient insulin is not provided amongst the options."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_2423",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_3",
+  "topicName": "ECG and Arrhythmia 3",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following can be used to calculate hea rate from an ECG?",
+  "options": [
+    "Number of large squares in one R-R interval/300",
+    "300/ (Number of large squares in one Q-T interval)",
+    "300/ (Number of large squares in one R-R interval)",
+    "(Number of large squares in one Q-T interval) / 300"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "For calculating hea rate: HR-300/ Number of large squares(0.20 secs) in one R-R interval HR-1500/no of small squares (0.04 secs) in one R-R interval",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 3",
+    "keyPoints": [
+      "For calculating hea rate: HR-300/ Number of large squares(0.20 secs) in one R-R interval HR-1500/no of small squares (0.04 secs) in one R-R interval"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

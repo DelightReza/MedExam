@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0073",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 35-year-old male is put on thiazides for the treatment of primary hypeension. What would be the status of his urinary sodium, potassium and calcium in the first 24-hours of drug administration?",
+  "stem": "Which of the following drug can decrease the size of prostate?",
   "options": [
-    "Sodium and potassium increases, calcium increases",
-    "Sodium and potassium decreases, calcium decreases",
-    "Sodium and calcium increases, potassium decreases",
-    "Potassium and calcium increases sodium decreases"
+    "Tamsulosin",
+    "Sildenafil",
+    "Finasteride",
+    "Prazosin"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer: a. Sodium and potassium increases, calcium increases (1(e j..Ciuodnian unman iLe pod,* Urinary sodium, potassium and calcium increase in the first 24 hours of thiazide administration.* The acute effects of thiazide on Ca\" excretion is variable:* It has been seen in various trials that urinary excretion increases in the initial stages of thiazide diuretic therapy. When administered chronically, thiazide diuretics decrease Ca\" excretion.",
+  "explanationSummary": "In BPH, urinary obstruction is present because of increased size of prostate(static component). This is increased by spasm of urethra(dynamic component).To dilate urethra; alpha 1A receptor blockers like tamsulosin and silodosin are used. These provide the immediate symptomatic relief by treating the dynamic component.To decrease the size of prostate, 5 alpha reductase inhibitors are used which inhibit the conversion of testosterone to DHT(dihydrotestosterone). Drugs are dutasteride and finasteride. These drugs are given for long duration.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "When administered chronically, thiazide diuretics decrease Ca\" excretion."
+      "In BPH, urinary obstruction is present because of increased size of prostate(static component).",
+      "This is increased by spasm of urethra(dynamic component).To dilate urethra; alpha 1A receptor blockers like tamsulosin and silodosin are used.",
+      "Drugs are dutasteride and finasteride."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

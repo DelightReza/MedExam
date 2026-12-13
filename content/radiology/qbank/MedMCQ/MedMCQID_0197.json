@@ -2,34 +2,33 @@
   "qid": "MedMCQID_RADIOLOGY_0197",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Bitewing radiographs are best suited to monitor:",
+  "stem": "Stereotactic radiosurgery uses all except –",
   "options": [
-    "Unerupted teeth",
-    "Crestal bone levels",
-    "Crown preparations",
-    "Endodontic procedures"
+    "Proton",
+    "Electron",
+    "Linear accelerator",
+    "Gamma knife"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Bitewing (also called interproximal) images include the crowns of the maxillary and mandibular teeth and the alveolar crest on the same receptor. Bitewing receptors are particularly valuable for detecting interproximal caries in the early stages of development before it becomes clinically apparent. Because of the horizontal angle of the X-ray beam, these radiographs also may reveal secondary caries below restorations that may escape recognition in the periapical views. Bitewing projections are also useful for evaluating the periodontal condition. They provide a good perspective of the alveolar bone crest, and changes in bone height can be assessed accurately through comparison with the adjacent teeth.",
+  "explanationSummary": "Stereotactic radiosurgery uses :- (i) Ca - 60 (Gamma knife); (it) X-ray knife (Linear accelerator); (iii) Cyclotron (Proton beam).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Bitewing (also called interproximal) images include the crowns of the maxillary and mandibular teeth and the alveolar crest on the same receptor.",
-      "Bitewing receptors are particularly valuable for detecting interproximal caries in the early stages of development before it becomes clinically apparent.",
-      "Because of the horizontal angle of the X-ray beam, these radiographs also may reveal secondary caries below restorations that may escape recognition in the periapical views."
+      "Stereotactic radiosurgery uses :- (i) Ca - 60 (Gamma knife); (it) X-ray knife (Linear accelerator); (iii) Cyclotron (Proton beam)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

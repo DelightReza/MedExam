@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5531",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 36-year-old woman has had increased malaise for 3 weeks and urine output <500 mL/day for the past 4 days. On examination, she has blood pressure 170/112 mm Hg and peripheral edema. Urinalysis shows protein 1+ and blood 3+, but no glucose or ketones. Urine microscopic analysis shows RBCs and RBC casts. Her serum urea nitrogen is 39 mg/dL, and creatinine is 4.3 mg/dL. Her serum complement C1q, C3, and C4 are decreased. A renal biopsy is performed, and immunofluorescence microscopy shows a granular pattern of staining with antibody to C3. Which of the following types of hypersensitivity reactions is most likely causing her renal disease?",
+  "options": [
+    "I (IgE-mediated systemic anaphylaxis)",
+    "II (Antibody-dependent cell-mediated cytotoxicity)",
+    "III (Immune complex formation)",
+    "IV (Delayed-type hypersensitivity)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The findings fit with the immune-mediated glomerular injury with antigen-antibody complex deposition, typical of an underlying disease such as SLE, and nephritic picture. Type I hypersensitivity may play a role in drug-induced acute interstitial nephritis. Type II hypersensitivity is present with anti-glomerular basement membrane diseases, such as Goodpasture syndrome. Type IV hypersensitivity plays a role in renal transplant rejection and some cases of drug-induced interstitial nephritis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "The findings fit with the immune-mediated glomerular injury with antigen-antibody complex deposition, typical of an underlying disease such as SLE, and nephritic picture.",
+      "Type I hypersensitivity may play a role in drug-induced acute interstitial nephritis.",
+      "Type II hypersensitivity is present with anti-glomerular basement membrane diseases, such as Goodpasture syndrome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

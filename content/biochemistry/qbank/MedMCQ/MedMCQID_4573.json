@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4573",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipoproteins",
+  "topicName": "Lipoproteins",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a person, total cholesterol is 300 mg/dl. HDL is 25mg/dl, TG=150mg/dl. What is the level of LDL choelsterol?",
+  "options": [
+    "245",
+    "95",
+    "125",
+    "55"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Friedwald equation: LDL = Total Cholestrol - HDL- VLDL VLDL = TG/5 = 150/5 = 30 LDL = 300-25-30 = 300-55 = 245 mg/dl Extra information: Ratio of TG to cholesterol in VLDL paicles is 5:1. That is the basis for this formula. Friedwald formula is reasonably accurate if test results are obtained on fasting plasma and if the TG level does not exceed ~200 mg/dL; by convention, it cannot be used if the TG level is >400 mg/dL.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipoproteins",
+    "keyPoints": [
+      "Friedwald equation: LDL = Total Cholestrol - HDL- VLDL VLDL = TG/5 = 150/5 = 30 LDL = 300-25-30 = 300-55 = 245 mg/dl Extra information: Ratio of TG to cholesterol in VLDL paicles is 5:1.",
+      "That is the basis for this formula.",
+      "Friedwald formula is reasonably accurate if test results are obtained on fasting plasma and if the TG level does not exceed ~200 mg/dL; by convention, it cannot be used if the TG level is >400 mg/dL."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

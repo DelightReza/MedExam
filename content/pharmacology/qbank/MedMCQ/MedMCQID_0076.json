@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0076",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Preferred drug for the treatment of uncomplicated grade 2 hypeension in a 48 year old man is",
+  "stem": "Which of the following drugs is least efficacious in the treatment of temporal lobe epilepsy?",
   "options": [
-    "Chlohalidone",
-    "Triamterene",
-    "Spironolactone",
-    "Furosemide"
+    "Phenobarbitone",
+    "Phenytoin sodium",
+    "Primidone",
+    "Carbamazepine"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Chlohalidone Thiazide diuretics are inexpensive, are generally well tolerated, and are recommended as a first-line therapy in the treatment of hypeension in the elderly population.Thiazide diuretics are as effective as any drug for first-line treatment of hypeension in the elderly population is the Antihypeensive and Lipid-Lowering Treatment to Prevent Hea Attack Trial (ALLHAT) study.Patients who received the diuretic had a lower incidence of CV events (secondary outcomes) compared with the other groups. The diuretic treatment group had lower HF rates compared with the CCB group",
+  "explanationSummary": "Complex partial seizures (CPS, temporal lobe epilepsy, psychomotor): attacks of bizarre and confused behaviour dream-like state and purposeless movements, or even walking, unaware emotional changes lasting 1-2 min along with impairment of consciousness. The patient has no recollection of the attack. An aura often precedes. The seizure focus is located in the temporal lobe.​ Phenobarbitone was the first efficacious anti-epileptic introduced in 1912.​ Primidone A deoxybarbiturate, which is converted by liver to phenobarbitone and phenylethyl malonamide (PEMA). Its antiepileptic activity is mainly due to these active metabolites because t1/2 of primidone (6-14 hr) is less than that of its active metabolites. About 1/3 primidone is excreted unchanged by kidney.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "The diuretic treatment group had lower HF rates compared with the CCB group"
+      "The patient has no recollection of the attack.",
+      "Its antiepileptic activity is mainly due to these active metabolites because t1/2 of primidone (6-14 hr) is less than that of its active metabolites.",
+      "About 1/3 primidone is excreted unchanged by kidney."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

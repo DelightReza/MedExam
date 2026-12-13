@@ -2,33 +2,34 @@
   "qid": "MedMCQID_MICROBIOLOGY_0064",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Autoinfection can be caused by all the following helminths except:",
+  "stem": "Lipoarabinomannan (LAM) assay in urine is used for screening of?",
   "options": [
-    "Enterobius vermicularis",
-    "Hymenolepis nana",
-    "Taenia solium",
-    "Ascaris lumbricoides"
+    "Mycobacterium tuberculosis",
+    "Pneumocystis jirovecii",
+    "Histoplasm capsulatum",
+    "Cryptococcus neoformans"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Ascaris lumbricoidesAutoinfection:Infection of a primary host with a parasite, paicularly a helminth, in such a way that the complete life cycle of the parasite happens in a single organism, without the involvement of another host.Primary host is at the same time the secondary host of parasite.Autoinfection is seen in (CHEST)Cryptosporidium parvumdegHymenolepis nanadegEnterobius vermicularisQStrongyloides stercoralisdegTaenia soliumdeg",
+  "explanationSummary": "Lipoarabinomannan (LAM) is a virulence factor for Mycobacterium tuberculosis. It prevents phagolysosomal fusion. It is secreted in urine so can be used for screening purposes.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Key answer: Ascaris lumbricoides"
+      "Lipoarabinomannan (LAM) is a virulence factor for Mycobacterium tuberculosis.",
+      "It prevents phagolysosomal fusion.",
+      "It is secreted in urine so can be used for screening purposes."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

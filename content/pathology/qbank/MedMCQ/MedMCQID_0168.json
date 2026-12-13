@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0168",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "respiration",
+  "topicName": "Respiration",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Aicular cailage is made up of-",
+  "stem": "A 60 yr old person presents with a mass located at central bronchus causing distal bronchiectasis and recurrent pneumonia. Which of the following findings is expected from biopsy of the mass?",
   "options": [
-    "Type I collagen",
-    "Type II collagen",
-    "Type III collagen",
-    "Type IV collagen"
+    "Abundant osteoid matrix formation",
+    "Contains all three germ layers",
+    "Spindle cells with abundant stromal matrix",
+    "Small round cells and hyperchromatic nuclei with nuclear moulding"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Ans. is `b' i.e., Type H Collegen type Tissue distributionUbiquitous in hard & soft tissuesII & IX Cailage, interveebral disc, vitreousIn Hollow organs & soft tissuesIV Basement membraneV Blood vesselsVI Ubiquitous in microfibrilsVII Dermoepidemal junctionIX Cailage & VitrousNote : Amongst these type I, II, III, V & IX are fibrillary Interstitial collegen, all others are nonfibrillary collegen.",
+  "explanationSummary": "Small round cells and hyperchromatic nuclei with nuclear moulding(Ref: Robbins 9th/pg 715-717)This typical presentation of 60 yr/M presenting with a mass located at central bronchus causing distal bronchiectasis and recurrent pneumonia is suggestive of small cell Carcinoma.In Small cell Ca lung, location in lungs are most commonly central and usually presents with mass within the bronchus.Light Microscopy feature of Small cell Ca is:Small cells with salt and pepper pattern, hyperchromatic nuclei, Q, nuclear molding Q is prominentBasophilic staining of vascular walls due to encrustation by DNA from necrotic tumor cells (Azzopardi effect) QAbout other options:A. Abundant osteoid matrix formation points towards metastatic Osteosarcoma;B. Contains all three germ layers: is consistent with a Teratoma;C.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "Respiration",
     "keyPoints": [
-      "Key answer: Type II collagen"
+      "Abundant osteoid matrix formation points towards metastatic Osteosarcoma;B.",
+      "Contains all three germ layers: is consistent with a Teratoma;C."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

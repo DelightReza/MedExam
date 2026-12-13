@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_1423",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 37-year-old woman presents to the emergency room after falling down some stairs at work. She reports no pre-monitory symptoms prior to the fall or any loss of consciousness. Recently she has noticed persistent symptoms of fatigue, muscle weakness, and unexpected weight gain. She has no past medical history and is not taking any medications.On examination, the blood pressure is 164/92 mm Hg and heart rate is 84/min. There are multiple skin bruises, facial fullness, and truncal obesity with red \"stretch marks.\" Muscle strength in the proximal muscles is 4/5 and the reflexes are normal. Which of the following is the most appropriate initial diagnostic test?",
+  "options": [
+    "computerized tomography (CT) scan of the abdomen",
+    "fasting glucose",
+    "overnight dexamethasone suppression test",
+    "electromyogram (EMG) studies"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has Cushing syndrome. The diagnosis is established by demonstrating increased cortisol secretion (24-hour urine cortisol collection) or by failure to suppress AM cortisol levels after overnight dexamethasone administration. Investigations for either adrenal tumor or pituitary adenoma (with CT or MR) are only considered once the diagnosis of Cushing syndrome is established.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "This patient has Cushing syndrome.",
+      "Investigations for either adrenal tumor or pituitary adenoma (with CT or MR) are only considered once the diagnosis of Cushing syndrome is established."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

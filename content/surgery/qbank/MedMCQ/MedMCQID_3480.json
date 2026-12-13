@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3480",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 86 yr old male complains of cough and blood in his sputum for the past two days. On admission, his temperature is 103deg F. physical examination reveals rales in his right lung, and x- ray examination shows increased density in the right middle lobe. A sputum smear shows many Gram positive coci, confirmed by sputum culture as penicillinase producing staphylococcus aureus. Which of the following agents should be given?",
+  "options": [
+    "Ampicillin",
+    "Oxacillin",
+    "Carbenicillin",
+    "Ticarcillin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Unlike the other listed drugs, oxacillin is resistant to penicillinase. The other four agents are broad-spectrum penicillins, while oxacillin is generally specific for Gram-positive microorganisms. Use of penicillinase resistant penicillins should be reserved for infections caused by penicillinase producing staphylococci.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Unlike the other listed drugs, oxacillin is resistant to penicillinase.",
+      "The other four agents are broad-spectrum penicillins, while oxacillin is generally specific for Gram-positive microorganisms.",
+      "Use of penicillinase resistant penicillins should be reserved for infections caused by penicillinase producing staphylococci."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

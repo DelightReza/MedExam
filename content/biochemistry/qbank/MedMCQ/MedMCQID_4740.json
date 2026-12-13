@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4740",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are involved in energy metabolism except",
+  "options": [
+    "Vitamin B1",
+    "Vitamin B3",
+    "Vitamin B7",
+    "Vitamin B12"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Biological active form is Thiamine pyrophosphate (TPP). Acts as a coenzyme in several metabolic reactions. * Acts as coenzyme to the enzyme pyruvate dehydrogenase complex (PDH) which conves pyruvic acid to acetyl-CoA (oxidative decarboxylation) Pyruvate PDH TPP Acetyl-CoA * Similarly acts as a coenzyme to a-oxoglutarate dehydrogenase complex and conves a-oxoglutarate to succinyl-CoA (oxidative decarboxylation). a-oxoglutarate dehydrogenase a-Oxoglutarate TPP Succinyl-CoA * TPP also acts as a coenzyme with the enzyme Transketolase in transmetallation reaction in HMP pathway of glucose metabolism. Transketolase Ribose-5-P + xylulose-5-P TPP Sedoheptulose-7-P + Glyceraldehyde-3-P *B1 is also required in amino acid Tryptophan metabolism for the activity of the enzyme Tryptophan pyrrolase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory chain",
+    "keyPoints": [
+      "Biological active form is Thiamine pyrophosphate (TPP).",
+      "Acts as a coenzyme in several metabolic reactions.",
+      "a-oxoglutarate dehydrogenase a-Oxoglutarate TPP Succinyl-CoA * TPP also acts as a coenzyme with the enzyme Transketolase in transmetallation reaction in HMP pathway of glucose metabolism."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

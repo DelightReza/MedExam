@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7046",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "disease_of_infancy_childhood",
+  "topicName": "Disease of Infancy & Childhood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 20-year-old woman, G3, P2, has a screening ultrasound at 18 weeks' gestation that shows hydrops fetalis but no malformations. The woman's two previous pregnancies ended at term in live births. The current pregnancy results in a live birth at 36 weeks. Physical examination shows marked hydrops of the neonate and placenta. Laboratory studies show a cord blood hemoglobin level of 9.2 g/dL and total bilirubin concentration of 20.2 mg/dL. Which of the following laboratory findings is most likely to be present in this case?",
+  "options": [
+    "Diminished glucocerebrosidase activity in fetal cells",
+    "Elevated maternal serum a-fetoprotein level",
+    "Positive Coombs test result on cord blood",
+    "Positive maternal hepatitis B surface antigen"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This infant has erythroblastosis fetalis, which results when prior sensitization to a fetal blood cell antigen leads to alloantibodies in maternal blood that can cross the placenta. The Rh blood group system is most often implicated. The maternal antibody coats fetal RBCs, causing hemolysis. The Coombs test is positive. The fetal anemia leads to congestive heart failure and hydrops. Hemolysis results in a very high bilirubin level. A high maternal serum level of a-fetoprotein suggests a fetal neural tube defect; such defects are not associated with hydrops. Viral hepatitis is not a perinatal infection. Diminished glucocerebrosidase activity causes Gaucher disease, and this condition does not lead to perinatal liver failure or anemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Disease of Infancy & Childhood",
+    "keyPoints": [
+      "This infant has erythroblastosis fetalis, which results when prior sensitization to a fetal blood cell antigen leads to alloantibodies in maternal blood that can cross the placenta.",
+      "The Rh blood group system is most often implicated.",
+      "The maternal antibody coats fetal RBCs, causing hemolysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

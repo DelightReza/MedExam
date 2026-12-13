@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0125",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "miscellaneous",
-  "topicName": "miscellaneous",
+  "topicId": "cardiac_disorders",
+  "topicName": "Cardiac disorders",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "HARD",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 59-year-old male is found to have a 3.5-cm mass in the right upper lobe of his lung. A biopsy of this mass is diagnosed as a moderately differentiated squamous cell carcinoma. Workup reveals that no bone metastases are present, but laboratory examination reveals that the man's serum calcium levels are 11.5 mg/dL. This patient's paraneoplastic syndrome is most likely the result of ectopic production of",
+  "stem": "A 2-week-old baby is irritable and feeding poorly. On physical examination, the infant is irritable, diaphoretic, tachypneic and tachycardic. There is circumoral cyanosis, which is not alleted by nasal oxygen. A systolic thrill and holosystolic murmur are heard along the left sternal border. An echocardiogram reveals a hea defect in which the aoa and pulmonary aery form a single vessel that overrides a ventricular septal defect. What is the appropriate diagnosis?",
   "options": [
-    "Parathyroid hormone",
-    "Calcitonin",
-    "Parathyroid hormone-related peptide",
-    "Calcitonin-related peptide"
+    "Atrial septal defect",
+    "Coarctation of aoa, preductal",
+    "Patent ductus aeriosus",
+    "Truncus aeriosus"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Symptoms not caused by either local or metastatic effects of tumors are called paraneoplastic syndromes. Bronchogenic carcinomas are associated with the development of many different types of paraneoplastic syndromes. These syndromes are usually associated with the secretion of ceain substances by the tumor cells. For example, ectopic secretion of ACTH may produce Cushing's syndrome, while ectopic secretion of antidiuretic hormone (syndrome of inappropriate ADH secretion) may produce hyponatremia. Hypocalcemia may result from the production of calcitonin, while hypercalcemia may result from the production of parathyroid hormone-related peptide (PTHrP), which is a normal substance produced locally by many different types of tissue.",
+  "explanationSummary": "Truncus aeriosus refers to a common trunk for the origin of the aoa, pulmonary aeries and coronary aeries. It results from absent or incomplete paitioning of the truncus aeriosus by the spiral septum during development. Most infants with persistent truncus aeriosus have torrential pulmonary blood flow, which leads to hea failure. None of the other choices are distinguished by a single vessel that carries blood from the hea.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "miscellaneous",
+    "title": "Cardiac disorders",
     "keyPoints": [
-      "Symptoms not caused by either local or metastatic effects of tumors are called paraneoplastic syndromes.",
-      "Bronchogenic carcinomas are associated with the development of many different types of paraneoplastic syndromes.",
-      "These syndromes are usually associated with the secretion of ceain substances by the tumor cells."
+      "Truncus aeriosus refers to a common trunk for the origin of the aoa, pulmonary aeries and coronary aeries.",
+      "It results from absent or incomplete paitioning of the truncus aeriosus by the spiral septum during development.",
+      "Most infants with persistent truncus aeriosus have torrential pulmonary blood flow, which leads to hea failure."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

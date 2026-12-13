@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0431",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A region is divided into 50 villages for the purpose of a survey. 10 villages are then selected randomly for the purpose of a study. This type of sampling is termed as:",
+  "options": [
+    "Simple Random sampling",
+    "Stratified sampling",
+    "Cluster Sampling",
+    "Systematic Sampling"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Cluster samples may be chosen where individuals fall naturally into groups or clusters. In the above scenario, a sample of the clusters is chosen at random, and then a random sample of units is chosen from within this selection of clusters. The villages are naturally formed groups or clusters in the region. Ref: Encyclopaedic Companion to Medical Statistics, Editors Brian S. Everitt and Christopher R. Palmer, Second Edition; Oxford Handbook of Medical Statistics, By Janet L. Peacock, Philip J. Peacock, Oxford University Press 2011, Page 55.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Cluster samples may be chosen where individuals fall naturally into groups or clusters.",
+      "In the above scenario, a sample of the clusters is chosen at random, and then a random sample of units is chosen from within this selection of clusters.",
+      "The villages are naturally formed groups or clusters in the region."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

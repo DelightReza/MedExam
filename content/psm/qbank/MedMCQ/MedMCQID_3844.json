@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_3844",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "jipmer_2019",
+  "topicName": "JIPMER 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following option is true about ROC curve?",
+  "options": [
+    "It is a method of evaluating the quality/performance of tests",
+    "It is plotted as test Sensitivity as x-coordinate versus its 1-Specificity (False positive rate FPR) as the y-coordinate",
+    "A perfect test has an area under the ROC curve (AUROCC) of >1",
+    "A decrease in sensitivity result in decrease in specificity"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ROC curve = Recicver. Operator characteristic curve. 1 - No use 2 - fair 3 - Good 4 - Excellent Area under the ROC cure = 1 - if specificity and sensitivity both are 100% ROC curve - it is a method of evaluating the quality / performance of tests.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "JIPMER 2019",
+    "keyPoints": [
+      "Operator characteristic curve.",
+      "1 - No use 2 - fair 3 - Good 4 - Excellent Area under the ROC cure = 1 - if specificity and sensitivity both are 100% ROC curve - it is a method of evaluating the quality / performance of tests."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

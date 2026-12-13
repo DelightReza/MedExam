@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1330",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Effective serum osmolality is:",
+  "options": [
+    "255-270 mosm/L",
+    "270-285 mosm/L",
+    "285-300 mosm/L",
+    "300-325 mosm/L"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Total osmolality = (2x plasma ) + (glucose/18) + (BUN/2.8) Effective osmolality or tonicity = (2x plasma ) + (glucose/18) The in plasma is measured as the nitrogen in the urea molecule, or blood urea nitrogen (BUN). Effective osmolality does not include BUN because urea is an ineffective osmole. If plasma is taken as 141 meq/L; then 2 x 141 = 282. Considering the normal plasma glucose, Normal serum osmolality: would fall in the range 275 to 290 mOsm/L. Effective serum osmolality:would be 270-285 mOsm/L.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "Effective osmolality does not include BUN because urea is an ineffective osmole.",
+      "If plasma is taken as 141 meq/L; then 2 x 141 = 282.",
+      "Considering the normal plasma glucose, Normal serum osmolality: would fall in the range 275 to 290 mOsm/L."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

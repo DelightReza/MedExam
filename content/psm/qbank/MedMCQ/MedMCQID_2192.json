@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2192",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a 6 membered family, there are two parents and four children all aged between 2-6 years. On eof the children is completely immunized for his age, whereas other 3 siblings are totally unimmunized. One of the unimmunized child developed measles. 6 days later 2 other children developed measles. SAR is?",
+  "options": [
+    "zero",
+    "33%",
+    "66%",
+    "100%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "100% o In this family of 6 members: Parents are not susceptilble because adults are usually not susceptible to measles. 1 child is immunized --> Not susceptile for measles Remaining 3 children are non-immunized --> susceptible for measles. All 3 susceptible children developed measles within one incubation period (Incubation period of measles is 23 weeks)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "100% o In this family of 6 members: Parents are not susceptilble because adults are usually not susceptible to measles.",
+      "1 child is immunized --> Not susceptile for measles Remaining 3 children are non-immunized --> susceptible for measles.",
+      "All 3 susceptible children developed measles within one incubation period (Incubation period of measles is 23 weeks)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

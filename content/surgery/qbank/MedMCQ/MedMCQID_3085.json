@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3085",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following will be less during the overshoot of an action potential than during the resting state?",
+  "options": [
+    "Membrane conductance for sodium",
+    "Membrane conductance for potassium",
+    "Transference for sodium",
+    "Transference for potassium"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "During an action potential, the conductance for both sodium and potassium is higher than it is at rest. However, the conductance for sodium is higher than the conductance for potassium during the over shoots. Hence, the transference for potassium is less. Recall that transference is a measure of an ion's relative conductance: TN. = gN.lCgN. + gK) and TK = gK/(gN. + gK) Where T = transference and g = conductance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "During an action potential, the conductance for both sodium and potassium is higher than it is at rest.",
+      "However, the conductance for sodium is higher than the conductance for potassium during the over shoots.",
+      "Hence, the transference for potassium is less."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2041",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the mechanism through which catecholamines stabilize blood glucose concentration in response to hypoglycemia?",
+  "options": [
+    "Catecholamines stimulate glycogen phosphorylase to release glucose from muscle",
+    "Catecholamines inhibit glycogenolysis in the liver",
+    "Catecholamines stimulate the release of insulin from the pancreas",
+    "Catecholamines stimulate gluconeogenesis in the liver"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Catecholamines stimulate glycogenolysis and gluconeogenesis in the liver, causing glucose to be synthesized and released into the blood.Catecholamines stimulate glycogen phosphorylase in muscle to free glucose for use by the muscle. Muscle cannot release glucose to the circulation because it lacks glucose-6-phosphatase. However, the muscle can release lactate, which can be used in gluconeogenesis by the liver.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Muscle cannot release glucose to the circulation because it lacks glucose-6-phosphatase.",
+      "However, the muscle can release lactate, which can be used in gluconeogenesis by the liver."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

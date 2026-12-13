@@ -2,37 +2,38 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0108",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#DrugOfChoice"
+    "#ExceptTrap"
   ],
-  "stem": "Malignant glaucoma is seen in –a) Anterior chamber normalb) Misdirected aqueous flowc) Pilocarpine is the drug of choiced) Management is medical onlye) Atropine is also given",
+  "stem": "About retinitis pigmentosa all are true, EXCEPT:",
   "options": [
-    "ab",
-    "be",
-    "bc",
-    "ce"
+    "Night blindness",
+    "Waxy disc",
+    "Early loss of central vision",
+    "Attenuation of retinal vessels is seen"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In malignant glaucoma there is misdirection of aqueous posteriorly into the vitreous. It is characterized by markedly raised IOP and shallow or absent anterior chamber. Treatment includes :- i) Medical :- Atropine (DOC), phenylephrine, osmotic agents, (β-blockers, α-agonists, carbonic anhydrase inhibitors; ii) YAG laser hyaloidotomy; iii) Surgery :- pars plana vitrectomy.",
+  "explanationSummary": "In retinitis pigmentosa rods are involved first followed by cones. As the disease progresses there is loss of night vision and peripheral field of vision. Only in the later stages of the disese there is loss of central vision. Retinitis Pigmentosa is a group of hereditary retinal degenerative disorder characterized by progressive dysfunction of photoreceptors, associated with progressive cell loss and atrophy of several retinal layers. Hallmark symptoms are: night blindness, progressive loss of peripheral field of vision and coalescing ring scotomas. Characteristic fundoscopic findings are: attenuated retinal aerioles, waxy pale optic disc, mottling of retinal pigment epithelium, and peripheral retinal pigment clumping (bone spicule formation). ERG shows reduced/absent retinal function. EOG lacks usual light rise.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "In malignant glaucoma there is misdirection of aqueous posteriorly into the vitreous.",
-      "It is characterized by markedly raised IOP and shallow or absent anterior chamber."
+      "In retinitis pigmentosa rods are involved first followed by cones.",
+      "As the disease progresses there is loss of night vision and peripheral field of vision.",
+      "Only in the later stages of the disese there is loss of central vision."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

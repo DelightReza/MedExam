@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2973",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Direct standardisation is also known as",
+  "options": [
+    "Changing base method",
+    "Fixed base method",
+    "Hanging base method",
+    "None of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "DIRECT STANDARDIZATION Two examples of direct standardization are given. In the first, a \"standard population\" is selected. A standard population is defined as one for which the numbers in each age and sex group are known. A frequently used standard age-composition is shown in Table 3. The standard population may also be \"created\" by combining 2 populations; this is shown in the second example. The next step is to apply to the standard population, the age-specific rates of the population whose crude death rate is to be adjusted or standardized. As a result, for each age group, an \"expected\" number of deaths (or events) in the standard population is obtained; these are added together for all the age groups, to give the total expected deaths.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "DIRECT STANDARDIZATION Two examples of direct standardization are given.",
+      "In the first, a \"standard population\" is selected.",
+      "A standard population is defined as one for which the numbers in each age and sex group are known."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

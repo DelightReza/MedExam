@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1712",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 19-year-old college student develops a severe sore throat, cervical lymphadenopathy, and atypical lymphocytes on blood film. A heterophil antibody test is positive. For the above patient with a hematologic abnormality, select the most likely diagnosis",
+  "options": [
+    "hyperthyroidism",
+    "rectal cancer",
+    "infectious mononucleosis",
+    "acute myelogenous leukemia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Heterophil antibodies react against sheep red cells and are not absorbed out by the guinea pig kidney. They are positive in patients with infectious mononucleosis. In 90% of cases, liver enzymes are elevated. Examination of the blood film reveals a lymphocytosis with atypical lymphocytes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Heterophil antibodies react against sheep red cells and are not absorbed out by the guinea pig kidney.",
+      "They are positive in patients with infectious mononucleosis.",
+      "In 90% of cases, liver enzymes are elevated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

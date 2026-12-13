@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0997",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Numerator in calculating positive predictive value -",
+  "options": [
+    "True positive",
+    "False positive",
+    "True negative",
+    "False negative"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "True positive Sensitivity =Number of true positive--------------------------------------------Number of true positives + Number of false negative Specificity =Number of true negatives--------------------------------------------Number of true negative + number of false positives. Positive predictive value = -True positive--------------------------True positive + False positive Negative predictive value =True negative--------------------------True negative + False negative",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "Positive predictive value = -True positive--------------------------True positive + False positive Negative predictive value =True negative--------------------------True negative + False negative"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

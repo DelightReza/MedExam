@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0162",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "central_nervous_system",
-  "topicName": "Central Nervous system",
+  "topicId": "hematology",
+  "topicName": "Hematology",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "The following are adverse effects of SSRIs except",
+  "stem": "Anticoagulant of choice for prophylaxis of venous thromboembolism in patient with cancer surgery is:-",
   "options": [
-    "Weight changes",
-    "Diarrhoea",
-    "Delayed ejaculation",
-    "Galactorrhea"
+    "Heparin sulfate",
+    "Protamine sulfate",
+    "Low molecular weight heparin",
+    "Warfarin"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Galactorrhea is a side effect of hyperprolactinemia is not usually seen with SSRIs Side effects of SSRIs include weight changes, delayed ejaculation,diarrhoea,bleeding , discontinuation syndrome,insomnia. Ref: KD Tripathi 8th ed.",
+  "explanationSummary": "Venous Thromboembolism- precipitating factor -estrogen in females PREVENTION OF Venous Thromboembolism AMONG HOSPITALIZED PATIENTS Condition Prophylaxis High risk non - ohopedic surgery Unfractionated heparin Low molecular weight heparin (LMWH) Cancer surgery(associated thromboembolism ) LMWH Major ohopedic surgery Warfarin LMWH Aspirin Factor Xa inhibitors (Apixaban) Dabigatran Medically ill patients during hospitalization Unfractionated heparin LMWH Medically ill patients after hospitalization Betrixaban",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Central Nervous system",
+    "title": "Hematology",
     "keyPoints": [
-      "Key answer: Galactorrhea"
+      "Key answer: Low molecular weight heparin"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

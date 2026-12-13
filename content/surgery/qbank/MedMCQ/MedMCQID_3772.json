@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3772",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "liver",
+  "topicName": "Liver",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 72-year-old patient with an intractable type I ulcer along the incisura with a significant amount of scarring along the entire length of the lesser curvature. Select the appropriate surgical procedure for the patient. (SELECT 1 PROCEDURE)",
+  "options": [
+    "Vagotomy and antrectomy",
+    "Antrectomy alone",
+    "Vagotomy and pyloroplasty",
+    "Vagotomy and gastrojejunostomy"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Gastric ulcers have been classified as type I (incisura or most inferior portion of lesser curvature), type II (gastric and duodenal), type III (pyloric and prepyloric), and type IV (juxtacortical). Indications for surgery are intractability, perforation, obstruction, and bleeding. A patient with an intractable type I ulcer can be treated with an antrectomy alone or with a proximal gastric vagotomy. If done properly, antrectomy offers slightly lower recurrence rates and a higher incidence of postoperative sequelae as compared with proximal gastric vagotomy. However, significant scarring along the lesser curvature makes a proximal gastric vagotomy technically unfeasible.Gastric outlet obstruction and severe inflammation around the pylorus and duodenum make resection a difficult and dangerous option.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Liver",
+    "keyPoints": [
+      "Gastric ulcers have been classified as type I (incisura or most inferior portion of lesser curvature), type II (gastric and duodenal), type III (pyloric and prepyloric), and type IV (juxtacortical).",
+      "Indications for surgery are intractability, perforation, obstruction, and bleeding.",
+      "A patient with an intractable type I ulcer can be treated with an antrectomy alone or with a proximal gastric vagotomy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

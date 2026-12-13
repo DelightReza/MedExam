@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5358",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35 year old man has eaten and completely metabolized approximately 80g of protein, 20g of fat, and 150g of carbohydrate. Approximately how much energy (in kilocalories) will be released as a result of the complete oxidation of these compounds?.",
+  "options": [
+    "1.1",
+    "11",
+    "110",
+    "1100"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The energy released in the complete oxidation of 1 gram of carbohydrate, fat, and protein is respectively 4.1, 9.3, and 4.1 kcal. Quick calculation with approximate round values gives: 80*4+20*9+150*4=320+180+600=1100 Ref: Bender D.A., Mayes P.A. (2011). Chapter 43. Nutrition, Digestion, & Absorption. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The energy released in the complete oxidation of 1 gram of carbohydrate, fat, and protein is respectively 4.1, 9.3, and 4.1 kcal.",
+      "Quick calculation with approximate round values gives: 80*4+20*9+150*4=320+180+600=1100 Ref: Bender D.A., Mayes P.A.",
+      "Nutrition, Digestion, & Absorption."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

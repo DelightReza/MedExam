@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4152",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a group of 100 children, the mean weight of children is 15 kg. The standard detion is 1.5 kg. Which one of the following is true?",
+  "options": [
+    "95% of all children weight between 12 and 18 kg",
+    "95% of all children weight between 13.5 and 16.5 kg",
+    "99% of all children weight between 12 and 18 kg",
+    "99% of all children weight between 13.5 and 16.5 kg"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, n = 100 children, Mean weight (u) = 15 kg, SD = 1.5 kg, 95% of value are contained in Mean + 2SD (u+ 2s), Thus 95% of all children will have weight between 15 + 2 (1.5) i.e. between 12 and 18 kg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "In the given question, n = 100 children, Mean weight (u) = 15 kg, SD = 1.5 kg, 95% of value are contained in Mean + 2SD (u+ 2s), Thus 95% of all children will have weight between 15 + 2 (1.5) i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

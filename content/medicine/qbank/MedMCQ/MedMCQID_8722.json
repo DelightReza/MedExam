@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8722",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person who is HBsAg negative, Anti-HBs positive and Anti HBc positive, is most probably suffering from?",
+  "options": [
+    "Immunity due to vaccination of hepatitis B",
+    "Immunity due to infection of hepatitis B",
+    "Acute infection of hepatitis B",
+    "Chronic infection of hepatitis B"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "HBsAg negative, Anti-HBs positive, Anti HBc positive means there is no surface antigen, which is the indicator of ongoing infection; but there is antibody against both the core and surface antigens. This shows that this person had an exposure to hepatitis B infection in the past and gained acquired immunity. Ref: The Encyclopedia of Hepatitis and Other Liver Diseases By James H. Chow, Cheryl Chow, 2006, Page 119.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "HBsAg negative, Anti-HBs positive, Anti HBc positive means there is no surface antigen, which is the indicator of ongoing infection; but there is antibody against both the core and surface antigens.",
+      "This shows that this person had an exposure to hepatitis B infection in the past and gained acquired immunity.",
+      "Ref: The Encyclopedia of Hepatitis and Other Liver Diseases By James H."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

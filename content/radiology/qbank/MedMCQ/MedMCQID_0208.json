@@ -1,41 +1,38 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0208",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2016,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
-  "repeatTags": [
-    "AIIMS 2016"
-  ],
-  "format": "CLINICAL_VIGNETTE",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 30-year-old Primigravida c/o vaginal bleeding, pain in abdomen & vomiting. Uterus is enlarged, soft, nontender. Based on the USG most likely diagnosis is:(AIIMS 2016)",
+  "stem": "Renal GFR is estimated by",
   "options": [
-    "H. mole",
-    "Missed abortion",
-    "Blighted ovum",
-    "Ectopic pregnancy"
+    "TC99 DMCA",
+    "TC99DMSA",
+    "Tc99 DTPA",
+    "All"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "H. moleSnowstorm signQ on USG. Seen in complete mole. In partial mole a gestational sac or fetal parts can be seen. MRI in modality of choiceQ for invasive mole or choriocarcinomaQ.",
+  "explanationSummary": "C i.e. Tc99 DTPA DTPA is freely filtered at globerulus with no tubular reabsorption or excretion. Thus its excretion rate measures GFRQ. DTPA Scan is useful for evaluation of perfusion and function of each kidneyQ. It is also indicated in Urinary tract obstructionQ, Renovascular cause of hypeensionQ and Renal transplant.Q DMSA scan is used to assess coical functions of kidneyQ and morphology Q (Structure) Mn = \"S\".",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "moleSnowstorm signQ on USG.",
-      "In partial mole a gestational sac or fetal parts can be seen.",
-      "MRI in modality of choiceQ for invasive mole or choriocarcinomaQ."
+      "Tc99 DTPA DTPA is freely filtered at globerulus with no tubular reabsorption or excretion.",
+      "Thus its excretion rate measures GFRQ.",
+      "DTPA Scan is useful for evaluation of perfusion and function of each kidneyQ."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

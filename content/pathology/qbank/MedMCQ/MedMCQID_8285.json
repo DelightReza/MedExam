@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8285",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "hemoglobinopathies_sickle_cell_anemia",
+  "topicName": "Hemoglobinopathies: Sickle cell anemia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In sickle cell disease, which of the following does not influence the degree of sickling of red cells?",
+  "options": [
+    "Hereditary persistence of fetal hemoglobin",
+    "Intracellular pH",
+    "Intake of primaquine",
+    "Co-existing a-thalassemia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Intake of primaquine acts as a trigger for hemolysis in G6PD deficiency, and not related to sickle cell disease/sickling. Sickle cell disease Caused by a point mutation in which there is replacement of glutamic acid by valine at position 6 of the beta chain generating a sticky patch on the surface of HbS. The sticky patch on the surface of adjacent HbS molecules cause their polymerization resulting in formation of long fibrous precipitates. HbA, HbF can also weakly interact with HbS & prevent its polymerization (HbF >> HbA), therefore individuals with co-inherited condition of hereditary persistence of fetal Hb (HPFH) have less severe due to reduced sickling. Intracellular dehydration, increases the MCHC, facilitates sickling. Condition reducing MCHC also lead to less severe disease, eg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hemoglobinopathies: Sickle cell anemia",
+    "keyPoints": [
+      "Intake of primaquine acts as a trigger for hemolysis in G6PD deficiency, and not related to sickle cell disease/sickling.",
+      "Sickle cell disease Caused by a point mutation in which there is replacement of glutamic acid by valine at position 6 of the beta chain generating a sticky patch on the surface of HbS.",
+      "The sticky patch on the surface of adjacent HbS molecules cause their polymerization resulting in formation of long fibrous precipitates."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

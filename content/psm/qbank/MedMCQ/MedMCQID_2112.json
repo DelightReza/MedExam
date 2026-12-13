@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2112",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a population of 5000 people, 500 are already myopic on January 1, 2011, number of new myopic cases till December 31, 2011 is 9. Calculate incidence:",
+  "options": [
+    "1.80%",
+    "2%",
+    "5%",
+    "20%"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Incidence = Number of New cases x1000 Total population under risk Incidence = 90/(5000-500)X1000 = 90/4500X1000=2 Ref: Park 22nd ed /p-58.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Incidence = Number of New cases x1000 Total population under risk Incidence = 90/(5000-500)X1000 = 90/4500X1000=2 Ref: Park 22nd ed /p-58."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

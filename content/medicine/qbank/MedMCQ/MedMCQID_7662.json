@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7662",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The mother of a child with idiopathic thrombocytopenic purpura is very worried about whether her child will develop serious bleeding. When reassuring this mother, it might be helpful if the physician informs her that the threshold for generalized bleeding is about how many platelets/mm3?",
+  "options": [
+    "5,000",
+    "20,000",
+    "50,000",
+    "100,000"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Normal platelet counts are in the 150,000-450,000/mm3 range. It is useful to know that peripheral blood platelet counts less than about 15,000-20,000/mm3 are required before generalized bleeding usually occurs. Few physicians choose to actively treat patients who are not currently bleeding and whose platelet counts are greater than 100,000/mm3. Clearly, patients with counts less than 15,000/mm3 probably require active therapy, possibly with platelet transfusions. However, there is more disagreement about how to handle patients with counts in the 20,000-50,000/mm3 range, and you may encounter some physicians who will attempt to transfuse these patients.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Normal platelet counts are in the 150,000-450,000/mm3 range.",
+      "It is useful to know that peripheral blood platelet counts less than about 15,000-20,000/mm3 are required before generalized bleeding usually occurs.",
+      "Few physicians choose to actively treat patients who are not currently bleeding and whose platelet counts are greater than 100,000/mm3."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

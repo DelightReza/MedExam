@@ -2,10 +2,10 @@
   "qid": "MedMCQID_MICROBIOLOGY_0027",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Phage mediated change in C. diphtheria is due to which of the following?",
+  "stem": "An infant presented with the following lesions on his face and limbs. Which of the following is the most likely causative organism?",
   "options": [
-    "Conjugation",
-    "Transformation",
-    "Transduction",
-    "None of the above"
+    "HSV",
+    "HPV",
+    "Coxsackie",
+    "CMV"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Transduction(Ananthanarayan 10/e p59, 8/e p65-67; Jawetz 27/e p112).Phage mediated change in C. diphtheria is due to Transduction.In transduction, donor DNA is carried by a phage coat and is transferred into the recipient by the mechanism used for phage infection.Methods of transferMechanismNature of DNA transferredConjugationTransfer of DNA form one bacterium toChromosomal or plasmid DNAdegTransductionTransfer of DNA form one bacterium toAny gene in generalized transduction, only selected genes in specialized transductiondegTransformationTransfer of DNA from one bacterium toAny genedeg",
+  "explanationSummary": "Hand foot and mouth disease can be caused by Coxsackie virus A16, Coxsackie virus B and Enterovirus 71. It is characterized by oral and pharyngeal ulcerations and vesicular rashes of the palms and soles which heal without crusting.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Transduction(Ananthanarayan 10/e p59, 8/e p65-67; Jawetz 27/e p112).Phage mediated change in C."
+      "Hand foot and mouth disease can be caused by Coxsackie virus A16, Coxsackie virus B and Enterovirus 71.",
+      "It is characterized by oral and pharyngeal ulcerations and vesicular rashes of the palms and soles which heal without crusting."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

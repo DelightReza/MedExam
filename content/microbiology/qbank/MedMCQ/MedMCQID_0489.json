@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_0489",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The postoperative quality of life (QOL) scores of 200 prostate cancer patients have a mean of 60 and a standard detion of 10. How many patients are expected to have a QOL score between 40 and 80?",
+  "options": [
+    "190",
+    "136",
+    "120",
+    "140"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The values enclosed in a normal distribution curve are:Mean +- 1 SD 68% of data Mean +- 2 SD 95% of dataMean +- 3 SD 99% of dataIn the above question,Mean = 60SD = 10Hence, the range of values from 40 to 80 i.e. 60 +- 20 (Mean +- 2 SD) would include 95% of the readings.Therefore, the total number of readings in the given range = (95 x 200) / 100 = 190Hence, 190 patients are expected to have a QOL score between 40 and 80.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Key answer: 190"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

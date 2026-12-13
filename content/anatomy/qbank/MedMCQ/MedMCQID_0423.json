@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANATOMY_0423",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "general_anatomy",
+  "topicName": "General anatomy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "About first order kinetics,true statement is",
+  "options": [
+    "Clearance remains constant",
+    "Fixed amount of drug is eliminated",
+    "Half life increases with dose",
+    "Decreases clearance with increased dose"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Clearance is variable in zero-order kinetics because a constant amount of the drug is eliminated per unit time, but it is constant in first-order kinetics, because the amount of drug eliminated per unit time changes with the concentration of drug in the blood Ref-KDT 6/e p32",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anatomy",
+    "keyPoints": [
+      "Key answer: Clearance remains constant"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

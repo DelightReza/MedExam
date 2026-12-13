@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7636",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Eosinophil production is increased by",
+  "options": [
+    "IL-1",
+    "IL-6",
+    "IL-5",
+    "TNF-A"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "TH1 cells produce the cytokine IFN-g, which activates macrophages in the classical pathway. TH2 cells secrete IL-4, IL-5, and IL-13, which recruit and activate eosinophils and are responsible for the alternative pathway of macrophage activation TH17 cells secrete IL-17 and other cytokines that induce the secretion of chemokines responsible for recruiting neutrophils and monocytes into the reaction. TNF induces acute inflammation by acting on neutrophils and endothelial cells. ref robbins 9th ed page 55",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "TH1 cells produce the cytokine IFN-g, which activates macrophages in the classical pathway.",
+      "TNF induces acute inflammation by acting on neutrophils and endothelial cells.",
+      "ref robbins 9th ed page 55"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

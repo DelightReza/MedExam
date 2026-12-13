@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3710",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The activity of which of the following enzymes is directly affected by citrate?",
+  "options": [
+    "Fructose-2,6-bisphosphatase",
+    "Isocitrate dehydrogenase",
+    "Phosphofructokinase I",
+    "Pyruvate carboxylase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Citrate is produced by citrate synthase from acetyl CoA and oxaloacetate. This reaction takes place in the mitochondria, but citrate can move freely from the mitochondria into the cytosol. When the citric acid cycle slows down, citrate accumulates. In the cytosol, it acts as a negative allosteric regulator of phosphofructokinase I, the enzyme that catalyzes the committed step of glycolysis. Fructose-2,6-bisphosphatase breaks down fructose-2,6-bisphosphate, a potent allosteric activator of phosphofructokinase I. Fructose-2,6-bisphosphatase is activated by cyclic AMP-dependent protein kinase. Isocitrate dehydrogenase conves isocitrate to alpha-ketoglutarate in the citric acid cycle. It is allosterically stimulated by ADP and inhibited by ATP and NADH. This reaction produces NADH and CO2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Citrate is produced by citrate synthase from acetyl CoA and oxaloacetate.",
+      "This reaction takes place in the mitochondria, but citrate can move freely from the mitochondria into the cytosol.",
+      "When the citric acid cycle slows down, citrate accumulates."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

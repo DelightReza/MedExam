@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1849",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice"
+  ],
+  "stem": "Post dural puncture headache, true about – a) Common in elderlyb) Small bore needle prevents itc) Early ambulation increases incidenced) Occurs immediately after spinal anaesthesiae) Blood patch is the first line of treatment",
+  "options": [
+    "c",
+    "bd",
+    "ab",
+    "ac"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Post dural puncture headache is due to CSF leak which results in decrease CSF pressure (↓ ICT). The onset of headache is usually 12-72 hours after the procedure, However may also present immediately. Predisposing factors includes young age (not elderly), female sex, pregnancy, large bore needle (single most important predisposing factor) and multiple punctures. Use of small bore needle can prevent PDPH. Initially conservative treatment is given. If conservative treatment fails epidural blood patch can be given (not as the first line treatment).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Post dural puncture headache is due to CSF leak which results in decrease CSF pressure (↓ ICT).",
+      "The onset of headache is usually 12-72 hours after the procedure, However may also present immediately.",
+      "Predisposing factors includes young age (not elderly), female sex, pregnancy, large bore needle (single most important predisposing factor) and multiple punctures."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

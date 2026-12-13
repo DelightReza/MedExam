@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1199",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 34-year-old accountant returns home after a trip to Calcutta, complaining of malaise, fatigue, and loss of appetite. Three months after initial diagnosis, the results of serological tests reveal: HBcAb, positive; HBeAb, positive; HBeAg, negative; HBsAg, negative; HBsAb, negative. The absence of HBsAg and HBsAb from the serum of this patient is reflective of which of the following?",
+  "options": [
+    "The patient has been successfully vaccinated against Hepatitis B",
+    "The patient is anergic to Hepatitis B",
+    "The patient is immune to Hepatitis B",
+    "The patient is in the equivalence zone of antibody production"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has clearly returned from Calcutta with an active infection of Hepatitis B, since his serum is positive for antibody against the core antigen of Hepatitis B. This is the standard diagnostic for this infection. The absence of HBsAg and HBsAb from the serum reflects that the patient has entered the \"window period,\" a good prognostic indicator, because it demonstrates that antibodies to the surface antigen are being made in enough concentration to precipitate the corresponding antigen out of the circulation. This is the in vivo demonstration of the equivalence zone in the antibody/antigen precipitation titration. Successful vaccination against Hepatitis B would be reflected by a positive titer of HBsAb only. The presence of antibody against the c core antigen reflects the existence of an active infection.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The patient has clearly returned from Calcutta with an active infection of Hepatitis B, since his serum is positive for antibody against the core antigen of Hepatitis B.",
+      "This is the standard diagnostic for this infection.",
+      "This is the in vivo demonstration of the equivalence zone in the antibody/antigen precipitation titration."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

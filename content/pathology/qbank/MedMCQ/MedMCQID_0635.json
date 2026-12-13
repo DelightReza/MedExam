@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0635",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "apoptosis",
+  "topicName": "Apoptosis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is a useful marker to detect autophagy in cells?",
+  "options": [
+    "BAK",
+    "BAX",
+    "LC3",
+    "BID"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Autophagy (\"self-eating\") is the process in which the starved cell eats its own components in an attempt to reduce nutrient demand to match the supply. Some of the cell debris within the autophagic vacuoles may resist digestion and persist in the cytoplasm as membrane-bound residual bodies. An example of residual bodies is lipofuscin granules as shown in above image. Most impoant gene that we associate with autophagy is ATG-3. Autophagy is a process which is also stimulated by protein called BECLIN-1. Most impoant gene responsible for inhibiting Apoptosis is BCL-2. BCL-2 interacts with BECLIN-1 and forms a complex and this complex is responsible for inhibiting AUTOPHAGY. Inhibition of Autophagy increase the risk of malignancy. Marker for Autophagy is a microtubular protein called LC-3 (Microtubule-associated protein light chain 3).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Apoptosis",
+    "keyPoints": [
+      "Autophagy (\"self-eating\") is the process in which the starved cell eats its own components in an attempt to reduce nutrient demand to match the supply.",
+      "Some of the cell debris within the autophagic vacuoles may resist digestion and persist in the cytoplasm as membrane-bound residual bodies.",
+      "An example of residual bodies is lipofuscin granules as shown in above image."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4295",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 54-year-old man presents to his primary care provider with dyspnea and a cough. He is a non- smoker with no relevant occupational exposures. His pulmonary function test results are as follows. What can be the most probable diagnosis? Pre-Bronchodilator (BD)Post - BDTestActualPredicted% PredictedActual% ChangeFVC (L)3.194.22764.0025FEV1 (L)2.183.39642.8330FEV1/FVC (%)6880 714",
+  "options": [
+    "Normal.",
+    "Moderate Airflow Obstruction.",
+    "Severe Airflow Obstruction.",
+    "Restrictive Lung Disease."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Moderate Airflow Obstruction.a. The FVC and FEV1 are both below the lower limit of normal (defined as 80% of the predicted value for the patient).b. In addition, the FEV1/FVC ratio is only 0.68, less than the lower limit of normal of the predicted value minus 8 (80-8=72) for this male patient.c. A low FEV1 and FVC with a decreased FEV1/FVC ratio is consistent with a diagnosis of air-flow obstruction.d. With an FEV1 of 64% predicted this would be classified as \"moderate\" airflow obstruction.e. In addition, the FVC improves by 0.81 L (25% increase) and the FEV1 improves by 0.65L (30% increase) following administration of a bronchodilator so this patient would qualify as having a bronchodilator response (defined as a 12% and 200 ml increase in either the FEV1 or FVC).f.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System",
+    "keyPoints": [
+      "Moderate Airflow Obstruction.a.",
+      "The FVC and FEV1 are both below the lower limit of normal (defined as 80% of the predicted value for the patient).b.",
+      "In addition, the FEV1/FVC ratio is only 0.68, less than the lower limit of normal of the predicted value minus 8 (80-8=72) for this male patient.c."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

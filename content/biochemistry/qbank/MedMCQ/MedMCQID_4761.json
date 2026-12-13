@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4761",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_lipid",
+  "topicName": "Metabolism of lipid",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fatty acid synthesis and degradation are similar in that both processes",
+  "options": [
+    "Take place in the mitochondrion",
+    "Use acyl CoA-thioesters",
+    "Use NADPH or NADP as a cofactor",
+    "Have malonyl CoA as an intermediate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Although fatty acid biosynthesis and degradation are different processes, both are initiated by forming an acyl CoA intermediate. The synthetic process is said to sta in the cytosol when acetyl CoA is formed from citrate, which is cleaved by citrate lyase. The degrading process stas when the free fatty acid is transpoed into a cell and is conveed into the CoA derivative by fatty acid CoA synthetase (thiokinase). In degradation, the fatty acid is transpoed into the mitochondrion using the carnitine shuttle, where the CoA derivative is reconstituted and subjected to -oxidation, in which the various acyl moieties are always maintained as the CoA derivative. The reducing equivalents obtained by oxidation of the acyl chain are transferred onto NAD+ or FAD to form NADH or FADH2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of lipid",
+    "keyPoints": [
+      "Although fatty acid biosynthesis and degradation are different processes, both are initiated by forming an acyl CoA intermediate.",
+      "The synthetic process is said to sta in the cytosol when acetyl CoA is formed from citrate, which is cleaved by citrate lyase.",
+      "The degrading process stas when the free fatty acid is transpoed into a cell and is conveed into the CoA derivative by fatty acid CoA synthetase (thiokinase)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

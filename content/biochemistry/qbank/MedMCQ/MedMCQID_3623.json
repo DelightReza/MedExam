@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3623",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The uvrABC endonuclease is involved in which one of the following processes?",
+  "options": [
+    "DNA replication",
+    "RNA splicing",
+    "DNA repair",
+    "DNA recombination"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The uvrABC endonuclease is an enzyme that is involved in the repair of DNA that has been damaged by thymine dimer formation. It cuts a DNA strand on both sides of the thymine dimer, which allows the damaged region of DNA to be removed. DNA repair is completed by the action of DNA polymerase I, which fills in the gap with new DNA, and DNA ligase, which seals the remaining nick at the repaired area. Ref : Biochemistry by U. Satyanarayana 3rd edition Pgno : 537",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "The uvrABC endonuclease is an enzyme that is involved in the repair of DNA that has been damaged by thymine dimer formation.",
+      "It cuts a DNA strand on both sides of the thymine dimer, which allows the damaged region of DNA to be removed.",
+      "DNA repair is completed by the action of DNA polymerase I, which fills in the gap with new DNA, and DNA ligase, which seals the remaining nick at the repaired area."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

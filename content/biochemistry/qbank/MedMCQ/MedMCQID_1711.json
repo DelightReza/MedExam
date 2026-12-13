@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1711",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "link_reaction",
+  "topicName": "Link reaction",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Pyruvate dehydrogenase multienzyme complex carries out all the following reactions EXCEPT:",
+  "options": [
+    "A decarboxylation reaction",
+    "Produce a molecule of ATP",
+    "Produce an acetyl group from pyruvate",
+    "Combine the acetyl group with a cofactor"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "PDH reaction Oxidative decarboxylation reaction (option a is correct) Pyruvate is conveed to acetyl-CoA - (option c is correct) Acetyl group is combined with CoA cofactor - (option d is correct) NADH is produced in PDH reaction. No substrate level production of ATP - (option b is wrong)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Link reaction",
+    "keyPoints": [
+      "No substrate level production of ATP - (option b is wrong)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

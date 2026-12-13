@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_5805",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "immunology",
+  "topicName": "Immunology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 38 year old woman presents with fever of 103degF, hypotension, confusion and a diffuse, erythematous rash. She had uncontrollable epistaxis for which a nasal pack was placed 3 days ago. What is the likely mechanism of action of the microbial toxin that has caused her current illness?",
+  "options": [
+    "Increased antigen presentation by macrophages",
+    "Polyclonal activation of T-cells",
+    "uncontolled activation of complement",
+    "Enhancement of phagocytosis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This woman presented with fever, hypotension and a diffuse rash 3 days after a nasal packing was done. This is characteristic of toxic shock syndrome - commonly caused by Staphylococcal Toxic Shock Syndrome Toxin - 1 (TSST -1), which is a superantigen. Superantigens act by causing polyclonal activation of T cells - Activate large number of T cells irrespective of their antigen specificity. In contrast to regular antigens which bind to the binding groove on T Cells, superantigens bind outside the groove directly to the lateral aspect of TCR b chain. This leads to massive release of cytokines and polyclonal activation of T cells: Clinically, this manifests as fever, hypotension, and skin exfoliation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunology",
+    "keyPoints": [
+      "This woman presented with fever, hypotension and a diffuse rash 3 days after a nasal packing was done.",
+      "This is characteristic of toxic shock syndrome - commonly caused by Staphylococcal Toxic Shock Syndrome Toxin - 1 (TSST -1), which is a superantigen.",
+      "Superantigens act by causing polyclonal activation of T cells - Activate large number of T cells irrespective of their antigen specificity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

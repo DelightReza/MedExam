@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3231",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is required for ceain types of eukaryotic protein synthesis but not for prokaryotic protein synthesis?",
+  "options": [
+    "Ribosomal RNA",
+    "Messenger RNA",
+    "Signal recognition paicle",
+    "Peptidyl transferase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Signal recognition paicles (SRPs) recognize the signal sequence on the N-terminal end of proteins destined for the lumen of the endoplasmic reticulum (ER). SRP binding arrests translation and an SRP receptor facilitates impo of the SRP, ribosome, and nascent protein into the ER lumen. A signal peptidase removes the signal sequence from the protein, which may remain in the membrane or be routed for secretion. Common to both eukaryotic and prokaryotic protein synthesis is the requirement for ATP to activate amino acids. The activated aminoacyltRNAs then interact with ribosomes carrying mRNA. Peptidyl transferase catalyzes the formation of peptide bonds between the free amino group of activated aminoacyl-tRNA on the A site of the ribosome and the esterified carboxyl group of the peptidyl-rRNA on the P site;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Signal recognition paicles (SRPs) recognize the signal sequence on the N-terminal end of proteins destined for the lumen of the endoplasmic reticulum (ER).",
+      "SRP binding arrests translation and an SRP receptor facilitates impo of the SRP, ribosome, and nascent protein into the ER lumen.",
+      "A signal peptidase removes the signal sequence from the protein, which may remain in the membrane or be routed for secretion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0677",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the best parameter to predict virulence of acute infectious illness?",
+  "options": [
+    "Incidence",
+    "Secondary attack rate",
+    "Case fatality rate",
+    "Crude death rate"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Case fatality rate is directly related to the killing power of the disease. It denotes the virulence of an organism. But utility of case fatality rate is limited to acute illnesses and is not of much value for chronic diseases. Ref: Park 21st edition, page 55.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Case fatality rate is directly related to the killing power of the disease.",
+      "It denotes the virulence of an organism.",
+      "But utility of case fatality rate is limited to acute illnesses and is not of much value for chronic diseases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6778",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In the given pharmacodynamic curve, point A corresponds to:",
+  "options": [
+    "Potency",
+    "Efficacy",
+    "ED50",
+    "LD50"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ED50 Quantal DRC is employed for conditions where there is all or none response. It is used to calculate median effective dose (ED50 ) and median lethal dose (LD50 ). ED50 is the dose at which 50 percent of the recipient gets the desired (or undesired) action. It is calculated from the quantal DRC as shown in the figure. The same point in graded DRC corresponds to potency of the drug.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "ED50 Quantal DRC is employed for conditions where there is all or none response.",
+      "It is used to calculate median effective dose (ED50 ) and median lethal dose (LD50 ).",
+      "ED50 is the dose at which 50 percent of the recipient gets the desired (or undesired) action."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

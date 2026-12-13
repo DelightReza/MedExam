@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4945",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A medical student, whose baseline alveolar PCO2 level was 40 mm Hg, begins to voluntarily hyperventilate for an experiment during his respiratory physiology laboratory. If his alveolar ventilation quadruples and his CO2 production remains constant, approximately what will be his alveolar PCO2?",
+  "options": [
+    "4 mm Hg",
+    "10 mm Hg",
+    "20 mm Hg",
+    "80 mm Hg"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "When you hyperventilate, CO2 is blown off. The amount of CO2 blown off is inversely propoional to alveolar ventilation. This is shown by the alveolar ventilation equation: VA = VCO2/PACO2, where VA = alveolar ventilation VCO2 = CO2 production PACO2 = alveolar PCO2 So, if VCO2 remains the same, and VA quadruples, PACO2 must decrease by 4 fold; 40 mm Hg decreases to 10 mm Hg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "When you hyperventilate, CO2 is blown off.",
+      "The amount of CO2 blown off is inversely propoional to alveolar ventilation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1159",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 52-year-old man, after suffering a heart attack, was put on 81 mg of aspirin daily by his cardiologist. The purpose of this treatment is to reduce the levels of which one of the following?",
+  "options": [
+    "Cytokines",
+    "Leukotrienes",
+    "Thromboxanes",
+    "Cholesterol"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Platelet aggregation is often a determining factor in heart attacks. Thromboxane A2 , produced by platelets, promotes platelet aggregation when clotting is required, and inhibition of thromboxane A2 synthesis by aspirin reduces the potential for inappropriate clot formation, and further heart attacks. Thromboxane A2 is produced from arachidonic acid by the action of COX, the enzyme covalently modified and irreversibly inhibited by aspirin. Leukotrienes are also synthesized from arachidonic acid, but utilize lipoxygenase in their synthesis, which is not inhibited by aspirin. Cholesterol, triglyceride, and cytokine synthesis do not require COX activity.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "Platelet aggregation is often a determining factor in heart attacks.",
+      "Thromboxane A2 is produced from arachidonic acid by the action of COX, the enzyme covalently modified and irreversibly inhibited by aspirin.",
+      "Leukotrienes are also synthesized from arachidonic acid, but utilize lipoxygenase in their synthesis, which is not inhibited by aspirin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

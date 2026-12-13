@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3597",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In the transition from a Graafian follicle to a functional corpus luteum, which of the following cellular events occurs?",
+  "options": [
+    "Granulosa cells begin to express aromatase",
+    "Granulosa cells begin to express FSH receptors",
+    "Granulosa cells begin to express LH receptors",
+    "Theca cells begin to express LH receptors"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The secretion of estrogen by the developing follicle can best be explained using the \"two cell\" hypothesis. Theca cells are stimulated by LH (theca cells express LH receptors prior to formation of the corpus luteum, choice D) to secrete the androgens androstenedione and testosterone. The androgens then diffuse into the granulosa cells, where they are aromatized to estrogens. Hence, theca cells express side-chain cleavage enzyme (first step in steroidogenesis) prior to the formation of the corpus luteum . FSH stimulates aromatase activity in the granulosa cells (receptors for FSH and aromatase enzyme are present prior to the formation of the corpus luteum, choices A and B). The granulosa cells apparently have the ability to produce steroids (progesterone), but lack 17a-hydroxylase activity and cannot synthesize estrogen themselves.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The secretion of estrogen by the developing follicle can best be explained using the \"two cell\" hypothesis.",
+      "Theca cells are stimulated by LH (theca cells express LH receptors prior to formation of the corpus luteum, choice D) to secrete the androgens androstenedione and testosterone.",
+      "The androgens then diffuse into the granulosa cells, where they are aromatized to estrogens."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

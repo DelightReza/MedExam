@@ -2,32 +2,35 @@
   "qid": "MedMCQID_ENT_0101",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Hearing loss of 65dB, what is the grade of deafness-",
+  "stem": "Millard repair is used for treatment of:",
   "options": [
-    "Mild",
-    "Moderate",
-    "Severe",
-    "Moderately severe"
+    "Cleft lip",
+    "Cleft palate",
+    "Meningocele",
+    "Saddle nose"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Moderately severe o WHO recommended the following classification on the basis of pure tone audiogram.Hearing threshold in better ear (average of 500,1000,2000Hz)Degree of impairment (WHO classification)Ability to understand speech0-25Not significantNo significant difficulty with faint speech2640MildDifficulty with faint speech.41-55ModerateFrequent difficulty with normal speech.56-70Moderately severeFrequent difficulty even with loud speech71-91SevereCan understand only shouted or amplified speechAbove 91ProfoundUsually cannot understand even amplified speech",
+  "explanationSummary": "The rotation advancement cleft lip repair, also referred to as a Millard repair, is probably the most commonly performed repair today. Almost no tissue is discarded; the medial lip element is rotated downward, even with a back cut, if necessary, and the lateral lip element is advanced into the defect under the nasal sill. Mucosal flaps are used to line the nose and the vestibule of the lip",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Key answer: Moderately severe"
+      "The rotation advancement cleft lip repair, also referred to as a Millard repair, is probably the most commonly performed repair today.",
+      "Almost no tissue is discarded; the medial lip element is rotated downward, even with a back cut, if necessary, and the lateral lip element is advanced into the defect under the nasal sill.",
+      "Mucosal flaps are used to line the nose and the vestibule of the lip"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

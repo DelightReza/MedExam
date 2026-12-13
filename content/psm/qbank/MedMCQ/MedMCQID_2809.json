@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2809",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "analytical_epidemiology",
+  "topicName": "Analytical Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Community physician takes action based on :",
+  "options": [
+    "Population attributable risk",
+    "Relative risk",
+    "Attributable risk",
+    "Odds ratio"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Population attributable risk Attributable risk = 100 x (Incidence of disease rate among exposed-incidence of diseases rate among not exposed) / (Incidence of diseases rate among exposed)Attributable risk indicates to what extent the disease under study can be attributed to the exposure.Population attributable risk (PAR) = 100 x (Incidence of diseases in the total population-incidence of diseases among those not exposed to causal factor) / (Incidence of diseases in the total population)PAR provides an estimate of the amount by which the disease could be reduced in that population if the suspected factor was eliminated or modified. For e.g.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Analytical Epidemiology",
+    "keyPoints": [
+      "Key answer: Population attributable risk"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

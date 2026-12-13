@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_5673",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A middle-aged man presents with a markedly enlarged tonsil and recurrent infections with serum immunoglobulin deficiency. Chromosome analysis demonstrates a translocation between the immunuglobulin heavy chain locus on chromosome 14 and an unidentified gene on chromosome 8. Which of the following is the most likely cause of his phenotype?",
+  "options": [
+    "The translocation has deleted constant chain exons on chromosome 14 and prevented heavy chain class switching",
+    "The translocation has deleted the interval containing diversity d. and joining (J) regions",
+    "The translocation has activated a tumor-promoting gene on chromosome 8",
+    "The translocation has deleted the heavy chain constant chain Cu so that virgin B cells cannot produce IgM on their membranes"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This case is an example of Burkitt's lymphoma, which may affect the tonsils or other lymphoid tissues. The translocation places the myc oncogene on chromosome 8 downstream of the very active heavy chain locus on chromosome 14, activating myc gene expression in B cells and their derivatives. The translocation is likely an aberrant form of the normal DNA rearrangements that generate unique heavy chain genes in each B cell. The translocation joins one chromosome 8 to one chromosome 14, leaving their homologues unaffected. The cause for the phenotype must therefore be trans-acting, since cis-acting effects would peain only to the translocated loci and not affect the homologous untranslocated loci.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "This case is an example of Burkitt's lymphoma, which may affect the tonsils or other lymphoid tissues.",
+      "The translocation places the myc oncogene on chromosome 8 downstream of the very active heavy chain locus on chromosome 14, activating myc gene expression in B cells and their derivatives.",
+      "The translocation is likely an aberrant form of the normal DNA rearrangements that generate unique heavy chain genes in each B cell."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,35 +2,36 @@
   "qid": "MedMCQID_MICROBIOLOGY_0049",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Mw vaccine is made from which bacteria?",
+  "stem": "A known HIV patient on anti - retroviral therapy presented with diarrhea of six months duration. Stoll microscopy was done in which 10-30 micrometer cysts were seen, Kinyoun stain was positive. What is the most likely diagnosis?",
   "options": [
-    "M. Welchii",
-    "M. Bovis",
-    "M. Indicus pranii",
-    "none of these"
+    "Cystoisospora",
+    "Cryptosporidium",
+    "Balantidium coli",
+    "Strongyloides"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer-C- M. Indicus praniiKilled Mycobacterium indicus pranii (previously known as Mycobacterium w, popularly known as Mw) vaccine has earlier been investigated in genital was with encouraging resultsMycobacterium w vaccine, a useful adjuvant to multidrug therapy in multibacillary leprosy.",
+  "explanationSummary": "The identification of the parasite is based on the size of oocyst since the size of oocyst is 20 to 30 Micron the most likely parasite is Isospora. If the size was 4-8 micron the parasite would have been Cryptosporidium parvum.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: M. Indicus pranii"
+      "The identification of the parasite is based on the size of oocyst since the size of oocyst is 20 to 30 Micron the most likely parasite is Isospora.",
+      "If the size was 4-8 micron the parasite would have been Cryptosporidium parvum."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

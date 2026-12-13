@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0481",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70 kg patient needs to be staed on nitroglycerine (NTG) infusion. A 5 ml ampoule contains 5 mg/ml NTG. One ampoule is added to normal saline and to make a total of 500 ml solution. Calculate the rate of infusion if NTG is required at a rate of 10 mcg/min. (1 micro drip = 60 drops/ml )",
+  "options": [
+    "12 drops/min",
+    "14 drops/min",
+    "15 drops/min",
+    "16 drops/min"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Dose to be given = 10 mcg/min As, one ampoule (5 ml) is mixed with normal saline to make 500 ml volume, Means 500 ml of solution contains = 5*5 = 25 mg NTG = 25000 mcg NTG 25mg -----500ml 1mg----500/25 10mcg -10*10 -3-----0.2ml So, we need to infuse 0.2 ml/min of the solution As, 1 ml = 60 drops So, 0.2 ml = 60/1 * 0.2 = 12 drops So, we need to infuse 12 drops/min",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "Key answer: 12 drops/min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

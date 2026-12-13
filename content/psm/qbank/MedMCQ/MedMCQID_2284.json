@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2284",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The American Diabetes Association (ADA) recently lowered the cut off value for fasting glucose used in diagnosing diabetes mellitus from 140 mg/dL to 126 mg/dL. This reference interval change would be expected to produce which of the following alterations?",
+  "options": [
+    "Decrease the test's sensitivity",
+    "Increase the test's false negative rate",
+    "Increase the test's negative predictive value",
+    "Increase the test's positive predictive value"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The negative predictive value of a test (PV-) refers to the percent chance that a normal test result is a true negative (TN; a healthy person with a normal test result) rather than a false negative (FN; a diseased person with a normal test result). It is expressed by the following formula: PV- = TN/(TN + FN) Similarly, the positive predictive value of a test (PV+) reflects the probability that an abnormal test result represents a true positive (TP) rather than a FP (a TP is an abnormal test result in an individual with disease, while a FP is an abnormal test result in a healthy person). PV+ is calculated using the following formula :PV+ = TP/(TP + FP)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "PV+ is calculated using the following formula :PV+ = TP/(TP + FP)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

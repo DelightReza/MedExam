@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2399",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General pharmacology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following best describes the drug phenomenon at pKa=pH?",
+  "options": [
+    "Drug exists as 50% ionized and 50% unionized",
+    "Drug exists as 25% ionized and 75% unionized",
+    "Drug exists as 75% ionized and 25% unionized",
+    "Drug is completely (100%) Ionized"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "pka is numerically equal to the pH at which a drug is 50% ionized. The pKa of a drug is the hydrogen ion concentration (pH) at which 50% of the drug exists in its ionized hydrophilic form (i.e., in equilibrium with its un-ionized lipophilic form) pKa is a different term than pH pH is simply a measure of the concentration in a given solution pKa is defined as the pH were a drug exists as 50% ionized and 50% unionized If pKa-pH = 0, then 50% of drug is ionized and 50% is unionized Ref: KDT 7th edition Pgno: 11,12",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pharmacology",
+    "keyPoints": [
+      "pka is numerically equal to the pH at which a drug is 50% ionized."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

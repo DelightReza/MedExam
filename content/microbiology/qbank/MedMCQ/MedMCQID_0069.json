@@ -2,34 +2,33 @@
   "qid": "MedMCQID_MICROBIOLOGY_0069",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "immunology",
-  "topicName": "Immunology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following is very difficult to induce antibody -",
+  "stem": "Autoinfection can be caused by all the following helminths except:",
   "options": [
-    "Polysaccharide",
-    "Protein",
-    "Antigen",
-    "Effector"
+    "Enterobius vermicularis",
+    "Hymenolepis nana",
+    "Taenia solium",
+    "Ascaris lumbricoides"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "An antigen is any substance that causes an immune system to produce antibodies against it. Antigens are usually peptides, polysaccharides or lipids. In general, molecules other than peptides (saccharides and lipids) qualify as antigens but not as immunogens since they cannot elicit an immune response on their own. Ref: Ananthanarayan & Panikers textbook of microbiology 9th edition pg:88",
+  "explanationSummary": "Ascaris lumbricoidesAutoinfection:Infection of a primary host with a parasite, paicularly a helminth, in such a way that the complete life cycle of the parasite happens in a single organism, without the involvement of another host.Primary host is at the same time the secondary host of parasite.Autoinfection is seen in (CHEST)Cryptosporidium parvumdegHymenolepis nanadegEnterobius vermicularisQStrongyloides stercoralisdegTaenia soliumdeg",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Immunology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "An antigen is any substance that causes an immune system to produce antibodies against it.",
-      "Antigens are usually peptides, polysaccharides or lipids.",
-      "In general, molecules other than peptides (saccharides and lipids) qualify as antigens but not as immunogens since they cannot elicit an immune response on their own."
+      "Key answer: Ascaris lumbricoides"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

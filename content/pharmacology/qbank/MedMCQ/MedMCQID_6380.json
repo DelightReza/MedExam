@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6380",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 5-year old child of severe nephrotic syndrome on treatment with tacrolimus, frusemide and prednisolone developed seizures. The investigations revealed:\nSerum Na+ = 136 mEq/L\nBlood urea = 78 mg/dL\nSerum creatinine = 0.5 mg/dL\nSerum albumin = 1.5 g/dL\nSerum total Ca = 7.5 mg/dL\nUrine albumin = 2g\nWhat is the likely cause of symptoms in this baby?",
+  "options": [
+    "Hypocalcemia",
+    "Tacrolimus toxicity",
+    "Uremia",
+    "Hyponatremia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "To get to the answer, we will look at the options one by one. Hypocalcemia Serum calcium in this boy is 7.5 mg/dL. Hypocalcemia can result in seizures but the level should be very low. Further, if we correct calcium with serum albumin, it will come in normal range. Corrected calcium level in the serum can be calculated by adding 0.8 mg/dL With every 1.0 g/dL decrease in serum albumin below the normal value of 4.0 g/dL. Hence, in this patient, corrected serum calcium level will be 7.5 + 0.8 x (4.0 - 1.5) = 9.5 mg/ dL It is in the normal range (8.5-10.5 mg/dL) and thus cannot be the cause of seizures in this person. Uremia Although blood urea is elevated (78 mg/dL as compared to normal value of 15-40 mg/dL) but serum creatinine is normal (0.5 mg/dL). For diagnosis of uremia, serum creatinine must be 3 times the normal value.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "To get to the answer, we will look at the options one by one.",
+      "Hypocalcemia Serum calcium in this boy is 7.5 mg/dL.",
+      "Hypocalcemia can result in seizures but the level should be very low."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

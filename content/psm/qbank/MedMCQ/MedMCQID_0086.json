@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0086",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "biostatistics",
-  "topicName": "Biostatistics",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "For a positively skewed curve which measure of central tendency is largest",
+  "stem": "Pick the right answer when 2 screening tests are done in series:",
   "options": [
-    "Mean",
-    "Mode",
-    "Median",
-    "All are equal"
+    "Increased sensitivity and decreased specificity",
+    "Increased specificity and decreased sensitivity",
+    "Increased sensitivity and increased specificity",
+    "Decreased sensitivity and decreased specificity"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "A distribution is negatively skewed, or skewed to the left, if the scores fall toward the higher side of the scale and there are very few low scores. In positively skewed distributions, the mean is usually greater than the median, which is always greater than the mode. Ref :",
+  "explanationSummary": "Increased specificity and decreased sensitivitySensitivity: Ability of a screening test to identify correctly all those who have the disease (Cases).Specificity: Ability of a screening test to identify correctly all those who don't have the disease (healthy).Positive predictive value (PPV): Ability of a screening test to identify correctly all those who have the disease, out of all those who test positive on a screening test.Negative predictive value (NPV): Ability of a screening test to identify correctly all those who don't have the disease, out of all those who test negative on a screening test.Screening tests used in the series: where the result of the first test determines whether to run the second test or not.Screening tests used in parallel: where the second test is independently performed regardless of what the first test result i…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Biostatistics",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "A distribution is negatively skewed, or skewed to the left, if the scores fall toward the higher side of the scale and there are very few low scores.",
-      "In positively skewed distributions, the mean is usually greater than the median, which is always greater than the mode."
+      "Key answer: Increased specificity and decreased sensitivity"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

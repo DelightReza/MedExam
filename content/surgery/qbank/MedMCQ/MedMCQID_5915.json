@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_5915",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The absorption of glucose from the gut into intestinal mucosal cells is coupled to Na+,K+ ATPase. In contrast, the movement of glucose from the intestinal epithelial cells into the submucosal bloodstream occurs through passive transpo. Given these facts, which of the following statements can be true at one time or another?",
+  "options": [
+    "Levels of plasma glucose are approximately equal to levels in the cytosol of intestinal epithelial cells",
+    "Free glucose levels in the lumen of the intestine can never be higher than levels in intestinal cells",
+    "Plasma glucose levels are much higher than intestinal cell cytosolic levels of glucose",
+    "Levels of glucose in the intestinal lumen are always higher than those in the cytosol of intestinal epithelial cells"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The plasma membranes of intestinal epithelial cells contain a sodium gradient that drives the active transpo of glucose. The rate and amount of glucose transpoed depend upon the sodium gradient maintained across the plasma membrane. Sodium ions entering the cell in the company of glucose are pumped out again by Na+,K+-ATPase. Once in the cytosol of the intestinal cell, the glucose moves across the cell and diffuses out of the cell into the interstitial fluid of the submucosa and then into the plasma of the capillaries underlying the intestinal epithelium. This occurs for the following reason: while glucose is maintained in blood plasma at an approximately constant level, it is always slowly moving out of the plasma into the cells of tissue that use it.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The plasma membranes of intestinal epithelial cells contain a sodium gradient that drives the active transpo of glucose.",
+      "The rate and amount of glucose transpoed depend upon the sodium gradient maintained across the plasma membrane.",
+      "Sodium ions entering the cell in the company of glucose are pumped out again by Na+,K+-ATPase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

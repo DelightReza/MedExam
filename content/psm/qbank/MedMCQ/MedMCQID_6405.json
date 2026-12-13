@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6405",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two groups are tested for anemia. Which test should be used ?",
+  "options": [
+    "Paired T-test",
+    "Unpair T-test",
+    "Chi-square test",
+    "ANOVA"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Ans. is `c' i.e., Chi-square test Observations in the given question are in the form of qualitative data (anemia present or not). Thus Chi-square test should be used. Chi square test Is used when the observation are in the form of propoions (for qualitative data) The outcome are in clear cut answers; yes or no. As in the example the HBsAg is either present or not present. In contrast when the observation is normally distributed in the population e.g blood pressure, blood sugar ; student test is used. In the example comparing the occurence of hepatitis B surface antigen in medical and dental students, use of chi square analysis is appropriate because the outcome variables are dichomatous. Students are classified by the presence or absence of HBsAg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "is `c' i.e., Chi-square test Observations in the given question are in the form of qualitative data (anemia present or not).",
+      "Thus Chi-square test should be used.",
+      "Chi square test Is used when the observation are in the form of propoions (for qualitative data) The outcome are in clear cut answers; yes or no."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

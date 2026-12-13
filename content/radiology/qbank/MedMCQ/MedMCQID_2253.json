@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2253",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which peak on MR spectroscopy is seen in tuberculoma?",
+  "options": [
+    "Lipid lactate",
+    "N-acetyl aspaate",
+    "Creatinine",
+    "Choline"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "MR-spectroscopy usually reveals a large lipid lactate peak at 0.9 to 1.33 ppm and reduced NAA. The lipid peak in tuberculoma is primarily due to the predominant lipid content in the cell wall of tubercle bacillus. Presence of lactate indicates anaerobic glycolysis and necrosis within the Tuberculoma. However, lipid lactate peak can also be seen in other conditions having necrosis like high grade gliomas .",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "MR-spectroscopy usually reveals a large lipid lactate peak at 0.9 to 1.33 ppm and reduced NAA.",
+      "The lipid peak in tuberculoma is primarily due to the predominant lipid content in the cell wall of tubercle bacillus.",
+      "Presence of lactate indicates anaerobic glycolysis and necrosis within the Tuberculoma."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

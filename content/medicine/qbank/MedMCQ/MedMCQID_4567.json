@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_4567",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following enzymes is believed to be deficient in Parkinsonism?",
+  "options": [
+    "DOPA Decarboxylase",
+    "Tyrosine Hydroxylase",
+    "Phenylalanine Hydroxylase",
+    "Dopamine oxidase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is B (Tyrosine Hydroxylase): Tyrosine Hydroxylase is the most impoant (critical) enzyme, deficiency which leads to Parkinson's disease The main biochemical charachteristic of Parkinson's Disease is the reduction of neurotransmitter and the dopamine synthesizing enzyme system including Tyrosine Hydroxylase (7'H) and Tetrahydrobiopterin (BH4) Cofactor in nigrostriatal neurons. `The loss of Tyrosine Hydroxylase represents the critical failure in Parkinson's Disease because this enzyme is the rate limiting enzyme dopamine synthesis. With a deficiency of tyrosine hydroxylase the ever-shrinking pool of nigrostriatal tract neurons cannot sustain the essential synthetic pathway.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "`The loss of Tyrosine Hydroxylase represents the critical failure in Parkinson's Disease because this enzyme is the rate limiting enzyme dopamine synthesis.",
+      "With a deficiency of tyrosine hydroxylase the ever-shrinking pool of nigrostriatal tract neurons cannot sustain the essential synthetic pathway."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

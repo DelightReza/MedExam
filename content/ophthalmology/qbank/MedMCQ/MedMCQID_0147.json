@@ -2,35 +2,37 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0147",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "cornea_and_sclera",
-  "topicName": "Cornea and sclera",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Non -sterile hypopyon is seen in -",
+  "stem": "A 19 year old young girl with previous history of repeated pain over medial canthus and chronic use of nasal decongestants, presented with abrupt onset of fever with chills & rigor, diplopia on lateral gaze, moderate proptosis & chemosis. On examination optic disc is congested. Most likely diagnosis is:",
   "options": [
-    "Pneumococcus infection",
-    "Pseudomonas infection",
-    "Fungal infection",
-    "Gonococcal infection"
+    "Cavernous sinus thrombosis",
+    "Orbital cellulitis",
+    "Acute Ethmoidal sinusitis",
+    "Orbital apex syndrome"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "In fungal ulcer, usually a big hypopyon is present even if the ulcer is small.Unlike the bacterial ulcer,the hypopyon may not be sterile as the fungi can penetrate into the anterior chamber without perforation. Reference:Comprehensive ophthalmology,AK Khurana,6th edition,page no.106",
+  "explanationSummary": "Patient is suffering from cavernous venous thrombosis, as a complication of chronic ethmoidal sinusitis. The facial veins make clinically impoant connections with the cavernous sinus through the superior ophthalmic veins. Cavernous sinus thrombosis usually results from infections in the orbit, nasal sinuses, and superior pa of the face. Think Detail: Cavernous sinus: is located on the side of the body of sphenoid. The cavernous sinuses consist of extradural venous plexuses surrounded by a dural fold.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cornea and sclera",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Reference:Comprehensive ophthalmology,AK Khurana,6th edition,page no.106"
+      "Patient is suffering from cavernous venous thrombosis, as a complication of chronic ethmoidal sinusitis.",
+      "The facial veins make clinically impoant connections with the cavernous sinus through the superior ophthalmic veins.",
+      "Cavernous sinus thrombosis usually results from infections in the orbit, nasal sinuses, and superior pa of the face."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

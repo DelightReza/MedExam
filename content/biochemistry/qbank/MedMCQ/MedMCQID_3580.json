@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3580",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "proteins_and_amino_acids",
+  "topicName": "Proteins and Amino Acids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 9-month-old infant had been in and out of the hospital due to frequent infections. Blood test demonstrated the virtual lack of B and T cells and the almost complete absence of a thymic shadow on a chest X-ray. Measurement of metabolites in the blood would be expected to show elevated levels of which one of the following?",
+  "options": [
+    "Uric acid",
+    "Orotic acid",
+    "Deoxyadenosine",
+    "NADPH"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The child has inherited a mutation in each copy of the genes for adenosine deaminase and cannot convert adenosine to inosine (and deoxyadenosine to deoxy inosine). The deoxyadenosine is toxic and will accumulate in the blood cells, eventually forming dATP through salvage reactions. The dATP will, in part, inhibit ribonucleotide reductase, and the cells with the high dATP levels will not be able to proliferate when signaled to do so because of the lack of deoxyribonucleotide precursors. This is a form of SCID. Orotic acid builds up in hereditary orotic aciduria, but immune defects are not associated with that condition. Uric acid accumulation leads to gout without affecting the formation of the immune system.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Proteins and Amino Acids",
+    "keyPoints": [
+      "The child has inherited a mutation in each copy of the genes for adenosine deaminase and cannot convert adenosine to inosine (and deoxyadenosine to deoxy inosine).",
+      "The deoxyadenosine is toxic and will accumulate in the blood cells, eventually forming dATP through salvage reactions.",
+      "Orotic acid builds up in hereditary orotic aciduria, but immune defects are not associated with that condition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

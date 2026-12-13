@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1058",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 48 year old woman goes to a dermatologist to have a mole removed. The patient tells her physician that she had allergic reaction to a local anaesthetic the last time she had dental work performed. Examination of her dental records by her dentist reveals that the patient received procaine for a tooth extraction. Which of the following drugs would be appropriate for the present procedure?",
+  "options": [
+    "Benzocaine",
+    "Chloroprocaine",
+    "Tetracaine",
+    "Mepivacaine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "There are two classes of local anaesthetics: esters and amides. The rule of thumb is that if you are allergic to one drug in a given class (usually the ester class), you also will be allergic to other drugs of the same class. In this question, the patient recevied procaine, which is an ester. Therefore you need to identify the amide in the list of answers. The only amide listed is the Mepivacaine. Other amide local anaesthetics include lidocaine, bupivacaine, etidocaine, prilocaine and ropivacaine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "There are two classes of local anaesthetics: esters and amides.",
+      "The rule of thumb is that if you are allergic to one drug in a given class (usually the ester class), you also will be allergic to other drugs of the same class.",
+      "In this question, the patient recevied procaine, which is an ester."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

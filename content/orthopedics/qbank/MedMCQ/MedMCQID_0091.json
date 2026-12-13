@@ -2,32 +2,34 @@
   "qid": "MedMCQID_ORTHOPEDICS_0091",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "skeletal_infections",
-  "topicName": "Skeletal Infections",
+  "topicId": "orthopedics_high_yield",
+  "topicName": "Orthopedics High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Madelung's deformity involves -",
+  "stem": "All are associated with chronic osteomyelitis except-",
   "options": [
-    "Humerus",
-    "Proximal ulna",
-    "Distal radius",
-    "Carpals"
+    "Amyloidosis",
+    "Sequestrum",
+    "Metastatic abnormality",
+    "Myositis ossificans"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Distal radiusMadelung's deformityo Madelung's deformity is a congenital disorder that affects growth of distal radius.o The primary defect is failure of normal growth of medial and palmar halves of the distal radial physis, leading to curvature in an medial (ulnar) and palmar direction,o The ulna is relatively long and becomes prominent dorsally.o The carpus (carpal bones) sinks, along with the medial (ulnar) half of the distal radial articular surface, into the gaps between the two forearm bones.",
+  "explanationSummary": "Complications of chronic osteomyelitis Following complications can occur : - Acute exacerbation Growth abnormalities due to damage to adjacent growth plate: - Shortening, Deformities. Pathological fracture Joint stiffness Sinus tract malignancy (very rare): - Squamous cell carcinoma Amyloidosis",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Skeletal Infections",
+    "title": "Orthopedics High-Yield",
     "keyPoints": [
-      "Key answer: Distal radius"
+      "Complications of chronic osteomyelitis Following complications can occur : - Acute exacerbation Growth abnormalities due to damage to adjacent growth plate: - Shortening, Deformities.",
+      "Pathological fracture Joint stiffness Sinus tract malignancy (very rare): - Squamous cell carcinoma Amyloidosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

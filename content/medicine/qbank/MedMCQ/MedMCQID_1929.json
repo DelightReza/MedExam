@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1929",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "copd_and_asthma",
+  "topicName": "COPD and Asthma",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A child who is a known case of bronchial asthma comes with respiratory rate 48/min, cannot speak 2 words, occasional wheeze and oxygen saturation of 95%. You give 3 doses of salbutamol nebulisation then he staed to speak a sentence but saturation falls to 85%. What is the cause?",
+  "options": [
+    "Bronchomalacia",
+    "Right to left shunt",
+    "VP mismatch with dead space ventilation",
+    "Faulty pulse oxy-meter"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Oxygen saturation (SaO2) levels may not reflect progressive alveolar hypoventilation and the SaO2 may initially fall during therapy because b2-agonists produce both bronchodilation and vasodilation and may initially increase intrapulmonary shunting. SABAs, which are first-line therapy for asthma symptoms and exacerbations, increase pulmonary blood flow through obstructed, unoxygenated areas of the lungs with increasing dosage and frequency. When airways obstruction is not resolved with SABA use, ventilation-perfusion mismatching can cause significant hypoxemia, which can perpetuate bronchoconstriction and fuher worsen the condition. The main catch point in this question is that salbutamol is given without oxygen.(Nebulisation without oxygen which is a common practice).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "COPD and Asthma",
+    "keyPoints": [
+      "SABAs, which are first-line therapy for asthma symptoms and exacerbations, increase pulmonary blood flow through obstructed, unoxygenated areas of the lungs with increasing dosage and frequency.",
+      "When airways obstruction is not resolved with SABA use, ventilation-perfusion mismatching can cause significant hypoxemia, which can perpetuate bronchoconstriction and fuher worsen the condition.",
+      "The main catch point in this question is that salbutamol is given without oxygen.(Nebulisation without oxygen which is a common practice)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

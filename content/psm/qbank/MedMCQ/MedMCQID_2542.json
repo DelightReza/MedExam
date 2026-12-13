@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2542",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Study is done on a group of children to check Seasonal variation of Sudden infant death syndrome (SIDS) in summer season from June to July, and from August to September in another group with similar characteristics from same area. Which test is used to compare the data?",
+  "options": [
+    "Chi Square test",
+    "Paired T test",
+    "Wilcoxon Rank test",
+    "ANOVA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Seasonal variation is a qualitative variable. We are studying 2 different groups so the appropriate statistical test here would be Chi Square test.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Seasonal variation is a qualitative variable.",
+      "We are studying 2 different groups so the appropriate statistical test here would be Chi Square test."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1681",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In radiography regarding scattered radiation, which of the following is true?",
+  "options": [
+    "Improves image contrast",
+    "Improves image resolution",
+    "Reduces image contrast",
+    "Reduces patient radiation dose"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Scattered radiation is one of the factor that reduces contrast in the image. Grid is used to prevent scatter radiation from forming the image. Scatter Radiation is due to Compton effect. The closer the patient is to the film, the greater the concentration of scatter per unit area. With an air gap, the scatter concentration decreases because more scattered photons miss the film .",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "Scattered radiation is one of the factor that reduces contrast in the image.",
+      "Grid is used to prevent scatter radiation from forming the image.",
+      "Scatter Radiation is due to Compton effect."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

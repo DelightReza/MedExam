@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1248",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anesthesia",
+  "topicName": "General Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Inhalational anesthetic that can be used for induction:",
+  "options": [
+    "Sevoflurane",
+    "Desflurane",
+    "Enflurane",
+    "Nitrous oxide"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "SevofluraneExplanationOption a: Sevoflurane with a comparative higher MAC and sweet smell. Ideal for inhalational induction. Halothane also has similar property, so it can also be used as induction agent.Option d: As MAC of Nitrous is 104, even if we use 100% nitrous patient can not be induced. Options b and c: Desflurane and enflurane are pungent smelling and not used during induction. These may result in choking and breath holding while induction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Anesthesia",
+    "keyPoints": [
+      "SevofluraneExplanationOption a: Sevoflurane with a comparative higher MAC and sweet smell.",
+      "Ideal for inhalational induction.",
+      "Halothane also has similar property, so it can also be used as induction agent.Option d: As MAC of Nitrous is 104, even if we use 100% nitrous patient can not be induced."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

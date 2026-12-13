@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1272",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presented with a 4 cm tumour in the left pariental lobe for which he underwent surgery and radiotherapy. After 2 months, he presented with headache and vomiting. Which of the following would best characterize the lesion in this patient?:",
+  "options": [
+    "Gd-enhanced MRI",
+    "99T-HNIPAO SPECT brain",
+    "Digital subtraction angiography with dual source CT scan",
+    "18EDG PET Scan"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "D i.e. 18FDG PET Scan - 18 FDG-PET scan detects cerebral metabolism and is used for tumor grading, estimation of prognosis, localization of optimal biopsy site (most malignant areas show maximum F18 fluoro-deoxy-glucose uptake), assessment of response to therapy and detection of recurrence (versus radionecrosis)Q in brain tumor. 99mTcHMPAO-SPECT Scan detects uptake / distribution of lipophilic radio pharmaceutical (99mTcHMPAO) across functioning BBB propoional to cerebral blood flow (with no redistribution).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "99mTcHMPAO-SPECT Scan detects uptake / distribution of lipophilic radio pharmaceutical (99mTcHMPAO) across functioning BBB propoional to cerebral blood flow (with no redistribution)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

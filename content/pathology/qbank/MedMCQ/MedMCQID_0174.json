@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0174",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "inflammation_repair",
-  "topicName": "Inflammation & Repair",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 95-year-old woman touches a pot of boiling water. Within 2 hours, she has marked erythema of the skin of the fingers of her hand, and small blisters appear on the finger pads. This has led to which one of the following inflammatory responses?",
+  "stem": "Cells are most radio-resistant in",
   "options": [
-    "Fibrinous inflammation",
-    "Granulomatous inflammation",
-    "Purulent inflammation",
-    "Serous inflammation"
+    "S phase",
+    "M phase",
+    "G1 phase",
+    "G2 phase"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Serous inflammation is the mildest form of acute inflammation. A blister is a good example of serous inflammation. It is associated primarily with exudation of fluid into the sub-corneal or subepidermal space. Because the injury is mild, the fluid is relatively protein-poor. A protein-rich exudate results in fibrin accumulation. Granulomatous inflammation is characterized by collections of transformed macrophages called epithelioid cells. Acute inflammatory cells, mainly neutrophils, exuded into a body cavity or space form a purulent (suppurative) exudate, typically associated with liquefactive necrosis. Loss of the epithelium leads to ulceration.",
+  "explanationSummary": "Cell cycle Correct sequence: G0-G1-S-G2-M Most impoant checkpoint: G1-S Cellular content doubled in: S phase Cyclins D,E,A,B appears sequentially Cyclin D - first to increase in cell cycle Cyclin D - controls G1-S transition P16 (CDKN2A), P53& RB - Induce cell cycle arrest at G1-S Cyclin B - controls G2-M transition Fixed time is required for: S & M phase Most radio-resistant phase: S Most radio-sensitive phase: M",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Inflammation & Repair",
+    "title": "General pathology",
     "keyPoints": [
-      "Serous inflammation is the mildest form of acute inflammation.",
-      "A blister is a good example of serous inflammation.",
-      "It is associated primarily with exudation of fluid into the sub-corneal or subepidermal space."
+      "Key answer: S phase"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

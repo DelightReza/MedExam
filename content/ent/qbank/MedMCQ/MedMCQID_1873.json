@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ENT_1873",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Pure-tone audiometry of a 30 year old field worker shows Carha's notch. He has the following condition:",
+  "options": [
+    "Otospongiosis",
+    "CSOM",
+    "Meniere's disease",
+    "Acoustic neuroma"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The hallmark of bone conduction thresholds in otosclerosis/otospongiosis is the Carha notch. This is characterized by the elevation of bone conduction thresholds of approximately 5, 10, and 15 dB at 500, 1000, and 2000 Hz, respectively. The Carha notch is thought to result from the disruption of normal ossicular resonance, which is approximately 2000 Hz. It is therefore a mechanical phenomenon and not a true reflection of cochlear reserve since it reverses after successful surgery.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "The hallmark of bone conduction thresholds in otosclerosis/otospongiosis is the Carha notch.",
+      "This is characterized by the elevation of bone conduction thresholds of approximately 5, 10, and 15 dB at 500, 1000, and 2000 Hz, respectively.",
+      "The Carha notch is thought to result from the disruption of normal ossicular resonance, which is approximately 2000 Hz."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

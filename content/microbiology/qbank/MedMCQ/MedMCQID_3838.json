@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_3838",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following statements about hybridoma technology are true except -",
+  "options": [
+    "Specific antibody producing cells are integrated with myeloma cells",
+    "Myeloma cells with mutation salvage pathway grows well in HAT medium.",
+    "Aminopterin, a folate antagonist, inhibits denovo pathway",
+    "HGPRT ase and thymidylate synthetase are required for salvage pathway"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Myeloma cells lacks HGPRT enzyme, hence they cannot grow well in HAT medium.' Ref: Apurba Sastry’s Essentials of Medical Microbiology p117",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Myeloma cells lacks HGPRT enzyme, hence they cannot grow well in HAT medium.' Ref: Apurba Sastry’s Essentials of Medical Microbiology p117"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

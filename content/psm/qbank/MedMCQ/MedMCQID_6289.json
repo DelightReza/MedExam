@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6289",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a clinical trial, blood pressure was measured in a group of patients before and after treatment, which of the following tests will be suitable as a test of significance:",
+  "options": [
+    "Paired t-test",
+    "Mann-Whitney U test",
+    "Student t-test",
+    "ANOVA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Paired t-testUnpaired t-test (aka Students test) compares two different subjects. The paired t-test reduces intersubject variability (because it makes comparisons between the same subject), and thus is theoretically more powerful than the unpaired t-test.In our case, we are analyzing the same subject twice (that is before and after).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Paired t-testUnpaired t-test (aka Students test) compares two different subjects."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

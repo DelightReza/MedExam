@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0123",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "cardiac_disorders",
-  "topicName": "Cardiac disorders",
+  "topicId": "miscellaneous",
+  "topicName": "miscellaneous",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A 2-week-old baby is irritable and feeding poorly. On physical examination, the infant is irritable, diaphoretic, tachypneic and tachycardic. There is circumoral cyanosis, which is not alleted by nasal oxygen. A systolic thrill and holosystolic murmur are heard along the left sternal border. An echocardiogram reveals a hea defect in which the aoa and pulmonary aery form a single vessel that overrides a ventricular septal defect. What is the appropriate diagnosis?",
+  "stem": "A 23-year-old woman presents with a rubbery, freely movable 2-cm mass in the upper outer quadrant of the left breast. A biopsy of this lesion would most likely histologically reveal",
   "options": [
-    "Atrial septal defect",
-    "Coarctation of aoa, preductal",
-    "Patent ductus aeriosus",
-    "Truncus aeriosus"
+    "Large numbers of neutrophils",
+    "A mixture of fibrous tissue and ducts",
+    "Large numbers of plasma cells",
+    "Necrotic fat surrounded by lipid-laden macrophages"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Truncus aeriosus refers to a common trunk for the origin of the aoa, pulmonary aeries and coronary aeries. It results from absent or incomplete paitioning of the truncus aeriosus by the spiral septum during development. Most infants with persistent truncus aeriosus have torrential pulmonary blood flow, which leads to hea failure. None of the other choices are distinguished by a single vessel that carries blood from the hea.",
+  "explanationSummary": "The most common benign neoplasm of the breast is fibroadenoma, which typically occurs in the upper outer quadrant of the breast in women between the ages of 20 and 35. These lesions originate from the terminal duct lobular unit and histologically reveal a mixture of fibrous connective tissue and ducts. Clinically, fibroadenomas are rubbery, freely movable, oval nodules that usually measure 2 to 4 cm in diameter. Numerous neutrophils are seen in acute bacterial infection of the breast (acute mastitis), which is usually seen in the postpaum lactating or involuting breast. Dilation of the breast ducts (ectasia) with inspissation of breast secretions is characteristic of mammary duct ectasia, which is common in elderly women. If large numbers of plasma cells are also present, the lesion is called plasma cell mastitis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cardiac disorders",
+    "title": "miscellaneous",
     "keyPoints": [
-      "Truncus aeriosus refers to a common trunk for the origin of the aoa, pulmonary aeries and coronary aeries.",
-      "It results from absent or incomplete paitioning of the truncus aeriosus by the spiral septum during development.",
-      "Most infants with persistent truncus aeriosus have torrential pulmonary blood flow, which leads to hea failure."
+      "The most common benign neoplasm of the breast is fibroadenoma, which typically occurs in the upper outer quadrant of the breast in women between the ages of 20 and 35.",
+      "These lesions originate from the terminal duct lobular unit and histologically reveal a mixture of fibrous connective tissue and ducts.",
+      "Clinically, fibroadenomas are rubbery, freely movable, oval nodules that usually measure 2 to 4 cm in diameter."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

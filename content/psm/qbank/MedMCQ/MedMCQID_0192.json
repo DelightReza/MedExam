@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0192",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "social_science_mental_health_genetics",
-  "topicName": "Social science, Mental health & Genetics",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Stage of contraction of family stas at -",
+  "stem": "Significant value of `p' is ?",
   "options": [
-    "Marriage",
-    "Bih of fis child",
-    "Bih of last child",
-    "Leaving home of first child"
+    "0.01",
+    "0.02",
+    "0.04",
+    "0.05"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "-family is a group of biologically related individuals living together and eating from a common kitchen. - the stage of contraction of family begins when the first child leaves the home and ends when the last child leaves the home of parents. Reference : Park's textbook of preventive and social medicine, 23rd edition, pg no:683 <\\p>",
+  "explanationSummary": "0.05 P is the probability that the difference seen between 2 samples occurs due to chance\". If p . .05 it is considered statistically significant. It means that There is 5% probability that the result could have been obtained by chance. or The investigator can be 95% sure that the result was not obtained by chance.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Social science, Mental health & Genetics",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "-family is a group of biologically related individuals living together and eating from a common kitchen.",
-      "- the stage of contraction of family begins when the first child leaves the home and ends when the last child leaves the home of parents.",
-      "Reference : Park's textbook of preventive and social medicine, 23rd edition, pg no:683 <\\p>"
+      "0.05 P is the probability that the difference seen between 2 samples occurs due to chance\".",
+      ".05 it is considered statistically significant.",
+      "It means that There is 5% probability that the result could have been obtained by chance."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

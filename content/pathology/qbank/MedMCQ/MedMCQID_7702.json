@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7702",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "neoplasia",
+  "topicName": "Neoplasia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study of colonic polyps is performed. Malignant cells localized to the polyp are compared to those from polyps showing invasion of the stalk. Molecular analysis shows up-regulation of certain molecules in the invasive malignant cells. Invasive lesions are more likely to exhibit lymphatic metastases. Which of the following markers is most likely to have increased expression in the invasive malignant epithelial cells?",
+  "options": [
+    "BCL2",
+    "CD44",
+    "EGFR",
+    "RAS"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The malignant transformation includes many genetic changes, including those rendering the malignant cells capable of invasion and metastases. CD44 plays a role in cell adhesion and enables malignant cells to metastasize. Solid tumors can express CD44 to enhance their spread to lymph nodes and other metastatic sites. Though such properties may have been present with the initial clone of malignant cells, the growth of cancer increases the number of cells and the risk for spread. BCL2 plays a role in apoptosis. Growth factor receptor expression may make malignant cells susceptible to environmental influences, such as hormones, that drive growth. RAS gene mutations are present in many cancers and lead to loss of growth control.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neoplasia",
+    "keyPoints": [
+      "The malignant transformation includes many genetic changes, including those rendering the malignant cells capable of invasion and metastases.",
+      "CD44 plays a role in cell adhesion and enables malignant cells to metastasize.",
+      "Solid tumors can express CD44 to enhance their spread to lymph nodes and other metastatic sites."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6342",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "platelet",
+  "topicName": "Platelet",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You are working in a PHC and have to send a sample for blood glucose estimation. Which of the following anticoagulant will you use for sending your sample?",
+  "options": [
+    "EDTA",
+    "Heparin",
+    "Potassium oxalate + sodium fluoride",
+    "Tri Sodium citrate"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Blood samples for measurement of glucose are taken in Gray l containing Potassium oxalate + sodium fluoride. Enolase enzyme in the glycolysis is inhibited by fluoride so sample is collected in tubes containing fluoride to inhibit glycolysis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Platelet",
+    "keyPoints": [
+      "Blood samples for measurement of glucose are taken in Gray l containing Potassium oxalate + sodium fluoride.",
+      "Enolase enzyme in the glycolysis is inhibited by fluoride so sample is collected in tubes containing fluoride to inhibit glycolysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

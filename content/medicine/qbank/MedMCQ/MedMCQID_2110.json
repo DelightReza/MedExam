@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2110",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person is HBsAg positive, but anti-HBsAg negative, what should be the next step",
+  "options": [
+    "Repeat test after 6months",
+    "Check if HBeAg is positive",
+    "Check HBV DNA load",
+    "Reassure the patient"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "HBsAg indicates a current infection.Anti-HBs is generally interpreted as indicating recovery and immunity from hepatitis B virus infection. Anti-HBs also develops in a person who has been successfully vaccinated against hepatitis B.HBeAg is a hepatitis B viral protein. It is an indicator of active viral replication.HBcAg (core antigen) is a hepatitis B viral protein. It is an indicator of active viral replication.*replicative phase is characterized by the presence in the serum of HBeAg and HBV DNA levels well in excess of 10^3-10^4 IU/mL** chronic HBV infection can occur in the presence or absence of serum hepatitis B e antigen (HBeAg), the level of HBV DNA correlates with the level of liver injury and risk of progression.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "G.I.T",
+    "keyPoints": [
+      "HBsAg indicates a current infection.Anti-HBs is generally interpreted as indicating recovery and immunity from hepatitis B virus infection.",
+      "Anti-HBs also develops in a person who has been successfully vaccinated against hepatitis B.HBeAg is a hepatitis B viral protein.",
+      "It is an indicator of active viral replication.HBcAg (core antigen) is a hepatitis B viral protein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

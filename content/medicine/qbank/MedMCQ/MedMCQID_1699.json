@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_1699",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "abg_analysis_simplified",
+  "topicName": "ABG Analysis Simplified",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A climber is coming down from the summit of Mt. Everest. At an altitude of 8,400m, he has a blood gas drawn while breathing ambient air as pa of a research project. The blood gas reveals pH 7.55, PCO2- 12, PO2 -30 and HCO3 -20. What does it demonstrate?",
+  "options": [
+    "Respiratory acidosis uncompensated",
+    "Respiratory alkalosis paially compensated",
+    "Respiratory alkalosis uncompensated",
+    "Respiratory acidosis paially compensated"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "pH - 7.55 (alkaline) PCO2 - 12 (low) HCO3 - 20 (low) -Respiratory alkalosis * For every 10 mm | in CO2 -HCO3 to be | by 2 meq. * So PCO2 | ~ 30 mm Hg * HCO3 to be | by 2x3=6 * So 26-6 = 20 * But pH - | * So paially compensated compensation is paial because pH is not normalized(normal pH ranges 7.35-7.45)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ABG Analysis Simplified",
+    "keyPoints": [
+      "pH - 7.55 (alkaline) PCO2 - 12 (low) HCO3 - 20 (low) -Respiratory alkalosis * For every 10 mm | in CO2 -HCO3 to be | by 2 meq.",
+      "* So PCO2 | ~ 30 mm Hg * HCO3 to be | by 2x3=6 * So 26-6 = 20 * But pH - | * So paially compensated compensation is paial because pH is not normalized(normal pH ranges 7.35-7.45)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

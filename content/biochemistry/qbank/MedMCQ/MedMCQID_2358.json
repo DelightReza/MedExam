@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2358",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Apo B48 and apo B100 are expressed as two different apo-proteins because of difference in",
+  "options": [
+    "RNA editing",
+    "RNA splicing",
+    "Chromosomal loci",
+    "Apo-B gene"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "RNA editing Apo B-100 and apo B-48 are closely related polypeptides. Apo B-100, a single polypeptide of 4536 amino acids, is encoded by the same gene as apo B-48. Apo B-48 consists of the first 2152 amino acids of apo B-100, counting from N terminals. These (2152 amino acids) account for 48% of total amino acids (4536) of apo B-100. Therefore, it is called apo B-48. In the intestine, after synthesis of 2152 amino acids by their respective codons, the codon 2153 (CAA) acts as stop codon which terminates further synthesis. Therefore, in the intestine, translation stops at the 2153rd codon so that instead of a polypeptide chain of 4536 amino acids (i.e. apo B-100), a shorter polypeptide chain of 2152 amino acids (i.e. apo B-48) is synthesized. This is an example of tissue-specific editing of an RNA transcript.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "RNA editing Apo B-100 and apo B-48 are closely related polypeptides.",
+      "Apo B-100, a single polypeptide of 4536 amino acids, is encoded by the same gene as apo B-48.",
+      "Apo B-48 consists of the first 2152 amino acids of apo B-100, counting from N terminals."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

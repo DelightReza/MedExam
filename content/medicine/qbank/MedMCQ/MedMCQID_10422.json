@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_10422",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory",
+  "topicName": "Respiratory",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 67-year-old woman has pulmonary function tests performed to evaluate symptoms of dyspnea. The most prominent finding is a reduction of the ratio of FEV1/FVC. Which of the following is the most likely diagnosis?",
+  "options": [
+    "COPD",
+    "ankylosing spondylitis",
+    "Pickwickian syndrome",
+    "scleroderma of the chest wall"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The VC is reduced in emphysema, but the FEV1 is grossly reduced because of high airway resistance. In predominant emphysema, diffusing capacity is more profoundly decreased than in predominant bronchitis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory",
+    "keyPoints": [
+      "The VC is reduced in emphysema, but the FEV1 is grossly reduced because of high airway resistance.",
+      "In predominant emphysema, diffusing capacity is more profoundly decreased than in predominant bronchitis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

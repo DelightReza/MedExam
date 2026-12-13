@@ -2,38 +2,37 @@
   "qid": "MedMCQID_SURGERY_0166",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "stomach_duodenum",
-  "topicName": "Stomach & Duodenum",
+  "topicId": "urology",
+  "topicName": "Urology",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "The most accurate diagnostic test for Zollinger-Ellison syndrome (ZES) is",
+  "stem": "50 year old male with positive family history of prostate cancer has come to you for a screening test. The screening test done to pickup prostate cancer is",
   "options": [
-    "Fasting serum gastrin",
-    "Computed tomography (CT) scan",
-    "Endoscopy",
-    "Secretin stimulation test"
+    "DRE",
+    "PSA",
+    "DRE + PSA",
+    "Endorectal coil MRI with T1 and T2 W images"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "-All patients with gastrinoma have an elevated gastrin level, and hypergastrinemia in the presence of elevated basal acid output (BAO) strongly suggests gastrinoma. -Patients with gastrinoma usually have a BAO >15 mEq/h or >5 mEq/h if they have had a previous procedure for peptic ulcer. -Acid secretory medications should be held for several days before gastrin measurement, because acid suppression may falsely elevate gastrin levels. 1). The diagnosis of Zollinger-Ellison syndrome (ZES) is confirmed by the secretin stimulation test. An intravenous (IV) bolus of secretin (2 U/kg) is given and gastrin levels are checked before and after injection. - An increase in serum gastrin of 200 pg/mL or greater suggests the presence of gastrinoma.",
+  "explanationSummary": "Prostate-specific antigen (PSA) and Digital rectal examination (DRE) Age 50 for men who are at average risk of prostate cancer and are expected to live at least 10 more years. Age 45 for men at high risk of developing prostate cancer. This includes African Americans and men who have a first-degree relative (father, brother, or son) diagnosed with prostate cancer at an early age (younger than age 65). Age 40 for men at even higher risk (those with more than one first-degree relative who had prostate cancer at an early age).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Stomach & Duodenum",
+    "title": "Urology",
     "keyPoints": [
-      "-All patients with gastrinoma have an elevated gastrin level, and hypergastrinemia in the presence of elevated basal acid output (BAO) strongly suggests gastrinoma.",
-      "-Patients with gastrinoma usually have a BAO >15 mEq/h or >5 mEq/h if they have had a previous procedure for peptic ulcer.",
-      "-Acid secretory medications should be held for several days before gastrin measurement, because acid suppression may falsely elevate gastrin levels."
+      "Prostate-specific antigen (PSA) and Digital rectal examination (DRE) Age 50 for men who are at average risk of prostate cancer and are expected to live at least 10 more years.",
+      "Age 45 for men at high risk of developing prostate cancer.",
+      "This includes African Americans and men who have a first-degree relative (father, brother, or son) diagnosed with prostate cancer at an early age (younger than age 65)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0010",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Ex-Press glaucoma implant is made up of?",
+  "stem": "Which of the following is true?",
   "options": [
-    "Silicone",
-    "Titanium",
-    "Gold",
-    "Stainless steel"
+    "Latanoprost is used with caution in patients of bronchial asthma",
+    "Topiramate can cause bilateral angle closure glaucoma",
+    "Methazolamide causes decrease in ocular blood flow",
+    "Central scotoma is seen in open angle glaucoma"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Stainless steelIt is made of made of surgical-grade stainless steel, nonvalved filtration device designed to shunt aqueous humor from the anterior chamber to a subconjunctival filtration bleb.The EX-PRESS Glaucoma Filtration Device is intended to reduce IOP in glaucoma patients when medication and conventional surgical treatments have failed.The device channels aqueous humor through a secure lumen (of either 50 mm or 200 mm) to a half-thickness scleral flap, creating a subconjunctival filtration bleb.It is a minimally invasive glaucoma surgery (MIGS) to increase aqueous drainage.It has lower complications of ocular hypotony.The commonly used devices are as follows: Shunts using episcleral explants:* Ahmed glaucoma valve: Silicone* Molteno implant: Polypropelene plate and silicone plate* Baerveldt implant: Silicone Mini-shunts:* Ex-Press(t…",
+  "explanationSummary": "1. Bronchial asthma pt. we have to avoid b - blockers, therefore , latanoprost cannot be used in bronchial asthma. Latanoprost can be used in: Herpes Uveitis Cystoid macular edema 2. Topiramate is a sulfa derivative They increase the vascularity of the cilio choroidal circulation due to which the ciliary body and choroid plexus swells up and it pushes the lense forward and it blocks the angle by pushing the iris forward leading to drug induced angle closure glaucoma. 3. Methazolamide is a carbonic anhydrase inhibitor Increases the ocular blood flow Used in low tension glaucoma 4. Central scotoma - seen in optic neuritis / toxic neuritis / toxic amblyopia. 5. Paracentral scotoma - seen in open angle glaucoma.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Stainless steel"
+      "we have to avoid b - blockers, therefore , latanoprost cannot be used in bronchial asthma.",
+      "Latanoprost can be used in: Herpes Uveitis Cystoid macular edema 2.",
+      "Methazolamide is a carbonic anhydrase inhibitor Increases the ocular blood flow Used in low tension glaucoma 4."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

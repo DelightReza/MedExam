@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3957",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60 year old man complains of difficulty arising from a chair and initiating new movements. On exam, you notice a resting hand tremor and cogwheel rigidity. Which of the following amino acids is the precursor for the neurotransmitter that is deficient in the brain of this patient?",
+  "options": [
+    "Glutamate",
+    "Glycine",
+    "Histidine",
+    "Tyrosine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This question requires three steps of logic. First, figure out the diagnosis (a classic case of Parkinson's disease), then remember which neurotransmitter is involved in the disease (dopamine), and finally, recall which amino acid serves as the precursor for that neurotransmitter (tyrosine). The hydroxylation of tyrosine by tyrosine hydroxylase results in DOPA, which is then decarboxylated to dopamine. Note that norepinephrine and epinephrine are also tyrosine derivatives, as are the melanins and the thyroid hormones, thyroxine and triiodothyronine. The other answer choices are also precursors of specialized products: Glutamate can be conveed to the inhibitory neurotransmitter GABA by the action of glutamate decarboxylase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "This question requires three steps of logic.",
+      "The hydroxylation of tyrosine by tyrosine hydroxylase results in DOPA, which is then decarboxylated to dopamine.",
+      "Note that norepinephrine and epinephrine are also tyrosine derivatives, as are the melanins and the thyroid hormones, thyroxine and triiodothyronine."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

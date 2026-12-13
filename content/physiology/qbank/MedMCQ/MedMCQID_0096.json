@@ -2,35 +2,34 @@
   "qid": "MedMCQID_PHYSIOLOGY_0096",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following cause hyperventilation except",
+  "stem": "Glucose transpo occur with the help of following ion in absorption in gut region",
   "options": [
-    "Decreased pH in CSF",
-    "Decreased plasma HCO3",
-    "CO poisoning",
-    "Increased adrenergic levels"
+    "Na+",
+    "K+",
+    "Ca+",
+    "CI-"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Arterial hypoxemia is defined as an arterial P02 (partial pressure of oxygen) less than 80 mmHg, who is breathing room air at sea level. And because the partial pressure of a gas is determined by the soluble fraction of gas and not by the amount carried chemically bound to hemoglobin - the Hb does not determine P02 and hypoxemia does not depend on Hb level. In CO poisoning effective hemoglobin that can carry O2 decreases (because CO occupies Hb binding site) since P02 or arterial blood O2 remains normal, peripheral chemoreceptors are not stimulated and hyperventilation is not seen. In hypoxia, with the reduction of PO2 cerebral blood flow increases (d/t vaso dilatation)to maintain O2 delivery in the brain. The cerebral cortex can tolerate acute hypoxia for 5-10 min at 28°C, 20 min at 20°C, and 50 min at 50°C.",
+  "explanationSummary": "Glucose is absorbed into the epithelial cells lining the mucous membrane of the small intestine from their brush border surface by an active transpo mechanism Sodium co-transpo mechanism. Binding of glucose & Na+ to carrier protein: The carrier protein in cell membrane has 2 binding sites, one for sodium & another for glucose.It is called sodium-dependent glucose transpoer-I. The conformational change in the carrier protein occurs only when the binding sites are occupied by the sodium & glucose present in the gut lumen forming the sodium- glucose - carrier complex. Ref: Medical Physiology, Indu Khurana",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "G.I.T",
     "keyPoints": [
-      "Arterial hypoxemia is defined as an arterial P02 (partial pressure of oxygen) less than 80 mmHg, who is breathing room air at sea level.",
-      "In hypoxia, with the reduction of PO2 cerebral blood flow increases (d/t vaso dilatation)to maintain O2 delivery in the brain.",
-      "The cerebral cortex can tolerate acute hypoxia for 5-10 min at 28°C, 20 min at 20°C, and 50 min at 50°C."
+      "Glucose is absorbed into the epithelial cells lining the mucous membrane of the small intestine from their brush border surface by an active transpo mechanism Sodium co-transpo mechanism.",
+      "Binding of glucose & Na+ to carrier protein: The carrier protein in cell membrane has 2 binding sites, one for sodium & another for glucose.It is called sodium-dependent glucose transpoer-I.",
+      "The conformational change in the carrier protein occurs only when the binding sites are occupied by the sodium & glucose present in the gut lumen forming the sodium- glucose - carrier complex."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

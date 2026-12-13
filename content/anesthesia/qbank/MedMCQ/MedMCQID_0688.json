@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0688",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following technique is used to evaluate the intraoperative awareness of an individual during anaesthesia?",
+  "options": [
+    "Cerebral pulse oximetry",
+    "End tidal C02",
+    "Bispectral index",
+    "Colour Doppler"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Bispectral index (BIS) monitor attempts to measure the effects of anesthesia on a patient's level of consciousness by algorithmically processing the patients EEG and conveing it to a single number, which probably represents the patient's state of awareness. BIS values range from 0 to 100. BIS number < 60: Patient unable to respond to verbal commands BIS number > 70: Corresponds to a higher likelihood of awareness BIS number of 90- 100: Awake BIS numbers between 45 and 60 are, in general, considered to be optimal for a relatively healthy patient undergoing a routine general anesthetic and surgery. Ref:Clinical Anesthesiology By G. Edward Morgan, 4th Edition, Chapter 6",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "BIS values range from 0 to 100.",
+      "Ref:Clinical Anesthesiology By G.",
+      "Edward Morgan, 4th Edition, Chapter 6"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

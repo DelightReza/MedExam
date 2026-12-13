@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0973",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "sedative_hypnotics_and_parkinsonism",
+  "topicName": "Sedative-Hypnotics and Parkinsonism",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Levodopa is contraindicated in:-",
+  "options": [
+    "Alzheimer's disease",
+    "Multiple sclerosis",
+    "Glaucoma",
+    "Parkinsonism"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Levo-dopa may cause mydriasis, so it is contraindicated in angle closure glaucoma. Vitamin complexes containing pyridoxine decrease the effectiveness of levo-dopa (pyridoxine is a cofactor of dopa decarboxylase and increases the formation of dopamine in the periphery. This results in decrease in l-dopa's central penetration). Abrupt withdrawal of levodopa may precipitate neuroleptic malignant syndrome. Levo-dopa should be given carefully in patients with active peptic ulcer (increased risk of bleeding) and malignant melanoma (levo-dopa is a precursor of melanin).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sedative-Hypnotics and Parkinsonism",
+    "keyPoints": [
+      "Levo-dopa may cause mydriasis, so it is contraindicated in angle closure glaucoma.",
+      "Vitamin complexes containing pyridoxine decrease the effectiveness of levo-dopa (pyridoxine is a cofactor of dopa decarboxylase and increases the formation of dopamine in the periphery.",
+      "This results in decrease in l-dopa's central penetration)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0849",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person with type 1 diabetes ran out of her prescription insulin and has not been able to inject insulin for the past 3 days. The patient is hyperventilating to compensate for her metabolic acidosis. Which of the following reactions explains this partially compensating respiratory alkalosis?",
+  "options": [
+    "H+NH3=NH4+",
+    "CH3CHOHCH2COOH=CH3CHOHCH2COO-+H+",
+    "CO2+H2O=H2CO3=H++HCO3-",
+    "H2O=H++HO-"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The patient is \"blowing off CO2 \" to reduce acid. The equation described in answer C is the conversion of carbon dioxide into a soluble form, then into bicarbonate. During an acidosis, the high levels of protons push the reaction described in answer C to the left, to the formation of water and carbon dioxide. As the carbon dioxide is exhaled, and the concentration of carbon dioxide decreases, more carbon dioxide is formed, thereby reducing the pool of free protons and raising the pH. The protonation of ammonia to form ammonium ion takes place in the kidney and not the lungs. Its primary purpose is to alkalinize the urine if it is too acidic. The reaction described in answer B is the dissociation of a proton from b-hydroxybutyrate (a ketone body) to form the anion of b-hydroxybutyrate and a proton.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "The patient is \"blowing off CO2 \" to reduce acid.",
+      "The equation described in answer C is the conversion of carbon dioxide into a soluble form, then into bicarbonate.",
+      "During an acidosis, the high levels of protons push the reaction described in answer C to the left, to the formation of water and carbon dioxide."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

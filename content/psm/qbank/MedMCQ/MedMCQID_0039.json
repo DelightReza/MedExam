@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0039",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of these statements is true about Rashtriya Swasthya Bima Yojana?",
+  "stem": "A radiotherapist prescribes a new drug combination of chemotherapy and immunotherapy for metastatic melanoma. It prolongs the survival. Which of the following is true in this situation?",
   "options": [
-    "Cashless benefit on presenting smacard and fingerprints",
-    "Valid for up to 4 family members",
-    "Can be used only in 1 district",
-    "Treatment only in government hospitals"
+    "Incidence reduces and prevalence increases",
+    "Incidence remains the same and prevalence increases",
+    "Incidence reduces and prevalence remains the same",
+    "Incidence increases and prevalence reduces"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Cashless benefit on presenting smacard and fingerprintsRashtriya Swasthya Bima Yojana (RSBY):Government- run health insurance scheme for the Indian poor.It provides fir cashless insurance for hospitalization in public as well as private hospitals.Provide health insurance coverage for Below Povey Line (BPL) families.Objective is to provide protection to BPL households from financial liabilities arising out of health shocks that involve hospitalization.",
+  "explanationSummary": "Answer- B. Incidence remains the same and prevalence increasesIncidence: Number of new caseq occurring in a defined population during a specified period of time.It is expressed as per 1000 per year.Incidence is a rateIncidence is not affected by duration of diseaseUse of in incidence is generally restricted to acute conditions.This is a much more accurate measure of risk than prevalence.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Cashless benefit on presenting smacard and fingerprints"
+      "Key answer: Incidence remains the same and prevalence increases"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

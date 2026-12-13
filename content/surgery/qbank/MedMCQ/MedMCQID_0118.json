@@ -2,36 +2,35 @@
   "qid": "MedMCQID_SURGERY_0118",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In submandibular surgery incision is given 2 cm below the border of mandible to preserve which nerve?",
+  "stem": "A middle aged male patient presents with fever and diarrhea for 1 week and acute onset pain abdomen for 6 hours. An erect abdominal X-ray was taken as shown. What is the likely diagnosis?",
   "options": [
-    "Marginal mandibular nerve",
-    "Mental Nerve",
-    "Long buccal nerve branch of facial",
-    "Inferior alveolar nerve"
+    "Pseudomembranous colitis",
+    "Adenocarcinoma colon",
+    "Pneumatosis intestinalis",
+    "Toxic megacolon"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The mandibular branches of the facial nerve run parallel to the lower border of the mandible, mostly below it. Of them, the marginal mandibular nerve follows almost exactly the lower border. Hence, to avoid sectioning of this nerve and causing loss of motor supply to lower lip and mentalis, we give the submandibular incision at lest 2 cm of 2-finger width below the lower border of mandible.",
+  "explanationSummary": "Answer- D. Toxic megacolonToxic megacolon is a serious life-threatening condition that can occur in patients with ulcerative colitis, Crohn'scolitis, and infectious colitides such as pseudomembranous colitisThis decompensation results in a necrotic thin-walled bowel in which pneumatosisa can often be seen radiographically.Diagnosis:Plain abdominal radiographs are critical for diagnosing toxic megacolon and for following its course.Transverse colon is usually the most dilated >6 cm on supine films.Mutiple air-fluid levels in the colon are common; normal colonic haustlal pattern is either absent or severely disturbed.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "The mandibular branches of the facial nerve run parallel to the lower border of the mandible, mostly below it.",
-      "Of them, the marginal mandibular nerve follows almost exactly the lower border."
+      "Key answer: Toxic megacolon"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

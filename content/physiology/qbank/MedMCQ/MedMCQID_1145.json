@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1145",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about cardiac muscle",
+  "options": [
+    "Cardiac muscle cannot be tetanized due to long absolute refractory period",
+    "Gap junctions in intercalated discs provide strong union between muscle fibers",
+    "T tubules located at A-I junction",
+    "Phase 2 of cardiac muscle action potential is due to opening of K+ channels"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "During phases 0 to 2 and about half of phase 3 (until the membrane potential reaches approximately -50 mV during repolarization), cardiac muscle cannot be excited again; that is, it is in its absolute refractory period. It remains relatively refractory until phase 4. Therefore, tetanus of the type seen in skeletal muscle cannot occur. The T system in cardiac muscle is located at the Z lines rather than at the A-I junction, where it is located in mammalian skeletal muscle. Along the sides of the muscle fibers next to the disks, the cell membranes of adjacent fibers fuse for considerable distances, forming gap junctions. These junctions provide low-resistance bridges for the spread of excitation from one fiber to another.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "It remains relatively refractory until phase 4.",
+      "Therefore, tetanus of the type seen in skeletal muscle cannot occur.",
+      "The T system in cardiac muscle is located at the Z lines rather than at the A-I junction, where it is located in mammalian skeletal muscle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

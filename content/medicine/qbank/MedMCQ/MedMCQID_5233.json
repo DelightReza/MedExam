@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5233",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient is in ventricular fibrillation with hypotension, unresponsivenes, peripheral pulses are not felt. What would be the initial management of this patient?",
+  "options": [
+    "Lignocaine push",
+    "Amiodarone push",
+    "Atropine push",
+    "200 Joule Defibrillation"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Defibrillation. Connect the AED/defibrillator and check for a shockable rhythm. If a shockable rhythm is present, continue CPR while the defibrillator is charging. Deliver one defibrillation shock to the patient (monophasic, 200 J for an adult, 2 J/kg for a child; or equivalent biphasic energy). Ref Harrison 20th edition pg 1421",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "Connect the AED/defibrillator and check for a shockable rhythm.",
+      "If a shockable rhythm is present, continue CPR while the defibrillator is charging.",
+      "Deliver one defibrillation shock to the patient (monophasic, 200 J for an adult, 2 J/kg for a child; or equivalent biphasic energy)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

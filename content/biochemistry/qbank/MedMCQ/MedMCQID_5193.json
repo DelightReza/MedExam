@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5193",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "link_reaction",
+  "topicName": "Link reaction",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If aerobic glycolysis uses Glycerol-3-Phosphate shuttle, How many net ATPs are produced?",
+  "options": [
+    "2 ATP",
+    "5 ATP",
+    "7 ATP",
+    "3 ATP"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The inner mitochondrial membrane is impermeable to NADH. Therefore, the NADH produced in the cytosol cannot directly enter the mitochondria. It enters mitochondria indirectly with the help of shuttles. e.g glycerol phosphate and malate shuttles. ATP yield in Aerobic glycolysis and Glycerol phosphate shuttle: Total ATP = 4 ATP + (-2 ATP) + 3 ATP = 5 ATP",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Link reaction",
+    "keyPoints": [
+      "The inner mitochondrial membrane is impermeable to NADH.",
+      "Therefore, the NADH produced in the cytosol cannot directly enter the mitochondria.",
+      "It enters mitochondria indirectly with the help of shuttles."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

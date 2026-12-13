@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3101",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True statement about glycolysis is:",
+  "options": [
+    "Occurs in mitochondria",
+    "Complete breakdown of glucose",
+    "Conversion of glucose to 3C units",
+    "3 ATPs are used in anaerobic pathway"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Option 1. Glycolysis occur in cytosol. Option 2. Complete breakdown of glucose happens when pyruvate formed by glycolysis undergo pyruvate dehydrogenase reaction, followed by TCA Cycle. Option 4. In anaerobic glycolysis. Number of ATPs produced is 4. Number of ATPs used is 2. Net ATP yield by anaerobic glycolysis is 2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Glycolysis occur in cytosol.",
+      "Complete breakdown of glucose happens when pyruvate formed by glycolysis undergo pyruvate dehydrogenase reaction, followed by TCA Cycle.",
+      "Number of ATPs produced is 4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

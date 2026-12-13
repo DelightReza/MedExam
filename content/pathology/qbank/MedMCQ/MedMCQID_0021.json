@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0021",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2020",
+  "topicName": "AIIMS 2020",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is true regarding blood transfusion of packed RBC?",
+  "stem": "APAF-1 is involved in the activation of which of the following casapses?",
   "options": [
-    "Should be staed within 4 hours of receiving it from blood bank",
-    "Should be completed within 4 hours of receiving from blood bank",
-    "Wait till the patient is stable then transfuse, irrespective of any timing",
-    "Should be completed within 6 hours of receiving from blood bank"
+    "Caspase 8",
+    "Caspase 9",
+    "Caspase 3",
+    "Caspase 10"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "18-19 G needle is used for blood transfusion 170-180 u pore filter is used Packed RBC's are stored at a temperature of 2-6? C. Hence, they should be rewarmed before use. Rewarming should be done within 30 minutes of collecting blood from blood bank Transfusion should be completed within 4 hrs of taking the blood from the blood bank FFP and cryoprecipitate are stored at -18 to -30? C. Transfusion with these factors should be staed ASAP as the factors are labile to heat and completed in 20 minutes",
+  "explanationSummary": "Cytochrome c is released from mitochondria during apoptosis. Once released into the cytosol, cytochrome c binds to a protein called APAF-1 (apoptosis-activating factor-1), forming a multimeric structure called the apoptosome. This complex binds to caspase-9, the critical initiator caspase of the mitochondrial pathway, and promotes its autocatalytic cleavage, generating catalytically active forms of the enzyme.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2020",
     "keyPoints": [
-      "18-19 G needle is used for blood transfusion 170-180 u pore filter is used Packed RBC's are stored at a temperature of 2-6?",
-      "Hence, they should be rewarmed before use.",
-      "Transfusion with these factors should be staed ASAP as the factors are labile to heat and completed in 20 minutes"
+      "Cytochrome c is released from mitochondria during apoptosis.",
+      "Once released into the cytosol, cytochrome c binds to a protein called APAF-1 (apoptosis-activating factor-1), forming a multimeric structure called the apoptosome.",
+      "This complex binds to caspase-9, the critical initiator caspase of the mitochondrial pathway, and promotes its autocatalytic cleavage, generating catalytically active forms of the enzyme."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

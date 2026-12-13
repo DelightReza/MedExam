@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3636",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In starvation, brain utilizes glucose preferentially but not in liver becausea) Low km value of hexokinaseb) Low km glucokinasec) High km glucokinased) High blood flow",
+  "options": [
+    "ac",
+    "bc",
+    "ad",
+    "b"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Glucokinase has high Km value, i.e. low affinity for glucose. That means glucokinase acts only when glucose concentration is high (as in absorptive/fed state). It is dormant when glucose concentration is low (as in postabsorptive -fasting state). Liver contains glucokinase, therefore it cannot utilize glucose in starvation as glucose concentration is low and glucokinase is dormant. In fact, this is a welcome response as it spares glucose for the organs which are exclusively dependent on glucose for energy requirement, e.g. brain. Hexokinase, on the other hand, has low Km value, i.e. high affinity for glucose. It can utilize glucose even in lower concentrations. The brain contains hexokinase, therefore it can utilize glucose in starvation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Glucokinase has high Km value, i.e.",
+      "low affinity for glucose.",
+      "That means glucokinase acts only when glucose concentration is high (as in absorptive/fed state)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

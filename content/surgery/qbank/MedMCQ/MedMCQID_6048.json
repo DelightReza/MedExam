@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_6048",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "breast",
+  "topicName": "Breast",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "BIRADS score of 4 suggests:",
+  "options": [
+    "Normal lesion",
+    "Suspicion of malignancy",
+    "Mostly benign",
+    "Proven malignancy"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "BIRADS (Breast Imaging Repoing And Data System) Category Definition Likelihood of Malignancy 0 Incomplete assessment, need additional imaging evaluation Not applicable 1 Negative, routine mammogram in 1 year is recommended 0% 2 Benign findings, routine mammogram in 1 year is recommended 0% 3 Probably benign findings, sho term follow-up suggested >0 to <2% 4 Suspicious abnormality, biopsy should be considered0 (4A-Low suspicion; 4B-Moderate suspicion, 4C-High suspicion) 4A:>2-<10% 4B:>10-<50% 4C:>50-<95% 5 Highly suggestive of malignancy, appropriate action should be taken >95% 6 Know biopsy-proven malignancy Not applicable",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Breast",
+    "keyPoints": [
+      "Key answer: Suspicion of malignancy"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

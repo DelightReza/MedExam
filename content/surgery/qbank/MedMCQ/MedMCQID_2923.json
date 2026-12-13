@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_2923",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 2-day-old neonate becomes lethargic and uninterested in breastfeeding. Physical examination reveals tachypnea (rapid breathing) with a normal heabeat and breath sounds. Initial blood chemistry values include normal glucose, sodium, potassium, chloride, and bicarbonate (HCO3-) levels; initial blood gas values reveal a pH of 7.53, paial pressure of oxygen (PO2) normal at 103 mmHg, and paial pressure of carbon dioxide (PCO2) decreased at 27 mmHg. Which of the following treatment strategies is indicated?",
+  "options": [
+    "Administer alkali to treat metabolic acidosis",
+    "Administer alkali to treat respiratory acidosis",
+    "Decrease the respiratory rate to treat metabolic acidosis",
+    "Decrease the respiratory rate to treat respiratory alkalosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Tachypnea in term infants may result from brain injuries or metabolic diseases that irritate the respiratory center. The increased respiratory rate removes (\"blows off\") carbon dioxide from the lung alveoli and lowers blood CO2, forcing a shift in the indicated equilibrium toward the left: CO2 + H2O H2CO2 H+ + HCO3- Carbonic acid (H2CO2) can be ignored because negligible amounts are present at physiologic pH, leaving the equilibrium: CO2 + H2O H+ + HCO3- The leftward shift to replenish exhaled CO2 decreases the hydrogen ion (H+) concentration and increases the pH (- log10) to produce alkalosis (blood pH above the physiologic norm of 7.4). This respiratory alkalosis is best treated by diminishing the respiratory rate to elevate the blood , force the above equilibrium to the right, elevate the , and decrease the pH.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Tachypnea in term infants may result from brain injuries or metabolic diseases that irritate the respiratory center.",
+      "This respiratory alkalosis is best treated by diminishing the respiratory rate to elevate the blood , force the above equilibrium to the right, elevate the , and decrease the pH."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

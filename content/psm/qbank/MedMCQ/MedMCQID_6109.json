@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6109",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following parametric test can be used for comparing means in more than two different group of individuals:-",
+  "options": [
+    "ANOVA test",
+    "Unpaired student's t-test",
+    "Paired student's t-test",
+    "All of above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Parametric tests Paired student's t-test Comparing Means, SD in in paired data (1 group) Unpaired students' t-test Comparing Means, SD in in unpaired data (2 groups) ANOVA Comparing Means, SD in in unpaired data (>2 groups) Non parametric tests Chi-square test Comparing percentage, propoions & fractions in in two or more different group of individuals Wilcoxon Signed rank test Comparing percentage, propoions & fractions in matched paired data Wilcoxon Rank sum test Comparing percentage, propoions & fractions in two unpaired samples",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Key answer: ANOVA test"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

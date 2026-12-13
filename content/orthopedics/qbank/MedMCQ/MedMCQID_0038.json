@@ -2,35 +2,38 @@
   "qid": "MedMCQID_ORTHOPEDICS_0038",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "upper_limb_traumatology",
-  "topicName": "Upper Limb Traumatology",
+  "topicId": "thigh_knee_leg_foot_ankle_injuries",
+  "topicName": "Thigh, Knee,Leg,Foot & Ankle injuries",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Which of the following is/are sign of fracture ?",
+  "stem": "A 40-year-old intravenous drug user presents to the emergency depament with a 2 days history of right knee pain with associated swelling and erythema. The patient is febrile with a holosystolic murmur at the right lower sternal border. Complete blood count reveals leukocytosis. Blood and synol fluid cultures are sent, and broad-spectrum antibiotics are staed. Synol fluid analysis is pending. What is the most likely pathogen causing these symptoms",
   "options": [
-    "Abnormal mobility",
-    "Crepitus",
-    "Failure to transmit movement proximally",
-    "All of above"
+    "Neisseria gonorrhoeae",
+    "Pseudomonas aeruginosa",
+    "Borrelia burgdorferi",
+    "Staphylococcus aureus"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Sure signs of fracture :- 1 Abnormal mobility(best) 2 Failure to transmit movements proximally 3 Crepitus 4 Tenderness(Commonest sign)",
+  "explanationSummary": "Gram-positive bacteria remain the most common cause of septic ahritis. Staphylococcus aureus accounts for the majority of culture-positive septic ahritis, especially within ceain patient subgroups such as hemodialysis patients and intravenous drug abusers. The predominance of S. aureus in septic ahritis has remained unchanged for many years.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Upper Limb Traumatology",
+    "title": "Thigh, Knee,Leg,Foot & Ankle injuries",
     "keyPoints": [
-      "Sure signs of fracture :- 1 Abnormal mobility(best) 2 Failure to transmit movements proximally 3 Crepitus 4 Tenderness(Commonest sign)"
+      "Gram-positive bacteria remain the most common cause of septic ahritis.",
+      "Staphylococcus aureus accounts for the majority of culture-positive septic ahritis, especially within ceain patient subgroups such as hemodialysis patients and intravenous drug abusers.",
+      "aureus in septic ahritis has remained unchanged for many years."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

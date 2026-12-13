@@ -2,35 +2,36 @@
   "qid": "MedMCQID_RADIOLOGY_0151",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "An eight year old boy presents with back pain and mild fever. His plain X-ray of the dorsolumbar spine reveals a solitary collapsed dorsal vertebra with preserved disc spaces. There was no associated soft tissue shadow. The most likely diagnosis is -",
+  "stem": "True statement regarding this diagnosis is:",
   "options": [
-    "Ewing's sarcoma",
-    "Tuberculosis",
-    "Histiocytosis",
-    "Metastasis"
+    "Recurrence is a common complication",
+    "Common in children and rare in adults",
+    "May be overlooked as clinically occult",
+    "Is not associated with other bony/cartilagionus injury"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Solitary collapsed vertebra (vertebra plana) with preserved disc spaces in a child suggests the diagnosis of Eosinophilic granuloma (a type of Histiocytosis).",
+  "explanationSummary": "Recurrence is a common complicationThere is incongruency between Glenoid (red arrow) and Humeral head (yellow arrow) which is lying inferior to Coracoid process (blue) - suggests Sub-coracoid/Anterior shoulder dislocation. Anterior shoulder dislocation is very common, often seen in adults and is recurrent. Associated with Bankart's lesion Q and Hill-Sach's defect Q.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "Solitary collapsed vertebra (vertebra plana) with preserved disc spaces in a child suggests the diagnosis of Eosinophilic granuloma (a type of Histiocytosis)."
+      "Anterior shoulder dislocation is very common, often seen in adults and is recurrent.",
+      "Associated with Bankart's lesion Q and Hill-Sach's defect Q."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

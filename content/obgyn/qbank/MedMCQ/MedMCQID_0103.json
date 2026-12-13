@@ -2,34 +2,33 @@
   "qid": "MedMCQID_OBGYN_0103",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following is the most useful parameter according to WHO in assessing adequacy of sperms for feilization?",
+  "stem": "Continuous GnRH therapy is used in All EXCEPT.",
   "options": [
-    "Spermatocyte count",
-    "Spermatocyte motility",
-    "Semen volume",
-    "Spermatocyte morphology"
+    "Precocious pubey",
+    "Prostate cancer",
+    "Male infeility",
+    "Endometriosis"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Spermatocyte morphologyEvaluation and assessment of semen is very impoant for both diagnosis of male infeility and selection of patienti for treatment with IVF or ICSI. It has been shown that sperm morphologt assessed strictly is most strongly related to feilization rafe than other parometers. In the WHO guidelines for Normal semen analysis, Sperm morphology, ie. > 4% normal forms is the only strict criteria for sperm adequacy.",
+  "explanationSummary": "GnRH agonists Precocious pubey in boys & girls Prostate cancer, breast cancer Estrogen dependant disorders: endometriosis, menorhhagia, fibroid uterus, adenomyosis Infeility: in women for controlled ovarian hyperstimulation for A",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Spermatocyte morphologyEvaluation and assessment of semen is very impoant for both diagnosis of male infeility and selection of patienti for treatment with IVF or ICSI.",
-      "It has been shown that sperm morphologt assessed strictly is most strongly related to feilization rafe than other parometers.",
-      "In the WHO guidelines for Normal semen analysis, Sperm morphology, ie."
+      "Key answer: Male infeility"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0474",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The buffering capacity of a buffer is maximum when the pH is equal to:",
+  "options": [
+    "0.5 pKa",
+    "pKa",
+    "pKa+1",
+    "2 pKa"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Buffering capacity of a buffer is most effective when the concentrations of salt and acid are equal or when pH = pKa. The effective range of a buffer is 1 pH unit higher or lower than pKa. pKa refers to the pH at which the concentration of the acid equals that of the base. Phosphate buffer is effective at a wide range because it has three pKa values. Ref: Vasudevan, Biochemistry, 3rd Edition, Page 320",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Buffering capacity of a buffer is most effective when the concentrations of salt and acid are equal or when pH = pKa.",
+      "The effective range of a buffer is 1 pH unit higher or lower than pKa.",
+      "pKa refers to the pH at which the concentration of the acid equals that of the base."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

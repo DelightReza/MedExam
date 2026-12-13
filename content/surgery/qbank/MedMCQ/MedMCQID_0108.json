@@ -2,33 +2,33 @@
   "qid": "MedMCQID_SURGERY_0108",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which is the most conspicuous sign in breast cancer?",
+  "stem": "All the following are true about imaging in primary survey of a trauma patient except:",
   "options": [
-    "Nipple retraction",
-    "Peau d'orange",
-    "Puckering",
-    "Cancer en-cuirasse"
+    "Cervical X-ray is not mandatory",
+    "Chest X-ray and pelvic X-ray are taken as a pa of primary survey",
+    "Hemodynamically unstable patients should not be sent for CT scan",
+    "All patients should have chest X-ray-PA view only"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Peau-d-Orange Peau-d-orange is due to cutaneous lymphatic edema, where the infiltrated skin is tethered by sweat ducts, it cannot swell, leading to an appearance like orange skin. Due to obstruction of subdermal lymphatics (lymphatic permeation by tumor cells) Seen in advanced breast cancer (may be seen in chronic abscess)",
+  "explanationSummary": "Answer- D. All patients should have chest X-ray-PA view onlyChest X-ray and X-ray pelvis are taken in AP view in the adjuncts to the primary survey of a trauma patient.The steps in the ATLS (Advanced Trauma Life Suppo):Primary survey with simultaneous resuscitation - identify and treat what is killing the patientSecondary survey - proceed to identify all other injuriesDefinitive care - develop a definitive management planABCDE of trauma care:Airway assessment and protection (maintain cervical spine stabilization when appropriate)Breathing and ventilation assessment (maintain adequate oxygenation)Circulation assessment (control hemorrhage and maintain adequate end-organ perfusion)Disability assessment (perform basic neurologic evaluation)Exposure, with environmental control (undress patient and search everywhere for possible injury, while…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Peau-d-Orange Peau-d-orange is due to cutaneous lymphatic edema, where the infiltrated skin is tethered by sweat ducts, it cannot swell, leading to an appearance like orange skin.",
-      "Due to obstruction of subdermal lymphatics (lymphatic permeation by tumor cells) Seen in advanced breast cancer (may be seen in chronic abscess)"
+      "Key answer: All patients should have chest X-ray-PA view only"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

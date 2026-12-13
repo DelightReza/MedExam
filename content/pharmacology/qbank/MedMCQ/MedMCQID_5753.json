@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5753",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 5 year old male with no previous medical history is brought to the ER by his mother because he accidentally ingested a large dose of rat poison. He is conscious but appears quite agitated. On physical exam, he is found to have a blood pressure of 110/70 and a hea rate of 90. Labs are significant for an elevated PT but a normal PTT. The patient should be immediately treated with?",
+  "options": [
+    "Atropine",
+    "Flumazenil",
+    "N-acetylcysteine",
+    "Vitamin K"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "As you might have guessed from his elevated PT level, the active ingredient in rat poison is warfarin. It acts as an anticoagulant by interfering with the normal hepatic synthesis of the vitamin K-dependent clotting factors II, VII, IX, and X. The most impoant adverse effect of warfarin is bleeding. The action of warfarin can be reversed with vitamin K. Atropine is used as an antidote for anticholinesterase toxicity (e.g., ingestion of organophosphates). Flumazenil is used as an antidote for benzodiazepine toxicity (e.g., Valium). N-acetylcysteine is used as an antidote for acetaminophen toxicity. Ref: Anderson I.B. (2012). Chapter 158. Warfarin and Related Rodenticides. In K.R. Olson (Ed), Poisoning & Drug Overdose, 6e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "As you might have guessed from his elevated PT level, the active ingredient in rat poison is warfarin.",
+      "It acts as an anticoagulant by interfering with the normal hepatic synthesis of the vitamin K-dependent clotting factors II, VII, IX, and X.",
+      "The most impoant adverse effect of warfarin is bleeding."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

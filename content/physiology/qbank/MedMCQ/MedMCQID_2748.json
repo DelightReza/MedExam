@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2748",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_1",
+  "topicName": "Respiratory System Pa 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A man has intrapleural pressure of (-5 cm H20) before inspiration and (-10cm H20) at the end of inspiration and he inspires 1200 ml from a spirometer. What shall be the the compliance of lungs?",
+  "options": [
+    "50",
+    "120",
+    "240",
+    "250"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Compliance is change in volume per unit change in pressure. C= DV/DP DV= 1200 mL DP= -10-(-5) = - 5cm of H2O The minus sign indicates that the pressure has fallen by 6 cms of H20 at the end of inspiration Therefore the compliance is, C= 1200/5= 240 mL/cm of H2O",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 1",
+    "keyPoints": [
+      "Compliance is change in volume per unit change in pressure."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

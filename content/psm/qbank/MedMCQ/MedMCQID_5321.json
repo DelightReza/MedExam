@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5321",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Standard detion is defined as: March 2009, March 2013 (a, c, f h)",
+  "options": [
+    "Value of middle observation when data is arranged in ascending order.",
+    "Arithmetic mean",
+    "Dispersion of values about the mean",
+    "Most frequently occurring value"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Dispersion of values about the mean The steps are: Compute the mean for the data set. Compute the detion by subtracting the mean from each value. Square each individual detion. Add up the squared detions. Divide by one less than the sample size. Take the square root. Standard detion gives us an idea of the spread of the dispersion; that the larger the standard detion, the greater the dispersion of values about the mean.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Dispersion of values about the mean The steps are: Compute the mean for the data set.",
+      "Compute the detion by subtracting the mean from each value.",
+      "Square each individual detion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

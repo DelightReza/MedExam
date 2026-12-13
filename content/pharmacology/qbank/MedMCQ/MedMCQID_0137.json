@@ -2,33 +2,34 @@
   "qid": "MedMCQID_PHARMACOLOGY_0137",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "general_pharmacology",
-  "topicName": "General Pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Drugs undergoing acetylation include all except:",
+  "stem": "Which of these following statements is wrong about Tacrolimus?",
   "options": [
-    "Dapsone",
-    "Metoclopramide",
-    "Procainamide",
-    "INH"
+    "It is one of the macrolide antibiotic",
+    "It can be safely administered with any nephrotoxic drug",
+    "Glucose intolerance is a well known side effect",
+    "It is used as prophylaxis for transplant rejection"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "MetoclopramideAcetylation by N-acetyl transferases (NAT)e.g, S - SulfonamidesH - HydralazineI - IsoniazidP - Procainamide, PASD - DapsoneC - Clonazepam, Caffeine",
+  "explanationSummary": "The side effects of Tacrolimus includes, nephro and hepato toxicity. It can also cause hypeension, tremors, seizure, diabetes mellitus and blurred vision. It should be better avoided with other hepato and renal toxicity drugs. Ref: Manzoor M. Khan (2008), Chapter 4 \"Immunesupressive Agents\", In the book, \"Immunopharmacology\", Springer Publications, USA, Page 91 ; Katzung, 9th Edition, Pages 941, 942",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General Pharmacology",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "MetoclopramideAcetylation by N-acetyl transferases (NAT)e.g, S - SulfonamidesH - HydralazineI - IsoniazidP - Procainamide, PASD - DapsoneC - Clonazepam, Caffeine"
+      "The side effects of Tacrolimus includes, nephro and hepato toxicity.",
+      "It can also cause hypeension, tremors, seizure, diabetes mellitus and blurred vision.",
+      "It should be better avoided with other hepato and renal toxicity drugs."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

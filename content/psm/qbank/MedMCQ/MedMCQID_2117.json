@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2117",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "definition_concepts",
+  "topicName": "Definition & Concepts",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "50 people are suffering from cholera in a population of 5000. Out of 50 suffering from cholera, 10 died. But the total deaths are 50. What is the death rate?",
+  "options": [
+    "1 per 1000",
+    "5 per 1000",
+    "10 per 1000",
+    "20 per 100"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Death rate is calculated as the total number of deaths per 1000 population. Since 50 persons died in 5000 population, the death rate would be 10 per 1000",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Definition & Concepts",
+    "keyPoints": [
+      "Death rate is calculated as the total number of deaths per 1000 population.",
+      "Since 50 persons died in 5000 population, the death rate would be 10 per 1000"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

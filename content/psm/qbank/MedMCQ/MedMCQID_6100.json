@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6100",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You have clinically diagnosed a patient as having SLE and ordered 6 tests, out of which 4 have come positive and 2 have negative. To know the probability of SLE at this point, you need to know:",
+  "options": [
+    "Incidence of SLE and predictive value of each test",
+    "Incidence and prevalence of SLE",
+    "Relative risk of SLE in this patient",
+    "Prior probability of each test, sensitivity and specificity of each test"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "To know the probability of SLE at this point,We need to know Prior probability (Prevalence) of each test, sensitivity and specificity of each test Probability of having a Disease means PPV i.e. Positive Predictive Value and it depends upon (BAYES'THEORM) sensitivity specificity and disease Prevalence",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "To know the probability of SLE at this point,We need to know Prior probability (Prevalence) of each test, sensitivity and specificity of each test Probability of having a Disease means PPV i.e.",
+      "Positive Predictive Value and it depends upon (BAYES'THEORM) sensitivity specificity and disease Prevalence"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

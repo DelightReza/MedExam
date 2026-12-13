@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1809",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ct_scan",
+  "topicName": "CT SCAN",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Bone algorithm is used as a principle in which of the following modality?",
+  "options": [
+    "Spiral CT",
+    "Multidetector CT",
+    "Dual source CT",
+    "HRCT"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "High resolution CT: It is a scanning protocol in which thin sections (usually 0.625 to 1.25 mm) are acquired and reconstructed using Bone Algorithm, which is a high spatial resolution reconstruction and improves image sharpness and clarity of pulmonary parenchyma.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CT SCAN",
+    "keyPoints": [
+      "Key answer: HRCT"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

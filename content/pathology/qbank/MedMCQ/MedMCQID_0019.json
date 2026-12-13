@@ -2,37 +2,36 @@
   "qid": "MedMCQID_PATHOLOGY_0019",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2020",
-  "topicName": "AIIMS 2020",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "APAF-1 is involved in the activation of which of the following casapses?",
+  "stem": "A 20 years old boy presented with persistent cervical lymphadenopathy for the past 1 year. Histopathology of lymph node shows Reed-Sternberg cells with focal nodularity and background of T reactive lymphocytes. The cells were positive for CD20, LCA, EMA and negative for CD15 and CD30 and EBV negative. Diagnosis is:",
   "options": [
-    "Caspase 8",
-    "Caspase 9",
-    "Caspase 3",
-    "Caspase 10"
+    "Nodular lymphocyte predominant Hodgkin's lymphoma",
+    "Lymphocyte rich Hodgkin's lymphoma",
+    "Diffuse large B-cell lymphoma",
+    "Small cell lymphoma"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Cytochrome c is released from mitochondria during apoptosis. Once released into the cytosol, cytochrome c binds to a protein called APAF-1 (apoptosis-activating factor-1), forming a multimeric structure called the apoptosome. This complex binds to caspase-9, the critical initiator caspase of the mitochondrial pathway, and promotes its autocatalytic cleavage, generating catalytically active forms of the enzyme.",
+  "explanationSummary": "Answer- A. Nodular lymphocyte predominant Hodgkin's lymphomaThis tumor contains so-called L&H (lymphocytic and histiocytic) variants, which have a multilobed nucleus resembling a popcorn kernel (\"popcorn cell\"). Eosinophils and plasma cells are usually scant or absent. In contrast to the Reed-Sternberg cells found in classical forms of HL, L&E variants express B-cell markers typical of germinal-cenler B cells, sach as CD20 and BCL6, and are usually negative for CD15 and CD30.Histological diagnosis is established by presence of Reed-Sterntrerg cells along with background of mixed inflammation consisting of neutrophils, plasma cells, eosinophils & histiocytes.Reed-Sternberg cells are large and are either multinucleated or have a bilobed nucleus (thus resembling an \"owl's eye\" appearance) with prominent eosinophilic inclusion-like nucleoli.R…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2020",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Cytochrome c is released from mitochondria during apoptosis.",
-      "Once released into the cytosol, cytochrome c binds to a protein called APAF-1 (apoptosis-activating factor-1), forming a multimeric structure called the apoptosome.",
-      "This complex binds to caspase-9, the critical initiator caspase of the mitochondrial pathway, and promotes its autocatalytic cleavage, generating catalytically active forms of the enzyme."
+      "Nodular lymphocyte predominant Hodgkin's lymphomaThis tumor contains so-called L&H (lymphocytic and histiocytic) variants, which have a multilobed nucleus resembling a popcorn kernel (\"popcorn cell\").",
+      "Eosinophils and plasma cells are usually scant or absent."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

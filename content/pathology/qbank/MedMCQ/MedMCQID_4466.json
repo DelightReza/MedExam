@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4466",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "urinary_tract",
+  "topicName": "Urinary tract",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 24-year-old man is noted to have urine analysis that is positive for blood. The microscopic examination of the urine is negative for casts or red blood cells. Which of the following is the most likely diagnosis",
+  "options": [
+    "Hematuria",
+    "Nephritic syndrome",
+    "Renal cell carcinoma",
+    "Myoglobinuria"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "A urinalysis that is positive for blood does not distinguish between myoglobin and hemoglobin. A microscopic urine exam is necessary for a definitive diagnosis. In a patient with myoglobinuria, a microscopic evaluation will fail to show the presence of red blood cell (RBC) casts or intact RBCs. Gross myoglobinuria can lead to an abnormal coloration of the urine and is typically described as \"cola colored.\" Hematuria and renal cell carcinoma would be expected to produce urine analysis and microscopic exam that are positive for RBCs, whereas nephritic syndrome would be expected to have RBC casts.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Urinary tract",
+    "keyPoints": [
+      "A urinalysis that is positive for blood does not distinguish between myoglobin and hemoglobin.",
+      "A microscopic urine exam is necessary for a definitive diagnosis.",
+      "In a patient with myoglobinuria, a microscopic evaluation will fail to show the presence of red blood cell (RBC) casts or intact RBCs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,33 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0171",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "haematology",
-  "topicName": "Haematology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#InvestigationOfChoice"
   ],
-  "stem": "DIC is seen most commonly seen in which ANIL type?",
+  "stem": "Which drug is used for topical application in respiratory papillomatosis?",
   "options": [
-    "M2",
-    "M3",
-    "M4",
-    "M5"
+    "Acyclovir",
+    "Ranitidine",
+    "Cidofovir",
+    "Ribavirin"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer is option 2 M3 DIC is common, especially in M3, with prolonged prothrombin time, low levels of fibrinogen and fibrin degradation products (FDPs) present. myeloid luekemia.",
+  "explanationSummary": "Cidofovir Gold standard treatment for respiratory papillomatosis is Laser MLS/ Powered MLS (using microdebrider). Cidofovir is a recent drug which is used intralesionally or topically. Its active metabolite, cidofovir diphosphate, inhibits viral replication by selectively inhibiting viral DNA polymerase.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Haematology",
+    "title": "All India exam",
     "keyPoints": [
-      "Answer is option 2 M3 DIC is common, especially in M3, with prolonged prothrombin time, low levels of fibrinogen and fibrin degradation products (FDPs) present."
+      "Cidofovir Gold standard treatment for respiratory papillomatosis is Laser MLS/ Powered MLS (using microdebrider).",
+      "Cidofovir is a recent drug which is used intralesionally or topically.",
+      "Its active metabolite, cidofovir diphosphate, inhibits viral replication by selectively inhibiting viral DNA polymerase."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9972",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A patient presents with intense chestpain of 2 hrs duration. ECG shows ST depression in leads I and VI to V4. There is associated T inversion and CPK-MB is elevated. All of the following should be included in the management of this patient, Except:",
+  "options": [
+    "Nitroglycerine drip",
+    "Aspirin",
+    "Coronary angiography",
+    "Streptokinase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is D (Streptokinase) The patient is presenting as a case of Non ST Elevation MI (NSTEMI). Thrombolytic therapy is reserved for patient with STEMI and is not indicated in NSTEMI.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is D (Streptokinase) The patient is presenting as a case of Non ST Elevation MI (NSTEMI).",
+      "Thrombolytic therapy is reserved for patient with STEMI and is not indicated in NSTEMI."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

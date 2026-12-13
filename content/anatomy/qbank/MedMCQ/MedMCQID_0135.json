@@ -2,37 +2,38 @@
   "qid": "MedMCQID_ANATOMY_0135",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "head_and_neck",
-  "topicName": "Head and neck",
+  "topicId": "lower_extremity",
+  "topicName": "Lower Extremity",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#ExceptTrap"
+    "#MostCommon"
   ],
-  "stem": "Nasal septum is formed except by",
+  "stem": "A 27-year female wearing high heels stumbled and sustained inversion injury at ankle. Which ligament is most likely to be injured in the given case?",
   "options": [
-    "Perpendicular plate of ethmoid",
-    "Vomer",
-    "Nasal bone",
-    "Lateral cailage"
+    "A",
+    "B",
+    "C",
+    "D"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The bony pa is formed by: 1.Vomer 2.Perpendicular plate of ethmoid 3.Nasal spine of frontal bone 4.Rostrum of sphenoid 5.Nasal crest of nasal, palatine and maxillary bones. NOTES: The cailaginous pa is formed by; 1.Septal cailage 2.Septal process of inferior nasal cailages The cuticular pa is formed by; 1.Fibrofatty tissue Ref.BDC volume3,Sixth edition pg 240",
+  "explanationSummary": "(A)A. Anterior Talofibular ligamentAnkle sprains: Usually caused by the falls from height or twists of ankle. When the plantar-flexed foot is excessively inverted, the anterior and posterior talofibular and calcaneofibular ligaments are stretched and torn. The anterior talofibular ligament is most commonly torn.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Head and neck",
+    "title": "Lower Extremity",
     "keyPoints": [
-      "The bony pa is formed by: 1.Vomer 2.Perpendicular plate of ethmoid 3.Nasal spine of frontal bone 4.Rostrum of sphenoid 5.Nasal crest of nasal, palatine and maxillary bones.",
-      "NOTES: The cailaginous pa is formed by; 1.Septal cailage 2.Septal process of inferior nasal cailages The cuticular pa is formed by; 1.Fibrofatty tissue Ref.BDC volume3,Sixth edition pg 240"
+      "Anterior Talofibular ligamentAnkle sprains: Usually caused by the falls from height or twists of ankle.",
+      "When the plantar-flexed foot is excessively inverted, the anterior and posterior talofibular and calcaneofibular ligaments are stretched and torn.",
+      "The anterior talofibular ligament is most commonly torn."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

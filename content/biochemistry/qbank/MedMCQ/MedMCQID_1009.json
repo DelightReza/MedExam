@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1009",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The velocity-substrate curve below characterizes an allosteric enzyme system. The curve demonstrates that:",
+  "options": [
+    "A modifier changes the binding constant for the substrate but not the velocity of the reaction",
+    "A modifier binding to the allosteric site can also affect the catalytic site",
+    "Binding of the substrate is independent of its concentration",
+    "Binding of the modifier is independent of its concentration"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A modifier binding to the allosteric site can also affect the catalytic sitea. When a modifier binds at the allosteric site, it affects the active site by altering Vmax and Km.b. The substrate binds to the active, or catalytic, site, where it is modified. Binding of both substrate and modifier is, of course, concentration-dependent.c. The velocity of an allosteric enzyme reaction depends on the concentration of both the substrate and the modifier.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "A modifier binding to the allosteric site can also affect the catalytic sitea.",
+      "When a modifier binds at the allosteric site, it affects the active site by altering Vmax and Km.b.",
+      "The substrate binds to the active, or catalytic, site, where it is modified."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

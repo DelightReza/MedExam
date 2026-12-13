@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0127",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "cardiovascular_system",
-  "topicName": "Cardiovascular system",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory System",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following coagulation factors causes cross-linking and stabilization of clot?",
+  "stem": "Total lung capacity depends on:",
   "options": [
-    "Factor XIII",
-    "Thrombin",
-    "Factor VIII",
-    "Factor IX"
+    "Size of airway",
+    "Closing tidal volume",
+    "Lung compliance",
+    "Residual volume"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The loose aggregation of platelets in the temporary plug is bound together and conveed into definitive clot bg fibrin. Fibrin is initially a loose mesh of interlacing strands. It is conveed by the formation of covalent cross-linkages to a dense tight aggregate. The latter reaction is catalyzed by activated factor 13 and requires calcium. Ref: Ganong&;s Review of medical physiology, 24th edition.Pg no. 566",
+  "explanationSummary": "Lung compliancea. TLC is the maximum volume to which the lungs can be expanded with the greatest possible inspiratory effort.b. TLC=IRV+TV+ERV+RV=IC+RVc. Compliance (stretch ability) of lungs: D is increased in Emphysema (obstructive lungs dis) and decreased in Interstitial pulmonary fibrosis (Restrictive lung disease). Compliance of lung is change in lung volume per unit change in airways pressure.d. TLC is increased in obstructive lung disease (eg. emphysema, COPD) and decreased in the restrictive lung disease (Interstitial pulmonary fibrosis).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cardiovascular system",
+    "title": "Respiratory System",
     "keyPoints": [
-      "The loose aggregation of platelets in the temporary plug is bound together and conveed into definitive clot bg fibrin.",
-      "Fibrin is initially a loose mesh of interlacing strands.",
-      "It is conveed by the formation of covalent cross-linkages to a dense tight aggregate."
+      "TLC is the maximum volume to which the lungs can be expanded with the greatest possible inspiratory effort.b.",
+      "TLC=IRV+TV+ERV+RV=IC+RVc.",
+      "Compliance (stretch ability) of lungs: D is increased in Emphysema (obstructive lungs dis) and decreased in Interstitial pulmonary fibrosis (Restrictive lung disease)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

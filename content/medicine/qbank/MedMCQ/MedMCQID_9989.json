@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9989",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following represents the earliest ECG changes in a patient with Hypokalemia?",
+  "options": [
+    "Pseudo-P-Pulmonale",
+    "Flattening of T wave",
+    "Development of U wave",
+    "Fusion of TU waves"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Flattening of T wave typically is the earliest change in Hypokalemia. Sequential ECG changes of Hypokalemia: A Normal QRST complex B Flattening of the T wave typically is the earliest change in Hypokalemia C ST-T wave flattening with slight ST depression is often followed by development of a &;U&; wave D E As a hypokalemia progresses, ST depression is more noticeable and the U wave increases in amplitude until ultimately the U wave oveakes the T wave F Fusion of T-U and prolonged QU interval. Fusion of T-U waves makes distinguishing between T wave and U wave impossible. Hypokalemia may also present with an apparently prolonged QT interval on ECG. However this apparently prolonged QT interval is in reality the QU interval that mimics a prolonged QT interval due to fusion of T-U waves. Ref: Harrison&;s 19th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "Flattening of T wave typically is the earliest change in Hypokalemia.",
+      "Fusion of T-U waves makes distinguishing between T wave and U wave impossible.",
+      "Hypokalemia may also present with an apparently prolonged QT interval on ECG."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

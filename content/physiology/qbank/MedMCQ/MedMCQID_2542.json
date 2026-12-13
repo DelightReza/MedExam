@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2542",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "GFR of a diabetic person is 90 ml/min. Blood glucose is 200 mg/dl. Calculate urinary glucose excretion rate if the Tm for glucose is 150 mg/min",
+  "options": [
+    "20 mg/min",
+    "30 mg/min",
+    "40 mg/min",
+    "50 mg/min"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Amount of filtered glucose = Plasma concentration of glucose X GFR = 90 ml/min X 200 mg /dl = 180 mg/min Rate of excretion of Glucose = Amount filtered - Tubular maximum Rate of excretion of Glucose = 180 mg/min -150 mg/min = 30 mg/min Ref : Ganong 25th ed/page 681",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Key answer: 30 mg/min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

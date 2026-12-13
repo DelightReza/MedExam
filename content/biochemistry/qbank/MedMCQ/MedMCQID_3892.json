@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3892",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ATPs generated in TCA cycle",
+  "options": [
+    "15",
+    "20",
+    "10",
+    "40"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ATP Generating Steps in TCA Cycle There are 3 NADH molecules generated during one cycle, each of them will give rise to 2 1/2 ATPs on oxidation by electron transpo chain (ETC); so altogether they will give 3 x 2 1/2 = 7 1/2 (7.5) high energy phosphates. The FADH2 will generate 1 1/2 molecules of ATP. In addition, one molecule of GTP (equivalent to one molecule of ATP) is formed by substrate-level phosphorylation. Hence, per turn of the cycle, 10 high energy phosphates are produced. These steps are marked in Figure 18.5 and in Table 18.1. The summary is shown in Box 18.2. Note: Recent work shows that in the electron transpo chain, NADH produces only 2.5 ATPs and FADH only 1.5 ATPs. The old values (used in the Table 18.1. ATP generation steps Step Reactions no.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory chain",
+    "keyPoints": [
+      "The FADH2 will generate 1 1/2 molecules of ATP.",
+      "In addition, one molecule of GTP (equivalent to one molecule of ATP) is formed by substrate-level phosphorylation.",
+      "Hence, per turn of the cycle, 10 high energy phosphates are produced."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

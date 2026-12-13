@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_4532",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cardiologist wants to study the effect of an antihypeensive drug. He notes down the initial systolic blood pressure (mmHg) of 50 patients and then administers the drug on them. After a week's tretment, he measures the systolic blood pressure again. Which of the following is the most aproprate statistical test of significance to test the statistical significance of the change in blood pressure ?",
+  "options": [
+    "Paired t-test",
+    "Unpaired or independent t-test",
+    "Analysis of variance",
+    "Chi-square test"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Paired t-test In this question :- i) Data is quantitative (BP) ii) Paired sample from same patients, before and after treatment. o So, Paired t-test is the best.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Paired t-test In this question :- i) Data is quantitative (BP) ii) Paired sample from same patients, before and after treatment.",
+      "o So, Paired t-test is the best."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1997",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "preoperative_assessment_and_monitoring_in_anaest",
+  "topicName": "Preoperative assessment and monitoring in anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 63-year-old man undergoes a paial gastrectomy with Billroth II reconstruction for intractable peptic ulcer disease. He presents several months postoperatively with a megaloblastic anemia. Which of the following is the best treatment for this surgical complication?",
+  "options": [
+    "Transfusion with 1 unit of packed red blood cells",
+    "Oral iron supplementation",
+    "Oral vitamin B12 supplementation",
+    "Intravenous vitamin B12 (cyanocobalamin) supplementation"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Either megaloblastic anemia due to vitamin B12 deficiency (due to lack of intrinsic factor, which is necessary for B12 absorption and is normally produced by the parietal cells of the stomach) or microcytic anemia due to iron deficiency (due to decreased iron intake and impaired absorption in the duodenum) can result after paial gastrectomy. While folate deficiency can also cause megaloblastic anemia, it is rare after paial gastrectomy. Oral B12 is not a reliable method for correcting B12 deficiency; intravenous cyanocobalamin should be administered every 3 to 4 months for life. Other complications of paial gastrectomy includes osteoporosis secondary to impaired calcium absorption due to the Billroth II reconstruction (since calcium is normally absorbed in the proximal intestine--duodenum and jejunum).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Preoperative assessment and monitoring in anaesthesia",
+    "keyPoints": [
+      "While folate deficiency can also cause megaloblastic anemia, it is rare after paial gastrectomy.",
+      "Oral B12 is not a reliable method for correcting B12 deficiency; intravenous cyanocobalamin should be administered every 3 to 4 months for life."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1943",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiac_output",
+  "topicName": "Cardiac Output",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following will decrease with an increase in ejection fraction?",
+  "options": [
+    "Stroke volume",
+    "Hea rate",
+    "Cardiac output",
+    "End-systolic volume (ESV)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "EF = X 100. If ejection fraction has increased, it means stroke volume has increased (or decrease in EDV, or both). If SV has increased, with a normal EDV, it means there is an increase in myocardial contractility. It will increase the cardiac output. Hea rate may or may not change. If SV has increased, then end-systolic volume will decrease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiac Output",
+    "keyPoints": [
+      "If ejection fraction has increased, it means stroke volume has increased (or decrease in EDV, or both).",
+      "If SV has increased, with a normal EDV, it means there is an increase in myocardial contractility.",
+      "It will increase the cardiac output."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4619",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "proteins_and_amino_acids",
+  "topicName": "Proteins and Amino Acids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Methotrexate (an older cancer treatment medication) can be used as first-line therapy for rheumatologic and psoriatic diseases. One of the side effects of methotrexate usage mimics which one of the following vitamin deficiencies?",
+  "options": [
+    "Pyridoxine (B6)",
+    "Biotin (B7)",
+    "Niacin (B2)",
+    "Folate (B9)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Methotrexate targets and inhibits FH2 reductase, which catalyzes the reduction of FH2 to FH4 . Thus, in the presence of methotrexate, FH4 cannot be regenerated, and the body becomes functionally folate deficient. Methotrexate does not interfere with the absorption or reactions of the other B vitamins listed as potential answers.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Proteins and Amino Acids",
+    "keyPoints": [
+      "Methotrexate targets and inhibits FH2 reductase, which catalyzes the reduction of FH2 to FH4 .",
+      "Thus, in the presence of methotrexate, FH4 cannot be regenerated, and the body becomes functionally folate deficient.",
+      "Methotrexate does not interfere with the absorption or reactions of the other B vitamins listed as potential answers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

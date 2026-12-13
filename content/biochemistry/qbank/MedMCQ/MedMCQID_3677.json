@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3677",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An environmentalist attempted to live in a desolate forest for 6 months but had to cut his experiment short when he began to suffer from bleeding gums, some teeth falling out, and red spots on the thighs and legs. This individual is suffering from an inability to properly synthesize which one of the following proteins?",
+  "options": [
+    "Myoglobin",
+    "Hb",
+    "Collagen",
+    "Insulin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The environmentalist is suffering from scurvy, a deficiency of vitamin C. The hydroxylation of proline and lysine residues in collagen requires vitamin C and oxygen. In the absence of vitamin C, the collagen formed cannot be appropriately stabilized (owing, in part, to reduced hydrogen bonding between subunits because of the lack of hydroxy proline) and is easily degraded, leading to the bleeding gums and loss of teeth. Globin synthesis might be indirectly affected because absorption of iron from the intestine is stimulated by vitamin C, but globin is not modified through a hydroxylation reaction. Iron is involved in heme synthesis, which regulates globin synthesis. Insulin and fibrillin synthesis is not dependent on vitamin C (lack of insulin will lead to diabetes, and mutations in fibrillin lead to Marfan syndrome).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "The environmentalist is suffering from scurvy, a deficiency of vitamin C.",
+      "The hydroxylation of proline and lysine residues in collagen requires vitamin C and oxygen.",
+      "Globin synthesis might be indirectly affected because absorption of iron from the intestine is stimulated by vitamin C, but globin is not modified through a hydroxylation reaction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

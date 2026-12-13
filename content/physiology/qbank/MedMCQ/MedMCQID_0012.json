@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0012",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Acetyl choline release can be increased from presynaptic membrane by:",
+  "stem": "The following enzyme is responsible for thirst mechanism during dehydration?",
   "options": [
-    "Blocking voltage gated Na+ channels on presynaptic membrane",
-    "Blocking voltage gated Ca+ channels on presynaptic membrane",
-    "Blocking voltage gated K+ channels on presynaptic membrane",
-    "Blocking voltage gated CI- channels on presynaptic membrane"
+    "ADH",
+    "Noradrenaline",
+    "Epinephrine",
+    "Dopamine"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Blocking voltage gated K+ channels on presynaptic membrane | K+ exit stops | Membrane does not get hyperpolarized |Continued Ach release When an AP depolarizes the presynaptic membrane=Ca++ channel open=allow release of neurotransmitter=from terminal=into synaptic cleft=forming bridge for the vesicles and release sites of a depolarized membrane. Blocking voltage gated Na++ channels will block the AP propagation Chloride channels are present=on the post synaptic membrane.",
+  "explanationSummary": "ADH* Because, arginine vasopressin (AVP) also known as antidiuretic hormone, cannot reduce water loss below a ceain minimum level obligated by urinary solute load and evaporation from skin and lungs, a mechanism for ensuring adequate intake is essential for preventing dehydration.* This vital function is performed by the thirst mechanism.* Like AVP, thirst is regulated primarily by an osmostat that is situated in the anteromedial hypothalamus and is able to detect very small changes in the plasma concentration of sodium and ceain other effective solutes.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Blocking voltage gated Na++ channels will block the AP propagation Chloride channels are present=on the post synaptic membrane."
+      "Key answer: ADH"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

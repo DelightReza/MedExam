@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2473",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_nucleic_acids",
+  "topicName": "Metabolism of nucleic acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following require 5' capping except?",
+  "options": [
+    "mRNA for Histone",
+    "siRNA",
+    "tRNA of Alanine",
+    "U6 snRNA"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "tRNA of Alanine does not require 5' capping. Capping process protects the 5' end of mRNA from the action of exonucleases and polyadenylation protects the 3' end of the mRNA. All mRNA, snRNA, and siRNA undergo this process, but tRNA are comparatively stable and do not require a capping at the 5' end. Reference: Harpers illustrated biochemistry 30th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of nucleic acids",
+    "keyPoints": [
+      "tRNA of Alanine does not require 5' capping.",
+      "Capping process protects the 5' end of mRNA from the action of exonucleases and polyadenylation protects the 3' end of the mRNA.",
+      "All mRNA, snRNA, and siRNA undergo this process, but tRNA are comparatively stable and do not require a capping at the 5' end."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

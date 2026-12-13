@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0588",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30 year male presents with acute abdomen. What is the diagnosis based on the CT abdomen given below?",
+  "options": [
+    "Pneumoperitoneum",
+    "Toxic megacolon",
+    "Perforation peritonitis",
+    "Bowel obstruction"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Bowel obstructionThe CT abdomen shows multiple dilated small intestinal loops, seen in intestinal obstruction. The black shadow anteriorly is of gas in Transverse colon.A bowel larger than 3cm in diameter is associated with small bowel obstructionThe upper limit of normal diameter of the bowel is generally accepted as 3cm for the small bowel, 6cm for the colon and 9cm for the caecum (3/6/9 rule).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "G.I.T.",
+    "keyPoints": [
+      "Bowel obstructionThe CT abdomen shows multiple dilated small intestinal loops, seen in intestinal obstruction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

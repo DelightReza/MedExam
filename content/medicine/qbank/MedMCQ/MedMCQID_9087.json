@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9087",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 72-year-old woman is admitted to the hospital with an acute illness. Her platelet count is incidentally noted to be 800,000/mL.For the above patient with a blood-count anomaly, select the corresponding clinical situation and/or laboratory finding.",
+  "options": [
+    "post-splenectomy",
+    "increased numbers of reticulocytes",
+    "thiamine deficiency",
+    "acute hemorrhage"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Both acute blood loss and chronic iron deficiency can increase platelets. Hemolytic anemia is associated with both increased reticulocytes and thrombocytosis. Thromboembolic or hemorrhagic phenomena are more common in essential thrombocytosis rather than secondary causes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Both acute blood loss and chronic iron deficiency can increase platelets.",
+      "Hemolytic anemia is associated with both increased reticulocytes and thrombocytosis.",
+      "Thromboembolic or hemorrhagic phenomena are more common in essential thrombocytosis rather than secondary causes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

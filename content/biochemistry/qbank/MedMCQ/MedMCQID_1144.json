@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1144",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "techniques_in_molecular_biology",
+  "topicName": "Techniques in molecular biology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What strategy in transcription factor research allows for the simultaneous identification of all of the genomic sites bound by a given transcription factor under a given set of physiological conditions?",
+  "options": [
+    "Fluorescence Energy Transfer (FRET)",
+    "DNAse I sensitivity",
+    "Chromatin immuno precipitation-sequencing (ChIP-seq)",
+    "FISH"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Fluorescence Resonance Energy Transfer (FRET) DNase I hypersensitive sites (DHSs) Flourscent In Situ Hybridisation (FISH) Chromosome Immunoprecipitation (Chip) Detect the distance between two macromolecules Used to detect actively transcribed genes Used to detect Aneuploidy To find the region of DNA to which DNA binding proteins bind Protein-protein interaction technique Based on the principle that Chromatin containing active genes are sensitive to cleavage by DNase I enzyme Can detect few genes at a time (Not High-throughput) Use Fluorescent DNA probes that binds to a specific region of chromatin Can detect few genes at a time (Not High-throughput) use number of specific probes (DNA, RNA) attached to a solid suppo such as glass slide. can simultaneously detect a number of sites (High-throughput)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Techniques in molecular biology",
+    "keyPoints": [
+      "can simultaneously detect a number of sites (High-throughput)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

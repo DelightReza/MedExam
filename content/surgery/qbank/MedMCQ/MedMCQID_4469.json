@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_4469",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "heart_pericardium",
+  "topicName": "Heart & Pericardium",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 83-year-old retired navy general shows improvement in claudication following aortoiliac bypass surgery. What is the factor that would cause the greatest concern over the possibility of developing cardiac complications? SELECT ONE.",
+  "options": [
+    "History of angina and prior MI",
+    "Left ventricular ejection fraction of over 50%",
+    "Aortic stenosis",
+    "Signs of left ventricular failure"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The single most serious prognostic sign for adverse changes after vascular surgery is the presence of CHF. Every effort must be made to correct pulmonary congestion and improve left ventricular function before undertaking elective procedures. MI occurring within 3 months before operation carries a high mortality rate that will be reduced by delaying surgery for 3-6 months when possible.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Heart & Pericardium",
+    "keyPoints": [
+      "The single most serious prognostic sign for adverse changes after vascular surgery is the presence of CHF.",
+      "Every effort must be made to correct pulmonary congestion and improve left ventricular function before undertaking elective procedures.",
+      "MI occurring within 3 months before operation carries a high mortality rate that will be reduced by delaying surgery for 3-6 months when possible."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

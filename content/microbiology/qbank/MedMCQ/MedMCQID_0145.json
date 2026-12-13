@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0145",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Vaccines prepared by embryonated hen's egg are:",
+  "stem": "All of the following statements regarding Clostridium perfringens are true, EXCEPT:",
   "options": [
-    "Measles",
-    "Rabies",
-    "Rubella",
-    "Varicella"
+    "It is the commonest cause of gas gangrene",
+    "It is normally present in human faeces",
+    "The principal toxin of C. perfringens is the alpha toxin",
+    "Gas gangrene producing strains of C. perfringens produce heat resistant spores"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Rabies Vaccine that grows in embryonated eggs: Influenza Yellow fever (17 D strain) Rabies (Flury strain) Mumps Varicella vaccine growns in chick embryo fibroblast culture. Rubella - RA 27/3 vaccine produced in human diploid fibroblast. No eggs culture vaccine of measles are produced. All are tissue culture vaccine, either chick embryo or human diploid cell line.",
+  "explanationSummary": "Spores of clostridium perfringens are killed within 5 minutes by boiling, it is also killed by autoclaving at 121 degree Celsius for 15 minutes. But spores of clostridium perfringens which produce food poisoning are heat resistant. Clostridium perfringens produces multiple exotoxins and is classified into five types (A to E). The most impoant exotoxin alpha toxin, is a phospholipase that hydrolyzes lecithin and sphingomyelin, thus disrupting the cell membranes of various host cells, including erythrocytes, leukocytes, and muscle cells. Gas Gangrene occur due to alpha toxin. In this, infection passes along the muscle bundles, producing rapidly spreading edema and necrosis as well as conditions that are more orable for growth of the bacteria. Ref: Sherris Medical Microbiology, 5th Edition, Chapter 29;",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Rabies Vaccine that grows in embryonated eggs: Influenza Yellow fever (17 D strain) Rabies (Flury strain) Mumps Varicella vaccine growns in chick embryo fibroblast culture.",
-      "Rubella - RA 27/3 vaccine produced in human diploid fibroblast.",
-      "No eggs culture vaccine of measles are produced."
+      "Spores of clostridium perfringens are killed within 5 minutes by boiling, it is also killed by autoclaving at 121 degree Celsius for 15 minutes.",
+      "But spores of clostridium perfringens which produce food poisoning are heat resistant.",
+      "Clostridium perfringens produces multiple exotoxins and is classified into five types (A to E)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

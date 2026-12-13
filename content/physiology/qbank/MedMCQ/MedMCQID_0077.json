@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PHYSIOLOGY_0077",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is used in exocytosis?",
+  "stem": "Which of the following is orexigenic?",
   "options": [
-    "Ca",
-    "Mg",
-    "Na",
-    "K"
+    "Serotonin",
+    "Ghrelin",
+    "OCX",
+    "GA"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "CaExocytosis is a calcium dependent process where in the cellular contents are moved out of the cell in the form of vesicles (Cell Vomiting)",
+  "explanationSummary": "Ghrelin: Anorexigenic and somatotrophic signal from the stomach Akio Inui1 About the author top of page Abstract Ghrelin, an endogenous ligand for the growth hormone secretagogue receptor, is synthesized principally in the stomach and is released in response to fasting. Ghrelin is structurally related to motilin and, together, they represent a novel family of gut-brain regulatory peptides. In addition to having a powerful effect on the secretion of growth hormone, ghrelin stimulates energy production and signals directly to the hypothalamic regulatory nuclei that control energy homeostasis. The study of ghrelin has extended our understanding of how growth is controlled and has shown that the stomach is an impoant component of this system.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "General physiology",
     "keyPoints": [
-      "CaExocytosis is a calcium dependent process where in the cellular contents are moved out of the cell in the form of vesicles (Cell Vomiting)"
+      "Ghrelin is structurally related to motilin and, together, they represent a novel family of gut-brain regulatory peptides.",
+      "The study of ghrelin has extended our understanding of how growth is controlled and has shown that the stomach is an impoant component of this system."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2695",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "nsaids_gout_and_rheumatoid_ahritis",
+  "topicName": "NSAIDs, Gout and Rheumatoid Ahritis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Individuals with alcoholic cirrhosis of liver may develop severe hepatotoxicity after doses of acetaminophen that are not toxic to individuals with normal liver function. This increased sensitivity to acetaminophen's toxicity is due to:",
+  "options": [
+    "Decrease availability of acetaldehyde dehydrogenase",
+    "Decreased hepatocellular stores of glutathione",
+    "Decreased activity of Cytochrome P450 enzymes",
+    "Increased liver blood flow"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "When a toxic amount of acetaminophen is ingested, the first two processes are overwhelmed and more acetaminophen is metabolized by the cytochrome P450 system to a hepatotoxic metabolite (N-acetyl-p-benzoquinoneimine, NAPQI). In therapeutic acetaminophen ingestions, the liver generates glutathione, which detoxifies NAPQI. However, in overdose, the glutathione is depleted, leaving the metabolite to produce toxicity. The antidote for acetaminophen toxicity, N-acetylcysteine (NAC), initially works as a glutathione precursor and glutathione substitute and assists with sulfation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "NSAIDs, Gout and Rheumatoid Ahritis",
+    "keyPoints": [
+      "In therapeutic acetaminophen ingestions, the liver generates glutathione, which detoxifies NAPQI.",
+      "However, in overdose, the glutathione is depleted, leaving the metabolite to produce toxicity.",
+      "The antidote for acetaminophen toxicity, N-acetylcysteine (NAC), initially works as a glutathione precursor and glutathione substitute and assists with sulfation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8548",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Choose the best Lab value for a patient with central diabetes insipidus",
+  "options": [
+    "Urinary Osmolality - 50, Serum Osmolality - 300",
+    "Urinary Osmolality - 500, Serum Osmolality - 260",
+    "Urinary Osmolality - 50, Serum Osmolality - 260",
+    "Urinary Osmolality - 500, Serum Osmolality - 100"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Diabetes insipidus is the reverse of SIADH, here the ADH level is decreased which leads to excessive water loss from the kidney resulting in hypertonic plasma associated with dilute urine. It can be - Central → (due to impaired secretion of ADH from the neurohypophysis) - Nephrogenic → (due to renal insensitivity or nonresponsiveness to ADH). In both circumstances. the serum osnzolality is increased with inappropriately low urine osmolalitv. The two may be distinguished, however, by the response to either exogenous or endogenous vasopressin. In neurogenic (central) DI, - ADH levels are 100, and the kidney rapidly acts to conserve water once exogenous ADH is administered.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Diabetes insipidus is the reverse of SIADH, here the ADH level is decreased which leads to excessive water loss from the kidney resulting in hypertonic plasma associated with dilute urine.",
+      "It can be - Central → (due to impaired secretion of ADH from the neurohypophysis) - Nephrogenic → (due to renal insensitivity or nonresponsiveness to ADH).",
+      "the serum osnzolality is increased with inappropriately low urine osmolalitv."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1202",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You are the physician on call for the extracorporeal membrane oxygenation (ECMO) service. There are 5 calls today, but only one machine and one technologist available. Which of the following patients is the most appropriate recipient of this service?",
+  "options": [
+    "A 1-day-old, full-term, anencephalic 4-kg boy suffering from meconium aspiration syndrome and hypoxia",
+    "A 75-year-old man with Alzheimer disease, severe pneumonia, and elevated pulmonary aerial pressure",
+    "A 5-year-old girl with rhabdomyosarcoma metastatic to the lungs",
+    "A 3-day-old boy preoperative for a congenital diaphragmatic hernia"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ECMO is a form of cardiopulmonary suppo that is useful in the setting of potentially reversible pulmonary or cardiac disease. Treatment of meconium aspiration syndrome, sepsis, pneumonia, and congenital diaphragmatic hernia (pre- or postoperatively) are thus appropriate uses. The technique is also applicable in some circumstances as a bridge to cardiac or lung transplantation since the outlook for survival is quite good if the child can be maintained in a good physiological state until donor organs are available. Hypoplastic lungs do not have enough surface area to perform adequate gas exchange and are unlikely to mature to a point where they can sustain life. Babies with hypoplastic lungs will be bypass-dependent for life and consequently are not candidates for institution of ECMO therapy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "ECMO is a form of cardiopulmonary suppo that is useful in the setting of potentially reversible pulmonary or cardiac disease.",
+      "Treatment of meconium aspiration syndrome, sepsis, pneumonia, and congenital diaphragmatic hernia (pre- or postoperatively) are thus appropriate uses.",
+      "Hypoplastic lungs do not have enough surface area to perform adequate gas exchange and are unlikely to mature to a point where they can sustain life."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

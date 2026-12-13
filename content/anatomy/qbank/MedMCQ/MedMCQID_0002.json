@@ -1,36 +1,39 @@
 {
   "qid": "MedMCQID_ANATOMY_0002",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2019,
   "subjectId": "anatomy",
-  "topicId": "anatomy_high_yield",
-  "topicName": "Anatomy High-Yield",
-  "repeatTags": [],
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
+  "repeatTags": [
+    "AIIMS May 2019"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "The cells which will proliferate from top to bottom of villi are:",
+  "stem": "Lesion of the marked structure affects all EXCEPT (AIIMS May 2019)",
   "options": [
-    "Chief cells",
-    "Goblet cells",
-    "Paneth cells",
-    "Parietal cells"
+    "Superior rectus",
+    "Superior oblique",
+    "Inferior oblique",
+    "Medial rectus"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Paneth cells or zymogen cells are found only in the deeper parts of the intestinal crypts. They contain prominent eosinophilic secretory granules. They also contain high amount of zinc. They are known to produce lysozyme, defensins and TNF alpha that destroy bacteria. They exceptionally migrate towards the base of the crypts of Lieberkuhn instead of going toward the villi",
+  "explanationSummary": "Nerve pointed in diagram is oculomotor nerve (cranial nerve III) Extrinsic muscles of the eyeball are innervated by 3 cranial nerves. 3 | lateral rectus innervated by 6th cranial nerve Superior oblique by 4th cranial nerve Remaining muscles by 3rd cranial nerve. Among these 3 cranial nerves, oculomotor nerve is most medial, trochlear is most lateral & abducens pierces dura mater b/w these two at base of cranial cavity. MUSCLE OF EYE ACTION SUPERIOR RECTUS ELEVATION, ADDUCTION, MEDIAL ROTATION OF EYE BALL. LEVATOR PALPEBRAE SUPERIORIS ELEVATION OF UPPER EYELID MEDIAL RECTUS ADDUCTION OF EYEBALL. INFERIOR RECTUS DEPRESSION, ADDUCTION, LATERAL ROTATION OF EYEBALL.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Paneth cells or zymogen cells are found only in the deeper parts of the intestinal crypts.",
-      "They contain prominent eosinophilic secretory granules.",
-      "They also contain high amount of zinc."
+      "Nerve pointed in diagram is oculomotor nerve (cranial nerve III) Extrinsic muscles of the eyeball are innervated by 3 cranial nerves.",
+      "3 | lateral rectus innervated by 6th cranial nerve Superior oblique by 4th cranial nerve Remaining muscles by 3rd cranial nerve.",
+      "Among these 3 cranial nerves, oculomotor nerve is most medial, trochlear is most lateral & abducens pierces dura mater b/w these two at base of cranial cavity."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

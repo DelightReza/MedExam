@@ -2,37 +2,36 @@
   "qid": "MedMCQID_OBGYN_0015",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The following is used in which procedure in gynecology?",
+  "stem": "18 year old female presents with an ovarian mass, her serum bio marker are found to be normal except for LDH, which is found to be elevated. The most likely diagnosis is:",
   "options": [
-    "Pap smear",
-    "Endometrial Biopsy",
-    "Cervical Biopsy",
-    "Vulval Biopsy"
+    "Dysgerminoma",
+    "Endodermal sinus tumor",
+    "Malignant terratoma",
+    "Mucinous cystadeno carcinoma"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The image shown in question is of Ayre's spatula which is used in papsmear Sensitivity of the cervical cytology for the detection of CIN 2 or 3 ranged from 47% to 62% Errors occurred because of - Poor fixation on the glass slide, leading to air drying - Smear were thick and obscured by vaginal discharge, blood, or mucus. Liquid - based Cytology Liquid samples are processed to provide a uniform, thin layer of cervical cells without debris on a glass slide & this eliminates air drying. The cell sample is collected with an endocervical brush used in combination with a plastic spatula or with a plastic broom. The sample is rinsed in a l containing liquid alcohol-based preservative. Hence 80% to 90% of the cells are retrieved The cells are retrieved from the l by passing the liquid through a filter.",
+  "explanationSummary": "NOTE :- * Young girls with - Germ cell tumor Ovarian mass * Old women with - Epithelial serous tumor Ovarian mass Biomarkers Dysgerminoma | LDH, | placental alkaline Po4 Endodermal sinus tumor a feto protein and antitrypsin",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Liquid - based Cytology Liquid samples are processed to provide a uniform, thin layer of cervical cells without debris on a glass slide & this eliminates air drying.",
-      "The cell sample is collected with an endocervical brush used in combination with a plastic spatula or with a plastic broom.",
-      "The sample is rinsed in a l containing liquid alcohol-based preservative."
+      "Key answer: Dysgerminoma"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

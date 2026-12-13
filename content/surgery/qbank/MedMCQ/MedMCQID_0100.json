@@ -2,35 +2,37 @@
   "qid": "MedMCQID_SURGERY_0100",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a school bus accident, which of the following victim you will attend first?",
+  "stem": "A person met with road traffic accident and came to casualty with contusion on anterior chest wall with Pulse rate-90/minute, BP-120/80 mm Hg, respiratory rate-16/minute. Normal hea sounds are heard but breath sounds were decreased on the left side and trachea was deted towards right. Which of the following is the first line management?",
   "options": [
-    "A child with Airway obstruction",
-    "A child with shock",
-    "A child with flail chest",
-    "A child with Severe head injury"
+    "Needle thoracostomy",
+    "Pericardiocentesis",
+    "Chest tube inseion and drainage",
+    "Immediate exploratory thoracotomy"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Initial assessment, also termed the primary survey, follows the mnemonic ABCDE: Airway and cervical spine protection, Breathing, Circulation, Disability or neurologic condition, Exposure and environmental control.",
+  "explanationSummary": "Answer- C. Chest tube inseion and drainageThis case is a classical description of post RM traumutic pneumothorax of left hemithorax, with decreased breath sound and trachea shifted to the right. Presence of hea sounds indicstes absence of cardiac tamponade. Tension pneumothoro-r is ruled out, as the patient is not having hypotension (BP-120/80 mm Hg). So the first line management is chest tube inseion and drainage.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: A child with Airway obstruction"
+      "Chest tube inseion and drainageThis case is a classical description of post RM traumutic pneumothorax of left hemithorax, with decreased breath sound and trachea shifted to the right.",
+      "Presence of hea sounds indicstes absence of cardiac tamponade.",
+      "Tension pneumothoro-r is ruled out, as the patient is not having hypotension (BP-120/80 mm Hg)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

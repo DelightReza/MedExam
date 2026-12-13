@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8362",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fixed PR interval with occasional dropped beats in 2:1, 3:1 or 4:1 pattern with wide QRS complex is seen in:",
+  "options": [
+    "Wenckebach",
+    "Mobitz type II",
+    "WPW syndrome with reentrant tachycardia",
+    "Complete hea block with atrial fibrillation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Type 1 Second-degree AV block, (Mobitz Type I) Wenckebach periodicity characterized by progressive prolongation of the PR interval followed by a blocked P wave (i.e., a 'dropped' QRS complex). After the dropped QRS complex, the PR interval resets and the cycle repeats. Mobitz II hea block is characterized intermittently nonconducted P waves not preceded by PR prolongation and not followed by PR shoening. Ref: Harrison, Edition 18, Page -1871",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Type 1 Second-degree AV block, (Mobitz Type I) Wenckebach periodicity characterized by progressive prolongation of the PR interval followed by a blocked P wave (i.e., a 'dropped' QRS complex).",
+      "After the dropped QRS complex, the PR interval resets and the cycle repeats.",
+      "Mobitz II hea block is characterized intermittently nonconducted P waves not preceded by PR prolongation and not followed by PR shoening."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

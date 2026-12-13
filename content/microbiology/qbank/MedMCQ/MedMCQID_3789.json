@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_3789",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "bacterial_treatment",
+  "topicName": "Bacterial Treatment",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient is kept on ceftriaxone and amikacin, ESBL Klebsiella infection is detected . What will you do next?",
+  "options": [
+    "Continue with same antibiotic but in higher dose",
+    "Change ceftriaxone and add ceftazidime",
+    "Sta imipenem in place of ceftriaxone",
+    "Remove Amikacin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "1. b-lactamase enzymes are capable of hydrolysing the b-lactam rings (the active site) of b-lactam antibiotics; thereby deactivating their antibacterial propeies. ESBL is a Class A b-lactamase enzyme. 2. ESBL (Extended spectrum beta lactamases) are resistant to all Penicillin and 1st/2nd/3rd cephalosporin and monobactam. 3. But do not affect cephamycins (e.g., cefoxitin and cefotetan) or carbapenems (e.g., meropenem or imipenem).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Bacterial Treatment",
+    "keyPoints": [
+      "b-lactamase enzymes are capable of hydrolysing the b-lactam rings (the active site) of b-lactam antibiotics; thereby deactivating their antibacterial propeies.",
+      "ESBL is a Class A b-lactamase enzyme.",
+      "ESBL (Extended spectrum beta lactamases) are resistant to all Penicillin and 1st/2nd/3rd cephalosporin and monobactam."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

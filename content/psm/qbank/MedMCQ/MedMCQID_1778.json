@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1778",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following variables is measure on ordinal scale -",
+  "options": [
+    "Type of anemia",
+    "Severity of anemia",
+    "Hemoglobin",
+    "Serum ferritin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "severity of anemia When data is ranked e.g. mild, moderate, severe --) ordinal scale is used. Therefore severity of anemia is measured on ordinal scale. Type of anemia can be divided into qualitative categories (Macrocytic/microcytic, hemolytic/non-hemolytic) --> Nominal scale is used. Serum ferritin and hemoglobin are quantiative variables with a possible absolute zero value Ratio scale is used.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "severity of anemia When data is ranked e.g.",
+      "mild, moderate, severe --) ordinal scale is used.",
+      "Therefore severity of anemia is measured on ordinal scale."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

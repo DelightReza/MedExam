@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_5971",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "stomach_duodenum",
+  "topicName": "Stomach & Duodenum",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An elderly patient delayed seeking medical attention for his early satiety and weight loss because he attributed these changes to aging. When he underwent upper endoscopy a large mass was seen in the stomach. Which statement is TRUE regarding gastric carcinoma?",
+  "options": [
+    "During resection, it is safe to leave cancer at the cut edges.",
+    "The incidence is increased in patients with gastric ulcer disease.",
+    "Draining lymph nodes should not be removed.",
+    "It is caused by diverticulitis."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "There is an increased incidence of gastric cancer in patients with gastric ulcer disease. The overall 5-year survival is 12%, but it can be as high as 35% if the nodes are negative (and 7% if the nodes are involved). It is important that the cut edges are free of tumor otherwise the cancer will recur. Proximal lymph nodes should be removed from the stomach. The extent of lymph node dissection remains controversial. Extended D2 lymph nodes dissections are performed in Japan and demonstrate improved survival. These results have not been replicated in the West.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Stomach & Duodenum",
+    "keyPoints": [
+      "There is an increased incidence of gastric cancer in patients with gastric ulcer disease.",
+      "The overall 5-year survival is 12%, but it can be as high as 35% if the nodes are negative (and 7% if the nodes are involved).",
+      "It is important that the cut edges are free of tumor otherwise the cancer will recur."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

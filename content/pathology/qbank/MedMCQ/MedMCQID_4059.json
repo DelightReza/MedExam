@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4059",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Both antibody-dependent and independent complement pathway converge at which complement component ?",
+  "options": [
+    "C3",
+    "C5",
+    "C1a",
+    "C8"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "All three pathways of complement activation lead to the formation of an active enzyme called the C3 convease, which splits C3 into two functionally distinct fragments, C3a and C3b. C3a is released, and C3b becomes covalently attached to the cell or molecule where complement is being activated. More C3b then binds to the previously generated fragments to form C5 convease, which cleaves C5 to release C5a and leave C5b attached to the cell surface. C5b binds the late components (C6C9), culminating in the formation of the membrane attack complex (MAC, composed of multiple C9 molecules). The terminal pathway that is common to all pathways of the complement system leads to the membrane attack complex and consists of factors C5, C6, C7, C8 and C9 (C5b6789). Reference: Robbins and Cotran Pathologic Basis of Disease; 9th edition;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "All three pathways of complement activation lead to the formation of an active enzyme called the C3 convease, which splits C3 into two functionally distinct fragments, C3a and C3b.",
+      "C3a is released, and C3b becomes covalently attached to the cell or molecule where complement is being activated.",
+      "More C3b then binds to the previously generated fragments to form C5 convease, which cleaves C5 to release C5a and leave C5b attached to the cell surface."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

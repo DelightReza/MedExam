@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5644",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "immunity",
+  "topicName": "Immunity",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "CD4 is associated with HLA?",
+  "options": [
+    "HLA 1",
+    "HLA 2",
+    "HLA 3",
+    "All of them"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "HLA 2 * MHC-II recognizes exogenous antigen (extracellular microbes, soluble proteins) and present it to CD4 helper T cells (MHC-II restricted).* MHC class I present antigen to cytotoxic CD-8 T cells (MHC-I restricted).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunity",
+    "keyPoints": [
+      "Key answer: HLA 2"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

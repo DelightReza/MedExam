@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5876",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is not true regarding Gleason grading and scoring?",
+  "options": [
+    "It is used in prostate cancer",
+    "Prostate specific antigen has score of 3",
+    "It has score from 2 to 10",
+    "It is a prognostic scoring system"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "It is pathological scoring system based on tumor morphology. Doesn't include PSA values",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "It is pathological scoring system based on tumor morphology.",
+      "Doesn't include PSA values"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

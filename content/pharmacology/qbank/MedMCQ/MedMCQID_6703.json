@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6703",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "asthma",
+  "topicName": "Asthma",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which drug can exacerbate asthma secondary to irreversible nonselective inhibition of cyclooxygenase pathway?",
+  "options": [
+    "Aspirin",
+    "Ibuprofen",
+    "Ketorolac",
+    "Celecoxib"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Aspirin * Aspirin inhibits COX irreversibly by acetylating one of its serine residues; return of COX activity depends on synthesis of fresh enzyme (not on the pharmacokinetic clearance of the drug). On the other hand, Other NSAIDs are competitive and reversible inhibitors of COX, return of activity depends on their dissociation from the enzyme which in turn is governed by the pharmakokinetic clearance from the body.Aspirin Induced Asthma* The disorder is thought to be caused by an anomaly in the arachidonic acid metabolizing cascade which leads to increased production of proinflammatory cysteinyl leukotrienes, a series of chemicals involved in the body's inflammatory response.* When medications like NSAIDs or aspirin block the COX-1 enzyme, production of thromboxane and some anti-inflammatory prostaglandins is decreased, and in patients w…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Asthma",
+    "keyPoints": [
+      "Aspirin * Aspirin inhibits COX irreversibly by acetylating one of its serine residues; return of COX activity depends on synthesis of fresh enzyme (not on the pharmacokinetic clearance of the drug)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

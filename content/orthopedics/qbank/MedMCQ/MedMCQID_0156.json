@@ -2,35 +2,36 @@
   "qid": "MedMCQID_ORTHOPEDICS_0156",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "metabolic_disorders_leading_to_osteosclerosis",
-  "topicName": "Metabolic Disorders Leading to Osteosclerosis",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A 3 year male presented with progressive anemia, hepatosplenomegaly and osteomyelitis of jaw with pathological fracture, x-ray shows chalky white deposits on bone, probable diagnosis is",
+  "stem": "Which statement is not true about Perthes disease?",
   "options": [
-    "osteopetrosis",
-    "osteopoikilocytosis",
-    "alkaptonuria",
-    "myositis- ossificans progressiva"
+    "It is characterized by avascular necrosis",
+    "More common in males",
+    "The bone age is same as that of the chronological age",
+    "All are true"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "osteopetrosis Osteopetrosis (also known as Marble bone disease, Albers- Schonberg disease)Defect is in bone resorption due to abnormal function of osteoclasts.Defective bone resorption results in uniformly thickened dense bones, often without distinction between cortical and cancellous regions. The bones are dense but brittle therefore known as marble bone disease.Inheritance is both AD & AR*.The AR form dies early in the life.The AD form is of milder variety.Clinical features in osteopetrosis are caused byan increased tendency to fractures and osteomyelitis.Encroachment of the marrow space leading to anaemia and extramedullary hematopiesis- hepato splenomegaly & cranial nerve compression.",
+  "explanationSummary": "The bone age is same as that of the chronological ageThe bone age is typically lower than the chronological age by 1-3 years.Since the blood supply of the femoral capital epiphysis is affected, it is characterized by avascular necrosis and disordered enchondral ossification of the primary and secondary centers of ossification.Salient clinical features of Perthes disease:* Typically affects boys aged 4-8 years* Proximal thigh atrophy* Muscle spasm* Short Stature (Altered longitudinal growth of proximal femur)* Limitation of abduction and internal rotation* Antalgic gait* When the hip is flexed it may go into obligatory external rotation called Catterall sign.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Metabolic Disorders Leading to Osteosclerosis",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "Key answer: osteopetrosis"
+      "Key answer: The bone age is same as that of the chronological age"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

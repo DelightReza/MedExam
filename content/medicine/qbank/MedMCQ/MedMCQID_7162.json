@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7162",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ABG analysis of a patient on ventilator,shows decreased pCO2, normal pO2, pH 7.5; diagnosis is:",
+  "options": [
+    "Respiratory acidosis",
+    "Metabolic alkalosis",
+    "Resp alkalosis",
+    "Metabolic acidosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is C (Respiratory akalosis) : There is alkalosis (pH = 7.5) and CO2 is low (alkalosis). Change in CO2 is inkeeping with change in pH and thus the primary cause is respiratory. The acid base disturbance is thus primary respiratory alkalosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is C (Respiratory akalosis) : There is alkalosis (pH = 7.5) and CO2 is low (alkalosis).",
+      "Change in CO2 is inkeeping with change in pH and thus the primary cause is respiratory.",
+      "The acid base disturbance is thus primary respiratory alkalosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,32 +2,35 @@
   "qid": "MedMCQID_FORENSIC_0023",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
   "topicId": "forensic_high_yield",
   "topicName": "Forensic High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "IPC section dealing with illegal aboion with woman consent?",
+  "stem": "A 14 years old rape victim with 22 weeks of gestation coming to hospital. All of the following can be done except:",
   "options": [
-    "310",
-    "312",
-    "313",
-    "314"
+    "Male doctor can examine her with female attendant",
+    "Gynecologist can abo the fetus upon the patient request",
+    "No need to collect vaginal swab",
+    "UPT not required"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. 312'Indian Penal Code (IPC) Sections 312 (causing miscarriage), 315 (act done with intent to prevent child being born alive or to cause to die after bih), 316 (causing death of quick unborn child by oct amount to culpable homicide) and Sections 3 and 4 of the Medical Termination of Pregnancy (MTP) Act I971 for performing MTP without license and without taking medical advice.'",
+  "explanationSummary": "Gynecologist can abo the fetus upon the patient requestConsent of woman is required before conducting aboion. Written consent of guardian is required if the woman is a minor (<18 years) or mentally ill person. In the question, age of patient is 14 years only, so the consent of the guardian is required for termination. Termination is permitted upto 20 weeks of pregnancy only. So, gynecologist cannot abo the fetus upon the patient request.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Forensic High-Yield",
     "keyPoints": [
-      "Key answer: 312"
+      "Gynecologist can abo the fetus upon the patient requestConsent of woman is required before conducting aboion.",
+      "Written consent of guardian is required if the woman is a minor (<18 years) or mentally ill person.",
+      "In the question, age of patient is 14 years only, so the consent of the guardian is required for termination."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

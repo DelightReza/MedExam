@@ -2,10 +2,10 @@
   "qid": "MedMCQID_MICROBIOLOGY_0057",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Phase-contrast microscopy is based on the principle of:",
+  "stem": "Diagnosis of CI. Difficile infection is made by which of the following methods?",
   "options": [
-    "Different refractive indices of object",
-    "Different reflective indices of object",
-    "Light scattering",
-    "Light attenuation"
+    "Toxin gene detection by polymerase chain reaction (PCR)",
+    "Culture",
+    "Enzyme - linked immunosorbent assay (ELISA)",
+    "Nagler's reaction"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Phase-contrast microscopy takes advantage of minute refractive index differences within cellular components and between unstained cells and their surrounding aqueous medium to produce contrast in these and similar transparent specimens.",
+  "explanationSummary": "Clostridium difficile is difficult to culture. The best method for its diagnosis is PCR for tox gene. Nagler's reaction is done for Cl. Perfringens. It is a neutralizaton reaction.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Key answer: Different refractive indices of object"
+      "Clostridium difficile is difficult to culture.",
+      "The best method for its diagnosis is PCR for tox gene.",
+      "Nagler's reaction is done for Cl."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

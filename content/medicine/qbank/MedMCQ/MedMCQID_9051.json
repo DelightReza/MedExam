@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9051",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30 year old female presented with eclampsia. After 3 hours of admission she is complaining of palpitations for which ECG was performed. Vitals are stable. What is the next best management?",
+  "options": [
+    "DC shock",
+    "MgSO4",
+    "Amiodarone",
+    "Adenosine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Vitals are stable.ECG of patient shows: Broad QRS Complex tachycardia (QRS > 160msec) . HR [?] 300/min Amplitude of every QRS is variable. Dx: Torsades de pointes --> Type of Polymorphic ventricular tachycardia --> due to prolongation of QT Trigger -Vomiting, hypokalemia. Tachyarrhythmia management: In unstable patient --> Cardioversion In stable patient --> Mg SO4. -Amiodarone: monomorphic VT -Adenosine: AVN",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "Vitals are stable.ECG of patient shows: Broad QRS Complex tachycardia (QRS > 160msec) .",
+      "HR [?] 300/min Amplitude of every QRS is variable.",
+      "Dx: Torsades de pointes --> Type of Polymorphic ventricular tachycardia --> due to prolongation of QT Trigger -Vomiting, hypokalemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

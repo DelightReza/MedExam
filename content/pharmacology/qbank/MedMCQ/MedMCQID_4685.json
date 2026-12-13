@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4685",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "At 12 h after IV administration of a bolus dose, the plasma level of a drug is 3 mg/L. If the Vd=10 L and the elimination half-life = 6 h, what was the dose administered?",
+  "options": [
+    "120 mg",
+    "180 mg",
+    "240 mg",
+    "480 mg"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "At 12 h after IV injection (which corresponds to two half-lives of the drug), the plasma level is 3mg/L. Extrapolating back to zero time, by \"doubling\" plasma level for each half-life, results in an initial plasma level at zero time (C0)=3x2x2mg/L=12mg/L.Doseinjected=Vd xC0=10Lx12mg/L=120mg",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "At 12 h after IV injection (which corresponds to two half-lives of the drug), the plasma level is 3mg/L.",
+      "Extrapolating back to zero time, by \"doubling\" plasma level for each half-life, results in an initial plasma level at zero time (C0)=3x2x2mg/L=12mg/L.Doseinjected=Vd xC0=10Lx12mg/L=120mg"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3686",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "sensitivity_specificity_ppv_npv",
+  "topicName": "Sensitivity, Specificity, PPV, NPV",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A diagnostic test for a paicular disease has a sensitivity of 0.90 and a specificity of 0.90. A single test is applied to each subject in the population in which the diseased population is 10%. What is the probability that a person positive to this test, has the disease?",
+  "options": [
+    "90%",
+    "81%",
+    "50%",
+    "91%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "BAYES' THEORM In the given question, Sensitivity=0.90=90% Specificity=0.90=90% Prevalence=10% PPV = (Sensitivity*Prevalence)/ + * 100 Thus, PPV=90*10/ + *100 = 50%(0.50)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sensitivity, Specificity, PPV, NPV",
+    "keyPoints": [
+      "BAYES' THEORM In the given question, Sensitivity=0.90=90% Specificity=0.90=90% Prevalence=10% PPV = (Sensitivity*Prevalence)/ + * 100 Thus, PPV=90*10/ + *100 = 50%(0.50)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

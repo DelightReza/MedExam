@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3974",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "beta_oxidation_of_fatty_acids",
+  "topicName": "Beta oxidation of fatty acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In beta oxidation of palmitic acid if final product is acetoacetate then net gain of ATP is:",
+  "options": [
+    "21",
+    "26",
+    "106",
+    "129"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Palmitic acid (16 carbons) For Palmitic acid complete oxidation, we require 7 beta oxidation cycles and 8 rounds of kreb cycle from 8 acetyl CoAs 1 beta oxidation cycle produce 4 ATP One kreb cycle from 1 Acetyl CoA produce 10 ATP after ETC. So Total ATP from complete oxidation of Palmitic Acid under normal conditions 7 x4 = 28 (beta oxidation) 8x10=80 (kreb cycle + ETC) Total 108 ATP 2 ATP require for fatty acid activation Net ATP =108-2 = 106 But the question asks about if all acetyl-CoA produced from beta oxidation is conveed to acetoacetate instead of undergoing TCA cycle then what will be ATP yield? If the final product is acetoacetate, then it will not be used in kreb cycle so 80 ATP from Kreb cycle will not be formed. Instead the acetaoacetate will form ketone bodies.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Beta oxidation of fatty acids",
+    "keyPoints": [
+      "If the final product is acetoacetate, then it will not be used in kreb cycle so 80 ATP from Kreb cycle will not be formed.",
+      "Instead the acetaoacetate will form ketone bodies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

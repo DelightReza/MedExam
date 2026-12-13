@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5112",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A noncompetitive inhibitor of an enzyme does which of the following?",
+  "options": [
+    "Decreased Vmax",
+    "Increased Vmax",
+    "Decreased Km and decreases Vmax",
+    "Increases Km and increases Vmax"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Decreased VmaxIn Contrast to competitive inhibitors, noncompetitive inhibitors are not structural analogues of the substrate. Consequently, noncompetitive inhibitors bind to enzymes in locations remote from the active site. For this reason, the degree of inhibition is based solely upon the concentration of inhibitor and increasing the substrate concentrations do not compete with or change the inhibition. Therefore, unlike the increase in Km seen with competitive inhibition, in noncompetitive inhibition V max decreases while Km usually remains the same. While competitive inhibitors can be overcome at sufficiently high concentration of substrate, noncompetitive inhibition is irreversible.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "Decreased VmaxIn Contrast to competitive inhibitors, noncompetitive inhibitors are not structural analogues of the substrate.",
+      "Consequently, noncompetitive inhibitors bind to enzymes in locations remote from the active site.",
+      "For this reason, the degree of inhibition is based solely upon the concentration of inhibitor and increasing the substrate concentrations do not compete with or change the inhibition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

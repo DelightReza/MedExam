@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0953",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Release of synaptic transmitter by exocytosis would be blocked most effectively by preventing the:",
+  "options": [
+    "Propagation of the action potential into the nerve terminal membrane",
+    "Depolarization of the nerve terminal membrane",
+    "Flow of Na+ into the nerve terminal membrane",
+    "Flow of Ca2+ into the nerve terminal membrane"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Preventing the flow of Ca2+ into the cell would prevent the release of transmitter, because Ca2+ initiates the intracellular events leading to the docking of the vesicle to its binding site on the active zone. Although Ca2+ normally enters the cell through voltage-operated channels that are opened by the depolarization of the nerve terminal that occurs as the action potential propagates along the nerve axon, release of transmitter will not occur if Ca2+ does not enter the nerve terminal. The flow of Na+ into the nerve terminal would depolarize the membrane and open Ca2+ channels, leading to Ca2+ entry and exocytosis. However, Na+ entry does not directly stimulate exocytosis. K+ does not affect the nerve terminal membrane.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The flow of Na+ into the nerve terminal would depolarize the membrane and open Ca2+ channels, leading to Ca2+ entry and exocytosis.",
+      "However, Na+ entry does not directly stimulate exocytosis.",
+      "K+ does not affect the nerve terminal membrane."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

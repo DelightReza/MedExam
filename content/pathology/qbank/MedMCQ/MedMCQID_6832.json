@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6832",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood_vessels",
+  "topicName": "Blood Vessels",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An experiment studies early atheroma development. Lipid streaks on arterial walls are examined microscopically and biochemically to determine their cellular and chemical constituents and the factors promoting their formation. Early lesions show increased attachment of monocytes to the endothelium. The monocytes migrate subendothelially and become macrophages; these macrophages transform themselves into foam cells. Which of the following substances is most likely to be responsible for the transformation of macrophages?",
+  "options": [
+    "reactive protein",
+    "Homocysteine",
+    "Lp(a)",
+    "Oxidized LDL"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Oxidized LDL can be taken up by a special \"scavenger\" pathway in macrophages; it also promotes monocyte chemotaxis and adherence. Macrophages taking up the lipid become foam cells that begin to form the fatty streak. Smoking, diabetes mellitus, and hypertension all promote free radical formation, and free radicals increase the degradation of LDL to its oxidized form. About one-third of LDL is degraded to the oxidized form; a higher LDL level increases the amount of oxidized LDL available for uptake into macrophages. C-reactive protein is a marker for inflammation, which can increase with more active atheroma and thrombus formation and predicts a greater likelihood of acute coronary syndromes. Increased homocysteine levels promote atherogenesis through endothelial dysfunction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood Vessels",
+    "keyPoints": [
+      "Oxidized LDL can be taken up by a special \"scavenger\" pathway in macrophages; it also promotes monocyte chemotaxis and adherence.",
+      "Macrophages taking up the lipid become foam cells that begin to form the fatty streak.",
+      "Smoking, diabetes mellitus, and hypertension all promote free radical formation, and free radicals increase the degradation of LDL to its oxidized form."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

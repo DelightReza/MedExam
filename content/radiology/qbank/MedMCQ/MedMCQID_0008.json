@@ -1,38 +1,41 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0008",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2016,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
-  "repeatTags": [],
-  "format": "ONE_LINER",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [
+    "AIIMS 2016"
+  ],
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Decay of enamel following radiotherapy is initiated due to:",
+  "stem": "A 30-year-old Primigravida c/o vaginal bleeding, pain in abdomen & vomiting. Uterus is enlarged, soft, nontender. Based on the USG most likely diagnosis is:(AIIMS 2016)",
   "options": [
-    "Decrease in salivary flow",
-    "Direct radiations contacting the enamel",
-    "Dessication of tooth structure",
-    "Hypocalcification and pitting of enamel"
+    "H. mole",
+    "Missed abortion",
+    "Blighted ovum",
+    "Ectopic pregnancy"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Radiation caries is a rampant form of dental decay that may occur in individuals who receive a course of radiotherapy that includes exposure of the salivary glands. Patients receiving radiation therapy to oral structures have increase in Streptococcus mutans, Lactobacillus, and Candida. Caries results from changes in the salivary glands and saliva, including reduced flow, decreased pH, reduced buffering capacity, increased viscosity, and altered flora. White and Pharoah, pg-22",
+  "explanationSummary": "H. moleSnowstorm signQ on USG. Seen in complete mole. In partial mole a gestational sac or fetal parts can be seen. MRI in modality of choiceQ for invasive mole or choriocarcinomaQ.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "Radiation caries is a rampant form of dental decay that may occur in individuals who receive a course of radiotherapy that includes exposure of the salivary glands.",
-      "Patients receiving radiation therapy to oral structures have increase in Streptococcus mutans, Lactobacillus, and Candida.",
-      "Caries results from changes in the salivary glands and saliva, including reduced flow, decreased pH, reduced buffering capacity, increased viscosity, and altered flora."
+      "moleSnowstorm signQ on USG.",
+      "In partial mole a gestational sac or fetal parts can be seen.",
+      "MRI in modality of choiceQ for invasive mole or choriocarcinomaQ."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

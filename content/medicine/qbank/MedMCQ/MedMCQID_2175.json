@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2175",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When you come across an unresponsive patient, the next step is:",
+  "options": [
+    "Shout and shake the patient",
+    "Check for carotid pulsations",
+    "Secure the airway",
+    "Start chest compressions"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Shouting and shaking is checking for responsiveness: The patient is already described as unresponsive, i.e., not responding to shouts or shakes. The next step in an unresponsive patient is to check for carotid pulsations; if not palpable, consider that the patient is in cardio-respiratory arrest and immediately initiate CPR. CPR is initiated as Circulation -> Airway -> Breathing (CAB), not ABC any longer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Shouting and shaking is checking for responsiveness: The patient is already described as unresponsive, i.e., not responding to shouts or shakes.",
+      "The next step in an unresponsive patient is to check for carotid pulsations; if not palpable, consider that the patient is in cardio-respiratory arrest and immediately initiate CPR.",
+      "CPR is initiated as Circulation -> Airway -> Breathing (CAB), not ABC any longer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

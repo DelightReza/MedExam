@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2480",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Lysosomes are thought to play an impoant role in which of the following processes?",
+  "options": [
+    "Class I MHC-restricted antigen presentation",
+    "Class II MHC-restricted antigen presentation",
+    "Immunoglobulin gene rearrangement",
+    "T cell receptor alpha chain rearrangement"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Class I and Class II MHC-restricted presentation of antigen by other cell types to T cells occurs by different mechanisms and serves different purposes. Class II presentation is used for exogenous, extracellular protein antigens. The following steps are involved in this process: internalization of the protein by endocytosis into endosomes, processing within lysosomes of protein into immunogenic peptides, fusion with vesicles containing class II MHC molecules, binding of the peptide to the class II MHC molecules, and then fusion of the vesicle to the cell membrane so that the antigen-class II complex is available for binding to T cells on the cell surface. Class I MHC-restricted antigen presentation is used for endogenous antigens, and the proteolytic process is thought to occur in the endoplasmic reticulum.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Class I and Class II MHC-restricted presentation of antigen by other cell types to T cells occurs by different mechanisms and serves different purposes.",
+      "Class II presentation is used for exogenous, extracellular protein antigens.",
+      "Class I MHC-restricted antigen presentation is used for endogenous antigens, and the proteolytic process is thought to occur in the endoplasmic reticulum."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

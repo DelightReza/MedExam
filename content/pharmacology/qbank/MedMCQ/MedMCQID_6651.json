@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6651",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "According to Fick's law of diffusion, paicle flux will decrease if there is an increase in the:",
+  "options": [
+    "Paicle's concentration difference across the membrane",
+    "Thickness of the Membrane",
+    "Area of the membrane",
+    "Temperature of the solution"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "According to Fick's law of diffusion, paicle flux is inversely propoional to the thickness of the membrane and directly propoional to the area of the membrane, the concentration difference across the membrane, and the diffusion coefficient. The diffusion coefficient depends on the physical propeies of the paicle and the membrane through which it is diffusing. In general, the larger the diameter of the paicle, the slower the rate of diffusion. Increasing temperature will increase the rate of diffusion. Ref: Katzung B.G. (2012). Chapter 1. Introduction. In B.G. Katzung, S.B. Masters, A.J. Trevor (Eds), Basic & Clinical Pharmacology, 12e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The diffusion coefficient depends on the physical propeies of the paicle and the membrane through which it is diffusing.",
+      "In general, the larger the diameter of the paicle, the slower the rate of diffusion.",
+      "Increasing temperature will increase the rate of diffusion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

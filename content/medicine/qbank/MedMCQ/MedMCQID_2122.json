@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2122",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "50 year old Dharma is admitted for chest discomfo. A right bundle branch block like pattern with ST elevations in right precordial leads, localised to V1 V2 and V3, in ECG is observed. There is no indication of an MI or RBBB in general. Which of the conditions could be a risk to his life?",
+  "options": [
+    "WPW syndrome",
+    "AV node reentrant tachycardia",
+    "Hyperkalemia",
+    "Brugada syndrome"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "RBBB like pattern with ST elevation in V1-3 is typically seen in brugada syndrome. It may sometimes leads to sudden cardiac death. Ref:Harrisons Principles of Internal Medicine, 18th Edition, Page 1838",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "RBBB like pattern with ST elevation in V1-3 is typically seen in brugada syndrome.",
+      "It may sometimes leads to sudden cardiac death.",
+      "Ref:Harrisons Principles of Internal Medicine, 18th Edition, Page 1838"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

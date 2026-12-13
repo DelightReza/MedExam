@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_2032",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Two plants grown in garden soil, one to express Growth Fluoro Protein (GFP) and other firefly luciferase. In dark, which of the following will be seen?",
+  "options": [
+    "Plant expressing GPF will glow",
+    "Plant expressing firefly luciferase will glow",
+    "Both the plants will glow",
+    "Both the plants will not glow"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Firefly luciferase is by far the most commonly used bioluminescent repoer. Firefly luciferase is slightly different from GFP, a photoprotein. Luciferase is a generic term for the class of oxidative enzymes used in bioluminescence and is distinct from a photoprotein. The green fluorescent protein (GFP) is a protein composed of 238 amino acid residues (26.9kDa) that exhibits bright green fluorescence when exposed to blue light. Photoproteins (GPF) don't require any special pigments, enzymes or chemicals to set it off. Once expressed, it simply needs mineral substrates to emit fluorescence. GFP was originally recruited from jellyfish. It has the same purpose as the luciferase enzyme in molecular biology, to mark the expression of select genes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Firefly luciferase is by far the most commonly used bioluminescent repoer.",
+      "Firefly luciferase is slightly different from GFP, a photoprotein.",
+      "Luciferase is a generic term for the class of oxidative enzymes used in bioluminescence and is distinct from a photoprotein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

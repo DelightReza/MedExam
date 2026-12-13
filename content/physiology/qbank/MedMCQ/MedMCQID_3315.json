@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3315",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "endocrine_system",
+  "topicName": "Endocrine System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a radioimmunoassay is properly conducted and the amount of radioactive hormone bound to antibody is low, what would this result indicate?",
+  "options": [
+    "Plasma levels of endogenous hormone are high",
+    "Plasma levels of endogenous hormone are low",
+    "More antibody is needed",
+    "Less radioactive hormone is needed"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In a radioimmunoassay, there is too little antibody to completely bind the radioactively tagged hormone and the hormone in the fluid (plasma) to be assayed. Thus, there is competition between the labeled and endogenous hormone for binding sites on the antibody. Consequently, if the amount of radioactive hormone bound to antibody is low, this finding would indicate that plasma levels of endogenous hormone are high",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrine System",
+    "keyPoints": [
+      "In a radioimmunoassay, there is too little antibody to completely bind the radioactively tagged hormone and the hormone in the fluid (plasma) to be assayed.",
+      "Thus, there is competition between the labeled and endogenous hormone for binding sites on the antibody.",
+      "Consequently, if the amount of radioactive hormone bound to antibody is low, this finding would indicate that plasma levels of endogenous hormone are high"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

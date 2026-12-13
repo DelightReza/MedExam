@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6660",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents to a clinic with complaints of a headache, fatigue. Lab data show serum sodium, 122 mEq/L; serum osmolality, 240 mOsm/L; urine osmolality, 455 mOsm/L. which condition best correlates with these data?",
+  "options": [
+    "Neurogenic diabetes insipidus",
+    "Nephrogenic diabetes insipidus",
+    "Diabetes mellitus",
+    "SIADH"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Hyponatremia, hypo-osmolality, and inappropriately concentrated urine are characteristic of SIADH. The syndrome results from excessive secretion of vasopressin. This could be due to ectopic tumor secretion of vasopressin, various central nervous system complications, or it could be drug induced. The increased vasopressin causes excessive water retention, resulting in dilutional hyponatremia and hypo-osmolality. Volume expansion inhibits the renin-angiotensin system. Plasma aldosterone therefore tends to be low, which paly explains the inappropriately concentrated urine. Ref - Harrison's principles of internal medicine 20e pg 2689",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Hyponatremia, hypo-osmolality, and inappropriately concentrated urine are characteristic of SIADH.",
+      "The syndrome results from excessive secretion of vasopressin.",
+      "This could be due to ectopic tumor secretion of vasopressin, various central nervous system complications, or it could be drug induced."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

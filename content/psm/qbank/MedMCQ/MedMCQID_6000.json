@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6000",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Median weight of 100 children was 12 kgs. The Standard Deviation was 3.Calculate the percentage coefficient of variance -",
+  "options": [
+    "25%",
+    "35%",
+    "45%",
+    "555"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "We cannot calculate coefficient of variance here, because value of mean has not been provided (value of median is given). Only in standard normal curve mean = median. But in that case both are '0' (In standard normal curve mean = median = mode = 0) I am clueless here. It you take, value of median as mean than the answer will be 25%. 3/12 x 100 = 25%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "We cannot calculate coefficient of variance here, because value of mean has not been provided (value of median is given).",
+      "Only in standard normal curve mean = median.",
+      "But in that case both are '0' (In standard normal curve mean = median = mode = 0) I am clueless here."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

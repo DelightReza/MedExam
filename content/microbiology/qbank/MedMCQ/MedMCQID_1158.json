@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1158",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the mechanism of action of cholera toxin in the small intestine?",
+  "options": [
+    "ADP-ribosylation of the G regulatory protein",
+    "Activation of guanylate cyclase",
+    "Inhibition of adenyl cyclase",
+    "Inhibition of protein synthesis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Cholera toxin is an example of A-B model of toxins. B subunit of the toxin binds to the enterocyte receptors, active toxin subunit A activates adenylate cyclase of the intestinal epithelial cells by ADP ribosylation of the Gs subunit of the G protein of intestinal cells. This prevents the G protein from being turned off, and result in excess production of cAMP. cAMP in turn act as a second messenger to activate protein kinase A, which intern activates the specific cell proteins that control secretion of electrolytes. Ref: Textbook of Pathology By V. Krishna, Page 178; Medical Microbiology By Fritz H. Kayse, Page 298; Microbiology and immunology By Monica Gandhi, Page 45",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Cholera toxin is an example of A-B model of toxins.",
+      "This prevents the G protein from being turned off, and result in excess production of cAMP.",
+      "cAMP in turn act as a second messenger to activate protein kinase A, which intern activates the specific cell proteins that control secretion of electrolytes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

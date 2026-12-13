@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3643",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A woman who suffers from frequent and severe migraine headaches has had five children, all of whom have experienced, beginning between the ages of 8 and 12, stroke-like episodes compounded with exercise intolerance and lactic acidosis. The father of the children does not suffer from migraines, nor is he exercise intolerant. A target of a mutation that can explain these findings is most likely which one of the following?",
+  "options": [
+    "Mitochondrial tRNA",
+    "Cytoplasmic tRNA",
+    "Cytochrome c",
+    "Pyruvate dehydrogenase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A summary of the electron transfer chain and oxidative phosphorylation inhibitors is presented in Table below.The children have all inherited a mixture of normal and defective mitochondria (mitochondria with mutations in their genome) from their mother and are experiencing MELAS (mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes). The degree to which the children express these symptoms is dependent on the segregation of normal and mutant mitochondria during embryogenesis (heteroplasmy). Eighty percent of MELAS mutations are caused by alteration in the mitochondrial tRNAleu, leading to improper translation of proteins from the mitochondrial genome.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "The degree to which the children express these symptoms is dependent on the segregation of normal and mutant mitochondria during embryogenesis (heteroplasmy).",
+      "Eighty percent of MELAS mutations are caused by alteration in the mitochondrial tRNAleu, leading to improper translation of proteins from the mitochondrial genome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

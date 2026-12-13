@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3788",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 2-month-old, breast-fed baby that was normal at bih begins to develop gastrointestinal problems and cirrhosis of the liver. Molecular analysis indicates a normal amount of galactose-1-phosphate uridyl transferase (GALT) mRNA, but no observable enzyme activity. Which of the following would be the best possible explanation for this?",
+  "options": [
+    "Gene deletion",
+    "Nonsense mutation",
+    "Premature transcription termination sequence in the DNA",
+    "Promoter mutation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A nonsense mutation is a mutation in the DNA that leads to a premature stop codon when the mRNA is being translated into protein. The mRNA would be transcribed correctly, but when the protein was being translated, it would be stopped prematurely, leading to a truncated protein. A gene deletion would result in either the absence of mRNA or mRNA of a different size, both of which would be apparent by Nohern blot analysis. A premature transcription termination sequence in the DNA might result in premature termination of the mRNA chain, leading to a diminished or absent message. A promoter mutation in the DNA, if it caused the gene in question to be less actively transcribed would result in a diminished amount of message.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "A nonsense mutation is a mutation in the DNA that leads to a premature stop codon when the mRNA is being translated into protein.",
+      "The mRNA would be transcribed correctly, but when the protein was being translated, it would be stopped prematurely, leading to a truncated protein.",
+      "A gene deletion would result in either the absence of mRNA or mRNA of a different size, both of which would be apparent by Nohern blot analysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

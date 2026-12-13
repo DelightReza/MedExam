@@ -2,38 +2,37 @@
   "qid": "MedMCQID_OBGYN_0162",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "miscellaneous_gynae",
-  "topicName": "Miscellaneous (Gynae)",
+  "topicId": "pregnancy_induced_hypeension",
+  "topicName": "Pregnancy induced Hypeension",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "What is monitored in a patient of Pre eclamsia ?",
+  "stem": "After delivery, a 28 year old pre ecclamptic primigra has a soft uterus with moderate-to-heavy bleeding. There is no laceration and there is PPH diagnosed due to uterine atony. Which of the following is the best management option?",
   "options": [
-    "Uric acid",
-    "Platlet count",
-    "LFT",
-    "All of the above"
+    "0.2-mg intramuscular (IM) ergonovine (Methergine)",
+    "20 units of IV oxytocin",
+    "10 units of oral oxytocin",
+    "250 mg prostaglandin F2-alpha orally"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "All of the abov Investigations in a case of Pre eclampsia* URINE for proteins/albumin. 24 hours urine protein* CBC: There is hemoconcentration so HB values are false elevated. Low platlets indicate HELLP syndrome* Sr uric acid: It is a biochemical marker of preeclampsia. Raised levels (>4.5 mg/dl) indicate renal involvement and also correlate with severity of preeclampsia, volume contraction and fetal jeopardy.* LFT: SGOT, SGPT, Bilirubin* RFT: Sr creatinine* Coagulation profile may be required in severe cases:i) BTii) CTiii) PT, APTTiv) Fibrinogen levelsv) FDP",
+  "explanationSummary": "Ergot derivatives should not be given in patients with hypeension since this is classically known to increase blood pressure. A high BP may provoke a post paum ecclampsia Oxytocin is not orally effective . Prostaglandin F2-alpha is given IM.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous (Gynae)",
+    "title": "Pregnancy induced Hypeension",
     "keyPoints": [
-      "All of the abov Investigations in a case of Pre eclampsia* URINE for proteins/albumin.",
-      "24 hours urine protein* CBC: There is hemoconcentration so HB values are false elevated.",
-      "Low platlets indicate HELLP syndrome* Sr uric acid: It is a biochemical marker of preeclampsia."
+      "Ergot derivatives should not be given in patients with hypeension since this is classically known to increase blood pressure.",
+      "A high BP may provoke a post paum ecclampsia Oxytocin is not orally effective .",
+      "Prostaglandin F2-alpha is given IM."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

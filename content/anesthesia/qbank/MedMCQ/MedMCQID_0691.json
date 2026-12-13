@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0691",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 20 year old G1P0 female at 40 weeks of gestation presents to labor room with rupture of membranes and early onset of labor. She is extremely anxious with peripheral i.v placement and begins to Hyperventilate. If allowed to continue hyperventilation, It will cause",
+  "options": [
+    "Decreased maternal arterial pH",
+    "Increased placental perfusion",
+    "Increased fetal arterial pH",
+    "Decreased maternal uterine artery flow"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Hyperventilation → CO2 washout →Low PaCO2 levels → Vasoconstriction → Reduced placental perfusion",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Hyperventilation → CO2 washout →Low PaCO2 levels → Vasoconstriction → Reduced placental perfusion"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0275",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statistics should be adjusted for age to allow comparisons -",
+  "options": [
+    "Age specific fertility rate",
+    "Crude mortality rate",
+    "Perinatal mortality rate",
+    "Infant mortality rate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Crude Mortality Rate (Crude Death Rate) is not a correct parameter to compare death rates of two populations since each population is likely to have different age compositions. Age adjustment or Age standardization is required to compare crude death rates from two different populations. Infant Mortality Rate; Perinatal Mortality rate; and Age Specific Fertility Rate all compare populations within a narrow/similar age range and hence these statistics do not require to be adjusted for age.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Crude Mortality Rate (Crude Death Rate) is not a correct parameter to compare death rates of two populations since each population is likely to have different age compositions.",
+      "Age adjustment or Age standardization is required to compare crude death rates from two different populations."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

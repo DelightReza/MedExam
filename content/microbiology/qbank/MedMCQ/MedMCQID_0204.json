@@ -1,38 +1,34 @@
 {
   "qid": "MedMCQID_MICROBIOLOGY_0204",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2020,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "lab_investigations",
-  "topicName": "Lab Investigations",
-  "repeatTags": [
-    "AIIMS Nov 2020"
-  ],
+  "topicId": "virology",
+  "topicName": "Virology",
+  "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In which of the following ways is CLED medium better than McConkey agar for UTI (AIIMS NOV. 2020)",
+  "stem": "Which of the following is associated with acute hemorrhagic conjunctivitis -",
   "options": [
-    "It differentiates lactose fermenters from Non-fermenters",
-    "It prevents proteus swarming",
-    "Inhibits growth of other commensals",
-    "It allows staphylococcus and Candida to grow"
+    "Rhabdovirus",
+    "Enterovirus",
+    "Calcivirus",
+    "Echovirus"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "CLED ( Cysteine Lactose Electrolyte Deficient Media )- Inhibits growth of other commensals & allows staphylococcus and Candida to grow. It enhaces the growth of dwarf colonies of coliforms d/t presence of cysteine McConkey and CLED both prevent swarming of Proteus and differentiate between LF and NLF. Gram positive organisms usually can't grow in McConkey, it is selective for gram negative organisms.",
+  "explanationSummary": "Acute hemorhagic conjunctivitis is caused by Enterovirus 70. REF:ANATHANARAYAN AND PANIKER'S TEXTBOOK OF MICROBIOLOGY 9TH EDITION PAGE NO:493",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Lab Investigations",
+    "title": "Virology",
     "keyPoints": [
-      "CLED ( Cysteine Lactose Electrolyte Deficient Media )- Inhibits growth of other commensals & allows staphylococcus and Candida to grow.",
-      "It enhaces the growth of dwarf colonies of coliforms d/t presence of cysteine McConkey and CLED both prevent swarming of Proteus and differentiate between LF and NLF.",
-      "Gram positive organisms usually can't grow in McConkey, it is selective for gram negative organisms."
+      "Acute hemorhagic conjunctivitis is caused by Enterovirus 70.",
+      "REF:ANATHANARAYAN AND PANIKER'S TEXTBOOK OF MICROBIOLOGY 9TH EDITION PAGE NO:493"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

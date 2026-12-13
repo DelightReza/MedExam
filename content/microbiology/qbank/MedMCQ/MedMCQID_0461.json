@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_0461",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An IgG2 molecule is composed of which of the following?",
+  "options": [
+    "One alpha, one gamma, and two kappa chains",
+    "One gamma1 chain and two kappa chains",
+    "Two gamma1 chains and one kappa and one lambda chain",
+    "Two gamma2 chains and two kappa chains"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "IgG molecules contain two gamma heavy chains of a given subtype and two light chains (either kappa or lambda). The 2 in IgG2 indicates the subclass to which the molecule belongs. IgG2 contains two gamma2 chains (since a given B cell can only form one type of heavy chain). The IgG molecule will contain either two kappa chains or two lambda chains, but never one of each. A given cell produces immunoglobulin molecules with a single type of heavy chain. IgG molecules with gamma1 chains would be of the IgG1 subclass. Ref: Levinson W. (2012). Chapter 58. Cellular Basis of the Immune Response. In W. Levinson (Ed), Review of Medical Microbiology & Immunology, 12e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "IgG molecules contain two gamma heavy chains of a given subtype and two light chains (either kappa or lambda).",
+      "The 2 in IgG2 indicates the subclass to which the molecule belongs.",
+      "IgG2 contains two gamma2 chains (since a given B cell can only form one type of heavy chain)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

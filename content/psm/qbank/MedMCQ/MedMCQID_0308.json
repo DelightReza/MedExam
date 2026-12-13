@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0308",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The mean of the 25 patients' plasma volumes is 12.5 litres. Standard detion is 0.25. Calculate standard error",
+  "options": [
+    "0.05",
+    "0.5",
+    "0.01",
+    "0.1"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "S.E = S/[?]n S = Standard detion = 0.25 n = sample size = 25 S.E. = 0.25/[?] 25 = 0.25/5 = 0.05",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "S.E = S/[?]n S = Standard detion = 0.25 n = sample size = 25 S.E.",
+      "= 0.25/[?] 25 = 0.25/5 = 0.05"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

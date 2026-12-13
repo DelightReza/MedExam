@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0120",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "general_pathology",
-  "topicName": "General pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "HARD",
@@ -14,21 +14,23 @@
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "S100 is a marker used in the diagnosis of all Except",
+  "stem": "MHC restriction is a pa of all except aEUR'",
   "options": [
-    "Melanoma",
-    "Schwannoma",
-    "Histiocytoma",
-    "Basal cell cancer"
+    "Antiviral cytotoxic T cell",
+    "Antibacterial helper T cell/cytotoxic cells",
+    "Allograft rejection",
+    "Autoimmune disorder"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Acidic protein, 100% Soluble in ammonium sulfate at neutral pH (derivation of name) S100 protein family is multigenic group of nonubiquitous cytoplasmic EF-hand Ca2+-binding proteins, sharing significant structural similarities at both genomic and protein levels; S100 protein family has 24 known human members each coded by a separate gene; at least 19 on chromosome 1q21 Helps regulate cell contraction, motility, growth, differentiation, cell cycle progression, transcription and secretion Structurally similar to calmodulin",
+  "explanationSummary": "Autoimmune disorder Major histocompatibility complex : Major histocompatibility complex, also called the human leucocyte antigen (HLA) complex is a 4 megahase region on chromosome 6. This region is densely packed with genes. These genes encodes two major proteins or antigens i.e., MHC I & MHC II. These proteins play an impoant role in the differentiation of foreign cells from host cell. Presence of these proteins is necessary for identification of host cells. Identification of the cells is impoant for immune responses. If the cell is recognised as self, the immune system will not mount an immune response against it. How does MHC helps in this ??? Cells continuously display small pieces of their own internal protein, carrying them, outsie the cell membrane where the immune system can see them.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General pathology",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Basal cell cancer"
+      "Autoimmune disorder Major histocompatibility complex : Major histocompatibility complex, also called the human leucocyte antigen (HLA) complex is a 4 megahase region on chromosome 6.",
+      "This region is densely packed with genes.",
+      "These genes encodes two major proteins or antigens i.e., MHC I & MHC II."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

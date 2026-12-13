@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4386",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "You are working at a PHC and you want to send a blood sample for glucose estimation. Which of the following anticoagulant will he have to use for accurate results?",
+  "options": [
+    "EDTA",
+    "Potassium oxalate and NaF",
+    "Calcium Oxalate and Sodium Citrate",
+    "Trisodium citrate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Potassium oxalate is anticoagulant and NaF (Sodium Fluoride) is antiglycolytic. They are used for blood collection for blood glucose estimation to obtain accurate results. Sodium Fluoride acts by inhibiting Glycolysis by inhibiting the enzyme enolase. If fluoride is not added cells will utilise glucose glycolysis during transpo and a false value will be obtained. Ref: Textbook of Biochemistry for Medical Students by D.M. Vasudevan, 6th Edition, Page: 276",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Potassium oxalate is anticoagulant and NaF (Sodium Fluoride) is antiglycolytic.",
+      "They are used for blood collection for blood glucose estimation to obtain accurate results.",
+      "Sodium Fluoride acts by inhibiting Glycolysis by inhibiting the enzyme enolase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

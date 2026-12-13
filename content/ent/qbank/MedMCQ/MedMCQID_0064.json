@@ -2,36 +2,37 @@
   "qid": "MedMCQID_ENT_0064",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "pharynx",
-  "topicName": "Pharynx",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Most common complication of tonsillectomy is-",
+  "stem": "An elderly diabetic with excruciating pain in ear, appearance of granulation in meatus, skull base infection with facial paralysis should be treated with",
   "options": [
-    "Hemorrhage",
-    "Teeth injury",
-    "Pneumonia",
-    "Otitis media"
+    "Penicillin",
+    "Ciprofloxacin",
+    "2nd generation ciphalosporin",
+    "Erythromycin"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Hemorrhage \"Post-tonsillectomy hemorrhage is the most common complication, occuring in approximately 2 to 5%, and should be taken seriously \"._________Bellenger's otolaryngologyComplications of tonsillectomyo Complications of tonsillectomy may beImmediateDelayedImmediate complicationsPrimary haemorrhage : Occurs at the time of operation. It can be controlled by pressure, ligation or electrocoagulation of the bleeding vessels.Reactionary haemorrhage: Occurs within a period of 24 hours.Injury to tonsillar pillars, uvula, soft palate, tongue or superior constrictor muscle due to bad surgical technique.Injury to teeth.Aspiration of blood.Facial oedema : Some patients get oedema of the face particularly of the eyelids.Surgical emphysemaDalayed complicationsSecondary haemorrhage: Usually seen between the 5th to 10th post-operative day.",
+  "explanationSummary": "All clinical features are suggestive of malignant otitis externa, an inflammatory condition of the external ear. Malignant otitis externa (also k/a Necrotizing external otitis) Malignant otitis externa is an inflammatory condition of the external ear usually spreading deep to cause osteomyelitis of temporal bone and base of skull. It occurs primarily in immunocompromised persons, especially older persons with diabetes mellitus, and is often initiated by self-inflicted or iatrogenic trauma to the external auditory canal [May also be seen in pts. who received radiotherapy to skull base I The most frequent pathogen is Pseudomonas aeruginosa. Others may be S. aureus, Staphylococcus epidermidis, Aspergillus, Actinomyces, and some gram-negative bacterial.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharynx",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Key answer: Hemorrhage"
+      "All clinical features are suggestive of malignant otitis externa, an inflammatory condition of the external ear.",
+      "who received radiotherapy to skull base I The most frequent pathogen is Pseudomonas aeruginosa.",
+      "aureus, Staphylococcus epidermidis, Aspergillus, Actinomyces, and some gram-negative bacterial."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

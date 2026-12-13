@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0610",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "central_tendency_dispersion",
+  "topicName": "Central tendency, Dispersion",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "18,20,22,24,26,28 and 30, Best Central tendency is determined by:-",
+  "options": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Range"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The Metric data is evenly dispersed around the mean, and it is not skewed, Hence the best measure of central tendency is MEAN. Median is preferred in case of Ordinal data; outliers. Mode is preferred in Nominal data.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Central tendency, Dispersion",
+    "keyPoints": [
+      "The Metric data is evenly dispersed around the mean, and it is not skewed, Hence the best measure of central tendency is MEAN.",
+      "Median is preferred in case of Ordinal data; outliers.",
+      "Mode is preferred in Nominal data."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

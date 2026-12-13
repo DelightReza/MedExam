@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_9584",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice"
+  ],
+  "stem": "Drug of choice in methicillin-resistant Staphylococcus aureus -",
+  "options": [
+    "Ceftriaxone",
+    "Ceftazidime",
+    "Ampicillin",
+    "Vancomycin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Methicillin resistance in S. aureus is determined by the mecA gene, which encodes for resistance to all b-lactam drugs. If CA-MRSA infection is suspected, either linezolid or vancomycin should be added to the initial empirical regimen. (Harrison's Principles of internal medicine, 20th edition)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Methicillin resistance in S.",
+      "aureus is determined by the mecA gene, which encodes for resistance to all b-lactam drugs.",
+      "If CA-MRSA infection is suspected, either linezolid or vancomycin should be added to the initial empirical regimen."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

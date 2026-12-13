@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4280",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An investigator found an association between beta carotene consumption and reduced risk of colon cancer. But it was found that it may be also due to increased fiber in such diets. Such a kind of occurrence is termed-",
+  "options": [
+    "Multifactorial causation",
+    "Confounding factor",
+    "Misclassification",
+    "None of these"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Confounding factor Confounding is considered a mixing of effects. When a factor 'X' causes a disease 'Y', and relationship could be confounded by a factor 'C' that is associated with both factor 'X' and disease Y. 'C' would be an alternative explanation for the relationship observed between 'X' and 'Y', i.e., C is acts as confounding factor (read below). Here beta Carotene Consumption reduces risk of colon cancer; however, it is confounded by increased fiber intake.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Confounding factor Confounding is considered a mixing of effects.",
+      "When a factor 'X' causes a disease 'Y', and relationship could be confounded by a factor 'C' that is associated with both factor 'X' and disease Y.",
+      "'C' would be an alternative explanation for the relationship observed between 'X' and 'Y', i.e., C is acts as confounding factor (read below)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

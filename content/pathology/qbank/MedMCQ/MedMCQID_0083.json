@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0083",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Anti-centromere antibodies are seen in which of the following conditions?",
+  "stem": "All of the following decrease in iron deficiency anemia except:",
   "options": [
-    "Drug-induced lupus",
-    "SLE",
-    "Sjogren syndrome",
-    "Scleroderma"
+    "Ferritin",
+    "TIBC",
+    "Serum iron",
+    "Transferrin saturation"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "It is seen in Systemic Sclerosis (Scleroderma). Limited form of scleroderma known as CREST syndrome is characterised by presence of anti-centromere antibodies positive and generalized form shows anti-topoisomerase antibodies Anti-histone antibodies are positive in drug-induced lupus. Anti-SS-A (RO) antibodies and anti-SS-B(LA) antibodies are positive in Sjogren's Syndrome. Most specific in SLE: anti ds-DNA and Anti-Smith antibodies",
+  "explanationSummary": "The diagnosis of iron deficiency anemia ultimately rests on laboratory studies. Both the hemoglobin and hematocrit are depressed, usually to a moderate degree, in association with hypochromia, microcytosis, and modest poikilocytosis. The serum iron and ferritin are low The total plasma iron-binding capacity (reflecting elevated transferrin levels) is high. Low serum iron with increased iron binding capacity results in a reduction of transferrin saturation to below 15%. Reduced iron stores inhibit hepcidin synthesis, and its serum levels fall.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "It is seen in Systemic Sclerosis (Scleroderma).",
-      "Anti-SS-A (RO) antibodies and anti-SS-B(LA) antibodies are positive in Sjogren's Syndrome.",
-      "Most specific in SLE: anti ds-DNA and Anti-Smith antibodies"
+      "The diagnosis of iron deficiency anemia ultimately rests on laboratory studies.",
+      "Both the hemoglobin and hematocrit are depressed, usually to a moderate degree, in association with hypochromia, microcytosis, and modest poikilocytosis.",
+      "The serum iron and ferritin are low The total plasma iron-binding capacity (reflecting elevated transferrin levels) is high."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

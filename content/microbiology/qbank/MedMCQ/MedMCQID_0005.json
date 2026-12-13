@@ -1,34 +1,38 @@
 {
   "qid": "MedMCQID_MICROBIOLOGY_0005",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2020,
   "subjectId": "microbiology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
-  "repeatTags": [],
+  "topicId": "lab_investigations",
+  "topicName": "Lab Investigations",
+  "repeatTags": [
+    "AIIMS Nov 2020"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following exists as yeast at 37deg and hyphae at 25deg?",
+  "stem": "In which of the following ways is CLED medium better than McConkey agar for UTI (AIIMS NOV. 2020)",
   "options": [
-    "Histoplasma capsulatum",
-    "Sporothrix globosa",
-    "Candida albicans",
-    "Cryptococcus neoformans"
+    "It differentiates lactose fermenters from Non-fermenters",
+    "It prevents proteus swarming",
+    "Inhibits growth of other commensals",
+    "It allows staphylococcus and Candida to grow"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Dimorphic fungi: They exist as molds (hyphal form) in the environment at ambient temperature (25deg C) and as yeasts in human tissues at body temperature (37deg C). Some medically impoant dimorphic fungi are: Histoplasma capsulatum Blastomyces dermatitidis Coccidioides immitis Paracoccidioides brasiliensis Penicillium marneffei Sporothrix schenckii",
+  "explanationSummary": "CLED ( Cysteine Lactose Electrolyte Deficient Media )- Inhibits growth of other commensals & allows staphylococcus and Candida to grow. It enhaces the growth of dwarf colonies of coliforms d/t presence of cysteine McConkey and CLED both prevent swarming of Proteus and differentiate between LF and NLF. Gram positive organisms usually can't grow in McConkey, it is selective for gram negative organisms.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Lab Investigations",
     "keyPoints": [
-      "Dimorphic fungi: They exist as molds (hyphal form) in the environment at ambient temperature (25deg C) and as yeasts in human tissues at body temperature (37deg C).",
-      "Some medically impoant dimorphic fungi are: Histoplasma capsulatum Blastomyces dermatitidis Coccidioides immitis Paracoccidioides brasiliensis Penicillium marneffei Sporothrix schenckii"
+      "CLED ( Cysteine Lactose Electrolyte Deficient Media )- Inhibits growth of other commensals & allows staphylococcus and Candida to grow.",
+      "It enhaces the growth of dwarf colonies of coliforms d/t presence of cysteine McConkey and CLED both prevent swarming of Proteus and differentiate between LF and NLF.",
+      "Gram positive organisms usually can't grow in McConkey, it is selective for gram negative organisms."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

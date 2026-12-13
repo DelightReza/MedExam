@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5235",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "nutrition_digestion",
+  "topicName": "Nutrition & Digestion",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient is brought to the emergency room after being found by search and rescue teams. He was mountain climbing, got caught in a sudden snowstorm, and had to survive in a cave. He had no food for 6 days. In adapting to these conditions, which metabolic process has increased rather than decreased?",
+  "options": [
+    "The brain's use of glucose",
+    "Muscle's use of ketone bodies",
+    "The red blood cells' use of glucose",
+    "The brain's use of ketone bodies"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In the starvation state, muscle decreases the use of ketone bodies, causing an elevation of ketone bodies in the bloodstream. The brain uses the ketone bodies for energy and uses less glucose, decreasing the need for gluconeogenesis and thus sparing muscle protein degradation to provide the precursors for gluconeogenesis. Red blood cells cannot use ketone bodies and must utilize glucose. Therefore, the use of glucose by red blood cells would be unchanged under these conditions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nutrition & Digestion",
+    "keyPoints": [
+      "In the starvation state, muscle decreases the use of ketone bodies, causing an elevation of ketone bodies in the bloodstream.",
+      "The brain uses the ketone bodies for energy and uses less glucose, decreasing the need for gluconeogenesis and thus sparing muscle protein degradation to provide the precursors for gluconeogenesis.",
+      "Red blood cells cannot use ketone bodies and must utilize glucose."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

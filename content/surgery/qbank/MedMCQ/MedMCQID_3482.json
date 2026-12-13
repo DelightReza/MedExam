@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3482",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ectrodactyly is an autosomal dominant trait that causes missing middle fingers (lobster claw malformation). A grandfather and grandson both have ectrodactyly, but the intervening father has normal hands by x-ray. Which of the following terms applies to this family?",
+  "options": [
+    "Incomplete penetrance",
+    "New mutation",
+    "Variable expressivity",
+    "Germinal mosaicism"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Incomplete penetrance applies to a normal individual who is known from the pedigree to have allele responsible for an autosomal dominant trait. Variable expressivity refers to family members who exhibit signs of the autosomal dominant disorder that vary in severity. When this severity seems to worsen with progressive generations, it is called anticipation. A new mutation in the grandson would be extremely unlikely given the affected grandfather. The father could be an example of somatic mosaicism if a back-mutation occurred to allow normal limb development, but there is no reason to suspect mosaicism of his germ cells (germinal mosaicism).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Incomplete penetrance applies to a normal individual who is known from the pedigree to have allele responsible for an autosomal dominant trait.",
+      "Variable expressivity refers to family members who exhibit signs of the autosomal dominant disorder that vary in severity.",
+      "When this severity seems to worsen with progressive generations, it is called anticipation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

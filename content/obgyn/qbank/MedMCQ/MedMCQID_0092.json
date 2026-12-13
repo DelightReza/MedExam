@@ -2,36 +2,36 @@
   "qid": "MedMCQID_OBGYN_0092",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following tests is most sensitive for the detection of iron depletion in pregnancy ?",
+  "stem": "A Rh-negative mother, who has Indirect Coombs Test (ICT), negative was given Anti-D during 28 weeks of pregnancy. Which of the following is the ideal one?",
   "options": [
-    "Serum iron",
-    "Serum ferritin",
-    "Serum transferrin",
-    "Serum iron binding capacity"
+    "Give another dose of Anti-D 72 hours postpaum depending on the baby blood group",
+    "Give another dose of Anti-D 72 hours postpaum irrespective of baby blood group",
+    "No need of additional dose since she is ICT negative",
+    "All of the above"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Serum ferritin is the most sensitive test as it correlates best with iron stores and is the first test to become abnormal in case of iron deficiency. Remember: Storage form of iron : – Ferritin Transport form of iron – Transferrin As per CDC serum ferritin less than 15 mg/l confirms iron deficiency anemia.",
+  "explanationSummary": "Answer- A. Give another dose of Anti-D 72 hours postpaum depending on the baby blood groupACOG (2010) recommends anti-D immune globulin to be given prophylactically to all Rh D-negative, unsensitized women at approximately 28 weeks, and a second dose given after delivery if the infant is Rh D-positive. Before the 28-week dose of anti-D immune globulin, repeat antibocly screening is recommended to identify individuals who have become alloimmunized. Following delivery, anti-D immune globulin should be given within 72 hours.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Serum ferritin is the most sensitive test as it correlates best with iron stores and is the first test to become abnormal in case of iron deficiency.",
-      "Remember: Storage form of iron : – Ferritin Transport form of iron – Transferrin As per CDC serum ferritin less than 15 mg/l confirms iron deficiency anemia."
+      "Before the 28-week dose of anti-D immune globulin, repeat antibocly screening is recommended to identify individuals who have become alloimmunized.",
+      "Following delivery, anti-D immune globulin should be given within 72 hours."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

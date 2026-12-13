@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_5777",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Glycerol is the backbone of all of the following phospholipids EXCEPT",
+  "options": [
+    "Phosphatidylethanolamine",
+    "Cardiolipin",
+    "Phosphatidylcholine",
+    "Sphingomyelin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Sphingomyelin = phosphorylcholine + ceramide Ceramide = fatty acid + sphingosine Sphingosine = condensing palmitic acid with a decarboxylated serine and then reducing the product Glycerol never is involved in the structure of sphingomyelin. Phosphatidylethanolamine, cardiolipin, phosphatidylcholine, and phosphatidylinositol are synthesized using phosphatidic acid as the basic building block Phosphatic acid is diacylglycerol with a phosphate ester on carbon three; therefore, glycerol is the backbone of all of these compounds. FAQ Sphingomyelin :- - Membranous myelin sheath that surrounds nerve cell axons. - It is the only sphingolipid NOT derived from Glycerol. - Associated with increased accumulation in Niemann-Pick Disease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "FAQ Sphingomyelin :- - Membranous myelin sheath that surrounds nerve cell axons.",
+      "- It is the only sphingolipid NOT derived from Glycerol.",
+      "- Associated with increased accumulation in Niemann-Pick Disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

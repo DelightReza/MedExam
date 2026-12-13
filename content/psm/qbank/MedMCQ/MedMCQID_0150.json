@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PSM_0150",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
+  "topicId": "communicable_diseases",
+  "topicName": "Communicable diseases",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "‘Accompanied MDT’ in NLEP implies",
+  "stem": "Which disease doesn't require chemoprophylaxis?",
   "options": [
-    "A patient will be given MDT only in the presence of a MDT provider",
-    "Any responsible person from family or village can collect MDT, if patient is unable to come",
-    "MDT should be accompanied with Steroids/ Clofazimine to help fight Reversal reactions",
-    "MDT prescription should be accompanied by all the precautions to be observed by the patient"
+    "Measles",
+    "Conjunctivitis",
+    "Cholera",
+    "Malaria"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Accompanied MDT: If patient is unable to come to collect his/her MDT from clinic, any responsible person from family or village can collect it Designed to help patients who have to interrupt their treatment due to any avoidable reason Especially useful for irregular patients Gives patients a choice: Patients can collect entire MDT course when diagnosed after proper counseling.",
+  "explanationSummary": "Measles prevention is only by immunisation and vaccination. No chemoprophylaxis(Ref.PARK'S TEXTBOOK OF PREVENTIVE AND SOCIAL MEDICINE 21st Edition page no.136)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "Communicable diseases",
     "keyPoints": [
-      "Key answer: Any responsible person from family or village can collect MDT, if patient is unable to come"
+      "Measles prevention is only by immunisation and vaccination.",
+      "No chemoprophylaxis(Ref.PARK'S TEXTBOOK OF PREVENTIVE AND SOCIAL MEDICINE 21st Edition page no.136)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

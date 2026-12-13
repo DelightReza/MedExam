@@ -2,10 +2,10 @@
   "qid": "MedMCQID_MICROBIOLOGY_0151",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "bacteriology",
+  "topicName": "Bacteriology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "HARD",
@@ -14,21 +14,23 @@
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "Type-1 hypersensitivity includes all of the following except:",
+  "stem": "Gas gangrene is caused by all except",
   "options": [
-    "Autoimmune hemolytic anemia",
-    "Anaphylaxis",
-    "Extrinsic asthma",
-    "Hay fever"
+    "Cl. Histolyticum",
+    "Cl. novyi",
+    "Cl. septicum",
+    "Cl. Sporogenes"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Autoimmune hemolytic anemia HSN involving blood components are usually Type II HSN.",
+  "explanationSummary": "Gas gangrene is rapidly spreading, edematous myonecrosis occurring characteristically in association with a severe wound of extensive muscle mass contaminated by pathogenic clostridia. Most frequently encountered is clostridium perfringes. Also caused by clostridium novyi, Clostridium septicum and clostridium histolyticum. Reference: Textbook of Microbiology; Anathanarayan and paniker's; 10th edition; Page no: 261",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "Bacteriology",
     "keyPoints": [
-      "Autoimmune hemolytic anemia HSN involving blood components are usually Type II HSN."
+      "Gas gangrene is rapidly spreading, edematous myonecrosis occurring characteristically in association with a severe wound of extensive muscle mass contaminated by pathogenic clostridia.",
+      "Most frequently encountered is clostridium perfringes.",
+      "Also caused by clostridium novyi, Clostridium septicum and clostridium histolyticum."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

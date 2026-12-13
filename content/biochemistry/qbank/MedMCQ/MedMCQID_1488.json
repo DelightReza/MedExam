@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1488",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "galactose_and_fructose_metabolism",
+  "topicName": "Galactose and fructose metabolism",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Patient's blood glucose levels were normal by GOD - POD method. But urine shows positive Benedict's test. The reason for disparity in results is :",
+  "options": [
+    "False positive",
+    "Fructosemia",
+    "Galactosemia",
+    "Glucose intolerance"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Benedict's test positive means reducing sugar is present in urine. Both fructose and galactose are reducing. But if blood glucose is normal, then it cannot be fructosemia because fructose accumulation causes hypoglycemia as fructose-1-P inhibits glycogenolysis by inhibiting Glycogen phosphorylase. So the answer is galactosemia, because in glactosemia, blood glucose is normal. In both fructosemia and galactosemia liver is affected but hypoglycaemia occurs only in fructosemia. (See fig below) NOTE: Benedict's test is not answered by sucrose since it's a non-reducing sugar.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Galactose and fructose metabolism",
+    "keyPoints": [
+      "Benedict's test positive means reducing sugar is present in urine.",
+      "Both fructose and galactose are reducing.",
+      "But if blood glucose is normal, then it cannot be fructosemia because fructose accumulation causes hypoglycemia as fructose-1-P inhibits glycogenolysis by inhibiting Glycogen phosphorylase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

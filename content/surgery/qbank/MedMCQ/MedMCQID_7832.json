@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_7832",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In which of the following condition is Alvarado's score indicated?",
+  "options": [
+    "Pancreatitis",
+    "Appendicitis",
+    "Cholecystitis",
+    "Cholangitis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Alvarado's score is a 10 point clinical scoring system designed to predict appendicitis based on clinical parameters. Alvarado's clinical scoring for appendicitis: Clinical parameter Score Migration of pain 1 Anorexia 1 Nausea or Vomiting 1 Right iliac fossa tenderness 2 Rebound tenderness 1 Temperature more than 37.3 degree celsius 1 WBC more than 10,000 2 Left shift more than 75% PMNs 1 Total 10 An Alvarado score of 8 or greater is about 96% sensitive for appendicitis, while a score less than 5 rules out the diagnosis. Ref: Case Studies in Emergency Medicine edited by Rebecca Jeanmonod, page 27",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Alvarado's score is a 10 point clinical scoring system designed to predict appendicitis based on clinical parameters.",
+      "Ref: Case Studies in Emergency Medicine edited by Rebecca Jeanmonod, page 27"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2026",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "anti_hiv_drugs",
+  "topicName": "Anti-HIV Drugs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice"
+  ],
+  "stem": "Which of the following drugs is most likely to cause additive anemia and neutropenia if administered to an AIDS patient taking zidovudine?",
+  "options": [
+    "Acyclovir",
+    "Amantadine",
+    "Ganciclovir",
+    "Stavudine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "* Ganciclovir is the drug of choice for CMV infections. * It should not be combined with zidovudine because both have bone marrow suppressant propey. * It is an analogue of acyclovir which is most active against CMV. but also inhibits other herpes viruses viz. H.simplex, H. zoster and EBV.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anti-HIV Drugs",
+    "keyPoints": [
+      "* Ganciclovir is the drug of choice for CMV infections.",
+      "* It should not be combined with zidovudine because both have bone marrow suppressant propey.",
+      "* It is an analogue of acyclovir which is most active against CMV."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

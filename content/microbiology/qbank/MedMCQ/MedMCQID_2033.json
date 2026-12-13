@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2033",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A 60-year-old woman has been hospitalized for three weeks with widely metastatic ovarian adenocarcinoma, and she becomes septic with vancomycin-resistant enterococcus. What is the mechanism of vancomycin resistance in this organism?",
+  "options": [
+    "Acetylation of antibiotic",
+    "Altered drug-binding protein",
+    "Beta-lactamase production",
+    "Formation of novel cell wall peptide bridges"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The antibiotic propey of vancomycin depends upon its ability to bind D-ala-D-ala, which is vital in the synthesis of peptidoglycan peptide bridges. Vancomycin-resistant enterococci instead utilize D-lactic acid in their peptide bonds, and thus are resistant to the action of vancomycin. Enzymatic deactivation of antibiotics is a common mode of resistance to aminoglycosides, chloramphenicol, and sulfonamides. The most common chemical modifications are acetylation, adenylation, and phosphorylation. Penicillin that has penetrated the cell membrane is kept in place by binding to penicillin binding proteins (PBPs). Penicillin resistance may be conferred through altered PBP affinity or number. Vancomycin resistance does not depend on PBPs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The antibiotic propey of vancomycin depends upon its ability to bind D-ala-D-ala, which is vital in the synthesis of peptidoglycan peptide bridges.",
+      "Vancomycin-resistant enterococci instead utilize D-lactic acid in their peptide bonds, and thus are resistant to the action of vancomycin.",
+      "Enzymatic deactivation of antibiotics is a common mode of resistance to aminoglycosides, chloramphenicol, and sulfonamides."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

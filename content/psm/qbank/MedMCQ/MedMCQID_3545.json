@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3545",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What will be the 95% confidence interval in a study estimated prevalence of 10% and 100 being their sample size?",
+  "options": [
+    "16-Apr",
+    "18-Feb",
+    "Inadequate information to calculate 95% CI",
+    "13-Jul"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Confidence intervals for population propoions (for 95% confidence) CI = P +- 2 SEP = P +- [?]pq/n In the given question, p = 0.10 (10%) So, q=1-p = 1- = 0.90; n= 100 CI = 0.10 +- 2 [?]0.1*0.9/100 = 0.10 +- 0.06 = 0.04, 0.16 (4%, 16%)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "Key answer: 16-Apr"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

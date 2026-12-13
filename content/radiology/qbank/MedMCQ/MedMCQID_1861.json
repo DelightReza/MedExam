@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1861",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fmge_2019",
+  "topicName": "FMGE 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Maximum radiation exposure",
+  "options": [
+    "X-ray abdomen",
+    "Chest X ray",
+    "IV pyelography",
+    "Barium Enema"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "X-ray abdomen- Single spot film, therefore comparatively less radiation exposure. Chest X ray- Single spot film, therefore comparatively less radiation exposure. IV pyelography- Sequential/ multiple imaging but covers less area,* therefore, comparatively less radiation exposure. Barium Enema- Sequential/ multiple imaging, covers larger area. therefore comparatively maximum radiation exposure. PET CT - Has highest radiation exposure. Diagnostic Procedure Typical Effective Dose Chest Radiograph(PA) 0.02msv Extremities /limbs 0.01msv Skull 0.07msv pelvis 0.7msv Abdomen 1.0msv Mammography (bilateral in 2 planes) 0.5msv Intravenous pyelography 2.5msv Head Ct 2.3msv Chest CT 8 Abdominal CT 10 PET 7.2msv Barium Enema 7-8msv",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "FMGE 2019",
+    "keyPoints": [
+      "X-ray abdomen- Single spot film, therefore comparatively less radiation exposure.",
+      "Chest X ray- Single spot film, therefore comparatively less radiation exposure.",
+      "IV pyelography- Sequential/ multiple imaging but covers less area,* therefore, comparatively less radiation exposure."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

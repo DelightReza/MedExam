@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2370",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Patients has G6PD deficiency often have an increased susceptibility to infection, which in turn may precipitate a hemolytic episode. What is the most likely underlying mechanism for the increased risk of infection?",
+  "options": [
+    "Decreased amount of glutathione in the white blood cells",
+    "Decreased amount of reduced nicotinamide adenine dinucleotide phosphate (NADPH) in the white blood cells",
+    "Defective phagocytosis",
+    "Deficiency of myeloperoxidase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Acute hemolytic episodes in patients with glucose 6phosphate dehydrogenase (G6PD) deficiency are most commonly precipitated by infection. Increased susceptibility to infection in these patients is related to a decrease in reduced nicotinamide adenine dinucleotide phosphate (NADPH) synthesis in neurophil s and monocytes. NADPH is an essential component of the oxygen-dependent myeloperoxidase system, an impoant means of eliminating bacteria. NADPH acts with NADPH oxidase to conve molecular oxygen into a superoxide free radical, generating the respiratory burst responsible for the destruction of bacteria. Absence of NADPH, as a result of G6PD deficiency, interferes with this impoant bactericidal mechanism, thus rendering the patient susceptible to infection.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Acute hemolytic episodes in patients with glucose 6phosphate dehydrogenase (G6PD) deficiency are most commonly precipitated by infection.",
+      "Increased susceptibility to infection in these patients is related to a decrease in reduced nicotinamide adenine dinucleotide phosphate (NADPH) synthesis in neurophil s and monocytes.",
+      "NADPH is an essential component of the oxygen-dependent myeloperoxidase system, an impoant means of eliminating bacteria."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

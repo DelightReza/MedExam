@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10199",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient is diagnosed with TB meningitis and is started on antituberculosis treatment. Because the facial weakness persists despite starting on ATT, the physician decides to administer high dose steroids. Within one week of introducing prednisolone, the patient develops pain radiating down the back of his right leg and difficulty dorsiflexing the right foot. This is due to",
+  "options": [
+    "Borrelia radiculopathy",
+    "Diabetic mononeuritis multiplex",
+    "Isoniazid neuropathy",
+    "Tuberculosis radiculopathy"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has developed a non-compressive sciatica or Lyme neuropathy. TB can also cause similar complaints, but steroid therapy is suppressing the infection. Steroid induced diabetes would be unlikely to evolve in a short time.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "This patient has developed a non-compressive sciatica or Lyme neuropathy.",
+      "TB can also cause similar complaints, but steroid therapy is suppressing the infection.",
+      "Steroid induced diabetes would be unlikely to evolve in a short time."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

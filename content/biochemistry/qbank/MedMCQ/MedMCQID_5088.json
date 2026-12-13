@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5088",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following types of mutations generally leads to a truncated protein?",
+  "options": [
+    "Deletion",
+    "Frameshift mutation",
+    "Insertion",
+    "Missense mutation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Frameshift mutationa. Although each type of mutation can cause protein truncation, a frameshift mutation usually introduces a stop codon very shortly after the frameshift. In coding sequences, there are three possible reading frames that can be translated, only one of which leads to synthesis of the correct protein.b. The other two reading frames generally have numerous stop codons throughout, whereas the correct reading frame only has a stop codon at the very end. Small deletions and insertions will generally not affect protein size if the insertion or deletion is a multiple of three bases (one codon).c. These types of insertions or deletions maintain the same reading frame during translation. Missense mutations are alterations in a single codon such that the three base triplet encodes for a different amino acid.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "Although each type of mutation can cause protein truncation, a frameshift mutation usually introduces a stop codon very shortly after the frameshift.",
+      "In coding sequences, there are three possible reading frames that can be translated, only one of which leads to synthesis of the correct protein.b.",
+      "The other two reading frames generally have numerous stop codons throughout, whereas the correct reading frame only has a stop codon at the very end."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

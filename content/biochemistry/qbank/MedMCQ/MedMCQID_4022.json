@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4022",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_carbohydrate",
+  "topicName": "Metabolism of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Net gain of ATP in glycolysis",
+  "options": [
+    "5",
+    "7",
+    "15",
+    "20"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "During the anaerobic (oxygen deficient) condition, when one molecule of glucose is conveed into 2 molecules of lactate, there is a net yield of 2 molecules of ATP. 4 molecules of ATP are synthesized by the 2 substrate level phosphorylations (steps 6 and 9). But 2 molecules of ATP are used in the steps 1 and 3, hence the net yield is only 2 ATP (Table 9.4). The whole reaction is summarized as Glucose + 2 Pi + 2 ADP --> 2 Lactate + 2 ATP iv.But when oxygen is in plenty, the two NADH molecules, generated in the glyceraldehyde3-phosphate dehydrogenase reaction (step 5), can enter the mitochondrial electron transpo chain for complete oxidation. As each NADH provides 2.5 ATPs, this reaction generates 2.5 x 2 = 5 ATPs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of carbohydrate",
+    "keyPoints": [
+      "During the anaerobic (oxygen deficient) condition, when one molecule of glucose is conveed into 2 molecules of lactate, there is a net yield of 2 molecules of ATP.",
+      "4 molecules of ATP are synthesized by the 2 substrate level phosphorylations (steps 6 and 9).",
+      "But 2 molecules of ATP are used in the steps 1 and 3, hence the net yield is only 2 ATP (Table 9.4)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

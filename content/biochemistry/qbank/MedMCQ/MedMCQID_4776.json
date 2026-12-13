@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4776",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glucose_transpo",
+  "topicName": "Glucose Transpo",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The rate of absorption of sugars by the small intestine is highest for:",
+  "options": [
+    "Polysaccharides",
+    "Disaccharides",
+    "Hexoses",
+    "Pentoses"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Hexose absorption is twice as fast as pentose absorption. The absorption rate of hexoses in intestine is : Galactose> Glucose > Fructose. Glucose & Galactose are absorbed by SGLT-1 (Sodium dependent glucose transpo), against the concentration gradient (active transpo). But Fructose is absorbed by GLUT-5, along the concentration gradient (passive transpo). (remember passive transpo is much slower as compared to active transpo) All the monosaccharides exit from intestinal cells into blood GLUT-2. Disaccharides and polysaccharides are broken down to their respective monosaccharides before absorption.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glucose Transpo",
+    "keyPoints": [
+      "Hexose absorption is twice as fast as pentose absorption.",
+      "The absorption rate of hexoses in intestine is : Galactose> Glucose > Fructose.",
+      "Glucose & Galactose are absorbed by SGLT-1 (Sodium dependent glucose transpo), against the concentration gradient (active transpo)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

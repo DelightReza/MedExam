@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6163",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "census_srs_nfhs_dlhs_vrs",
+  "topicName": "Census, SRS, NFHS, DLHS, VRS",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A community has total population 10000. Children ranging 0-6 years are 2000. Literate persons among > 7 years of are 4000. What is Effective literacy rate?",
+  "options": [
+    "20%",
+    "40%",
+    "50%",
+    "60%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Effective literacy rate (ELR) = No. of literates / Total population > 7 years age X 100 In the given question, Total population = 10000, Population 0-6 years age = 2000 So population > 7 years age = 10000-2000 = 8000 So ELR = 4000/8000 X 100 = 50%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Census, SRS, NFHS, DLHS, VRS",
+    "keyPoints": [
+      "Effective literacy rate (ELR) = No."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

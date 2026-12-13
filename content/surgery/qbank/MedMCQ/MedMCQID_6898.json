@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_6898",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 54-yrs-old male develops of severe chest pain. ECG shows acute MI. He was given thrombolytic therapy with tPA. However, his serum creatine kinase increased after this therapy. Which event most likely occurred?",
+  "options": [
+    "Reperfusion injury",
+    "Cellular regeneration",
+    "Chemical injury",
+    "Increased synthesis of creatine kinase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The restoration of blood flow is helpful if the existing cell damage is: not great, and fuher damage can be prevented. However, the reperfusion of damaged cells results in generation of oxygen-derived free' radicals to produce a reperfusion injury. The elevation in the creatine kinase level is indicative of myocardial cell necrosis, does not cause a chemical injury but induces thrombolysis to restore blood flow.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The restoration of blood flow is helpful if the existing cell damage is: not great, and fuher damage can be prevented.",
+      "However, the reperfusion of damaged cells results in generation of oxygen-derived free' radicals to produce a reperfusion injury.",
+      "The elevation in the creatine kinase level is indicative of myocardial cell necrosis, does not cause a chemical injury but induces thrombolysis to restore blood flow."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0405",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person's electrocardiogram (ECG) has no P wave, but has a normal QRS complex and a normal T wave. Therefore, his pacemaker is located in the",
+  "options": [
+    "Sinoatrial (SA) node",
+    "Atrioventricular (AV) node",
+    "Bundle of His",
+    "Purkinje system"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The absent P wave indicates that the atrium is not depolarizing. Therefore, the pacemaker cannot be in the sinoatrial (SA) node. Because the QRS and T waves are normal, depolarization and repolarization of the ventricle must be proceeding in the normal sequence. This situation can occur if the pacemaker is located in the atrioventricular (AV) node. If the pacemaker were located in the bundle of His or in the Purkinje system, the ventricles would activate in an abnormal sequence (depending on the exact location of the pacemaker) and the QRS wave would have an abnormal configuration. Ventricular muscle does not have pacemaker propeies.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "The absent P wave indicates that the atrium is not depolarizing.",
+      "Therefore, the pacemaker cannot be in the sinoatrial (SA) node.",
+      "Because the QRS and T waves are normal, depolarization and repolarization of the ventricle must be proceeding in the normal sequence."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

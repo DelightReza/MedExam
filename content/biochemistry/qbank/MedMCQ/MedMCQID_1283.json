@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1283",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Codon does not contain which nucleic acid?",
+  "options": [
+    "Adenine",
+    "Guanine",
+    "Uridine",
+    "Thymdine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Thymdine* Codon is a combination of 3 nucleotides present in mRNA, that can code for an aminoacid* Since it is present in RNA, it can include 3 of the 4 nucleotides - A, U, G, C (never thymidine)* Totally there are 64 codons* Out of the 64, 3 are stop codons (UGA, UAG, UAA)* Hence 61 codons code for 20 aminoacids* Property of genetic codeDegeneracy# As 61 codons code for 20 aminaocids, more than 1 codon can code for a single aminoacid. This is called as degeneracy.# The two aminoacids which do not follow degeneracy are :i) Methionineii) TryptophanUnambiguous# Not more than 1 aminocid can be coded by a single codonNon Overlapping# Never one codon is overlapped with the next (If the 1,2,3 nucleotides are considered as the 1st codon, 4,5,6 nucleotides will be considered as the 2nd codon...",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "Key answer: Thymdine"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7991",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
+  ],
+  "stem": "The ability of T cells to recognize antigen is dependent on association of the antigen with either class I or class II MHC proteins. MHC restriction is a pa of all, EXCEPT:",
+  "options": [
+    "Antiviral cytotoxic T cell",
+    "Antibacterial helper T cell/cytotoxic cells",
+    "Allograft rejection",
+    "Autoimmune disorder"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The phenomenon by which T cells recognize foreign antigens in the context of specific MHC alleles is termed MHC restriction, and the specific MHC molecule is termed the restriction element. The most common source of foreign peptides presented by class I molecules is viral infection, in the course of which peptides from viral proteins enter the class I pathway. Other examples of intracellularly generated peptides that can be presented by class I molecules in an immunogenic manner include peptides derived from nonviral intracellular infectious agents (e.g., Listeria, Plasmodium), tumor antigens, minor histocompatibility antigens, and ceain autoantigens. Ref: Nepom G.T. (2012). Chapter 315. The Major Histocompatibility Complex. In D.L. Longo, A.S. Fauci, D.L. Kasper, S.L. Hauser, J.L. Jameson, J.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The phenomenon by which T cells recognize foreign antigens in the context of specific MHC alleles is termed MHC restriction, and the specific MHC molecule is termed the restriction element.",
+      "The most common source of foreign peptides presented by class I molecules is viral infection, in the course of which peptides from viral proteins enter the class I pathway.",
+      "The Major Histocompatibility Complex."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

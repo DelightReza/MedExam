@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6880",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The pharmacokinetic propeies of a new drug are being studied in normal volunteers during phase I clinical trials. The volume of distribution and clearance determined in the first subject are 40 L and 2.0 L/hour, respectively. The half-life of the drug in this subject is approximately?",
+  "options": [
+    "2",
+    "6",
+    "14",
+    "21"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The half-life of a drug can be determined using the following equation: t1/2 = (0.693 x Vd)/Cl =0.693 X 40/2 = 13.86 ~14. Ref: Buxton I.L., Benet L.Z. (2011). Chapter 2. Pharmacokinetics: The Dynamics of Drug Absorption, Distribution, Metabolism, and Elimination. In L.L. Brunton, B.A. Chabner, B.C. Knollmann (Eds), Goodman & Gilman's The Pharmacological Basis of Therapeutics, 12e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The half-life of a drug can be determined using the following equation: t1/2 = (0.693 x Vd)/Cl =0.693 X 40/2 = 13.86 ~14.",
+      "Ref: Buxton I.L., Benet L.Z.",
+      "Pharmacokinetics: The Dynamics of Drug Absorption, Distribution, Metabolism, and Elimination."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

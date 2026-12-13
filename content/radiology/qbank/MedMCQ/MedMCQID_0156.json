@@ -2,35 +2,39 @@
   "qid": "MedMCQID_RADIOLOGY_0156",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "angiography",
-  "topicName": "Angiography",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#ExceptTrap"
   ],
-  "stem": "A 54 Old man diabetic hypeensive was brought to NIMHANS OPD with history of loss of sensation on left side of upper body, loss of facial sensation on right side. O/E there was constricted pupil, paial ptosis, anhydrosis , gait ataxia nystagmus was present on right side. which is the common aery involvement can lead to this condition?",
+  "stem": "HRCT is investigation of choice for diagnosing all of the following conditions, EXCEPT:",
   "options": [
-    "9",
-    "3",
-    "11",
-    "12"
+    "Sarcoidosis",
+    "Miliary tuberculosis",
+    "Interstitial fibrosis",
+    "Pulmonary aery aneurysm"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "MR-Angiography of the neck (carotid and veebral aeries):1,Brachiocephalic trunk (or innominate aery).2,Right subclan aery.3,Right veebral aery.4,Right common carotid aery.5,Right internal carotid aery.6,Left veebral aery.7,Left internal carotid aery.8,Left external carotid aery.9,Left common carotid aery.10,Left subclan aery.11,Aoa. Condition above described is characteristic of WALLENBERG SYNDROME which occur due to involvement of intracranial segment of veebral aery.",
+  "explanationSummary": "CT/MRI aeriography is used for investigation of pulmonary aery aneurysms. HRCT findings in Sarcoidosis: Common findings are: Small nodules in a perilymphatic distribution (i.e. along subpleural surface and fissures, along interlobular septa and the peribronchovascular bundle). Upper and middle zone predominance. Lymphadenopathy in left hilus, right hilus and paratracheal (1-2-3 sign). Often with calcifications. HRCT findings in Miliary TB: It is characterized by uniform small nodules (2-3 mm) with a random distribution. Characteristic high-resolution CT (HRCT) findings of idiopathic pulmonary fibrosis (IPF) includes reticulation, architectural distoion, and honeycombing involving mainly the lung periphery and the lower lobes.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Angiography",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Condition above described is characteristic of WALLENBERG SYNDROME which occur due to involvement of intracranial segment of veebral aery."
+      "CT/MRI aeriography is used for investigation of pulmonary aery aneurysms.",
+      "HRCT findings in Sarcoidosis: Common findings are: Small nodules in a perilymphatic distribution (i.e.",
+      "along subpleural surface and fissures, along interlobular septa and the peribronchovascular bundle)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4667",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following prokinetic drugs has been implicated in causing serious ventricular arrhythmias, particularly in patients concurrently receiving erythromycin or ketoconazole?",
+  "options": [
+    "Domperidone",
+    "Cisapride",
+    "Mosapride",
+    "Metoclopramide"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Cisapride is a 5HT4 agonist that can block cardiac channels at high concentration. When these are administered with microsomal enzyme inhibitors (like erythromycin or ketoconazole), polymorphic ventricular tachycardia can result. Mosapride and tegaserod are other 5HT4 agonists that are devoid of arrhythmogenic action.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Cisapride is a 5HT4 agonist that can block cardiac channels at high concentration.",
+      "When these are administered with microsomal enzyme inhibitors (like erythromycin or ketoconazole), polymorphic ventricular tachycardia can result.",
+      "Mosapride and tegaserod are other 5HT4 agonists that are devoid of arrhythmogenic action."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

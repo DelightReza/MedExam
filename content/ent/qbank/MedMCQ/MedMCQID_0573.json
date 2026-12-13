@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ENT_0573",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ear",
+  "topicName": "Ear",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Audiogram in early Meniere's disease shows:",
+  "options": [
+    "Notch at 2 kHz in bone conduction",
+    "Notch at 4 kHz in air conduction",
+    "A flat curve",
+    "A rising curve"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In early cases of Meniere's disease low frequencies are affected more and the audiogram shows a rising curve. In long-standing cases, audiogram becomes fiat and then falling type.Notch at 2 kHz in bone conduction is typically seen in Carhart's notch seen in otosclerosis (5 dB at 500 Hz, 10 dB at 1000 Hz, 15 dB at 2000 and 5 dB at 4000 Hz).Notch at 4 kHz both in air and bone conduction is seen in noise-induced hearing loss. As the duration of noise exposure increases, notch at 4 kHz deepens and widens to involve other frequencies.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ear",
+    "keyPoints": [
+      "In early cases of Meniere's disease low frequencies are affected more and the audiogram shows a rising curve.",
+      "As the duration of noise exposure increases, notch at 4 kHz deepens and widens to involve other frequencies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_6632",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diabetes_mellitus",
+  "topicName": "Diabetes Mellitus",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the most appropriate management of diabetic ketoacidosis?",
+  "options": [
+    "500ml of 0.9% Saline over 15 minutes and a fixed rate insulin infusion",
+    "500ml of 0.9% Saline over 15 minutes with potassium chloride and a fixed rate insulin infusion",
+    "500ml of 0.9% Saline over 30 minutes with potassium chloride and a rapid acting subcutaneous insulin injection",
+    "500ml of 0.9% Saline over 30 minutes and a rapid acting subcutaneous insulin injection"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In DKA we give Regular Insulin so Option C & Option D ruled out DKA : - Associated with insulinopenia (values of insulin in the blood reduced) - Patients suffering from DKA d/t deficiency of insulin, there will be K+ efflux from cells and | K+ in blood. -Regular Insulin drip IV given leads to K+ influx l/t | K+ in blood - Therefore, complication of DKA t/t is diaphragmatic paralysis so KCl is added to IV fluids with Insulin to avoid hypokalemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes Mellitus",
+    "keyPoints": [
+      "-Regular Insulin drip IV given leads to K+ influx l/t | K+ in blood - Therefore, complication of DKA t/t is diaphragmatic paralysis so KCl is added to IV fluids with Insulin to avoid hypokalemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

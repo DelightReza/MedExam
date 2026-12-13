@@ -2,38 +2,35 @@
   "qid": "MedMCQID_SURGERY_0122",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgical_treatment_obesity",
-  "topicName": "Surgical Treatment Obesity",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following are surgical options for morbid obesity except -",
+  "stem": "A 20-year-old male presents with hard painless testicular swellingon investigation AFP is 3080. No paraaoic or iliac nodes as well as no mediastinal lymph nodes found. usG shows uniform echotexture and small areas of necrosis surrounding structures are normal.What is the next best steP:",
   "options": [
-    "Adjustable gastric banding",
-    "Biliopancreatic diversion",
-    "Duodenal Switch",
-    "Roux en Y Duodenal By pass"
+    "FNAC",
+    "Trucut bioPsY",
+    "High inguinal orchidectomy",
+    "PET-CT"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Roux en Y Duodenal Bypass Bariatric surgical procedures include:a. Vertical banded gastroplastyb. Adjustable gastric bandingc. Roux-en Y gastric bypass (Not - Roux-en Y Duodenal Bypass)d. Biliopancreatic diversione. Duodenal switcho The surgical treatment of morbid obesity is known as bariatric surgery.o Morbid obesity is defined as body mass index of 35 kg/m2 or more with obesity related comorbidity, or BMI of 40 kg/m2 or greater without comorbidity.o Bariatric operations produce weight loss as a result of 2 factors. One is restriction of oralintake.",
+  "explanationSummary": "High inguinal orchidectomyRe.f: Sabiston textbook of surgery,2AI' ed., ch-72, pg. 2102-2104Initial treatment of suspected testicular tumour is radical inguinal orchiectomy, which involves removal of the testicle and sperrnatic cord at the level of the inguinal ring.Because of the characteristic and well-described lymph drainage of the testicle there is no role or trans-scrotal biopsy or orchiectomy.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgical Treatment Obesity",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Roux en Y Duodenal Bypass Bariatric surgical procedures include:a.",
-      "Vertical banded gastroplastyb.",
-      "Adjustable gastric bandingc."
+      "High inguinal orchidectomyRe.f: Sabiston textbook of surgery,2AI' ed., ch-72, pg."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

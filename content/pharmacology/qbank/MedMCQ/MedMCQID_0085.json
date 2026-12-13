@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0085",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Low apparent volume of distribution of a drug indicates That",
+  "stem": "Post operative thromboprophylaxis by low molecular weight heparin is best done by which route of administration?",
   "options": [
-    "Drug has low half life",
-    "Drug has low bioavailability",
-    "Drug has low efficacy",
-    "Drug is not extensively distribution to tissue"
+    "Subcutaneous",
+    "Intravenous",
+    "Inhalational",
+    "Intramuscular"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Vd means \"the plasma volume that would accommodate all the drug in the body, if the concentration throughout was same as in plasma\". Drugs with high volume of distribution are more distributed in body and vice-versa. Low volume of distribution tells that most of the drug is retained in plasma.",
+  "explanationSummary": "Subcutaneous* Both heparin 5,000 units subcutaneously every 8 hours and enoxaparin 40 mg subcutaneously once daily provide highly effective and safe prophylaxis for patients undergoing colorectal surgery.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Vd means \"the plasma volume that would accommodate all the drug in the body, if the concentration throughout was same as in plasma\".",
-      "Drugs with high volume of distribution are more distributed in body and vice-versa.",
-      "Low volume of distribution tells that most of the drug is retained in plasma."
+      "Key answer: Subcutaneous"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

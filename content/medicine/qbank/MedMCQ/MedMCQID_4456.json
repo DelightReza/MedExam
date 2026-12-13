@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4456",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 22-year-old woman complains of palpitations and has a regular heartbeat at a rate of 170/min, with a blood pressure of 110/70 mm Hg. The rate abruptly changes to 75/min after applying carotid sinus pressure. Which of the following is the most likely diagnosis?",
+  "options": [
+    "sinus tachycardia",
+    "paroxysmal atrial fibrillation",
+    "paroxysmal atrial flutter",
+    "paroxysmal supraventricular tachycardia (PSVT)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient most likely has PSVT since the tachycardia terminates after carotid sinus massage (CSM). CSM increases vagal tone (parasympathetic) which decreases AV nodal conduction and terminates AV node re-entry arrhythmias. Sinus tachycardia differs from PSVT tachycardia in that it does not start or stop abruptly. In PSVT, the QRS is usually narrow without clearly discernible P waves. A wide QRS in PSVT can result from a preexisting bundle branch block, or a functional bundle branch block secondary to the tachycardia. This can make the distinction from a ventricular arrhythmia quite difficult.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "The patient most likely has PSVT since the tachycardia terminates after carotid sinus massage (CSM).",
+      "CSM increases vagal tone (parasympathetic) which decreases AV nodal conduction and terminates AV node re-entry arrhythmias.",
+      "Sinus tachycardia differs from PSVT tachycardia in that it does not start or stop abruptly."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

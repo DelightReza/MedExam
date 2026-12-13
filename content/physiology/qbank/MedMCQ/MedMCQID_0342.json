@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0342",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiac_cycle",
+  "topicName": "Cardiac Cycle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is true about fouh hea sound 'S4'",
+  "options": [
+    "Can be heard by the unaided ear",
+    "Frequency is greater than 20 Hz",
+    "Heard during ventricular filling phase",
+    "Heard during ventricular ejection phase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "4th hea sound cannot be heard even by a stethoscope since its frequency is below the audible limit (20 Hz). It is produced during last rapid filling of ventricles, which occurs due to atrial systole. Hence, it is also called \"atrial sound\". S1: Closure of A.V. valves (25-45 Hz) and S2: closure of semilunar valves (50 Hz). They can be heard by stethoscope.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiac Cycle",
+    "keyPoints": [
+      "4th hea sound cannot be heard even by a stethoscope since its frequency is below the audible limit (20 Hz).",
+      "It is produced during last rapid filling of ventricles, which occurs due to atrial systole.",
+      "Hence, it is also called \"atrial sound\"."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

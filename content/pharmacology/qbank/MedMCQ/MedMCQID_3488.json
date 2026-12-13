@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3488",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The percentage of drug remaining in the plasma after 3 half life is",
+  "options": [
+    "6.25%",
+    "12%",
+    "6%",
+    "12.50%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "HALF-LIFE of drug : * The time taken for its plasma concentration to be reduced to half of its original value 1st t1/2 50% 2nd t1/2 (50+25) 75% 3rd t1/2 (50+25+12.5) 87.5% 4th t1/2 (50+25+12.5+6.25) 93.75% So Remaining is 100 - 87.5% = 12. 5% Note : Nearly complete drug elimination occurs in 4-5 half lives. Drugs eliminated by First order kinetics Zero order kinetics t 1/2 remains constant because V and CL do not change with dose. t 1/2 increases with dose CL progressively decreases as dose is increased t1/2= 0.693 x Vd/ CL",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "5% Note : Nearly complete drug elimination occurs in 4-5 half lives.",
+      "Drugs eliminated by First order kinetics Zero order kinetics t 1/2 remains constant because V and CL do not change with dose.",
+      "t 1/2 increases with dose CL progressively decreases as dose is increased t1/2= 0.693 x Vd/ CL"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

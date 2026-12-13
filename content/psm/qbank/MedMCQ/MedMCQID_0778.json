@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_0778",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A randomized trial comparing the efficacy of two drugs showed a difference between the two (p<0.05). Assume that in reality, however, the two drugs to not differ. This is therefore an example of:-",
+  "options": [
+    "Type I error",
+    "Type II error",
+    "1 - alpha",
+    "1 - beta"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "STATISTICAL ERRORS & P - VALUE H0 rejected H0 not rejected Null hypothesis (H0) true Null hypothesis (H0) false Type I error No error No error Type II error Type I error: Null hypothesis is true but rejected. Probability of type I error is given by 'P value'. (probability of declaring a significant difference when actually it is not present) Significance (alpha) level: is the maximum tolerable probability of type I error. Alpha is fixed in advance: p - value calculated can be less than, equal to or greater than alpha. Keep type I error to be minimum (P<alpha); Then results are declared statistically significant. Type II error: Null hypothesis is false but not rejected. (or accepted) Probability of Type II error is given by beta.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Probability of type I error is given by 'P value'.",
+      "(probability of declaring a significant difference when actually it is not present) Significance (alpha) level: is the maximum tolerable probability of type I error.",
+      "Alpha is fixed in advance: p - value calculated can be less than, equal to or greater than alpha."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

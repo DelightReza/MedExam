@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1295",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "muscle",
+  "topicName": "Muscle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Tetanizing stimulation of the muscle causes a sustained forceful contraction due to:",
+  "options": [
+    "Recruitment phenomenon",
+    "Failure of Ca++ removal from the sarcoplasm",
+    "Summation of the stimuli",
+    "\"Beneficial effect\""
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "\"Tetanizing stimulus\" means high-frequency stimulation. When stimuli are applied in quick succession, there is release of Ca++, with each stimulus, from the SR into the sarcoplasm. For the muscle to relax, this Ca++ should be pumped back into the SR, which fails to happen due to the rapid succession of stimuli. The muscle remains in a sustained state of contraction, called as \"tetanus\".",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle",
+    "keyPoints": [
+      "\"Tetanizing stimulus\" means high-frequency stimulation.",
+      "When stimuli are applied in quick succession, there is release of Ca++, with each stimulus, from the SR into the sarcoplasm.",
+      "For the muscle to relax, this Ca++ should be pumped back into the SR, which fails to happen due to the rapid succession of stimuli."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

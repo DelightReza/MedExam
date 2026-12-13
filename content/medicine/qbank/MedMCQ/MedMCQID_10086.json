@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10086",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The plateau (phase 2) of the ventricular myocyte action potential",
+  "options": [
+    "Describes when Ca2+ is the only ion moving through the membrane",
+    "Describes when Ca2+ influx is balanced by Na+ efflux",
+    "Describes when Ca2+ and Na+ influx is balanced by K+ efflux",
+    "Can be prolonged by sympathetic nerve stimulation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "During the plateau phase (phase 2), the membrane&;s conductance to K+ is low. However, the electrochemical gradient for K+ is so strong that some K+ does leak out. The K+ efflux is balanced by the inward movement of Ca2+ and Na + through the slow Ca2+ channels so that the membrane potential plateaus above 0 mV. Sympathetic stimulation and drugs, which increase the concentration of cytosolic Ca2+ (digitalis), shoen the duration of the plateau phase by increasing K+. Ref - Harrison&;s internal medicine 20e pg 1716",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "During the plateau phase (phase 2), the membrane&;s conductance to K+ is low.",
+      "However, the electrochemical gradient for K+ is so strong that some K+ does leak out.",
+      "The K+ efflux is balanced by the inward movement of Ca2+ and Na + through the slow Ca2+ channels so that the membrane potential plateaus above 0 mV."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

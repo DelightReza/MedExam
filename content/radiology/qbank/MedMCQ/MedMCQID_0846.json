@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0846",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Chief source of X-ray generation in radiology?",
+  "options": [
+    "Thermionic emission",
+    "Bremstrahlung radiation",
+    "Photoelectric effect",
+    "Compton effect"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "X-rays are produced by high-energy electrons bombarding a target, especially targets that have a high proton number (Z). When bombarding electrons penetrate into the target, some electrons travel close to the nucleus due to the attraction of its positive charge and are subsequently influenced by its electric field. The course of these electrons would be deflected, and a poion or all of their kinetic energy would be lost. The 'lost' energy is emitted as X-ray photons, specifically Bremsstrahlung radiation (bremsstrahlung is German for 'braking radiation').",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "X-rays are produced by high-energy electrons bombarding a target, especially targets that have a high proton number (Z).",
+      "When bombarding electrons penetrate into the target, some electrons travel close to the nucleus due to the attraction of its positive charge and are subsequently influenced by its electric field.",
+      "The course of these electrons would be deflected, and a poion or all of their kinetic energy would be lost."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

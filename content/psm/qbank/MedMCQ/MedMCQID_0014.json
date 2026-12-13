@@ -2,35 +2,38 @@
   "qid": "MedMCQID_PSM_0014",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Human Developmental Index is a composite measure, which uses?",
+  "stem": "A screening test is used in same way in two similar populations, but the proportion of false positive results among those who test positive in population A is lower than among those who test positive in population B. What is the likely explanation for this finding?",
   "options": [
-    "Life expectancy at age one, literacy and infant moality",
-    "Freedom, spice and right to express oneself",
-    "Life expectancy at bih, infant moality and quality of life",
-    "Life expectancy at bih, knowledge and decent standard of living."
+    "The prevalence of disease is higher in population A",
+    "The prevalence of disease is lower in population A",
+    "The specificity of the test is lower in population A",
+    "The specificity of the test is higher in population A"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Life expectancy at bih, knowledge and decent standard of living.(Ref Park 24/e p17, 23/e p17)Human Development Index (HDI):Published on 4 November 2010.Updated on 10 June 2011.Composite statistic of life expectancy, education & income indices.Used to rank countries into 4 tiers of human development. 2010 HDI Repo:Combines three dimensions:A long & healthy life: Life expectancy at bih.Education index: Mean years of schooling and Expected years of schooling.A decent standard of living: GNI per capita (PPP US$).",
+  "explanationSummary": "Total population having the disease : ‘a + c’ (TP + FN) Total population not having the disease : ‘b + d’ (FP + TN) Total population: a + b + c + d = TP + FP + FN + TN PPV depends on sensitivity, specificity and prevalence of disease in the population. Now in this question, a screening test is used in same way in two similar populations; thereby the screening test will have similar sensitivity and specificity in both populations. PPV = a/ (a + (b) X 100, thus b (False Positive rate) is inversely proportional to PPV; and PPV is directly proportional to Prevalence of disease in a population. So, False Positive rate (FP rate) is inversely proportional to the prevalence of disease in the population.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Life expectancy at bih, knowledge and decent standard of living."
+      "Now in this question, a screening test is used in same way in two similar populations; thereby the screening test will have similar sensitivity and specificity in both populations.",
+      "PPV = a/ (a + (b) X 100, thus b (False Positive rate) is inversely proportional to PPV; and PPV is directly proportional to Prevalence of disease in a population.",
+      "So, False Positive rate (FP rate) is inversely proportional to the prevalence of disease in the population."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0837",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Preclampsia patient at 38 weeks of gestation is started on oxytocin to augment her labor and the patient is now requesting for epidural analgesia. Anaesthetic considerations include",
+  "options": [
+    "No work up is required prior to performing epidural anaesthesia, as this will treat her hypertension",
+    "The presence of hypertension and oedema requires further workup before proceeding.",
+    "Neuraxial anaesthesia should be avoided, as there is increased risk of bleeding",
+    "Avoid systemic opiates, as the risk of respiratory depression is too high"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Always ensure adequate hemostasis prior to epidural anaesthesia. Platelet count less than <50000/microliter is contraindicated to neuroxial interventions due to high risk epidural hematoma.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Always ensure adequate hemostasis prior to epidural anaesthesia.",
+      "Platelet count less than <50000/microliter is contraindicated to neuroxial interventions due to high risk epidural hematoma."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

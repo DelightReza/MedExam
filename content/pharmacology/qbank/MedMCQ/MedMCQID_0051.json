@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0051",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The highest risk associated with the use of oral contraceptives is in:",
+  "stem": "Which of the following hormone is/are under inhibitory control of hypyothalamus?",
   "options": [
-    "Hepatic necrosis",
-    "Permanent sterility",
-    "Thromboembolic disorders",
-    "Cancer of breast"
+    "Prolactin",
+    "Only Prolactin",
+    "Only Growth hormone",
+    "Both Prolactin and Growth hormone"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Serious Complications Leg vein thrombosis and pulmonary embolism: The older preparations increased the incidence of venous thromboembolism, but this is found to be less marked (only 2-3 patients per 1000 women years) with the newer reduced steroid content pills. However, even low-dose pills pose significant risk in women > 35 years of age, diabetics, hypertensives and in those who smoke. The excess risk is due to the estrogen component of the OC, and normalizes shortly after stopping the OC. Rise in BP: Occurred in 5-10% women taking the earlier pills. The again is less frequent and smaller in magnitude with the low-dose pills of today. If the BP rises, best is to stop OCs: the BP normalizes in the next 3-6 months.",
+  "explanationSummary": "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine. Somatostatin inhibits GH, ACTH, TSH. Dopamine inhibits prolactin. GH is under both stimulatory (GHRH) and inhibitory control (Somatostatin) Prolactin is only under inhibitory control (dopamine). Note: Read the question carefully; if they ask which hormones of anterior pituitary are under inhibitory control (as in this question), answer should be both prolactin and GH. However, if they ask the question, which hormone is ONLY under inhibitory control, then answer should be only prolactin.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "However, even low-dose pills pose significant risk in women > 35 years of age, diabetics, hypertensives and in those who smoke.",
-      "The excess risk is due to the estrogen component of the OC, and normalizes shortly after stopping the OC.",
-      "Rise in BP: Occurred in 5-10% women taking the earlier pills."
+      "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine.",
+      "Somatostatin inhibits GH, ACTH, TSH.",
+      "Dopamine inhibits prolactin."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

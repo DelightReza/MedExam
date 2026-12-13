@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2523",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "dnb_2018",
+  "topicName": "DNB 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Quantitative test for same group of individuals before and after study is:-",
+  "options": [
+    "Paired t- test",
+    "Unpaired t- test",
+    "Z- test",
+    "Chi-Square test"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "1. Z-test for large samples 2. t-test for small samples applied as: a. Unpaired t-test (two independent samples) b. Paired t-test (single sample correlated observations) 3. ANOVA test for 3 or more samples Parametric Tests Non Parametric Tests Based on Normal distribution Non normal distribution Type of data Quantitative Qualitative Compares Means %, Propoions, Fractions Examples Paired t-test Unpaired t-test ANOVA test Sign test Chi-square test Wilcoxan test",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "DNB 2018",
+    "keyPoints": [
+      "Z-test for large samples 2.",
+      "t-test for small samples applied as: a.",
+      "Unpaired t-test (two independent samples) b."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

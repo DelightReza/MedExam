@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0040",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A 6 year old patient with anemia, on electrophoresis shows HbF of 90% and HbA2 of 3%. Which of the following will be seen on peripheral smear",
+  "stem": "Which of the following is most common location of intracranial neurocysticercoses:",
   "options": [
-    "A,B",
-    "A,C",
-    "B,C",
-    "ABC"
+    "Brain parenchyma",
+    "Spinal cord.",
+    "Basal cisternae.",
+    "Medulla oblongata."
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The peripheral smears given shows: A - Target cell B - Howell jolly bodies C - Poikilocytosis. - All these features are characteristic to b- Thalassemia major. - Best investigation for the diagnosis of any kind of hemoglobinopathy-HPLC (High Performance Liquid Chromatography)",
+  "explanationSummary": "Cysticercosis is a parasitic infection that results from ingestion of eggs from the adult tapeworm. When cysticercosis involves the central nervous system, it is called neurocysticercosis. The cyst degenerates, leaks fluid from the larval cyst into the brain parenchyma, generating a strong immune response, characterized by enhancement on CT and MRI Downs Syndrome It is first seen either with seizures (70-90%) or headache.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "The peripheral smears given shows: A - Target cell B - Howell jolly bodies C - Poikilocytosis.",
-      "- All these features are characteristic to b- Thalassemia major.",
-      "- Best investigation for the diagnosis of any kind of hemoglobinopathy-HPLC (High Performance Liquid Chromatography)"
+      "Cysticercosis is a parasitic infection that results from ingestion of eggs from the adult tapeworm.",
+      "When cysticercosis involves the central nervous system, it is called neurocysticercosis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1778",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "beta_oxidation_of_fatty_acids",
+  "topicName": "Beta oxidation of fatty acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The enzyme involved in the activation for fatty acids beta oxidation is?",
+  "options": [
+    "Thiophorase",
+    "Thiokinase",
+    "Thiolase",
+    "Thioesterase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Fatty acids must first be conveed to an active intermediate before oxidation. This is the only step in the oxidation of a fatty acid that requires energy from ATP. In the presence of ATP and coenzyme A, the enzyme acyl-CoA synthetase (thiokinase) catalyzes the conversion of fatty acid (or FFA) to an \"active fatty acid\" or acyl-CoA, using one high-energy phosphate and forming AMP and PPi. The PPi is hydrolyzed by inorganic pyrophosphatase with the loss of a fuher high-energy phosphate, ensuring that the overall reaction goes to completion. Acyl-CoA synthetases are found in the endoplasmic reticulum, peroxisomes, and on the outer membrane of mitochondria.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Beta oxidation of fatty acids",
+    "keyPoints": [
+      "Fatty acids must first be conveed to an active intermediate before oxidation.",
+      "This is the only step in the oxidation of a fatty acid that requires energy from ATP.",
+      "The PPi is hydrolyzed by inorganic pyrophosphatase with the loss of a fuher high-energy phosphate, ensuring that the overall reaction goes to completion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

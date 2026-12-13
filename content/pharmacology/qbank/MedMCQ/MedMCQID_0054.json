@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0054",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A patient requires 180 mg ceftriaxone. The l contains 500 mg/5ml of ceftriaxone. You have a 2 ml syringe with l0 divisions per ml. How many divisions in the 2 ml syringe will you fill to give 180 mg ceftriaxone?",
+  "stem": "Which of the following is used for the treatment of paucibacillary leprosy?",
   "options": [
-    "9",
-    "18",
-    "l0",
-    "12"
+    "2 drugs for 6 months",
+    "2 drugs for 12 months",
+    "3 drugs for 6 months",
+    "3 drugs for 12 months"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "18500 mg/ 5 ml means 100 mg/l ml. Since 100 mg is present in 1 ml, therefore, 180 mg of drug is present in 1.8 ml.Now it is clear that we must administer 1.8 ml of the above solution to administer the desired amount of drug.Last thing is to calculate the divisions to administer 1.8 ml.10 division per ml means each 0. 1 ml is equal to 1 division.Therefore, 1 .8 ml will be equal to l8 divisions.",
+  "explanationSummary": "According to the latest guidelines treatment of multibacillary and paulibacillary leprosy is same expect for duration of treatment. Multibacillary Paulibacillary Rifampin 600 mg once a month supervised 600 mg once a month supervised Clofazimine 300 mg once a month supervised + 50 mg daily self administered 300 mg once a month supervised + 50 mg daily self administered Dapsone 100 mg daily self administered 100 mg daily self administered Duration 12 months 6 months",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "18500 mg/ 5 ml means 100 mg/l ml.",
-      "1 ml is equal to 1 division.Therefore, 1 .8 ml will be equal to l8 divisions."
+      "According to the latest guidelines treatment of multibacillary and paulibacillary leprosy is same expect for duration of treatment."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4018",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "concept_of_health_and_disease",
+  "topicName": "Concept of health and disease",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a state during 2017, approximately 10% of all deaths in age group 0 to 14 years were due to accidents and injuries, while in the age group 15 to 35 years, 20% of all deaths were due to accidents and injuries. How many times is the risk of dying due to accidents and injuries among 15 to 35 years as compared to 0 - 14 years?",
+  "options": [
+    "2",
+    "0.5",
+    "1",
+    "Cannot be concluded from the data"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The % of deaths is actually PMRs (propoional moality ratios) for the two age groups. The PMR gives up the propoion of deaths that are due to a given cause out of the total deaths but does not give us the risk of dying due to that disease. The risk of death due to accidents and injuries in a paicular age group would be given by the age and cause-specific moality rate. Ref : Park 23rd edition Pgno : 405",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Concept of health and disease",
+    "keyPoints": [
+      "The % of deaths is actually PMRs (propoional moality ratios) for the two age groups.",
+      "The PMR gives up the propoion of deaths that are due to a given cause out of the total deaths but does not give us the risk of dying due to that disease.",
+      "The risk of death due to accidents and injuries in a paicular age group would be given by the age and cause-specific moality rate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

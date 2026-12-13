@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6360",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A city has a population of 10000 with 500 diabetic patients. A new diagnostic test gives true positive result in 350 patients and false positive result in 1900 patients. Which of the following is/are true regarding the test ?",
+  "options": [
+    "Prevalence is 5%",
+    "Sensitivity is 70%",
+    "Specificity is 80%",
+    "All"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Prevalence is 5%; 'b' i.e., Sensitivity is 70% & 'c' i.e., Specificity is 80% In this question : Total patients = 500 (diabetic patients) True positive patients = 350 Thus remaining 150 (500-350) are false negative. 350 So, sensitivity of test = 350+150 70% Similarly, Total non-diseased are = 9500 (10000-500) Among these false positive are = 1900 Thus remaining 7600 are ture negative (9500-1900) 7600 So, specificity of test = = 80% 9500 500 o Prevalance of disease = x 100 = 5% 10000",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: All"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

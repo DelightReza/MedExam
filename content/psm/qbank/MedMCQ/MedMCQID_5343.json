@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5343",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "On a given day, a hospital had 50 admissions with about 20 girls and 30 boys, out of which 10 girls and 20 boys needed surgery. What is the possibility of picking up a person requiring surgery -",
+  "options": [
+    "6-Feb",
+    "5-Mar",
+    "2-Jan",
+    "25-Jun"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "3/5 o Out of 50, 30 (10 girls + 20 boys) persons required surgery. So, every individual has a 30/50 (3/5) chance of having surgery.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "3/5 o Out of 50, 30 (10 girls + 20 boys) persons required surgery.",
+      "So, every individual has a 30/50 (3/5) chance of having surgery."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,36 +2,35 @@
   "qid": "MedMCQID_SURGERY_0190",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon",
     "#ExceptTrap"
   ],
-  "stem": "All of the following are true about OPSI (Overwhelming Postsplenectomy Infection), Except:",
+  "stem": "H. pylori has been implicated in all, except",
   "options": [
-    "Maximum risk is within 1 year of splenectomy",
-    "Begins with mild appearing prodrome",
-    "May present with septic shock",
-    "Usually does not respond to antibiotic treatment"
+    "Gastric ulcer",
+    "Gastric carcinoma",
+    "Gastric lymphoma",
+    "GIST"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "(Maximum risk is within 1 year of splenectomy) Overwhelming Postsplenectomy Infection (OPSI) Splenectomised patients are likely to suffer from severe infections. This syndrome is called overwhelming postsplenectomy infection (OPSI). OPSI is among the more devastating sequelae of asplenia and is the most common fatal late complication of splenectomy. The loss of the spleen's ability to filter and phagocytose bacteria and parasitized blood cells predisposes the patient to infection by encapsulated bacteria or parasites. Splenectomy also results in the loss of a significant source of antibody production. Infection may occur at any time after splenectomy;",
+  "explanationSummary": "H pylori infection is almost always present in the setting of active chronic gastritis and is present in most patients with duodenal (80% to 95%) and gastric (60% to 90%)ulcers. Most patients with gastric cancer have current or past H. pylori infection.There is also a strong association between mucosa-associated lymphoid tissue (MALT)lymphoma and H. pylori infection.Sabiston 20e pg: 1223",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "G.I.T",
     "keyPoints": [
-      "(Maximum risk is within 1 year of splenectomy) Overwhelming Postsplenectomy Infection (OPSI) Splenectomised patients are likely to suffer from severe infections.",
-      "This syndrome is called overwhelming postsplenectomy infection (OPSI).",
-      "OPSI is among the more devastating sequelae of asplenia and is the most common fatal late complication of splenectomy."
+      "H pylori infection is almost always present in the setting of active chronic gastritis and is present in most patients with duodenal (80% to 95%) and gastric (60% to 90%)ulcers.",
+      "Most patients with gastric cancer have current or past H.",
+      "pylori infection.There is also a strong association between mucosa-associated lymphoid tissue (MALT)lymphoma and H."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

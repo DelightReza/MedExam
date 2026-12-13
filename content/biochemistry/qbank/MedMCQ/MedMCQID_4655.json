@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4655",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Glucocorticoids (steroids) can be used as a treatment for asthma and inflammatory conditions whereas NSAIDs are used to treat inflammation but have no use in asthma treatment. Which of the following statements most accurately describes why these treatments differ?",
+  "options": [
+    "Steroids block production of all eicosanoids, whereas NSAIDs only block production of thromboxanes and prostaglandins.",
+    "NSAIDs block production of all eicosanoids, whereas steroids only block production of leukotrienes.",
+    "NSAIDs block production of leukotrienes and prostaglandins, whereas steroids block production of thromboxanes and leukotrienes.",
+    "Steroids block production of leukotrienes and prostaglandins, whereas NSAIDs block production of leukotrienes and thromboxanes."
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The eicosanoids (prostaglandins, thromboxanes, and leukotrienes) are synthesized from polyunsaturated fatty acids released from membrane phospholipids by phospholipase A2 . Glucocorticoids inhibit phospholipase A2 and thereby block production of all eicosanoids. NSAIDs inhibit COX, which converts arachidonic acid to prostaglandins and thereby block prostaglandin production. Because thromboxanes are derived from prostaglandins, NSAIDs also indirectly block thromboxane production. Leukotrienes, however, are produced from arachidonic acid by a different pathway (lipoxygenase) than prostaglandins and thereby are not blocked by NSAIDs. Leukotrienes are involved in asthma, so leukotriene inhibitors can be used to treat asthma.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "The eicosanoids (prostaglandins, thromboxanes, and leukotrienes) are synthesized from polyunsaturated fatty acids released from membrane phospholipids by phospholipase A2 .",
+      "Glucocorticoids inhibit phospholipase A2 and thereby block production of all eicosanoids.",
+      "NSAIDs inhibit COX, which converts arachidonic acid to prostaglandins and thereby block prostaglandin production."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

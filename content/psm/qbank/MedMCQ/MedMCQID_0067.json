@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PSM_0067",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Child has received full rabies vaccination in December 2018 and now presented with oozing wound on great toe and the pet had vaccination also, what would you do now?",
+  "stem": "The probability of a test detecting a truly positive person from the population of diseased is the",
   "options": [
-    "No vaccine",
-    "2 doses of vaccine on day 0 and 3",
-    "Full 5 doses of vaccines",
-    "Rabies Ig and full vaccination"
+    "Specificity of the test",
+    "Positive predictive value of the test",
+    "Sensitivity of the test",
+    "Likelihood ratio"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer B. 2 doses of vaccine on day 0 and 3Two doses of vaccine on Day 0 & 3 should be administered to this boy.This case is classified under WHO category III since the bleeding was present at the site of dog-bite(toe). This kid should receive PEP without any delay as his immunization was done more than 3 months ago.",
+  "explanationSummary": "Sensitivity of a screening test detects: true positives among all diseased. Specificity of a screening test detects: true negatives among all healthy. PPV detects: true positives among all those who are positive on a screening test NPV detects: true negatives among all those who are negative on a screening test.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "This kid should receive PEP without any delay as his immunization was done more than 3 months ago."
+      "Sensitivity of a screening test detects: true positives among all diseased.",
+      "Specificity of a screening test detects: true negatives among all healthy.",
+      "PPV detects: true positives among all those who are positive on a screening test NPV detects: true negatives among all those who are negative on a screening test."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

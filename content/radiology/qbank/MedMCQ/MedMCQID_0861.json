@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0861",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Gyromagnetic propey of Hydrogen nucleus is used in",
+  "options": [
+    "USG",
+    "PET",
+    "CT",
+    "MRI"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "MRI is based on Gyromagnetic propey of H+ ions, Protons. ULTRASOUND is based on Pulse echo principle and Piezoelectric effect. CT SCAN is based on Linear attenuation of X rays.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "MRI is based on Gyromagnetic propey of H+ ions, Protons.",
+      "ULTRASOUND is based on Pulse echo principle and Piezoelectric effect.",
+      "CT SCAN is based on Linear attenuation of X rays."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

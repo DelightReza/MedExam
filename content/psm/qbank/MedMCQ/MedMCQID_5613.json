@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5613",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "As compared to a routine case control study, nested case control study avoids problems (in study design) related to -",
+  "options": [
+    "Temporal association",
+    "Confounding bias",
+    "Need for long follow up",
+    "Randomization"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A nested case-control (NCC) study is a variation of a case-control study in which cases and controls are drawn from the population in a fully enumerated coho. Usually, the exposure of interest is only measured among the cases and the selected controls. Thus the nested case-control study is more efficient than the full coho design.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "A nested case-control (NCC) study is a variation of a case-control study in which cases and controls are drawn from the population in a fully enumerated coho.",
+      "Usually, the exposure of interest is only measured among the cases and the selected controls.",
+      "Thus the nested case-control study is more efficient than the full coho design."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PSM_0072",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which is the best distribution to study the daily admission of head injury patients in a trauma care centre",
+  "stem": "Child has received full rabies vaccination in December 2018 and now presented with oozing wound on great toe and the pet had vaccination also, what would you do now?",
   "options": [
-    "Normal distribution",
-    "Binomial distribution",
-    "Uniform distribution",
-    "Poisson distribution"
+    "No vaccine",
+    "2 doses of vaccine on day 0 and 3",
+    "Full 5 doses of vaccines",
+    "Rabies Ig and full vaccination"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "POISSON DISTRIBUTION: Is a ‘discrete probability distribution’ that expresses the ‘probability of a number of events occurring in a fixed period of time’ (if these events occur with a known average rate and independently of the time since the last event) It can also be used for the number of events in other specified intervals such as distance, area or volume Is generally used to model the number of events occurring within a given time interval Is a discrete distribution which takes on the values X = 0, 1, 2, 3,…. In the given question, one has to study the daily admission of head injury patients in a trauma care centre, Since, it describes the no. of events in time (no. of head injury patients admitted per day, Therefore, it is a Poisson distribution.",
+  "explanationSummary": "Answer B. 2 doses of vaccine on day 0 and 3Two doses of vaccine on Day 0 & 3 should be administered to this boy.This case is classified under WHO category III since the bleeding was present at the site of dog-bite(toe). This kid should receive PEP without any delay as his immunization was done more than 3 months ago.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "In the given question, one has to study the daily admission of head injury patients in a trauma care centre, Since, it describes the no.",
-      "of head injury patients admitted per day, Therefore, it is a Poisson distribution."
+      "This kid should receive PEP without any delay as his immunization was done more than 3 months ago."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

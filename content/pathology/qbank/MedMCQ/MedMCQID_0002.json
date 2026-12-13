@@ -1,36 +1,39 @@
 {
   "qid": "MedMCQID_PATHOLOGY_0002",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2016,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
-  "repeatTags": [],
-  "format": "ONE_LINER",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [
+    "AIIMS 2016"
+  ],
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Vwf factor is produced by:",
+  "stem": "A 30-year-old male patient presented with dyspnea ECHO showed mitral stenosis with left atrial hypertrophy. Excised mitral valve is as shown. What is the diagnosis?",
   "options": [
-    "Platelets",
-    "Endothelial cells",
-    "Neutrophils",
-    "Monocytes"
+    "Tuberculosis",
+    "Sarcoidosis",
+    "Rheumatic heart diseases",
+    "Fungal granuloma"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Endothelial cellsVon willebrand factor (vWF)* This is the larger component.* It is produced by endothelial cells (main source) and megakaryocytes.It has two major functions ?* Helps in platelets adhesion by interacting with platelet membrane glycoprotein ib-IX.* Stabilizes factor VIllc.",
+  "explanationSummary": "Vegetations in various conditionsAnother important question in cardiology is gross and microscopic changes in myocardial infarction (May AIIMS 2016)Morphologic changes of myocardial infarctionTime after onsetGross examinationLight microscopy4-12No obvious changeCoagulation necrosis; edema; hemorrhage<24Dark mottlingCoagulation necrosis (eosinophilia)Pyknosis of nuclei and vacuolar degeneration \"Wavy fibers\"1-3 daysMottling with yellow- tan infarct centerCoagulation necrosisLoss of nuclei and striationsNeutrophilic infiltration3-7 daysCentral yellow- tan softening with hyperemic borderMyofibers desolutionNeutrophilic decreasePhagocytosis of dead cells by macrophages at infarct border7-10 daysDepressed red-tan marginsGranulation tissue formation10-14 daysNoticible infarct bordersWell-established granulation tissue with collagen deposition2-…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "C.V.S",
     "keyPoints": [
-      "Key answer: Endothelial cells"
+      "Key answer: Rheumatic heart diseases"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

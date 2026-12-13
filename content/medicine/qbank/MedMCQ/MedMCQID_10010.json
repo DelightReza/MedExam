@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_10010",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Insulin synthesis is stimulated by glucose levels above",
+  "options": [
+    "30 mg%",
+    "40 mg%",
+    "50 mg%",
+    "70 mg%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Glucose levels >70 mg/dL stimulate insulin synthesis, primarily by enhancing protein translation and processing.Glucose stimulation of insulin secretion begins with its transpo into the beta cell by a facilitative glucose transpoer. Glucose phosphorylation by glucokinase is the rate-limiting step that controls glucose-regulated insulin secretion.Ref: Harrison 19e pg: 2402",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Glucose phosphorylation by glucokinase is the rate-limiting step that controls glucose-regulated insulin secretion.Ref: Harrison 19e pg: 2402"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

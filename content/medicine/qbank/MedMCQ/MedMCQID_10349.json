@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_10349",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
+  ],
+  "stem": "A 4-year-old boy has a chronic microcytic anemia, but no other symptoms. His physical examination is normal except for splenomegaly. His condition is due to decreased alpha-chain production, which leads to four beta-chain tetramer formation (HbH).For the above patient with a hemoglobin abnormality, select the most likely diagnosis.",
+  "options": [
+    "beta-thalassemia major",
+    "HbH disease",
+    "sickle cell disease",
+    "HbC disease"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "HbH (four beta-chains) most commonly results from the compound heterozygous state for alpha thalassemia (-/-a). The phenotypic expression of the disease is quite variable.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "HbH (four beta-chains) most commonly results from the compound heterozygous state for alpha thalassemia (-/-a).",
+      "The phenotypic expression of the disease is quite variable."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

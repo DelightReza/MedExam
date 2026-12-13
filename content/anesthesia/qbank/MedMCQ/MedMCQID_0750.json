@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0750",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are safety measures to prevent the delivery of hypoxic gas mixture to the patient except –",
+  "options": [
+    "Location of oxygen valve after the N2O valve",
+    "Presence of a PIN index system to prevent wrong attachment of the N2O and oxygen cylinders",
+    "Location of a fail-safe valve downstream from the nitrous oxide supply source",
+    "All of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Pin index system is to prevent incorrect cylinder attachment (not to prevent delivery of hypoxic gas mixture). Location of important parts :- Flow control valve and flow meter (rotameter) of oxygen should be in downstream position (most distal). Fail-valve is located downstream from N2O and other non-oxygen gas supply source, but not downstream from O2 supply source.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Pin index system is to prevent incorrect cylinder attachment (not to prevent delivery of hypoxic gas mixture).",
+      "Location of important parts :- Flow control valve and flow meter (rotameter) of oxygen should be in downstream position (most distal).",
+      "Fail-valve is located downstream from N2O and other non-oxygen gas supply source, but not downstream from O2 supply source."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

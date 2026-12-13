@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3431",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 32-year-old male is a known hypertensive and is being planned for cholecystectomy. Which of the following anesthetic agents is contraindicated in this person?",
+  "options": [
+    "Propofol",
+    "Ketamine",
+    "Midazolam",
+    "Etomidate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ketamine increases all pressures (blood pressure, intracranial tension, intraocular pressure) in the body. It is therefore intravenous anesthetic of choice for shock and should be avoided in hypertensive patients (increases blood pressure). Further, it is contraindicated in glaucoma (increases IOP) and head injuries (increases ICT).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Ketamine increases all pressures (blood pressure, intracranial tension, intraocular pressure) in the body.",
+      "It is therefore intravenous anesthetic of choice for shock and should be avoided in hypertensive patients (increases blood pressure).",
+      "Further, it is contraindicated in glaucoma (increases IOP) and head injuries (increases ICT)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

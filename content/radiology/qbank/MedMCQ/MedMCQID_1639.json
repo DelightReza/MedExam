@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1639",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "nuclear_medicine",
+  "topicName": "Nuclear medicine",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True about Hybrid PET/CT scans:",
+  "options": [
+    "Functional-anatomical mapping",
+    "Provide images that help to pinpoint the abnormal metabolic activity to respective anatomical structures",
+    "Can differentiate benign from malignant lesions as small as 1 cm.",
+    "All of the above"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Hybrid imaging allows the superimposition of PET and CT images, a technique known as functional-anatomical mapping. Hybrid PET/CT scans provide images that help pinpoint the abnormal metabolic activity to anatomical structures seen on CT and provide more accurate diagnoses than the two scans performed separately. FDG-PET : It can differentiate benign from malignant lesions as small as 1 cm. However, false-negative findings can occur in lesions with low metabolic activity such as carcinoid tumors and bronchioloalveolar cell carcinomas, or in lesions <1 cm in which the required threshold of metabolically active malignant cells is not present for PET diagnosis. False-positive results can be seen due to FDG uptake in inflammatory conditions such as pneumonia and granulomatous diseases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nuclear medicine",
+    "keyPoints": [
+      "Hybrid imaging allows the superimposition of PET and CT images, a technique known as functional-anatomical mapping.",
+      "Hybrid PET/CT scans provide images that help pinpoint the abnormal metabolic activity to anatomical structures seen on CT and provide more accurate diagnoses than the two scans performed separately.",
+      "FDG-PET : It can differentiate benign from malignant lesions as small as 1 cm."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

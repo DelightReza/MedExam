@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4169",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Chance of passing a genetic disease 'y' trait by the affected parents to children is 0.16. They plan to have two children. Probability of both the children having 'y' trait is ?",
+  "options": [
+    "zero",
+    "0.16",
+    "0.32",
+    "0.0256"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "0.0256 As the chance of passing a genetic disease 'y' trait by the affected parent is 0.16, every child has 0.16 (16%) probability of getting 'y' trait. Because parents are planning to have two children: (i) Probability of 1st child having 'y' trait P (A) = 0.16 (16%) (ii) Probability of 2nd child having 'y' trait P (B)= 0.16 (16%) To know the probability of both children having 'y' trait, multiplication law is applicable as both events are independent to each other/not mutually exclusive (occurence of `y' trait in one child does not exclude the probability of having y trait in other) = P1= P (A) x P (B)= 0.16 x 0.16 = 0.0256 (2.56%) Following facts are also impoant related to this questions: Probability of 1st child not having `y' trait, P (C)= 0.84 or 84% (1 - 0.16) a Probability of 2nd child not having 'y' trait, P (D)= 0.84 Therefore,…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "0.0256 As the chance of passing a genetic disease 'y' trait by the affected parent is 0.16, every child has 0.16 (16%) probability of getting 'y' trait."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

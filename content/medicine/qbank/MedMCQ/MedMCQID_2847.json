@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_2847",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "cvs",
+  "topicName": "CVS",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 36-year-old male comes with a 2-day history of chest pain. The pain has been continuous and does not change with activity. Vital signs show normal BP, mild tachycardia and tachypnea, and an oxygen saturation of 90% on room air. Cardiopulmonary exam is normal. An ECG shows a rate of 106 beats/min, left axis detion, left ventricular hyperophy, PR depression, and T wave inversions in V2 to V5. Troponin and CPK-MB are minimally elevated. What is the most likely diagnosis.",
+  "options": [
+    "Pulmonary embolism",
+    "Costochondritis",
+    "Pericarditis",
+    "Unstable angina"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Option A: Pulmonary embolism= Ruled out because PE ECG findings are S1Q3T3/Sinus tachycardia Option C: PR segment depression = Atrial myocardium damage T wave inversion - Ventricular myocardium damage This is talking about diffuse damage in the hea. Option D: ECG of unstable angina= ST normal Sometimes ST | T wave inversion & hemodynamic parameters are normal so it unlikely to be unstable angina.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CVS",
+    "keyPoints": [
+      "Option D: ECG of unstable angina= ST normal Sometimes ST | T wave inversion & hemodynamic parameters are normal so it unlikely to be unstable angina."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

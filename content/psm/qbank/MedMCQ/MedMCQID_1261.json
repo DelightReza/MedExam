@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1261",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Birth weight of all 10 babies born an in a nursing home on a day was 2.7 kg. Standard deviation is -",
+  "options": [
+    "0",
+    "1",
+    "0. 27",
+    "2.7"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Standard deviation is a measure of dispersion from central value. In the question, there is only one central value (2.7 Kg) as all 10 babies have same weight. Thus, there is no dispersion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Standard deviation is a measure of dispersion from central value.",
+      "In the question, there is only one central value (2.7 Kg) as all 10 babies have same weight.",
+      "Thus, there is no dispersion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

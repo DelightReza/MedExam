@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3795",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A competitive inhibitor of an enzyme will?",
+  "options": [
+    "Alter the Vmax of the reaction",
+    "Bind to the same site as the substrate",
+    "Decrease the apparent Km for the substrate",
+    "Decrease the turnover number"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Substances that reduce the activity of an enzyme are called inhibitors. Reversible inhibitors bind to an enzyme but rapidly dissociate from it . There are several types of reversible inhibitors: Competitive inhibitors usually resemble the substrate and compete with it for binding at the active site. Thus, increasing the concentration of substrate will decrease the percent inhibition of the enzyme. The Vmax is unchanged, but the Km is increased. A noncompetitive inhibitor binds with equal affinity to both enzyme and enzyme-substrate complex. This binding leads to a distoion of the substrate binding site, so new substrate cannot bind and/or the product cannot be released. In this kind of inhibition, the Vmax is decreased (choice A), but the Km is not altered. Adding more substrate will not reverse this type of inhibition.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Substances that reduce the activity of an enzyme are called inhibitors.",
+      "Reversible inhibitors bind to an enzyme but rapidly dissociate from it .",
+      "There are several types of reversible inhibitors: Competitive inhibitors usually resemble the substrate and compete with it for binding at the active site."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

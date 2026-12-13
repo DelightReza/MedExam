@@ -2,33 +2,34 @@
   "qid": "MedMCQID_MICROBIOLOGY_0036",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Beta-1,3-D Glucan testing is done for all except-",
+  "stem": "Which stage of plasmodium vivax is infective to mosquito?",
   "options": [
-    "Aspergillosis",
-    "Mucormycosis",
-    "Candidiasis",
-    "Pneumocystis"
+    "Sporozoite",
+    "Gametocyte",
+    "Merozoite",
+    "Zygote"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Mucormycosis* Detection of fungal antigens in body fluids, including cryptococcus capsular polysaccharide, histoplasma antigen, galactomannan, and b-d-glucan, is viewed as being clinically useful for at least the presumptive diagnosis of invasive fungal infections.b-d-Glucan is an attractive antigen in that it is found in a broad range of fungal agents, including the commonly encountered agents Candida spp., Aspergillus spp., and Pneumocystis jirovecii.",
+  "explanationSummary": "When certain forms of blood stage parasites (gametocytes, which occur in male and female forms) are ingested during blood feeding by a female Anopheles mosquito, they mate in the gut of the mosquito and begin a cycle of growth and multiplication in the mosquito. After 10-18 days, a form of the parasite called a sporozoite migrates to the mosquito’s salivary glands. When the Anopheles mosquito takes a blood meal on another human, anticoagulant saliva is injected together with the sporozoites, which migrate to the liver, thereby beginning a new cycle. Ref :https://www.cdc.gov/malaria/about/biology/index.html",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Key answer: Mucormycosis"
+      "After 10-18 days, a form of the parasite called a sporozoite migrates to the mosquito’s salivary glands.",
+      "When the Anopheles mosquito takes a blood meal on another human, anticoagulant saliva is injected together with the sporozoites, which migrate to the liver, thereby beginning a new cycle.",
+      "Ref :https://www.cdc.gov/malaria/about/biology/index.html"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

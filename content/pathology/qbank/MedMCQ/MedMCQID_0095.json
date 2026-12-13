@@ -2,33 +2,34 @@
   "qid": "MedMCQID_PATHOLOGY_0095",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All are features of reversible cell injury EXCEPT",
+  "stem": "Platelet derived growth factor is released in vessels from:",
   "options": [
-    "ER swelling",
-    "Dens deposition of mitochondria",
-    "Bleb",
-    "Detachment of ribosome"
+    "Endothelial cells",
+    "Fibroblasts",
+    "Macrophages",
+    "Alpha granules"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. DENS DEPOSITION OF MITOCHONDRIAThe ultrastructural changes (seen on electron microscopy) are:-Plasma membrane alterations - Blebbing blunting loss of microvilli.Mitochondrial changes - Swelling, small amorphous densities.Dilatation of ER and detachment of ribosomeNuclear alterations",
+  "explanationSummary": "Platelet activation: The adherent platelets get activated, undergo a shape change and degranulate. The granules in the platelets can be Alpha granules having P-selectin, fibrinogen, fibronectin, factors V and VIII, platelet factor 4, platelet-derived growth factor, and transforming growth factor-β. Delta granules or delta bodies having ADP, ATP, ionized calcium, histamine, serotonin, and epinephrine.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Dens deposition of mitochondria"
+      "Platelet activation: The adherent platelets get activated, undergo a shape change and degranulate.",
+      "The granules in the platelets can be Alpha granules having P-selectin, fibrinogen, fibronectin, factors V and VIII, platelet factor 4, platelet-derived growth factor, and transforming growth factor-β.",
+      "Delta granules or delta bodies having ADP, ATP, ionized calcium, histamine, serotonin, and epinephrine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,33 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0052",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following is the complication of massive blood transfusion?",
+  "stem": "Which is false about apoptosis?",
   "options": [
-    "Metabolic acidosis",
-    "Metabolic alkalosis",
-    "Respiratory alkalosis",
-    "Respiratory acidosis"
+    "No inflammation",
+    "Plasma membrane intact",
+    "Organelle swelling",
+    "Affected by dedicated genes"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Transfused blood contains chemical known as citrate and the liver conves this citrate into bicarbonate . High amount of bicarbonate in body leads to metabolic alkalosis",
+  "explanationSummary": "Apoptosis is genetically regulated, hence apoptosis is sometimes referred to as programmed cell death. Plasma membrane remains intact in apoptosis hence there is no leakage of enzymes and inflammation Apoptosis cause activation of caspase and protease which cause cells to shrink . Hence organelle swelling is not a feature of apoptosis. It is a feature of reversible cell injury or necrosis Characteristic feature of apoptosis microscopically is chromatin condensation",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Transfused blood contains chemical known as citrate and the liver conves this citrate into bicarbonate .",
-      "High amount of bicarbonate in body leads to metabolic alkalosis"
+      "Apoptosis is genetically regulated, hence apoptosis is sometimes referred to as programmed cell death.",
+      "Plasma membrane remains intact in apoptosis hence there is no leakage of enzymes and inflammation Apoptosis cause activation of caspase and protease which cause cells to shrink .",
+      "Hence organelle swelling is not a feature of apoptosis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

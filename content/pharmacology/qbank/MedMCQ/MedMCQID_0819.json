@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0819",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "neet_2019",
+  "topicName": "NEET 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Variation in drug responsiveness to a paicular dose of the drug in different individuals can be obtained from:-",
+  "options": [
+    "Graded Dose Response Curve",
+    "Efficacy",
+    "Potency",
+    "Quantal Dose response Curve"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ED50 : dose at which 50% of subject will responds to drug. Potency :- Measure of amount of drug necessary to produce an effect of a given magnitude. Efficacy: Magnitude of response a drug can cause when it interacts with a receptor. Depends on of drug receptor complex formed. * In this Quantal DRC, x-axis represents the log dose and y-axis represents the percentage of population responding.* It is used when responses are like all or none. The middle point of curve when projected to x-axis gives effective dose and lethal dose in 50% of population.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "NEET 2019",
+    "keyPoints": [
+      "ED50 : dose at which 50% of subject will responds to drug.",
+      "Potency :- Measure of amount of drug necessary to produce an effect of a given magnitude.",
+      "Efficacy: Magnitude of response a drug can cause when it interacts with a receptor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

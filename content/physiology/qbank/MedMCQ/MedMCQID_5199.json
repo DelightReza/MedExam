@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5199",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_2",
+  "topicName": "Respiratory System Pa 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with carbon monoxide poisoning is treated with hyperbaric oxygen that increases the aerial PO2 to 2000 mm Hg. The amount of oxygen dissolved in the aerial blood (in ml/100 ml) is:",
+  "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Since the solubility of oxygen is 0.003 ml O2/100 ml blood, an aerial PO2 of 2000 mm Hg will increase the concentration of the dissolved oxygen to 6 ml O2/100 ml blood. Note that this actually exceeds the normal aerial-venous difference for the oxygen concentration.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 2",
+    "keyPoints": [
+      "Since the solubility of oxygen is 0.003 ml O2/100 ml blood, an aerial PO2 of 2000 mm Hg will increase the concentration of the dissolved oxygen to 6 ml O2/100 ml blood.",
+      "Note that this actually exceeds the normal aerial-venous difference for the oxygen concentration."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

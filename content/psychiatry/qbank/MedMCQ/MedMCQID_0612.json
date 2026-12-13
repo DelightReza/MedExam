@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSYCHIATRY_0612",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psychiatry",
+  "topicId": "psychiatry_high_yield",
+  "topicName": "Psychiatry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which drug acts through alpha subunit of GABA?",
+  "options": [
+    "Benzodiazepine",
+    "Barbiturate",
+    "Haloperidol",
+    "TCA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The exact subunit structures of native GABA receptors are still unknown, but it is thought that most GABA receptor are composed of α, β and γ subunits that coassemble with some uncertain stoichiometry. Binding site of GABA is on β -subunit. Benzodiazepine site is located on the a subunit but the stabilization or completion of that site in the assembled structure requires also the γ subunit. \"The photo - affinity labeling of the benzodiazepine site has confirmed, using isoform - antibodies, to be on an α and not a γ subunit\". So, BZD binding site is present on α subunit at α - γ interface, and both α & γ units are required for BZDs action. Barbiturates act on Picrotoxin site that is located usually on β- subunit at α -β interface. Both α & β subunit are required for barbiturates action. GABA → β - subunit.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psychiatry High-Yield",
+    "keyPoints": [
+      "Binding site of GABA is on β -subunit.",
+      "Benzodiazepine site is located on the a subunit but the stabilization or completion of that site in the assembled structure requires also the γ subunit.",
+      "\"The photo - affinity labeling of the benzodiazepine site has confirmed, using isoform - antibodies, to be on an α and not a γ subunit\"."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

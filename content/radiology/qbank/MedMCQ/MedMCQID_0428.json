@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0428",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of these factors has no effect on response of cells to irradiation?",
+  "options": [
+    "Linear energy transfer",
+    "Oxygen",
+    "Image receptor used",
+    "Dose rate"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The dose required to produce a certain biologic effect is reduced as the linear energy transfer (LET) of the radiation is increased. Higher LET radiations (e.g., α particles) are more efficient in damaging biologic systems, because their high ionization density is more likely than X rays to induce double-strand breakage in DNA. The greater cell damage sustained in the presence of oxygen is related to the increased amounts of hydrogen peroxide and hydroperoxyl free radicals formed. The term 'dose rate' indicates the rate of exposure. Exposure of biologic systems to a given dose at a high dose rate causes more damage than exposure to the same total dose given at a lower dose rate. White and Pharoah's Oral Radiology Principles and Interpretation 8th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "The dose required to produce a certain biologic effect is reduced as the linear energy transfer (LET) of the radiation is increased.",
+      "Higher LET radiations (e.g., α particles) are more efficient in damaging biologic systems, because their high ionization density is more likely than X rays to induce double-strand breakage in DNA.",
+      "The greater cell damage sustained in the presence of oxygen is related to the increased amounts of hydrogen peroxide and hydroperoxyl free radicals formed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

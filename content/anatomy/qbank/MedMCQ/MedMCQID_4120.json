@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANATOMY_4120",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If there are 4 nucleotides instead of 3 in codon, how many amino acids may be formed",
+  "options": [
+    "4",
+    "16",
+    "21",
+    "256"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Codons consisting of two nucleotides each could provide for only 16 (42) specific codons, whereas codons of three nucleotides could provide 64 (43) specific codons. Similarly codons with 4 nucleotides could provide 256(44) specific codons",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Codons consisting of two nucleotides each could provide for only 16 (42) specific codons, whereas codons of three nucleotides could provide 64 (43) specific codons.",
+      "Similarly codons with 4 nucleotides could provide 256(44) specific codons"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

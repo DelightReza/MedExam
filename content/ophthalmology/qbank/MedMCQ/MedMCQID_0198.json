@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0198",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "lens",
-  "topicName": "Lens",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Posterior capsulotomy after cataract is done using",
+  "stem": "Treatment of choice for Eale’s disease",
   "options": [
-    "Argon Laser",
-    "Nd YAg",
-    "Holmium",
-    "Diode laser"
+    "Corticosteroids",
+    "Antibiotics",
+    "Antihistaminics",
+    "Surgery"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(Refer: AK Khurana Comprehensive Ophthalmology, 6th edition, pg no. 214 - 215)After cataract, if thin, can be cleared centrally by Nd: YAG laser capsulotomy. Dissection with cystitome or Zeigler&;s knife also be used. Thick membranous after cataract needs surgical membranectomy.",
+  "explanationSummary": "1. Medical treatment. Course of oral corticosteroids for extended periods is the main stay of treatment during active inflammation. A course of antitubercular therapy has also been recommended in selective cases. 2. Laser photocoagulation of the retina is indicated in stage of neovascularizion. 3. Vitreoretinal surgery is required for non- resolving vitreous haemorrhage and tractional retinal detachment.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Lens",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "(Refer: AK Khurana Comprehensive Ophthalmology, 6th edition, pg no.",
-      "214 - 215)After cataract, if thin, can be cleared centrally by Nd: YAG laser capsulotomy.",
-      "Dissection with cystitome or Zeigler&;s knife also be used."
+      "Course of oral corticosteroids for extended periods is the main stay of treatment during active inflammation.",
+      "A course of antitubercular therapy has also been recommended in selective cases.",
+      "Laser photocoagulation of the retina is indicated in stage of neovascularizion."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

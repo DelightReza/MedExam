@@ -2,33 +2,33 @@
   "qid": "MedMCQID_ENT_0074",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "larynx",
+  "topicName": "Larynx",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Which Ca has best prognosis:",
+  "stem": "Most common pa of larynx involved in Tuberculosis is",
   "options": [
-    "Carcinoma lip",
-    "Carcinoma cheek",
-    "Carcinoma tongue",
-    "Carcinoma palate"
+    "Anterior",
+    "Posterior",
+    "Middle",
+    "Anywhere"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Oral malignancy with best prognosis is carcinoma lips. Oral cancer with worst prognosis is floor of mouth carcinoma.",
+  "explanationSummary": "Tubercular laryngitisThe disease affects the posterior third of larynx more commonly than anterior paThe pas affected in descending order of frequency are:- i) Interarytenoid fold, ii) Ventricular band, iii) Vocal cords, iv) EpiglottisRef: PL Dhingra, Diseases of Ear, Nose & Throat, 7th edition, pg no. 329 - 330",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Larynx",
     "keyPoints": [
-      "Oral malignancy with best prognosis is carcinoma lips.",
-      "Oral cancer with worst prognosis is floor of mouth carcinoma."
+      "Key answer: Posterior"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

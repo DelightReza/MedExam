@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3857",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In molecular cloning, Blue-white screening is used for -",
+  "options": [
+    "To screen for recombinant vectors",
+    "To detect gene mutations",
+    "To identify desired chromosomal DNA insert in plasmid vectors",
+    "To detect host DNA in situ"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Screening for selecting the cells with vector DNA containing the desired insertional DNA sequence can be done by : Antibiotic resistance markers:- Allow only cells in which the vector has been transfected to grow. Blue-white screening:- It is based on lac operon. The hydrolysis of X-gal by β-galactosidase cause blue colour in colonies & indicates that colonies contain the unligated vector. Whereas, white colonies indicate insertion of foreign DNA and loss of cells ability to hydrolyse marker. PCR, restriction fragment analysis and DNA sequencing:- Confirmatory methods.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Blue-white screening:- It is based on lac operon.",
+      "The hydrolysis of X-gal by β-galactosidase cause blue colour in colonies & indicates that colonies contain the unligated vector.",
+      "Whereas, white colonies indicate insertion of foreign DNA and loss of cells ability to hydrolyse marker."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

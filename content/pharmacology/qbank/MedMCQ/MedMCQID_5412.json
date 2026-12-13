@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5412",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Vasopressin decreases the volume of urine primarily by causing:",
+  "options": [
+    "Decrease in glomerular filtration rate",
+    "Decrease in renal blood flow",
+    "Decrease in water permeability of descending limb of loop of Henle",
+    "Increase in water permeability of collecting duct cells"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In the absence of ADH, collecting ducts are impermeable to water. ADH increases the exocytosis and decreases the endocytosis of water channels (aquaporins) in the collecting duct cells. This results in increase in permeability of collecting ducts to water.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "In the absence of ADH, collecting ducts are impermeable to water.",
+      "ADH increases the exocytosis and decreases the endocytosis of water channels (aquaporins) in the collecting duct cells.",
+      "This results in increase in permeability of collecting ducts to water."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

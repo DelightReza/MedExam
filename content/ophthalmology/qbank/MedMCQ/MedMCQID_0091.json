@@ -2,35 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0091",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is an ocular emergency ?",
+  "stem": "A patient presents to the emergency department with uniocular diplopia. Examination with oblique illumination shows golden crescent while examination with coaxial illumination show a dark crescent line. Which of the following is the most likely diagnosis –",
   "options": [
-    "CRAO",
-    "Optic neuritis",
-    "Acute congestive glaucoma",
-    "All of the above"
+    "Lenticonus",
+    "Coloboma",
+    "Microspherophakia",
+    "Ectopia lentis"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "All of the above Ocular emergencies include those conditions that result in acute, severe pain in association with sudden vision loss, or that may lead to vision loss if left untreated; and traumatic conditions that affect globe or adnexa. Comon ophthalmic emergencies are :- Acute congestive glaucoma Ruptured globe Ulcerative or traumatic corneal diseases Optic neuritis Hyphema Endophthalmitis Acute blindness Orbital cellulitis Eyelid or conjunctival laceration Central retinal aerial occlusion (CRAG) Anterior lens subluxation Retinal detachment",
+  "explanationSummary": "Presence of uniocular diplopia together with the finding of the golden crescent on oblique illumination (edge of subluxated lens) or black crecent line on coaxial illumination (edge of subluxated lens) suggests a diagnosis of `subluxation' of the crystalline lens. Ectopic lens refers to the displacement of shows lens from its normal position (subluxation, dislocation).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Key answer: All of the above"
+      "Ectopic lens refers to the displacement of shows lens from its normal position (subluxation, dislocation)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

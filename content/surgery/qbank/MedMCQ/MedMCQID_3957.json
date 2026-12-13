@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3957",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient had 3 cm mass over the lower lip and a single lymph node measuring 3 cm was present on contralateral side. TNM staging of this lip carcinoma will be:",
+  "options": [
+    "T1 N2a",
+    "T2 N2b",
+    "T2 N2c",
+    "T1 N2b"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Tis: Carcinoma in insites. T1: Tumor <2 cm. T2: 2-4 cm. T3: > 4 cm. N1: Single ipsilateral Lymph node < 3 cm. N2a: Single ipsilateral Lymph node > 3 cm but < 6 cm. N2b: Multiple ipsilateral Lymph node of size < 6 cm. N2c: Bilateral or contralateral Lymph node of size < 6 cm. N3: Any Lymph node of size > 6 cm or pericapsular invasion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Tis: Carcinoma in insites.",
+      "N1: Single ipsilateral Lymph node < 3 cm.",
+      "N2a: Single ipsilateral Lymph node > 3 cm but < 6 cm."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

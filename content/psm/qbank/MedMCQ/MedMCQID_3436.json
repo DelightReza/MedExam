@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3436",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "TATA memorial hospital conducted a cohort study on 7000 subjects who were smokers over a ten-year period& found 70 subjects developed lung cancer. Concurrent evaluation of general population in the catchment area of hospital, out of 7000 non-smoker subjects only 7 developed lung cancer. The RR for developing lung cancer is",
+  "options": [
+    "1",
+    "10",
+    "100",
+    "0.1"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "TATA memorial hospital conducted a cohort study on 7000 subjects who were smokers over a tenyear period & found 70 subjects developed lung cancer, Thus, Iexp = × 1000 = 10 per thousand Also, concurrent evaluation of general population in the catchment area of hospital, out of 7000 non-smoker subjects only 7 developed lung cancer, Thus, Inon-exp = × 1000 = 1 per 1000 Therefore, RR = 10 per 1000/ 1 per 1000 = 10",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: 10"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

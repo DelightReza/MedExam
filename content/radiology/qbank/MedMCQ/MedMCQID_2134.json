@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2134",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following imaging techniques gives maximum radiation exposure to the patient?",
+  "options": [
+    "Chest X-ray",
+    "MRI",
+    "CT scan",
+    "Bone scan"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Radiation exposure (in decreasing order) CT scan > Bone scan > X-ray MRI & USG has no radiation risk",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Radiation exposure (in decreasing order) CT scan > Bone scan > X-ray MRI & USG has no radiation risk"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

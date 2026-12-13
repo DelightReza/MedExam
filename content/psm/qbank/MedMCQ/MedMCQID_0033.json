@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0033",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "HIV sentinel surveillance provides data:",
+  "stem": "A latex agglutination test for detection of meningitis was approved. Calculate the sensitivity and specificity of the test based on the data given below: Test PositiveTest NegativeDiseased273Non-diseased595",
   "options": [
-    "To monitor disease trends",
-    "To identify high risk population",
-    "To estimate disease incidence",
-    "To assess the quality of related services"
+    "Sensitivity 90% Specificity 95%",
+    "Specificity 90% Sensitivity 95%",
+    "Sensitivity 80% Specificity 90%",
+    "Sensitivity 75% Specificity 95%"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "To monitor disease trendsAlthough the HIV sentinel surveillance data has been primarily used for monitoring the trends, i.e. to assess how rapidly HIV infection increases or decreases over the time in different groups and areas, it can also provide an estimate of the total burden of HIV infection in the counttyHIV Sentinel SurveillanceAfter the establishment of the fact that the HIV infection is present in wide geographic areas, the objective of the sentinel surveillance was redefined to monitor the trends of HIV infectionQThe objective of the surveillance is best achieved by annual cross-sectional survey of the risk group in the same place over a few years by unlinked anonymous serological testing procedures by two ERS (i.e.",
+  "explanationSummary": "Sensitivity 90% Specificity 95%Sensitivity:Introduced as a statistical index of diagnostic accuracy.Defined as the ability of a test to identify correctly all those who have the disease, that is 'true positive:\"Specificity:Measures the propoion of negatives that are correctly identified as such, e.g., the percentage of healthy people who are correctly identified as not having the condition, that is true negative. Sensitivity = Propoion of persons with the condition who test positive: a /(a + c)`t = 27/30 = 90% .Specificity = Propoion of persons without the condition who test negative: d /(b + d)deg = 95/100 = 95%.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "To monitor disease trendsAlthough the HIV sentinel surveillance data has been primarily used for monitoring the trends, i.e."
+      "Key answer: Sensitivity 90% Specificity 95%"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -2,38 +2,37 @@
   "qid": "MedMCQID_ENT_0135",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "ent_q_bank",
+  "topicName": "ENT Q Bank",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "The most common cause of conductive deafness in children is",
+  "stem": "A 35 yr old male female singer presents with complains of hoarseness, vocal fatigue & pain in neck on prolonged phonation. Direct laryngoscopy shows bilateral pin head size swelling on Ant.1/3 & post 2/3 junction of vocal cord. What could be the probable diagnosis ?",
   "options": [
-    "ASOM",
-    "Wax",
-    "Serous otitis media",
-    "Otosclerosis"
+    "Vocal polyp",
+    "Vocal nodule",
+    "Acute laryngitis",
+    "Acute pharyngitis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "SEROUS OTITIS MEDIA, SECRETORY OTITIS MEDIA, MUCOID OTITIS MEDIA, \"GLUE EAR\" This is an insidious condition characterized by accumulation of nonpurulent effusion in the middle ear cleft. The fluid is nearly sterile. The disease affects children of 5-8 years of age. Hearing loss. This is the presenting and sometimes the only symptom. It is insidious in onset and rarely exceeds 40 dB. Deafness may pass unnoticed by the parents and may be accidentally discovered during audiometric screening tests. Ref : Diseases of ENT by Dhingra 6th edition Pgno : 64",
+  "explanationSummary": "Vocal nodule (singer's or screamer's node) Seen symmetrically on the free edge of vocal cord, at the junction of anterior one third, with the posterior two thirds (i.e. area of maximum vibration of cord). Vocal nodules are bilateral. Mostly seen in teachers, vendors, actors or pop singers as they speak in unnatural low tones or at high intensities for prolonged periods. symptoms include: hoarseness breathlessness a \"rough\" voice a \"scratchy\" voice a harsh-sounding voice shooting pain from ear to ear feeling like you have a \"lump in your throat\" neck pain less ability to change your pitch voice and body tiredness Vocal polyp is typically unilateral but arising from the same position as vocal nodule.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "ENT Q Bank",
     "keyPoints": [
-      "SEROUS OTITIS MEDIA, SECRETORY OTITIS MEDIA, MUCOID OTITIS MEDIA, \"GLUE EAR\" This is an insidious condition characterized by accumulation of nonpurulent effusion in the middle ear cleft.",
-      "The fluid is nearly sterile.",
-      "The disease affects children of 5-8 years of age."
+      "Vocal nodule (singer's or screamer's node) Seen symmetrically on the free edge of vocal cord, at the junction of anterior one third, with the posterior two thirds (i.e.",
+      "area of maximum vibration of cord).",
+      "Vocal nodules are bilateral."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

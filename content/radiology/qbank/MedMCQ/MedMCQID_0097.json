@@ -2,33 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0097",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "Bone Density is best studied by –",
+  "stem": "Best way to evaluate discrepancy in articular disc of TMJ is:",
   "options": [
-    "CT scan",
-    "DEXA scan",
-    "MRI scan",
-    "Bone scan"
+    "Transpharyngeal projection",
+    "MRI",
+    "Arthrography",
+    "Arthroplasty"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "DEXA scan is the gold standard test for screening of bone density (to rule out asteoporosis).",
+  "explanationSummary": "Soft tissues of the joint (articular disk) can be imagined with MRI or Arthrography. MRI produces superb images of the soft tissues in internal derangement of the disk. Arthrography is invasive and has the risk of infection and allergic reaction due to the contrast agent.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "DEXA scan is the gold standard test for screening of bone density (to rule out asteoporosis)."
+      "Soft tissues of the joint (articular disk) can be imagined with MRI or Arthrography.",
+      "MRI produces superb images of the soft tissues in internal derangement of the disk.",
+      "Arthrography is invasive and has the risk of infection and allergic reaction due to the contrast agent."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

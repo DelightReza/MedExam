@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0046",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Major mechanism of action of nitrates in acute attack of angina is:",
+  "stem": "Like all opioids, tramadol acts as an analgesic drug by stimulating mu opioid receptors. Apa from this, the additional mechanism of action of tramadol is?",
   "options": [
-    "Coronary vasodilation",
-    "Decrease in preload",
-    "Decrease in afterload",
-    "Decrease in hea rate"
+    "Serotonin and nor-adrenaline reuptake inhibition",
+    "Anticholinergic",
+    "Antihistaminic",
+    "Serotonin and dopamine reuptake inhibition"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Aim for the treatment of classical angina is decrease in work of hea. It can be accomplished by decrease in preload, decrease in afterload or decrease in hea rate. Nitrates act by production of nitric oxide (NO). NO stimulates guanylate cyclase in smooth muscles which leads to formation of cGMP. Later acts on smooth muscles to cause vasodilation. Nitrates mainly produce NO in veins leading to its predominant action as venodilation. Dilation of veins results in decrease in pre-load. Therefore major mechanism of action of nitrates in angina is decrease in preload. However, in variant angina these drugs benefit by causing coronary vasodilation as variant angina occurs due to vasospasm of coronary aery.",
+  "explanationSummary": "Serotonin and nor-adrenaline reuptake inhibition* Tramadol differs from other traditional opioid medications in that it doesn't just act as a m-opioid agonist, but also affects monoamines by modulating the effects of neurotransmitters involved in the modulation of pain such as serotonin and norepinephrine which activate descending pain inhibitory pathways.* Tramadol's effects on serotonin and norepinephrine mimic the effects of other SNRI antidepressants such as duloxetine and venlafaxine.* Tramadol exists as a racemic mixture consisting of two pharmacologically active enantiomers that both contribute to its analgesic propey through different mechanisms and are also themselves metabolized into active metabolites: (+)-tramadol and its primary metabolite (+)-O-desmethyl-tramadol (M1) are agonists of the m opioid receptor while (+)-tramadol…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Aim for the treatment of classical angina is decrease in work of hea.",
-      "It can be accomplished by decrease in preload, decrease in afterload or decrease in hea rate.",
-      "Nitrates act by production of nitric oxide (NO)."
+      "Key answer: Serotonin and nor-adrenaline reuptake inhibition"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

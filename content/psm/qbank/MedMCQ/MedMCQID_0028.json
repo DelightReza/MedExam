@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PSM_0028",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A latex agglutination test for detection of meningitis was approved. Calculate the sensitivity and specificity of the test based on the data given below: Test PositiveTest NegativeDiseased273Non-diseased595",
+  "stem": "A researcher said he has discovers a new drug which is effective in chronic hypeensives with a p value of < 0.10. Which of the following is true regarding the same?",
   "options": [
-    "Sensitivity 90% Specificity 95%",
-    "Specificity 90% Sensitivity 95%",
-    "Sensitivity 80% Specificity 90%",
-    "Sensitivity 75% Specificity 95%"
+    "The test is 90% reproducible",
+    "90% of test results could have occurred by chance",
+    "Not more than 10% of the people benefitted by the drug could he due to chance",
+    "90% of patients will be benefitted by giving the drug"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Sensitivity 90% Specificity 95%Sensitivity:Introduced as a statistical index of diagnostic accuracy.Defined as the ability of a test to identify correctly all those who have the disease, that is 'true positive:\"Specificity:Measures the propoion of negatives that are correctly identified as such, e.g., the percentage of healthy people who are correctly identified as not having the condition, that is true negative. Sensitivity = Propoion of persons with the condition who test positive: a /(a + c)`t = 27/30 = 90% .Specificity = Propoion of persons without the condition who test negative: d /(b + d)deg = 95/100 = 95%.",
+  "explanationSummary": "Answer- C. Not more than 10% of the people benefitted by the drug could he due to chanceThe p (probability) value is used when we wish to see how likely is that a hypothesis is true, The hypothesis is usually that there is no difference between two treatments, known as \"null hypothesis'.The p value gives the probability of any observed difference having happened by chance.p:0.5 means that the probability of any observed difference having happened by chance is 0.5 in I or 50:50.Similarly, a p valae of <0.10 means that the probubility of it happening by chance is 10%.In the question, the probability that the drug affected the chronic hypeensives by chance is less than 1096. Hence, 90% ofthe subjects were benefitted by the drug.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Sensitivity 90% Specificity 95%"
+      "Hence, 90% ofthe subjects were benefitted by the drug."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

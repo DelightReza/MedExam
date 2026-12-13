@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_4397",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following could prevent an allergen from reacting with a specific IgE molecule present on the mast cell membrane?",
+  "options": [
+    "Antihistamine",
+    "Blocking antibody",
+    "Cromolyn sodium",
+    "Epinephrine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Blocking antibody is generally an IgG antibody against the allergen. It is induced in the allergic patient by administering small amounts of allergen over a period of time. When the person is again exposed to the allergen, the IgG reacts with the allergen before it can reach the IgE-coated mast cell. Antihistamines would block histamine receptors but would not react with the allergen before it could reach the IgE-coated mast cell. Cromolyn sodium is a drug that stabilizes mast cell membranes, thus inhibiting degranulation, but would have no effect on allergen binding to IgE on mast cells. Epinephrine is the mainstay of therapy in severe cases of immediate hypersensitivity (anaphylaxis). It increases intracellular cyclic AMP, thus decreasing mast cell degranulation, and causes smooth muscle dilation in the airways.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Blocking antibody is generally an IgG antibody against the allergen.",
+      "It is induced in the allergic patient by administering small amounts of allergen over a period of time.",
+      "When the person is again exposed to the allergen, the IgG reacts with the allergen before it can reach the IgE-coated mast cell."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

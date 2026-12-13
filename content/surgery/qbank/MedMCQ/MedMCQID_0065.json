@@ -2,38 +2,36 @@
   "qid": "MedMCQID_SURGERY_0065",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Most common site of zygomatic arch fracture is:",
+  "stem": "Following road traffic accident, a patient with vague abdominal pain was immediately taken to the operation theatre for emergency laparotomy. On examination, a large, contained, stable, non-pulsatile retroperitoneal hematoma was found on the right side. One-shot IVU shows a barely discernible nephrogram on the right side and prompt uptake and excretion on the left side. What should be the next step to be done?",
   "options": [
-    "Anterior to Zygomaticotemporal suture",
-    "Posterior to Zygomaticotemporal suture",
-    "Zygomaticotemporal suture",
-    "No specific location"
+    "Nephrectomy",
+    "Isolate the proximal renal vessels, open the Gerota's fascia and explore the kidney",
+    "Perform on table retrograde pyelography",
+    "Perform on table angiography"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The zygomatic bone usually fractures in the region of the zygomaticofrontal suture, the zygomaticotemporal suture and the zygomaticomaxillary suture. It is unusual for the zygomatic bone itself to be fractured, but in extreme violence, the bone may be comminuted or split across. Most common site of zygomatic arch fracture is posterior to Zygomaticotemporal suture. The isolated zygomatic arch fracture may occur without displacement of the zygomatic bone. Ref: Oral and maxillofacial surgery , Neelima Anil Malik 4th ed page no 534",
+  "explanationSummary": "Isolate the proximal renal vessels, open the Gerota's fascia and explore the kidney-'With I7/e p281-286; Campbell 10th/1169-1178; Bailey 26th/1286-1288, 25th/1290-1291; JT Sturm, .IF Perry. Jr and A S Cass. Renal aery and vein injury following blunt trauma.Annals of surgery.Vol. 182 (6: 696-698.)",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "The zygomatic bone usually fractures in the region of the zygomaticofrontal suture, the zygomaticotemporal suture and the zygomaticomaxillary suture.",
-      "It is unusual for the zygomatic bone itself to be fractured, but in extreme violence, the bone may be comminuted or split across.",
-      "Most common site of zygomatic arch fracture is posterior to Zygomaticotemporal suture."
+      "Isolate the proximal renal vessels, open the Gerota's fascia and explore the kidney-'With I7/e p281-286; Campbell 10th/1169-1178; Bailey 26th/1286-1288, 25th/1290-1291; JT Sturm, .IF Perry.",
+      "Renal aery and vein injury following blunt trauma.Annals of surgery.Vol."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

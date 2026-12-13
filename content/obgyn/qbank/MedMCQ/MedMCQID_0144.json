@@ -2,38 +2,35 @@
   "qid": "MedMCQID_OBGYN_0144",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All are true about aneuploidy except:",
+  "stem": "A 22 years old gravida 3 para 2 lady delivers a normal child followed by delivery of an intact placenta. Following delivery, the lady develops severe per vaginal bleeding after 30 minutes. On table sonogram revealed retained placental tissue. What is the suspected type of placenta?",
   "options": [
-    "30% of trisomy 21 fetus die in utero",
-    "80% of trisomy 18 fetus die in uero",
-    "Occurrence of aneuploidy has no relation with the progression of mother's age",
-    "The recurrence risk for nondysjunctional aneuploidy is 1% higher"
+    "Membranous placenta",
+    "Placenta fenestrae",
+    "Placenta accreta",
+    "Placenta succenturiata"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Aneuploidy Each human cell consists of 23 pair of chromosomes i.e., the normal chromosome number is 46 Aneuploidy is a deviation from the normal number of 46 chromosome. Which could be be 47 or 45 chromosomes or it can be defined as state of having chromosome number that is not multiple of 23. Nondisjunction Nondisjunction is failure of paired homologus chromosomes to separate during the first meiotic division that leads to the production of gametes (ova and spermatozoa). Thus, some gametes receive two and other receive none of the involved pair. After the second meiotic division the resulting gametes will have 24 and 22 chromosomes respectively. Such gametes are aneuploid. Anaphase lag In anaphase lag, one homologus chromosome in meiosis or one chromatid in mitosis lags behind and is left out of the cell nucleus.",
+  "explanationSummary": "Placenta succenturiataSuccenturiate lobeSmall accessory lobes develop at a small distance from the main placentadeg.These lobes have vessels that course through the membranesdeg.If these vessels overlie the cervix to create a vasa pre, they can cause dangerous fetal hemorrhage if torndeg.An accessory lobe may be retained in uterus after delivery & cause postpaum uterine",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Aneuploidy Each human cell consists of 23 pair of chromosomes i.e., the normal chromosome number is 46 Aneuploidy is a deviation from the normal number of 46 chromosome.",
-      "Which could be be 47 or 45 chromosomes or it can be defined as state of having chromosome number that is not multiple of 23.",
-      "Nondisjunction Nondisjunction is failure of paired homologus chromosomes to separate during the first meiotic division that leads to the production of gametes (ova and spermatozoa)."
+      "Key answer: Placenta succenturiata"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

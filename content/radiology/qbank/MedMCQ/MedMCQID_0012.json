@@ -2,38 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0012",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Which type of laser is used in waterlase system?",
+  "stem": "26 year old, 6 feet 4 inch male presented to the emergency depament with complaints of acute onset dysnea. On examination, he was tachypneic, other vitals were stable. A chest xray was done which shown the following pathology:",
   "options": [
-    "Argon laser",
-    "Diode Laser",
-    "Nd:YAG laser",
-    "YSGG Laser"
+    "Pneumothorax",
+    "Hydropnemo thorax",
+    "Massive pleural effusion",
+    "Pulmonary embolism"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "It is an erbium laser (Er,Cr:YSGG) that has the ability to remove both hard and soft tissue safely and effectively. The WaterLase iPlus™ laser from BIOLASE, he says, is exceptionally versatile. “This is an all-tissue laser. Not only can it manipulate soft tissue by removing it for procedures such as biopsies and gingivectomies, it can also safely and effectively ablate tooth and bone structure.",
+  "explanationSummary": "- The given image shows * Absent of Bronchovascular markings on the left lung compared to right lung * Left lung shifted or pushed toward the hilum- Hence, the given image is a case of Pneumothorax- If patient has pneumothorax with mediastinal shift, it is Tension pneumothorax and should be immediately managed with needle inseion in 5th ICS in mid-axillary line.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "It is an erbium laser (Er,Cr:YSGG) that has the ability to remove both hard and soft tissue safely and effectively.",
-      "The WaterLase iPlus™ laser from BIOLASE, he says, is exceptionally versatile.",
-      "“This is an all-tissue laser."
+      "Key answer: Pneumothorax"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

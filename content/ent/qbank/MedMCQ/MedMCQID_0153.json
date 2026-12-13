@@ -2,38 +2,37 @@
   "qid": "MedMCQID_ENT_0153",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ent_high_yield",
   "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Most common site of perforation of tympanic membrane in acute suppurative otitis media is:",
+  "stem": "A child presents with barotrauma pain.There is no inflammation of middle ear, management is:",
   "options": [
-    "Anterior superior quadrant",
-    "Anterior inferior quadrant",
-    "Posterior superior quadrant",
-    "Posterior inferior quadrant"
+    "Antibiotics",
+    "Paracetamol",
+    "Suppurative",
+    "Grommet tube inseion"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In acute suppurative otitis media, 85% of cases show a small perforation in antero-inferior quadrant of pars tensa. Perforations in this location were associated with smooth margins, good drainage of pus, and a orable clinical course. Hence this area is termed as \"perforation zone\". Only 15% of perforations occurred in other locations, most typically the posterior-superior quadrant.",
+  "explanationSummary": "Treatment consists of teaching the patient valsalva manoeuvre. If this fails, politzerization or Eustachian tube catheterization is carried out. If fluid is present a myringotomy may be necessary and occasionally in resistant cases, grommet inseion may be required until the middle ear mucosa has returned to normal.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ent High-Yield",
     "keyPoints": [
-      "In acute suppurative otitis media, 85% of cases show a small perforation in antero-inferior quadrant of pars tensa.",
-      "Perforations in this location were associated with smooth margins, good drainage of pus, and a orable clinical course.",
-      "Hence this area is termed as \"perforation zone\"."
+      "Treatment consists of teaching the patient valsalva manoeuvre.",
+      "If this fails, politzerization or Eustachian tube catheterization is carried out.",
+      "If fluid is present a myringotomy may be necessary and occasionally in resistant cases, grommet inseion may be required until the middle ear mucosa has returned to normal."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1084",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ultrasonography_ct_and_mri",
+  "topicName": "Ultrasonography, CT, and MRI",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hounsfield unit is zero for which of the following_____:",
+  "options": [
+    "Air",
+    "Water",
+    "Fat",
+    "Dense bone"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Water* Water is arbitrarily assigned a value of 0HUHU of different tissues of body:* Cortical Bone:+1000HU (Bright white)* Solid soft tissue: from +40 to +80HU (sometimes upto +300)* Acute hemorrhage:+45 to+65 HU* Water: 0HU (Grey)* Fat:-100HU* Lungs:-950 to-700HU* Air:-1000HU (Jet black)* In CT, bone and hemorrhage are white, air and fat is black.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ultrasonography, CT, and MRI",
+    "keyPoints": [
+      "Key answer: Water"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

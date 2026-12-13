@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6270",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "myocardial_infarction",
+  "topicName": "Myocardial Infarction",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with chest pain was brought to the hospital. He was diagnosed to be a case of myocardial infarction and was administered a thrombolytic immediately. However, his cardiac condition worsened and he died. He was diagnosed to be suffering from \"cardiac reperfusion injury\". Which of the following is an expected histological finding in his cardiac tissue?",
+  "options": [
+    "Presence of coagulative necrosis with neutrophilic infiltration",
+    "Deposition of granulation tissue",
+    "Presence of contraction bands",
+    "Fibrosis and scar formation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Restoration of blood flow to ischemic tissues can promote recovery of cells if they are reversibly injured. However, under ceain circumstances, when blood flow is restored to cells that have been ischemic but have not died, injury is paradoxically exacerbated and proceeds at an accelerated pace. This process is calledischemia-reperfusion injury. It is due to sudden influx of free radicals and Ca+2 Neutrophils are responsible for production of free radicals. Re-perfused blood is rich in calcium hence leads formation of contraction bands.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Myocardial Infarction",
+    "keyPoints": [
+      "Restoration of blood flow to ischemic tissues can promote recovery of cells if they are reversibly injured.",
+      "However, under ceain circumstances, when blood flow is restored to cells that have been ischemic but have not died, injury is paradoxically exacerbated and proceeds at an accelerated pace.",
+      "This process is calledischemia-reperfusion injury."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

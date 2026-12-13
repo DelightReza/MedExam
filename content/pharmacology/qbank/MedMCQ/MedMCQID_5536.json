@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5536",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "6-Mercaptopurine (6-MP), frequently used in drug regimens for neoplastic disease, is metabolized by xanthine oxidase. Major dose reductions are advised in patients who are being treated with",
+  "options": [
+    "cimetidine",
+    "sulfinpyrazone",
+    "allopurinol",
+    "indomethacin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Allopurinol is a uricosuric drug used in chronic gout that prevents formation of uric acid from purines by acting as a suicide substrate of xanthine oxidase. The drug is commonly used in patients undergoing treatment of cancer to slow down formation of uric acid derived from purines released by the cytotoxic action of drugs or radiation. The metabolism of 6-mercaptopurine (6-MP), a substrate for xanthine oxidase, is also inhibited by allopurinol, necessitating a major dose reduction to avoid its toxic effects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "Allopurinol is a uricosuric drug used in chronic gout that prevents formation of uric acid from purines by acting as a suicide substrate of xanthine oxidase.",
+      "The drug is commonly used in patients undergoing treatment of cancer to slow down formation of uric acid derived from purines released by the cytotoxic action of drugs or radiation.",
+      "The metabolism of 6-mercaptopurine (6-MP), a substrate for xanthine oxidase, is also inhibited by allopurinol, necessitating a major dose reduction to avoid its toxic effects."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0951",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are True statements regarding Okazaki fragment EXCEPT?",
+  "options": [
+    "Requires DNA polymerase",
+    "Forms on leading strand",
+    "Forms on lagging strand",
+    "Requires helicase for opening"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Forms on leading strand DNA polymerases responsible for copying the DNA templates are only able to \"read\" the parental nucleotide sequence in 3' - 5' direction, and they synthesize the new DNA strands only in 5' - 3' direction. Therefore, 2 newly synthesized chains must grow in opposite directions.The DNA chain which runs in the 3' to 5' direction towards replication fork as continued strand is called leading strand. This requires only one RNA primerThe DNA chain which runs in the 5' to 3' direction away from the replication fork is called lagging strand. It is synthesized discontinuously and requires numerous RNA primers.As the replication fork moves, RNA primers are synthesized at specific intervals. These RNA primers are extended by DNA polymerase III into sho pieces of DNA called Okazaki fragments.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Therefore, 2 newly synthesized chains must grow in opposite directions.The DNA chain which runs in the 3' to 5' direction towards replication fork as continued strand is called leading strand.",
+      "This requires only one RNA primerThe DNA chain which runs in the 5' to 3' direction away from the replication fork is called lagging strand.",
+      "It is synthesized discontinuously and requires numerous RNA primers.As the replication fork moves, RNA primers are synthesized at specific intervals."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

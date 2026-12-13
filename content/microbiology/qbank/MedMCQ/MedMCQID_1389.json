@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1389",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the role of the macrophage during antibody formation?",
+  "options": [
+    "Activation of cytotoxic CD8 T cells",
+    "Delayed hypersensitivity reaction",
+    "Lysis of virus-infected cells",
+    "Processing antigen and presenting it to T helper CD4 cells"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The macrophage phagocytizes exogenous antigens (for example a bacterium), degrading the antigen into small epitopes and presenting them, on MHC class II molecules on its surface, to CD4 T helper cells. Macrophages do not activate cytotoxic CD8 T lymphocytes. The major activator of cytotoxic CD8 T lymphocytes is IL-2 from CD4+ THl cells. Delayed hypersensitivity reactions are the results of CD4+ TH1 cells. These cells do not produce antibody. They secrete gamma interferon and interleukin 2 (IL-2), stimulating more cells to become involved in the delayed hypersensitivity reaction. The cells that paicipate in lysis of virus infected cells are cytotoxic CD8+ T lymphocytes that react with MHC class I molecules containing epitopes of the virus from the infected cell. Macrophages do not paicipate in this activity. Ref: Levinson W. (2012).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Macrophages do not activate cytotoxic CD8 T lymphocytes.",
+      "The major activator of cytotoxic CD8 T lymphocytes is IL-2 from CD4+ THl cells.",
+      "Delayed hypersensitivity reactions are the results of CD4+ TH1 cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4142",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ventricular aneurysm has one of the following characteristic features",
+  "options": [
+    "Persistent ST segment elevation",
+    "Persistent ST segment depression",
+    "Left bundle branch block",
+    "Right bundle branch block"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A left ventricular aneurysm can be diagnosed on ECG when there is persistent ST segment elevation occurring 6 weeks after a known transmural myocardial infarction (usually an anterior MI). Without knowing the past medical history, the ECG changes of an aneurysm may mimic an acute anterior MI. With an anterior or apical aneurysm, the persistent ST elevation is in lead V1 and V2 with associated Q waves indicating the old anterior MI. In an inferior aneurysm it would be in lead II, III and aVF, although this is less common. The only way to be sure that the ECG changes present are from an LV aneurysm (not ST elevation from an acute MI) is to have the patient's history of a prior MI and cardiac imaging to document the presence of an aneurysm.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "A left ventricular aneurysm can be diagnosed on ECG when there is persistent ST segment elevation occurring 6 weeks after a known transmural myocardial infarction (usually an anterior MI).",
+      "Without knowing the past medical history, the ECG changes of an aneurysm may mimic an acute anterior MI.",
+      "With an anterior or apical aneurysm, the persistent ST elevation is in lead V1 and V2 with associated Q waves indicating the old anterior MI."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

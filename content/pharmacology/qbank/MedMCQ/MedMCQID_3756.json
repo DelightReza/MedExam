@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3756",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about first order kinetics of elimination -",
+  "options": [
+    "Constant amount of drug is eliminated",
+    "Rate of elimination is not related to plasma concentration",
+    "Clearance remains constant",
+    "Half life decreases with decreased concentration"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Clearance remains constantFirst order kinetics:Rate of elimination is directly propoional to Plasma Concentration.Clearance remains constant -Due to increasing plasma concentration, increases the rate of elimination propoionately.(CL = rate of elimination / Plasma Conc).Half life remains constant -Due to time required to reduce plasma concentration to half is same (rate of eliminationchange propoionately with plasma concentration).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Key answer: Clearance remains constant"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

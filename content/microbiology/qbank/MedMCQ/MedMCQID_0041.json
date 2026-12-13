@@ -2,34 +2,33 @@
   "qid": "MedMCQID_MICROBIOLOGY_0041",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "CLED media better than Macconkey media",
+  "stem": "Beta-1,3-D Glucan testing is done for all except-",
   "options": [
-    "It stimulates growth of Staph and Candida as it is non selective",
-    "Inhibits swarming of proteus",
-    "Differentiates between Lactose fermenter and non-lactose fermenters",
-    "Sodium taurocholate is used as selective agent."
+    "Aspergillosis",
+    "Mucormycosis",
+    "Candidiasis",
+    "Pneumocystis"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Cysteine electrolyte deficient agar (CLED) is a non-selective media and it stimulates the growth of Staphylococcus and Candida whereas Mac Conkey agar is a selective media. Both CLED and MAC Conkey Agar inhibits the swarming of proteus and differentiate between lactose fermenter and non-lactose fermenter. Both use sodium Taurocholate as a selective agent and so first option is a better option.",
+  "explanationSummary": "Mucormycosis* Detection of fungal antigens in body fluids, including cryptococcus capsular polysaccharide, histoplasma antigen, galactomannan, and b-d-glucan, is viewed as being clinically useful for at least the presumptive diagnosis of invasive fungal infections.b-d-Glucan is an attractive antigen in that it is found in a broad range of fungal agents, including the commonly encountered agents Candida spp., Aspergillus spp., and Pneumocystis jirovecii.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Cysteine electrolyte deficient agar (CLED) is a non-selective media and it stimulates the growth of Staphylococcus and Candida whereas Mac Conkey agar is a selective media.",
-      "Both CLED and MAC Conkey Agar inhibits the swarming of proteus and differentiate between lactose fermenter and non-lactose fermenter.",
-      "Both use sodium Taurocholate as a selective agent and so first option is a better option."
+      "Key answer: Mucormycosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

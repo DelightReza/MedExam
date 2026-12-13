@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0224",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "regional_anesthesia",
+  "topicName": "Regional Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The order of sensory blockade of local anesthesia is:",
+  "options": [
+    "Temperature - pain - touch - pressure",
+    "Pain - pressure - touch - temperature",
+    "Touch - pressure - temperature - pain",
+    "Touch - pain - pressure - temperature"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Individual type of nerve differs in their minimal blocking concentration. Not all sensory and motor modalities are blocked equally by local anesthetics. This is termed differential blockade. For different fibers order of blockade b > AS = C > AU > A b > Aa autonomic > sensory> motor is the sequence of block. for sensory blockade the sequence is Temperature - pain - touch - pressure",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Regional Anesthesia",
+    "keyPoints": [
+      "Individual type of nerve differs in their minimal blocking concentration.",
+      "Not all sensory and motor modalities are blocked equally by local anesthetics.",
+      "This is termed differential blockade."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

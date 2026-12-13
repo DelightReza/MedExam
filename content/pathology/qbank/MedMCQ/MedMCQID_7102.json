@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7102",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_concepts",
+  "topicName": "General Concepts",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The tumor suppressor gene p53 induces cell cycle arrest at:",
+  "options": [
+    "G2-M phase",
+    "S-G2 phase",
+    "G1-S phase",
+    "G0 phase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "G1/S check-point is controlled by p53 whereas G2/M check-point has both p53 dependent as well as independent mechanisms. p53 induces the synthesis of p21 which inhibits cyclin D/Cdk4. This results in stoppage of activation of Rb and cell cycle is arrested in G1/S phase. Fig:- Role of P53 in maintaining the integrity of the genome",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Concepts",
+    "keyPoints": [
+      "G1/S check-point is controlled by p53 whereas G2/M check-point has both p53 dependent as well as independent mechanisms.",
+      "p53 induces the synthesis of p21 which inhibits cyclin D/Cdk4.",
+      "This results in stoppage of activation of Rb and cell cycle is arrested in G1/S phase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

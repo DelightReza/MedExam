@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1048",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True regarding cardio pulmonary resuscitation is -",
+  "options": [
+    "Most common presentation in ECG is asystole",
+    "Compression to ventilation ratio is 5:1",
+    "Adrenaline is given if cardioversion fails.",
+    "Calcuim gluconate is given immediately."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "200 joules are given every 2 minutes after each cycle of cardiopulmonary resuscitation (CPR). During resuscitation, adrenaline(epinephrine, 1 mg i.v.) should be given every 3-5 minutes and consideration given to the use of intravenous amiodarone, especially if ventricular fibrillation or ventricular tachycardia reinitiates after successful defibrillation. Ventricular fibrillation of low amplitude, or 'fine VF', may mimic asystole. If asystole cannot be confidently diagnosed, the patient should be regarded as having 'fineVF' and defibrillated. If an electrical rhythm is present that would be expected to produce a cardiac output, 'pulseless electrical activity' is present. There are several potentially reversible causes that can be easily remembered as a list of four Hs and four Ts.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "200 joules are given every 2 minutes after each cycle of cardiopulmonary resuscitation (CPR).",
+      "Ventricular fibrillation of low amplitude, or 'fine VF', may mimic asystole.",
+      "If asystole cannot be confidently diagnosed, the patient should be regarded as having 'fineVF' and defibrillated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

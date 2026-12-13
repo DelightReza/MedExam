@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2316",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "confounding_and_bias",
+  "topicName": "Confounding and Bias",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a double blind clinical drug trial -",
+  "options": [
+    "Each patient receives a placebo",
+    "Each patient receives both (double) treatment",
+    "The patients do not know which treatment they are receiving",
+    "The patients do not know that they are in a drug trial"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "DOUBLE BLINDING: In a double-blind trial, the patients as well as the investigator are blinded i.e. they don't know who is receiving the study drug and who is receiving placebo. It removes subject & investigator bias. MC binding seen. OTHER TYPES OF BLINDING: Single blinding : Subjects are not aware of treatment. Used to remove subject bias. Triple binding : Subject, investigator & analyzer are not aware of treatment. Removes subject, investigator & analyzer bias. It is best blinding. Open study : Complete absence of blinding.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Confounding and Bias",
+    "keyPoints": [
+      "DOUBLE BLINDING: In a double-blind trial, the patients as well as the investigator are blinded i.e.",
+      "they don't know who is receiving the study drug and who is receiving placebo.",
+      "It removes subject & investigator bias."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

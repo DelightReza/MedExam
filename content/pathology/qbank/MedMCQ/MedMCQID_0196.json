@@ -2,34 +2,34 @@
   "qid": "MedMCQID_PATHOLOGY_0196",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Intravascular heamolysis occurs in",
+  "stem": "Autopsy of a specimen shows pale infarction. Pale infarct is seen in all of the following organs, EXCEPT:",
   "options": [
-    "Hereditory spherocytosis",
-    "Antoimmune haemolytic anemia",
-    "Paroxysmal nocturnal hemoglobinuria",
-    "Thalassemia"
+    "Hea",
+    "Spleen",
+    "Lung",
+    "Kidney"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Paroxysmal noctural hemoglobunuria (PNH) is the only hemolytic anemia caused by an acquired intrinsic defect in the cell membrane. It is associated with intravascular hemolysis. Rest all conditions causes extravascular heamolysis.",
+  "explanationSummary": "Classification of Infarcts: Pale (white, anemic) infarcts: They occur as a result of aerial obstruction in solid organs such as the hea, kidney, spleen, and brain that lack significant collateral circulation. The continuing venous drainage of blood from the ischemic tissue accounts for the pallor of such infarcts. Red (or hemorrhagic) infarcts: They found in tissues that have a double blood supply--eg, lung and liver--or in tissues such as intestine that have collateral vessels permitting some continued flow into the area although the amount is not sufficient to prevent infarction. The infarct is red because of extravasation of blood in the infarcted area from necrotic small vessels.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Paroxysmal noctural hemoglobunuria (PNH) is the only hemolytic anemia caused by an acquired intrinsic defect in the cell membrane.",
-      "It is associated with intravascular hemolysis.",
-      "Rest all conditions causes extravascular heamolysis."
+      "The continuing venous drainage of blood from the ischemic tissue accounts for the pallor of such infarcts.",
+      "The infarct is red because of extravasation of blood in the infarcted area from necrotic small vessels."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

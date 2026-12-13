@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_4563",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "stomach_duodenum",
+  "topicName": "Stomach & Duodenum",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35-year-old man presents with a bleeding duodenal ulcer documented by endoscopy. The patient is somewhat unstable, and bleeding does not stop despite transfusing 8 U of blood. What is the most appropriate surgical therapy?",
+  "options": [
+    "Further blood transfusion alone",
+    "Oversewing the ulcer alone",
+    "Oversewing the ulcer and performing a gastrojejunostomy",
+    "Oversewing the ulcer and performing a vagotomy and pyloroplasty"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "For the patient who is unstable and has a pyloric or duodenal ulcer, oversewing the ulcer and closing the pyloric incision as a pyloroplasty and performing a vagotomy is the procedure of choice because of its low operative mortality. However, this procedure carries a higher-recurrence rate. Major resections, such as antrectomy and subtotal gastrectomy are contraindicated in the unstable patient. At endoscopy biopsies for H. pylori should be taken and, if positive, treatment designed to eradicate H. pylori should be started. Eradication of H. pylori reduces the recurrence rate of bleeding.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Stomach & Duodenum",
+    "keyPoints": [
+      "However, this procedure carries a higher-recurrence rate.",
+      "Major resections, such as antrectomy and subtotal gastrectomy are contraindicated in the unstable patient.",
+      "At endoscopy biopsies for H."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

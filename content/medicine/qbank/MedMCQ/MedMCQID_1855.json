@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_1855",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Static compliance is decreased in all of the following except:",
+  "options": [
+    "ARDS",
+    "Pulmonary edema",
+    "Interstial fibrosis",
+    "Emphysema"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is D (Emphysema): Emphysema is associated with an increased static compliance but decreased dynamic compliance. `The effect of emphysema on compliance is unique in that it results in an increase in static compliance but a decrease in dynamic compliance. Static compliance increases due to destruction of elastic tissues in the alveolar walls. The reduction in elastic tissue makes it easier for the lung to expand in response to distending pressure, However the loss of elastic tissue in the walls of smaller airways makes them vulnerable to dynamic airway compression.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is D (Emphysema): Emphysema is associated with an increased static compliance but decreased dynamic compliance.",
+      "`The effect of emphysema on compliance is unique in that it results in an increase in static compliance but a decrease in dynamic compliance.",
+      "Static compliance increases due to destruction of elastic tissues in the alveolar walls."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

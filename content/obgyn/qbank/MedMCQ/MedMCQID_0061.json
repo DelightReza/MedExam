@@ -2,35 +2,37 @@
   "qid": "MedMCQID_OBGYN_0061",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following markers is not used in quadruple test for antenatal detection of Down syndrome?",
+  "stem": "A female of 36 weeks gestation presents with hypertension, blurring of vision and headache. Her blood pressure reading was 180/120 mm Hg and 174/110 mm Hg after 20 minutes. How will you manage the patient?",
   "options": [
-    "AFP",
-    "ss-hCG",
-    "Estradiol",
-    "Inhibin"
+    "Admit the patient and observe",
+    "Admit the patient, start antihypertensives and continue pregnancy till term.",
+    "Admit the patient, start antihypertensives, MgSO4 and terminate the pregnancy",
+    "Admit oral antihypertensives and follow up in out-patient department"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Quadruple test is the second trimester measurement of maternal serum 1 Alpha fetoprotein ( MSAFP) : decreased2 unconjugated estriol: decreased3 HCG: increased4 Inhibin A : increased - It is done between 15 - 20 weeks",
+  "explanationSummary": "In the question, patient is pres enting with Headache Blurring of vision B/P = 180/120 mm of Hg (later 174/110 mm of Hg) i.e. she is a case of severe pregnancy induced hypertension. First step in the management of this case would be to prevent seizures i.e. give MgSO4. Her B/P should be controlled with antihypertensive and since pregnancy is >34 weeks, therefore terminate pregnancy (which is the definitive management).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Estradiol"
+      "In the question, patient is pres enting with Headache Blurring of vision B/P = 180/120 mm of Hg (later 174/110 mm of Hg) i.e.",
+      "she is a case of severe pregnancy induced hypertension.",
+      "First step in the management of this case would be to prevent seizures i.e."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2193",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 73-year-old man has an inferior infarct with ST elevation documented on right-sided precordial leads. He is hypotensive (blood pressure 90/70 mm Hg) and tachycardic. The JVP is 10 cm, the heart sounds are normal, lungs are clear, and his extremities are cool. What would central hemodynamic monitoring reveal?For the above patient, select the hemodynamic parameters that are most likely to apply.",
+  "options": [
+    "decreased right atrial pressure (RAP), low cardiac output (CO), and increased systemic vascular resistance (SVR)",
+    "increased RAP, decreased CO, increased SVR",
+    "increased RAP, decreased CO, decreased SVR",
+    "decreased RAP, increased CO, decreased SVR"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This man has a right ventricular MI. Primary right ventricular failure is characterized by a disproportionately high right atrial pressure with normal or high wedge pressure. The cardiac output is usually low and systemic vascular resistance is usually normal or increased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "This man has a right ventricular MI.",
+      "Primary right ventricular failure is characterized by a disproportionately high right atrial pressure with normal or high wedge pressure.",
+      "The cardiac output is usually low and systemic vascular resistance is usually normal or increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

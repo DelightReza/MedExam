@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0571",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "body_fluid_compaments",
+  "topicName": "Body fluid compaments",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60 kg man has haematocrit of 40%. His plasma volume would be approximately:",
+  "options": [
+    "2.4 L",
+    "2.9 L",
+    "3.6 L",
+    "5.0 L"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Plasma volume = Total blood volume * (1 - Hematocrit) The total blood volume is about 8% of body weight Blood volume of 60 kg man = 0.08 * 60 = 4.8 L Plasma volume = total blood volume * (1-hematocrit) = 4.8 * (1-0.40) = 4.8 * 0.60 = 2.88 L Also, about 60% of the blood is plasma and 40% is RBCs Thus, plasma = 5% of body weight and haematocrit is 3% of body weight",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Body fluid compaments",
+    "keyPoints": [
+      "Key answer: 2.9 L"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

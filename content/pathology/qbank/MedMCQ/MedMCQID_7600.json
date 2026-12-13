@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7600",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "chronic_inflammation",
+  "topicName": "Chronic Inflammation",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 45-year-old woman with autoimmune hemolytic anemia presents with increasing fatigue. Which of the following mediators of inflammation is primarily responsible for antibody-mediated hemolysis in this patient?",
+  "options": [
+    "Arachidonic acid metabolites",
+    "Coagulation proteins",
+    "Complement proteins",
+    "Kallikrein and kinins"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Activation of the complement cascade by the classical or alternative pathway leads to the cleavage of complement fragments and the formation of biologically active complexes. The C5b fragment aggregates with complement proteins C6, C7, C8 and C9, resulting in the polymerization of the membrane attack complex (MAC). MAC lyses cells by inseing into the lipid bilayer, forming a pore and destroying the permeability barrier of the plasma membrane. Kallikrein and kinins are formed following tissue trauma and mediate pain transmission.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Chronic Inflammation",
+    "keyPoints": [
+      "Activation of the complement cascade by the classical or alternative pathway leads to the cleavage of complement fragments and the formation of biologically active complexes.",
+      "The C5b fragment aggregates with complement proteins C6, C7, C8 and C9, resulting in the polymerization of the membrane attack complex (MAC).",
+      "MAC lyses cells by inseing into the lipid bilayer, forming a pore and destroying the permeability barrier of the plasma membrane."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

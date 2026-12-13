@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3259",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following vitamin is used in the electron transport chain",
+  "options": [
+    "Thiamine",
+    "Riboflavin",
+    "Nicotinic acid",
+    "Vitamin B12"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This question is a tricky one. Both nicotinic acid and riboflavin are important for ETC. NADH (derivative of nicotinic acid) and FADH2 (derivative of riboflavin) serve as the substrates for ETC by donating their electrons. They are not the part of ETC as such. FMN (derivative of riboflavin) is a part of ETC; it is a coenzyme component of complex I (NADH - COQ reductase). So, the best answer here is riboflavin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "This question is a tricky one.",
+      "Both nicotinic acid and riboflavin are important for ETC.",
+      "NADH (derivative of nicotinic acid) and FADH2 (derivative of riboflavin) serve as the substrates for ETC by donating their electrons."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

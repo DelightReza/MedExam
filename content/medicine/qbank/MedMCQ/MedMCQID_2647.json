@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_2647",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Patient presents with hyperkalemia with no ECG changes. All are used for treatment, EXCEPT:",
+  "options": [
+    "Glucose + Insulin",
+    "Sodium bicarbonate",
+    "Calcium gluconate",
+    "Resins"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Prompt treatment is essential for hyperkalemia without ECG changes to prevent cardiac irregularities. It consists of strategies that, Promote potassium redistribution into cells (with glucose, insulin, and beta2-agonist medications) Increase potassium removal (through sodium polystyrene sulfonate, loop diuretics, or hemodialysis). Calcium gluconate administration is indicated when there is ECG changes like arrhythmias. Must know: Hyperkalemia is defined as a serum potassium level >5.5 mmol/L (>5.5 meq/L). Classical ECG manifestations of hyperkalemia: Tall peaked T waves Loss of P waves Widened QRS complex Sine wave pattern Cardiac arrhythmias associated with hyperkalemia include, Sinus bradycardia Sinus arrest Slow idioventricular rythms Ventricular tachycardia Ventricular fibrillation Asystole Ref: Josephson S.A., Samuels M.A. (2012).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Prompt treatment is essential for hyperkalemia without ECG changes to prevent cardiac irregularities.",
+      "Calcium gluconate administration is indicated when there is ECG changes like arrhythmias.",
+      "Must know: Hyperkalemia is defined as a serum potassium level >5.5 mmol/L (>5.5 meq/L)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

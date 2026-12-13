@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0742",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the significance of mutation of CCR5 protein?",
+  "options": [
+    "High resistance to HIV infection",
+    "High susceptibility to HIV infection",
+    "Causes resistance to anti retroviral therapy",
+    "Causes increased virulence of the virus"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The answer to this question is definitely 'A'.Let me explain why. HIV infects T cells that carry CD4 antigen on their surface i.e CD4 T cells.In addition HIV can also affect macrophages that bear CD4 on their surface. The first step in the HIV infection is the binding of envelope glycoprotein of HIV to the CD4 receptor on the T cells/macrophages.How ever this interaction alone is not sufficient for entry and infection of the virus. It needs a second receptor i.e a co-receptor.HIV has two coreceptors- CCR5 CXCR4. Therefore HIV must bind to CD4 receptor and one of the above coreceptor to enter into the cell. Any damage to these coreceptors will prevent HIV from entering the cell, thus leading to resistance to HIV infection. A well known example is a mutation of CCR5 which is called delta 32 mutation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The answer to this question is definitely 'A'.Let me explain why.",
+      "HIV infects T cells that carry CD4 antigen on their surface i.e CD4 T cells.In addition HIV can also affect macrophages that bear CD4 on their surface.",
+      "It needs a second receptor i.e a co-receptor.HIV has two coreceptors- CCR5 CXCR4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

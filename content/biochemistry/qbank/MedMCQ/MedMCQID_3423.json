@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3423",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The pathways that can produce energy even in the absence of O2 is",
+  "options": [
+    "TCA cycle",
+    "Glycolysis",
+    "Fatty acid oxidation",
+    "Respiratory chain"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In Glycolysis--in Absence of O2 (Anaerobic Phase) * In absence of O2, reoxidation of NADH at glyceraldehyde-3-P-dehydrogenase stage cannot take place in the electron-transpo chain. * But the cells have limited coenzyme. Hence to continue the glycolytic cycle NADH must be oxidised to NAD+. This is achieved by reoxidation of NADH by conversion of pyruvate to lactate (without producing ATP) by the enzyme lactate dehydrogenase. SECTION FOUR * It is to be noted that in the reaction catalysed by glyceraldehyde-3-P-dehydrogenase, therefore, no ATP is produced. In anaerobic phase per molecule of glucose oxidation 4 - 2 = 2 ATP will be produced. + 2 ATPRef: MN Chatterjea Textbook of Medical Biochemistry, 8th edition, page no: 332",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory chain",
+    "keyPoints": [
+      "In Glycolysis--in Absence of O2 (Anaerobic Phase) * In absence of O2, reoxidation of NADH at glyceraldehyde-3-P-dehydrogenase stage cannot take place in the electron-transpo chain.",
+      "* But the cells have limited coenzyme.",
+      "Hence to continue the glycolytic cycle NADH must be oxidised to NAD+."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

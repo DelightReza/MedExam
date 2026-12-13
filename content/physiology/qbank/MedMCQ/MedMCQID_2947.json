@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2947",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calcium initiates a skeletal muscle contraction by",
+  "options": [
+    "Binding to tropomyosin",
+    "Being released primarily from the sarcolemma during an action potential",
+    "Binding to troponin",
+    "Covering action binding sites"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "During excitation-contraction coupling in a skeletal muscle fiber, calcium is released from the sarcoplasmic reticulum (not the sarcolemma) and binds to troponin (not tropomyosin or myosin). The binding of calcium to the troponin causes the troponin to shift the position of the tropomyosin to which it is attached, thus uncovering the actin binding sites for binding with myosin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "During excitation-contraction coupling in a skeletal muscle fiber, calcium is released from the sarcoplasmic reticulum (not the sarcolemma) and binds to troponin (not tropomyosin or myosin).",
+      "The binding of calcium to the troponin causes the troponin to shift the position of the tropomyosin to which it is attached, thus uncovering the actin binding sites for binding with myosin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

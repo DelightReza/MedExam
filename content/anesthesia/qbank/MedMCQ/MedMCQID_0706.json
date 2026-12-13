@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0706",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient selected for surgery induced with thiopental i.v. through one of the antecubital veins, complains of severe pain of whole hand. What should be the next line of management in this patient?",
+  "options": [
+    "Give I.V. Ketamine through same needle",
+    "Give I.V. propofol through same needle",
+    "Leave it alone",
+    "Give I.V. lignocaine through same needle"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This patient developed pain after injection of thiopentone because it was administered intraaerially instead of intravenous route. When thiopentone is injected intraaerially, at body pH it gets precipitated into crystals and occlude small aerial blood vessels, provoke intense vasospasm and may lead to complete aerial thrombosis. After aerial injection patients usually complaints of pain distal to injection site, ischemic colour changes in the affected limb and later there can be even ulceration, edema and gangrene.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "This patient developed pain after injection of thiopentone because it was administered intraaerially instead of intravenous route.",
+      "When thiopentone is injected intraaerially, at body pH it gets precipitated into crystals and occlude small aerial blood vessels, provoke intense vasospasm and may lead to complete aerial thrombosis.",
+      "After aerial injection patients usually complaints of pain distal to injection site, ischemic colour changes in the affected limb and later there can be even ulceration, edema and gangrene."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0020",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Absolute refractoriness of a neuron is due to?",
+  "stem": "Find faulty statement regarding muscle spindle:",
   "options": [
-    "Closure of activated Na channels",
-    "Closure of inactivated Na channels",
-    "Hyperpolarization of CI channels",
-    "Opening of rectifier K + channels"
+    "Central zone has no actin and myosin",
+    "Type 1 nuclear bag fibres has low myosin ATPase activity",
+    "Peripheral zone has no actin and myosin",
+    "Type 2 nuclear bag has high level of myosin ATPase activity"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Absolute refractory period: The period during which 2nd action potential cannot be elicited, even with strong stimulus is called \"ABSOLUTE REFRACTORY PERIOD\". Reason for this restriction is that sholy after action potential is initiated, the sodium channels (or calcium channels / both) become inactivated & no amount of excitatory signal applied to these channels at this point will open inactivated gates. Only condition that will allow them to reopen is when membrane potential returns to or gets close to original resting membrane potential level.",
+  "explanationSummary": "Each muscle spindle has three essential elements: (1) A group of specialized intrafusal muscle fibers with contractile polar ends and a noncontractile center. (2) Large diameter myelinated afferent nerves (types Ia and II) originating in the central portion of the intrafusal fibers. (3) Small diameter myelinated efferent nerves supplying the polar contractile regions of the intrafusal fibers.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Absolute refractory period: The period during which 2nd action potential cannot be elicited, even with strong stimulus is called \"ABSOLUTE REFRACTORY PERIOD\".",
-      "Only condition that will allow them to reopen is when membrane potential returns to or gets close to original resting membrane potential level."
+      "Each muscle spindle has three essential elements: (1) A group of specialized intrafusal muscle fibers with contractile polar ends and a noncontractile center.",
+      "(2) Large diameter myelinated afferent nerves (types Ia and II) originating in the central portion of the intrafusal fibers.",
+      "(3) Small diameter myelinated efferent nerves supplying the polar contractile regions of the intrafusal fibers."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

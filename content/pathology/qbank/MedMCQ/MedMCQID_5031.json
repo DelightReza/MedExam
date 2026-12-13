@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5031",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following prevents memory B cells from apoptosis",
+  "options": [
+    "PDGF",
+    "Nerve growth factor",
+    "Insulin like growth factor",
+    "Fibroblast growth factor"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "NGF can drive the expression of genes such as bcl-2by binding to the TrkA receptor, which stimulates the proliferation and survival of the target neuron. High affinity binding between proNGF, soilin, and p75NTR can result in either survival or programmed cell death. Study results indicate that superior cervical ganglia neurons that express both p75NTR and TrkA die when treated with proNGF, while NGF treatment of these same neurons results in survival and axonal growth. Survival and PCD mechanisms are mediated through adaptor protein binding to the death domain of the p75NTR cytoplasmic tail. Survival occurs when recruited cytoplasmic adaptor proteins facilitate signal transduction through tumor necrosis factor receptor members such as TRAF6, which results in the release of nuclear factor kB (NF-kB) transcription activator.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "NGF can drive the expression of genes such as bcl-2by binding to the TrkA receptor, which stimulates the proliferation and survival of the target neuron.",
+      "High affinity binding between proNGF, soilin, and p75NTR can result in either survival or programmed cell death.",
+      "Survival and PCD mechanisms are mediated through adaptor protein binding to the death domain of the p75NTR cytoplasmic tail."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

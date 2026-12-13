@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0410",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Maximum radiation risk is present with:",
+  "options": [
+    "OPG.",
+    "MRI.",
+    "CT scan.",
+    "Ultrasonography."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "MRI Thermography and ultrasonography (USG) contains no radiation risk because they use non-ionizing radiation. CT scan is whit maximum radiation risk",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "MRI Thermography and ultrasonography (USG) contains no radiation risk because they use non-ionizing radiation.",
+      "CT scan is whit maximum radiation risk"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

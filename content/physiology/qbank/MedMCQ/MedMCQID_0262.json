@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0262",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Threshold level for neuronal action potential-",
+  "options": [
+    "-70 mv",
+    "+70 mv",
+    "-55 mv",
+    "+55 mv"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "55 mv * The action potential, which is recorded using an intracellular electrode, has following phases : -1) Resting stage:# This is the resting membrane potential before the action potential. At rest, membrane is said to be \"polarized\" because - 70 mV negative membrane potential (RMP) that is present. Strictly speaking, it is not a part of the action potential.2) Depolarization phase:# The potential shoots up to + 35 mV in less than a millisecond. It is due to opening of \"voltage gated\" Na+ channels which causes influx of sodium, so inside negative charge becomes positive.# From -70 mV to -55 mV (firing Ivel or threshold point) the voltage gated sodium channles open partially.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "55 mv * The action potential, which is recorded using an intracellular electrode, has following phases : -1) Resting stage:# This is the resting membrane potential before the action potential.",
+      "At rest, membrane is said to be \"polarized\" because - 70 mV negative membrane potential (RMP) that is present.",
+      "Strictly speaking, it is not a part of the action potential.2) Depolarization phase:# The potential shoots up to + 35 mV in less than a millisecond."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

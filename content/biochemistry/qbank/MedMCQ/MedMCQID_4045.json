@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4045",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "transcription",
+  "topicName": "Transcription",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following does not need a primer ?",
+  "options": [
+    "DNA Polymerase I",
+    "RNA Polymerase",
+    "DNA Polymerase II",
+    "DNA Polymerase III"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "DNA Polymerase needs RNA primer, which is synthesized by Primase. RNA Polymerase Doesn't need a primer as RNA Polymerases have the ability to initiate synthesis de novo. No proof reading activity DNA dependent RNA Polymerase Shine dalgarno sequence is recognized by protein synthesizing machinery i.e. Ribosome",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Transcription",
+    "keyPoints": [
+      "DNA Polymerase needs RNA primer, which is synthesized by Primase.",
+      "RNA Polymerase Doesn't need a primer as RNA Polymerases have the ability to initiate synthesis de novo.",
+      "No proof reading activity DNA dependent RNA Polymerase Shine dalgarno sequence is recognized by protein synthesizing machinery i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0023",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A researcher said he has discovers a new drug which is effective in chronic hypeensives with a p value of < 0.10. Which of the following is true regarding the same?",
+  "stem": "A child has received full Rabies vaccination in December 2018 and now presented with oozing wound on Great toe and the pet had vaccination also. Next line of management is",
   "options": [
-    "The test is 90% reproducible",
-    "90% of test results could have occurred by chance",
-    "Not more than 10% of the people benefitted by the drug could he due to chance",
-    "90% of patients will be benefitted by giving the drug"
+    "No vaccine required",
+    "RIG + 5 doses of vaccine",
+    "5 doses of vaccines only",
+    "2 doses of Rabies vaccine"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. Not more than 10% of the people benefitted by the drug could he due to chanceThe p (probability) value is used when we wish to see how likely is that a hypothesis is true, The hypothesis is usually that there is no difference between two treatments, known as \"null hypothesis'.The p value gives the probability of any observed difference having happened by chance.p:0.5 means that the probability of any observed difference having happened by chance is 0.5 in I or 50:50.Similarly, a p valae of <0.10 means that the probubility of it happening by chance is 10%.In the question, the probability that the drug affected the chronic hypeensives by chance is less than 1096. Hence, 90% ofthe subjects were benefitted by the drug.",
+  "explanationSummary": "According to NRCP 2015,National Rabies prophylaxis Guidelines (NRPG) says even the pet is vaccinated, no chance is taken, Rabies is 100% Fatal disease. So, Pet's vaccination status is not so relevant in India guidelines Post exposure prophylaxis. 2 IM doses of Rabies vaccine on Day 0,3. Day 0 3 7 14 28 ESSEN Regimen IM 1 1 1 1 1 THAI updated ID Red close R. 2 2 2 0 2 All these vaccinations come under primary level prevention & specific protection. New Recommended Regimens/ Schedules { NEW GUIDELINES} Type of prophylaxis Regimen POST EXPOSURE INTRAMUSCULAR Essen Regimen (1-1-1-1-1) Day 0,3,7,14,28 POST EXPOSURE INTRADERMAL Updated Thai Red Cross Regimen (2-2-2-0-2) Day 0,3,7,28 POST-EXPOSURE IN VACCINATED INDIVIDUALS Day 0,3 PRE-EXPOSURE PROPHYLAXIS Day 0,7,21/28",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Hence, 90% ofthe subjects were benefitted by the drug."
+      "According to NRCP 2015,National Rabies prophylaxis Guidelines (NRPG) says even the pet is vaccinated, no chance is taken, Rabies is 100% Fatal disease.",
+      "So, Pet's vaccination status is not so relevant in India guidelines Post exposure prophylaxis.",
+      "2 IM doses of Rabies vaccine on Day 0,3."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

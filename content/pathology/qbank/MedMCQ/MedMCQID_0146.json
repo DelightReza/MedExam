@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0146",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "general_concepts",
-  "topicName": "General Concepts",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "Hypercalcemia is most commonly associated in which of the following cancers?",
+  "stem": "All of the following are functions of CD 4 helper cells, except-",
   "options": [
-    "Renal cell cancer",
-    "Carcinoma stomach",
-    "Squamous cell carcinoma of lung",
-    "Hepatocellular carcinoma"
+    "Immunogenic memory",
+    "Produce immnoglobulins",
+    "Activate macrophages",
+    "Activate cytotoxic cells"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The most common neoplasm associated with hypercalcemia is squamous cell carcinoma. Other tumors often associated with paraneoplastic hypercalcemia are carcinomas of the lung, kidney, breast and ovary. Paraneoplastic hypercalcemia is caused by parathyroid hormone-related protein (PTHRP) secreted by these tumours. PTHRP increases bone resorp-tion and renal calcium uptake, while inhibiting renal phosphate transpo, effects that raise serum calcium levels.",
+  "explanationSummary": "CD4 T cells are helper T cells. They stimulate B cells to produce antibodies, release of cytokines and are responsible for memory. They do not directly produce any antibody by their own. Basic Pathology, Robbins. Page no.:101",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General Concepts",
+    "title": "General pathology",
     "keyPoints": [
-      "The most common neoplasm associated with hypercalcemia is squamous cell carcinoma.",
-      "Other tumors often associated with paraneoplastic hypercalcemia are carcinomas of the lung, kidney, breast and ovary.",
-      "Paraneoplastic hypercalcemia is caused by parathyroid hormone-related protein (PTHRP) secreted by these tumours."
+      "CD4 T cells are helper T cells.",
+      "They stimulate B cells to produce antibodies, release of cytokines and are responsible for memory.",
+      "They do not directly produce any antibody by their own."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

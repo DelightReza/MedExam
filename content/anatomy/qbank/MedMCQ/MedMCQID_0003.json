@@ -1,34 +1,38 @@
 {
   "qid": "MedMCQID_ANATOMY_0003",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "FMGE",
+  "year": 2019,
   "subjectId": "anatomy",
-  "topicId": "anatomy_high_yield",
-  "topicName": "Anatomy High-Yield",
-  "repeatTags": [],
+  "topicId": "fmge_2019",
+  "topicName": "FMGE 2019",
+  "repeatTags": [
+    "FMGE Jun 2019"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Artery palpable at the anterior border of the masseter is :",
+  "stem": "An injury to the shown area can lead to fracture of which bone (FMGE June 2019)",
   "options": [
-    "Superficial temporal artery",
-    "Facial artery",
-    "Lingual artery",
-    "Maxillary artery"
+    "Lunate",
+    "Scaphoid",
+    "Hamate",
+    "Trapezium"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Facial artery enters the face by winding around the base of the mandible, and by piercing the deep cervical fascia, at the anteroinferior angle of the masseter muscle. It can be palpated here and is called ‘anaesthetist’s artery’.",
+  "explanationSummary": "Anatomical snuff box: The given picture shows anatomical snuff box which is a depression formed at the posterolateral side of the wrist and metacarpal by the extensor tendons passing into the thumb. Base of the triangle is at the wrist and apex is directed into thumb. It is most apparent when thumb is extended. Boundaries: Lateral: Abductor pollicis longus and extensor pollicis brevis tendons. Medial :Extensor pollicis longus tendon Floor: Scaphoid and trapezium the distal ends of the tendons of the extensor carpi radialis longus and extensor carpi radialis brevis Scaphoid Fracture: The commonest carpal injury is a fracture across the waist of the scaphoid bone . It is uncommon to see other injuries.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy High-Yield",
+    "title": "FMGE 2019",
     "keyPoints": [
-      "Facial artery enters the face by winding around the base of the mandible, and by piercing the deep cervical fascia, at the anteroinferior angle of the masseter muscle.",
-      "It can be palpated here and is called ‘anaesthetist’s artery’."
+      "Anatomical snuff box: The given picture shows anatomical snuff box which is a depression formed at the posterolateral side of the wrist and metacarpal by the extensor tendons passing into the thumb.",
+      "Base of the triangle is at the wrist and apex is directed into thumb.",
+      "It is most apparent when thumb is extended."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

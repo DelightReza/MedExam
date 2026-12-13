@@ -2,34 +2,36 @@
   "qid": "MedMCQID_MICROBIOLOGY_0172",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "bacteriology",
-  "topicName": "Bacteriology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#MostCommon"
   ],
-  "stem": "Blood culture is positive in which infection of Staphylococcus aureus is",
+  "stem": "A person has unprotected sex 3 weeks back, To rule out HIV infection the best test is",
   "options": [
-    "TSS",
-    "SSSS",
-    "Infective endocarditis",
-    "Impetigo"
+    "P 24 antigen assay",
+    "ELISA",
+    "Western blot",
+    "Lymphnode biopsy"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Infections caused by methicillin-sensitive S aureus, high-magnitude bacteremia (defined as >4 positive blood cultures ), and endocarditis. The most impoant test is a blood culture used to identify bacteria in the bloodstream. REFERENCE: www.mayoclinic.org",
+  "explanationSummary": "Laboratory diagnosis of HIV infection Laboratory diagnosis is made by: A. Antibody detection It is the most common method used for diagnosis of HIV infection. ELISA is the most sensitive test and therefore is the screening test of choice. Western blot is the most specific (Confirmatory) test and therefore is the’gold standard’ for diagnosis. Antibodies test usually nucleic acid or antigen. B. Detection of HIV nucleic acid or antigen P24 antigen detection by ELISA can be done 16 days after infection (earlier than antibody detection). Nucleic acid detection tests are the earliest to become positive (12 days after infection), Most commonly used test is reverse transcriptase PCR, (RT-PCR), other methods used are DNA-PCR, RNA-PCR, RNA-bDNA (branched DNA), and RNA-NASBA (nuclei acid sequenced based assay). C.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Bacteriology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Infections caused by methicillin-sensitive S aureus, high-magnitude bacteremia (defined as >4 positive blood cultures ), and endocarditis.",
-      "The most impoant test is a blood culture used to identify bacteria in the bloodstream.",
-      "REFERENCE: www.mayoclinic.org"
+      "Laboratory diagnosis of HIV infection Laboratory diagnosis is made by: A.",
+      "Antibody detection It is the most common method used for diagnosis of HIV infection.",
+      "ELISA is the most sensitive test and therefore is the screening test of choice."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_3389",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "disease_causation_measurements_milestones",
+  "topicName": "Disease Causation, Measurements, Milestones",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "About Direct standardization all are true except:",
+  "options": [
+    "Age specific death rate is not needed",
+    "A standard population is needed",
+    "Population should be comparable",
+    "Two populations are compared"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Standardization is done to compare the death rate of two populations with different age composition. Direct Standardization Indirect Standardization Method Use actual ASDRs* on the standard age structure Use Standard ASDRs* on the actual age structures Utility when 1. No. of deaths in each age group 2. Population in each age group Both are available Both are unavailable (ASDR*: Age Specific Death Rate)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Disease Causation, Measurements, Milestones",
+    "keyPoints": [
+      "Standardization is done to compare the death rate of two populations with different age composition.",
+      "Direct Standardization Indirect Standardization Method Use actual ASDRs* on the standard age structure Use Standard ASDRs* on the actual age structures Utility when 1.",
+      "of deaths in each age group 2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

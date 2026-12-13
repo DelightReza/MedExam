@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3386",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 8-month-old baby girl had normal growth and development for the first few months, but then progressively deteriorated with deafness, blindness, atrophied muscle, inability to swallow, and seizures. Early on in the diagnosis of the child, it was noticed that a cherry red macula was present in both eyes. Considering the child in the above case, measurement of which one of the following would enable one to determine whether the mutation were in the hex A or hex B gene?",
+  "options": [
+    "GM1",
+    "GM2",
+    "Globoside",
+    "Glucocerebroside"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The child is exhibiting the symptoms of either Tay-Sachs or Sandhoff disease, both of which are sphingolipidoses. The hexA gene codes for hexosaminidase A, whereas the hexB gene codes for hexosaminidase B. The hex A protein consists of one A and one B subunit and cleaves only GM2. The hex B protein is a B dimer and cleaves both GM2 and globoside. In Tay-Sachs disease, a loss of hex A activity, globoside degradation is normal because the hex B protein is normal. The loss of hex B activity affects both hex A (because one subunit is of the B variant) and hex B (dimer) activity, and globoside will accumulate in Sandhoff disease, but not in Tay-Sachs disease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "The child is exhibiting the symptoms of either Tay-Sachs or Sandhoff disease, both of which are sphingolipidoses.",
+      "The hexA gene codes for hexosaminidase A, whereas the hexB gene codes for hexosaminidase B.",
+      "The hex A protein consists of one A and one B subunit and cleaves only GM2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

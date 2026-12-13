@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1836",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 27 year old male patient is referred for resection of pheochromocytoma. Which of the following medications should the patient be taking prior to surgery",
+  "options": [
+    "Propranolol",
+    "Labetalol",
+    "Phenoxybenzamine",
+    "Hydralazine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Phenoxybenzamine is non selective alpha antagonist, which prevents vasoconstriction. If patient receives beta blocker without alpha blockade, he will experience alpha mediated vasoconstriction that would result in very high blood pressure.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Phenoxybenzamine is non selective alpha antagonist, which prevents vasoconstriction.",
+      "If patient receives beta blocker without alpha blockade, he will experience alpha mediated vasoconstriction that would result in very high blood pressure."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

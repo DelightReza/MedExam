@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6700",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Best management of a hemodynamically stable patient with ECG showing Broad QRS complex with antidromic tachycardia is?",
+  "options": [
+    "Oral Verapamil",
+    "Oral Beta-blocker",
+    "Cardioversion",
+    "Intravenous Procainamide"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Option A: Verapamil can't be given in WPW syndrome, it will block the A-V Node & will be more conduction through Bundal of kent & it'll trigger Antidromic conduction. Option B: Beta Blocker = B not use in emergency. Even if will give iv B , it'll only control HR but it'll not control fast conduction which is occurring in bundle of kent. Option D: IV procainamide, it will reduce conduction speed of bundle of Kent. Option C: Cardioversion= we don't give cardioversion to hemodynamic stable person.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "Option A: Verapamil can't be given in WPW syndrome, it will block the A-V Node & will be more conduction through Bundal of kent & it'll trigger Antidromic conduction.",
+      "Option B: Beta Blocker = B not use in emergency.",
+      "Even if will give iv B , it'll only control HR but it'll not control fast conduction which is occurring in bundle of kent."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

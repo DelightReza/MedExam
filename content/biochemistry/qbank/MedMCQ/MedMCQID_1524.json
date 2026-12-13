@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1524",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The citric acid cycle is a hub of energy transformation. Which citric acid cycle enzyme produces ATP by substrate level phosphorylation?",
+  "options": [
+    "Aconitase",
+    "Succinate dehydrogenase",
+    "Isocitrate dehydrogenase",
+    "Succinate thiokinase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Succinate thiokinase uses the energy from removal of CoA from succinyl CoA to phosphorylate GDP to GTP. Aconitase isomerizes citrate to isocitrate. Succinate dehydrogenase produces FADH2, but not ATP, by oxidizing succinate to fumarate. Isocitrate dehydrogenase generates NADH, but not ATP, by oxidizing isocitrate to -ketoglutarate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Succinate thiokinase uses the energy from removal of CoA from succinyl CoA to phosphorylate GDP to GTP.",
+      "Aconitase isomerizes citrate to isocitrate.",
+      "Succinate dehydrogenase produces FADH2, but not ATP, by oxidizing succinate to fumarate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

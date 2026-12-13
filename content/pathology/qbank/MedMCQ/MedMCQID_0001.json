@@ -1,35 +1,36 @@
 {
   "qid": "MedMCQID_PATHOLOGY_0001",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2006,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
-  "repeatTags": [],
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [
+    "AIIMS 2006"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "If the Rb gene phosphorylation is defective, which of the following will happen?",
+  "stem": "Alkaline phosphatase is specific to which type of following cells",
   "options": [
-    "Cell cycle will stop at GI phase",
-    "Cell cycle will stop at G2 phase",
-    "The cell cycle will progress and the cell will divide",
-    "There will be no effect on cell cycle as for Rb gene phosphorylation is not needed"
+    "Eosinophils",
+    "Neutrophils",
+    "Polymorphs",
+    "Basophils"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. Cell cycle will stop at GI phaseRb is a tumor suppressor gene. It normally arrests cell division at G1-S phase. Phosphorylation of Rb gene allows the cell to divide, hence inhibition of phosphorylation (which is the constitutive scenario for Rb gene) arrests the cell in GI phase.RB (Retinoblastoma) geneLocated on chromosome on 13q14Tumor suppressive pocket protein that binds E2F transcription factors in hypophophorylated stateKey negative regulator of G1/S cell cycle transition . Tumors associated: Retinoblastoma, osteosarcoma, Glioblastoma, small cell carcinoma of lung, CA breast & CA bladderSequence: Go- G1- S- G2 - M",
+  "explanationSummary": "(Neutrophils) (414- HM5'h) (639- Basic pathology 8th)Neotrophil Alkaline phosphatase (NAP) score in the cytoplasm of mature neutrophils in leukaemoid reaction is characteristically high and is very useful to distinguish if from CML in doubtful cases* Acid phosphatase is found in all hematopoietic cells but the highest levels are found in macrophages and osteoclasts (Monocytes) (AIIMS-2006)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "Blood",
     "keyPoints": [
-      "Cell cycle will stop at GI phaseRb is a tumor suppressor gene.",
-      "It normally arrests cell division at G1-S phase.",
-      "Tumors associated: Retinoblastoma, osteosarcoma, Glioblastoma, small cell carcinoma of lung, CA breast & CA bladderSequence: Go- G1- S- G2 - M"
+      "Key answer: Neutrophils"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

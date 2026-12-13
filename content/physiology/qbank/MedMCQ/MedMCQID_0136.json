@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0136",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Insulin is secreted along with the following molecule in a 1: 1 ratio:",
+  "stem": "How does the distal nephron differ functionally from the proximal tubule?",
   "options": [
-    "Pancreatic polypeptide",
-    "Glucagon",
-    "GLP-1",
-    "peptide"
+    "The distal nephron has a more negative intraluminal potential than the proximal tubule.",
+    "The distal nephron is less responsive to aldosterone than the proximal tubule.",
+    "The distal nephron is more permeable to hydrogen ion than the proximal tubule.",
+    "The distal nephron secretes more hydrogen ion than the proximal tubule does."
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "D i.e. C - PeptideInsulin has two interchain (A7 - B7, & A20 - B19) and one intrachain (A6 - All) disulfide bridges with in AB hetrodimeric structureQ.Insulin is synthesized as pre-pro-hormone (MW 11, 500), which makes it difficult to synthesize insulin in laboratory even after synthesizing A, B chains. This pre prohormone is directed by hydrophobic 23 aminoacid pre or leader sequence into cisternae of endoplasmic retinaculum, which is then removed to form 9000 MW proinsulin.Staing from amino terminal, the chain sequenc of proinsulin is.",
+  "explanationSummary": "Proximal and distal convoluted tubule The site of action of acetazolamide is the proximal convoluted tubule and the site of action of the thiazides is the distal convoluted tubule. The distal nephron has a negative luminal potential because it is poorly permeable to negatively charged ions. Therefore, when Na+ is reabsorbed, negatively charged ions, primarily Cl-, lag behind, producing a negative intraluminal potential. Although a similar situation occurs in the proximal tubule, the proximal tubule has a higher permeability to Cl- and, therefore, does not develop as large a negative intraluminal potential. The distal nephron is less permeable to hydrogen than the proximal tubule. Aldosterone increases Na+ reabsorption from the distal nephron but has no effect on the proximal tubule.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
     "keyPoints": [
-      "Key answer: peptide"
+      "Proximal and distal convoluted tubule The site of action of acetazolamide is the proximal convoluted tubule and the site of action of the thiazides is the distal convoluted tubule.",
+      "The distal nephron has a negative luminal potential because it is poorly permeable to negatively charged ions.",
+      "Therefore, when Na+ is reabsorbed, negatively charged ions, primarily Cl-, lag behind, producing a negative intraluminal potential."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

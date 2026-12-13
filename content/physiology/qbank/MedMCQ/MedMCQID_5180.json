@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5180",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Find out chronaxie and rheobase from the graph given below",
+  "options": [
+    "Chronaxie 0.2 msec; rheobas 0.3V",
+    "Chronaxie 0.3V; rheobase 0.2 msec",
+    "Chronaxie 0.3V; rheobase 0.6V",
+    "Chronaxie 0.2 msec; rheobase 0.6V"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Rheobase is the minimum stimulus strength that will produce a response. It corresponds to 0.3V Chronaxie is the minimum time duration for which a stimulus doubles the rheobase. Double the rheobase is 0.6V which corresponds to 0.2 msec.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Rheobase is the minimum stimulus strength that will produce a response.",
+      "It corresponds to 0.3V Chronaxie is the minimum time duration for which a stimulus doubles the rheobase.",
+      "Double the rheobase is 0.6V which corresponds to 0.2 msec."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

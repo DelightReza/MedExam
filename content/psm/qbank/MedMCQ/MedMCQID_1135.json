@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1135",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A radomized trial comparing the efficiancy of two drugs showed a difference between the two with a p value of < 0.005. In reality, however drugs do not differ. This is an example of ?",
+  "options": [
+    "Type 1 error (alpha error)",
+    "Type III error (Beta error)",
+    "1-a",
+    "13-Jan"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Type I error (alpha error) Drugs showed a difference which is not true in reality --> false positive result. False positive difference is due to type I error.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Type I error (alpha error) Drugs showed a difference which is not true in reality --> false positive result.",
+      "False positive difference is due to type I error."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

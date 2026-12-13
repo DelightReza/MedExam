@@ -2,37 +2,38 @@
   "qid": "MedMCQID_RADIOLOGY_0046",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "ct_scan",
+  "topicName": "CT SCAN",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A male was brought unconscious to the hospital with external injuries. CT shows no midline shift, but basal cisterns were full (compressed) with multiple small haemorrhage. The most probable diagnosis is:",
+  "stem": "For pericardial calcifications, which is the best investigation-",
   "options": [
-    "Brain contusion",
-    "Diffuse axonal injury",
-    "Subdural hemorrhage",
-    "Multiple infarct"
+    "MRI",
+    "Transesophageal echocardiography",
+    "USG",
+    "CT scan"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "B i.e. Diffuse axonal injuries Diffuse axonal injuries (DAI) - shearing injuries caused by sudden rotational or accelerating / decelerating forces. Patient typically lose consciousness at the time of impactQ. On CT small petechial hemorrhages are seenQ",
+  "explanationSummary": "Calcification anywhere in the body - IOC is CT scan Except for gall stones - IOC is USG So, for pericardial calcifications, the best investigation is CT scan. Figure: An incidental discovery of focal calcific plaque within the visceral pericardium. The patient was asymptomatic.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "CT SCAN",
     "keyPoints": [
-      "Diffuse axonal injuries Diffuse axonal injuries (DAI) - shearing injuries caused by sudden rotational or accelerating / decelerating forces.",
-      "Patient typically lose consciousness at the time of impactQ.",
-      "On CT small petechial hemorrhages are seenQ"
+      "Calcification anywhere in the body - IOC is CT scan Except for gall stones - IOC is USG So, for pericardial calcifications, the best investigation is CT scan.",
+      "Figure: An incidental discovery of focal calcific plaque within the visceral pericardium.",
+      "The patient was asymptomatic."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

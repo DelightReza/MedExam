@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1965",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In a village having population of 1000, we found patients with ceain disease. The results of a new diagnostic test on that disease are also follows:\\r\\nTest Result: \\r\\n\\r\\n \\r\\n\\r\\n\\r\\n\\r\\nDisease\\r\\n\\r\\n\\r\\nPresent\\r\\n\\r\\n\\r\\nPresent\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n+\\r\\n\\r\\n\\r\\n180\\r\\n\\r\\n\\r\\n400\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n-\\r\\n\\r\\n\\r\\n20\\r\\n\\r\\n\\r\\n400\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n What is the percent prevalence of disease?",
+  "options": [
+    "0.2",
+    "2",
+    "18",
+    "20"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Village population = 1000 Total disease person = 180+20 = 200 In this 180 true positive so 20(200-180) false negative by test. But we want only percentage prevalence of disease only. Prevalence = (200/1000) x 100 = 20% Prevalence of disease is 20% in village % prevalence of disease by using diagnostic test used = (180/1000) x 100 = 18% Ref: Park's Textbook Of Preventive And Social Medicine By K. Park, 17th Edition, Page 56; Park's Textbook Of Preventive And Social Medicine By K. Park, 18th Edition, Page 55",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Village population = 1000 Total disease person = 180+20 = 200 In this 180 true positive so 20(200-180) false negative by test.",
+      "But we want only percentage prevalence of disease only.",
+      "Park, 17th Edition, Page 56; Park's Textbook Of Preventive And Social Medicine By K."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

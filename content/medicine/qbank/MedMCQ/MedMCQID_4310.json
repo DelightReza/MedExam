@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_4310",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "electrolyte_imbalance",
+  "topicName": "Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calculate the anion gap from the following information: Na+ = 137 mmol/L K+ = 4 mmol/L Cl- = 110 mmol/L HCO3- = 15 mmol/I.",
+  "options": [
+    "22 mmol/L",
+    "16 mmol/L",
+    "10 mmol/L",
+    "12 mmol/L"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Anion gap = Na+ - (Cl- + HCO3-) = 137 - (110 + 15) = 12 mmol/L The value of potassium is not considered in anion gap",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Electrolyte Imbalance",
+    "keyPoints": [
+      "Anion gap = Na+ - (Cl- + HCO3-) = 137 - (110 + 15) = 12 mmol/L The value of potassium is not considered in anion gap"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

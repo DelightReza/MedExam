@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0303",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_lipid",
+  "topicName": "Metabolism of lipid",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which steroid is formed from cholesterol without hydroxylation -",
+  "options": [
+    "Progesterone",
+    "Glucocoicoid",
+    "Mineralocoicoid",
+    "Estradiol"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Cholesterol is first changed to form pregnenolone (common pathway). For this free cholesterol is released in the cytosol from cholesteryl esters of cytoplasmic lipid droplets and transferred into mitochondria. An enzyme called \"cytochrome-P- 450-sidechain cleavage\" enzyme (P450 sce) present in inner mitochondrial membrane hydroxylates cholesterol at C22 and C20 (also called \"20, 22-desmolase\") and then cleaves the side chain to form pregnenolone and isocaproic aldehyde. The enzyme requires molecular O2 and NADPH like all mono-oxygenases and also require FAD-containing Fp, a Fe2S2 protein (called adreno- doxin). Pregnenolone to 17-OH pregnenolone: Pregnenolone is transferred to smooth endoplasmic reticulum (ER), where it is conveed to 17-OH-pregneno- lone catalysed by the enzyme 17-aaa-hydroxylase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of lipid",
+    "keyPoints": [
+      "Cholesterol is first changed to form pregnenolone (common pathway).",
+      "For this free cholesterol is released in the cytosol from cholesteryl esters of cytoplasmic lipid droplets and transferred into mitochondria.",
+      "The enzyme requires molecular O2 and NADPH like all mono-oxygenases and also require FAD-containing Fp, a Fe2S2 protein (called adreno- doxin)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0514",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "BOLD technique is used by which MRI sequence?",
+  "options": [
+    "T1WI",
+    "DWI",
+    "FLAIR",
+    "fMRI"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Blood oxygenation level dependent (BOLD) Imaging Is the standard technique used to generate images in functional MRI (fMRI) studies, and relies on regional differences in cerebral blood flow to delineate regional activity. Blood flow in the brain is highly locally controlled in response to oxygen and carbon dioxide tension of coical tissue. When a specific region of the coex increases its activity in response to a task, the extraction fraction of oxygen from the local capillaries leads to an initial drop in oxygenated haemoglobin (oxyHb) and an increase in local carbon dioxide (CO2) and deoxygenated haemoglobin (deoxyHb). The reason fMRI is able to detect this change is due to a fundamental difference in the paramagnetic propeies of oxyHb and deoxyHb.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "Blood flow in the brain is highly locally controlled in response to oxygen and carbon dioxide tension of coical tissue.",
+      "The reason fMRI is able to detect this change is due to a fundamental difference in the paramagnetic propeies of oxyHb and deoxyHb."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4035",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The number of molecules of ATP produced by the total oxidation of acetyl CoA in TCA cycle is",
+  "options": [
+    "6",
+    "8",
+    "10",
+    "12"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "There are 3 NADH molecules generated during one cycle, each of them will give rise to 2 ½ ATPs on oxidation by electron transport chain (ETC); so altogether they will give 3 × 2 ½ = 7 ½ (7.5) high energy phosphates. The FADH2 will generate 1½ molecules of ATP. In addition, one molecule of GTP (equivalent to one molecule of ATP) is formed by substrate level phosphorylation. Hence, per turn of the cycle, 10 high energy phosphates are produced. Reference: Vasudevan 7th ed, pg 250",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The FADH2 will generate 1½ molecules of ATP.",
+      "In addition, one molecule of GTP (equivalent to one molecule of ATP) is formed by substrate level phosphorylation.",
+      "Hence, per turn of the cycle, 10 high energy phosphates are produced."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

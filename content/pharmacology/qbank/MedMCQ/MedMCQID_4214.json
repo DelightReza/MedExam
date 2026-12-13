@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4214",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A drug has 80% absorption and hepatic extraction ratio is 0.4. Calculate the bioavailability of drug?",
+  "options": [
+    "12%",
+    "32%",
+    "48%",
+    "64%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Amount absorbed = 80% (80 molecules)Amount removed by the liver= 80*4/10= 32 molecules80-32= 48%Ref: Goodman and Gillman 12th ed/pg 20",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiovascular system",
+    "keyPoints": [
+      "Amount absorbed = 80% (80 molecules)Amount removed by the liver= 80*4/10= 32 molecules80-32= 48%Ref: Goodman and Gillman 12th ed/pg 20"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

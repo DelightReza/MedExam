@@ -1,33 +1,38 @@
 {
   "qid": "MedMCQID_PSM_0005",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2005,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
-  "repeatTags": [],
+  "repeatTags": [
+    "AIIMS May 2005"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "According to the new RNTCP guidelines, the following is not a suspect of tuberculosis",
+  "stem": "In a study following interpretation are obtained: Satisfied,Very satisfied,Dissatisfied. Which type of scale is this?",
   "options": [
-    "Confirmed extra-pulmonary tuberculosis patient with cough of 2 weeks or more",
-    "HIV-positive patient with cough of any duration",
-    "Contacts of sputum positive tuberculosis patient with cough of any duration",
-    "Any individual having cough of duration 2 weeks or more"
+    "Nominal",
+    "Ordinal",
+    "Interval",
+    "Ratio"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Confirmed extra-pulmonary tuberculosis patient with cough of 2 weeks or more(Ref: Park 24/e p188-189, 23/e p178: 22/e p 168; htip://tbcindia.nic.in)A contact of confirmed extra-pulmonary tuberculosis patient - TB suspect.If persistent cough of any duration (2 weeks is not required).TB suspects:Pulmonary TB Suspect:Defined as:Any individual having cough of >2 weeks.Contacts of smear positive TB patients having cough of any duration.Suspected/confirmed extra-pulmonary TB patient having cough of any duration.HIV-positive patient having cough of any duration.MDR-TB Suspect:Any TB patient who fails an RNTCP Category failing I or III treatment regimen.Any RNTCP Category II patient with sputum smear positive at end of 4th month of treatment or later.Close contacts of MDR-TB patients with smear positive pulmonary TB.",
+  "explanationSummary": "Ordinal Repeat from All India 07, AIIMS May 2005, Nov. 2003 Statistical data can be of two types -Qualitative data -Quantitative data Qualitative Data In such data there is no notion of magnitude or size of the variables as they cannot be measured Variables can be categorized according to some characterstics or quality. eg: Sex, occupation marital status, education level, vaccinated or not vaccinated, acquired the disease or not, died or cured, grades in the class. The qualitative data can be placed on 2 scales - i) Nominal ii) Ordinal. Nominal scale - Nominal scale data are divided into qualitative categories or groups, such as male / female, black / white, died / cured, attacked / not attacked, vaccinated / not vaccinate, urban / sub urban / rural.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Confirmed extra-pulmonary tuberculosis patient with cough of 2 weeks or more"
+      "Ordinal Repeat from All India 07, AIIMS May 2005, Nov.",
+      "eg: Sex, occupation marital status, education level, vaccinated or not vaccinated, acquired the disease or not, died or cured, grades in the class.",
+      "The qualitative data can be placed on 2 scales - i) Nominal ii) Ordinal."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

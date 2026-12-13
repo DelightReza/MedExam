@@ -2,32 +2,35 @@
   "qid": "MedMCQID_ANATOMY_0171",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "head_and_neck",
-  "topicName": "Head and neck",
+  "topicId": "abdomen_pelvis",
+  "topicName": "Abdomen & Pelvis",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Submandibular gland is crossed by which nerve?",
+  "stem": "All are the branches of internal iliac artery except:",
   "options": [
-    "Lingual",
-    "Hypoglossal",
-    "Glossopharyngeal",
-    "Facial nerve"
+    "Obturator artery",
+    "Middle rectal artery",
+    "Femoral artery",
+    "Internal pudendal artery"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Submandibular duct is thin-walled and is about 5 cm long.it emerges at the anterior end of the deep pa of the gland and runs forwards on the hyoglossus between the lingual and hypoglossal nerves.at the anterior border of the hyoglossus, the duct is crossed by lingual nerve.it opens on the floor of the mouth on the summit of the sublingual papilla at the side of the frenulum of the tongue. Ref BDC volume 3; 6th edition pg 135",
+  "explanationSummary": "Femoral arteryThe internal iliac artery supplies the walls and viscera of the pelvis, the buttock, the reproductive organs, and the medial compartment of the thigh.It arises at the bifurcation of the common iliac artery, opposite the lumbosacral articulation, and, passing downward to the upper margin of the greater sciatic foramen, divides into two large trunks, an anterior and a posterior.The anterior division gives rise to these arteries:a. Umbilical artery (in fetus),b. Obturator artery,c. Vaginal artery,d. Superior &inferior vesical artery,e. Uterine artery,f. Middle rectal artery,g. Internal pudendal artery,h. Inferior gluteal artery.The posterior division gives rise to the superior gluteal, iliolumbar, and lateral sacral arteries.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Head and neck",
+    "title": "Abdomen & Pelvis",
     "keyPoints": [
-      "Ref BDC volume 3; 6th edition pg 135"
+      "Umbilical artery (in fetus),b.",
+      "Superior &inferior vesical artery,e.",
+      "Internal pudendal artery,h."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

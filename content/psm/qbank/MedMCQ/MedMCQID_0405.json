@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0405",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "case_control_study_combined_designs",
+  "topicName": "Case Control Study, Combined Designs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Strength of association is given by",
+  "options": [
+    "p-value",
+    "Coefficient of regression",
+    "Alpha value",
+    "Odds ratio"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Strength of association is given by Odds ratio or Cross product ratio in a Case control study. Odds ratio = ad/bc OR > 1 - Positive association, OR=1 - No association, OR < 1 - Inverse/ negative association. Chi-square test or t-test can only tell whether an association is statistically significant based on p-value, but doesn't give the magnitude of strength of association.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Case Control Study, Combined Designs",
+    "keyPoints": [
+      "Strength of association is given by Odds ratio or Cross product ratio in a Case control study.",
+      "Odds ratio = ad/bc OR > 1 - Positive association, OR=1 - No association, OR < 1 - Inverse/ negative association.",
+      "Chi-square test or t-test can only tell whether an association is statistically significant based on p-value, but doesn't give the magnitude of strength of association."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

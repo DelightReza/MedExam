@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1749",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anaesthesia",
+  "topicName": "General anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42-year-old woman presents for laproscopic gastric bypass. She weighs 191 kg and is 165 cm tall. She has history of hypeension, diabetes mellitus, obstructive sleep apnea, and acid reflux. Because of the sleep apnea, there is concern about mild pulmonary hypeension. Which of the following agent is most likely to produce the most rapid emergence in this patient",
+  "options": [
+    "Isoflurane",
+    "Sevoflurane",
+    "Desflurane",
+    "Nitrous oxide"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Desflurane has the lowest blood:gas paition coefficient of all agents listed. In addition, desflurane has a lower fat:blood solubility, which may help in this case because of the patient's morbid obesity. Under usual circumstances, nitrous oxide could be used in combination with desflurane; however, in this situation, nitrous oxide is contraindicated since the patient likely has pulmonary hypeension.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anaesthesia",
+    "keyPoints": [
+      "Desflurane has the lowest blood:gas paition coefficient of all agents listed.",
+      "In addition, desflurane has a lower fat:blood solubility, which may help in this case because of the patient's morbid obesity.",
+      "Under usual circumstances, nitrous oxide could be used in combination with desflurane; however, in this situation, nitrous oxide is contraindicated since the patient likely has pulmonary hypeension."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,32 +2,33 @@
   "qid": "MedMCQID_ENT_0020",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Arrange the sequence of auditory pathway from peripheral to central: Inferior colliculus Cochlear nucleus Auditory coex Medial geniculate body",
+  "stem": "Which is the most common type of congenital ossicular dysfunction?",
   "options": [
-    "B>A>D>C",
-    "B>D>C>A",
-    "A>D>B>C",
-    "C>A>B>D"
+    "Isolated stapes defect",
+    "Stapes defect with fixation of footplate and lenticular process involvement.",
+    "Defective lenticular process of incus",
+    "None of the above."
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Auditory neural pathway. From below upwards are ( Mnemonic - E. COLI-MA) E - Eighth nerve (vestibulocochlear nerve) C - Cochlear nucleus (spiral ganglion) O - Superior Olivary complex (opposite) L - Lateral lemniscus (largest) I - Inferior colliculus M - Medial geniculate body A - Auditory coex E - 8th nerve COLI - Brainstem MA - Cerebrum Crossing over phenomenon takes places at Superior Olivary complex",
+  "explanationSummary": "Stapes defect with fixation of footplate and lenticular process involvement.(Ref Nelson 20/e p3071)Most common type of congenital ossicular dysfunction is stapes defect with fixation of footplate and lenticular process involvement.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "From below upwards are ( Mnemonic - E."
+      "Key answer: Stapes defect with fixation of footplate and lenticular process involvement."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

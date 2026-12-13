@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1058",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The presence of a noncompetitive inhibitor can be implicated in which of the outcome?",
+  "options": [
+    "Leads to both an increase in the Vmax of a reaction and an increase in the Km",
+    "Leads to a decrease in the observed Vmax",
+    "Leads to a decrease in Km and Vmax",
+    "Leads to an increase in Km without affecting Vmax"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In the presence of a noncompetitive inhibitor, Vmax is decreased, whereas Km is unchanged. The steady-state concentration of ES is decreased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "In the presence of a noncompetitive inhibitor, Vmax is decreased, whereas Km is unchanged.",
+      "The steady-state concentration of ES is decreased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

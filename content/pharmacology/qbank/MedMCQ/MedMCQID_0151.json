@@ -2,37 +2,38 @@
   "qid": "MedMCQID_PHARMACOLOGY_0151",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "cell_wall_synthesis_inhibitors",
+  "topicName": "Cell Wall Synthesis Inhibitors",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#DrugOfChoice"
   ],
-  "stem": "A 52 year old male presents to his physician with a chief complaint of a substantial increase in the size of his breasts over the past few months. Three months ago he was diagnosed with hypeension, and placed on antihypeensive medication. Which of the following medications was most likely prescribed?",
+  "stem": "Which of the following is a first-generation Cephalosporin used for surgical prophylaxis?",
   "options": [
-    "Captopril",
-    "Furosemide",
-    "Hydrochlorothiazide",
-    "Spironolactone"
+    "Ceftriaxone",
+    "Cefoxitin",
+    "Cefazolin",
+    "Cefepime"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "All of the medications listed as answer choices can be effectively used in the treatment of hypeension. Spironolactone is a \"potassium-sparing\" diuretic that exes its action primarily as a competitive inhibitor of aldosterone receptors in the distal nephron. One of the repoed side effects of spironolactone is gynecomastia. None of the other choices have gynecomastia as a side effect. Captopril is an angiotensin-conveing enzyme (ACE) inhibitor that causes a decrease in plasma angiotensin II concentration, resulting in decreased aldosterone secretion. Furosemide is a \"loop diuretic\" that acts by inhibiting the reabsorption of sodium and chloride ions in the loop of Henle as well as in the proximal and distal renal tubules.",
+  "explanationSummary": "First-Generation Cephalosporins: include - Cefazolin, Cephalexin, Cephradine, Cefadroxil, Cephalothin and Cephapirin Cefazolin is good for skin preparation as it is active against skin infections from S.pyogenes and MRSA. It is administered Intramuscular or Intravenous (i.e Parenteral drug).It is a drug of choice for surgical prophylaxis.Cefazolin does not penetrate the CNS and cannot be used to treat meningitis. Cefazolin is better tolerated than Antistaphylococcal Penicillins, and it has been shown to be effective for serious Staphylococcal infections e.g Bacteremia. Oral First generation drugs may be used for the treatment of urinary tract infections and Staphylococcal or Streptococcal infections, including cellulitis or soft tissue abscess.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "Cell Wall Synthesis Inhibitors",
     "keyPoints": [
-      "All of the medications listed as answer choices can be effectively used in the treatment of hypeension.",
-      "Spironolactone is a \"potassium-sparing\" diuretic that exes its action primarily as a competitive inhibitor of aldosterone receptors in the distal nephron.",
-      "One of the repoed side effects of spironolactone is gynecomastia."
+      "It is administered Intramuscular or Intravenous (i.e Parenteral drug).It is a drug of choice for surgical prophylaxis.Cefazolin does not penetrate the CNS and cannot be used to treat meningitis.",
+      "Cefazolin is better tolerated than Antistaphylococcal Penicillins, and it has been shown to be effective for serious Staphylococcal infections e.g Bacteremia.",
+      "Oral First generation drugs may be used for the treatment of urinary tract infections and Staphylococcal or Streptococcal infections, including cellulitis or soft tissue abscess."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

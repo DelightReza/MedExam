@@ -2,32 +2,34 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0076",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "lens",
-  "topicName": "Lens",
+  "topicId": "investigation_in_ophthalmology_and_miscellaneous",
+  "topicName": "Investigation in ophthalmology and miscellaneous topics",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Best way to prevent infection after cataract surgery is",
+  "stem": "True regarding amaurosis fugax are all except:",
   "options": [
-    "Antibiotics",
-    "Eye brow shaving",
-    "Through irrigation",
-    "None of the above"
+    "Transient, recurrent episodes of visual loss",
+    "Binocular lesion",
+    "Embolus from carotid aery is commonest cause",
+    "Ocular examination may be normal"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Topical antibiotics such as tobramycin or gentamicin or ciprofloxacin QID for 3 days just before surgery is advisable as prophylaxis against endophthalmitis.Ref: Khurana; 4th edition; Pg- 184",
+  "explanationSummary": "Amaurosis fugax Sudden, temporary and painless monocular visual loss occurring due to a transient failure of retinal circulation. Uniocular lesion Lasts for 2-5 minutes and resolves in the reverse pattern of progression, leaving no residual deficit. Fundus : May be normal or shows retinal ischemia-Retinal oedema and small superficialhaemorrhages Causes : Carotid transient ischaemic attacks (TIA) Embolization of retinal circulation Papilloedema Giant cell aeritis Raynaud's disease Migraine Hypeensive retinopathy Venous stasis retinopathy",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Lens",
+    "title": "Investigation in ophthalmology and miscellaneous topics",
     "keyPoints": [
-      "Topical antibiotics such as tobramycin or gentamicin or ciprofloxacin QID for 3 days just before surgery is advisable as prophylaxis against endophthalmitis.Ref: Khurana; 4th edition; Pg- 184"
+      "Amaurosis fugax Sudden, temporary and painless monocular visual loss occurring due to a transient failure of retinal circulation.",
+      "Uniocular lesion Lasts for 2-5 minutes and resolves in the reverse pattern of progression, leaving no residual deficit."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,34 +2,35 @@
   "qid": "MedMCQID_ENT_0090",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "larynx",
+  "topicName": "Larynx",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#DrugOfChoice"
   ],
-  "stem": "Presence of delta sign on contrast enhanced CT SCAN suggests presence of ?",
+  "stem": "Drug of choice for treatment of epiglottitis is",
   "options": [
-    "Lateral Sinus thrombophlebitis",
-    "Cholesteatoma",
-    "Cerebellar abscess",
-    "Mastoiditis"
+    "Ceftriaxone",
+    "Sulphamethoxazone",
+    "Chloramphenicol",
+    "Clindamycin"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Lateral Sinus thrombophlebitis LATERAL SINUS THROMBOPHLEBITIS (SIGMOID SINUS THROMBOSIS) Lateral or sigmoid sinus thrombophlebitis arises from inflammation in the adjacent mastoid. It may occur as a complication of : ? Acute coalescent mastoiditis CSOM and cholesteatoma Clinical features Hectic Picket-Fence type of fever with rigor. Headache, Progressive anemia and emaciation. Griesinger's sign : - odema over the posterior pa of mastoid due to thrombosis of mastoid emissary veins. Papilloedema Tobey-Ayer test :- Compression of vein on the thrombosed side produces no effect while compression of vein on healthy side produces rapid rise in CSF pressure which will be equal to bilateral compression of jugular veins. Crowe-Beck test :- Pressure on jugular vein of healthy side produces engorgement of retinal veins.",
+  "explanationSummary": "Ampicillin or third generation cephalosporins are effective against H. influenzae and are given by parenteral route (i.m. or i.v.) without waiting for results of throat swab and blood culture. Ref: PL Dhingra 7th edition of Ear, Nose and Throat; Pg no 328",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Larynx",
     "keyPoints": [
-      "Lateral Sinus thrombophlebitis LATERAL SINUS THROMBOPHLEBITIS (SIGMOID SINUS THROMBOSIS) Lateral or sigmoid sinus thrombophlebitis arises from inflammation in the adjacent mastoid.",
-      "It may occur as a complication of : ?",
-      "Acute coalescent mastoiditis CSOM and cholesteatoma Clinical features Hectic Picket-Fence type of fever with rigor."
+      "Ampicillin or third generation cephalosporins are effective against H.",
+      "influenzae and are given by parenteral route (i.m.",
+      "or i.v.) without waiting for results of throat swab and blood culture."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

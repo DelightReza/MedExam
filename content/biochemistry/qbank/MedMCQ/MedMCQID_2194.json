@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2194",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Replacing alanine by which amino acid will increase UV absorbances of protein at 280 nm wavelength",
+  "options": [
+    "Leucine",
+    "Proline",
+    "Arginine",
+    "Tryptophan"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Aromatic amino acids absorb UV light, which has absorption maxima between 275 nm-285 nm. Tryptophan has greater absorption in this region than other two aromatic amino acids (tyrosine, phenylalanine). Since nearly all proteins contain aromatic amino acids, the amount of light absorbed at 280 nm by protein is used as an indirect measure of protein concentration.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Aromatic amino acids absorb UV light, which has absorption maxima between 275 nm-285 nm.",
+      "Tryptophan has greater absorption in this region than other two aromatic amino acids (tyrosine, phenylalanine).",
+      "Since nearly all proteins contain aromatic amino acids, the amount of light absorbed at 280 nm by protein is used as an indirect measure of protein concentration."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

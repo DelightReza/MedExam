@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7429",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood_transfusion",
+  "topicName": "Blood transfusion",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Arrange the following blood components in descending order of their shelf life: A. Platelets at 20 degrees C B. FFP at -18 degrees C C. Whole blood with CPDA-1 solution at 4 degrees C D. Whole blood with CPD solution at 4 degrees C",
+  "options": [
+    "A,D,B,C",
+    "B,C,A,D",
+    "D,A,C,B",
+    "B,C,D,A"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Storage Temperature Shelf life Whole blood 2-6degC 21 days (in citrate-phosphate-dextrose (CPD))35 days (in citrate-phosphate-dextrose-adenine (CPDA-1)) Platelets 20-24degC 5 days FFP -18degC 1 year Cryoprecipitate -18degC 1 year",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood transfusion",
+    "keyPoints": [
+      "Key answer: B,C,D,A"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

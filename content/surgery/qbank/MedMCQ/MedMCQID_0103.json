@@ -2,33 +2,32 @@
   "qid": "MedMCQID_SURGERY_0103",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All the following are true about imaging in primary survey of a trauma patient except:",
+  "stem": "After a midline laparotomy, you have been asked to suture the incision. What length of suture material will you choose?",
   "options": [
-    "Cervical X-ray is not mandatory",
-    "Chest X-ray and pelvic X-ray are taken as a pa of primary survey",
-    "Hemodynamically unstable patients should not be sent for CT scan",
-    "All patients should have chest X-ray-PA view only"
+    "2x incision length",
+    "4x incision length",
+    "6x incision length",
+    "8x incision length"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. All patients should have chest X-ray-PA view onlyChest X-ray and X-ray pelvis are taken in AP view in the adjuncts to the primary survey of a trauma patient.The steps in the ATLS (Advanced Trauma Life Suppo):Primary survey with simultaneous resuscitation - identify and treat what is killing the patientSecondary survey - proceed to identify all other injuriesDefinitive care - develop a definitive management planABCDE of trauma care:Airway assessment and protection (maintain cervical spine stabilization when appropriate)Breathing and ventilation assessment (maintain adequate oxygenation)Circulation assessment (control hemorrhage and maintain adequate end-organ perfusion)Disability assessment (perform basic neurologic evaluation)Exposure, with environmental control (undress patient and search everywhere for possible injury, while…",
+  "explanationSummary": "4x incision length (Rel. Bailey 27/e p1041, 26/e p965, 25/e p234)According to Jenkins' rule, optimal ratio of suture length to wound length = 4:1.If less length used than ratio a suture bites are too far apa or too tight.Converse applies if more length than ratio used.\"",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: All patients should have chest X-ray-PA view only"
+      "Key answer: 4x incision length"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0076",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2020",
-  "topicName": "AIIMS 2020",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not a cross-linking fixative?",
+  "stem": "Which inflammatory mediator involve in intracellular killing of microbes?",
   "options": [
-    "Osmium tetroxide",
-    "Glutaraldehyde",
-    "Methanol",
-    "Formaldehyde"
+    "Catalase",
+    "Oxidase",
+    "Lysozyme",
+    "IL6"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Chemical fixation This utilizes organic or non-organic solutions to maintain adequate morphological preservation. Chemical fixatives can be considered as members of three major categories: coagulant, cross-linking, and compound. Coagulant fixatives: Both organic and non-organic solutions may coagulate proteins making them insoluble. Cellular architecture in vivo is maintained primarily by lipoproteins and fibrous proteins such as collagen. Coagulating these proteins maintains tissue histomorphology at the light microscope level. Unfounately, because coagulant fixatives result in cytoplasmic flocculation and poor preservation of mitochondria and secretory granules, these fixatives are not useful in ultrastructural analysis.",
+  "explanationSummary": "The killing of microbes and the destruction of ingested materials are accomplished by reactive oxygen species (ROS, also called reactive oxygen intermediates), reactive nitrogen species, mainly derived from nitric oxide (NO), and lysosomal enzymes. Neutrophils and monocytes contain granules packed with enzymes and anti-microbial proteins that degrade microbes and dead tissues and may contribute to tissue damage. These granules are actively secretory and thus distinct from classical lysosomes. Neutrophils have two main types of granules: The smaller specific (or secondary) granules contain lysozyme, collagenase, gelatinase, lactoferrin, plasminogen activator, histaminase, and alkaline phosphatase.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2020",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Chemical fixation This utilizes organic or non-organic solutions to maintain adequate morphological preservation.",
-      "Chemical fixatives can be considered as members of three major categories: coagulant, cross-linking, and compound.",
-      "Coagulant fixatives: Both organic and non-organic solutions may coagulate proteins making them insoluble."
+      "Neutrophils and monocytes contain granules packed with enzymes and anti-microbial proteins that degrade microbes and dead tissues and may contribute to tissue damage.",
+      "These granules are actively secretory and thus distinct from classical lysosomes."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

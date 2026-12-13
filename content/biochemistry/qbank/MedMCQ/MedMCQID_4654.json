@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4654",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A decrease in the level of heme leads to a reduction in globin synthesis in reticulocytes. Which of the following best explains this phenomenon?",
+  "options": [
+    "RNA polymerase activity is decreased in reticulocytes by low heme",
+    "The initiation factor eIF-2 becomes phosphorylated,reducing its level of activity",
+    "Heme normally activates peptidyl transferase in reticulocytes",
+    "A tRNA degrading enzyme is active in the absence of heme"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "One mechanism by which initiation of translation in eukaryotes is effected is by phosphorylation of a small set (S) residue in the alpha subunit of eIF-2. The factor eIF-2 requires activation by interaction with GTP. The energy of GTP hydrolysis is used during translational initiation, thereby allowing eIF-2 to have GDP bound instead of GTP. In order to reactivate eIF-2, the GDP must be exchanged for DTP. This requires an additional protein of the guanine-nucleotide exchange factor (GEF) family known as eIF-2B. The phosphorylated form of eIF-2, in the absence of the eIF-2B, is just as active an initiator of translation as the non-phosphorylated form. However, when eIF-2 is phosphorylated, the GDP-bound complex is stabilized and exchanged for GTP is inhibited.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "One mechanism by which initiation of translation in eukaryotes is effected is by phosphorylation of a small set (S) residue in the alpha subunit of eIF-2.",
+      "The factor eIF-2 requires activation by interaction with GTP.",
+      "The energy of GTP hydrolysis is used during translational initiation, thereby allowing eIF-2 to have GDP bound instead of GTP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

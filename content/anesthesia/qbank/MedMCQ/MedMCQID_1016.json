@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1016",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The material used for a vaporizer should have which of the following qualities",
+  "options": [
+    "High specific heat, low thermal conductivity",
+    "Low specific heat, low thermal conductivity",
+    "Low specific heat, high thermal conductivity",
+    "High specific heat, high thermal conductivity"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "High specific heat of the material will act as a heat source to replace the heat lost during vaporization, and high thermal conductivity will facilitate transfer of heat from the surroundings to replace the lost heat of vaporization as well, both helping to maintain the liquid at constant temperature and therefore maintain a constant vapor pressure. This is the reason that early vaporizers were constructed of copper (\"copper kettle\") or brass (Vernitrol vaporizer.)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "This is the reason that early vaporizers were constructed of copper (\"copper kettle\") or brass (Vernitrol vaporizer.)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,37 @@
   "qid": "MedMCQID_ANATOMY_0138",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "general_anatomy",
-  "topicName": "General anatomy",
+  "topicId": "anatomy_high_yield",
+  "topicName": "Anatomy High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Zero order kinetics is seen in all except",
+  "stem": "In a 24 year old man weight of the upper limb is transmitted to the axial skeleton by:",
   "options": [
-    "High dose salicylates",
-    "Phenytoin",
-    "Ethanol",
-    "Methotrexate"
+    "Coracoacromial ligament",
+    "Coracoclavicular ligament",
+    "Costoclavicular ligament",
+    "Coracohumeral ligament"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Zero order kinetics is seen in high dose of salicylates,ethanol and phenytoin. Ref-KDT 6/e p31",
+  "explanationSummary": "The axial skeleton shapes the longitudinal axis of the human body. Coracoclavicular ligament suspends the scapula from the lower one third of the clavicle and forms a strong bond between them. The weight of the upper limb is transmitted to the axial skeleton through this ligament. A fracture of the clavicle, medial to the attachment of this ligament leads to drooping of upper limb. Ref: TB of Anatomy and Physiology PR Ashalatha, 1st Ed, Page 110",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General anatomy",
+    "title": "Anatomy High-Yield",
     "keyPoints": [
-      "Zero order kinetics is seen in high dose of salicylates,ethanol and phenytoin."
+      "The axial skeleton shapes the longitudinal axis of the human body.",
+      "Coracoclavicular ligament suspends the scapula from the lower one third of the clavicle and forms a strong bond between them.",
+      "The weight of the upper limb is transmitted to the axial skeleton through this ligament."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

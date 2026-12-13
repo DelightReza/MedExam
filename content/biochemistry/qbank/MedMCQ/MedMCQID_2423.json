@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2423",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient who wanted to go skiing in the Rockies took a medication to combat altitude sickness. A graph of this medication's mechanism of inhibition is shown. What type of inhibitor is this medication?",
+  "options": [
+    "Competitive",
+    "Non-competitive",
+    "Irreversible",
+    "Allosteric"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In noncompetitive inhibition, the Km is not altered, whereas the Vmax is decreased. The drug used to treat altitude sickness is acetazolamide, which is a noncompetitive inhibitor of carbonic anhydrase. The graph is one of a pure noncompetitive inhibitor.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "In noncompetitive inhibition, the Km is not altered, whereas the Vmax is decreased.",
+      "The drug used to treat altitude sickness is acetazolamide, which is a noncompetitive inhibitor of carbonic anhydrase.",
+      "The graph is one of a pure noncompetitive inhibitor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

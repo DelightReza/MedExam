@@ -2,36 +2,37 @@
   "qid": "MedMCQID_ENT_0186",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Pars flaccida of the tympanic membrane is also called as",
+  "stem": "A female presented with long standing nasal obstruction. She also complaints about comments from her friends telling about foul smell coming from her nose which she could not recognise. On evaluation, atrophic rhinitis is diagnosed. What can be the etiology in this patient to develop secondary atrophic rhinitis?",
   "options": [
-    "Reissner's membrane",
-    "Shrapnel's membrane",
-    "Basilar membrane",
-    "Secondary tympanic membrane"
+    "Chronic sinusitis",
+    "Nasal trauma",
+    "Oropharyngeal cancer",
+    "Strong hereditary factors"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Situated above the lateral process of malleus between the notch of Rivinius and the anterior and posterior malleolar fold. Reference: Dhingra 6th edition",
+  "explanationSummary": "Specific infections like syphilis, lupus, leprosy, and rhinoscleroma may cause destruction of the nasal structures leading to atrophic changes. Atrophic rhinitis can also result from long-standing purulent sinusitis, radiotherapy to nose or excessive surgical removal of turbinates. Extreme detion of nasal septum may be accompanied by atrophic rhinitis on the wider side.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Situated above the lateral process of malleus between the notch of Rivinius and the anterior and posterior malleolar fold.",
-      "Reference: Dhingra 6th edition"
+      "Specific infections like syphilis, lupus, leprosy, and rhinoscleroma may cause destruction of the nasal structures leading to atrophic changes.",
+      "Atrophic rhinitis can also result from long-standing purulent sinusitis, radiotherapy to nose or excessive surgical removal of turbinates.",
+      "Extreme detion of nasal septum may be accompanied by atrophic rhinitis on the wider side."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

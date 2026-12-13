@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1756",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Test quoted as highly sensitive means ?",
+  "options": [
+    "High false positive and high false negative",
+    "High false positive & low false negative",
+    "Low false positive & low false negative",
+    "Low false positive and high false negative"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "High false positive & low false negative When a screening test is used to diagnose a disease, the test oucome can be positive (diseased) or negative (healthy), while the actual health status of the person may be different. In that setting True positive - Diseased people correctly diagnosed as diseased. False positive - Healthy people wrongly identified as diseased. True negative - Healthy people correctly identified as healthy. False negative Diseased people wrongly identified as healthy. There are two major statistical measures for the validity of a screening test : ? Sensitivity It is the ability of a test to identify correctly all those who have the disease, i.e., true positive. In other words sensitivity measures the precentage of sick people who are identified as having disease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In that setting True positive - Diseased people correctly diagnosed as diseased.",
+      "False positive - Healthy people wrongly identified as diseased.",
+      "True negative - Healthy people correctly identified as healthy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

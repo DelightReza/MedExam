@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0445",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "definition_concepts",
+  "topicName": "Definition & Concepts",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a population having mid-year population of 1000, there are 150 children less than 15 years and 50 elderly more than 65 years of age. Calculate dependency ratio ?",
+  "options": [
+    "0.2",
+    "200",
+    "0.25",
+    "250"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Dependency ratio = (Propoion of ppl in < 15yrs of age + >65yrs of age) / Propoion of ppl in 15-64 yrs of age = 150+50/800 = 0.25",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Definition & Concepts",
+    "keyPoints": [
+      "Dependency ratio = (Propoion of ppl in < 15yrs of age + >65yrs of age) / Propoion of ppl in 15-64 yrs of age = 150+50/800 = 0.25"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

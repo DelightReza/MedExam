@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3703",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is true about HPLC and gas chromatography?",
+  "options": [
+    "In Gas Chromatography, the stationary phase is always solid",
+    "In HPLC, the stationary phase is solid",
+    "In HPLC, the mobile phase is a liquid or solid",
+    "In Gas chromatography, the mobile phase is always gas"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In gas chromatography, the mobile phase is always gasif a solute has an affinity for the mobile phase, it moves faster. If a solute has an affinity for stationary phase, it gets retarded.That way, the solutes get separated based on differential distribution of them between a mobile phase and a stationary phase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "In gas chromatography, the mobile phase is always gasif a solute has an affinity for the mobile phase, it moves faster.",
+      "If a solute has an affinity for stationary phase, it gets retarded.That way, the solutes get separated based on differential distribution of them between a mobile phase and a stationary phase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

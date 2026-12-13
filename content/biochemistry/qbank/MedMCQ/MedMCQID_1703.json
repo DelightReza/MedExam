@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1703",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two carbon atoms leave in the form of CO2 in TCA cycle are derived from ?",
+  "options": [
+    "Oxaloacetate",
+    "Acetyl CoA",
+    "Succinyl CoA",
+    "fumerate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Acetyl CoA TCA cycle consists of sequential reactions. It begins with condensation of four carbon oxaloacetate molecule with 2 carbon acetyl CoA molecule to form six carbon citrate molecule. In subsequent reaction two carbon atoms are lost in the form of CO2 at two different reactions. A series of modifications occur in the remaining four carbon atoms to ultimately form oxaloacetate. Thus the last substrate (oxaloacetate) of one cycle is ready for use as a substrate in the next cycle. In this way, there is no net generation of OAA, or of any of the cycle intermediates. So, two carbon atoms enter the cycle as acetyl CoA (and condense with oxaloacetate) and two carbons leave in the form of two molecules of CO2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Acetyl CoA TCA cycle consists of sequential reactions.",
+      "It begins with condensation of four carbon oxaloacetate molecule with 2 carbon acetyl CoA molecule to form six carbon citrate molecule.",
+      "In subsequent reaction two carbon atoms are lost in the form of CO2 at two different reactions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

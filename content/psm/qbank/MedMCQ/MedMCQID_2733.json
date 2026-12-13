@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2733",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Positive predictive value depends on all except -",
+  "options": [
+    "Sensitivity",
+    "Specificity",
+    "Prevalence",
+    "Incidence"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Incidence o Positive predictive value (PPV) of a screening test depends on : -SensitivitySpecificityPrevalence of diseaseo As the sensitivity and specificity of a test are relatively constant, positive predictive value is mainly dependent on the prevelance of disease.PPV =Sensitivity x Prevalence------------------------(sensitivity x prevalence) + (100-spcificity) (100-prevalence)X100",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "Key answer: Incidence"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

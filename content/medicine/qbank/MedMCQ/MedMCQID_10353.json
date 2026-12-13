@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10353",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Which of the following is the most likely reason for pharmacokinetic tolerance?",
+  "options": [
+    "changes in absorption",
+    "changes in distribution",
+    "changes specific to that drug",
+    "changes in metabolism"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The most common cause of pharmacokinetic tolerance is an increase in the metabolism of the drug. Since these same enzymes can then metabolize other drugs, this kind of tolerance is not necessarily specific to the drug that induced it.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "The most common cause of pharmacokinetic tolerance is an increase in the metabolism of the drug.",
+      "Since these same enzymes can then metabolize other drugs, this kind of tolerance is not necessarily specific to the drug that induced it."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5766",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A pharmacologist is determining the pharmacokinetic parameters of a novel antibiotic in order to determine the proper dosage. The drug is a weak organic acid with a pKa of 3.0. Assuming a pH of 2.0 in the stomach, approximately what percent of the drug will be in a form that can be rapidly absorbed from the stomach?",
+  "options": [
+    "60",
+    "50",
+    "99",
+    "90"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "First, it is necessary to know that it is the uncharged, lipid-soluble form that can be rapidly absorbed. For an acid: HA (H+) + (A-). Therefore, the protonated form is uncharged. The Henderson-Hasselbalch equation is: pH = pKa - log In this case, 2.0 = 3.0 - log 1.0 = log 10 = HA/A- = 10/1 HA/(HA + A-) = 10/(10 + 1) = 91%, or approximately 90%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "First, it is necessary to know that it is the uncharged, lipid-soluble form that can be rapidly absorbed.",
+      "For an acid: HA (H+) + (A-).",
+      "Therefore, the protonated form is uncharged."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

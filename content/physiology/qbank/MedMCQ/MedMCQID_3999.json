@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3999",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "End plate potential follows which law",
+  "options": [
+    "All or none law",
+    "Depolarisation",
+    "Hyperpolarisation",
+    "Propagation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "End plate potential is always depolarizing whereas post synaptic potential can be EPSP or IPSP. Also, remember that end plate potential is a local potential. So it does not follow ‘all or none’ law nor does it self-propagate. It is always decremental.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "End plate potential is always depolarizing whereas post synaptic potential can be EPSP or IPSP.",
+      "Also, remember that end plate potential is a local potential.",
+      "So it does not follow ‘all or none’ law nor does it self-propagate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

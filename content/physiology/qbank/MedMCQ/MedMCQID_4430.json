@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4430",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Depolarization in myelinated axons jumps from one node of Ranvier to the next is known as:",
+  "options": [
+    "Retrograde conduction",
+    "Antidromic conduction",
+    "Saltatory conduction",
+    "None of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Conduction in myelinated axons depends on a similar pattern of circular current flow. However, myelin is an effective insulator, and current flow through it is negligible. Instead, depolarization in myelinated axons jumps from one node of Ranvier to the next, with the current sink at the active node serving to electrotonically depolarize the node ahead of the action potential to the firing leve. This jumping of depolarization from node to node is called saltatory conduction. It is a rapid process that allows myelinated axons to conduct up to 50 times faster than the fastest unmyelinated fibers. Ref: Ganong's Review of Medical Physiology 23rd edition, Chapter 4.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Conduction in myelinated axons depends on a similar pattern of circular current flow.",
+      "However, myelin is an effective insulator, and current flow through it is negligible.",
+      "This jumping of depolarization from node to node is called saltatory conduction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

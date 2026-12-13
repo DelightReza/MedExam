@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4686",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_2",
+  "topicName": "Respiratory System Pa 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Following data was obtained from a 20 year old medical student: tidal volume = 540 mL, paial pressures of CO2 in expired air & aerial blood ~ PECO2 = 20 mm Hg, PACO2 = 30 mm Hg: respiratory rate = 15/min. The alveolar ventilation would be:-",
+  "options": [
+    "4.2 L/min",
+    "4.8 L/min",
+    "5.2 L/min",
+    "5.4 L/min"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Alveolar ventilation = (tidal volume - dead space volume) x Respiratory rate= (540 - 180) 115 = 5.4 L/min",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 2",
+    "keyPoints": [
+      "Alveolar ventilation = (tidal volume - dead space volume) x Respiratory rate= (540 - 180) 115 = 5.4 L/min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

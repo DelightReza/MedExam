@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0479",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "muscle_relaxants",
+  "topicName": "Muscle relaxants",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 28-year-old man came for shoulder surgery. The patient had a documented episode of malignant hypehermia in a previous surgery under general anesthesia. Which of the following neuromuscular blockers is contraindicated in this patient",
+  "options": [
+    "Succinylcholine",
+    "Pancuronium",
+    "Rocuronium",
+    "Vecuronium"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Malignant hypehermia is a life-threatening hypermetabolic dis order that is triggered by succinylcholine and the volatile inhaled anesthetics (isoflurane, desflurane, and sevoflurane). All triggering agents are contraindicated in patients with a history of malignant hypehermia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle relaxants",
+    "keyPoints": [
+      "Malignant hypehermia is a life-threatening hypermetabolic dis order that is triggered by succinylcholine and the volatile inhaled anesthetics (isoflurane, desflurane, and sevoflurane).",
+      "All triggering agents are contraindicated in patients with a history of malignant hypehermia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

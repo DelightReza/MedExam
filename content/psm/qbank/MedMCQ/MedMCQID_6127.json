@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6127",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study measures a patient's serum cholesterol before and after a new lipid-lowering therapy has been given. What type of significance test should be used to analyze the data?",
+  "options": [
+    "Paired t-test",
+    "Student's t-test",
+    "Chi-squared test",
+    "Pearson's test"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(Paired t-test)SIGNIFICANCE TESTS: TYPESThe type of significance test used depends on whether the data is parametric (usually normally distributed) or non- parametric.Parametric Tests# Student's t-test - paired or unpaired# Pearson's - correlationNon-parametric Tests# Wilcoxon matched-pairs - compares the medians obtained# Mann-Whitney - unpaired data# Chi-squared test - used to compare proportions or percentages# Spearman, Kendall rank - correlationTypes of Scales in StatisticsType of scaleDescriptionKey wordsExamplesNominal (categorical)Different groups\"This\" as opposed to \"that\"Gender, comparing among treatment interventionsOrdinalGroups in sequenceComparitive quality, rankOlympic medals, class rank in medical schoolIntervalExact differences among groupsQuality, mean and standard deviationHeight, weight, blood groups drug dosageRatioIn…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Key answer: Paired t-test"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

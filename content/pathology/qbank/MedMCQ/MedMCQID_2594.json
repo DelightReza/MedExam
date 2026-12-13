@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2594",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Troponin-T is preferable to CPK-MB in the diagnosis of acute MI in all of the following situations except ?",
+  "options": [
+    "Bedside diagnosis of MI",
+    "After CABG",
+    "Reinfarction after 4 days",
+    "Small infarct"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Reinfarction after 4 dayso Troponin levels are elevated for 7-10 days after MI.o If reinfarction occurs within 4 days of first infarction, one cannot differentiate whether the troponin is raised due to first infarct or due to recent one.o On the other hand, CPK-MB levels return to normal within 72 hours. So, after 3 days of previous infarct, it can be used.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "So, after 3 days of previous infarct, it can be used."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

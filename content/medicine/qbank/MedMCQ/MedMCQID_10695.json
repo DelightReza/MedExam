@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10695",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-year-old obese woman has long-standing type 2 diabetes mellitus inadequately controlled on metformin and pioglitazone. Insulin glargine (15 units subcutaneously at bedtime) has recently been started because of a hemoglobin A1C level of 8.4. Over the weekend, she develops nausea, vomiting, and diarrhea after exposure to family members with a similar illness. Afraid of hypoglycemia, the patient omits the insulin for 3 nights. Over the next 24 hours, she develops lethargy and is brought to the emergency room. On examination, she is afebrile and unresponsive to verbal command. Blood pressure is 84/52. Skin turgor is poor and mucous membranes dry. Neurological examination is nonfocal; she does not have neck rigidity.Laboratory results are as follows:Na: 126 mEq/LK: 4.0 mEq/LCl: 95 mEq/LHCO3: 22 mEq/LGlucose: 1100 mg/dLBUN: 84 mg/dLCreatinine: 3.0 mg/dLWhich of the following is the most likely cause of this patient's coma?",
+  "options": [
+    "Diabetic ketoacidosis",
+    "Hyperosmolar nonketotic state",
+    "Syndrome of inappropriate antidiuretic hormone (ADH) secretion",
+    "Drug-induced hyponatremia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This woman with poorly controlled diabetes has developed hyperglycemia and lethargy during an episode suggestive of viral gastroenteritis. Her presentation is most consistent with hyperosmolar nonketotic state. This condition typically occurs in type 2 diabetics who become volume depleted and develop renal insufficiency. Glucose is no longer able to spill out into the urine, the blood glucose skyrockets, and severe hypertonicity leads to brain dysfunction and coma. Serum osmolarity is calculated by the formula:18Plasmaglucose +2(Na++K+)+2.8bloodureanitrogen This patient's serum osmolarity is as follows:181100 +(126+4)+2.884 =61+260+30=351Thus, the serum osmolarity is greater than 350 mOsm/L.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "This woman with poorly controlled diabetes has developed hyperglycemia and lethargy during an episode suggestive of viral gastroenteritis.",
+      "Her presentation is most consistent with hyperosmolar nonketotic state.",
+      "This condition typically occurs in type 2 diabetics who become volume depleted and develop renal insufficiency."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

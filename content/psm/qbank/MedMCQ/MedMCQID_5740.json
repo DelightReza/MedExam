@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5740",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A Case-Control Study is not characterized by",
+  "options": [
+    "Definition of cases may be difficult",
+    "Assessment of past exposure may be biased",
+    "Incidence rates may be computed directly",
+    "Cases with the disease are compared to controls without the disease"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "We cannot measure the incidence and can only estimate the relative riskAdvantages of Case-Control StudiesThey are efficient for rare diseases or diseases with a long latency period between exposure and disease manifestation.They are less costly and less time-consuming; they are advantageous when exposure data is expensive or hard to obtain.They are advantageous when studying dynamic populations in which follow-up is difficult.Disadvantages of Case-Control StudiesThey are subject to selection bias.They are inefficient for rare exposures.Information on exposure is subject to observation bias.They generally do not allow calculation of incidence (absolute risk).Park 23e pg: 74",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: Incidence rates may be computed directly"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0192",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "parasitology_pa_1_protozoology",
+  "topicName": "Parasitology Pa 1 (Protozoology)",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "All are medically important streptococci except -",
+  "stem": "Mark the false statement among given options regarding malaria species :",
   "options": [
-    "Strep. pyogenes",
-    "Strep. agalactiae",
-    "Strep. equisimilis",
-    "Strep. salivarius"
+    "P. vivax infects RBC's < 14 days",
+    "P. falciparum infects young RBC's only",
+    "P. ovale selectively infect reticulocytes",
+    "P. malariae infects old RBC's."
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "STREPTOCOCCI Streptococci are gram-positive, nonmotile, non-spore-forming, catalase & oxidase negative medically important bacteria. Many organisms of streptococcus genus cause human diseases.",
+  "explanationSummary": "Plasmodium species P. falciparum infects RBC's of all ages P. vivax infects RBC's < 14 d. P. malariae infects old RBC's. P. ovale selectively infect reticulocytes.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "Parasitology Pa 1 (Protozoology)",
     "keyPoints": [
-      "STREPTOCOCCI Streptococci are gram-positive, nonmotile, non-spore-forming, catalase & oxidase negative medically important bacteria.",
-      "Many organisms of streptococcus genus cause human diseases."
+      "falciparum infects RBC's of all ages P.",
+      "vivax infects RBC's < 14 d.",
+      "malariae infects old RBC's."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

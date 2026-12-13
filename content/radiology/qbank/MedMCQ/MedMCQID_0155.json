@@ -2,35 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0155",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "brain_imaging_inflammatory_infectious_and_vascul",
-  "topicName": "Brain Imaging: Inflammatory, Infectious, and Vascular Diseases",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice"
   ],
-  "stem": "Tiger eye sign on MRI is seen in -",
+  "stem": "An asymptomatic old patient presents with bruit in the carotid artery. Which of the following is the investigation of choice?",
   "options": [
-    "Halloverden spatz disease",
-    "CHPS",
-    "Achalasia Cardia",
-    "None"
+    "Doppler ultrasonography",
+    "Internal carotid angiography",
+    "Aortic arch angiography",
+    "Spiral CT angiography"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Halloverden spatz diseaseo Tiger eye is an abnormal T2 signal in the globus pallidus seen in Pantothenate kinase-2 (PANK-2) mutation of Holloverden spat disease.",
+  "explanationSummary": "Bruit over carotid artery suggests carotid artery stenosis. Duplex scanning (B-mode scan and doppler ultrasonic velocimetry) is the method of choice for assessing the degree of carotid stenosis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Brain Imaging: Inflammatory, Infectious, and Vascular Diseases",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Halloverden spatz diseaseo Tiger eye is an abnormal T2 signal in the globus pallidus seen in Pantothenate kinase-2 (PANK-2) mutation of Holloverden spat disease."
+      "Bruit over carotid artery suggests carotid artery stenosis.",
+      "Duplex scanning (B-mode scan and doppler ultrasonic velocimetry) is the method of choice for assessing the degree of carotid stenosis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,34 +1,37 @@
 {
   "qid": "MedMCQID_MICROBIOLOGY_0003",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2007,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
-  "repeatTags": [],
+  "topicId": "vibrio",
+  "topicName": "Vibrio",
+  "repeatTags": [
+    "AIIMS Nov 2007"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Biofilm forming bacteria causes antimicrobial resist-ance by all of the following except:",
+  "stem": "Which of the following bacteria grows better in alkaline pH?",
   "options": [
-    "Mechanical barrier",
-    "Increased excretion of antibiotics",
-    "Altered metabolism",
-    "Adherence"
+    "Vibrio cholerae",
+    "Pseudomonas",
+    "Shigella",
+    "Salmonella"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "AdherenceBiofilm in the bacteria leads antimicrobial resistance by acting as mechanical barrier, increased excretion of antibiotics and altered metabolism inside the biofilms.Growth in biofilms leads to altered microbial metabolism, production of extra cellular virulence factors, and decreased susceptibility to biocides, antimicrobial agents, and host defense molecules and cells. P aeruginosa growing on the bronchial mucosa during chronic infection, staphylococci and other pathogens growing on implanted medical devices, and dental pathogens growing on tooth surfaces to form plaque are several examples of microbial biofilm growth associated with human disease.",
+  "explanationSummary": "(Vibrio cholerae). (Textbook of Microbiology by Anantanarayan, 6th/281)VIBRIO CHOLERAE# Gram-negative, strongly aerobic, Pleomorphic bacteria.# Vibrio lyse when injected intraperitoneally into specifically immunized guinea pigs (Pfieffer's phenomenon).# 'Fish in stream' appearance.# Darting motility (swam of gnats).# Grow better in alkaline medium.# NaCl required for optimal growth.# Bile salt agar# TCBS agar selective media(AIIMS Nov 2007)# Alkaline peptone water--enrichment media# \"Cholera red\" reaction -Indole is formed & nitrates are reduced to nitrites.# Vibrio cholerae toxin permanently activates Gs, causing rice-water diarrhea. ADP ribosylation of G protein stimulates adenylyl cyclase; -pumping of Cl into gut and -Na+ absorption. H2O moves into gut lumen; causes voluminous rice-water diarrhea.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "Vibrio",
     "keyPoints": [
-      "Key answer: Adherence"
+      "ADP ribosylation of G protein stimulates adenylyl cyclase; -pumping of Cl into gut and -Na+ absorption.",
+      "H2O moves into gut lumen; causes voluminous rice-water diarrhea."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

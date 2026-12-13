@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3372",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "extravascular_changes",
+  "topicName": "Extravascular Changes",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "After binding of complement and antibody on the surface of encapsulated bacteria, the process of phagocytosis by polymorphonuclear leukocytes/macrophages is enhanced by all of the following opsonins, except?",
+  "options": [
+    "C3b complement protein",
+    "IgG antibody",
+    "Mannose binding lectin (MBL)",
+    "CD11b/CD18"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The efficiency of phagocytosis is greatly enhanced when microbes are coated with opsonins for which the phagocytes express high-affinity receptors. The major opsonins are immunoglobulin G (IgG) antibodies, the C3b breakdown product of complement, and ceain plasma lectins, notably mannose-binding lectin and collectins, all of which are recognized by specific receptors on leukocytes. CD11b/CD18 (MAC-1) is macrophage integrin which help in binding of microbes to macrophages, and are not opsonins.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Extravascular Changes",
+    "keyPoints": [
+      "The efficiency of phagocytosis is greatly enhanced when microbes are coated with opsonins for which the phagocytes express high-affinity receptors.",
+      "CD11b/CD18 (MAC-1) is macrophage integrin which help in binding of microbes to macrophages, and are not opsonins."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

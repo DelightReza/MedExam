@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5110",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An elderly hypothyroid patient with chronic gastrointestinal complaints is being treated with triiodothyronine (T3) rather than thyroxine replacement because the former drug has better gastrointestinal absorption. When compared with no medication, triiodothyronine should have which of the following effects on serum levels of TSH, T3, and T4?",
+  "options": [
+    "Decreased TSH, decreased T3, and decreased T4",
+    "Decreased TSH, increased T3, and decreased T4",
+    "Decreased TSH, increased T3, and increased T4",
+    "Increased TSH, decreased T3, and decreased T4"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "While synthetic or natural thyroxine (T4) is preferred for most hypothyroid patients, synthetic triiodothyronine (T3) is preferred in some patients by some doctors because of its better GI absorption (as in this case) or shoer duration of action (as in patients undergoing sho-term suppression of a thyroid nodule or thyroid cancer patients whose thyroid replacement must be interrupted for chemotherapy). The T3 therapy will increase serum T3 levels, but will not increase T4 levels, as T3 is not conveed peripherally to T4. TSH will be decreased by feedback inhibition by T3 (but to a lesser degree than it would be by T4). This decrease in TSH will cause a decrease in T4.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The T3 therapy will increase serum T3 levels, but will not increase T4 levels, as T3 is not conveed peripherally to T4.",
+      "TSH will be decreased by feedback inhibition by T3 (but to a lesser degree than it would be by T4).",
+      "This decrease in TSH will cause a decrease in T4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

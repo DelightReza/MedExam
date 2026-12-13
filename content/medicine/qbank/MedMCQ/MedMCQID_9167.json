@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9167",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "emergency_clinical_scenario",
+  "topicName": "Emergency Clinical Scenario",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 56-year-old man presents in the casualty with severe chest pain and difficulty in breathing. His ECG was taken immediately. The below ECG suggest the following diagnosis:",
+  "options": [
+    "Ventricular fibrillation",
+    "Acute pulmonary embolism",
+    "Second degree hea block",
+    "Atrial fibrillation"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Atrial fibrillation. More or less normal QRS complexes Variable RR intervals and Absent P waves Absence of P waves rules out the possibility of ventricular fibrillation or second degree hea block. Although clinical features mentioned may point to a diagnosis of pulmonary embolism, ECG features are not contributory. ECG of pulmonary embolism:",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Emergency Clinical Scenario",
+    "keyPoints": [
+      "More or less normal QRS complexes Variable RR intervals and Absent P waves Absence of P waves rules out the possibility of ventricular fibrillation or second degree hea block.",
+      "Although clinical features mentioned may point to a diagnosis of pulmonary embolism, ECG features are not contributory.",
+      "ECG of pulmonary embolism:"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

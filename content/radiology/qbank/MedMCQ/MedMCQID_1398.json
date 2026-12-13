@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1398",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Attenuation value (Hounsfield unit) of -1000 represents which of the following?",
+  "options": [
+    "Air",
+    "Muscle",
+    "Bone",
+    "Blood"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The HU for common substance: SUBSTANCE HU Air -1000 Fat -120 (Range -50 to -120) Water 0 Blood +30 to +45 Muscle +40 Contrast +130 Bone +400 Reference: Essential Radiology By S.Bhadury, 2nd Edition, Page 23",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Key answer: Air"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

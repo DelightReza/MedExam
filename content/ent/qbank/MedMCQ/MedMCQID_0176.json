@@ -2,35 +2,34 @@
   "qid": "MedMCQID_ENT_0176",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "diagnostic_and_operative_ent",
+  "topicName": "Diagnostic and operative ENT",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Characteristic feature of Otosclerosis are all except:",
+  "stem": "Adenoidectomy is contraindicated in",
   "options": [
-    "Conductive deafness",
-    "Positive Rinne's test",
-    "Paracusis willisii",
-    "Mobile ear drum"
+    "SOM",
+    "CSOM",
+    "Bleeding disorder",
+    "None"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Tuning Fork Tests in OtosclerosisRinnes test-negativeWebers test-lateralised to ear with greater conductive lossAbsolute bone conduction-normal (It is decreased in cochlear otosclerosis)Pure tone audiometry-shows loss of air conduction more for lower frequency. * Tympanic membrane is normal and mobile in 90% cases. Schwaz sign--Flammingo cases pink colour of tympanic membrane is seen in 10% cases. It indicates active focus with increased vascularity.Stapes footplate--Shows a rice grain / biscuit type appearanceBlue mantles are seen histopathologically.",
+  "explanationSummary": "Adenoidectomy contraindicated in 1. Bleeding disorder 2. Acute infection of upper respiratory tract 3. Cleft palate or submucous palate Re: Textbook of Ear, Nose and Throat, Dhingra, 6th Edition; Pg no: 431",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Diagnostic and operative ENT",
     "keyPoints": [
-      "* Tympanic membrane is normal and mobile in 90% cases.",
-      "Schwaz sign--Flammingo cases pink colour of tympanic membrane is seen in 10% cases.",
-      "It indicates active focus with increased vascularity.Stapes footplate--Shows a rice grain / biscuit type appearanceBlue mantles are seen histopathologically."
+      "Adenoidectomy contraindicated in 1.",
+      "Acute infection of upper respiratory tract 3.",
+      "Cleft palate or submucous palate Re: Textbook of Ear, Nose and Throat, Dhingra, 6th Edition; Pg no: 431"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

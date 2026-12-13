@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_8868",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Treatment of papillary carcinoma thyroid with level VI lymph\nnode metastasis is",
+  "options": [
+    "Total thyroidectomy",
+    "Total thyroidectomy + central neck dissection",
+    "Total thyroidectomy + radioiodine ablation",
+    "Total thyroidectomy + radical neck dissection"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "IF level VI is affected then CND is done. If any other LN is involved then modified radical neck dissection is preferred.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "IF level VI is affected then CND is done.",
+      "If any other LN is involved then modified radical neck dissection is preferred."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3640",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The following graph shows a relation between lung volume and intrapleural pressure changes during inspiration & expiration. What is the most likely cause",
+  "options": [
+    "Due to difference in active and passive work during respiration",
+    "Due to difference in surfactant during inspiration and expiration",
+    "Due to difference in airway resistance during inspiration and expiration",
+    "Due to difference in intrapleural pressure"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "\"The pressure volume curve of the lung is not the same in inspiration and exhalation. This difference is called hysteresis, and it is caused by the action of surfactant\" The compliance is higher during expiration than during inspiration The difference between the inflation and the deflation paths-hysteresis- exists because a greater transpulmonary pressure is required to open a previously closed airway The alveolar environment, and specifically the secreted factors that help reduce surface tension and keep alveoli from collapsing, contribute to hysteresis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System",
+    "keyPoints": [
+      "\"The pressure volume curve of the lung is not the same in inspiration and exhalation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

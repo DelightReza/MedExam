@@ -1,36 +1,41 @@
 {
   "qid": "MedMCQID_SURGERY_0002",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2010,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
-  "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "repeatTags": [
+    "AIIMS May 2010"
+  ],
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 60 years old male presented with fever, chills and dysuria. Patient was hospitalized in emergency for 5 days. PSA level was 7.4. Next best step in this patient:",
+  "stem": "Hyperkalemia with no ECG finding. The drug that should not be used isaEUR'",
   "options": [
-    "Repeat PSA",
-    "TURP",
-    "TRUS guided biopsy",
-    "Antibiotics and admit"
+    "Sodium bicarbonate",
+    "Calcium gluconate",
+    "Glucose with insulin",
+    "Resins"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Antibiotics and admitTreatment for acute bacterial prostatitis:MC used antibiotics are: TMP-SMX and Ciprofloxacin (Both are having better concentration in prostatic tissue)Around 4-6 weeks of antibiotic therapy is used to ave chronic bacterial prostatitis.",
+  "explanationSummary": "Calcium gluconate (Also see AIIMS May 2010) . Calcium gluconate is the fastest acting agent used in t/t of hyperkalemia. . In acts within nzinutes but an impoant point to note is that it does not cause transcellular movement of potassium, instead it acts on cell membrane. - It stabilizes the cardiac cell membrane and reduces chances of cardiac arryhthmia. - Thus it has no use when there are no E.C.G. features. NaHCO3 NaHCO3 has been routinely used in the treatment of hyperkalemia. It was believed that NaHCO3 caused movement of potassium inside the cells by causing alkalosis. But studies do not suppo this - They claim that NaHCO3 do not cause movement of potassium inside the cells in acute cases of hyperkalemia. - It only decreases potassium when there is coexisting acidosis. - NaHCO3 can decrease potassium level in chronic hyperkalemia.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Antibiotics and admit"
+      "Calcium gluconate (Also see AIIMS May 2010) .",
+      "Calcium gluconate is the fastest acting agent used in t/t of hyperkalemia.",
+      "In acts within nzinutes but an impoant point to note is that it does not cause transcellular movement of potassium, instead it acts on cell membrane."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

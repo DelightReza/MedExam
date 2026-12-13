@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_2018",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Test which detects true negative is said to have: March 2005",
+  "options": [
+    "Relative risk",
+    "Odd's ratio",
+    "Sensitivity",
+    "Specificity"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Specificity Concept of sensitivity and specificity can be understood as follows: Imagine a study evaluating a new test that screens people for a disease. Each person taking the test either has or does not have the disease. The test outcome can be positive (predicting that the person has the disease) or negative (predicting that the person does not have the disease). The test results for each subject may or may not match the subject's actual status. In that setting: True positive: Sick people correctly diagnosed as sick False positive: Healthy people incorrectly identified as sick True negative: Healthy people correctly identified as healthy False negative: Sick people incorrectly identified as healthy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Specificity Concept of sensitivity and specificity can be understood as follows: Imagine a study evaluating a new test that screens people for a disease.",
+      "Each person taking the test either has or does not have the disease.",
+      "The test outcome can be positive (predicting that the person has the disease) or negative (predicting that the person does not have the disease)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

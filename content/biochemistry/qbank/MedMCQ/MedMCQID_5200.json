@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5200",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzyme_kinetics",
+  "topicName": "Enzyme kinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "For every 10-degree Celsius raise in the temperature, the rate of most of the enzymatic reactions:",
+  "options": [
+    "Halves",
+    "Doubles",
+    "Quadruples",
+    "Increases 10-fold"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The temperature coefficient (Q10) is the factor by which the rate of a biologic process increases for a 10degC increase in temperature. For enzymes, temperature coefficient is 2, i.e. for every 10 degrees raise in temperature, the rate of enzyme activity doubles. But, after ceain temperature, the enzyme protein gets denaturate and the rate of enzyme activity falls down.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzyme kinetics",
+    "keyPoints": [
+      "The temperature coefficient (Q10) is the factor by which the rate of a biologic process increases for a 10degC increase in temperature.",
+      "For enzymes, temperature coefficient is 2, i.e.",
+      "for every 10 degrees raise in temperature, the rate of enzyme activity doubles."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

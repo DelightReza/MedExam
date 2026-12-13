@@ -2,35 +2,37 @@
   "qid": "MedMCQID_FORENSIC_0140",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
-  "topicId": "human_identification",
-  "topicName": "Human identification",
+  "topicId": "identification",
+  "topicName": "Identification",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Arrange the following tooth in the order of age of eruption of temporary teeth Upper lateral incisor Lower lateral incisor Lower medial incisor Upper medial incisor",
+  "stem": "In a female,basi-occiput fuses with basi-sphenoid at the age of",
   "options": [
-    "1-2-4-3",
-    "3-2-1-4",
-    "3-4-1-2",
-    "2-3-4-1"
+    "20 years",
+    "23 years",
+    "27 years",
+    "17 years"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Eruption sequence of Temporary Dentition Lower medial incisor 6 to 8 months Upper medial incisor 7 to 9 months Upper lateral incisor 7 to 9 months Lower lateral incisor 10 to 12 months First molar 12 to 14 months Canine 17 to 18 months Second molar 20 to 30 months",
+  "explanationSummary": "Basal suture: the basiocciput fuses with basisphenoid by about 18- 22 years in females and 19- 24 years in males. Metopic suture: closes from 2-8 years. In some cases, the metopic suture will not close and may be associated with other congenital anomalies like hydrocephalus and meningocele with asymmetry of fingers which is called Metopic syndrome. Ref: FORENSIC MEDICINE AND TOXICOLOGY Dr. PC IGNATIUS PAGE NO: 86",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Human identification",
+    "title": "Identification",
     "keyPoints": [
-      "Key answer: 3-4-1-2"
+      "Basal suture: the basiocciput fuses with basisphenoid by about 18- 22 years in females and 19- 24 years in males.",
+      "Metopic suture: closes from 2-8 years.",
+      "In some cases, the metopic suture will not close and may be associated with other congenital anomalies like hydrocephalus and meningocele with asymmetry of fingers which is called Metopic syndrome."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

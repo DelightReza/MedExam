@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6475",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The Hb level is healthy women has mean 13.5 g/dl and standard detion 1.5 g/dl, what is the Z score for a woman with Hb level 15.0 g/dI -",
+  "options": [
+    "9",
+    "10",
+    "2",
+    "1"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "1.0 Thus the Z score for the woman in question is 1.0. Very simple funda to calculate Z score Normal variate indicates that the given observation is how many standard detion away from the mean. Here mean is 13.5 g/c11, SD is 1.5 g/dl and observation is 15 g/dl. That means observation (15 g/dl) is 1 SD (1.5 g/dl) away from mean (13.5 g/dl). So relative dete (Z-score) is 1. In same question, if we assume that the observed value is 16.5 (mean +- 2 SD) that means relative dete is 2 as the observed value is 2 SD away from mean.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "1.0 Thus the Z score for the woman in question is 1.0.",
+      "Very simple funda to calculate Z score Normal variate indicates that the given observation is how many standard detion away from the mean.",
+      "Here mean is 13.5 g/c11, SD is 1.5 g/dl and observation is 15 g/dl."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

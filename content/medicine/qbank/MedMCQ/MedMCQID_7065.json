@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7065",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 69-year-old woman is feeling fatigued. Blood work reveals hemoglobin of 9.0 g/dL (14 g/dL 1 year earlier). She has no other symptoms. Her blood film is shown in Figure given below. Which of the following is the most appropriate next diagnostic test?",
+  "options": [
+    "serum B12 level",
+    "hemoglobin electrophoresis",
+    "colonoscopy",
+    "bone marrow aspiration"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The film shows hypochromic, microcytic red cells, suggesting iron deficiency. Although thalassemia can mimic iron deficiency, the normal hemoglobin 1 year earlier makes this unlikely. Anemia of chronic disease is unlikely because there are no signs of such a chronic disease. Thus, blood loss from the GI tract is the most likely cause.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "The film shows hypochromic, microcytic red cells, suggesting iron deficiency.",
+      "Although thalassemia can mimic iron deficiency, the normal hemoglobin 1 year earlier makes this unlikely.",
+      "Anemia of chronic disease is unlikely because there are no signs of such a chronic disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

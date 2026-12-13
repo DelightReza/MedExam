@@ -2,33 +2,34 @@
   "qid": "MedMCQID_PHARMACOLOGY_0057",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Adverse effect of Foscarnet includes all except?",
+  "stem": "Which of the following drug has gametocidal action all species of Plasmodium?",
   "options": [
-    "Hypercalcemia",
-    "Hyperkalemia",
-    "Hypocalcemia",
-    "Hypokalemia"
+    "Primaquine",
+    "Chloroquine",
+    "Quinine",
+    "None of these"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "HyperkalemiaPotential adverse effects of foscarnet include :-* Renal impairment, hypo- or hypercalcemia, hypo- or hyperphosphatemia, hypokalemia, and hypomagnesemia.* Penile ulceration associated with Foscarnet therapy may be due to high level of ionized drug in the urine.* Nausea, vomiting, anemia, elevation of liver enzymes, and fatigue have been repoed.* The risk of anemia may be additive in patients receiving concurrent zidovudine.* CNS toxicities include headache, hallucinations, and seizures.",
+  "explanationSummary": "Primaquine: It is gameticidal against all species of Plasmodium i.e. vivax, ovale, falciparum, malariae. Hence, it is DOC to prevent transmission of malaria. It is also used for Radical cure of vivax and ovale malaria as it can kill hypnozoites as well. Chloroquine and Quinine: Gameticidal against P. vivax species only",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: Hyperkalemia"
+      "Primaquine: It is gameticidal against all species of Plasmodium i.e.",
+      "vivax, ovale, falciparum, malariae.",
+      "Hence, it is DOC to prevent transmission of malaria."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

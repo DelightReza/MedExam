@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_6254",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ramu, 40 year old male, chronic alcoholic, diagnosed as cirrhosis, presents with a lump in the right lobe of liver. Serum AFP level is normal. Most probable diagnosis is -",
+  "options": [
+    "Fibrohyperplasia",
+    "Hepatocellular carcinoma",
+    "Secondaries",
+    "Hepatocellular adenoma"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This is a typical presentation of hepatocellular carcinoma (age, cirrhosis, presence of lump, all perfectly match.) The only problem is that AFP is not elevated. This should not prevent us from making a diagnosis of HCC as Schwartz writes-\"It must be kept in mind that only 60 to 75% of HCCs produce AFP; therefore, a normal serum AFP level does not rule out HCC.\" Hepatocellular adenoma and focal nodular hyperplasia (I' could not find any term as Fibrohyperplasia) are seen in women of reproductive age gp. They are associated with OCPs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "This is a typical presentation of hepatocellular carcinoma (age, cirrhosis, presence of lump, all perfectly match.) The only problem is that AFP is not elevated.",
+      "They are associated with OCPs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3362",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A steady state plasma concentration is achieved in how many hours, if half life of drug is 40 hrs. ?",
+  "options": [
+    "140hrs",
+    "160hrs",
+    "180hrs",
+    "200 hrs"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "200 hrs For all practical purposes, after 5 t1/2 the amount of drug in the body will be constant and the plasma concentration will be at a plateau. Thus for a drug with T1/2 40 hrs to reach the steady state plasma concentration 5 t1/2s will be required. i. e. 5 X 40 hrs = 200 hrs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "200 hrs For all practical purposes, after 5 t1/2 the amount of drug in the body will be constant and the plasma concentration will be at a plateau.",
+      "Thus for a drug with T1/2 40 hrs to reach the steady state plasma concentration 5 t1/2s will be required."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

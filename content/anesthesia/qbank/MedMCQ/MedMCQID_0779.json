@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0779",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "neuromuscular_blocker",
+  "topicName": "Neuromuscular Blocker",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The clinically relevant dose of neuromuscular blocker required for clinically useful relaxation corresponds to:-",
+  "options": [
+    "ED50",
+    "ED75",
+    "ED95",
+    "ED25"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The effect of neuromuscular blocking drugs is measured as the depression of adductor muscle contraction (twitch) following electrical stimulation of the ulnar nerve. The value is compared with a control value obtained before injection of the drug. According to Miller, potency of a NMBD is best described as the effective dose - \"The dose of a neuromuscular blocking drug required to produce an effect (e.g., 50%, 90%, or 95% depression of twitch height, commonly expressed as ED50, ED90, and ED95, respectively\". Thus, the ED95 is the amount of NMBD required to reduce twitch height by 95% i.e . clinically useful relaxation",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neuromuscular Blocker",
+    "keyPoints": [
+      "The effect of neuromuscular blocking drugs is measured as the depression of adductor muscle contraction (twitch) following electrical stimulation of the ulnar nerve.",
+      "The value is compared with a control value obtained before injection of the drug.",
+      "Thus, the ED95 is the amount of NMBD required to reduce twitch height by 95% i.e ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6013",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a study to determine relationship between presence of I.H.D and smoking, the appropriate Statistical test is",
+  "options": [
+    "Z-test",
+    "Paired 't' test",
+    "Chi-square test",
+    "None of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CHI-SQUARE TEST Chi-square (x2) Test offers an alternate method of testing the significance of difference between two propoions. It has the advantage that it can also be used when more than two groups are to be compared. Steps (1) TEST THE 'NULL HYPOTHESIS' (2) APPLYING THE x2 TEST (3) FINDING THE DEGREE OF FREEDOM (4) PROBABILITY TABLES Ref : Park 23rd edition Pgno : 852",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "CHI-SQUARE TEST Chi-square (x2) Test offers an alternate method of testing the significance of difference between two propoions.",
+      "It has the advantage that it can also be used when more than two groups are to be compared.",
+      "Steps (1) TEST THE 'NULL HYPOTHESIS' (2) APPLYING THE x2 TEST (3) FINDING THE DEGREE OF FREEDOM (4) PROBABILITY TABLES Ref : Park 23rd edition Pgno : 852"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

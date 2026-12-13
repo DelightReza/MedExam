@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1766",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 55-year-old woman was admitted to the intensive care unit with severe lobar pneumonia and septic shock. She remained hypoxemic despite intubation, a high fraction of inspired oxygen, and positive end-expiratory pressure (PEEP). When PEEP was increased further, she paradoxically became more hypoxemic and her blood pressure and central venous hemoglobin saturation fell. What would be your approach",
+  "options": [
+    "Keep PEEP at the highest and give adrenaline",
+    "Initiate dobutamine and reduce PEEP to 5cm H2O",
+    "Increase PEEP further",
+    "Increase FiO2"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "High levels of PEEP can decrease cardiac output and tissue oxygen delivery with subsequent decreases in mixed and central venous oxygen content that contribute to impaired arterial oxygenation in patients with increased shunt fractions. So in this patient give dobutamine to correct hypotension and reduce PEEP so as to increase oxygenation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "So in this patient give dobutamine to correct hypotension and reduce PEEP so as to increase oxygenation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

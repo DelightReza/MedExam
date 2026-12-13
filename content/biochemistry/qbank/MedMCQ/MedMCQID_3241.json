@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3241",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "proteins_and_amino_acids",
+  "topicName": "Proteins and Amino Acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Disulfide bonds are formed by pairs of which aminoacid?",
+  "options": [
+    "Methionine",
+    "Homocysteine",
+    "Serine",
+    "Cysteine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cysteine* Disulfide bridges are R-S-S-R'* These bridges are formed by oxidation of Sulfhydryl groups of cysteine residues of proteins.* These disulfide bridges in a protein are found to stabilize quartenary structure of a protein.* In other words, disulfide bridges keep individual subunits of a protein together.* As these disulfide bridges are labile, they get easily reduced in the present of antioxidants like mercaptoethanol.* This is the basis or reducing type of SDS - PAGE. SDS PAGE is used to find the molecular weight of an unknown protein. Following treatment with mercaptoethanol, the disulfide bridges get reduced to form sulfhydryl groups and the individual subunits become free. This helps us to understand the number of subunits present in a protein.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Proteins and Amino Acids",
+    "keyPoints": [
+      "SDS PAGE is used to find the molecular weight of an unknown protein.",
+      "Following treatment with mercaptoethanol, the disulfide bridges get reduced to form sulfhydryl groups and the individual subunits become free.",
+      "This helps us to understand the number of subunits present in a protein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

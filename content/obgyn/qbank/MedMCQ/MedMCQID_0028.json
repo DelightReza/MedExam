@@ -2,33 +2,34 @@
   "qid": "MedMCQID_OBGYN_0028",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The one measurement of fetal maturity that is not affected by a 'bloody tap' during amniocentesis is:",
+  "stem": "All of the following are true about augmentation of labor except:",
   "options": [
-    "L/S ratio",
-    "Phosphatidyl glycerol",
-    "α-fetoprotein",
-    "Bilirubin as a measured by DOD 450"
+    "Twin pregnancy precludes the use of oxytocin",
+    "Amniotomy decreases the need for oxytocin use",
+    "Methods of augmentation does not increase the risk of operational management",
+    "Associated with a risk of uterine hyper stimulation"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The best test to detect fetal lung maturity in diabetic mothers is presence of phophatidyl glycerol (PG) in amniotic fluid. If PG is present in amniotic fluid fetal lungs are considered mature and vice versa.",
+  "explanationSummary": "Answer- A. Twin pregnancy precludes the use of oxytocin'Augmentation of labour is the process of stimulating the uterus to increase the frequency, duration and intensity of contractions after the onset of spontaneous labour. It has commonly been used to treat delayed labour when poor uterine contractions are assessed to be the underlying cause. The traditional methods of labour augmentation have been with the use of intravenous ocytocin infusion and aificial rupture of the membranes (amniotomy).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "The best test to detect fetal lung maturity in diabetic mothers is presence of phophatidyl glycerol (PG) in amniotic fluid.",
-      "If PG is present in amniotic fluid fetal lungs are considered mature and vice versa."
+      "It has commonly been used to treat delayed labour when poor uterine contractions are assessed to be the underlying cause.",
+      "The traditional methods of labour augmentation have been with the use of intravenous ocytocin infusion and aificial rupture of the membranes (amniotomy)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_0835",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "lens",
+  "topicName": "Lens",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are required for IOL power calculation before surgery except -",
+  "options": [
+    "Biometry",
+    "Keratometry",
+    "SRK Formula",
+    "Corneal topography"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Intraocular lens power calculation :- Which requires Keratometry (K), Axial length of eyebal or Biometry (L) and aconstant (A). It is calculated by SRK formula:- Power of IOL = A-2*5L-0*9K (Ref: Fedorov SN, Kolinko AI. Estimaion of optical power of the intraocular lens. Vestn Oftalmol 1967; 80:27-31)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lens",
+    "keyPoints": [
+      "Intraocular lens power calculation :- Which requires Keratometry (K), Axial length of eyebal or Biometry (L) and aconstant (A).",
+      "It is calculated by SRK formula:- Power of IOL = A-2*5L-0*9K (Ref: Fedorov SN, Kolinko AI.",
+      "Estimaion of optical power of the intraocular lens."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

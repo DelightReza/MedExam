@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2870",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is false regarding microarray technique",
+  "options": [
+    "Core principle is DNA Hybridization",
+    "Also known as DNA chip or biochip",
+    "Can detect deletions and insertions",
+    "Can detect Robertsonian translocation"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Microarray assay can't detect certain chromosome rearrangements such as balanced translocations (eg: Robertsonian translocations) and inversions. Although there has been an exchange of DNA, there is no net gain or loss of DNA. Hence microarray can't detect it.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Microarray assay can't detect certain chromosome rearrangements such as balanced translocations (eg: Robertsonian translocations) and inversions.",
+      "Although there has been an exchange of DNA, there is no net gain or loss of DNA.",
+      "Hence microarray can't detect it."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

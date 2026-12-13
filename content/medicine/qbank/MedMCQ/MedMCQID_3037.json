@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3037",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "epilepsy_and_eeg",
+  "topicName": "Epilepsy and EEG",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "29-year old, pregnant primigravida in 4th month, has a history of Juvenile myoclonic epilepsy. She has been regularly taking sodium valproate and is now seeking an opinion for her anti-epileptic regimen. What would you suggest her?",
+  "options": [
+    "Immediately taper Valproate and sta Lamotrigine",
+    "Continue Valproate with monitoring of drug level",
+    "Switch to Carbamazepine",
+    "Add Lamotrigine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Patient is in the second trimester of pregnancy. Organogenesis occurs in early pregnancy and the damage may have already occurred. Fetus may already be having an NTD and hence there is no point in changing her treatment plan. If patient had presented when she was planning her pregnancy, we should gradually reduce Valproate dosage and initiate Lamotrigine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epilepsy and EEG",
+    "keyPoints": [
+      "Patient is in the second trimester of pregnancy.",
+      "Organogenesis occurs in early pregnancy and the damage may have already occurred.",
+      "Fetus may already be having an NTD and hence there is no point in changing her treatment plan."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,32 +2,36 @@
   "qid": "MedMCQID_PSM_0061",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "Which of these is the best study to evaluate effect and outcome?",
+  "stem": "All of the following can cause epidemic in post-disaster period except",
   "options": [
-    "Clinical trial",
-    "Coho",
-    "Case control study",
-    "Cross sectional study"
+    "Leishmaniasis",
+    "Leptospirosis",
+    "Rickettsiosis",
+    "Acute respiratory infections"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Clinical trialAmong the given options, clinical trial is the best study to evaluate effect and outcome.Randomized control trial (Experimental study or Intervention study):Considered as the ideal design to evaluate the effectiveness and the side-effects of new forms of intervention.Coho Study:A study design where one or more samples (called cohos) are followed prospectively and subsequent status evaluations with respect to a disease or outcome are conducted to determine which initial paicipants exposure characteristics (risk factors) are associated with it.",
+  "explanationSummary": "LeishmaniasisPost-disaster PeriodAn outbreak of gastroenteritis is the most commonly repoed disease in the post-disaster period. Increased incidence of acute respiratory infections is also common in the displaced population.Vector-borne diseases will not appear immediately but may take several weeks to reach epidemic levels. Displacement of domestic and wild animals increases the risk of transmission of zoonoses. Some of these animals may be reservoirs of infections such as leptospirosis, rickettsiosis, etc.Rickettsial diseases are also seen post-disaster especially in refugee camps.Wild animals are reservoirs of infections, which can be fatal such as equine encephalitis, rabies, and infections still unknown to humans.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Clinical trial"
+      "LeishmaniasisPost-disaster PeriodAn outbreak of gastroenteritis is the most commonly repoed disease in the post-disaster period.",
+      "Increased incidence of acute respiratory infections is also common in the displaced population.Vector-borne diseases will not appear immediately but may take several weeks to reach epidemic levels.",
+      "Displacement of domestic and wild animals increases the risk of transmission of zoonoses."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

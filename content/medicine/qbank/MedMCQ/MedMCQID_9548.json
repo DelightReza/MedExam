@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_9548",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following can lead to .sudden death except: September 2008",
+  "options": [
+    "Massive MI",
+    "Atrial flutter",
+    "Ventricular fibrillation",
+    "Massive pulmonary emboli"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Atrial flutter Sudden death is not directly associated with atrial flutter. However, in individuals with a pre-existing accessory conduction pathway, such as the bundle of Kent in Wolff-ParkinsonWhite syndrome, the accessory pathway may conduct activity from the atria to the ventricles at a rate that the AV node would usually block. Bypassing the AV node, the atrial rate of 300 beats/ minute may lead to a ventricular rate of 300 beats/ minute (1:1 conduction). Even if the ventricles are able to sustain a cardiac output at such a high rates, 1:1 flutter with time may degenerate into ventricular fibrillation, causing hemodynamic collapse and death.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Atrial flutter Sudden death is not directly associated with atrial flutter.",
+      "Bypassing the AV node, the atrial rate of 300 beats/ minute may lead to a ventricular rate of 300 beats/ minute (1:1 conduction).",
+      "Even if the ventricles are able to sustain a cardiac output at such a high rates, 1:1 flutter with time may degenerate into ventricular fibrillation, causing hemodynamic collapse and death."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

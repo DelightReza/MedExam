@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1869",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mechanism of action of Aspirin in MI is?",
+  "options": [
+    "Thromboxane A2 synthesis inhibition",
+    "Thromboxane A2 synthesis stimulation",
+    "Antagonist of adenosine",
+    "Stimulation of PGF2 synthesis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Thromboxane A2 synthesis inhibition o Aspirin acetylates and inhibits the enzyme cycloxygenase (Cox) - inactivating it irreversible. o Because platelets are exposed to aspirin in the poal circulation before it is deacetylated during first pass in the liver and because platelets cannot synthesize fresh enzyme (have no nuclei) TXA2 formation is suppressed at very low doses and till fresh platelets are formed. o Aspirin also inhibits COX and PGI2 synthesis in vessel wall. However, since intima cells can synthesize fresh enzyme, activity returns rapidly. o So at low doses TXA2 formation by platelets is selectively suppressed, whereas higher doses may decrease both TXA2 and PGI2 production. Note:- According to KDT, aspirin inhibits TX-synthatase also, but no other book (Goodman & Gilman, Katzung, Laurence, Satoskar) has mentioned this.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Thromboxane A2 synthesis inhibition o Aspirin acetylates and inhibits the enzyme cycloxygenase (Cox) - inactivating it irreversible.",
+      "o Aspirin also inhibits COX and PGI2 synthesis in vessel wall.",
+      "However, since intima cells can synthesize fresh enzyme, activity returns rapidly."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

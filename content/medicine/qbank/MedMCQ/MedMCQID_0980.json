@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0980",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 52-year-old woman presents with exeional fatigue and ascites. She is noted to have a rapid, irregular pulse rate. The chest X-ray reveals a small hea with calcification seen on the lateral view. The 12-lead ECG demonstrates low QRS voltage. Clinical diagnosis is?",
+  "options": [
+    "Rheumatic pan-carditis",
+    "Constrictive pericarditis",
+    "Restrictive cardiomyopathy",
+    "Acute cor-pulmonale"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Calcification & low QRS voltage - indicates Constrictive pericarditis Other option: 1. Restrictive cardiomyopathy -No calcification 2. Acute Cor pulmonale- clots will be present 3. Rheumatic pan carditis - affects children",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "Calcification & low QRS voltage - indicates Constrictive pericarditis Other option: 1.",
+      "Restrictive cardiomyopathy -No calcification 2.",
+      "Acute Cor pulmonale- clots will be present 3."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

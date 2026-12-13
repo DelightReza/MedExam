@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2550",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calculate IMR if in a population of 100000 there are 3000 live bihs in a year and 150 infant deaths in the same year:",
+  "options": [
+    "75",
+    "18",
+    "5",
+    "50"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Infant moality rate (IMR) is defined as the ratio of infant deaths registered in a given year to the total number of live bihs registered in the same year, usually expressed as a rate per 1000 live bihs. It is given by the formula: IMR= No. of deaths of children less than 1 year of age in a year --------------------------------------------------------------------x1000 No. of live bihs in the same year Therefore, in the given question IMR= 150 --------x 1000 3000 IMR= 50 Ref : Park's Textbook of Preventive and Social Medicine; 18th edition; Page-417",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "It is given by the formula: IMR= No.",
+      "of deaths of children less than 1 year of age in a year --------------------------------------------------------------------x1000 No.",
+      "of live bihs in the same year Therefore, in the given question IMR= 150 --------x 1000 3000 IMR= 50 Ref : Park's Textbook of Preventive and Social Medicine; 18th edition; Page-417"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

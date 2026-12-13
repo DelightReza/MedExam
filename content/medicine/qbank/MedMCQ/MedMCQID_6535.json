@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6535",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "drugs",
+  "topicName": "Drugs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following opioid analgesics is most likely to cause central nervous system (CNS) disturbance?",
+  "options": [
+    "heroin",
+    "morphine",
+    "meperidine",
+    "fentanyl"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Meperidine has a half-life of 3 hours, but it has an active metabolite, normeperidine, which has a half-life of 15-20 hours. Therefore, accumulation of normeperidine with toxicity is common. The drug should not be used for prolonged periods (over 48 hours), and probably should not be used at all in those susceptible to delirium (e.g., the elderly).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Drugs",
+    "keyPoints": [
+      "Meperidine has a half-life of 3 hours, but it has an active metabolite, normeperidine, which has a half-life of 15-20 hours.",
+      "Therefore, accumulation of normeperidine with toxicity is common.",
+      "The drug should not be used for prolonged periods (over 48 hours), and probably should not be used at all in those susceptible to delirium (e.g., the elderly)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

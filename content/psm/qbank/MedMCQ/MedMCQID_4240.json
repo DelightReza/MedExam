@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_4240",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Percentile divides the data into how many equal parts-",
+  "options": [
+    "Two",
+    "Four",
+    "Fifty",
+    "Hundred"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Hundred Division of distributions* Distributions can be divided into multiple equal parts by various measures of location. For example a Quartile divides the distribution into four equal parts (25% each).* So, in Quartile the number of intercepts required are three : Q1 (first/lowest quartile), Q2 (second quartile) and Q3 (third/highest quartile).* Similarly tertile divides the distribution into three equal parts (33.33% each) by two intercepts. Divides distribution intoNo.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Hundred Division of distributions* Distributions can be divided into multiple equal parts by various measures of location.",
+      "Divides distribution intoNo."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

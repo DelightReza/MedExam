@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_0318",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A young male presents with fever, followed by headache, confusion, focal seizures and right hemiparesis. MRI shows bilateral frontotemporal hyperintense lesion. Which of the following is the most likely diagnosis?",
+  "options": [
+    "Acute pyogenic meningitis",
+    "Herpes simplex encephalitis",
+    "Neurocysticercosis",
+    "Carcinomatous meningitis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Patient is showing features suggestive of herpes simplex encephalitis. Clinical manifestations in viral encephalitis includes altered level of consiousness (confusion, behavioral abnormalities), mild lethargy to coma, evidence of both focal or diffuse neurologic signs and symptoms and focal or generalized seizures. Investigations: CSF shows lymphocytic leukocytosis, red blood cells due to hemorrhagic necrosis and elevated cerebrospinal fluid (CSF) protein levels. In HSV encephalitis80% will have abnormalities in temporal lobe and 10% have extra temporal abnormalities. The lesions are typically hyper intense on T2-weighted images. Brain biopsy has been the gold standard for defining HSV encephalitis, but now PCR for detection of HSV DNA in CSF has largely replaced biopsy for defining CNS infection. Acyclovir is used in the treatment.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Patient is showing features suggestive of herpes simplex encephalitis.",
+      "Investigations: CSF shows lymphocytic leukocytosis, red blood cells due to hemorrhagic necrosis and elevated cerebrospinal fluid (CSF) protein levels.",
+      "In HSV encephalitis80% will have abnormalities in temporal lobe and 10% have extra temporal abnormalities."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

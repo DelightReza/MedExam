@@ -2,36 +2,35 @@
   "qid": "MedMCQID_SURGERY_0069",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is true about prostate cancer?",
+  "stem": "A 49 years old male with 35 pack years presented with painless mass in left scrotal sac and microscopic hematuria. On laboratory investigation, Alphafetoprotein and lactate dehydrogenase was negative. What is the most probable diagnosis?",
   "options": [
-    "Histopathology is determined by Gleason score",
-    "Most common region involved is central zone",
-    "Most common type is squamous cell Carcinoma",
-    "It is not a hormone dependent cancer"
+    "Epididymitis",
+    "Seminoma",
+    "Renal cell carcinoma",
+    "Carcinoma lung"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Prostate cancer: Adenocarcinoma Malignancy arising from gland Hormone dependent malignancy PROSTATE Ca. BREAST Ca.| |TESTOSTERONE PROGESTERONE - M/C malignant tumor in ? > 65 years- M/C site for malignancy - Peripheral zone Grading (Pathologic): GLEASON GRADE PRIMARY (1-5) SECONDARY (1-5) Gleason Score: Primary + secondary grading= 2-10 Screening: | Levels of PSA (prostate specific Antigen)- not specific",
+  "explanationSummary": "Answer- C (Renal cell carcinoma)MC type of RCC, mainly sporadica.Spread:Characteristic feature of RCC is tendency to invade renal vein. Fuher extension produces a continuous cord of tumor in IVC and even in right side of hea.MC route is hematogenousMC sites of distant metastasis are lungs (cannon ball deposits and pulsating secondaries) Q> bone> liver> brain.Lymphatic spread occurs when tumor extends beyond renal capsule.Response to biological response modifiers (IL-2 and lFN-alpha)MC and consistent presentation is hematuriaClassical triad of gross hematuria, abdominal mass and pain is seen in 10% cases",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Prostate cancer: Adenocarcinoma Malignancy arising from gland Hormone dependent malignancy PROSTATE Ca.",
-      "BREAST Ca.| |TESTOSTERONE PROGESTERONE - M/C malignant tumor in ?"
+      "Answer- C (Renal cell carcinoma)MC type of RCC, mainly sporadica.Spread:Characteristic feature of RCC is tendency to invade renal vein."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2911",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A 28 year old female patient presents with patches of burns and swelling of arm. Histopathological findings reveal swelling of endopasmic reticulum, blebs from cell membrane, loss of microvilli, presence of myeloid bodies and no changes in nucleus. Which type of injury is seen in this patient?",
+  "options": [
+    "Irreversible cell injury",
+    "Autolysis",
+    "Pyroptosis",
+    "Reversible cell injury"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Hypoxia is the most common cause of cell injury. Oxygen is an important requirement of mitochondria, for the formation of ATP, therefore hypoxia will result in earliest involvement of mitochondria, resulting in decreased formation of ATP. Important organelles affected are Cell membranes (require ATP for functioning of Na+ - K+ pump) Endoplasmic reticulum (require ATP for protein synthesis) Nucleus. Swelling of organelles like endoplasmic reticulum, results in decreased protein synthesis. Bleb : results due to outpouching from the cell membrane to accommodate more water. Loss of microvilli. Formation of cellular organelle like endoplasmic reticulum. These are composed of phospholipids. Myelin figures are intercellular whorls of laminated lipid material.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Hypoxia is the most common cause of cell injury.",
+      "Oxygen is an important requirement of mitochondria, for the formation of ATP, therefore hypoxia will result in earliest involvement of mitochondria, resulting in decreased formation of ATP.",
+      "Important organelles affected are Cell membranes (require ATP for functioning of Na+ - K+ pump) Endoplasmic reticulum (require ATP for protein synthesis) Nucleus."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

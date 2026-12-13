@@ -2,32 +2,34 @@
   "qid": "MedMCQID_MICROBIOLOGY_0042",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 15 years old boy presents with loose motions and intermittent abdominal pain over the past 1 year. Wet mount stool specimen showed the presence of multiple ova, which are more than 100 p in diameter. The causative organism for the disease shall not include:",
+  "stem": "Episodes of repeated thin stools with mucus, subjective feeling of fever and lower abdominal pain, with leukocytes in stool. Which of the following is likely?",
   "options": [
-    "Fasciola gigantica",
-    "Gastrodiscoides hominis",
-    "Echinostoma ilocanum",
-    "Opistorchis viverrini"
+    "Giardia",
+    "Entamoeba",
+    "Staph",
+    "Clostridium perfringens"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D (Opistorchis viverrini)Inhabit the bile duct of fish eating animalsCaused by ingestion of raw or under cooked freshwater fishAbdominal discomfo, gasFatigue is typicalAssociated with bile duct cancer",
+  "explanationSummary": "As leucocytes are present in stools so it is inflammatory type of diarrhea. So the likely organism is Entamoeba As Staph and C. perfringens are responsible for water diarrhea (non-inflammatory diarrhea) Giardia cause malabsorption syndrome.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: Opistorchis viverrini"
+      "As leucocytes are present in stools so it is inflammatory type of diarrhea.",
+      "So the likely organism is Entamoeba As Staph and C.",
+      "perfringens are responsible for water diarrhea (non-inflammatory diarrhea) Giardia cause malabsorption syndrome."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

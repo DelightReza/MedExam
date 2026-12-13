@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7272",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "About LET; all are false except (NOT RELATED TO PHARMACOLOGY)",
+  "options": [
+    "Low LET radiations are more lethal",
+    "It is the propey of the tissue",
+    "Same as relative biological effectiveness",
+    "High LET radiations have low oxygen enhancement ratio"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "LET (linear energy transfer)- it is the amount of energy deposited per unit length. Given as Kev/ micrometre. It is highest for alpha paicle (high LET), low for beta paicles and gamma emissions (Low LET). It is a propey of the radiation. OER (oxygen enhancement ratio )is the ratio of quantity of radiation required to kill tumour cells in the absence of oxygen to the quantity of radiation required to kill same amount of tumour cells in the presence of oxygen. OER is low for high LET radiations (OER= 1) and high for low LET radiations(OER= 2-3).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "LET (linear energy transfer)- it is the amount of energy deposited per unit length.",
+      "Given as Kev/ micrometre.",
+      "It is highest for alpha paicle (high LET), low for beta paicles and gamma emissions (Low LET)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

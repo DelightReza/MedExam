@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5181",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Patient has been given penicillin 48 hours ago, with no history of drug allergy. Now he develops wheeze and\nhemolysis. Antibody for penicillin is positive. Type of hypersensitivity is which of the following",
+  "options": [
+    "Type I",
+    "Type II",
+    "Type III",
+    "Type IV"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Administration of penicillin causing no symptoms in 48 hours with no previous history of allergy rules out type I hypersensitivity reaction. The patient presented with hemolysis which can be because of antibody formation against red cells. The formation of autoantibody is a feature associated with type II hypersensitivity reaction. Thus, it becomes the answer over here. Clinically, antibody-mediated cell destruction and phagocytosis occur in multiple situations: Transfusion reactions, in which cells from an incompatible donor react with and are opsonized by preformed antibody in the host Hemolytic disease of the newborn: antigenic difference between the mother and fetus Autoimmune hemolytic anemia, agranulocytosis, and thrombocytopenia, in which individuals produce antibodies to their own blood cells, which are then destroyed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Administration of penicillin causing no symptoms in 48 hours with no previous history of allergy rules out type I hypersensitivity reaction.",
+      "The patient presented with hemolysis which can be because of antibody formation against red cells.",
+      "The formation of autoantibody is a feature associated with type II hypersensitivity reaction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

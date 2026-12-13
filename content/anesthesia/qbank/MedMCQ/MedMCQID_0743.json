@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0743",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "fundamental_concepts",
+  "topicName": "Fundamental Concepts",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Blood: Gas (B:G) partition coefficient is a measure of -",
+  "options": [
+    "Potency of anaesthetic agent",
+    "Speed of induction and recovery",
+    "Lipid solubility of agent",
+    "None"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Speed of induction and recovery o B : G partition coefficient is the measure of solubility of agent in the blood.Blood : Gas partition coefficient (B : G cofficient)o It is the measure of solubility of the agent in the blood. Agent with low blood solubility (low B : G coefficient) will have high concentration in alveolar air as it will diffuse less through the alveolar capillary membrane because of low blood solubility. Since alveolar concentration determines the induction and recovery, induction & recovery will be fast with agent with less B : G partition coefficient; and induction & recovery will be slower with agents with high B : G partition coefficiento Desflurane has minimum B: G partition coefficient (least blood solubility).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamental Concepts",
+    "keyPoints": [
+      "Agent with low blood solubility (low B : G coefficient) will have high concentration in alveolar air as it will diffuse less through the alveolar capillary membrane because of low blood solubility."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

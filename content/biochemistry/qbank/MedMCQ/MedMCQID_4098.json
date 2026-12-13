@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4098",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the propeies accounts for ethanol's use in ethylene glycol poisoning?",
+  "options": [
+    "Competitive inhibitor of NADPH oxidase",
+    "Competitive inhibitor of alcohol dehydrogenase",
+    "Competitive inhibitor of aldehyde dehydrogenase",
+    "Non-competitive inhibitor of aldehyde dehydrogenase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ethanol acts by competing with ethylene glycol for alcohol dehydrogenase, the first enzyme in the degradation pathway. Because ethanol has a much higher affinity for alcohol dehydrogenase, about a 100-times greater affinity, it successfully blocks the breakdown of ethylene glycol into glycoaldehyde, which prevents the fuher degradation. Ref: Lehninger Principles of Biochemistry, 4th Edition, Page 336; Updates in Emergency Medicine By John Cahill, 2002, Page 115",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Ethanol acts by competing with ethylene glycol for alcohol dehydrogenase, the first enzyme in the degradation pathway.",
+      "Ref: Lehninger Principles of Biochemistry, 4th Edition, Page 336; Updates in Emergency Medicine By John Cahill, 2002, Page 115"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

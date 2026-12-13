@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9138",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A child has a history of recurrent infections with organisms having polysaccharide antigens (i.e., Streptococcus pneumoniae and Haemophilus influenzae). This susceptibility can be explained by a deficiency of ?",
+  "options": [
+    "C3 nephritic factor",
+    "C5",
+    "IgG subclass 2",
+    "Myeloperoxidase in phagocytic cells"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "IgG is the predominant antibody in the secondary immune response. IgG subclass 2 is directed against polysaccharide antigens and is involved in the host defense against encapsulated bacteria. C3 nephritic factor is an IgG autoantibody that binds to C3 convease, making it resistant to inactivation. This leads to persistently low serum complement levels and is associated with Type II membranoproliferative glomerulonephritis. C5 is a component of the complement system. C5a is an anaphylatoxin that affects vasodilatation in acute inflammation. It is also chemotactic for neutrophils and monocytes and increases the expression of adhesion molecules. A deficiency of C5a would affect the acute inflammatory response against any microorganism or foreign substance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "IgG is the predominant antibody in the secondary immune response.",
+      "IgG subclass 2 is directed against polysaccharide antigens and is involved in the host defense against encapsulated bacteria.",
+      "C3 nephritic factor is an IgG autoantibody that binds to C3 convease, making it resistant to inactivation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

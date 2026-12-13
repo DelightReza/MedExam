@@ -2,36 +2,35 @@
   "qid": "MedMCQID_OBGYN_0014",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "18 year old female presents with an ovarian mass, her serum bio marker are found to be normal except for LDH, which is found to be elevated. The most likely diagnosis is:",
+  "stem": "A 32 years old female came for routine PAP smear testing. The repo came as carcinoma in situ. What is the next step?",
   "options": [
-    "Dysgerminoma",
-    "Endodermal sinus tumor",
-    "Malignant terratoma",
-    "Mucinous cystadeno carcinoma"
+    "HPV-DNA testing",
+    "Hysterectomy",
+    "Conization",
+    "Colposcopy and biopsy"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "NOTE :- * Young girls with - Germ cell tumor Ovarian mass * Old women with - Epithelial serous tumor Ovarian mass Biomarkers Dysgerminoma | LDH, | placental alkaline Po4 Endodermal sinus tumor a feto protein and antitrypsin",
+  "explanationSummary": "Answer- D. Colposcopy and biopsyRegressions typically occur within a 2-year follow-up with cytology & colposcopy.Observation - Biopsy diagnoses of CIN 1 with satisfactory colposcopy and who agree to the evaluation every 6 monthsAblative treatment - lf the lesions progress during follow-up or persist at 2 yearsTreatment options: LEEP & Cryosurgery",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Dysgerminoma"
+      "Key answer: Colposcopy and biopsy"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

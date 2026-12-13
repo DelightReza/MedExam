@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2867",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_carbohydrate",
+  "topicName": "Metabolism of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "End product of glycolysis in RBC is",
+  "options": [
+    "Pyruvate",
+    "Lactic acid",
+    "Acetyl CoA",
+    "Oxaloacetate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Under anaerobic conditions, the NADH cannot be reoxidized through the respiratory chain, and pyruvate is reduced to lactate catalyzed by lactate dehydrogenase. This permits the oxidization of NADH, permitting another molecule of glucose to undergo glycolysis. Under aerobic conditions, pyruvate is transpoed into mitochondria and undergoes oxidative decarboxylation to acetyl-CoA then oxidation to CO2 in the citric acid cycle. Glycolysis in erythrocytes always terminates in lactate, because the subsequent reactions of pyruvate oxidation are mitochondrial, and erythrocytes lack mitochondria. Reference: Harper; 30th edition; Page no: 171",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of carbohydrate",
+    "keyPoints": [
+      "Under anaerobic conditions, the NADH cannot be reoxidized through the respiratory chain, and pyruvate is reduced to lactate catalyzed by lactate dehydrogenase.",
+      "This permits the oxidization of NADH, permitting another molecule of glucose to undergo glycolysis.",
+      "Under aerobic conditions, pyruvate is transpoed into mitochondria and undergoes oxidative decarboxylation to acetyl-CoA then oxidation to CO2 in the citric acid cycle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

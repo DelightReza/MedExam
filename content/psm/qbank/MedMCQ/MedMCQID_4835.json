@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4835",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Value of one parameter can be estimated from another related parameter by:-",
+  "options": [
+    "Bar cha",
+    "Correlation",
+    "Scatter diagram",
+    "Regression"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Regression: Structure of exact relationship b/w two variables. Value of one variable in an individual case can be known from value of another variable. y= a + bx ;x= independent variable ; a=constant ; b= regression coefficient]. Types of regression: Simple linear regression - y= a + bx Simple curvilinear regression - y= a + bx3 Multiple linear regression - y = a + bx1 + cx2 + dx3 Multiple curvilinear regression - y = a + bx12 + Cx2 +dx39 Simple - only 1 independent variable. Multiple - >1 independent variable. Linear - independent variable has no power . Curvilinear - Atleast one independent variable has power.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Regression: Structure of exact relationship b/w two variables.",
+      "Value of one variable in an individual case can be known from value of another variable.",
+      "y= a + bx ;x= independent variable ; a=constant ; b= regression coefficient]."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

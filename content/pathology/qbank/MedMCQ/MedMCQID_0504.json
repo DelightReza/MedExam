@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0504",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "obstructive_lung_disease",
+  "topicName": "Obstructive Lung Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Bronchus is the site of pathological changes for all of the following diseases, except:",
+  "options": [
+    "Chronic bronchitis",
+    "Asthma",
+    "Bronchiectasis",
+    "Emphysema"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Emphysema occurs at the site of acinus, the anatomical site for the rest of them is the bronchus.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obstructive Lung Disease",
+    "keyPoints": [
+      "Emphysema occurs at the site of acinus, the anatomical site for the rest of them is the bronchus."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

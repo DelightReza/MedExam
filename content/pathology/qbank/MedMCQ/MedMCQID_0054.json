@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PATHOLOGY_0054",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Acetone free methyl alcohol is present in Leishmann's stain for:",
+  "stem": "Which of the following is the complication of massive blood transfusion?",
   "options": [
-    "It fixes cells to the slide",
-    "It colors the red cells",
-    "It prevents the cells from sticking to the slide surface",
-    "It stops metabolic and enzymatic activity of the cell"
+    "Metabolic acidosis",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "Respiratory acidosis"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. It stops metabolic and enzymatic activity of the cellTt is a type ofAcidic dye stains the basic components of cell & basic dye stains the acidic components of cell.Leishman's stain contains eosin & methylene blue in acetone free methyl alcohol.Methyl alcohol acts as a fixative.Acetone if present, will destroy the cell membraneMethylene blue (\"polychromed\"), the basic dye and eosin, the acidic dye exists as thiazine eosinate, which dissociates into the component dyes, when diluted with distilled water.Methyl blue stains the nucleus & basophilic granules of WBC, whereas eosin stains the eosinophilic granules.It is generally used to differentiate & identily leucocytes, malaria parasites & trypanosomas",
+  "explanationSummary": "Transfused blood contains chemical known as citrate and the liver conves this citrate into bicarbonate . High amount of bicarbonate in body leads to metabolic alkalosis",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: It stops metabolic and enzymatic activity of the cell"
+      "Transfused blood contains chemical known as citrate and the liver conves this citrate into bicarbonate .",
+      "High amount of bicarbonate in body leads to metabolic alkalosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0690",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "inhalational_anesthetic_agents",
+  "topicName": "Inhalational Anesthetic Agents",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "25 yr old female develops masseter muscle spasm after IV succinyl choline. ETCO2 progressively increases, hea rate increases, temperature raises; management includes all except :-",
+  "options": [
+    "Sta halothane to decrease the hea rate",
+    "Hyperventilate with 100 % oxygen",
+    "Active cooling measures",
+    "Treat acidosis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "It is most probably malignant hypehermia. Halothane is contraindicated in malignant hypehermia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Inhalational Anesthetic Agents",
+    "keyPoints": [
+      "It is most probably malignant hypehermia.",
+      "Halothane is contraindicated in malignant hypehermia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

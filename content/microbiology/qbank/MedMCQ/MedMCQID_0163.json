@@ -2,35 +2,37 @@
   "qid": "MedMCQID_MICROBIOLOGY_0163",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "systemic_bacteriology_haemophilus_yersinia_spiro",
-  "topicName": "Systemic Bacteriology (Haemophilus, Yersinia, Spirochaetes, Ricketssia, Chlamydi",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Boutonneuse fever is caused by-",
+  "stem": "A farmer presents with pustules, which show Gram Positive Cocci on smear. Culture shows Beta hemolysis, and organisms are Catalase negative. To show that the identified organism is group A streptococci, which of the following test should be done?",
   "options": [
-    "Rickettsia japonica",
-    "Rickettsia conorii",
-    "Rickettsia sibirica",
-    "Rickettsia australis"
+    "Bacitracin sensitivity",
+    "Optochm sensitivity",
+    "Novobiocin sensitivity",
+    "Bile solubility"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Boutonneuse fever (also called, fievre boutonneuse, Kenya tick typhus, Indian tick typhus, Marseilles fever, African tick-bite fever, or Astrakhan fever) is a fever as a result of a Rickettsial infection caused by the bacterium Rickettsia conorii Transmitted by the dog tick - Rhipicephalus sanguineus.",
+  "explanationSummary": "Streptococci are catalase negative and beta hemolytic. Group A beta hemolytic streptococci can be differentiated from other beta hemolytic streptococci by bacitracin sensitivity. Streptococcus pyogenes is bacitracin sensitive whereas streptococcus agalactiae is bacitracin resistant. Both are beta hemolytic. Ref: Textbook of Microbiology, Ananthanarayan and Paniker, 7th Edition, Chapter 23, Page 203-205.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Systemic Bacteriology (Haemophilus, Yersinia, Spirochaetes, Ricketssia, Chlamydi",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Key answer: Rickettsia conorii"
+      "Streptococci are catalase negative and beta hemolytic.",
+      "Group A beta hemolytic streptococci can be differentiated from other beta hemolytic streptococci by bacitracin sensitivity.",
+      "Streptococcus pyogenes is bacitracin sensitive whereas streptococcus agalactiae is bacitracin resistant."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -2,33 +2,32 @@
   "qid": "MedMCQID_PSM_0156",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The number of deaths prevented as a result of paicular health programme is best evaluated by:",
+  "stem": "Best method to remove confounding is",
   "options": [
-    "Cost accounting",
-    "Cost benefit analysis",
-    "Cost effective analysis",
-    "None of the above"
+    "Randomization",
+    "Restriction",
+    "Stratified randomization",
+    "Multivariate analysis"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Cost effective analysis evaluates the benefits of a paicular health programme in terms of results achieved, like number of lives saved or number of days free from disease. Ref: Park 22nd edition pg: 814.",
+  "explanationSummary": "Method Utility to control confounding Randomization 2nd best method Restriction Limiting study to people who have paicular characteristics Matching Mostly useful in case control studies, MC used method Stratification Useful for larger studies Statistical modeling When many confounding variables exist simultaneously Stratified randomization Best method",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "Epidemiology",
     "keyPoints": [
-      "Cost effective analysis evaluates the benefits of a paicular health programme in terms of results achieved, like number of lives saved or number of days free from disease.",
-      "Ref: Park 22nd edition pg: 814."
+      "Key answer: Stratified randomization"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,34 +2,34 @@
   "qid": "MedMCQID_ORTHOPEDICS_0050",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "injuries_around_the_fore_arm_wrist",
-  "topicName": "Injuries Around the Fore Arm & Wrist",
+  "topicId": "nerve_injuries_1",
+  "topicName": "Nerve Injuries - 1",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Fracture of necessity is used to describe -",
+  "stem": "All are true regarding brachial plexus injury, except:",
   "options": [
-    "Cottons fracture",
-    "Galeazzi fracture",
-    "Monteggia fracture",
-    "Rolando fracture"
+    "Preganglionic lesions have a better prognosis than postganglionic lesions",
+    "Erb's palsy causes paralysis of the abductors and external rotators of the shoulder",
+    "In Klumpke's palsy, Horner's syndrome may be present on the ipsilateral side",
+    "Histamine test is useful to differentiate between the preganglionic and postganglionic lesions"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Galleazzi fracture * \"Closed reduction is usually not successful due to the deforming forces of the muscles. Hence, open reduction and internal fixation is the preferred method of treatment. Campbell noted this in 1941 and termed Galeazzi fracture as \"Fracture of necessity\".",
+  "explanationSummary": "Preganglionic lesions have a poor prognosis as these do not recover and are surgically irreparable. Postganglionic lesions have better prognosis than preganglionic lesions and histamine test is useful in making the distinction",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Injuries Around the Fore Arm & Wrist",
+    "title": "Nerve Injuries - 1",
     "keyPoints": [
-      "Galleazzi fracture * \"Closed reduction is usually not successful due to the deforming forces of the muscles.",
-      "Hence, open reduction and internal fixation is the preferred method of treatment.",
-      "Campbell noted this in 1941 and termed Galeazzi fracture as \"Fracture of necessity\"."
+      "Preganglionic lesions have a poor prognosis as these do not recover and are surgically irreparable.",
+      "Postganglionic lesions have better prognosis than preganglionic lesions and histamine test is useful in making the distinction"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

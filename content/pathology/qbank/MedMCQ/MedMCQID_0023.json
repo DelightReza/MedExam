@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0023",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A new marker for mantle cell lymphoma especially useful in Cyclin DI negative cases is:",
+  "stem": "Which of the following is true regarding blood transfusion of packed RBC?",
   "options": [
-    "SOX 11",
-    "Annexin V",
-    "MYD88",
-    "ITRA I"
+    "Should be staed within 4 hours of receiving it from blood bank",
+    "Should be completed within 4 hours of receiving from blood bank",
+    "Wait till the patient is stable then transfuse, irrespective of any timing",
+    "Should be completed within 6 hours of receiving from blood bank"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. SOX 11SOXII expression h a highly specific for mantle cetl lymphoma and identifies the cyclin Dl-negative subtype.Mantle Cell Lymphoma (MCL)Immunophenotype:CD20 CD79a & PAX-5 positive establish B lineageCD5, CD43, FMC-7, cyclin Dl & SOX11 positiveSurface IgM & IgD positiveCDS+ve & CD23 -ve which help to distinguish it from CLL/SLL.",
+  "explanationSummary": "18-19 G needle is used for blood transfusion 170-180 u pore filter is used Packed RBC's are stored at a temperature of 2-6? C. Hence, they should be rewarmed before use. Rewarming should be done within 30 minutes of collecting blood from blood bank Transfusion should be completed within 4 hrs of taking the blood from the blood bank FFP and cryoprecipitate are stored at -18 to -30? C. Transfusion with these factors should be staed ASAP as the factors are labile to heat and completed in 20 minutes",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: SOX 11"
+      "18-19 G needle is used for blood transfusion 170-180 u pore filter is used Packed RBC's are stored at a temperature of 2-6?",
+      "Hence, they should be rewarmed before use.",
+      "Transfusion with these factors should be staed ASAP as the factors are labile to heat and completed in 20 minutes"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

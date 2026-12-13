@@ -2,32 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0095",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "nervous_system",
-  "topicName": "Nervous System",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice"
   ],
-  "stem": "Characteristic radiological finding in sarcoidosis-",
+  "stem": "Investigation of choice for pericardial effusion is",
   "options": [
-    "Parenchymal disease",
-    "Unilateral hilar lymphadenopathy",
-    "Bilateral hilar lymphadenopathy",
-    "Miliary shadow"
+    "MRI",
+    "CT",
+    "X ray",
+    "Echo"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Bilateral hilar lymphadenopathy \"The characteristic radiologicalfinding in patients with pulmonary sarcoidosis is bilateral hilar lymphadenopathy \".",
+  "explanationSummary": "Transthoracic echocardiography (TTE) is usually the initial investigation of suspected pericardial disease. It is cheap and widely available and has high accuracy for detecting pericardial effusions and signs of tamponade. TTE is also helpful for guiding diagnostic or therapeutic pericardiocentesis. Restricted acoustic windows limit its evaluation of the entire pericardium; loculated collections, intrapericardial blood clot, and pericardial thickening may be difficult to assess.CT and MR are indicated when TTE is inconclusive or when loculated or hemorrhagic effusion or pericardial thickening is suspectedIOC for aoic dissection-- MRI IOC for pericardial effusion= M- mode ECHOIOC for valvular disease = 2 D - ECHO IOC FOR RADIOTHERAPY CAUSED FIBROSIS= BIOPSY(Grainger and Allison&;s diagnostic radiology 6th edition, page 240)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nervous System",
+    "title": "All India exam",
     "keyPoints": [
-      "Bilateral hilar lymphadenopathy \"The characteristic radiologicalfinding in patients with pulmonary sarcoidosis is bilateral hilar lymphadenopathy \"."
+      "Transthoracic echocardiography (TTE) is usually the initial investigation of suspected pericardial disease.",
+      "It is cheap and widely available and has high accuracy for detecting pericardial effusions and signs of tamponade.",
+      "TTE is also helpful for guiding diagnostic or therapeutic pericardiocentesis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

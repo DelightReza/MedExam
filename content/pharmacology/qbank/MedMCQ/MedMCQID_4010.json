@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4010",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacodynamics",
+  "topicName": "Pharmacodynamics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following statements regarding volume of distribution are true except:",
+  "options": [
+    "Half life is usually propoional to Vd",
+    "Calculated by t1/2 multiplied by log2",
+    "Skeletal muscle relaxants have low Vd",
+    "High plasma protein bound drugs have low Vd"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Vd = Amount of drug given / Plasma concentration . So, option 'B' is wrong.t1/2 = (0.693 * Vd ) / Clearance * So, Half life is directly propoional to volume of distribution. * Skeletal muscle relaxants have low Vd so that they can't go to brain etc. * High plasma protein bound drugs are less distributed so less volume of distribution.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacodynamics",
+    "keyPoints": [
+      "Vd = Amount of drug given / Plasma concentration .",
+      "So, option 'B' is wrong.t1/2 = (0.693 * Vd ) / Clearance * So, Half life is directly propoional to volume of distribution.",
+      "* Skeletal muscle relaxants have low Vd so that they can't go to brain etc."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

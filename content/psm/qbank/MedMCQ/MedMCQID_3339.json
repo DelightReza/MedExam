@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3339",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a given population, total births in a year are 4050. There are 50 still births. 50 neonates die within first 7 days of life whereas the number of deaths within 8-28 days of life is 150. What is the Neonatal mortality rate in the population?",
+  "options": [
+    "12.5",
+    "50",
+    "49.4",
+    "62.5"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, Total neonatal deaths = Total early neonatal deaths + Total late neonatal deaths = 50 + 150 = 200 Total live births = Total births – Total stillbirths = 4050 – 50 = 4000 Thus, Neonatal mortality rate, NNMR = 200/4000 × 1000 = 50 per 1000 live births.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: 50"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,32 +2,35 @@
   "qid": "MedMCQID_SURGERY_0127",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "surgical_treatment_obesity",
+  "topicName": "Surgical Treatment Obesity",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Potter syndrome is not assoiated with",
+  "stem": "All of the following are surgical options for morbid obesity except -",
   "options": [
-    "Bilateral renal agenesis",
-    "Bilateral multicystic kidney disease",
-    "oligohydromnios",
-    "Polyhydromnios"
+    "Adjustable gastric banding",
+    "Biliopancreatic diversion",
+    "Duodenal Switch",
+    "Roux en Y Duodenal By pass"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Since there is b/l kidney agenesis or cystic disease there is no urine production leading to oligohydromnios",
+  "explanationSummary": "Roux en Y Duodenal Bypass Bariatric surgical procedures include:a. Vertical banded gastroplastyb. Adjustable gastric bandingc. Roux-en Y gastric bypass (Not - Roux-en Y Duodenal Bypass)d. Biliopancreatic diversione. Duodenal switcho The surgical treatment of morbid obesity is known as bariatric surgery.o Morbid obesity is defined as body mass index of 35 kg/m2 or more with obesity related comorbidity, or BMI of 40 kg/m2 or greater without comorbidity.o Bariatric operations produce weight loss as a result of 2 factors. One is restriction of oralintake.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "Surgical Treatment Obesity",
     "keyPoints": [
-      "Since there is b/l kidney agenesis or cystic disease there is no urine production leading to oligohydromnios"
+      "Roux en Y Duodenal Bypass Bariatric surgical procedures include:a.",
+      "Vertical banded gastroplastyb.",
+      "Adjustable gastric bandingc."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

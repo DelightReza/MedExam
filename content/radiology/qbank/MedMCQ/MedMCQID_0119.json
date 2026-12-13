@@ -2,36 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0119",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Bird beak appearance on barium swallow study is seen in -",
+  "stem": "A 6 year old boy has been complaining of a headache, ignoring to see the objects on the sides for four months. On examination he is not mentally retarded, his grades at school are good, and visual acuity is diminished in both the eyes. Visual charting showed significant field defect. CT scan of the head showed suprasellar mass with calcification. Which of the following is the most probable diagnosis?",
   "options": [
-    "Achlasia cardia",
-    "Carcinoma esophagus",
-    "Hiatus hernia",
-    "Diffuse esophageal spasm"
+    "Astrocytoma",
+    "Craniopharyngioma",
+    "Pituitary adenoma",
+    "Meningioma"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "’’Bird beak appearance on barium study is seen in achalasia cardia. Important esophageal signs",
+  "explanationSummary": "Suprasellar calcification along with the presence of visual field defects and headache suggests the diagnosis of craniopharyngioma.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "’’Bird beak appearance on barium study is seen in achalasia cardia.",
-      "Important esophageal signs"
+      "Suprasellar calcification along with the presence of visual field defects and headache suggests the diagnosis of craniopharyngioma."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

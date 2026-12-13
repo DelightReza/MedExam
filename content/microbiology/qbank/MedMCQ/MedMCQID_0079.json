@@ -2,7 +2,7 @@
   "qid": "MedMCQID_MICROBIOLOGY_0079",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
@@ -11,24 +11,25 @@
   "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Spore forming anaerobic gram positive bacilli ?",
+  "stem": "In pontaic fever, which antigen is seen in urine?",
   "options": [
-    "Bacillus Anthracis",
-    "Clostridia",
-    "Corynebacterium",
-    "Peptostreptococcus"
+    "Lipopolysaccharide-1",
+    "Lipopolysaccharide-2",
+    "Lipopolysaccharide-4",
+    "Lipopolysaccharide-6"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Clostridia There are two medically impoant spore forming bacteria. Both of them are 'gram positive' `bacilli' :-Aerobic : BacillusAnaerobic (obligate anaerobes) : Clostridia.",
+  "explanationSummary": "Lipopolysaccharide-1 Legionella are classified into serogroup on the basis ofgroup specific lipopolysaccharide (somatic antigen or 'O' antigen). Legionella pneumophila sero-group-1 (LP-1) is the most common infecting organism. Urine test detect LP-1.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Clostridia There are two medically impoant spore forming bacteria.",
-      "Both of them are 'gram positive' `bacilli' :-Aerobic : BacillusAnaerobic (obligate anaerobes) : Clostridia."
+      "Lipopolysaccharide-1 Legionella are classified into serogroup on the basis ofgroup specific lipopolysaccharide (somatic antigen or 'O' antigen).",
+      "Legionella pneumophila sero-group-1 (LP-1) is the most common infecting organism."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

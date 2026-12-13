@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0045",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "Most commonly used route of administration of heparin for post-operative thromboprophylaxis is?",
+  "stem": "A patient is of warfarin therapy. All of the following drugs increase the risk of bleeding with warfarin except?",
   "options": [
-    "Subcutaneous",
-    "Intravenous",
-    "Inhalational",
-    "Intramuscular"
+    "Isoniazid",
+    "Amiodarone",
+    "Carbamazepine",
+    "Cimetidine"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "UFH is injected s.c. every 8- 12 hours, staed before surgery and continued for 7-10 day, or till the patient stas moving about. This regimen has been found to prevent postoperative deep vein thrombosis (post operative thromboprophylaxis) without increasing surgical bleeding. It also does not prolong aPTT or clotting time. However, it should not he used in case of neurosurgery or when spinal anaesthesia is to be given.",
+  "explanationSummary": "Warfarin (anti-coagulant) is metabolized by microsomal enzymes. So, enzyme inducer decreases its effects whereas enzyme inhibitors lead to its toxicity. Enzyme inhibitors include valproate, ketoconazole, cimetidine, ciprofloxacin, erythromycin, isoniazid, amiodarone etc. These can increase the risk of bleeding with warfarin. Carbamazepine is an enzyme inducer, it decrease the effect of warfarin.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "every 8- 12 hours, staed before surgery and continued for 7-10 day, or till the patient stas moving about.",
-      "This regimen has been found to prevent postoperative deep vein thrombosis (post operative thromboprophylaxis) without increasing surgical bleeding.",
-      "It also does not prolong aPTT or clotting time."
+      "Warfarin (anti-coagulant) is metabolized by microsomal enzymes.",
+      "So, enzyme inducer decreases its effects whereas enzyme inhibitors lead to its toxicity.",
+      "Enzyme inhibitors include valproate, ketoconazole, cimetidine, ciprofloxacin, erythromycin, isoniazid, amiodarone etc."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

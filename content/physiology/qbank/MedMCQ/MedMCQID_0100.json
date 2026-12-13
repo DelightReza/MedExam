@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0100",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "endocrine_system",
-  "topicName": "Endocrine System",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Insulin stimulated glucose entry in seen in-",
+  "stem": "Depressor reflex, Bezold-Jarisch reflex, produced by the following stimulus:",
   "options": [
-    "Cardiac muscles",
-    "Smooth muscles",
-    "Brain",
-    "Intestines"
+    "Atrial overload",
+    "Myocardial infarction",
+    "Ventricular distension",
+    "Isotonic exercise"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Insulin stimulated glucose entry in seen in Cardiac muscles. Name Location Features GLUT-1 & GLUT-3 Brain, RBC, placenta Concerned with basal uptake of glucose GLUT-2 Liver, kidney, b-cells of pancreas Allows both entry & release of glucose GLUT-4 Skeletal muscles, adipocytes, cardiac muscles Insulin dependent transpoer GLUT-5 Spermatozoa, testis, intestines Transpos fructose",
+  "explanationSummary": "Ventricular distension can produce a powerful depressor reflex called the Bezold-Jarisch reflex; vagal afferents of this cardiopulmonary reflex are also activated by chemical stimulation (eg, prostanoids, cytokines, serotonin, and classically, Veratrum alkaloids). The central connections for this reflex are in the nucleus tractus solitarii, which has both sympathetic and parasympathetic synapses. Ref: Hoit B.D., Walsh R.A. (2011). Chapter 5. Normal Physiology of the Cardiovascular System. In V. Fuster, R.A. Walsh, R.A. Harrington (Eds), Hurst's The Hea, 13e.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrine System",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Insulin stimulated glucose entry in seen in Cardiac muscles."
+      "The central connections for this reflex are in the nucleus tractus solitarii, which has both sympathetic and parasympathetic synapses.",
+      "Ref: Hoit B.D., Walsh R.A.",
+      "Normal Physiology of the Cardiovascular System."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

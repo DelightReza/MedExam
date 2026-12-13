@@ -2,36 +2,37 @@
   "qid": "MedMCQID_ENT_0028",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Which is the most common site for congenital cholesteatoma",
+  "stem": "A 35 years old female patient present with hearing loss with improvement in hearing in noisy environment. On examination Rinne's is negative and weber's is centralized. Following is the audiometry repo. What is the most likely diagnosis:",
   "options": [
-    "Anterior superior quadrant of tympanic membrane",
-    "Posterior superior quadrant of tympanic membrane",
-    "Anterior inferior quadrant of tympanic membrane.",
-    "posterior inferior quadrant of tympanic membrane"
+    "Meniere's disease",
+    "Perilymph fistula",
+    "Stapedial Otosclerosis",
+    "Vestibular Schwannoma"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": ".Anterior superior quadrant of tympanic membrane followed by posterior superior quadrant.Congenital cholesteatoma was defined as a white, pearly lesion behind an intact tympanic membrane, which after removal was identified on pathological examination as a cholesteatoma.It is the more common causes for onset of childhood conductive hearing loss unrelated to middle ear effusion.",
+  "explanationSummary": "POINTS OURING STAPEDIAL OTOSCLEROSIS: - Conductive hearing loss. - MC seen in females 20-30 yrs. - hears better in noisy surrounding (Paraacusis willisii) - Audiometry repo a dip at 2000Hz (Carha's notch) Meniere's disease causes SNHL. Perilymph fistula will cause SNHL. Vestibular schwannoma also will cause SNHL.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Anterior superior quadrant of tympanic membrane"
+      "POINTS OURING STAPEDIAL OTOSCLEROSIS: - Conductive hearing loss.",
+      "- MC seen in females 20-30 yrs.",
+      "- hears better in noisy surrounding (Paraacusis willisii) - Audiometry repo a dip at 2000Hz (Carha's notch) Meniere's disease causes SNHL."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

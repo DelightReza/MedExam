@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0778",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with oral cancer, had ipsilateral lymph node measuring 2 cm, single in number with capsular spread. According to TNM staging it is included under:",
+  "options": [
+    "Nx",
+    "N1",
+    "N2",
+    "N3"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Nx: Nodal status can't be assessed. No: No lymph nodes. N1: Single ipsilateral lymph node <3 cm N2: A: Single ipsilater lymph 3.6 cm B: Multiple ipsilater lymph <6 cm C: Bilateral or contralateral lymph nodes <6 cm. N3: Any lymph node with >6 cm, or Any lymph node with capsular invasion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Nx: Nodal status can't be assessed.",
+      "N1: Single ipsilateral lymph node <3 cm N2: A: Single ipsilater lymph 3.6 cm B: Multiple ipsilater lymph <6 cm C: Bilateral or contralateral lymph nodes <6 cm.",
+      "N3: Any lymph node with >6 cm, or Any lymph node with capsular invasion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

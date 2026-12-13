@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0848",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the clearance of a substance, if its concentration in plasma is 10 mg%, concentration in urine is 100 mg% and urine flow is 2 ml/min?",
+  "options": [
+    "0.02 ml/min",
+    "0.2 ml/min",
+    "2 ml/min",
+    "20 ml/min"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "20ml/min.rate of elimination = amount of drug excreted per hour concentration in urine x urine flow 2mg/min = 100 mg% x 2 ml/minNow Cl = RoE/Plasma concentration Therefore, Clearance =2mg/min/10mg%=20ml/min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "Key answer: 20 ml/min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2409",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "anti_cancer",
+  "topicName": "Anti-Cancer",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Symptoms of iron poisoning in a 3-year-old child may include severe GI distress with hematemesis, a shock like state with marked dehydration and progressive hemorrhagic gastritis. Regarding the management of iron toxicity, which one of the following statements is accurate?",
+  "options": [
+    "Gastric lavage should not be attempted because of possible aspiration of stomach contents.",
+    "The patient is likely to have a reduced anion gap.",
+    "Urinary alkalization increases elimination of iron.",
+    "Deferoxamine should be administered as soon as possible."
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Deferoxamine chelates iron and is the antidote in iron poisoning. Gastric lavage should be attempted with care regarding aspiration, but changes in urine pH have no effect on the elimination of iron. Laboratory results will reveal an increased anion gap indicative of acidosis. The systemic absorption of many drugs taken orally can be reduced by activated charcoal; unfortunately, iron is not one of them.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anti-Cancer",
+    "keyPoints": [
+      "Deferoxamine chelates iron and is the antidote in iron poisoning.",
+      "Gastric lavage should be attempted with care regarding aspiration, but changes in urine pH have no effect on the elimination of iron.",
+      "Laboratory results will reveal an increased anion gap indicative of acidosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

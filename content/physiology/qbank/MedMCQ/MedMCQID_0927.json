@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0927",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Chronaxie varies for different nerve fibers. Which of the following types of nerves has minimum chronaxie?",
+  "options": [
+    "Mixed nerves",
+    "Motor nerves",
+    "Myelinated nerve",
+    "Sensory nerves"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Chronaxie is the minimum time for which a direct current equivalent to twice the intensity of the rheobase must be applied to trigger an action potential. Rheobase of an axon is the threshold current for an infinitely long-duration stimulus. The chronaxie is inversely propoional to the degree of fiber myelination, therefore chronaxie is minimum in myelinated nerves. Sensory fibers are less myelinated than motor fibers. Consequently, a sho duration electrical stimulus should trigger action potentials in motor fibers (A alpha) without triggering the sensory fibers (A delta, C). Chronaxie of C fiber (unmyelinated): 400 microsecond Chronaxie of A delta fiber (myelinated): 150 microsecond Chronaxie of A alpha fiber (myelinated): 40-100 microsecond Ref: Pediatric Anesthesia By Bruno Bissonnette, 2011, Page 758.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Chronaxie is the minimum time for which a direct current equivalent to twice the intensity of the rheobase must be applied to trigger an action potential.",
+      "Rheobase of an axon is the threshold current for an infinitely long-duration stimulus.",
+      "The chronaxie is inversely propoional to the degree of fiber myelination, therefore chronaxie is minimum in myelinated nerves."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

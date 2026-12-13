@@ -2,35 +2,37 @@
   "qid": "MedMCQID_SURGERY_0110",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 7 years old child comes with fever and tibial swelling exhibits on X- ray exhibits periosteal reaction. Laboratory results show raised ESR and TLC. What is the next step in diagnosis of the patient?",
+  "stem": "What is the name of this technique for palpation of thyroid. A thumb is placed on the lateral side of trachea and patient is swallowing?",
   "options": [
-    "MRI",
-    "Pus culture",
-    "Bone biopsy",
-    "Blood culture"
+    "Lahey's method",
+    "Kocher's test",
+    "Pizzilo method",
+    "Crile method"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. MRIEwingts sarcoma:MRI is essential to elucidate soft-tissue involvement in Ewing's sarcoma, because the tumor has low signal intensity on Tl-weighted images compared with the normal high signal intensity of the bone marow.Osteomyelitis:MRI allows early detection of osteomyelitis and assessment of the extent of involvement and the activity of the disease in cases of chronic bone infection.It is considered the most useful imaging technique to evaluate suspected osteomyelitis because of its ability to demonstratechanges in the water content ofbone marrow with an excellent structural definition and spatial resolution.",
+  "explanationSummary": "Thyroid palpation- methods Lahey's method- In this method,the examination of the thyroid is performed from the front.Normal lobe of thyroid is pushed to the side of nodule so that solitary nodule can be made prominent and palpated well. KOCHER'S TEST : Slight compression of the lateral lobe of thyroid gland produces stridor. If the test is positive , it signifies that the patient has an obstructed trachea. Fore finger of examiner should palpate each thyroid lobe. Pizillo's method - Fingers are clasped against occiput - Makes inspection of thyroid easier Crile method In this method,place thumb on thyroid gland and ask the patient to swallow. For palpation of smaller nodules within the thyroid gland this test is performed.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: MRI"
+      "KOCHER'S TEST : Slight compression of the lateral lobe of thyroid gland produces stridor.",
+      "If the test is positive , it signifies that the patient has an obstructed trachea.",
+      "Fore finger of examiner should palpate each thyroid lobe."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

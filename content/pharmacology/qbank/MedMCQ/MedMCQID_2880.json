@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2880",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice",
+    "#ExceptTrap"
+  ],
+  "stem": "Desmopressin can be used for all of the following conditions EXCEPT:",
+  "options": [
+    "Neurogenic diabetes insipidus",
+    "Nephrogenic diabetes insipidus",
+    "Bed wetting in children",
+    "Bleeding due to hemophilia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Desmopressin is the agent of choice for central diabetes insipidus. It has no role in nephrogenic DI (because ADH is already present in this condition). Pituitary DI and that due to head trauma are examples of central DI. Li induced DI is nephrogenic. Drug of choice for this condition is amiloride.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "Desmopressin is the agent of choice for central diabetes insipidus.",
+      "It has no role in nephrogenic DI (because ADH is already present in this condition).",
+      "Pituitary DI and that due to head trauma are examples of central DI."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_2534",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are true about standard error ofmean except:",
+  "options": [
+    "Based on normal distribution",
+    "It depends on standard detion of mean",
+    "As the sample size increases, standard error will also increase",
+    "Used to estimate confidence limitmeasure"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "As the sample size increases, standard error will also increase Formula for standard error of mean is: S.E.= Standard detion /Vsample size Thus as the formula shows, the standard error is dependent on the size of the samples. Standard error is inversely related to the square root of the sample size, so that larger the sample size, the smaller will be the sampling error. This is reason why the results of larger studies or surveys are more trusted than the results of smaller ones. Standard error of mean If we take repeated samples from the same population or universe, the results obtained from one sample will differ to some extent from the results of another sample. This type of variation from one sample to another is called sampling error. It occurs because data were gathered from a sample rather from the entire population.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Standard error is inversely related to the square root of the sample size, so that larger the sample size, the smaller will be the sampling error.",
+      "This is reason why the results of larger studies or surveys are more trusted than the results of smaller ones.",
+      "Standard error of mean If we take repeated samples from the same population or universe, the results obtained from one sample will differ to some extent from the results of another sample."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

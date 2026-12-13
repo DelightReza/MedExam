@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6072",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A seasoned marathon runner drinks a cup of strong black coffee about an hour before his race to enhance his performance. By which of the following mechanisms does caffeine directly contribute to enhanced performance?",
+  "options": [
+    "Allosteric activation of glycogen phosphorylase",
+    "Allosteric activation of hormone sensitive lipase",
+    "Inhibition of dephosphorylation of protein kinase A",
+    "Inhibition of phosphodiesterase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Caffeine inhibits phosphodiesterase and thereby prevents cAMP from being degraded. Consequently, cAMP continues to activate protein kinase A, which results in both glycogen and triglyceride breakdown. Caffeine has no direct or indirect effect on adenyl cyclase. Caffeine does not directly interact with glycogen phosphorylase or hormone-sensitive lipase and cannot allosterically activate these enzymes. However, because cAMP is not degraded due to the action of caffeine on phosphodiesterase, the cAMP will continue to activate protein kinase A. In turn, activation of protein kinase A will lead to phosphorylation of glycogen phosphorylase and hormone-sensitive lipase, resulting in glycogen and triglyceride breakdown. Ref: O'Brien C.P. (2011). Chapter 24. Drug Addiction. In L.L. Brunton, B.A. Chabner, B.C.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Caffeine inhibits phosphodiesterase and thereby prevents cAMP from being degraded.",
+      "Consequently, cAMP continues to activate protein kinase A, which results in both glycogen and triglyceride breakdown.",
+      "Caffeine has no direct or indirect effect on adenyl cyclase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

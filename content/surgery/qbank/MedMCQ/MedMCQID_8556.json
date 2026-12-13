@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8556",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 43 year old lady presents with a 5 cm lump in right breast with a 3 cm node in the supraclavicular fossa. To which of the following TNM stage does she belongs to as per the latest AJCC staging system?",
+  "options": [
+    "T1N1M1",
+    "T2N2M1",
+    "T2N2M0",
+    "T3N3M0"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "According to AJCC staging system for breast cancer 2003, tumor size more than 5cm in the greatest dimension falls under T3 and N3 indicates involvement of more than 10 axillary nodes, or infraclavicular nodes, or clinically + internal mammary nodes, with + axillary nodes or ipsilateral supraclavicular nodes. Any tumor size plus N3 belong to stage IIIc breast cancer. The new criteria for breast cancer TNM staging have been implemented by AJCC since January 2003. The most impoant prognostic factor and staging criteria is the lymph node status. Sentinel node biopsy provides more accurate evaluation of one or several target nodes. Ref: Modern Surgical Care: Physiologic Foundations and Clinical Applications edited by Thomas A. Miller page 1060.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Any tumor size plus N3 belong to stage IIIc breast cancer.",
+      "The new criteria for breast cancer TNM staging have been implemented by AJCC since January 2003.",
+      "The most impoant prognostic factor and staging criteria is the lymph node status."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

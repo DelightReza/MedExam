@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3457",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 44-year-old man with a prior renal transplant presents to the clinic for evaluation of symptoms consisting of a cough and shortness of breath on exertion. There is no sputum production and he has no prior respiratory or cardiac illnesses. On physical examination, he appears dyspneic, respirations 24/min, pulse 110/min, and oxygen saturation 88%. His lungs are clear on auscultation and heart sounds are normal. CXR shows bilateral diffuse perihilar infiltrates. Bronchoscopy and bronchial brushings show clusters of cysts that stain with methenamine silver. Which of the following is the most appropriate next step in management?",
+  "options": [
+    "amphotericin B",
+    "cephalosporins",
+    "trimethoprim-sulfamethoxazole",
+    "aminoglycosides"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The treatment of choice is trimethoprim-sulfamethoxazole. The patient has Pneumocystis jiroveci pneumonia, since he is immunocompromised from antirejection medications for his renal transplant. Alternate therapies include IV pentamidine or IV clindamycin and primaquine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "The treatment of choice is trimethoprim-sulfamethoxazole.",
+      "The patient has Pneumocystis jiroveci pneumonia, since he is immunocompromised from antirejection medications for his renal transplant.",
+      "Alternate therapies include IV pentamidine or IV clindamycin and primaquine."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,34 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0140",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A Patient who is on antihypertensive drug develops a dry cough. Which of the following drug might be responsible for the condition:",
+  "stem": "Hypeension is seen with all except-",
   "options": [
-    "Diuretics",
-    "ACE inhibitors",
-    "Calcium channel blockers",
-    "Beta blockers"
+    "Erythropoitin",
+    "Cyclosporine",
+    "NSAID",
+    "Levodopa"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The angiotensin-converting enzyme normally helps in conversion of angiotensin I to angiotensin II, which acts as a vasoconstrictor in case of hypovolemia. In addition to that, ACE also helps in the breakdown of bradykinin. When ACE inhibitors (captopril) are given, it inhibits ACE and in addition inhibits the breakdown of bradykinin also, which leads to accumulation of bradykinin level in the body. This increased level of bradykinin presents with a Dry cough, rashes, urticaria and angioedema.",
+  "explanationSummary": "Levodopa Drug causing hypeension Cocaine MAO inhibitors Oral contraceptives Clonidine withdrawl Tricyclic antidepressants Cyclosporine Glucocoicoids Rofecoxib (NSAID) Erythropoietin Valdecoxib (NSAID) Sympathomimetics",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "The angiotensin-converting enzyme normally helps in conversion of angiotensin I to angiotensin II, which acts as a vasoconstrictor in case of hypovolemia.",
-      "In addition to that, ACE also helps in the breakdown of bradykinin.",
-      "When ACE inhibitors (captopril) are given, it inhibits ACE and in addition inhibits the breakdown of bradykinin also, which leads to accumulation of bradykinin level in the body."
+      "Key answer: Levodopa"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

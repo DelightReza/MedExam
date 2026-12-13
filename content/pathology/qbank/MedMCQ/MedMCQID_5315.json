@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5315",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Microarray is best characterised by",
+  "options": [
+    "Study of organisms",
+    "Study of disease",
+    "Study of multiple genes",
+    "Study of blood group"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Microarrays are gene chips used to sequence genes or portions of genes.In this technique, short sequences of DNA(oligonucleotides) that are complementary to the wild-type sequence and to known mutations are “tiled” adjacent to each other on the gene chip, and the DNA sample to be tested is hybridized to the array. Before hybridization the sample is labeled with fluorescent dyes. The hybridization (and consequently, the fluorescent signal emitted) will be strongest at the oligonucleotide that is complementary to wild-type sequence if no mutations are present, while the presence of a mutation will cause hybridization to occur at the complementary mutant oligonucleotide.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Before hybridization the sample is labeled with fluorescent dyes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

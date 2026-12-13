@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2132",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "ans",
+  "topicName": "ANS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Intramuscular injection of atropine causes initial bradycardia. The reason for this effect being seen is:",
+  "options": [
+    "Stimulation of medullary vagal centre",
+    "Stimulation of vagal ganglia",
+    "Blockade of M2 receptors of SA nodal cells",
+    "Blockade of muscarinic autoreceptor on vagal nerve endings"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Atropine is a non-selective antagonist of M1, M2 and M3 muscarinic receptors. M2 cholinergic receptors are responsible for bradycardia and blockade of these receptors can result in tachycardia. Atropine initially acts on presynaptic M1 receptors (normally decrease the release of ACh) and result in greater release of ACh which is responsible for bradycardia. Later on, blockade of M2 receptors will lead to tachycardia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ANS",
+    "keyPoints": [
+      "Atropine is a non-selective antagonist of M1, M2 and M3 muscarinic receptors.",
+      "M2 cholinergic receptors are responsible for bradycardia and blockade of these receptors can result in tachycardia.",
+      "Atropine initially acts on presynaptic M1 receptors (normally decrease the release of ACh) and result in greater release of ACh which is responsible for bradycardia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

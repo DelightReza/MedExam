@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_4004",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "bacteria",
+  "topicName": "Bacteria",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An experimental compound is discovered that prevents the activation of adenyl cyclase and the resulting increase in cyclic AMP. The toxic effects of which of the following bacteria might be prevented with the use of this experimental compound?",
+  "options": [
+    "Vibrio cholerae",
+    "Corynebacterium diphtheriae",
+    "Pseudomonas",
+    "Listeria monocytogenes"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The toxin of V. cholerae and LT enterotoxin from Escherichia coli are similar. The B subunits of the toxins bind to ganglioside GM1 receptors on the host cell. The A subunits catalyze transfer of the ADP-ribose moiety of ADP to a regulatory protein known as Gs. This activated Gs stimulates adenyl cyclase. Cyclic AMP is increased as is fluid and electrolyte release from the crypt cells into the lumen of the bowel. Watery, profuse diarrhea ensues.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Bacteria",
+    "keyPoints": [
+      "cholerae and LT enterotoxin from Escherichia coli are similar.",
+      "The B subunits of the toxins bind to ganglioside GM1 receptors on the host cell.",
+      "The A subunits catalyze transfer of the ADP-ribose moiety of ADP to a regulatory protein known as Gs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

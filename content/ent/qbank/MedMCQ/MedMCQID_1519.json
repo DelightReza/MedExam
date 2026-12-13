@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ENT_1519",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Tuning fork frequency used for testing is:",
+  "options": [
+    "512 Hz",
+    "1048 Hz",
+    "248 Hz",
+    "All of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Test are performed with tuning forks of different frequencies such as 128, 256, 512, 1024, 2048 and 4096 Hz. The higher pitched forks (such as the 512 hz fork) are more appropriate for hearing testing The single most common office test is a tuning fork test called the Rinne, named after Adolf Rinne of Gottingen, who described this test in 1855. In the Weber test, a 512 Hz tuning fork is placed on the patient's forehead. If the sound lateralizes (is louder on one side than the other), the patient may have either an ipsilateral conductive hearing loss or a contralateral sensorineural hearing loss. The Schwabach test compares the patient's bone conduction to that of the examiner's. If the patient stops hearing before the examiner, this suggests a sensorineural loss.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "Test are performed with tuning forks of different frequencies such as 128, 256, 512, 1024, 2048 and 4096 Hz.",
+      "In the Weber test, a 512 Hz tuning fork is placed on the patient's forehead.",
+      "If the sound lateralizes (is louder on one side than the other), the patient may have either an ipsilateral conductive hearing loss or a contralateral sensorineural hearing loss."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

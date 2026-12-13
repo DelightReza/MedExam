@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4480",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Direct standardization is used to compare the moality rates between two countries. This is done because of the difference in which of the following parameters?",
+  "options": [
+    "Causes of death",
+    "Numerators",
+    "Age distributions",
+    "Denominators"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Adjusted or Standardized rates are used to compare the death rates of two populations with different age composition. \"Age adjustment\" or \"Age standardization\" removes the confounding effect of different age structures and yields a single standardized or adjusted rate, by which the moality experience can be compared directly. The adjustment can be made not only for age but also for sex, race, parity, etc. Ref: Preventive and Social Medicine, By K.Park, 19th edition, Page 54, 55",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Adjusted or Standardized rates are used to compare the death rates of two populations with different age composition.",
+      "The adjustment can be made not only for age but also for sex, race, parity, etc.",
+      "Ref: Preventive and Social Medicine, By K.Park, 19th edition, Page 54, 55"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

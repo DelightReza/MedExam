@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0798",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "intravenous_anesthetic_agents",
+  "topicName": "Intravenous Anesthetic Agents",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which opioid can cause tachycardia?",
+  "options": [
+    "Fentanyl",
+    "Remifentanyl",
+    "Pethidine",
+    "morphine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Meperidine(and methadone) inhibits the neuronal reuptake of serotonin leading to serotonergic overactivity which can causeSerotonin Syndrome in patients receiving monoamine oxidase inhibitors. The symptom complex includes fluctuations in blood pressure, hypehermia, delirium,convulsions, coma, and death. Thus it is not co-administered with mono amine oxidase inhibitors or is used 14 days after the discontinuation of mono amine oxidase inhibitors",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Intravenous Anesthetic Agents",
+    "keyPoints": [
+      "Meperidine(and methadone) inhibits the neuronal reuptake of serotonin leading to serotonergic overactivity which can causeSerotonin Syndrome in patients receiving monoamine oxidase inhibitors.",
+      "The symptom complex includes fluctuations in blood pressure, hypehermia, delirium,convulsions, coma, and death.",
+      "Thus it is not co-administered with mono amine oxidase inhibitors or is used 14 days after the discontinuation of mono amine oxidase inhibitors"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

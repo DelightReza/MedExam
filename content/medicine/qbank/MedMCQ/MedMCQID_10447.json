@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_10447",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is not useful in measuring cardiac output?",
+  "options": [
+    "Transthoracic echocardiogram",
+    "Central venous catheter",
+    "Thermodilution pulmonary catheter",
+    "Continuous cardiac output pulmonary catheter"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Central venous catheter* Central venous catheter alone is not useful for measuring cardiac output.* Various methods to measure cardiac output are as follows:- Pulmonary artery flotation catheter (PAFC): Use dye dilution and thermodilution techniques (bolus and continuous thermodilution cardiac output monitoring)- Arterial waveform analysis- Thoracic electrical bioimpedance- Fick partial rebreathing method (uses CO2 )- Aortic Doppler (transesophageal and transcutaneous)- Point-of-care Echo (transthoracic as well as transesophageal)--LVOT is analyzed for cross-sectional area (CSA) and velocity time integral (VTI). Cardiac output (CO) is measured by the formula CO=CSAxVTIxHR- Lithium dilution (uses peripheral vein)- Combined lithium dilution and pulse contour analysis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "Cardiac output (CO) is measured by the formula CO=CSAxVTIxHR- Lithium dilution (uses peripheral vein)- Combined lithium dilution and pulse contour analysis"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

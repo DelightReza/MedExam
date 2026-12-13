@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2599",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "body_fluid_compaments",
+  "topicName": "Body fluid compaments",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "5 g mannitol was injected intravenously. 40% of mannitol is excreted. After equilibrium, plasma concentration of mannitol is 30 mg%. Calculate extracellular fluid volume.",
+  "options": [
+    "10 L",
+    "14 L",
+    "18 L",
+    "24 L"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The volume of water in different compament can be measured by volume of distribution principle (indicator dilution principle). Where v = Volume of fluid Q = Quantity of indicator given C = Concentration of the indicator e = The amount of indicator which has either been lost or metabolized 30 mg% = 30 mg/ 100 mL = 300 mg/ L = 0.3g/L Quantity of mannitol excreted = 5 * 40/100 = 2 g ECF volume = 5 - 2 / 0.3 = 3 / 0.3 = 10 L",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Body fluid compaments",
+    "keyPoints": [
+      "The volume of water in different compament can be measured by volume of distribution principle (indicator dilution principle)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

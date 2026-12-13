@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_5963",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "sensitivity_specificity_ppv_npv",
+  "topicName": "Sensitivity, Specificity, PPV, NPV",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Probability that a person out of those tested positive on a screening test has in fact the disease is known as",
+  "options": [
+    "Sensitivity",
+    "Specificity",
+    "Positive predictive value",
+    "Negative predictive value"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Sensitivity Ability of test to identify correctly all those who have the disease, that is \"true positive\". Specificity Ability of test to identify correctly all those who don't have the disease, that is \"true negative\". Positive predictive value Probability that subjects with a positive screening test truly have the disease. Negative predictive value Probability that subjects with a negative screening test truly don't have the disease. Screening test results by Diagnosis Screening test results Diagnosis Total Positive a (True - positive) b (False-positive) a+b Negative c (False - negative) d (True - negative) c +d Total a+c b+d a+b+c+d Sensitivity = a/(a + c) x 100 Specificity = d/(b+d) x 100 Positive Predictive Value = a/(a + b) x 100 Negative Predictive Value = d/(c + d) x 100",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sensitivity, Specificity, PPV, NPV",
+    "keyPoints": [
+      "Sensitivity Ability of test to identify correctly all those who have the disease, that is \"true positive\".",
+      "Specificity Ability of test to identify correctly all those who don't have the disease, that is \"true negative\".",
+      "Positive predictive value Probability that subjects with a positive screening test truly have the disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

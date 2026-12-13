@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2643",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In an investigation to study the effect of smoking on renal cell carcinoma, it is observed that 30 out of 50 patients were smokers as compared to 10 out of 50 control subjects. The odd ratio of renal cell carcinoma associated with smoking will be",
+  "options": [
+    "3",
+    "0.33",
+    "6",
+    "0.16"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Strength of association in a case control study: Case Control study cannot provide with incidences, so Relative risk cannot be calculated; so in case Control study, we calculate &;an estimate of Relative risk&; known as \"Odds Ratio\" (Cross Product ratio) CORRECT TABLE CONSTRUCTION in a case control study: table will have disease at the top (row) and history of exposure/ risk factor on the left (column). Odds ratio in a 2*2 table for a case control study: Disease present Disease absent Exposure present a b Exposure absent c d Odds Ratio (Cross product Ratio) = ad/bc Thus in the given question, correct table is To Be Constructed First: Renal cell Cancer present (Cases) Renal cell Cancer Absent (Controls ) Exposure to smoking present a b Exposure to smoking absent c d Total a+c b+d Now, total cases of renal cell cancer (a+c) = 50, smoking ex…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: 6"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

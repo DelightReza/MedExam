@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0477",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following cofactors must be utilized during the conversion of acetyl-CoA to malonyel-CoA?",
+  "options": [
+    "Thiamine pyrophosphate",
+    "Acyl carrier protein (ACP)",
+    "Biotin",
+    "FAD"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "FAD The key enzymatic step of fatty acid syn thesis is the carboxylation of acetyl-CoA to form malonyl-CoA. The carboxyl of biotin is covalently attached to an E-amino acid group of a lysine residue of acetyl-CoA carboxylase. The reaction occurs in two stages. In the first step, a carboxybiotin is formed: HCO3- + biotin-enzyme + ATP CO2 - biotin-enzyme+ ADP + Pi In the second step, the CO2 is transferred to acetyl CoA to produce malonyl CoA: CO2-biotin-enzyme + acetyl CoA malonyl CoA+ biotin-enzyme None of the other cofactors listed are involved in this reaction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "FAD The key enzymatic step of fatty acid syn thesis is the carboxylation of acetyl-CoA to form malonyl-CoA.",
+      "The carboxyl of biotin is covalently attached to an E-amino acid group of a lysine residue of acetyl-CoA carboxylase.",
+      "The reaction occurs in two stages."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

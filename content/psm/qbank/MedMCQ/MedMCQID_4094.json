@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_4094",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a town of population 5000, 500 are already myopic on January 1, 2011. The number of new myopia cases is 90 till it December 31, 2011. Calculate the incidence of Myopia in the town in 2011-",
+  "options": [
+    "0.018",
+    "0.02",
+    "0.05",
+    "18"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Out of 5000, 500 are already myopic. Thus, population at risk in the question = 5000 - 500 = 4500 Incidence = New cases in the year / Population at risk in the year = 90 / 4500 = 0.02",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Out of 5000, 500 are already myopic.",
+      "Thus, population at risk in the question = 5000 - 500 = 4500 Incidence = New cases in the year / Population at risk in the year = 90 / 4500 = 0.02"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

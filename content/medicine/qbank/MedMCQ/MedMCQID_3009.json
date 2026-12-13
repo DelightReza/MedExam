@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3009",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient put on ventilator shows a reading of ABG analysis as | PaCO2, Normal PaO2 and pH 7.5, what is the likely diagnosis?",
+  "options": [
+    "Respiratory acidosis",
+    "Metabolic alkalosis",
+    "Metabolic acidosis",
+    "Respiratory alkalosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The ABG analysis reading in this patient clearly ours for respiratory alkalosis. In respiratory alkalosis: ? |PaCO2 ? | HCO3/PaCO2 ratio ? |pH ? the plasma K is often reduced and Cl increased Respiratory alkalosis is commonly seen in anesthetized or mechanically ventilated patient. Ref: Harrison's Internal Medicine, 18th Edition, Pages 363-372",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The ABG analysis reading in this patient clearly ours for respiratory alkalosis.",
+      "In respiratory alkalosis: ?",
+      "the plasma K is often reduced and Cl increased Respiratory alkalosis is commonly seen in anesthetized or mechanically ventilated patient."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

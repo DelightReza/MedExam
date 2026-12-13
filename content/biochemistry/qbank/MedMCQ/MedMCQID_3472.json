@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3472",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "One bacterium receives a gene for restriction endonuclease from another by horizontal transduction. What is the likely outcome?",
+  "options": [
+    "The proof-reading activity of the bacteria is increased",
+    "The bacterium will die as it does not have the protective methylase enzyme",
+    "The bacterium will cause digestion of host DNA on infection",
+    "The mechanism of repair is excellent"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The DNA methylase offers protection from endonucleolytic attack by the separate restriction enzyme. The descendants of cells that had lost the genes encoding DNA restriction endonucleases appeared unable to modify a sufficient number of recognition sites in their chromosomes to protect them from lethal attack by the remaining restriction enzymes, and consequently died. Hence, the fate of this bacterium which received a gene for for restriction endonuclease will be the same as given above. Restriction endonuclease: Restriction endonucleases cut DNA at specific sites when the bases are not protected (modified, usually, methylation). Bacteria synthesize restriction enzymes as a defense against invading foreign DNAs such as phages and foreign plasmids. Three major types have been recognized.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The DNA methylase offers protection from endonucleolytic attack by the separate restriction enzyme.",
+      "Hence, the fate of this bacterium which received a gene for for restriction endonuclease will be the same as given above.",
+      "Restriction endonuclease: Restriction endonucleases cut DNA at specific sites when the bases are not protected (modified, usually, methylation)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

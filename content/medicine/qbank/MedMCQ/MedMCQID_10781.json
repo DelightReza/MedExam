@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_10781",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "In an emphysematous patient with bullous lesions, which is the best investigation to measure lung volume:",
+  "options": [
+    "Body Plethysmography",
+    "Gas dilution",
+    "Transdiaphragmatic pressure",
+    "DLco"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is A (Body Plethysmography): Body Plethysmography is the investigation of choice fir estimating lung volumes in the setting of COPD with bullous lesions (trapped air) Estimating Lung Volumes Gas Dil ion Technique (Helium / Nitrogen Dilution Method) Gas dilution methods are fairly accurate in measurement of lung volumes in restrictive lung diseases, but not so in obstructive lung diseases with trapped air in bullae. Gas dilution methods tend to under-estimate lung volumes in patients with emphysema with ballous lesions as they do not measure the volume of trapped gas or bullae.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Gas dilution methods tend to under-estimate lung volumes in patients with emphysema with ballous lesions as they do not measure the volume of trapped gas or bullae."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2893",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A nucleic acid was analyzed and found to contain 32% adenine, 18% guanine, 17% cytosine and 33% thymine. The nucleic acid must be -",
+  "options": [
+    "Single-stranded RNA",
+    "Single-stranded DNA",
+    "Double-stranded RNA",
+    "Double stranded DNA"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "According to Chargaff's rules, in any sample of double-stranded DNA The amount of adenine equals the amount of thymine The amount of guanine equals the amount of cytosine. The total amount of purines (i.e. adenine and guanine) equals the total amount of pyrimidines (i.e. cytosine & thymine) In the given question purines (adenine 32% & guanine 18%) are equal to pyrimidines (thymine 33% & cytosine 17%). Adenine (32%) is equal to thymine (33%) and guanine (18%) is equal to cytosine (17%). Thus it is double-stranded DNA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "According to Chargaff's rules, in any sample of double-stranded DNA The amount of adenine equals the amount of thymine The amount of guanine equals the amount of cytosine.",
+      "The total amount of purines (i.e.",
+      "adenine and guanine) equals the total amount of pyrimidines (i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

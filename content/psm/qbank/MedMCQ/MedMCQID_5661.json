@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5661",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is used to compare the death rates of two different populations?",
+  "options": [
+    "Crude death rate",
+    "Age specific death rate",
+    "Age standardized death rate",
+    "Propoional moality rate"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "If we want to compare the death rates of two populations with different age composition, the crude death rate is not a right yardstick.Age standardization removes the confounding effect of different age structures and yields a single standardized or adjusted rateref:park&;s textbook,ed23,pg 58",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: Age standardized death rate"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

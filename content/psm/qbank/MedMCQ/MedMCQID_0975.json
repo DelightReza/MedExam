@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0975",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A population of 1000 people in whom the prevalence of disease XYZ is 50%. ABC screening test was used to screen disease which has specificity and sensitivity of 50 %. What is positive predictive value of screening test ABC.",
+  "options": [
+    "50%",
+    "25%",
+    "75%",
+    "10%"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Total Population = 1000 Prevalence = 50% People have Disease = 500 Not have Disease = 500 Method 1 Test Disease [?] Th [?] A TP ? B FP ? Th C FN ? D TN ? 500 (given) 500 (given) 1000 (given) Test Disease [?] Th [?] A 250 B 250 Th C 250 D 250 Method 2 ( Baye's Theorum)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      "Total Population = 1000 Prevalence = 50% People have Disease = 500 Not have Disease = 500 Method 1 Test Disease [?] Th [?] A TP ?",
+      "500 (given) 500 (given) 1000 (given) Test Disease [?] Th [?] A 250 B 250 Th C 250 D 250 Method 2 ( Baye's Theorum)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,32 +2,32 @@
   "qid": "MedMCQID_PSM_0011",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The prevalence of disease in a population is expected to be 50%. An investigator is interested in the range of 45 to 55% with 95% confidence. The minimum sample size required for the study is:",
+  "stem": "A study was conducted to find average intra-ocular pressure. IOP was measured in 400 people and the mean was found to be 25 mm Hg with a standard detion of 10 mm Hg. What is the range in which 10P of 95% of the population would be lying?",
   "options": [
-    "100",
-    "200",
-    "300",
-    "400"
+    "22-28 mm Hg",
+    "20-30 mm Hg",
+    "24-26 mm Hg",
+    "23-27 mm Hg"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D (400)In this question, use Standard Error of propoions.The 95% confidence limits for a propoion are p +- 1.96 s.e.p, where s.e.p is the standard error of a propoion.p = sample propoion = propoion of diseased persons = 0.5 q = 1-p = 0.5 s.e.p .NI(p x q / n) Now here, the range of propoions with 95% confidence is mentioned as? 45-55%Hence, 2 s.e.p = 0.55-0.50 = 0.05 s.e.p = 0.0250.025= J(pxq/n)n = 400Thus, the sample size required will be 400.",
+  "explanationSummary": "24-26 mm HgStandard error, SE = {standard detion / n)}n = sample sizeC= Confidence coefficient = 1.96 for 95% confidence interval = 2.58 for 99% confidence interval= 3.29 for 99.9% confidence intervalHence in this question, n = 400SD = 10SE = 10/400 = 10/20 = 0.5Mean statistic = 25 mm Hg.Now for 95% confidence interval,C = 2 approximately 95%CI = 25 - 2x0.5 to 25 + 2x0.5 = 24-26 mm HgHence, 95% CI of IOP = 24 to 26 mm Hg.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "45-55%Hence, 2 s.e.p = 0.55-0.50 = 0.05 s.e.p = 0.0250.025= J(pxq/n)n = 400Thus, the sample size required will be 400."
+      "Key answer: 24-26 mm Hg"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

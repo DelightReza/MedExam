@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2881",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Denominator of positive predictive value is",
+  "options": [
+    "True positive + False positive",
+    "True positive + False negative",
+    "False positive + True negative",
+    "False positive + false negative"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": ".predictive value of a positive test is calculated as true positive divided by the sum of true positive and false positive expressed in percentage ref:park&;s textbook ,22 nd edition,pg no 130",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      ".predictive value of a positive test is calculated as true positive divided by the sum of true positive and false positive expressed in percentage ref:park&;s textbook ,22 nd edition,pg no 130"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_RADIOLOGY_0051",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
@@ -11,23 +11,25 @@
   "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Radiological feature of Mitral stenosis is are",
+  "stem": "Most common radiation induced cancer:",
   "options": [
-    "Double contour of right hea border",
-    "Straightening of left hea border",
-    "Splaying of carinal angle",
-    "All"
+    "Thyroid Carcinoma",
+    "Breast Carcinoma",
+    "Leukemia",
+    "Sarcomas"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "A, B, C i.e. Double contour of right hea border, Straightening of left hea border, Splaying of carinal angle",
+  "explanationSummary": "Leukemia is most common radiation induced cancer. Others: Thyroid, Breast Carcinoma",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Double contour of right hea border, Straightening of left hea border, Splaying of carinal angle"
+      "Leukemia is most common radiation induced cancer.",
+      "Others: Thyroid, Breast Carcinoma"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

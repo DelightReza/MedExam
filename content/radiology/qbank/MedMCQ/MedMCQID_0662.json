@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0662",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "On taking X-ray, Grid is placed:",
+  "options": [
+    "Behind the film and in front of the patient",
+    "Behind the patient and in front of the film",
+    "Behind the film and lateral to the patient",
+    "Behind the patient and lateral to the film"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "'Grids' are placed between the patient and the 'x-ray' film to reduce the scattered radiation from forming the image and thus improve image contrast. They are made of parallel strips of lead with an inter-space having aluminum or organic spacer and prevents scatter radiation from forming the image while allowing the straight beam to pass.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "'Grids' are placed between the patient and the 'x-ray' film to reduce the scattered radiation from forming the image and thus improve image contrast.",
+      "They are made of parallel strips of lead with an inter-space having aluminum or organic spacer and prevents scatter radiation from forming the image while allowing the straight beam to pass."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

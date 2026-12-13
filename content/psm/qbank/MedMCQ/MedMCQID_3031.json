@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3031",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You are asked to help consult on a study which was recently completed in coastal African country. In this study, a total of 274 soldiers stationed in three different camps were examined and tested for the presence of bacterial sexually transmitted diseases (STD) and human immunodeficiency virus (HIV) positivity. In addition to the information from the clinical exam and laboratory specimens, interviews were conducted to gather information on age, years of military service, ethnicity, and region of origin. The data are now to be analyzed to learn which factors were associated with the presence of STDs, including HIV. What is the most accurate description of this study design?",
+  "options": [
+    "A case-control study",
+    "A coho study",
+    "A clinical trial",
+    "A cross-sectional study"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In a cross-sectional study, a variety of independent variables can be studied for their association with the outcome variables. In this example, the independent variables would include age, years of military service, ethnicity, and region of origin. The outcome variables include the presence of bacterial sexually transmitted diseases (STDs) and HIV positivity. This study does not meet the criteria for being a case-control, coho, or case-coho study, nor is it a clinical trial. The cross-sectional study is limited in its power, and valid inferences may be especially difficult to make from cross-sectional studies, even when statistically significant associations are observed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In a cross-sectional study, a variety of independent variables can be studied for their association with the outcome variables.",
+      "In this example, the independent variables would include age, years of military service, ethnicity, and region of origin.",
+      "The outcome variables include the presence of bacterial sexually transmitted diseases (STDs) and HIV positivity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

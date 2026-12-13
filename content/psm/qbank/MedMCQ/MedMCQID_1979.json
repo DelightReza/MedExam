@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1979",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "analytical_epidemiology",
+  "topicName": "Analytical Epidemiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a study on comparison of a common drug (NSAID) and a rare drug (Dypirone) causing disease, the relative risk (RR) andattributable risk (AR) were calculated. The true statement is :",
+  "options": [
+    "NSAID has lower RR and AR than Dypirone",
+    "NSAID has higher RR and AR than Dypirone",
+    "NSAID has lower RR and higher AR than Dypirone",
+    "AR and RR of both are same."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "ie NSAID has higher RR and AR than dipyrone Park or any other book eg. High Yield biostatistics, NMS biostatistics do not give any explanation about this question.They give the definitions only. The question has to be worked upon these definitions by applying simple logics. ,Relative Risk = ((Incidence of disease among exposed) / (Incidence of disease among non- exposed)) x 100Incidence of disease rate among exposed minus - incidense of disease rate among non-exposed. 3/4 Attributable Risk = ;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Analytical Epidemiology",
+    "keyPoints": [
+      "ie NSAID has higher RR and AR than dipyrone Park or any other book eg.",
+      "High Yield biostatistics, NMS biostatistics do not give any explanation about this question.They give the definitions only.",
+      "The question has to be worked upon these definitions by applying simple logics."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

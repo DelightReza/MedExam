@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_9900",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The given ECG of a neonate born to a mother with SLE shows?",
+  "options": [
+    "Complete hea block",
+    "Mobitz I hea block",
+    "Mobitz II hea block",
+    "Sick sinus syndrome"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The atrial rate is approximately 100 bpm (RED TRACING) and ventricular rate is 40 bpm (BLUE TRACING). Since the two rates are independent it suggests complete hea block/ AV dissociation. Causes of complete hea block: Inferior wall MI AV conduction blocking drugs ,CCB, beta blockers and digoxin Degeneration of conducting system (Lenergre's or Lev's disease) Neonatal lupus (anti- Ro antibody)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "The atrial rate is approximately 100 bpm (RED TRACING) and ventricular rate is 40 bpm (BLUE TRACING).",
+      "Since the two rates are independent it suggests complete hea block/ AV dissociation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

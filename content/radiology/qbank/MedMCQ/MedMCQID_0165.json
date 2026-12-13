@@ -2,35 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0165",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "all_india_exam",
-  "topicName": "All India exam",
+  "topicId": "angiography",
+  "topicName": "Angiography",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Maximum radiopaque shadow in ovary is seen in",
+  "stem": "A 54 Old man diabetic hypeensive was brought to NIMHANS OPD with history of loss of sensation on left side of upper body, loss of facial sensation on right side. O/E there was constricted pupil, paial ptosis, anhydrosis , gait ataxia nystagmus was present on right side. which is the common aery involvement can lead to this condition?",
   "options": [
-    "Teratoma",
-    "Dysgerminoma",
-    "Mucinous cyst adenoma",
-    "Granulose cell tumour"
+    "9",
+    "3",
+    "11",
+    "12"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Teratoma is most radio-opaque because of its calcifications (Ref: Radiology Review Manual by Wolfgang Dahne 6thEtd, 1010)",
+  "explanationSummary": "MR-Angiography of the neck (carotid and veebral aeries):1,Brachiocephalic trunk (or innominate aery).2,Right subclan aery.3,Right veebral aery.4,Right common carotid aery.5,Right internal carotid aery.6,Left veebral aery.7,Left internal carotid aery.8,Left external carotid aery.9,Left common carotid aery.10,Left subclan aery.11,Aoa. Condition above described is characteristic of WALLENBERG SYNDROME which occur due to involvement of intracranial segment of veebral aery.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "All India exam",
+    "title": "Angiography",
     "keyPoints": [
-      "Teratoma is most radio-opaque because of its calcifications (Ref: Radiology Review Manual by Wolfgang Dahne 6thEtd, 1010)"
+      "Condition above described is characteristic of WALLENBERG SYNDROME which occur due to involvement of intracranial segment of veebral aery."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

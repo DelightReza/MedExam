@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0561",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "measurement_of_mortality_and_morbidity",
+  "topicName": "Measurement of Mortality and Morbidity",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A village with 10000 population 250 suffered from malaria out of which 50 dead, another 100 suffered from dengue out of which 30 died in 2013 case fatality rate of dengue is -",
+  "options": [
+    "40 '",
+    "80",
+    "30",
+    "70"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "30 CFR =Total no. of deaths due to a diseaseTotal no. of cases of the same diseasex 100 CFR due to dengue=No. of death due to dengueTotal cases of denguex 100 =30100x 100 = 30",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Measurement of Mortality and Morbidity",
+    "keyPoints": [
+      "of deaths due to a diseaseTotal no.",
+      "of cases of the same diseasex 100 CFR due to dengue=No.",
+      "of death due to dengueTotal cases of denguex 100 =30100x 100 = 30"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

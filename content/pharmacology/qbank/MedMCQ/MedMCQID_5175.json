@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5175",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice"
+  ],
+  "stem": "A patient, Tina was anesthetized with halothane and nitrous oxide and tubocurarine was used for skeletal muscle relaxation. She became hypertensive along with marked muscle rigidity and hyperthermia. Lab reports showed that she has developed hyperkalemia and acidosis. This complication was caused by:",
+  "options": [
+    "Block of autonomic ganglia by tubocurarine",
+    "Pheochromocytoma",
+    "Activation of brain dopamine receptors by halothane",
+    "Excessive release of calcium from the sarcoplasmic reticulum"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The symptoms of the patient (muscle rigidity, hypertension, hyperthermia, hyperkalemia and acidosis) suggest the diagnosis of malignant hyperthermia. Halothane can precipitate malignant hyperthermia in susceptible individuals. SCh increases this incidence. Malignant hyperthermia is due to excessive release of Ca2+ from the sarcoplasmic reticulum. Drug of choice for malignant hyperthermia is dantrolene that inhibits the release of Ca2+ (by blocking ryanodine re­ceptors in the sarcoplasmic reticulum).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The symptoms of the patient (muscle rigidity, hypertension, hyperthermia, hyperkalemia and acidosis) suggest the diagnosis of malignant hyperthermia.",
+      "Halothane can precipitate malignant hyperthermia in susceptible individuals.",
+      "SCh increases this incidence."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_OBGYN_0107",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
@@ -11,25 +11,26 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "In heart patient the worst prognosis during pregnancy is seen in:",
+  "stem": "A woman comes with postdated pregnancy at 42 weeks. The initial evaluation would be:",
   "options": [
-    "Mitral regurgitation",
-    "Mitral valve prolapse",
-    "Aortic stenosis",
-    "Pulmonary stenosis"
+    "Induction of labour",
+    "Review of previous menstrual history",
+    "Cesarean section",
+    "USG"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Remember 3 ‘FUNDAS: Highest maternal mortality is associated with Class III of clarkes cl;assification, so any of those diseases are given they will have the worst prognosis. Amongst them also Eisenmengers syndrome has the worst prognosis. ↓ 2. Stenotic heart disease have a worse prognosis than regurgitant lesions. Among stenotic disease-(in alphabetical order)-Aortic stenosiswill have the worst> Mitral stenosis>Pulmonary stenosis. ↓ 3. Congenital heart disease and Mitral valve prolapse have the best prognosis So now this question becomes very easy-Mitarl vave prolapse has the best prognosis, so it is ruled out; Regurgitant lesions have a better prognosis than stenotic lesions so mitral regurgitation is also ruled out.",
+  "explanationSummary": "A pregnancy continuing beyond two weeks of the expected date of delivery (> 42 weeks or >294 days) is called postmaturity or post-term pregnancy. Pregnancy between 41-42 weeks is called prolonged pregnancy. Most common cause of post term pregnancy is wrong dates so, a careful review of menstrual history is important in all such cases – “If the patient is sure about her date with previous history of regular cycles, it is a fairly reliable diagnostic aid in the calculation of the period of gestation. But in cases of mistaken maturity or pregnancy occurring during lactational amenorrhoea or soon following withdrawal of the pill’, confusion arises. In such cases, the previous well documented antenatal records of first visit in first trimester if available, are useful guides.” Dutta Obs.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Remember 3 ‘FUNDAS: Highest maternal mortality is associated with Class III of clarkes cl;assification, so any of those diseases are given they will have the worst prognosis.",
-      "Amongst them also Eisenmengers syndrome has the worst prognosis.",
-      "Stenotic heart disease have a worse prognosis than regurgitant lesions."
+      "A pregnancy continuing beyond two weeks of the expected date of delivery (> 42 weeks or >294 days) is called postmaturity or post-term pregnancy.",
+      "Pregnancy between 41-42 weeks is called prolonged pregnancy.",
+      "But in cases of mistaken maturity or pregnancy occurring during lactational amenorrhoea or soon following withdrawal of the pill’, confusion arises."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

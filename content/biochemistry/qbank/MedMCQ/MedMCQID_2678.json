@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2678",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory chain",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Various compounds are added to mitochondria having a tightly coupled oxidative phosphorylation system. Addition of which of the following substrates will generate the LEAST amount of ATP",
+  "options": [
+    "Malate",
+    "Succinate",
+    "Malate with rotenone",
+    "Succinate with rotenone"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Rotenone is a site-specific inhibitor of electron transpo. it acts at the level of complex I. Malate feeds electrons to reduced nicotinamide adenine dinucleotide (NADH), which in turn is passed into the electron transpo system at the level of complex I, through NADH dehydrogenase just before the blockage induced by this drug. Therefore, no electrons can be transpoed from NADH and no adenosine triphosphates (ATPs) are made. Succinate feeds in electrons from the reduced form of flavin adenine dinucleotide (FADH2) at the level of complex II, through the action of succinyl dehydrogenase. Complex II passes its electrons to coenzyme Q at a point beyond the site of rotenone inhibition; therefore, rotenone has no inhibitory effect and 2 ATPs are produced per atom of oxygen consumed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory chain",
+    "keyPoints": [
+      "Rotenone is a site-specific inhibitor of electron transpo.",
+      "it acts at the level of complex I.",
+      "Therefore, no electrons can be transpoed from NADH and no adenosine triphosphates (ATPs) are made."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

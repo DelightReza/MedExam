@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1595",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 59-year-old man with a history of myocardial infarction 2 years ago undergoes an uneventful aoobifemoral bypass graft for aooiliac occlusive disease. Six hours later he develops ST segment depression, and a 12-lead electrocardiogram (ECG) shows anterolateral ischemia. His hemodynamic parameters are as follows: systemic BP 70/40 mm Hg, pulse 100 beats per minute, CVP 18 mm Hg, PCWP 25 mm Hg, cardiac output 1.5 L/min, and systemic vascular resistance 1000 (dyne * s)/cm5 . Which of the following is the single best pharmacologic intervention for this patient?",
+  "options": [
+    "Sublingual nitroglycerin",
+    "Intravenous nitroglycerin",
+    "A sho-acting b-blocker",
+    "Dobutamine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has developed pump failure because of a combination of preexisting coronary aery occlusive disease and high preload following a fluid challenge; afterload remains moderately high as well because of systemic vasoconstriction in the presence of cardiogenic shock. Poor myocardial performance is reflected in the low cardiac output and high PCWP. Therapy must be directed at increasing cardiac output without creating too high a myocardial O2 demand on the already failing hea. Administration of nitroglycerin could be expected to reduce both preload and afterload, but, if given without an inotrope, it would create unacceptable hypotension. Nitroprusside similarly would achieve afterload reduction but would result in hypotension if not accompanied by an inotropic agent.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Poor myocardial performance is reflected in the low cardiac output and high PCWP.",
+      "Therapy must be directed at increasing cardiac output without creating too high a myocardial O2 demand on the already failing hea.",
+      "Administration of nitroglycerin could be expected to reduce both preload and afterload, but, if given without an inotrope, it would create unacceptable hypotension."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

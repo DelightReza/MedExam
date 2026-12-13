@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1763",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Among the many molecules of high-energy phosphate compounds formed as a result of the functioning of the citric acid cycle, one molecule is synthesized at the substrate level. In which of the following reactions does this occur?",
+  "options": [
+    "Citrate - a-ketoglutarate",
+    "ketoglutarate - succinate",
+    "Succinate - fumarate",
+    "Fumarate - malate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A molecule of guanosine triphosphate is synthesized from guanosine diphosphate and phosphate at the cost of hydrolyzing succinyl CoA to succinate and CoA. This constitutes substrate-level phosphorylation, and, in contrast to oxidative phosphorylation, this is the only reaction in the citric acid cycle that directly yields a high-energy phosphate bond. The sequence of reactions from alpha-ketoglutarate to succinate is catalyzed by the a -ketoglutarate dehydrogenase complex and succinyl-CoA synthetase, respectively.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "A molecule of guanosine triphosphate is synthesized from guanosine diphosphate and phosphate at the cost of hydrolyzing succinyl CoA to succinate and CoA.",
+      "This constitutes substrate-level phosphorylation, and, in contrast to oxidative phosphorylation, this is the only reaction in the citric acid cycle that directly yields a high-energy phosphate bond.",
+      "The sequence of reactions from alpha-ketoglutarate to succinate is catalyzed by the a -ketoglutarate dehydrogenase complex and succinyl-CoA synthetase, respectively."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

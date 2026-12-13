@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1795",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "nutrition_digestion",
+  "topicName": "Nutrition & Digestion",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 32-year-old male is on a weight-maintenance diet, so he does not want to lose or gain any weight. Which amino acid must be present in the diet so the patient does not go into a negative nitrogen balance?",
+  "options": [
+    "Alanine",
+    "Arginine",
+    "Glycine",
+    "Threonine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The lack of one essential amino acid will lead to a negative nitrogen balance because of increased protein degradation to supply that amino acid for the ongoing protein synthesis. Of the amino acids listed, only threonine is an essential amino acid (alanine can be synthesized from pyruvate , arginine is produced in the urea cycle using aspartic acid and the amino acid ornithine, glycine is derived from serine, and serine is derived from 3-phosphoglycerate, which can be produced from glucose).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nutrition & Digestion",
+    "keyPoints": [
+      "The lack of one essential amino acid will lead to a negative nitrogen balance because of increased protein degradation to supply that amino acid for the ongoing protein synthesis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

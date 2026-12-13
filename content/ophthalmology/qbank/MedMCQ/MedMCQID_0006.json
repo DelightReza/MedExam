@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0006",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Gene commonly indicated in congenital cataract:",
+  "stem": "Which of the following muscle is not supplied by the nerve marked in the diagram?",
   "options": [
-    "PAX-6",
-    "CRYGS-3",
-    "LMX- IB",
-    "PITX-3"
+    "Superior oblique",
+    "Medial rectus",
+    "Inferior rectus",
+    "Inferior oblique"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. CRYGS-3'Gene-S crystalline gene (CRYGS) mutalion causes dominant progressive coical cataract in humans.",
+  "explanationSummary": "The nerve marked in the diagram is oculomotor nerve. It supplies superior rectus, inferior rectus, medial rectus and inferior oblique. Superior oblique is supplied by Trochlear nerve.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "CRYGS-3'Gene-S crystalline gene (CRYGS) mutalion causes dominant progressive coical cataract in humans."
+      "The nerve marked in the diagram is oculomotor nerve.",
+      "It supplies superior rectus, inferior rectus, medial rectus and inferior oblique.",
+      "Superior oblique is supplied by Trochlear nerve."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

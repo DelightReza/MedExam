@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4072",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "infectious_disease",
+  "topicName": "Infectious Disease",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study of nosocomial infections involving urinary catheters is performed. The study shows that the longer an indwelling urinary catheter remains, the higher the rate of symptomatic urinary tract infections (UTIs). Most of these infections are bacterial. Which of the following properties of these bacteria increase the risk for nosocomial UTIs?",
+  "options": [
+    "Biofilm formation",
+    "Enzyme elaboration",
+    "Exotoxin release",
+    "Quorum sensing"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Microbes form biofilms of sticky polysaccharide goo that adheres particularly well to artificial surfaces such as catheters. The biofilm helps isolate the organisms from inflammatory cells and limit the penetration of antibiotics. Bacterial enzymes, such as the hyaluronidases and streptokinases of streptococcal organisms, promote spread through tissues. Exotoxins of gram-positive organisms impart virulence through tissue damage. Bacteria have multiple mechanisms for exchanging genetic material that affords selective growth advantages. When the number of bacterial organisms increases, they sense this (quorum sensing) and turn on virulence genes. Organisms such as Staphylococcus aureus can express superantigens that non-selectively stimulate many T cell clones, leading to unregulated cytokine release and toxic shock.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infectious Disease",
+    "keyPoints": [
+      "Microbes form biofilms of sticky polysaccharide goo that adheres particularly well to artificial surfaces such as catheters.",
+      "The biofilm helps isolate the organisms from inflammatory cells and limit the penetration of antibiotics.",
+      "Bacterial enzymes, such as the hyaluronidases and streptokinases of streptococcal organisms, promote spread through tissues."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4908",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "nerve",
+  "topicName": "Nerve",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If refractory period of nerve is 1/2500th of a second, what can be the maximum frequency of excitation of the nerve?",
+  "options": [
+    "100 times/sec",
+    "250 times/sec",
+    "2000 times/sec",
+    "2500 times/sec"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Refractory period is that time period after the first stimulus during which the nerve is \"refractory\" to another stimulus. Hence, maximum frequency of excitation can be 2500 times in a second, as each next stimulus can excite the nerve if applied immediately at the end of the refractory period (1/2500th of a second).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nerve",
+    "keyPoints": [
+      "Refractory period is that time period after the first stimulus during which the nerve is \"refractory\" to another stimulus.",
+      "Hence, maximum frequency of excitation can be 2500 times in a second, as each next stimulus can excite the nerve if applied immediately at the end of the refractory period (1/2500th of a second)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

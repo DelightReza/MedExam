@@ -2,37 +2,36 @@
   "qid": "MedMCQID_PATHOLOGY_0086",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Malignant peripheral nerve sheath tumour showing which of the following differentiation is termed as \"Triton tumour\"?",
+  "stem": "Carbamazepine has been utilized to successfully diminish attacks in trigeminal neuralgia. During this therapy, which of the following is indicated?",
   "options": [
-    "Glandular",
-    "Rhabdomyoblastic",
-    "Cailaginous",
-    "Osseous"
+    "Clinical observation only",
+    "Clinical observation and complete blood and platelet counts prior to and at frequent intervals during therapy",
+    "No monitoring",
+    "Complete blood investigation, only if adverse symptoms arise"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "An interesting phenomenon observed in malignant peripheral nerve sheath tumour (MPNST) is described as \"divergent differentiation.\" This term refers to the presence of focal areas that exhibit other lines of differentiation, including glandular, cailaginous, osseous (bone), or rhabdomyoblastic (striated muscle) morphology. MPNST exhibiting the rhabdomyoblastic differentiation is referred to as Triton tumour. Most MPNSTs (approximately 85%) are high-grade tumors. Most are associated with larger peripheral nerves in the chest, abdomen, pelvis, neck, or limb-girdle. Typical cases show a fasciculated arrangement of spindle shaped tumour cells.",
+  "explanationSummary": "Aplastic anemia and leucopenia are rare complications of carbamazepine therapy. So, the patients receiving carbamazepine must have periodic hematological laboratory investigations.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "MPNST exhibiting the rhabdomyoblastic differentiation is referred to as Triton tumour.",
-      "Most MPNSTs (approximately 85%) are high-grade tumors.",
-      "Most are associated with larger peripheral nerves in the chest, abdomen, pelvis, neck, or limb-girdle."
+      "Aplastic anemia and leucopenia are rare complications of carbamazepine therapy.",
+      "So, the patients receiving carbamazepine must have periodic hematological laboratory investigations."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

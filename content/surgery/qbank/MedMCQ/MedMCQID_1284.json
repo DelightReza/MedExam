@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1284",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "DNA sequencing by the Sanger method takes advantage of which propey of DNA synthesis to generate a sequencing ladder?",
+  "options": [
+    "Addition of nucleotides requires a free OH group on the 3' end of the DNA strand",
+    "DNA has a free 5' phosphoryl group",
+    "DNA polymerase has proofreading capabilities",
+    "Nucleotides are linked by phosphodiester bonds"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Addition of nucleotides requires a free OH group on the 3' end of the DNA strand The Sanger method of DNA sequencing is also known as chain termination sequencing. In this method, DNA strands are synthesized in the presence of a low concentration of dideoxynucleosides (ddNTPs) in addition to deoxynucleosides (dNTPs). Incorporation of a dNTP allows synthesis to continue as there is a free 3'-OH group for addition of the next nucleotide. Incorporation of a ddNTP terminates synthesis of the DNA strand as there is no free 3-OH group for addition of the next nucleotide. In Sanger sequencing, four reactions (A, C, T, and G) are run, each containing the appropriate ddNTP.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Addition of nucleotides requires a free OH group on the 3' end of the DNA strand The Sanger method of DNA sequencing is also known as chain termination sequencing.",
+      "In this method, DNA strands are synthesized in the presence of a low concentration of dideoxynucleosides (ddNTPs) in addition to deoxynucleosides (dNTPs).",
+      "Incorporation of a dNTP allows synthesis to continue as there is a free 3'-OH group for addition of the next nucleotide."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

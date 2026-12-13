@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3253",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_1",
+  "topicName": "Respiratory System Pa 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The volume/capacity that can be measured by Hutchison's spirometer is:",
+  "options": [
+    "Residual volume",
+    "Expiratory reserve volume",
+    "Functional residual capacity",
+    "Total lung capacity"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The volume that remains in the lung even after maximum forceful expiration is residual volume (RV). Since it does not come out into the spirometer, it can not be measured by the conventional spirometry (performed on Hutchison's spirometer). Any capacity that includes RV therefore can not be detected by spirometry. Thus, FRC (ERV + RV) and TLC (TV + IRV + ERV + RV) can not measured directly by spirometry. Hence, the answer is ERV, which can be measured directly by spirometry.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 1",
+    "keyPoints": [
+      "The volume that remains in the lung even after maximum forceful expiration is residual volume (RV).",
+      "Since it does not come out into the spirometer, it can not be measured by the conventional spirometry (performed on Hutchison's spirometer).",
+      "Any capacity that includes RV therefore can not be detected by spirometry."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

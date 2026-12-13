@@ -2,37 +2,36 @@
   "qid": "MedMCQID_ENT_0026",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ent_high_yield",
   "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "female patient came with right side hearing loss, better heard in a noisy environment,Audiogram shown with about 30-40 dB gap between AC-BC of right & left ear. Rinne's test negative, Weber's test centralised. Which of the following condition shown?",
+  "stem": "In Dysphonia plica ventricularis, sound is produced by -",
   "options": [
-    "Meniere's disease",
-    "stapedial otosclerosis",
-    "Presbycusis",
-    "Vestibular schwannoma"
+    "False vocal cords",
+    "True vocal cords",
+    "Ventricle of larynx",
+    "Tongue"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer-B- stapedial otosclerosisIn otosclerosis the normal dense endochondral layer of the bony otic capsule gets replaced by irregularly laid spongy bone. Most common site is fissula ante fenestram (anterior tothe oval window)Age group affected is 20-45 years (maximum between 20-30 years). Male:female ratio is 1:2.meniere's disease i.e Endolymphatic hydrops leads to SNHL and not conductive hearing loss.Tuning ForkTests in Otosclerosis: Rinnes test-negative ,Weber's test-lateralized to ear with greater conductive loss.",
+  "explanationSummary": "In dysphonia plica ventricularis voice is produced by false vocal cords (ventricular folds).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ent High-Yield",
     "keyPoints": [
-      "Answer-B- stapedial otosclerosisIn otosclerosis the normal dense endochondral layer of the bony otic capsule gets replaced by irregularly laid spongy bone.",
-      "Most common site is fissula ante fenestram (anterior tothe oval window)Age group affected is 20-45 years (maximum between 20-30 years)."
+      "In dysphonia plica ventricularis voice is produced by false vocal cords (ventricular folds)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OBGYN_0166",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
+  "topicId": "diagnosis_in_obstetrics",
+  "topicName": "Diagnosis in obstetrics",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Infertility issues with leiomyoma can be addressed by",
+  "stem": "Biochemical analytes measured in the triple test are all the following Except",
   "options": [
-    "Combined oral contraceptive pills",
-    "DMPA",
-    "GnRH agonist",
-    "Ulipristal"
+    "hCG",
+    "AFP",
+    "Unconjugated estriol",
+    "Inhibin A"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "GnRH agonist treatment is approved for treating infertility associated with fibroid uterus.",
+  "explanationSummary": "Second-Trimester ScreeningPregnancies with fetal Down syndrome are characterized by lower maternal serum AFP levels--approximately 0.7 MoM, higher hCG levels--approximately 2.0 MoM, and lower unconjugated estriol levels--approximately 0.8 MoM. This triple test can detect 61 to 70 percent of Down syndrome.Levels of all three markers are decreased in the setting of trisomy 18.Ref: William&;s Obstetrics; 24th edition; Chapter 14",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "Diagnosis in obstetrics",
     "keyPoints": [
-      "GnRH agonist treatment is approved for treating infertility associated with fibroid uterus."
+      "This triple test can detect 61 to 70 percent of Down syndrome.Levels of all three markers are decreased in the setting of trisomy 18.Ref: William&;s Obstetrics; 24th edition; Chapter 14"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

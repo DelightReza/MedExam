@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1120",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "nuclear_medicine",
+  "topicName": "Nuclear Medicine",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fluorodeoxyglucose-positron emission tomography (FDG-PET) does not detect which of the following?",
+  "options": [
+    "Typical carcinoid",
+    "Atypical carcinoid",
+    "Small cell neuroendocrine tumor",
+    "Large cell neuroendocrine tumor"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Tumors which have low metabolic rate is negative on FDG-PET.Examples of low metabolic tumors are:1. Bronchoalveolar carcinoma2. Carcinoid tumors.But the question had both typical and atypical carcinoid.Typical carcinoid has less number of mitosis than atypical carcinoid, hence, it has less metabolic rate than atypical carcinoid. So, typical carcinoid is the answer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nuclear Medicine",
+    "keyPoints": [
+      "Tumors which have low metabolic rate is negative on FDG-PET.Examples of low metabolic tumors are:1.",
+      "Bronchoalveolar carcinoma2.",
+      "So, typical carcinoid is the answer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

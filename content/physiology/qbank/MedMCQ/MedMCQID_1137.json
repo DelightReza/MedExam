@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1137",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "fmge_2019",
+  "topicName": "FMGE 2019",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "NaCl sympo is present in which pa of the nephron?",
+  "options": [
+    "PCT",
+    "Loop of Henle",
+    "DCT",
+    "Collecting duct"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In DCT: - The sympoer is NCC (Na+-Cl- cotranspoer) In the PCT, the apical membrane has Na+/H+-antipoer, which couples H+ secretion with the Na+ movement across the apical membrane. In the TAL of loop of Henle: - The sympoer NKCC moves 1 Na+, 1 K+, 2 Cl- through the apical membrane into the cell. In the late distal tubule and collecting duct: - Na+ diffuses across the apical membrane through the epithelial Na+ channel (ENaC).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "FMGE 2019",
+    "keyPoints": [
+      "In DCT: - The sympoer is NCC (Na+-Cl- cotranspoer) In the PCT, the apical membrane has Na+/H+-antipoer, which couples H+ secretion with the Na+ movement across the apical membrane.",
+      "In the TAL of loop of Henle: - The sympoer NKCC moves 1 Na+, 1 K+, 2 Cl- through the apical membrane into the cell.",
+      "In the late distal tubule and collecting duct: - Na+ diffuses across the apical membrane through the epithelial Na+ channel (ENaC)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0038",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Prolonged administration of streptomycin may result in damage to the:",
+  "stem": "There was an outbreak of MRSA in the hospital and it was found that a nurse of NICU had MRSA colonisation of anterior nares. What is the best treatment?",
   "options": [
-    "Optic nerve",
-    "Facial nerve",
-    "Auditory nerve",
-    "Trigeminal nerve"
+    "Topical bacitracin",
+    "Oral Vancomycin",
+    "Inhaled colistin",
+    "IV cefazolin"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Streptomycin (antitubercular) causes vestibular damage on prolonged use. Adverse effects This class of drugs is notorious for their adverse effects like ototoxicity and nephrotoxicity. About 1/5th patients given streptomycin 1 gm BD i.m. experience vestibular disturbances although auditory disturbances are less common. Streptomycin has the lowest nephrotoxicity among aminoglycosides; probably because it is not concentrated in the renal cortex. Reference: Essentials of Medical Pharmacology Eighth Edition KD TRIPATHI page no 94,798",
+  "explanationSummary": "Topical bacitracinMRSA (methicillin-resistant Staphylococcus aureus) infection is a life-threatening bacterial infection caused by Staphylococcus aureus that is resistant to the antibiotic methicillin. Severe cases usually require hospitalization for treatment.MRSA infections are usually treated with systemic antibiotics, either orally or intravenously.Topical bacitracin in combination with neomycin and polymyxin B might be added to the therapy.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Streptomycin (antitubercular) causes vestibular damage on prolonged use.",
-      "Adverse effects This class of drugs is notorious for their adverse effects like ototoxicity and nephrotoxicity.",
-      "About 1/5th patients given streptomycin 1 gm BD i.m."
+      "Key answer: Topical bacitracin"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

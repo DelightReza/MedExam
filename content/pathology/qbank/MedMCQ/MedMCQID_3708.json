@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3708",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "In a patient with acute leukemia, immunophenotype pattern is CD 19+ve, CD 10+ve. CD33+ve and CD 13+ve. He may probably have which of the following type of leukemia?",
+  "options": [
+    "Biphenotypic leukemia",
+    "ALL",
+    "AML-M1",
+    "AML-M3"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Based on the immunophenotype pattern the leukemic cells are expressing both myeloid (CD13, 33) and B lineage antigens (CD10,19). As a result the most likely diagnosis is biphenotypic leukemia. Biphenotypic leukemia is the most common type of mixed phenotype acute leukemia, that contain a morphologically homogenous population of poorly differentiated blasts that uniformly express a mixture of lymphoid (B and/or T cell) associated and myeloid associated antigens. Immunophenotyping pattern found in various leukocytes: Antigen Cell lineage associated with CD1- CD8 T cell CD 10,19,20 to 23 B cell CD 13 to 15, 33 Monocyte, macrophage CD 16, 56 NK cell CD 34 Stem cell and progenitor cell CD 30 Activation markers CD 45 All leukocytes REf: Childhood Leukemias edited by Ching-Hon Pui page 36.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Based on the immunophenotype pattern the leukemic cells are expressing both myeloid (CD13, 33) and B lineage antigens (CD10,19).",
+      "As a result the most likely diagnosis is biphenotypic leukemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

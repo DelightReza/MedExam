@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0223",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals in Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is false about CT?",
+  "options": [
+    "Imaging modality of first choice for suspected acute subarachnoid hemorrhage.",
+    "Best for diagnosing Soft tissue pathology",
+    "Investigation of choice for skull trauma",
+    "Calcification is better visualized on CT than on MRI"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CT imaging of acute head trauma is performed to detect treatable lesions before secondary neurologic damage occurs. CT is highly accurate for the detection of acute intra and extra-axial hemorrhage, as well as skull, temporal bone, facial, and orbital fractures.CT is considered the gold standard for detecting calcification. In MRI, calcification appears with various signal intensities on conventional spin echo (SE) T1 or T2 weighted images, which makes it difficult to identify definitively as calcium.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals in Radiology",
+    "keyPoints": [
+      "CT imaging of acute head trauma is performed to detect treatable lesions before secondary neurologic damage occurs.",
+      "In MRI, calcification appears with various signal intensities on conventional spin echo (SE) T1 or T2 weighted images, which makes it difficult to identify definitively as calcium."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

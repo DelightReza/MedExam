@@ -2,35 +2,32 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0107",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "About retinitis pigmentosa all are true, EXCEPT:",
+  "stem": "Homonymous hemianopsia is associated with lesion at",
   "options": [
-    "Night blindness",
-    "Waxy disc",
-    "Early loss of central vision",
-    "Attenuation of retinal vessels is seen"
+    "Visual cortex",
+    "Optic radiation",
+    "Optic tract",
+    "Optic chiasma"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In retinitis pigmentosa rods are involved first followed by cones. As the disease progresses there is loss of night vision and peripheral field of vision. Only in the later stages of the disese there is loss of central vision. Retinitis Pigmentosa is a group of hereditary retinal degenerative disorder characterized by progressive dysfunction of photoreceptors, associated with progressive cell loss and atrophy of several retinal layers. Hallmark symptoms are: night blindness, progressive loss of peripheral field of vision and coalescing ring scotomas. Characteristic fundoscopic findings are: attenuated retinal aerioles, waxy pale optic disc, mottling of retinal pigment epithelium, and peripheral retinal pigment clumping (bone spicule formation). ERG shows reduced/absent retinal function. EOG lacks usual light rise.",
+  "explanationSummary": "(C) Optic tract > It is difficult to localize a postchiasmal lesion accurately, because injury anywhere in the optic tract, lateral geniculate body, optic radiations, or visual cortex can produce a homonymous hemianopia, i.e., a temporal hemifield defect in the contralateral eye and a matching nasal hemifield defect in the ipsilateral eye",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "In retinitis pigmentosa rods are involved first followed by cones.",
-      "As the disease progresses there is loss of night vision and peripheral field of vision.",
-      "Only in the later stages of the disese there is loss of central vision."
+      "Key answer: Optic tract"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

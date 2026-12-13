@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1846",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is true regarding the following two curves (Blue and red) overall?",
+  "options": [
+    "Mean = Median = Mode",
+    "Mean = Median, not equal to Mode",
+    "Mean = Mode, not equal to Median",
+    "Mean, Median and Mode are not equal"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The Red curve signifies the Normal distribution curve because it is bilaterally symmetrical, bell shaped. Hence, the Median=Mean=Mode. The blue curve can only be the curve of Mode as Mean and Median cannot have two peaks. Therefore, it is a BIMODAL distribution. Thus, Mean=Median, not equal to Mode Diseases showing bimodal distribution are Breast cancer & Hodgekin lymphoma.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "The Red curve signifies the Normal distribution curve because it is bilaterally symmetrical, bell shaped.",
+      "Hence, the Median=Mean=Mode.",
+      "The blue curve can only be the curve of Mode as Mean and Median cannot have two peaks."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

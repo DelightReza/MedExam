@@ -2,36 +2,36 @@
   "qid": "MedMCQID_ANATOMY_0095",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "anatomy_high_yield",
+  "topicName": "Anatomy High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Wrong statement regarding grey rami communicates is",
+  "stem": "Asseion - Distal pole of scaphoid goes to avascular necrosis after scaphoid fracture.Reason- Blood supply of scaphoid is from distal to proximal.",
   "options": [
-    "Connected to spinal nerve",
-    "Present medial to white rami communicantes",
-    "Carries pre-ganglionic fibres",
-    "Fibres are non-myelinated"
+    "Asseion is true but reason is false",
+    "Both asseion reason are true and reason explains asseion",
+    "Both asseion and reason are false",
+    "Reason is true but asseion is false"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Gray ramus means - Non myelinated fibers, so answer can be picked up easily as all pre-ganglionic fibers are Myelinated - white ramus Lateral horn cell gives sympathetic Neuron fibers which passes through ventral root of the spinal cord & enters spinal Nerve; passes through distal white ramus & enter Splanchnic N & then synapse in preveebral ganglion which controls the effectors sending post- ganglionic Nerves to viscera (eg. If sent to stomach, it decreases the peristalsis of stomach &| ses stomach distension). Lateral Horn cell sends fibers through ventral root of spinal cord |enter Spinal N - enter sympathetic chain & synapses here (distal white ramus), which gives - Post ganglionic fiber (non-Myelinated, hence gray ramus) - reenter spinal N - go & supply sweat glands in the skin. Gray Ramus is proximal & medial to distal white ramus.",
+  "explanationSummary": "Reason is true but asseion is falseThe main blood supply to the scaphoid enters through the non-aicular dorsal ridge at the waist of the bone and the volar tubercle at the distal aspect of the bone.A dorsal branch of the radial aery accounts for 80% of the blood supply of the scaphoid.A separate volar aerial branch to the scaphoid enters the tubercle and accounts for 20-30% of the scaphoid's blood supply, mainly to the distal poion.The proximal pole of the scaphoid relies entirely on intramedullary blood flow.The unusual retrograde nature of the scaphoid's blood supply renders it especially prone to non-union and proximal pole avascular necrosis",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Anatomy High-Yield",
     "keyPoints": [
-      "If sent to stomach, it decreases the peristalsis of stomach &| ses stomach distension).",
-      "Gray Ramus is proximal & medial to distal white ramus."
+      "Key answer: Reason is true but asseion is false"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_2889",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "fluid_electrolyte",
+  "topicName": "Fluid & Electrolyte",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-year-old patient's pH- 7.05, HCO3=5 PCO2=12, BE=30 mEq/L. How much sodium bicarbonate to be given in first hour?",
+  "options": [
+    "100",
+    "150",
+    "250",
+    "500 mL/hours"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "100Bicarbonate deficit can be calculated as follows:1st method by formula:HCO3- deficit=0.5xbody weight in kgx(24-HCO3- )Half of the calculated deficit should be administered within the first 3-4 hours to avoid overcorrection and volume overload.2nd method: In general, severe acidosis (pH<7.10) warrants the IV administration of 50-100 mEq of NaHCO3 , over 30-45 min, during the initial 1-2 hours of therapy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fluid & Electrolyte",
+    "keyPoints": [
+      "Key answer: 100"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

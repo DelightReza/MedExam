@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4856",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True about DNA supercoiling is all excepta) Underwinding results in negative superhelical density & supercoilingb) Superhelical density depends on length of DNAc) Underwinding strain is normally accommodated by strand separationd) Topoisomerase II change linking number in increments of 2e) Most cellular DNA is underwound",
+  "options": [
+    "a",
+    "c",
+    "bc",
+    "ad"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Closed circular (B form) DNA with one turn of double helix per 10.5 bp (base pair) is relaxed. An 84 bp segment of a circular DNA in the relaxed state would contain 8 double helical turns or 1 for every 10.5 bp. If one of these turns were removed, there would be 84 bp/7 = 12 bp/turn rather than 10.5 bp/turn in B-DNA. This would result in a thermodynamically strained DNA. So, the strain is a result of the unwinding of DNA double helix in the closed circle. This strain introduced by underwinding is generally accommodated by supercoiling rather than strand separation because coiling the axis of DNA usually requires less energy than breaking the hydrogen bonds. So, supercoiling is a result of underwinding. However, underwinding represent a form of stored energy and makes separation of DNA strands easier.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Closed circular (B form) DNA with one turn of double helix per 10.5 bp (base pair) is relaxed.",
+      "An 84 bp segment of a circular DNA in the relaxed state would contain 8 double helical turns or 1 for every 10.5 bp.",
+      "If one of these turns were removed, there would be 84 bp/7 = 12 bp/turn rather than 10.5 bp/turn in B-DNA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

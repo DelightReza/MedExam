@@ -2,35 +2,38 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0079",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "tumors",
+  "topicName": "Tumors",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A young patient presented with sudden painless loss of vision with systolic murmur over chest, ocular examination reveals - cherry red spot in macula with clear AC, with perception of light, diagnosis:",
+  "stem": "The most commonly seen primary orbital tumour in children is",
   "options": [
-    "Central retinal aery occlusion",
-    "Central retinal vein occlusion",
-    "Macular choroiditis with infective endocarditis",
-    "Central serous retinopathy"
+    "Optic nerve sheath meningioma",
+    "Retinoblastoma",
+    "Rhabdomyosarcoma",
+    "Glioma of optic nerve"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "A i.e. Central retinal aery occlusion All the above can lead to sudden painless loss of vision, but Cherry-Red Spot is seen only in CRAO Sudden Painful Painless * Acute * Macular edema congestive * CRAO Q (central retinal aery (angle occlusion) closure) * CRVO Q (central retinal vein occlusion) glaucoma Q * Central serous retinopathy * Acute * Retinal detachment Q iridocyclitis * Exudative Age Related Macular (uveitis) Q Degeneration (ARMD) * Chemical & * Vitreous & retinal haemorrhage (eg mechanical Eale's disease) Q injury to * Optic neuritis Q eyeball * Methyl alcohol amblyopia * Subluxation or dislocation of lens Gradual Painful Painless * Corneal * Progressive pterygium ulceration * Corneal dystrophy * Chronic * Corneal degeneration simple * Cataract Q (developmental & senile) glaucoma * Chorioretinal degeneration * Chronic * Dry typ…",
+  "explanationSummary": "Rhabdomyosarcoma It is a highly malignant tumour of the orbit arising from the extraocular muscles. It is the most common primary orbital tumour among children, usually occurring below the age of 15 years (90%). Clinical features: It classically presents as rapidly progressive proptosis of sudden onset in a child of 7-8 years. Massive proptosis due to rhabdomyosarcoma located in the superonasal quadrant (mimmicking acute inflammatory process). The clinical presentation mimics an inflammatory process. The tumour commonly involves the superionasal quadrant; but may invade any pa of the orbit. Ref:- A K KHURANA; pg num:-394",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Tumors",
     "keyPoints": [
-      "Key answer: Central retinal aery occlusion"
+      "Rhabdomyosarcoma It is a highly malignant tumour of the orbit arising from the extraocular muscles.",
+      "It is the most common primary orbital tumour among children, usually occurring below the age of 15 years (90%).",
+      "Clinical features: It classically presents as rapidly progressive proptosis of sudden onset in a child of 7-8 years."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

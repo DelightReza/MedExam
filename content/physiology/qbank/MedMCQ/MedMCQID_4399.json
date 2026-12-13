@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4399",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "nervous_system",
+  "topicName": "Nervous System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A gardener was accidentally poisoned by a weed killer that inhibits acetylcholinesterase. Which of the following alterations in neurochemical transmission at brain cholinergic synapses is the most likely result of this poisoning?",
+  "options": [
+    "Blockade of cholinergic receptors",
+    "A pileup of choline outside the cholinergic neuron (in the synaptic cleft)",
+    "A pileup of acetylcholine outside the cholinergic neuron (in the synaptic cleft)",
+    "Up-regulation of postsynaptic cholinergic receptors"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A pileup of acetylcholine outside the cholinergic neuron (in the synaptic cleft)Acetylcholinesterase is the enzyme that breaks acetylcholine down into acetate and choline. The acetate diffuses away, and choline is taken back up into the presynaptic nerve terminal for the synthesis of more ACh. Blocking the function of acetylcholinesterase would prevent the breakdown of ACh, which would accumulate in the cleft because there is no uptake mechanism for ACh and it diffuses away more slowly than acetate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nervous System",
+    "keyPoints": [
+      "A pileup of acetylcholine outside the cholinergic neuron (in the synaptic cleft)Acetylcholinesterase is the enzyme that breaks acetylcholine down into acetate and choline.",
+      "The acetate diffuses away, and choline is taken back up into the presynaptic nerve terminal for the synthesis of more ACh."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

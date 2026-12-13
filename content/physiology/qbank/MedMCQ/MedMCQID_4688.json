@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4688",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Across the cell membrane of a skeletal muscle cell in the resting state with a non-electrogenic pump",
+  "options": [
+    "Both sodium and potassium are in electrochemical equilibrium",
+    "The rate of sodium influx is equal to the rate of potassium efflux",
+    "The rate of sodium influx is much less than the rate of potassium efflux",
+    "The rate of sodium influx is much greater than the rate of potassium efflux"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Only if the membrane potential (MP) is at the value of electrochemical equilibrium for sodium (around +60 mv) is there no net movement of sodium across the cell membrane; only at electrochemical equilibrium for potassium (around -100 mv) is there no net movement of potassium. For all MP values between +60 and -100 there is an influx of sodium and an efflux of potassium. When the pump is non-electrogenic (does not contribute to the MP), the resting MP occurs at that value at which the rate of sodium influx equals the rate of potassium efflux. If the membrane is equally permeable to both sodium and potassium, then the resting MP will be about midway between +60 and -100 mv.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "For all MP values between +60 and -100 there is an influx of sodium and an efflux of potassium.",
+      "When the pump is non-electrogenic (does not contribute to the MP), the resting MP occurs at that value at which the rate of sodium influx equals the rate of potassium efflux.",
+      "If the membrane is equally permeable to both sodium and potassium, then the resting MP will be about midway between +60 and -100 mv."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

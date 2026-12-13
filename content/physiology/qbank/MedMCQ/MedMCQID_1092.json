@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1092",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "renal_physiology",
+  "topicName": "Renal physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The tubuloglomerular feedback is mediated by",
+  "options": [
+    "Sensing of Na+ concentration in the macula densa",
+    "Sensing of Cl+ concentration in macula densa",
+    "Sensing NaCl concentration in the macula densa",
+    "Opening up of voltage gated Na+ channels in afferent aeriole"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Signals from the renal tubule in each nephron feedback to affect filtration in its glomerulus. As the rate of flow through the ascending limb of the loop of Henle and first pa of the distal tubule increases, glomerular filtration in the same nephron decreases, and, conversely, a decrease in flow increases the GFR. This process, which is called tubuloglomerular feedback, tends to maintain the constancy of the load delivered to the distal tubule. The sensor for this response is the macula densa. The amount of fluid entering the distal tubule at the end of the thick ascending limb of the loop of Henle depends on the amount of Na+ and Cl- in it. The Na+ and Cl- enter the macula densa cells the Na-K-2Cl cotranspoer in their apical membranes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Renal physiology",
+    "keyPoints": [
+      "Signals from the renal tubule in each nephron feedback to affect filtration in its glomerulus.",
+      "This process, which is called tubuloglomerular feedback, tends to maintain the constancy of the load delivered to the distal tubule.",
+      "The sensor for this response is the macula densa."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

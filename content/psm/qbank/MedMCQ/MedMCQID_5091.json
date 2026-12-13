@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5091",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ELISA is performed on a population with low prevalence. What would be the result of performing double screening ELISA tests?",
+  "options": [
+    "Increased sensitivity and positive predictive value",
+    "Increased sensitivity and negative predictive value",
+    "Increased specificity and positive predictive value",
+    "Increased specificity and negative predictive value"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ELISA is an extremely good screening test with a high sensitivity of over 99.5% but low specificity. The specificity of the technique is increased by carrying out ELISA tests in a row using different HIV marker. Predictive value depends on sensitivity, specificity and the positive predictive value. Thus double ELISA increases the specificity and the positive predictive value. Ref:A.P.I Textbook of Medicine, 6th Edition, Page 135",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "ELISA is an extremely good screening test with a high sensitivity of over 99.5% but low specificity.",
+      "The specificity of the technique is increased by carrying out ELISA tests in a row using different HIV marker.",
+      "Predictive value depends on sensitivity, specificity and the positive predictive value."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

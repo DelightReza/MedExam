@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2895",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study was conducted to test if use of herbal tea played any role in prevention of common cold. Data was collected on the number of people who developed cold and those who did not develop cold and this data was tabulated in relation to whether they consumed Herbal tea or not. Herbal tea Consumed Not consumed Had cold 12 23 Did not have a cold 34 38 In order to study this above given test, which of the following analytical test can be used?",
+  "options": [
+    "'Z' test",
+    "Chi square test",
+    "Student -1 test (paired)",
+    "Student -1 test (unpaired)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "According to the question, the data that has to assessed is the nominal data which has been arranged in qualified categories and thus by using a non-parametric test, the Chi square test is used for the analytical study of the test. The student t-test (unpaired and paired t test) and the 'z' test are parametric tests that are used to test hypothesis for quantitative data (not qualitative data) Ref: Park's Texbook of Preventive and Social Medicine 19th edition; pages 705; High Yield Biostatistics by Anthony N. Glaser 2nd Edition, Pages 46 - 47; Methods in Biostatistics By Mahajan6th Edition, Pages 168 - 185",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Glaser 2nd Edition, Pages 46 - 47; Methods in Biostatistics By Mahajan6th Edition, Pages 168 - 185"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

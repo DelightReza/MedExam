@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANATOMY_5383",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "brain",
+  "topicName": "Brain",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 58 year old male who is a known case of diabetes mellitus , hypeensionn and hypercholesterolemis presented with loss of sensation below the level of the umbilicus. There is no motor loss. His bowel and bladder function is intact. MRI scan revealed spinal infarction affecting the posterior white columns in the tenth thoracic segment of the spinal cord. Which of the following sensations would be intact in this patient.",
+  "options": [
+    "Position sense",
+    "Pain",
+    "Touch",
+    "Vibration"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The dorsal column/posterior white column doesnt carry the pain sensation, hence it would be intact. The pain and temperature sensations are carried by the lateral spinothalamic tract. Pathway Dorsal Column Anterior spinothalamic tract Lateral spinothalamic tract Receptor Meissner corpuscles, pacinian corpuscles, muscle spiindles, golgi tendon organs Free nerve endings Free nerve endings First order neurons First order neurons from the receptors enter spinal cord for the dorsal root > ascend ipsilsterally as fasciculus gracilis and fasciculus cuneatus > synapse in nucleus gracilic and nucleus cuneatus in medulla > First order neurons from the dorsal root ganglion ascend for a few segments and synapse with the cells in the posterior gray column> -do- Second order neurons Second order neurons from nucleus gracilis and nucleus cuneatus contin…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Brain",
+    "keyPoints": [
+      "The dorsal column/posterior white column doesnt carry the pain sensation, hence it would be intact.",
+      "The pain and temperature sensations are carried by the lateral spinothalamic tract."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

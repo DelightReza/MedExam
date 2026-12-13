@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6581",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Percentiles divides the data into _____ equal pas",
+  "options": [
+    "100",
+    "50",
+    "10",
+    "25"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A percentile (or a centile) is a measure used in statistics indicating the value below which a given percentage of observations in a group of observations falls. There is no standard definition of percentile,. however all definitions yield similar results when the number of observations is very large and the probability distribution is continuous. In the limit, as the sample size approaches infinity, the 100pth percentile (0<p<1) approximates the inverse of the cumulative distribution function (CDF) thus formed, evaluated at p, as p approximates the CDF. This can be seen as a consequence of the Glivenko-Cantelli theorem. Ref : https://en.m.wikipedia.org/wiki/Percentile",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "A percentile (or a centile) is a measure used in statistics indicating the value below which a given percentage of observations in a group of observations falls.",
+      "There is no standard definition of percentile,.",
+      "however all definitions yield similar results when the number of observations is very large and the probability distribution is continuous."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

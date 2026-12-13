@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PSM_0071",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Numerator in Perinatal moality is",
+  "stem": "The trivalent influenza vaccine contains all of the following strains except:",
   "options": [
-    "Post neonate death with weight 2.5 kg",
-    "Early neonatal with weight 1000 grams",
-    "Aboion of < 500 gram foetus",
-    "Still bih of fetus > 500 grams"
+    "H IN I",
+    "H3N2",
+    "H2N 1",
+    "Influenza B"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "- Perinatal perioda 28 weeks period of gestation till 7 days post delivery - Perinatal Deaths Still bihs Early Neonatal death - Cut- off / Indicators for perinatal moality: - Bihweighta > 1000 grams Period of Gestationa > 28 weeks Bih lengtha >35cms - Perinatal Moality Rate (PNMR) = x1000 ( LB = Live bih ; PND = Perinatal death) - PNMR in India= 23 per 1000 live bihs.",
+  "explanationSummary": "H2N 1Each seasonal influenza vaccine contains antigens representing three (trivalent vaccine) or four (quadrivalent vaccine) influenza virus strains: one influenza type A subtype H1 N1 virus strain, one influenza type A subtype H3N2 virus strain, and either one or two influenza type B virus strains.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Early neonatal with weight 1000 grams"
+      "Key answer: H2N 1"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

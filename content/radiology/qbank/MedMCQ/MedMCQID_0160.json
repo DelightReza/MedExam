@@ -2,35 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0160",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In . sided hemithorax on chest X-ray PA view what can be excluded:",
+  "stem": "An eight year old boy presents with back pain and mild fever. His plain X-ray of the dorsolumbar spine reveals a solitary collapsed dorsal vertebra with preserved disc spaces. There was no associated soft tissue shadow. The most likely diagnosis is -",
   "options": [
-    "CCF",
-    "TB",
-    "Pulmonary infarct",
-    "None of the above"
+    "Ewing's sarcoma",
+    "Tuberculosis",
+    "Histiocytosis",
+    "Metastasis"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "A i.e. CCF Congestive cardiac failure is a condition which presents with B/L changes in chest X RayQ - so it can be excluded by seeing U/L hemithorax on chest X Ray, if it is normal.;",
+  "explanationSummary": "Solitary collapsed vertebra (vertebra plana) with preserved disc spaces in a child suggests the diagnosis of Eosinophilic granuloma (a type of Histiocytosis).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "CCF Congestive cardiac failure is a condition which presents with B/L changes in chest X RayQ - so it can be excluded by seeing U/L hemithorax on chest X Ray, if it is normal.;"
+      "Solitary collapsed vertebra (vertebra plana) with preserved disc spaces in a child suggests the diagnosis of Eosinophilic granuloma (a type of Histiocytosis)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

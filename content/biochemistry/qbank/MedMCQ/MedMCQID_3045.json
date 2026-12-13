@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3045",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 23-year-old female patient presents to the emergency room (ER) with a feeling of being unable to catch her breath, light-headedness, and \"tingling\" of her fingers, toes, and around her mouth. This happens whenever she drives through a tunnel and that is what set off this episode. Which of the following arterial blood pH would be most consistent with her diagnosis?",
+  "options": [
+    "8.1",
+    "7.55",
+    "7.15",
+    "6.4"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The patient is having a panic attack (due to driving in tunnels) and is hyperventilating, causing an acute respiratory alkalosis. The loss of CO2 pushes the carbonic anhydrase reaction in the direction of CO2 production, reducing the proton concentration (and thereby raising the pH). The patient would lose consciousness with a more severe attack. A respiratory alkalosis is usually mild as compared to a metabolic alkalosis. For this reason, the pH increase is smaller (7.55 is more likely than a pH of 8.10, which could occur via a metabolic alkalosis). The other choices given, 7.15, 6.40, and 6.10, are all lower than physiologic pH (7.4) and would be considered acidosis, instead of alkalosis. An example of a metabolic alkalosis is hypokalemia, a reduction in normal potassium values.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "The patient is having a panic attack (due to driving in tunnels) and is hyperventilating, causing an acute respiratory alkalosis.",
+      "The loss of CO2 pushes the carbonic anhydrase reaction in the direction of CO2 production, reducing the proton concentration (and thereby raising the pH).",
+      "The patient would lose consciousness with a more severe attack."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

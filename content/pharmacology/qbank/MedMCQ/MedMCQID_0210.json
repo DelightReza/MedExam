@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0210",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "COX pathway is inhibited by :",
+  "options": [
+    "Aspirin",
+    "Indomethacin",
+    "Diclofenac",
+    "All of these"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Aspirin inhibits COX irreversibly by acetylating one of its serine residues; return of COX activity depends on synthesis of fresh enzyme. Other NSAIDS like indomethacin, diclofenac etc are competitive and reversible inhibitors of COX, return of activity depends on their dissociation from the enzyme which in turn is governed by the pharmacokinetic characteristics of the compound. Corticosteroids like betamethasone act by inhibiting phospholipase A2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Aspirin inhibits COX irreversibly by acetylating one of its serine residues; return of COX activity depends on synthesis of fresh enzyme.",
+      "Corticosteroids like betamethasone act by inhibiting phospholipase A2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

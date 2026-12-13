@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6826",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with normal renal function has received a daily maintenance dose of digoxin for 2 weeks, if the dosage is changed, the new steady state plasma digoxin concentration would be achieved in approximately",
+  "options": [
+    "2days",
+    "1 week",
+    "2 weeks",
+    "4 weeks"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The time required to establish a new steady-state plasma drug concentration when maintenance doses are changed is approximately four half-lives, the same amount of time required to establish the initial steadystate level. Because the half-life of digoxin is approximately 1.6 days, the time required to reach a new steady state is approximately 7 days. Digitoxin has a much longer half-life of approximately 7 days and the time required to reach steady state with digitoxin is approximately 4 weeks. The time required to reach steady state is independent of dose or dosage interval",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Because the half-life of digoxin is approximately 1.6 days, the time required to reach a new steady state is approximately 7 days.",
+      "Digitoxin has a much longer half-life of approximately 7 days and the time required to reach steady state with digitoxin is approximately 4 weeks.",
+      "The time required to reach steady state is independent of dose or dosage interval"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

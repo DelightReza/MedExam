@@ -2,35 +2,37 @@
   "qid": "MedMCQID_SURGERY_0182",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "rectum_and_anal_canal",
-  "topicName": "Rectum and anal canal",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In which of the following condition local excision in rectal carcinoma can not be done?",
+  "stem": "An obese 50-year-old woman undergoes a laparoscopic cholecystectomy. In the recovery room she is found to be hypotensive and tachycardic. Her arterial blood gases reveal a pH of 7.29, partial pressure of oxygen of 60 kPa, and partial pressure of CO2 of 54 kPa. The most likely cause of this woman's problem is",
   "options": [
-    "Within 10 cm of the dentate line",
-    "Lesion 2.7 cm",
-    "Involvement of <30% bowel circumference",
-    "T1 and T2 cancer with lymph node involvement"
+    "Acute pulmonary embolism",
+    "CO2 absorption from induced pneumoperitoneum",
+    "Alveolar hypoventilation",
+    "Pulmonary edema"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Suggested criteria for local excision in rectal cancer: Physical examination Imaging Histology Tumor <3 cm Tumor <30% of bowel circumference Tumor within 15 cm of dentate line Tumor freely mobile Tumor limited to submucosa (T1) No lymph node involvement (N0) Well to moderately differentiated Absence of lymphovascular invasion or perineural invasion No mucinous or signet cell component",
+  "explanationSummary": "Because of the ease with which carbon dioxide diffuses across the alveolar membranes, the PaCO2 is a highly reliable indicator of alveolar ventilation. In this postoperative patient with respiratory acidosis and hypoxemia, the hypercarbia is diagnostic of alveolar hypoventilation. Acute hypoxemia can occur with pulmonary embolism, pulmonary edema, and significant atelectasis, but in all those situations the CO2 partial pressures should be normal or reduced as the patient hyperventilates to improve oxygenation. The absorption of gas from the peritoneal cavity may affect transiently the PaCO2 , but should have no effect on oxygenation.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Rectum and anal canal",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "Key answer: T1 and T2 cancer with lymph node involvement"
+      "Because of the ease with which carbon dioxide diffuses across the alveolar membranes, the PaCO2 is a highly reliable indicator of alveolar ventilation.",
+      "In this postoperative patient with respiratory acidosis and hypoxemia, the hypercarbia is diagnostic of alveolar hypoventilation.",
+      "The absorption of gas from the peritoneal cavity may affect transiently the PaCO2 , but should have no effect on oxygenation."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

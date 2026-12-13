@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1175",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The following modes of ventilation may be used for weaning off patients from mechanical ventilation except:",
+  "options": [
+    "Controlled Mechanical ventilation (CMV)",
+    "Synchronized intermittent mandatory ventilation (SIMV).",
+    "Pressure suppo ventilation(PSV)",
+    "Assist-control ventilation (ACV)"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A i.e. Controlled mechanical ventilation Controlled mechanical ventilation (CMV) is best reserved for patients capable of little or no ventilatory effo. In this mode, VT and ventilatory rate are fixed (minute ventilation) regardless of patient effo, because patient can not breathe spontaneously. So this mode will pay no role in weaning a patient from mechanical ventilation, setling to limit inspiratory pressure guard against pulmonary barotraumaQ. In Assist control ventilation (ACV) by incorporating a pressure sensor in breathing circuit, the patients inspiratory effo can be used to trigger inspiration. The ventilator can be set for a fixed ventilatory rate, but each patient effo of sufficient magnitude will trigger the set VT (tidal volume).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Controlled mechanical ventilation Controlled mechanical ventilation (CMV) is best reserved for patients capable of little or no ventilatory effo.",
+      "In this mode, VT and ventilatory rate are fixed (minute ventilation) regardless of patient effo, because patient can not breathe spontaneously.",
+      "So this mode will pay no role in weaning a patient from mechanical ventilation, setling to limit inspiratory pressure guard against pulmonary barotraumaQ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

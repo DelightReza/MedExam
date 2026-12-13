@@ -2,36 +2,37 @@
   "qid": "MedMCQID_FORENSIC_0019",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
   "topicId": "forensic_high_yield",
   "topicName": "Forensic High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#DrugOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "A Patient is admitted with Insomnia, Agitation, Diarrhoea, Dilated pupils and Sweating, what is the type of poisoning?",
+  "stem": "A patient comes with pinpoint pupil, salivation, tremors, and red tears. Cholinesterase activity was 30% normal. Probable diagnosis is:",
   "options": [
-    "Heroin",
-    "Cocaine",
-    "Cannabis",
-    "Ecstasy"
+    "Opium",
+    "Organophosphate poisoning",
+    "Dhatura",
+    "Organochloride pesticide poisoning"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Heroin* Insomnia, Agitation,Diarrhea and Altered sensorium* There may be white froth from mouth, in PM examination * Methadone is the drug of Choice",
+  "explanationSummary": "Organophosphorus* These are characteristic features of anti-cholinesterase (organophosphate and carbamate) poisoning.* Features of Organophosphate poisoning: - Muscarinic symptoms: Pinpoint pupil, salivation, lacrimation, urination, defecation, gastrointestinal distress, vomiting, bronchospasm, bradycardia. - Nicotinic symptoms: Fasciculations and fibrillations of muscle, tachycardia, tachypnea. - CNS symptoms: Tremors, giddiness, ataxia, coma. - Red tears: Due to accumulation of porphyrin in the lacrimal glands",
   "distractorExclusions": [],
   "pearl": {
     "title": "Forensic High-Yield",
     "keyPoints": [
-      "Heroin* Insomnia, Agitation,Diarrhea and Altered sensorium* There may be white froth from mouth, in PM examination * Methadone is the drug of Choice"
+      "- Nicotinic symptoms: Fasciculations and fibrillations of muscle, tachycardia, tachypnea.",
+      "- CNS symptoms: Tremors, giddiness, ataxia, coma.",
+      "- Red tears: Due to accumulation of porphyrin in the lacrimal glands"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

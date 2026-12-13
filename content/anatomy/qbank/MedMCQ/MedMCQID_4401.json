@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_4401",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "other_topics_and_adverse_effects",
+  "topicName": "Other topics and Adverse effects",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An old man enters a hospital with myocardial infarction and severe ventricular arrithmia. The antiarrhythmic drug chosen has a narrow therapeutic window. The minimum toxic plasma concentration is 1.5 times a minimum therapeutic plasma concentration. Day half life is 6 hours. It is essential to maintaining the plasma concentration about the minimum therapeutic level to prevent possible lethal arrhythmia. Of the following the most appropriate dosing regimen would be",
+  "options": [
+    "Once a day",
+    "Twice a day",
+    "Four times a day",
+    "Constant intravenous infusion"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Ref-Katzung 10/e p40,43,44 When a drug is administered less frequently, it produces marked variation in the plasma concentrations. In this question the drug has a half life of 6 hours. If we repeat the dose at 6 hourly intervals, there will be 100% variation in the plasma concentration. More frequent dosing will minimize the variation between maximum and minimum plasma concentrations. As the margin of safety of this drug (given in the question) is very low (maximum tolerable concentration is only 1.5 times the effective concentration), constant i.v. infusion is the best route.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Other topics and Adverse effects",
+    "keyPoints": [
+      "Ref-Katzung 10/e p40,43,44 When a drug is administered less frequently, it produces marked variation in the plasma concentrations.",
+      "In this question the drug has a half life of 6 hours.",
+      "If we repeat the dose at 6 hourly intervals, there will be 100% variation in the plasma concentration."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

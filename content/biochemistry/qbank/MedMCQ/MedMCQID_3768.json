@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3768",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "fmge_2018",
+  "topicName": "FMGE 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Blood glucose levels cannot be augmented by mobilization of muscle glycogen due to lack of:",
+  "options": [
+    "G-6-P dehydrogenase",
+    "G-6-phosphatase",
+    "Aldolase",
+    "Glucokinase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In Glycogenolysis glucose-6-P is conveed to free glucose by enzyme glucose-6-Phosphatase (the same enzyme is used in gluconeogenesis-last step). This last step occurs only in the liver because this free glucose in the liver is used to maintain blood glucose levels. BUT this last step is not needed in muscles because directly glucose-6-P is entering glycolysis to provide energy to muscle cells for contraction. So glucose-6- Phosphatase is absent in muscles. Muscles lack the enzyme Glucose-6-phosphatase, that's why muscles cannot maintain blood glucose levels. Liver cells have this enzyme. And therefore liver can only maintain blood glucose.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "FMGE 2018",
+    "keyPoints": [
+      "In Glycogenolysis glucose-6-P is conveed to free glucose by enzyme glucose-6-Phosphatase (the same enzyme is used in gluconeogenesis-last step).",
+      "This last step occurs only in the liver because this free glucose in the liver is used to maintain blood glucose levels.",
+      "BUT this last step is not needed in muscles because directly glucose-6-P is entering glycolysis to provide energy to muscle cells for contraction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

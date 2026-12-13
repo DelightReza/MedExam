@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0429",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 3 year old male presents with a skin rash and epistaxis. He has had several, severe sinopulmonary infections. A careful history reveals that his maternal uncle died of bleeding complications following an emergency cholecystectomy. What additional findings are likely in this case?",
+  "options": [
+    "A CD4/CD8 ratio of < 1.5:1",
+    "Cerebellar ataxia",
+    "Elevated platelet count and high serum IgG, IgA, and IgE levels",
+    "Low platelet count and low serum IgM levels"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This clinical scenario is typical for Wiskott-Aldrich syndrome. This is a sex-linked recessive disorder presenting with the triad of thrombocytopenia, eczema, and recurrent sinopulmonary infections. Serum IgM levels are low but IgG, IgA, and IgE levels are increased. Patients have a defective response to polysaccharide antigens, which is due to a cytoskeletal defect in T cells that inhibits their binding to B cells. A CD4/CD8 ratio of < 1.5:1 is the pattern seen in AIDS due to selective tropism of the CD4+ T-helper cell population. Cerebellar ataxia is pa of the ataxia-telangiectasia syndrome. The ataxia develops between age 2 and 5. The defect is associated with a DNA repair enzyme deficiency. Elevated platelet count and increased serum levels of IgG, IgA, and IgE is not associated with a paicular syndrome.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "This clinical scenario is typical for Wiskott-Aldrich syndrome.",
+      "This is a sex-linked recessive disorder presenting with the triad of thrombocytopenia, eczema, and recurrent sinopulmonary infections.",
+      "Serum IgM levels are low but IgG, IgA, and IgE levels are increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

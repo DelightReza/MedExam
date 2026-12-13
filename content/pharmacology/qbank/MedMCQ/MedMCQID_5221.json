@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5221",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Low apparent volume of distribution (aVd) indicates:",
+  "options": [
+    "Drug is not extensively distributed in organs and tissues",
+    "Low bioavailability",
+    "Low T 1/2",
+    "Very low efficacy"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Drug is not extensively distributed in organs and tissuesVolume of distribution (Vd ) is defined as ratio of the amount of drug in the body and the plasma concentration of drug (Cp)Vd = Total dose administered to patient/Cp Volume of distribution can be determined by various factors:A. More plasma protein binding restricts drug to plasma, hence there will be less distribution to extravascular space and tissues (least Vd ).B. Polar compounds have slightly more volume of distribution (Vd :0.2L/kg)C. More tissue binding capacity or more lipid solubility will make drug to cross most of the membranes, including blood-brain barrier making volume of distribution more.D.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "More plasma protein binding restricts drug to plasma, hence there will be less distribution to extravascular space and tissues (least Vd ).B.",
+      "Polar compounds have slightly more volume of distribution (Vd :0.2L/kg)C.",
+      "More tissue binding capacity or more lipid solubility will make drug to cross most of the membranes, including blood-brain barrier making volume of distribution more.D."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

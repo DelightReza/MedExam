@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2506",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Loading drug of dose primarily depends on",
+  "options": [
+    "Volume of distribution",
+    "Clearance",
+    "Rate of administration",
+    "Half life"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Loading dose; This is a single or few quickly repeated doses given in the beginning to attain target concentration rapidly. Loading dose = Target Cp * V /F Cp - concentration, V - volume of distribution, F - oral bioavailability Thus, the loading dose is governed only by V and not by Clearance or t1/2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Loading dose; This is a single or few quickly repeated doses given in the beginning to attain target concentration rapidly.",
+      "Loading dose = Target Cp * V /F Cp - concentration, V - volume of distribution, F - oral bioavailability Thus, the loading dose is governed only by V and not by Clearance or t1/2"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

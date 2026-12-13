@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5550",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_n_s",
+  "topicName": "C.N.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 69-year-old woman being treated for dysrhythmias with quinidineFor the above patient on a specific medication, select the most likely side effects to occur.",
+  "options": [
+    "sensory loss",
+    "prolonged QT interval",
+    "Parkinsonism-like symptoms",
+    "action tremor"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The slowed repolarization can result in a prolonged QT interval. Life-threatening polymorphic ventricular tachycardias (torsades de pointes) can be provoked by quinidine. It is rarely used in modern practice. The increased refractory period accounts for the effect on tachycardia. Similar effects are seen with procainamide.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.N.S.",
+    "keyPoints": [
+      "The slowed repolarization can result in a prolonged QT interval.",
+      "Life-threatening polymorphic ventricular tachycardias (torsades de pointes) can be provoked by quinidine.",
+      "It is rarely used in modern practice."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2910",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statement is true regarding \"Cyanide\"?",
+  "options": [
+    "Only minimally inhibits the ETC because cytochrome oxidase is the terminal component of the chain",
+    "Inhibits mitochondrial respiration but energy production is unaffected",
+    "Also binds the copper of cytochrome oxidase",
+    "Bind to Fe+++ of cytochrome a3"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Cyanide reversibly binds to the ferric ion in cytochrome oxidase a3 within the mitochondria, effectively halting cellular respiration by blocking the reduction of oxygen to water. That is why methemoglobin is an effective antidote since it also has Fe+++.Respiration and energy production is the coupled process, so inhibition of one inhibits the other as well.Cu is an impoant pa of cytochrome oxidase, but cyanide does not bind it.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Cyanide reversibly binds to the ferric ion in cytochrome oxidase a3 within the mitochondria, effectively halting cellular respiration by blocking the reduction of oxygen to water."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

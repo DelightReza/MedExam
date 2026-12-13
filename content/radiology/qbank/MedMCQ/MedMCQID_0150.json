@@ -2,34 +2,33 @@
   "qid": "MedMCQID_RADIOLOGY_0150",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "genitourinary_radiology",
+  "topicName": "Genitourinary radiology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The sarcoma which has equal propensity for maxilla and mandible is:",
+  "stem": "Imaging modality employed in PI-RAD repoing scheme for prostate glands is all except:-",
   "options": [
-    "Fibrosarcoma",
-    "Osteosarcoma",
-    "Ewing’s sarcoma",
-    "Chondrosarcoma"
+    "MR spectroscopy",
+    "Dynamic contrast enhancement",
+    "Diffusion weighted MRI",
+    "T2W imaging"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Chondrosarcomas are unusual in the facial bones, accounting for about 10% of all cases. They occur in the mandible and maxilla with equal frequency. Maxillary lesions typically occur in the anterior region in areas where cartilaginous tissues may be present in the maxilla. Mandibular lesions occur in the coronoid process, condylar head and neck, and occasionally the symphyseal region. Oral radiology White and Pharaoh; 7th ed. Page no 440",
+  "explanationSummary": "PI-RADS is for prostate lesions based on multi-parametric MRI. It includes:- T2 weighted imaging for transitional zone of prostate - Diffusion weighted imaging/ADC score for peripheral zone of prostate- Dynamic contrast enhancement PI-RADS PI-RADS 1 = Very low (clinically significant cancer highly unlikely) PI-RADS 2 = Low (clinically significant cancer unlikely) PI-RADS 3 = Intermediate (clinically significant cancer equivocal) PI-RADS 4 = High (clinically significant cancer likely) PI-RADS 5 = Very high (clinically significant cancer highly likely)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Genitourinary radiology",
     "keyPoints": [
-      "Chondrosarcomas are unusual in the facial bones, accounting for about 10% of all cases.",
-      "They occur in the mandible and maxilla with equal frequency.",
-      "Maxillary lesions typically occur in the anterior region in areas where cartilaginous tissues may be present in the maxilla."
+      "PI-RADS is for prostate lesions based on multi-parametric MRI."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,36 +2,37 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0036",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All are drugs which lower IOP except",
+  "stem": "A patient is taking drugs for rheumatoid ahritis and has a history of cataract surgery 1 year back, the patient presented with sudden painless loss of vision, probable diagnosis is?",
   "options": [
-    "Clonidine",
-    "Mannitol",
-    "Dexamethasone",
-    "Acetazolamide"
+    "CME",
+    "Macularhole",
+    "Chloroquine toxicity",
+    "Chronic choroiditis"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Drugs which lower Intra Ocular presuure are : 1 CLONIDINE 2 MANNITOL Anti glaucoma drugs 3 ACETAZOLAMIDE But , DEXAMETHASONE is a topical steroid and raises the intra ocular pressure.",
+  "explanationSummary": "Patient of rheumatoid ahritis are given hydroxychloroquine which cause painless loss of vision due to bull's eye maculopathy characterized by a foveolar island of pigment surrounded by a depigmented zone of RPE atrophy, which is itself encircled by a hyperpigmented ring (A). There is moderate to severe reduction in VA (6/36-6/60). A more substantial macular lesion follows, with widespread RPE atrophy surrounding the fovea (B). Later retinal aerioles may become attenuated, and pigment clumps can form in the peripheral retina.(C)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Drugs which lower Intra Ocular presuure are : 1 CLONIDINE 2 MANNITOL Anti glaucoma drugs 3 ACETAZOLAMIDE But , DEXAMETHASONE is a topical steroid and raises the intra ocular pressure."
+      "There is moderate to severe reduction in VA (6/36-6/60).",
+      "A more substantial macular lesion follows, with widespread RPE atrophy surrounding the fovea (B).",
+      "Later retinal aerioles may become attenuated, and pigment clumps can form in the peripheral retina.(C)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

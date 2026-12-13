@@ -1,37 +1,35 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0207",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2015,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
-  "repeatTags": [
-    "AIIMS 2015"
-  ],
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The most likely cause of persistent snoring and mouth breathing in this child is:(AIIMS 2015)",
+  "stem": "Which radioisotope of Iodine is used in the treatment of hypehyroidism?",
   "options": [
-    "Tonsillar enlargement",
-    "Adenoid enlargement",
-    "Croup",
-    "Paranasal sinus polyp"
+    "I123",
+    "I125",
+    "I131",
+    "I132"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Adenoid enlargementLateral radiograph of neck shows soft tissue opacity in posterosuperior nasopharynx causing moderate narrowing of the nasopharyngeal airway. Similar appearance in adult is seen in nasopharyngeal neoplasms.",
+  "explanationSummary": "Iodine 131 when taken up by thyroid gland result in destruction of the trapping cell and cells in close proximity. Because thyroid gland has extremely high affinity for iodine compared to other tissues, radioactive iodine results in selective ablation of thyroid tissue. Ref: Diseases of the Thyroid in Childhood and Adolescence By Gerasimos E. Krassas, Volume 11, Page 172; Encyclopedia of Diagnostic Imaging By Albe L. Bae, Volume 1, Page 452; Iodine an Overview, Page 18.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Adenoid enlargementLateral radiograph of neck shows soft tissue opacity in posterosuperior nasopharynx causing moderate narrowing of the nasopharyngeal airway.",
-      "Similar appearance in adult is seen in nasopharyngeal neoplasms."
+      "Iodine 131 when taken up by thyroid gland result in destruction of the trapping cell and cells in close proximity.",
+      "Because thyroid gland has extremely high affinity for iodine compared to other tissues, radioactive iodine results in selective ablation of thyroid tissue.",
+      "Ref: Diseases of the Thyroid in Childhood and Adolescence By Gerasimos E."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5279",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "To initiate transcription RNA polymerase does not require which one of the following:",
+  "options": [
+    "Template (ds DNA)",
+    "Activated precursors (ATP, GTP, UTP, CTP)",
+    "Divalent metal ions (Mn2+, Mg2+)",
+    "Primer"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "DNA polymerase can only elongate existing polynucleotide chains, and thus requires a primer. RNA polymerase can initiate RNA synthesis de novo and hence does not require a primer. Ref: Molecular Biology of the Gene Watson, 2004, Page 376 ; Lippincott's Illustrated Q & A Review of Biochemistry by Michael A. Lieberman, Rick Ricer, 2009, Page 294",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "DNA polymerase can only elongate existing polynucleotide chains, and thus requires a primer.",
+      "RNA polymerase can initiate RNA synthesis de novo and hence does not require a primer.",
+      "Ref: Molecular Biology of the Gene Watson, 2004, Page 376 ; Lippincott's Illustrated Q & A Review of Biochemistry by Michael A."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

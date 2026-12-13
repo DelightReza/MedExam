@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6505",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The abnormal preoperative pulmonary function test in a patient with severe kyphoscoliosis includes:",
+  "options": [
+    "Reduced RV and TLC",
+    "Reduced FEV1/FVC.",
+    "Reduced FEV25-75",
+    "Increased FRC"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is A (Reduced RV and TLC): Kyphoscoliosis is a restrictive lung disease. There is decrease in residual volume and total lung capacity. FEV1 and FVC are propoionately decreased. Hence the ratio of FEV1 to FVC remains normal or is increased. The forced expiratory flow rate (FEF) is normal. Functional residual capacity (FRC) is decreased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is A (Reduced RV and TLC): Kyphoscoliosis is a restrictive lung disease.",
+      "There is decrease in residual volume and total lung capacity.",
+      "FEV1 and FVC are propoionately decreased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

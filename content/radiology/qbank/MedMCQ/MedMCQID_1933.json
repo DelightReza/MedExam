@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1933",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ghost like shadow is seen in",
+  "options": [
+    "MRI",
+    "OPG",
+    "CT",
+    "Cephalogram"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Structures located between the X-ray source and moving center of rotation (orange zone) cast ghost images. On the panoramic image, ghost images appear on the image on the opposite side of its true anatomic location and at a higher level, because of the upward inclination of the X-ray beam. Because the object is located outside of the focal plane and close to the X-ray source, the ghost image is blurred and significantly magnified. Several anatomic structures cast ghost images.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Structures located between the X-ray source and moving center of rotation (orange zone) cast ghost images.",
+      "On the panoramic image, ghost images appear on the image on the opposite side of its true anatomic location and at a higher level, because of the upward inclination of the X-ray beam.",
+      "Because the object is located outside of the focal plane and close to the X-ray source, the ghost image is blurred and significantly magnified."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

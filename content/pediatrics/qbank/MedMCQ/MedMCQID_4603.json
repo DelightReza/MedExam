@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_4603",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "growth_and_development",
+  "topicName": "Growth and development",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ponderal index for a malnourished child is ____________",
+  "options": [
+    "< 1",
+    "< 2",
+    "< 4",
+    "< 6"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "PI is calculated from measurements of body mass (M) and height (H). PI = the cube root of body weight divided by height, where body mass is in kilograms and height in meters. Be aware that there are variations of this formula which are also sometimes called the Ponderal Index. Ref.nelson 20th edition page 339 nutrition chapter",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Growth and development",
+    "keyPoints": [
+      "PI is calculated from measurements of body mass (M) and height (H).",
+      "PI = the cube root of body weight divided by height, where body mass is in kilograms and height in meters.",
+      "Be aware that there are variations of this formula which are also sometimes called the Ponderal Index."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

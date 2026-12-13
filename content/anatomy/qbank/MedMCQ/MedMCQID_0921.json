@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANATOMY_0921",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "general_anatomy",
+  "topicName": "General anatomy",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "70 kg man was given a drug in the dose of 100 mg/kg body weight. It's t1/2 is 10hours, initial plasma concentration is 1.9mg/ml. True statement is",
+  "options": [
+    "CL is 0.02 litre/hr",
+    "CL is 20litre/hr",
+    "k is 0.0693",
+    "k is 6.93"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In this patients total dose of drug administered =70 x 100 mg = 7000 mg Plasma concentration is 1.9 mg/ml Total dose administered So, volumeof distribution (Vd)= Total dose administered /Plasma concentration =7000/1.9 Again, t/2 =0.693 x(Vd/CL) Where, Vd= Volume of distribution CL = Clearance Thus, CL= 0.693x(V/t1/2) = ( 0.693/10)x(7000/1.9) = 255.3 ml/hr ~0.2 L/hr t1/2= 0.693/k k=0.693/t1/2 k=0.693/10=0.0693 Ref-KDT 7/e p30-31",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anatomy",
+    "keyPoints": [
+      "Key answer: k is 0.0693"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

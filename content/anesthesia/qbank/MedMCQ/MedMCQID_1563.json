@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1563",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following type of receptor is involved in malignant hypehermia ?",
+  "options": [
+    "Nicotinic receptor",
+    "Ryanodine receptor",
+    "Muscarinic receptor",
+    "None"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Malignant hypehermia (MH) is inherited as an autosomal dominant trait with reduced penetrance. It is associated with mutations in 2 genes: RyR1 (ryanodine receptor type 1), which encodes the skeletal muscle isoform of the calcium release channel of the sarcoplasmic reticulum, and CACNA1S, which encodes the alpha subunit of the L-type calcium channel isoform of the sarcolemma (dihydropyridine receptor). The RyR1 gene is located on chromosome 19. Malignant hypehermia (MH) is a subclinical myopathy that allows large quantities of calcium to be released from the sarcoplasmic reticulum (SR) of skeletal muscle and cause a hypermetabolic state after exposure to triggering agents. Altered calcium channel gating kinetics in the SR is the underlying cause.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Malignant hypehermia (MH) is inherited as an autosomal dominant trait with reduced penetrance.",
+      "The RyR1 gene is located on chromosome 19.",
+      "Altered calcium channel gating kinetics in the SR is the underlying cause."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

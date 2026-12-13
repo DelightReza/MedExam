@@ -2,32 +2,33 @@
   "qid": "MedMCQID_MICROBIOLOGY_0055",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "In which of the following, viral load done by Real Time PCR is of no role in investigative procedures?",
+  "stem": "Which is not a dimorphic fungi?",
   "options": [
-    "Person with hepatitis B on Tenofovir therapy",
-    "HSV causing temporal encephalitis",
-    "BK virus in patient of allograft renal transplant",
-    "CMV PCR in blood of patient of liver transplant"
+    "P. marneffi",
+    "Histoplasma capsulatum",
+    "Blastomyces dermatitidis",
+    "Pneumocystis jirovecii"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "In person with Hepatitis B on Tenofovir therapy along with patients infected with BK virus in patient of allograft renal transplant and in cytomegalovirus PCR in blood of patient of liver transplant viral load is necessary so viral load is done by real time PCR but it in hsv causing temporal aeritis there is a search no role of viral load so there is no such need of real time PCR This is replaced by HSV DNA in CSF by PCR",
+  "explanationSummary": "Dimorphic fungi :- They exist as molds in the environment at ambient temperature(250C) and as yeasts in human tissues at body temperature(370C). several medically impoant fungi are thermally dimorphic such as:- Histoplasma capsulatum Blastomyces dermatitidis Coccidiodes immitis Paracoccidiodes brasiliensis Penicillium marneffei Sporothrix schenckii All of the above mentioned dimorphic fungi causes systemic mycoses except sporothrix which is responsible for sub cutaneous infection.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Key answer: HSV causing temporal encephalitis"
+      "Dimorphic fungi :- They exist as molds in the environment at ambient temperature(250C) and as yeasts in human tissues at body temperature(370C)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

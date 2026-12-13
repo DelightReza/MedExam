@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5006",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In a case-control study, all can be measured except",
+  "options": [
+    "Relative risk",
+    "Incidence",
+    "Odds ratio",
+    "Cause & effect relation"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Relative risk=incidence among exposed/incidence among non exposed A typical case-control study does not provide incidence rates from which relative risk can be calculated directly because there is no appropriate denominator or population at risk to calculate these rates. In general, relative risk can be exactly determined only from a coho study. (pg no:73 park 23 rd edition )",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "In general, relative risk can be exactly determined only from a coho study.",
+      "(pg no:73 park 23 rd edition )"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

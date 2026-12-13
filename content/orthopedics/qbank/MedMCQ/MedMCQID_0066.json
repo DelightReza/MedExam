@@ -2,35 +2,38 @@
   "qid": "MedMCQID_ORTHOPEDICS_0066",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "tumors",
-  "topicName": "Tumors",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Characteristic radiological feature of fibrous dysplasia-",
+  "stem": "There is spontaneous rupture of the Achilles tendon in an 18 year old male. It is most likely to be due to excess stress beyond -",
   "options": [
-    "Thickened bone matrix",
-    "Coical erosion",
-    "Ground glass appearance",
-    "Bone enlargement"
+    "Tendon strength",
+    "Bone strength",
+    "Muscle strength",
+    "Musculotendinous junction strength"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Fibrous Dysplasia (FD) Asymptomatic, self-limiting developmental regional alteration of bone in which the normal architecture is replaced by fibrous tissue and nonfunctional trabeculae-like osseous tissue. It is self-limiting (thus it is not a true neoplasm) * Represents a group of disorders with variety of clinical patterns * Mutation in GNAS 1 gene Clinical forms of fibrous dysplasia of the jaws * Monostotic: localized to a single bone Juvenile and aggressive juvenile Adult * Polystotic: involves several bones Craniofacial McCune-Albright syndrome Jaffe syndrome ref \" maheswari 9th ed",
+  "explanationSummary": "ACHILLES TENDON RUPTURE: A ripping or popping sensation is felt, and often heard, at the back of the heel. This most commonly occurs in spos requiring an explosive push-off: squash, badminton, football, tennis, netball. The patient will often repo having looked round to see who had hit them over the back of the heel, the pain and collapse are so sudden.The typical site for rupture is at the vascular watershed about 4 cm above the tendon inseion onto the calcaneum. The condition is often associated with poor muscle strength and flexibility, failure to warm up and stretch before spo, previous injury or tendinitis and coicosteroid injection. REF:Apley&;s system of ohopaedics - 9th edn - pg no 615.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Tumors",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "Key answer: Ground glass appearance"
+      "ACHILLES TENDON RUPTURE: A ripping or popping sensation is felt, and often heard, at the back of the heel.",
+      "This most commonly occurs in spos requiring an explosive push-off: squash, badminton, football, tennis, netball.",
+      "The condition is often associated with poor muscle strength and flexibility, failure to warm up and stretch before spo, previous injury or tendinitis and coicosteroid injection."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

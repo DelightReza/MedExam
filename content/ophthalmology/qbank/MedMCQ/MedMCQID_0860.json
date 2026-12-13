@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_0860",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "lens",
+  "topicName": "Lens",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Power of Intraocular lens is determined by?",
+  "options": [
+    "Keratometry",
+    "Retinoscopy",
+    "Ophthalmoscopy",
+    "Gonioscopy\\/Biometry"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The most common method of determining IOL power uses a regression formula called 'SRK (Sanders, Retzlaff and Kraff) formula'. The formula is P = A - 2.5L - 0.9K, where: P is the power of IOL, \u0001 A is a constant which is specific for each lens type. \u0001 L is the axial length of the eyeball in mm, which is determined by A-scan ultrasonography. \u0001 K is average corneal curvature, which is determined by keratometry.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lens",
+    "keyPoints": [
+      "The most common method of determining IOL power uses a regression formula called 'SRK (Sanders, Retzlaff and Kraff) formula'.",
+      "The formula is P = A - 2.5L - 0.9K, where: P is the power of IOL, \u0001 A is a constant which is specific for each lens type.",
+      "\u0001 L is the axial length of the eyeball in mm, which is determined by A-scan ultrasonography."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

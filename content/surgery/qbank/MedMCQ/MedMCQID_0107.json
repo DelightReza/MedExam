@@ -2,35 +2,35 @@
   "qid": "MedMCQID_SURGERY_0107",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Balanced resuscitation in trauma management is:-",
+  "stem": "A 4 years old child was brought to the hospital with right impalpable testsis. During diagnostic laparoscopy for undescended testis, there are blind testicular vessels. What should be done next?",
   "options": [
-    "Giving colloids and crystalloids ratio of 1:1",
-    "Maintaining pH by ensuring acid base are balanced",
-    "Maintaining permissible hypotension to avoid bleeding",
-    "Maintaining airway breathing and circulation simultaneously"
+    "Abdominal exploration",
+    "Nothing is to be done",
+    "Inguinal exploration",
+    "Scrotal exploration"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Components of Damage Control Resuscitation Permissive hypotension Minimizing crystalloid-based resuscitation Immediate release & administration of pre-defined blood products (red blood cells, plasma & platelets) in ratios similar to those of whole blood",
+  "explanationSummary": "Undescended test (UDT) Palpable UDT Inguinal Exploration Non- Palpable UDT Diagnostic Laparoscopy",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Maintaining permissible hypotension to avoid bleeding"
+      "Undescended test (UDT) Palpable UDT Inguinal Exploration Non- Palpable UDT Diagnostic Laparoscopy"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

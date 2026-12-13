@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0672",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "inhalational_anesthetic_agents",
+  "topicName": "Inhalational Anesthetic Agents",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Tec 6 vaporizer is used with.........",
+  "options": [
+    "Halothane",
+    "Desflurane",
+    "Isoflurane",
+    "Trielene"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The most common such vaporizer is the Ohmeda Tec 6, designed specifically for use with desflurane. Desflurane has two physical propeies, making it unsuitable for use with a conventional vaporizer. First, it has a very high SVP (88.5 kPa at 20degC). A conventional vaporizer would require high fresh gas flows to dilute it to within clinically useful concentrations, making it uneconomical. Secondly, it has a low boiling point (23.5degC). At room temperature, it will intermittently boil resulting in large fluctuations in agent delivery. When boiling, there will be excessive agent delivery; however, it will then cool due to a large loss of latent heat of vaporization, resulting in an exponential decrease in SVP and under-delivery of agent.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Inhalational Anesthetic Agents",
+    "keyPoints": [
+      "The most common such vaporizer is the Ohmeda Tec 6, designed specifically for use with desflurane.",
+      "Desflurane has two physical propeies, making it unsuitable for use with a conventional vaporizer.",
+      "First, it has a very high SVP (88.5 kPa at 20degC)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

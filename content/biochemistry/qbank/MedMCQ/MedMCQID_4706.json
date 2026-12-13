@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4706",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 10 year old child experiences recurrent skin lesions on her face and upper extremities that rapidly progress to cancer. Xeroderma pigmentosa is considered a possible differential. Which of the following is defective in that case",
+  "options": [
+    "Topoisomerase",
+    "3' → 5' Exonuclease",
+    "Endonuclease",
+    "Helicase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "UV rays damage DNA by forming thymidine dimers. This is repaired by the body by nucleotide excision repair. Main enzyme of this mechanism is UV-specific endonuclease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "UV rays damage DNA by forming thymidine dimers.",
+      "This is repaired by the body by nucleotide excision repair.",
+      "Main enzyme of this mechanism is UV-specific endonuclease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

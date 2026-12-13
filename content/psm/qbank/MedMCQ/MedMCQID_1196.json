@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1196",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A new test for diabetes was carried out of the 80 people who were tested positive (+ve), it was found that actually 40 had diabetes and out of 9920 people who were tested negative (-ve) only 9840 did not have the disease actually. The sensitivity of this new test is:",
+  "options": [
+    "33%",
+    "50%",
+    "65%",
+    "99%"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The sensitivity of this new test for diabetes is 33%. The question has a increased number of true negatives (9840 people) and a increased number of false positives (40 people). It has more value to rule out diabetes but with a less sensitivity the test has less diagnostic value. A 33% sensitive means 33 per cent of the diseased people screened by the test will give a \"true positive\" result and the remaining 67 per cent will give a \"false negative\" result. In the above question: Total no of people who took the test 1000 No of true positives 40 No of false positives 40 No of true negatives 9840 No of false negatives 80 Sensitivity 33% Specificity 99.5% Predictive value of a positive test 50% Predictive value of a negative test 99% Ref: Park's Textbook of Preventive and Social Medicine, 19th Edition, Pages 118-119.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The sensitivity of this new test for diabetes is 33%.",
+      "The question has a increased number of true negatives (9840 people) and a increased number of false positives (40 people).",
+      "It has more value to rule out diabetes but with a less sensitivity the test has less diagnostic value."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

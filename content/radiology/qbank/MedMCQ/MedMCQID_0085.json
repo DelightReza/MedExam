@@ -2,33 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0085",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "physics_of_radiotherapy",
-  "topicName": "Physics of Radiotherapy",
+  "topicId": "radiotherapy",
+  "topicName": "Radiotherapy",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Radium emits which of the following?",
+  "stem": "Radiosensitisers are all Except",
   "options": [
-    "b, g",
-    "a, b, g",
-    "a, b",
-    "Neutrons"
+    "Metronidazole",
+    "Nimorazole",
+    "Cisplatin",
+    "Amifostine"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "a, b, g o Radium emits a, b and g rays. Radium also produces neutrons when mixed with beryllium.",
+  "explanationSummary": "Radiosensitisers are agents that increase the lethal effects of radiation when given during (or sholy prior) to its delivery. There are three clinically used radiosensitisers - hypoxic cell sensitisers, hypoxic cell cytotoxics and the halogenated pyrimidines - that increase the sensitivity of tumour cells with minimal effect on normal tissues. chemotherapy drugs like cisplatin, 5FU are radiosensitisers.Reference: Eric J Hall Textbook of Radiobiology for Radiologist; 5th edition",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physics of Radiotherapy",
+    "title": "Radiotherapy",
     "keyPoints": [
-      "a, b, g o Radium emits a, b and g rays.",
-      "Radium also produces neutrons when mixed with beryllium."
+      "Radiosensitisers are agents that increase the lethal effects of radiation when given during (or sholy prior) to its delivery.",
+      "chemotherapy drugs like cisplatin, 5FU are radiosensitisers.Reference: Eric J Hall Textbook of Radiobiology for Radiologist; 5th edition"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

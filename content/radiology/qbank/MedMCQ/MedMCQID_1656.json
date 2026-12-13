@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1656",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "At t=0 there are 6 x 1023 radioactive atoms of a substance, which decay with a disintegration constant (k) equal to 0.01/sec. What would be the initial decay rate?",
+  "options": [
+    "6 x 1023",
+    "6 x 1022",
+    "6 x 1021",
+    "6 x 1020"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "All radioisotopes decay at a rate obeying the universal law of radioactive decay. This law states that the number of radioisotope nuclei within a population of N radioisotope nuclei decaying at any instant, is propoional to N, therefore Rate of decay = k * N (k is the disintegration constant). k =0.01/sec, N =6*1023 Rate of decay = 0.01* 6*1023 = 6*1021 Ref: Radioisotope Thin-Film Powered Microsystems By Rajesh Duggiral, Page 2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "All radioisotopes decay at a rate obeying the universal law of radioactive decay.",
+      "k =0.01/sec, N =6*1023 Rate of decay = 0.01* 6*1023 = 6*1021 Ref: Radioisotope Thin-Film Powered Microsystems By Rajesh Duggiral, Page 2"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8380",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Comment on the diagnosis of the patient based on ECG",
+  "options": [
+    "Multifocal atrial tachycardia",
+    "Atrial fibrillation",
+    "Mobitz II hea block",
+    "Wolf Parkinson white syndrome"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "HR of patient is variable. Notice the change in RR interval in lead II. The HR changes from 200 bpm to 150 bpm. Notice the changes in amplitude of P waves which leads to diagnosis as Multifocal atrial tachycardia(MAT). Choice 2 is ruled out as A. fibrillation has an absent P waves Choice 3 is ruled out as Mobitz II hea block has bradycardia Choice 4 is ruled out as Wolf Parkinson white syndrome has Delta waves with broad qRS complex is not seen",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "HR of patient is variable.",
+      "Notice the change in RR interval in lead II.",
+      "The HR changes from 200 bpm to 150 bpm."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

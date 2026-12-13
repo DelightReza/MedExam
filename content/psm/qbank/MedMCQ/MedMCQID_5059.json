@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5059",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "WHO recommended Sampling method for Immunisation coverage evaluation",
+  "options": [
+    "Simple random sampling",
+    "Cluster random sampling",
+    "Stratified random sampling",
+    "Convenience sampling"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Cluster random sampling (CRS) Applicable when units of population are natural groups or clusters. Use of CRS in India: Evaluation of immunization coverage. WHO technique used in CRS: 30 x 7 technique (total = 210 children) 30 clusters, each containing 7 children who are 12 - 23 months age and are completely immunized for primary immunization (till Measles vaccine). Accuracy: Low error rate of only +- 5%. Limitation: Clusters cannot be compared with each other.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Cluster random sampling (CRS) Applicable when units of population are natural groups or clusters.",
+      "Use of CRS in India: Evaluation of immunization coverage.",
+      "Accuracy: Low error rate of only +- 5%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9816",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A thyroid nodule is found on a 40-year-old woman on routine evaluation. She has no prior history of thyroid disease and clinically feels well. There is a 15-mm nontender nodule on the right lobe of the thyroid with no associated lymphadenopathy. Thyroid function tests are normal. Which of the following is the most appropriate next step in management?",
+  "options": [
+    "thyroid scan",
+    "fine needle aspiration (FNA) biopsy",
+    "repeat assessment in 6 months",
+    "partial thyroidectomy"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Needle biopsy can be used in numerous diseases, but the main rationale is to differentiate benign from malignant nodules. A thyroid scan is appropriate if the TSH is suppressed suggesting a possible \"hot\" nodule (hyperfunctioning nodules are very rarely malignant). The specimen must be read by an experienced cytologist. It is difficult to diagnose differentiated follicular carcinoma or to differentiate lymphoma from Hashimoto's thyroiditis. Papillary carcinoma is the easiest diagnosis to make by needle biopsy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Needle biopsy can be used in numerous diseases, but the main rationale is to differentiate benign from malignant nodules.",
+      "A thyroid scan is appropriate if the TSH is suppressed suggesting a possible \"hot\" nodule (hyperfunctioning nodules are very rarely malignant).",
+      "The specimen must be read by an experienced cytologist."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

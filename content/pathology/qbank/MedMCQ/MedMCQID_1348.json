@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1348",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "liver_biliary_tract",
+  "topicName": "Liver & Biliary Tract",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 36-year-old, alcoholic woman presents with a 1-week history of yellow skin and sclerae. She has suffered persistent headaches. Her vital signs are normal. Physical examination reveals jaundice. Laboratory studies disclose markedly elevated levels of AST and ALT (956 and 1,400 U/L, respectively). A few days later, she develops hepatic encephalopathy and renal failure. A liver biopsy shows prominent centrilobular necrosis. Which of the following is the most likely diagnosis?",
+  "options": [
+    "Acetaminophen toxicity",
+    "Fatty liver of pregnancy",
+    "Metastatic carcinoma",
+    "Reye syndrome"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Drug toxicity should be suspected in all cases of acute hepatitis. In this case, centrilobular necrosis suggests acetaminophen toxicity. The toxic dose of acetaminophen after a single acute ingestion is in the range of 150mg/kg in children and 7 g in adults. Acetaminophen is rapidly absorbed from the stomach and small intestine and conjugated in the liver to nontoxic agents, which then are eliminated in the urine. In cases of acute overdose, normal pathways of acetaminophen metabolism become saturated. Excess acetaminophen is then metabolized in the liver via the mixed function oxidase P450 system, yielding oxidative metabolites that cause predictable, hepatocellular necrosis. The centrilobular zones are particularly affected (centrilobular necrosis). Centrilobular necrosis is not seen in the other choices.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Liver & Biliary Tract",
+    "keyPoints": [
+      "Drug toxicity should be suspected in all cases of acute hepatitis.",
+      "In this case, centrilobular necrosis suggests acetaminophen toxicity.",
+      "The toxic dose of acetaminophen after a single acute ingestion is in the range of 150mg/kg in children and 7 g in adults."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

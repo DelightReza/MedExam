@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PSM_0049",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A Study conducted in a population. Diastolic Blood Pressure mean 110 mm Hg with SD of 11 mm Hg, Vitamin D mean 18 ng/ml with SD of 3 ng/ml. what is the relation between the two variance",
+  "stem": "How much population falls between median and median plus one standard deviation in a normal distribution ?",
   "options": [
-    "Variance of Vitamin D > DBP",
-    "Variance of DBP > 4 times Vitamin D",
-    "Data insufficient to comment upon",
-    "None"
+    "0.34",
+    "0.68",
+    "0.17",
+    "0.47"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": ". Variance of DBP > 4 times Vitamin DCoefficient of Variance (CV) is a tool to compare variability of two different characteristics (eg. BP, serum creatinine, height weight etc.) in the same group of subjects or compare variability of the same character in two or more different groups.Thus it is a measure used to compare relative variability.For example, coefficient of variance measureswhether weight varies more than height in a group of studentwhether weight varies more in girls of boys. Calculation:CV= standard detion x 100/ meanFor Blood pressure- 110x100/11=1000For Vitamin D- 3X100/18= 16.7",
+  "explanationSummary": "NORMAL DISTRIBUTION Shape is bilaterally symmetrical Mean = Median = Mode (coincide) 50% of all values lie above Mean (or Median or Mode) Mean + 1SD cover 68% values (Mean + 1SD cover 34% values) Mean + 2SD cover 95% values (Mean + 2SD cover 47.5% values) Mean + 3SD cover 99% values (Mean + 3SD cover 49.5% values)",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Variance of DBP > 4 times Vitamin DCoefficient of Variance (CV) is a tool to compare variability of two different characteristics (eg.",
-      "Calculation:CV= standard detion x 100/ meanFor Blood pressure- 110x100/11=1000For Vitamin D- 3X100/18= 16.7"
+      "Key answer: 0.34"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3022",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "transcription",
+  "topicName": "Transcription",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Apo B48 & Apo B100 are synthesised from same mRNA due to difference in:",
+  "options": [
+    "Splicing & chemical modification",
+    "Splicing",
+    "Differential RNA processing",
+    "All"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Apo B48 & Apo B100 are synthesized from same mRNA due to difference in RNA Editing/Chemical modification of RNA/ Differential RNA Processing In theliver, apo B mRNA is 100% translated to produceapoB100protein. In theintestine,the same apo B mRNA is acted upon by the cytosine deaminase enzyme which conve one of the cytosine bases (in the mRNA) to uracil conveing the codon CAA to UAA (stop codon). Later during translation of this mRNA protein synthesis gets prematurely terminated with final protein missing some of the amino acid of apoB100 protein. This sho version of protein is apoB48. which lacks the hepatic receptor-binding domain (missing amino acids). It has different propeies than apoB100.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Transcription",
+    "keyPoints": [
+      "In theintestine,the same apo B mRNA is acted upon by the cytosine deaminase enzyme which conve one of the cytosine bases (in the mRNA) to uracil conveing the codon CAA to UAA (stop codon).",
+      "Later during translation of this mRNA protein synthesis gets prematurely terminated with final protein missing some of the amino acid of apoB100 protein.",
+      "This sho version of protein is apoB48."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

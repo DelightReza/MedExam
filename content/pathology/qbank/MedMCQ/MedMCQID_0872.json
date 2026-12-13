@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0872",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "endocrine",
+  "topicName": "Endocrine",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A 40-year-old man experiences weakness and easy fatigability of 2 months' duration. Physical examination yields no remarkable findings. Laboratory studies show a serum calcium of 11.5 mg/dL, inorganic phosphorus of 2.1 mg/dL, and serum parathyroid hormone of 58 pg/mL, which is near the top of the reference range. A radionuclide bone scan fails to show any areas of increased uptake. What is the most likely cause of these findings?",
+  "options": [
+    "Chronic renal failure",
+    "Hypervitaminosis D",
+    "Medullary thyroid carcinoma",
+    "Parathyroid adenoma"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "When a patient develops hypercalcemia, a disorder of the parathyroid glands or malignancy at a visceral location must be considered. The elevated parathyroid hormone (PTH) suggests primary hyperparathyroidism. The most common cause of primary hyperparathyroidism is a parathyroid adenoma. Secondary hyperparathyroidism, most commonly resulting from renal failure, is excluded when the serum inorganic phosphate level is low because phosphate is retained with chronic renal failure. Hypervitaminosis D can cause hypercalcemia because of increased calcium absorption, but in these cases, the PTH levels are expected to be near the low end of the reference range because of feedback suppression. Serum PTH levels near the high end of the reference range indicate autonomous PTH secretion unregulated by hypercalcemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrine",
+    "keyPoints": [
+      "When a patient develops hypercalcemia, a disorder of the parathyroid glands or malignancy at a visceral location must be considered.",
+      "The elevated parathyroid hormone (PTH) suggests primary hyperparathyroidism.",
+      "The most common cause of primary hyperparathyroidism is a parathyroid adenoma."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

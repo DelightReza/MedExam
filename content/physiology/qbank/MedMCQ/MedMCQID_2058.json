@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2058",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In a study to measure BP, two students Rakesh and Arif conduct a study on a dog. Rakesh measures BP using a mercury sphygmomanometer on the right femoral artery and Arif measures using a pressure transducer and pulse tracing on the left femoral artery. The mean arterial pressure for both Rakesh and Arif is the same i.e. 100 mmHg. After 5 minutes of injection of adrenaline, Rakesh measures blood pressure 130 mmHg and Arif as 120 mmHg. The difference of 10 mmHg is explained by",
+  "options": [
+    "Falsely high values at low pressure in pulse tracing",
+    "Falsely low values at high pressure in pulse tracings",
+    "Femoral artery is more sensitive to adrenaline on right side",
+    "Ventricular filling affects diastole period"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Adrenaline injection causes vasoconstriction and increased BP. Pressure transducers measure the arterial pressure directly, so it gives false low value after injection with adrenaline.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Adrenaline injection causes vasoconstriction and increased BP.",
+      "Pressure transducers measure the arterial pressure directly, so it gives false low value after injection with adrenaline."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

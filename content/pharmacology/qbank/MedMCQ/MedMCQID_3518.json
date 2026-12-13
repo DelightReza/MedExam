@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3518",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "c_n_s",
+  "topicName": "C.N.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40-year-old man was brought to the ER after ingesting an unknown quantity of phenobarbital, the plasma level of which was 50 mg/L on admission. Pharmacokinetic parameters for phenobarbital are: Vd=40 L, CL=6 L/day, half-life = 4 days, oral bioavailability f=1. The quantity of the drug that the patient ingested must have been close to",
+  "options": [
+    "100 mg",
+    "500 mg",
+    "1 g",
+    "2 g"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Although there is no information regarding the time lapse between phenobarbital ingestion and ER admission, we might \"guess\" that the blood level approximates C0 and is certainly no higher. With such an assumption, the dose ingested is given by:Dose=C0xVd /f=50mg/Lx40L/1=2000mg=2g",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.N.S",
+    "keyPoints": [
+      "Although there is no information regarding the time lapse between phenobarbital ingestion and ER admission, we might \"guess\" that the blood level approximates C0 and is certainly no higher.",
+      "With such an assumption, the dose ingested is given by:Dose=C0xVd /f=50mg/Lx40L/1=2000mg=2g"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

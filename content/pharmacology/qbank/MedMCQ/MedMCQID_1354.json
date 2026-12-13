@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1354",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "adverse_drug_effect",
+  "topicName": "Adverse Drug Effect",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following drugs increase bleeding when given to a patient on warfarin EXCEPT:",
+  "options": [
+    "Isoniazid",
+    "Amiodarone",
+    "Carbamazepine",
+    "Cimetidine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CarbamazepineWarfarin constitutes S as well as R enantiomers. S Warfarin is the most active form:* Metabolism of S warfarin is by CYP2C9 leading to the formation of 7-OH warfarin* Metabolism of R warfarin is by CYP1A1, CYP1A2, CYP3A4 leading to the formation of 6-OH warfarin, 8-OH warfarin, 10-OH warfarinAs Carbamazepine is enzyme inducer, it induces metabolism of warfarin and hence warfarin concentration decreases and it can lead to therapeutic failureRest of drugs: Isoniazid, Amiodarone, cimetidine are microsomal enzyme inhibitors leading to warfarin toxicity and can lead to bleeding.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Adverse Drug Effect",
+    "keyPoints": [
+      "CarbamazepineWarfarin constitutes S as well as R enantiomers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

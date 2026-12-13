@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0059",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a coho study, to study association between factor and disease, the risk ratio was calculated to be equal to 1. What does this signifies?",
+  "stem": "A research was undeaken by a group of psychiatrists and obstetricians to assess postpaum depression in mothers giving bih to male versus female children according to the Edinburgh depression scale (EPDS). What test should be used to compare the outcomes?",
   "options": [
-    "There is no association present between the factor and the disease",
-    "There is positive association between the factor and the disease",
-    "There is negative association between the factor and the disease",
-    "Data insufficient to comment"
+    "Student's t-test",
+    "Paired t-test",
+    "Chi-square test",
+    "Pearson's correlation coefficient"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "There is no association present between the factor and the diseaseEstimation of relative risk (RR):Direct measure (or index) of strength of association between suspected cause and effect.RR=1 - Indicates no association.RR > 1 - Indicates positive association between exposure & disease under study.RR = 2 - Indicates incidence rate of disease is 2 times higher in exposed group (compared with unexposed).Impoant in etiological enquiries.",
+  "explanationSummary": "Answer- C. Chi-square test Chi-square test- Comparison of two independent qualitative variablesA 'non-parametric test' of significanceUsed to 'test significance of association between 2 or more qualitative characteristicsUsed to compare propoions in 2 or more groupsUsed for non-Normal (non-Gaussian) distributions",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: There is no association present between the factor and the disease"
+      "Key answer: Chi-square test"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

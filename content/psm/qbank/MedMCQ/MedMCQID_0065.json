@@ -2,33 +2,32 @@
   "qid": "MedMCQID_PSM_0065",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following statements is not true about incidence?",
+  "stem": "ABC and VED analysis at PHC are done for:",
   "options": [
-    "Incidence decreases when a programme is effective",
-    "Vaccination strategies decrease the incidence of a disease",
-    "Newer and effective treatment modalities decrease the incidence",
-    "Incidence implies number of new cases detected over a fixed time"
+    "Drug inventory",
+    "Staff management",
+    "Vaccination coverage",
+    "National Programs implementation."
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Newer and effective treatment modalities decrease the incidenceRef: Park 24Ic p67, 23Ie p62, 22/c p59).Newer and effective treatment modalities do not decrease the incidence.Improvements in treatment may decrease the duration of illness and may decrease prevalence.Relation between Incidence & PrevalenceGiven the assumption that population is stable & incidence and duration are not changing.Prevalence = Incidence x Mean duration of diseasePrevalence describes balance between incidence, moality & recoverye.Incidence reflects causal factorse.Duration reflects prognostic factorse",
+  "explanationSummary": "Drug inventoryABC and VED analysis at PHC are done for drug inventory.Inventory control is a scientific system which indicates as to what to order, when to order, and how much to order, and how much to stock so that purchasing costs and storing costs are kept as low as possible.It helps to protect against the fluctuation in supply and demand, unceainty and minimise waiting time.There are various methods involved for inventory control but two are commonly used: Always, better and control (ABC) and vital, essential and desirable (VED).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Newer and effective treatment modalities decrease the incidence"
+      "Key answer: Drug inventory"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

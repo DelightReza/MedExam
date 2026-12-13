@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5768",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The Ratio of incidence of a disease among the exposed to the incidence among non-exposed is defined as",
+  "options": [
+    "Relative risk",
+    "Odds ratio",
+    "Attributable risk",
+    "None of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(A) Relative risk[?]Relative Risk (RR)oRelative risk a ratio of the probability of the event (outcome variable) occurring in the exposed (risk factor) group to the probability of the outcome occurring in a non-exposed (no risk factor) group.Relative Risk =IncidencerateinunexposedgroupIncidencerateinexposedgroup RR=(c+dc )(a+ba ) oThis is used to compare the risk for two groups.oIt gives a measure of the impact of the behaviour or treatment a group is exposed to.oThe non-exposed group is the baseline group which we measure the impact of the behaviour or treatment against.oRelative Risk does not have to be between 0 and 1Relative risk =Riskfornon-exposedgroupRiskforexposedgroup oRelative risk of Heart Disease in an overweight male compared with a non-overweight male=0.145/0.076=1.90oBased on this study overweight men are 1.9 times more like…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: Relative risk"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

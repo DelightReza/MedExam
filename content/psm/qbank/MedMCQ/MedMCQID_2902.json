@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2902",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You have diagnosed a patient clinically as having SLE and ordered 6 tests. Out of which 4 tests have come positive and 2 are negative. To determine the probability of SLE at this point, you need to know:",
+  "options": [
+    "Prior probability of SLE; sensitivity and specificity of each test",
+    "Incidence of SLE and predictive value of each test",
+    "Incidence and prevalence of SLE",
+    "Relative risk of SLE in this patient"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Prior probability of SLE; sensitivity and specificity of each test. Repeat from Nov 06 & May 06 To know the probability of ds. after a given test/or tests (i.e. post-test probability) we need to know two things I .the pre test probability & 2. the likelihood ratios (LR) of tests. Post-test probability = Pre-test probability x likelihood ratio The pre test probability depends on the prevalence of the disease and the clinical assessment. The likelihood ratio provides a direct estimate of how much a test result will change the probability of having the disease. Because tests can be positive or negative, there are two likelihood ratios for each test.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Prior probability of SLE; sensitivity and specificity of each test.",
+      "Repeat from Nov 06 & May 06 To know the probability of ds.",
+      "after a given test/or tests (i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

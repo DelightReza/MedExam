@@ -2,32 +2,33 @@
   "qid": "MedMCQID_SURGERY_0121",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Percentage of SSI rate in patients with a clean contaminated wound?",
+  "stem": "Which among the following is not true about ankylosing spondylitis?",
   "options": [
-    "1-2%",
-    "<10%",
-    "10- 20 %",
-    "20- 30 %"
+    "Enthesis is the primary site of pathology",
+    "More common in Females",
+    "TNF plays an impoant role in the pathogenesis of ankylosing spondylitis",
+    "Sacroiliitis is the earliest manifestation of ankylosing spondylitis"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. <10%Clean wound- 1- 2%Clean contaminated- 7- 10%Contaminated- 10- 20%Diy- >20%class I (clean):2%class II (clean contaminated):5-15%class III (contaminated):>15%class IV (diy):>30%",
+  "explanationSummary": "More common in FemalesAnkylosing spondylitis is more common in males.(M:F is between 2:1 to 3:1).There is preferential involvement of entheses ( Site of attachment of ligament or tendon to the bone).TNF a plays a major role in immunopathogenesis.Sacroiliitis is often the first manifestation of ankylosing spondylitis. Synovitis, pannus, subchondral granulation tissue and marrow edema, enthesitis and chondroid differentiation are also found.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "<10%Clean wound- 1- 2%Clean contaminated- 7- 10%Contaminated- 10- 20%Diy- >20%class I (clean):2%class II (clean contaminated):5-15%class III (contaminated):>15%class IV (diy):>30%"
+      "Synovitis, pannus, subchondral granulation tissue and marrow edema, enthesitis and chondroid differentiation are also found."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

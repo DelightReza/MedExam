@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3925",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A known case of chronic kidney disease stage 4 is on insulin therapy. What adjustment in insulin dosage is required?",
+  "options": [
+    "Increase dose of insulin",
+    "Decrease dose of insulin",
+    "Variable",
+    "No alteration in dose"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Some of the insulin is cleared by the kidneys. No dose adjustment is required if GFR is more than 50 mL/min. If GFR is less than 50 mL/min, then insulin dose should be reduced. As in CKD stage 4 GFR is <15mL/min so the dose of insulin should be decreased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "Some of the insulin is cleared by the kidneys.",
+      "No dose adjustment is required if GFR is more than 50 mL/min.",
+      "If GFR is less than 50 mL/min, then insulin dose should be reduced."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

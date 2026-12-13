@@ -2,36 +2,37 @@
   "qid": "MedMCQID_SURGERY_0167",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "endocrinology_and_breast",
+  "topicName": "Endocrinology and breast",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Periosteal reaction in a case of acute osteomyelitis can be seen earliest at: March 2012",
+  "stem": "40 yr old female presented with breast lump of size 4 cm with involvement of skin and mobile palpable axillary LN, FNAC of lesion showed intrductal carcinoma. What is the initial management of for this pt?",
   "options": [
-    "5 days",
-    "10 days",
-    "15 days",
-    "20 days"
+    "Radiotherapy",
+    "Neo-adjuvant chemotherapy",
+    "Modified radical mastectomy",
+    "Simple mastectomy"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "10 days The earliest sign to appear on the X-ray is a periosteal new bone deposition (periosteal reaction) at the metaphysis. It takes about 7-10 days to appear Osteomyelitis Earliest site of involvement: Metaphysis Diagnosis of acute OM: Blood culture (positive in 65% cases) Periosteal reaction seen in acute OM appears after: 10 days MC organism in acute OM: Staph. aureus Brodies abscess: - Equilibrium between host & organism; - Abscess cavity remains without fuher enlargement",
+  "explanationSummary": ".Locally Advanced Carcinoma of Breast (LABC) * It means locally advanced tumour with muscle/chest wall involvement, extensive skin involvement or fixed axillary nodes. It will be T3, T4a, T4b, T4c or T4d or N2 or N3. * It is investigated by FNAC of tumor, mammography of opposite breast, chest CT, CT abdomen or whole body bone scan. Biopsy is needed to assess receptor status. * Treatment of LACB is always palliative by simple mastectomy, toilet mastectomy, chemotherapy and therapy using tamoxifen. * Initial neoadjuvant chemotherapy; surgery; radiotherapy; adjuvant chemotherapy are other therapeutic plan. ref:SRB&;s manual of surgery,ed 3,pg no 491",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "Endocrinology and breast",
     "keyPoints": [
-      "10 days The earliest sign to appear on the X-ray is a periosteal new bone deposition (periosteal reaction) at the metaphysis.",
-      "aureus Brodies abscess: - Equilibrium between host & organism; - Abscess cavity remains without fuher enlargement"
+      ".Locally Advanced Carcinoma of Breast (LABC) * It means locally advanced tumour with muscle/chest wall involvement, extensive skin involvement or fixed axillary nodes.",
+      "It will be T3, T4a, T4b, T4c or T4d or N2 or N3.",
+      "* It is investigated by FNAC of tumor, mammography of opposite breast, chest CT, CT abdomen or whole body bone scan."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

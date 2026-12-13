@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2136",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If the radiation exposure occurs before DNA synthesis, the damage manifests:",
+  "options": [
+    "One arm of chromosome",
+    "Both the arms of chromosome",
+    "Shorter arm of chromosome",
+    "None of the arm of chromosome is affected"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "If radiation exposure occurs after DNA synthesis (i.e., in G2 or mid and late S), only one arm of the affected chromosome is broken. If radiation induced break occurs before DNA has replicated (i.e., in G1 or early S), the damage manifests in both arms (Chromosome aberration) at the next mitosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "If radiation exposure occurs after DNA synthesis (i.e., in G2 or mid and late S), only one arm of the affected chromosome is broken.",
+      "If radiation induced break occurs before DNA has replicated (i.e., in G1 or early S), the damage manifests in both arms (Chromosome aberration) at the next mitosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

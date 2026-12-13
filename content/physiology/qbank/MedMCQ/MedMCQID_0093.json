@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0093",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "endocrine_system",
+  "topicName": "Endocrine System",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Initiation of nerve impulse occurs at the axon hillock because :",
+  "stem": "Osteoclast has specific receptor for:",
   "options": [
-    "It has a lower threshold than the rest of axon",
-    "It is unmyelinated",
-    "Neurotransmitter release occurs here",
-    "None of the above"
+    "Parathyroid hormone",
+    "Calcitonin",
+    "Thyroxin",
+    "Vit D3"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "A i.e. It has lower threshold than rest of axonAxon hillock is the initial segment of neuron, nerve impulses begin in this initial segment of axon because it has lowest threshold potential.QAxon hillock:- This is a thickened area of cell body from which originates the long fibrous axon.AP is generated in this segment because the membrane at the axon hillock has grater concentration of voltage gated Na+ channels and therefore the threshold for excitation is lower than the rest of neuronsQ",
+  "explanationSummary": "Calcitonin receptor is expressed in osteoclasts. Calcitonin inhibits bone resorption by inhibiting osteoclasts; and promotes Ca2+ from blood to be deposited on the bone. This decreases blood Ca2+. PTH is a primary endocrine regulator of bone remodeling in adults. The PTH/PTHrP receptor is expressed on osteoblasts, but not on osteoclasts.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "Endocrine System",
     "keyPoints": [
-      "Key answer: It has a lower threshold than the rest of axon"
+      "Calcitonin receptor is expressed in osteoclasts.",
+      "Calcitonin inhibits bone resorption by inhibiting osteoclasts; and promotes Ca2+ from blood to be deposited on the bone.",
+      "This decreases blood Ca2+."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

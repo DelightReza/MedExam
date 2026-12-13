@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_3473",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory",
+  "topicName": "Respiratory",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following blood gas results is most likely in a patient with hyperventilation caused by anxiety?",
+  "options": [
+    "increased PCO2",
+    "decreased PO2",
+    "decreased pH",
+    "decreased PCO2"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The behavioral respiratory control system of the brain drives the hyperventilation, which leads to decreased PCO2 and increased pH. If alkalemia is present with the hypocarbia, symptoms can be quite significant. They include dizziness, visual impairment, syncope, and seizures secondary to cerebral vasoconstriction; paresthesia's, carpopedal spasm, and tetany (secondary to decreased free serum calcium); muscle weakness (secondary to hypophosphatemia); and cardiac arrhythmias (secondary to alkalemia).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory",
+    "keyPoints": [
+      "The behavioral respiratory control system of the brain drives the hyperventilation, which leads to decreased PCO2 and increased pH.",
+      "If alkalemia is present with the hypocarbia, symptoms can be quite significant."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

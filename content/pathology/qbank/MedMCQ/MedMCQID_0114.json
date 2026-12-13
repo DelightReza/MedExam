@@ -2,37 +2,36 @@
   "qid": "MedMCQID_PATHOLOGY_0114",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "miscellaneous",
-  "topicName": "miscellaneous",
+  "topicId": "kidney",
+  "topicName": "Kidney",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 49-year-old female taking ibuprofen for increasing joint pain in her hands presents with increasing pain in her midsternal area. Gastroscopy reveals multiple, scattered, punctate hemorrhagic areas in her gastric mucosa. Biopsies from one of these hemorrhagic lesions reveal mucosal erosions with edema and hemorrhage. No mucosal ulceration is seen.",
+  "stem": "Autosomal recessive polycystic kidney disease features include:",
   "options": [
-    "Active chronic gastritis",
-    "Acute gastritis",
-    "Autoimmune gastritis",
-    "Chronic gastritis"
+    "Can be diagnosed intrauterine",
+    "Proceeds to renal failure till children reaches school going age",
+    "Can be palpated abdominally",
+    "Hypertension doesn't develop until late stages of the disease"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Gastritis is a nonspecific term that describes any inflammation of the gastric mucosa. Acute gastritis refers to the clinical situation of gastric mucosal erosions (not mucosal ulcers). Acute gastritis is also known as hemorrhagic gastritis or acute erosive gastritis. Acute gastritis is associated with the use of nonsteroidal anti-inflammatory drugs, such as aspirin, ibuprofen, and coicosteroids, and also with alcohol, chemotherapy, ischemia, shock, and even severe stress. Two types of stress ulcers are Curling's ulcers, seen in patients with severe burns, and Cushing's ulcers, seen in patients with intracranial lesions. Grossly acute gastritis appears as multiple, scattered, punctate (less than 1 cm) hemorrhagic areas in the gastric mucosa.",
+  "explanationSummary": "Can be diagnosed intrauterineExplanationClinical features of ARPKD (Autosomal recessive polycystic kidney disease) are:Classic ARPKD is generally diagnosed in utero or within the neonatal period and characterized by greatly enlarged echogenic kidneys in diseased fetuses. (Option a)Reduced fetal urine production may contribute to oligohydramnios and pulmonary hypoplasia.About 30% of affected neonates die shortly after birth due to respiratory insufficiency. Close to 60% of mortality occurs within the first month of life.In the classic group, most patients are bom with renal insufficiency and ESRD (End stage renal disease). (Option b)However, infants often have a transient improvement in their GFR; death from renal insufficiency at this stage is rare.Some patients are diagnosed after the neonatal stage and form the older group.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "miscellaneous",
+    "title": "Kidney",
     "keyPoints": [
-      "Gastritis is a nonspecific term that describes any inflammation of the gastric mucosa.",
-      "Acute gastritis refers to the clinical situation of gastric mucosal erosions (not mucosal ulcers).",
-      "Acute gastritis is also known as hemorrhagic gastritis or acute erosive gastritis."
+      "(Option a)Reduced fetal urine production may contribute to oligohydramnios and pulmonary hypoplasia.About 30% of affected neonates die shortly after birth due to respiratory insufficiency.",
+      "Close to 60% of mortality occurs within the first month of life.In the classic group, most patients are bom with renal insufficiency and ESRD (End stage renal disease)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

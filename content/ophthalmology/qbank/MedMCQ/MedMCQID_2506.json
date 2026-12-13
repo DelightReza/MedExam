@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_2506",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "errors_of_refraction",
+  "topicName": "Errors of Refraction",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An Ophthalmologist Diagnosed as A 'simple myopia with regular astigmatism'. Which of following glasses to be prescribed?",
+  "options": [
+    "+2D spherical, 90deg cylindrical",
+    "-2D spherical -90deg cylindrical",
+    "Both cylindrical -2D",
+    "Both spherical -2D"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "(B) -2D spherical -90deg cylindricalHere, the options provided in the answers are a bit confusing.The correct answer should be a cylindrical only, mentioning its axis, since the diagnosis is a simple myopic astigmatism - where power at one axis will be plane or nill and another corresponding axis to have a power.When eye-wear prescriptions are written, they can be classified into different areas depending on the power or refractive error.There are seven categories to which prescriptions can fall:1. Simple Hyperopia, the Rx will be (+) sphere2. Simple Myopia, the Rx will be (-) sphere3. Simple Myopic Astigmatism, the Rx will be piano (-)4. Simple Hyperopic Astigmatism, the Rx will be (+)5. Compound Hyperopic Astigmatism, major meridian power will be (+)(+) on both 90 and 180 degree axis.6.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Errors of Refraction",
+    "keyPoints": [
+      "Simple Hyperopia, the Rx will be (+) sphere2.",
+      "Simple Myopia, the Rx will be (-) sphere3.",
+      "Simple Myopic Astigmatism, the Rx will be piano (-)4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

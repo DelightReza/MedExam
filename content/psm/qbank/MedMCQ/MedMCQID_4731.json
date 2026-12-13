@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_4731",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A pay was attended by 110 people out of which 40 didn&;t eat fruit salad. From the rest who ate fruit salad, 55 didn&;t develop food poisoning. What is the attack rate?",
+  "options": [
+    "46",
+    "56",
+    "78",
+    "50"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Attack Rate= No. of new cases of a disease/ Total population at risk * 100 In the given question, No of new cases = 55 Total population at risk= 110-40 = 70 who ate fruit salad. So, AR= 55/70*100 = 78.6% Ref: Parl 25th edition Pgno: 69",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "of new cases of a disease/ Total population at risk * 100 In the given question, No of new cases = 55 Total population at risk= 110-40 = 70 who ate fruit salad.",
+      "So, AR= 55/70*100 = 78.6% Ref: Parl 25th edition Pgno: 69"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

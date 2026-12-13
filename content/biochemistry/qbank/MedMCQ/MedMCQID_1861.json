@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1861",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An RNA molecule is extracted from culture of gram negative bacteria. This extract contained dihydrouracil, Pseudouridine thymidine residues. which of the following is most likely composition of 3' end of this molecule",
+  "options": [
+    "AUG",
+    "CCA",
+    "UAG",
+    "PolyA"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The given RNA is tRNA as it has unusal bases. It has CCA sequence at its 3' end that is used as recognition sequence by proteins.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The given RNA is tRNA as it has unusal bases.",
+      "It has CCA sequence at its 3' end that is used as recognition sequence by proteins."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

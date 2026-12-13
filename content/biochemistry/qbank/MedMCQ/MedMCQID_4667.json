@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4667",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "gluconeogenesis",
+  "topicName": "Gluconeogenesis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Synthesis of 1 molecule of Glucose from 2 molecules of Lactate require ________ ATP",
+  "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Conversion of 2 molecules of Lactate to 1 molecule of Glucose requires 6 ATPs (2 GTP & 4 ATP). Note: GTP and ATP provide same amount of energy on their phosphate group hydrolysis and can be easily interconveed into each other. Hence, GTP is considered same as ATP. Enzyme Reaction Catalyzed Net ATP Consumed Pyruvate Carboxylase Pyruvate to Oxaloacetate 2x1 ATP = 2 ATP Phosphoenol Pyruvate Carboxykinase Oxaloacetate to Phosphoenol Pyruvate 2x1GTP =2GTP Phospho glycerate Kinase 3-Phosphoglycerate to 1,3 BisPhosphoglycerate 2x1 ATP = 2 ATP Total ATP consumed from 2 Pyruvate molecules 4 ATP & 2GTP Total ATP consumed from 2 Alanine molecules 4 ATP & 2GTP Total ATP consumed from 2 Lactate molecules 4 ATP & 2GTP",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Gluconeogenesis",
+    "keyPoints": [
+      "Conversion of 2 molecules of Lactate to 1 molecule of Glucose requires 6 ATPs (2 GTP & 4 ATP).",
+      "Note: GTP and ATP provide same amount of energy on their phosphate group hydrolysis and can be easily interconveed into each other.",
+      "Hence, GTP is considered same as ATP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_ENT_0164",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "tumors_of_nose_and_pns",
+  "topicName": "Tumors of Nose and PNS",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Treatment of a 6-year-old child with recurrent UI, mouth breathing, failure to grow with high arched palate and impaired hearing is",
+  "stem": "Ohngren's line extends from-",
   "options": [
-    "Tonsillectomy",
-    "Grommet inseion",
-    "Myringotomy with grommet inseion",
-    "Adenoidectomy with grommet inseion"
+    "Lateral canthus of the eye to angle of mandible",
+    "Medial canthus of eye to angle of mandible",
+    "Medial canthus of eye to tragus",
+    "Tragus to angle of mandible"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Mouth breathing with recurrent UI suggest adenoid hyperplasia, treatment is adenoidectomy. Hearing impairment and the option of myringotomy and grommet inseion suggests the patient is also suffering from serious otitis media (glue ear/secretory otitis media), which is one of the complications of adenoid hyperplasia. Treatment of glue ear requires myringotomy and grommet inseion. Ref: Textbook of disease of ENT, PL Dhingra,7th edition; pg no: 70",
+  "explanationSummary": "Medial canthus of eye to angle of mandible Qhngren's lineo In head and neck cancer, Ohngren's line is a line that connects the medial canthus of the eye to the angle of the mandibleo The line defines a plane orthogonal to a sagittal plane that divides the maxillary sinus into (1) an anterior-inferior part, and (2) a superior-posterior part.o Tumours that arise in the anterior-inferior part, i.e. below Ohngren's line, generally have a better prognosis than those in the other groupo Addition to above a vertical line through pupil is also considered, which divides the above mentioned structures into 4 different regions. The structures at posterosuperior medial have worst prognosis and that at anteroinferior medial are least dangerous.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Tumors of Nose and PNS",
     "keyPoints": [
-      "Mouth breathing with recurrent UI suggest adenoid hyperplasia, treatment is adenoidectomy.",
-      "Treatment of glue ear requires myringotomy and grommet inseion.",
-      "Ref: Textbook of disease of ENT, PL Dhingra,7th edition; pg no: 70"
+      "The structures at posterosuperior medial have worst prognosis and that at anteroinferior medial are least dangerous."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

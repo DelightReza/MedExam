@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2020",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "immunology",
+  "topicName": "Immunology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Which of the following does not describe a documented mechanism of tumor-mediated immune evasion?",
+  "options": [
+    "Down regulation of class I MHC",
+    "Secretion of TGF-b",
+    "Secretion of decoy molecules",
+    "Antigenic variation"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Tumor cells have evolved mechanisms to escape and evade immune recognition. These mechanisms include various molecular genetic processes of eliminating MHC I from the tumor cell surface. Mutations inhibit efficient antigen processing and presentation. Tumor cells also block immune cells by secretion of suppressor proteins, most commonly TGF-b1, and other cytokine like \"decoy\" molecules to confuse the immune system. Antigenic variation is an immune escape mechanism ascribed to pathogenic microbes such as viruses for example.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunology",
+    "keyPoints": [
+      "Tumor cells have evolved mechanisms to escape and evade immune recognition.",
+      "These mechanisms include various molecular genetic processes of eliminating MHC I from the tumor cell surface.",
+      "Mutations inhibit efficient antigen processing and presentation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

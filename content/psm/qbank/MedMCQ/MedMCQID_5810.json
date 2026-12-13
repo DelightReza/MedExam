@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5810",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "communicable_diseases",
+  "topicName": "Communicable diseases",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The efficiency of cold chain system for oral polio vaccine as monitored by Vaccine Vial Monitor (VVM) depends on -",
+  "options": [
+    "Change in the colour of vaccine",
+    "Temperature indicator of the system",
+    "Viral potency test",
+    "Change in colour of monitor"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "<p>VVM - vaccine l monitor. VVM is a label containing a heat sensitive material which is placed on a vaccine l to register cumulative heat exposure over time. The combined effect of temperature and time cause the inner square of VVM to darken gradually and irreversibly. Before opening the l , check the status of the VVM. Stage1:- inner square lighter than outer circle. If expiry date has not passed, use the vaccine. Stage2:- inner square is lighter than outer circle. If expiry had not passed , use the vaccine. Stage3:- The colour of inner square matches outer circle.Donot use the vaccine. Stage4:-the colour of inner square darker than outer circle. Donot use the vaccine. VVM donot directly measure vaccine potency but it gives information about main factor that affect potency.i.e. Heat exposure and period of time.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Communicable diseases",
+    "keyPoints": [
+      "<p>VVM - vaccine l monitor.",
+      "VVM is a label containing a heat sensitive material which is placed on a vaccine l to register cumulative heat exposure over time.",
+      "The combined effect of temperature and time cause the inner square of VVM to darken gradually and irreversibly."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

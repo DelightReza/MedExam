@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4061",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "proteins_and_amino_acids",
+  "topicName": "Proteins and Amino Acids",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42-year-old woman has been diagnosed with liver cancer and is being treated with 5-FU. 5-FU is successful in destroying the tumor cells because it blocks the production of which one of the following?",
+  "options": [
+    "FH4",
+    "dTMP",
+    "UMP",
+    "Methylcobalamin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "5-FU inhibits the thymidylate synthase reaction, which produces dTMP from dUMP. It does not inhibit FH2 reductase, which would block the production of FH4 . Methotrexate inhibits FH2 reductase. UMP is made via the de novo pyrimidine biosynthetic pathway, which is not inhibited by 5-FU. Methyl cobalamin is produced from N5-methyl-FH4 and vitamin B12 , and 5-FU does not block this activation of B12 . CTP is produced from UTP, using glutamine as the nitrogen donor, and that reaction is also not affected by the presence of 5-FU.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Proteins and Amino Acids",
+    "keyPoints": [
+      "5-FU inhibits the thymidylate synthase reaction, which produces dTMP from dUMP.",
+      "It does not inhibit FH2 reductase, which would block the production of FH4 .",
+      "Methotrexate inhibits FH2 reductase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

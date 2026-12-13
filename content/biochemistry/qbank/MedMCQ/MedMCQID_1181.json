@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1181",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which 2 additional enzymes required in Beta Oxidation of PUFA?",
+  "options": [
+    "Dienoyl CoA isomerase and Enoyl CoA reductase",
+    "Dienoyl CoA isomerase and Dienoyl CoA reductase",
+    "Enoyl CoA racemase and Enoyl CoA reductase",
+    "Enoyl CoA isomerase and 2,4 Dienoyl CoA reductase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Enoyl CoA isomerase and 2,4 Dienoyl CoA reductase* Saturated Fatty acid oxidation begins with acyl CoA dehydrogenase acting on a fatty acid.* If Unsaturated fatty acid has to be oxidized, first unsaturated fatty acids have to be reduced to saturated fatty acids. This step requires 2,4 Dienoyl CoA reductase. This enzyme can act on only A2 trans fatty acids.* So, if the Unsaturated fatty acid that is undergoing oxidation has a cis A3 bond, then Enoyl CoA isomerase converts into trans - A2 bond. This is then acted upon by 2,4 Dienoyl CoA reductase to form a saturated fatty acid. It then gets oxidized.* For b oxidation of saturated fatty acids, the enzymes required are# Carnitine Acyl Palmitoyl Transferase I# Carnitine Acyl Palmitoyl Transferase II# Acyl CoA dehydrogenase# Hydratase# b hydroacyl coA dehydrogenase# Thiolase",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "This step requires 2,4 Dienoyl CoA reductase.",
+      "This enzyme can act on only A2 trans fatty acids.* So, if the Unsaturated fatty acid that is undergoing oxidation has a cis A3 bond, then Enoyl CoA isomerase converts into trans - A2 bond.",
+      "This is then acted upon by 2,4 Dienoyl CoA reductase to form a saturated fatty acid."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

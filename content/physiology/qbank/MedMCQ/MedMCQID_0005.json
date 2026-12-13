@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PHYSIOLOGY_0005",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "What will be the oxygen carrying capacity of an 18-year-old patient with a hemoglobin of 14 g/dL?",
+  "stem": "Which of the following is not an effect of efferent aeriole constriction :",
   "options": [
-    "7",
-    "14",
-    "18",
-    "28"
+    "Decreased GFR",
+    "Increased glomerular hydrostatic pressure",
+    "Decreased blood flow in peritubular vessels",
+    "Increased oncotic pressure in peritubular vessels"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. 18Each gram of hemoglobin can bind with a maximum of 1.34 milliliters of oxygen (1.39 milliliters when the hemoglobin is chemically pure, but impurities such as methemoglobin reduce this).Here, Hb = 14.Hence, oxygen carrying capacity: l.34 x 14 = 18 mLO2/dL",
+  "explanationSummary": "Constriction of efferent aeriole has biphasic effect on GFR. At moderate levels of constriction, It increases glomerular hydrostatic pressure resulting in increasing GFR If efferent aeriolar constriction is severe; It decreases renal blood flow; filtration fraction & glomerular colloid osmotic pressure increases as efferent aeriolar resistance increases resulting in colloid osmotic pressure exceeds increase in glomerular capillary hydrostatic pressure resulting in decrease in GFR. Blood from efferent aerioles enter peritubular capillaries, so if efferent aeriole is constricted, less blood enters peritubular capillaries, which results in increase in oncotic pressure in peri tubular capillaries.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Key answer: 18"
+      "Constriction of efferent aeriole has biphasic effect on GFR."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

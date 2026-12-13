@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1807",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "5 year old child going to sitting craniotomy while positioning in O.T. developed end tidal CO2 0mm HgPO2 80 mm Hg implies –",
+  "options": [
+    "Endotracheal tube in oesophagus",
+    "E.T. blocked with secretion",
+    "Venous air Embolism",
+    "Left lung collapse"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Information in this question : - Child is under going sitting craniotomy Rapid fall of ETCO2 (while in position, child develops ETCO20) This indicates venous air embolism due to sitting craniotomy. In esophageal intubation, ETCO2 will be zero from the start only (unlike venous air embolism in which initially there is detection followed by rapid fall).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Information in this question : - Child is under going sitting craniotomy Rapid fall of ETCO2 (while in position, child develops ETCO20) This indicates venous air embolism due to sitting craniotomy.",
+      "In esophageal intubation, ETCO2 will be zero from the start only (unlike venous air embolism in which initially there is detection followed by rapid fall)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

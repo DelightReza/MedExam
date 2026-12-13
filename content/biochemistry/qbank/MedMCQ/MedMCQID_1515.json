@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1515",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the earliest event in the clotting cascade?",
+  "options": [
+    "Binding of platelets to red blood cells",
+    "Binding of vitamin K to endothelial cell surfaces",
+    "Release of tissue factor by damaged vessels",
+    "Secretion of von Willebrand factor by platelets"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The clotting cascade consists of a series of ordered enzymatic steps whose end result is the formation of a clot. There are two limbs of the clotting cascade: the extrinsic pathway and the intrinsic pathway. The extrinsic pathway relies on the exposure of tissue factor by an injury, which then activates Factor VII, the most abundant of the clotting factors. The intrinsic pathway stas when Factor XII, an inactive serine protease encounters exposed collagen from an injured blood vessel. Factor XII is transformed into an activated serine protease. Activated Factor XII cleaves inactive Factor XI into activated Factor XI. This in turn cleaves the inactive form of Factor IX, and the activated Factor IX transforms inactive Factor VII to its active form.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The clotting cascade consists of a series of ordered enzymatic steps whose end result is the formation of a clot.",
+      "There are two limbs of the clotting cascade: the extrinsic pathway and the intrinsic pathway.",
+      "The extrinsic pathway relies on the exposure of tissue factor by an injury, which then activates Factor VII, the most abundant of the clotting factors."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

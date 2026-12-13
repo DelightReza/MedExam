@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4445",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old man was admitted to the hospital emergency with sudden onset of the symptoms and signs of severe left ventricular failure. Calculate the atrial rate of the patient.",
+  "options": [
+    "100/min",
+    "150/min",
+    "200/min",
+    "300/min"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Ventricular rate : 1500/10 = 150 ECG shows HR of 150/min with normal axis. Saw tooth waves are noted with 2:1 AV block. Ventricular rate is 150/min therefore the atrial rate would be 300/min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "Ventricular rate : 1500/10 = 150 ECG shows HR of 150/min with normal axis.",
+      "Saw tooth waves are noted with 2:1 AV block.",
+      "Ventricular rate is 150/min therefore the atrial rate would be 300/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_6080",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 21-year-old medical student suffered a needle stick injury. The patient has a history of illicit intravenous drugs abuse. One month later, the medical student develops jaundice. Which of the following findings would implicate hepatitis B as the etiology?",
+  "options": [
+    "Positive hepatitis B surface antigen",
+    "Positive antihepatitis B surface antibody",
+    "Positive antihepatitis A antibody",
+    "Positive antihepatitis B-core antibody"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The presence of hepatitis B surface antigen means actively replicating virus, and in the context of the history of recent needle-stick injury, this likely represents a hepatitis B infection. During the acute episode of disease, when there is active viral replication, large amounts of HBsAg and hepatitis B virus DNA can be detected in the serum, as can fully developed virions and high levels of DNA polymerase and HBeAg. Upon resolution of acute hepatitis B, HBsAg and HBeAg disappear from serum with the development of antibodies (anti-HBs and anti-HBe) against them. The development of anti-HBs is associated with elimination of infection and protection against reinfection. Anti-HBc is detected early in the course of disease and persists in serum for years. It is an excellent epidemiologic marker of infection, but is not protective.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The presence of hepatitis B surface antigen means actively replicating virus, and in the context of the history of recent needle-stick injury, this likely represents a hepatitis B infection.",
+      "Upon resolution of acute hepatitis B, HBsAg and HBeAg disappear from serum with the development of antibodies (anti-HBs and anti-HBe) against them.",
+      "The development of anti-HBs is associated with elimination of infection and protection against reinfection."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

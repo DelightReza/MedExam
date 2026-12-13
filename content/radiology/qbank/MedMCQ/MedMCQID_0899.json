@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0899",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Intensity of radiation at a distance of 4 cm is R. At the distance of 2 cm, the intensity will be?",
+  "options": [
+    "1/2 R",
+    "R",
+    "2 R",
+    "4 R"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The intensity of an X-ray beam (the number of photons per cross sectional area per unit of exposure time) depends on the distance of the measuring device from the focal spot. For a given beam, the intensity is inversely proportional to the square of the distance from the source. White and Pharoah's Oral Radiology Principles and Interpretation 8th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "The intensity of an X-ray beam (the number of photons per cross sectional area per unit of exposure time) depends on the distance of the measuring device from the focal spot.",
+      "For a given beam, the intensity is inversely proportional to the square of the distance from the source.",
+      "White and Pharoah's Oral Radiology Principles and Interpretation 8th edition"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

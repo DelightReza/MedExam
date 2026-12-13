@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0800",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Acetyl CoA is generated primarily in mitochondria. However, fatty acid synthesis from acetyl CoA occurs extramitochondrial (in the cytosol). By which one of the following mechanisms does acetyl CoA leave the mitochondrion and enter the cytosol?",
+  "options": [
+    "The acetyl group is transferred to carnitine to form acetyl carnitine, which is transpoed across the inner mitochondrial membrane to the cytosol where it reacts with CoA to regenerate acetyl CoA",
+    "Acetyl CoA condenses with oxaloacetate to form citrate, which is transpoed into the cytosol where it is cleaved to generate acetyl CoA and oxaloacetate in an ATP-dependent reaction",
+    "Acetyl CoA reacts with carbon dioxide to form malonyl CoA, which is transpoed across the mitochondrial membrane",
+    "The mitochondrial membrane permits permeation of acetyl CoA by active transpo"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Carnitine transfers fatty acids from cytosolic fatty acyl CoA to form mitochondrial fatty acyl CoA. The conversion of acetyl CoA to malonyl CoA occurs in the cytosol. Coenzyme A cannot pass through the inner mitochondrial membrane. Acetoacetyl CoA has to be conveed to HMG CoA before it is conveed to acetoacetate. Ref: Botham K.M., Mayes P.A. (2011). Chapter 23. Biosynthesis of Fatty Acids & Eicosanoids. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Carnitine transfers fatty acids from cytosolic fatty acyl CoA to form mitochondrial fatty acyl CoA.",
+      "The conversion of acetyl CoA to malonyl CoA occurs in the cytosol.",
+      "Coenzyme A cannot pass through the inner mitochondrial membrane."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0102",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 4 years old child was brought to the hospital with right impalpable testsis. During diagnostic laparoscopy for undescended testis, there are blind testicular vessels. What should be done next?",
+  "stem": "A 45 y ears old patient presented to you with ongoing massive hematemesis. The patient is ale and hemodynamically stable. What will be the first step in management?",
   "options": [
-    "Abdominal exploration",
-    "Nothing is to be done",
-    "Inguinal exploration",
-    "Scrotal exploration"
+    "Do an urgent upper GI endoscopy",
+    "Put the patient in recovery position and secure airway",
+    "Inse a cannula and sta IV fluids",
+    "Send for blood transfusion"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Undescended test (UDT) Palpable UDT Inguinal Exploration Non- Palpable UDT Diagnostic Laparoscopy",
+  "explanationSummary": "Put the patient in recovery position and secure airway(Ref BLS/ACLS Guidelines: resuscitation guidelines /adult- aclvanced-lik-suppo: Harrison 19/e p1768: Bratinwald's 10/e p844-845)BLS algorithm:Sta airway management in any patient who is collapsed/expected to collapse.Patient here is hemodynamically stable.Airway - Most impoant component at risk in this patient & requires immediate attention.Put patient in recovery position.i.e. left lateral decubitus position to prevent the risk of aspiration.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Undescended test (UDT) Palpable UDT Inguinal Exploration Non- Palpable UDT Diagnostic Laparoscopy"
+      "left lateral decubitus position to prevent the risk of aspiration."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

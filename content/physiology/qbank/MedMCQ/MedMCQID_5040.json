@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5040",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The calculated oxygen concentration in the blood is 0.0025 ml/ml of blood. Considering an atmospheric pressure as 760mmHg, how much would be the approximate oxygen tension in the blood?",
+  "options": [
+    "40mmHg",
+    "60mmHg",
+    "80mmHg",
+    "100mmHg"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Oxygen tension in the blood (PO2) can be detected using Henry's law. According to Henry's law oxygen dissolved in the blood is propoional to PaO2. Ref: Quantitative Human Physiology: An Introduction, By Joseph Feher, Page 582 ; Review of Medical Physiology, Ganong 21st Edition, Page 670.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Oxygen tension in the blood (PO2) can be detected using Henry's law.",
+      "According to Henry's law oxygen dissolved in the blood is propoional to PaO2.",
+      "Ref: Quantitative Human Physiology: An Introduction, By Joseph Feher, Page 582 ; Review of Medical Physiology, Ganong 21st Edition, Page 670."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

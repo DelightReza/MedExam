@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_0980",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "gastro_intestinal_system",
+  "topicName": "Gastro Intestinal System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 15-year-old vegetarian being treated for tuberculosis develops peripheral neuropathy. choose the one most appropriate vitamin or trace element replacement therapy to treat the described condition.",
+  "options": [
+    "Vitamin A",
+    "Niacin (Vitamin B3)",
+    "Pyridoxine (Vitamin B6)",
+    "Folate (Vitamin B9)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Treatment for tuberculosis usually includes the medication isoniazid (INH), and INH competitively inhibits pyridoxine utilization. In most children, this does not result in clinical manifestations, but in individuals with a poor dietary intake of pyridoxine (eg, teenagers, vegetarians, and exclusively breast-fed infants), numbness and tingling of the hands and feet may develop. Treatment is replacement of pyridoxine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Gastro Intestinal System",
+    "keyPoints": [
+      "Treatment for tuberculosis usually includes the medication isoniazid (INH), and INH competitively inhibits pyridoxine utilization.",
+      "Treatment is replacement of pyridoxine."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

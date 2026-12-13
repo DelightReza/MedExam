@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0022",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following cannot be diagnosed without positive ANA?",
+  "stem": "Iron is taken up into enterocytes through which of the following?",
   "options": [
-    "Drug induced lupus",
-    "SLE",
-    "Sjogren syndrome",
-    "Scleroderma"
+    "DMT-2",
+    "DMT-1",
+    "Ferroprotein 1",
+    "GLUT1"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Repeated negative testing for ANA indicates least chances of having SLE. ANA is positive in 98% of patients with SLE Limited form of scleroderma known as CREST has anti centromere antibody positive and generalized form has anti topoisomerase positive antibody Anti histone antibodies are positive in drug induced lupus Anti SS-A (RO) antibodies and anti SS-B(LA) antibodies are positive in Sjogren's Syndrome",
+  "explanationSummary": "DMT-1Iron is brought into the cell through an active transpo processProtein DMT-1 (Divalent Metal Transpoer-1),Expressed on the apical surface of enterocytes in initial pa of duodenum.DMT-1 is not specific to iron & transpos other substances like zinc, copper, cobalt & manganese.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Repeated negative testing for ANA indicates least chances of having SLE."
+      "Key answer: DMT-1"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

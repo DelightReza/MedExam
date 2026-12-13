@@ -2,33 +2,32 @@
   "qid": "MedMCQID_PSM_0126",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
+  "topicId": "epidemiological_study",
+  "topicName": "Epidemiological Study",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Maternal mortality is maximum in which period –",
+  "stem": "The study for correlation of genetic disease to consanguinity -",
   "options": [
-    "Antepartum",
-    "Peripartum",
-    "Postpartum",
-    "None"
+    "Case Contral Study",
+    "Cohort study",
+    "Cross-sectional study",
+    "Case report"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Maternal death mostly occur from the third trimester to the first week after birth. Studies show that mortality risks for mothers are particularly elevated in the first two days after birth.",
+  "explanationSummary": "Case Control Study \" The association of consanguinity with complex disorders can be studied using different approaches. For example, epidemialogial surveys could compare the frequency of a disorder in the progeny offirst cousin parents with that of unrelated parents, whereas case-control studies could compare the rates of first cousins among affected individuals and controls\".",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "Epidemiological Study",
     "keyPoints": [
-      "Maternal death mostly occur from the third trimester to the first week after birth.",
-      "Studies show that mortality risks for mothers are particularly elevated in the first two days after birth."
+      "Case Control Study \" The association of consanguinity with complex disorders can be studied using different approaches."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

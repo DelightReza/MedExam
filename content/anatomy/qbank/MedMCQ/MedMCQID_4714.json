@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANATOMY_4714",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about MELD diagnosis score -",
+  "options": [
+    "Predicts moality in patients waiting liver transplant",
+    "Higher score - Less moality risk",
+    "Predicts moality risk for a 60 day period",
+    "It is a 4 to 6 scale"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "MELD or Model for End-Stage Liver Disease is a chronic liver disease severity scoring system that uses a patient's laboratory values for serum bilirubin, serum creatinine, and the international normalized ratio for prothrombin time (INR) to predict survival. In patients with chronic liver disease, an increasing MELD score is associated with increasing severity of hepatic dysfunction and three-month moality risk. Given its accuracy in predicting sho-term survival among patients with end-stage liver disease, MELD is used by the transplant community in the United States for prioritization of patients awaiting liver transplantation. It was originally developed as a tool to predict moality after transjugular intrahepatic poosystemic shunt (TIPS).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "G.I.T",
+    "keyPoints": [
+      "In patients with chronic liver disease, an increasing MELD score is associated with increasing severity of hepatic dysfunction and three-month moality risk.",
+      "It was originally developed as a tool to predict moality after transjugular intrahepatic poosystemic shunt (TIPS)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

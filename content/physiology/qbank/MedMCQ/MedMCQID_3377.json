@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3377",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excitation_and_action_potiential",
+  "topicName": "Excitation and Action Potiential",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Latent period of muscle twitch is 10 s, contraction period is 40 s and the relaxation time is 50 s. Tetanising frequency would be:",
+  "options": [
+    "25 Hz",
+    "50 Hz",
+    "75 Hz",
+    "100 Hz"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "For tetanus to occur, stimulus must fall repeatedly in the contraction phase that will cause the accumulation of Ca++ in myoplasm leading to sustained contraction. Tetanising frequency = 1 / time of contraction phase = 1/40 = 25 Hz",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excitation and Action Potiential",
+    "keyPoints": [
+      "For tetanus to occur, stimulus must fall repeatedly in the contraction phase that will cause the accumulation of Ca++ in myoplasm leading to sustained contraction.",
+      "Tetanising frequency = 1 / time of contraction phase = 1/40 = 25 Hz"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3631",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Inhibitor of F0F1 ATPase in electron transpo chain is",
+  "options": [
+    "Antimycin",
+    "Oligomycin",
+    "2,4 nitrophenol",
+    "Barbiturate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Oligomycin is a group of Streptomyces macrolides that bind to the Oligomycin sensitivity-conferring protein (OSCP) at the F(o) subunits 6 and 9 which are found in the stalk of the F1F0-ATPase complex. This binding blocks proton conductance across the synthase complex and inhibits the synthesis of mitochondrial ATP. As an additional result, the proton pumps of the electron transpo chain are unable to operate because the gradient becomes too strong for them to overcome. NADH is then no longer oxidized and the citric acid cycle ceases to operate because the NAD+ concentrationfalls below the concentration that these enzymes can use.1,2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory chain",
+    "keyPoints": [
+      "Oligomycin is a group of Streptomyces macrolides that bind to the Oligomycin sensitivity-conferring protein (OSCP) at the F(o) subunits 6 and 9 which are found in the stalk of the F1F0-ATPase complex.",
+      "This binding blocks proton conductance across the synthase complex and inhibits the synthesis of mitochondrial ATP.",
+      "As an additional result, the proton pumps of the electron transpo chain are unable to operate because the gradient becomes too strong for them to overcome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ENT_1035",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A young man presents with an accident leading to loss of hearing in the right ear. On otoscopic examination, the tympanic membrane was intact. Pure tone audiometry shows an Air - Bone gap of 55 dB in the right ear with normal cochlear reserve. Which of the following will be the likely tympanometry finding?",
+  "options": [
+    "As type tympanogram",
+    "Ad type tympanogram",
+    "B type tympanogram",
+    "C type tympanogram"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The threshold of bone conduction is a measure of cochlear function in pure tone audiometry. The difference in the thresholds of air and bone conduction (A-B) is a measure of the degree of conductive deafness. Here this patient is having a normal cochlear function. So A-B gap of 55 dB will be because of defect in air conduction. Otoscopic examination showed an intact tympanic membrane means the ossicular discontinuity will be the reason for the hearing loss. Therefore the tympanometry finding in this patient will be Ad type tympanogram.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "The threshold of bone conduction is a measure of cochlear function in pure tone audiometry.",
+      "The difference in the thresholds of air and bone conduction (A-B) is a measure of the degree of conductive deafness.",
+      "Here this patient is having a normal cochlear function."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

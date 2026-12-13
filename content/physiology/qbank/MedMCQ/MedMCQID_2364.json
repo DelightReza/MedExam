@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2364",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "nervous_system",
+  "topicName": "Nervous system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a myelinated nerve fiber, refractive period is 1/2500 seconds. What is the impulse rate?",
+  "options": [
+    "40 per sec",
+    "250 per sec",
+    "400 per sec",
+    "2500 per sec"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "A new action potential cannot occur in an excitable fiber as long as the membrane is still depolarized from the preceding action potential. The only condition that will re-open them is for the membrane potential to return either to or almost to the original resting membrane potential level. That period is called refractory period.Refractory period for large myelinated nerve fibers is 1/2500 second; hence such a fiber can carry a maximum of about 2500 impulses a second.Ref: Ganong&;s review of medical physiology, 23rd edition, Page no:87",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nervous system",
+    "keyPoints": [
+      "A new action potential cannot occur in an excitable fiber as long as the membrane is still depolarized from the preceding action potential.",
+      "The only condition that will re-open them is for the membrane potential to return either to or almost to the original resting membrane potential level."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

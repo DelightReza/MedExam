@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6586",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "confounding_and_bias",
+  "topicName": "Confounding and Bias",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Confounding factor is associated with:-",
+  "options": [
+    "Exposure only",
+    "Outcome only",
+    "Both exposure and outcome",
+    "Neither exposure nor outcome"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Confounding factor Any factor associated with both exposure, outcome and has an independent effect in causation of outcome is a confounder. BEST METHOD TO REMOVE CONFOUNDING:- MATCHING - Removes confounding bias by distributing known confounding factors equally in two groups RANDOMISATION(2ND BEST) RESTRICTION STRATIFICATION STATISTICAL MODELLING/ MULTIVARIATE ANALYSIS STRATIFIED RANDOMISATION (BEST METHOD)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Confounding and Bias",
+    "keyPoints": [
+      "Confounding factor Any factor associated with both exposure, outcome and has an independent effect in causation of outcome is a confounder."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

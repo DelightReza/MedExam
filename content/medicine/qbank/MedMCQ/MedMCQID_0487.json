@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0487",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory",
+  "topicName": "Respiratory",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40-year-old man without a significant medical history comes to the emergency room with a 3-day history of fever and shaking chills, and a 15-minute episode of rigor. He also reports a cough productive of yellow-green sputum, anorexia, and the development of right-sided pleuritic chest pain. Shortness of breath has been present for the past 12 hours. Chest x-ray reveals a consolidated right middle lobe infiltrate, and CBC shows an elevated neutrophil count with many band forms present. Which feature would most strongly support inpatient admission and IV antibiotic treatment for this patient?",
+  "options": [
+    "Recent exposure to a family member with influenza",
+    "Respiratory rate of 36/min",
+    "Recent sexual exposure to an HIV-positive patient",
+    "Purulent sputum with gram-positive diplococci on Gram stain"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Because of the development of effective oral antibiotics (respiratory fluoroquinolones, extended spectrum macrolides), many patients with community-acquired pneumonia (CAP) can be managed as an outpatient as long as compliance and close follow-up are assured. The CURB-65 score is a validated instrument for determining if inpatient admission (either observation or full admission) is indicated. Factors predicting increased severity of infection include confusion, urea above 19 mg/dL, respiratory rate above 30, BP below 90 systolic (or 60 diastolic), and age 65 or above. If more than one of these factors is present, hospitalization should be considered.This patient's presentation (lobar pneumonia, pleuritic pain, purulent sputum) suggests pneumococcal pneumonia. The pneumococcus is the commonest organism isolated from patients with CAP.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory",
+    "keyPoints": [
+      "The CURB-65 score is a validated instrument for determining if inpatient admission (either observation or full admission) is indicated.",
+      "Factors predicting increased severity of infection include confusion, urea above 19 mg/dL, respiratory rate above 30, BP below 90 systolic (or 60 diastolic), and age 65 or above.",
+      "If more than one of these factors is present, hospitalization should be considered.This patient's presentation (lobar pneumonia, pleuritic pain, purulent sputum) suggests pneumococcal pneumonia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

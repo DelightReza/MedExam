@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_3157",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "ECG was performed on a total of 700 subjects with complaints of acute chest pain. Of these, 520 patients had myocardial infarction. Calculate the specificity of ECG: MYOCARDIAL INFARCTION ECG PRESENT ABSENT TOTAL POSITIVE 416 9 425 NEGATIVE 104 171 275 TOTAL 520 180 700",
+  "options": [
+    "20%",
+    "55%",
+    "80%",
+    "95%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Specificity=true negative/(true negative+ false positive) 171/180 x 100= 95% Ref: Medical biostatistics, 1st edition pg: 199",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Specificity=true negative/(true negative+ false positive) 171/180 x 100= 95% Ref: Medical biostatistics, 1st edition pg: 199"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5090",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "replication",
+  "topicName": "Replication",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Primers are removed by all except:",
+  "options": [
+    "Delta Polymerase",
+    "RNase H1",
+    "FEN1",
+    "None"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Primers are synthesized during DNA replication. Primer is RNA primer and RNA should not be there as a component of DNA So at the completion of replication we have to remove this RNA primer then we have to keep DNA instead of it. Enzyme of removal of primer in prokaryotes are - DNA polymerase I In Eukaryotes There are 2 organelles where DNA is present Nuclease and mitochondria Enzymes responsible for primer removal in nuclease are - RNase H - FEN-1 and - d polymerase (minor), Enzymes responsible for primer removal in mitochondria are RNase H and FEN-1",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Replication",
+    "keyPoints": [
+      "Primers are synthesized during DNA replication.",
+      "Primer is RNA primer and RNA should not be there as a component of DNA So at the completion of replication we have to remove this RNA primer then we have to keep DNA instead of it."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

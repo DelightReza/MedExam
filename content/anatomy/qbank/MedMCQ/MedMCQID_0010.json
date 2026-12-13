@@ -1,33 +1,38 @@
 {
   "qid": "MedMCQID_ANATOMY_0010",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "FMGE",
+  "year": 2018,
   "subjectId": "anatomy",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
-  "repeatTags": [],
+  "topicId": "fmge_2018",
+  "topicName": "FMGE 2018",
+  "repeatTags": [
+    "FMGE Dec 2018"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Action of the muscle marked (with arrow) on mandible is",
+  "stem": "Bleeding vessel in hemorrhoids is (FMGE Dec 2018)",
   "options": [
-    "Elevation",
-    "Depression",
-    "Retraction",
-    "Protraction"
+    "Superior rectal aery",
+    "Superior rectal vein",
+    "Middle rectal aery",
+    "Middle rectal vein"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Muscle marked - temporalis Elevators of mandible: MTM Masseter Elevation, protraction Temporalis Elevation retraction Medial pterygoid Elevation, protraction Depressors of mandible Lateral pterygoid Depression, protraction Mylohyoid Depression Ant. belly of digastric Depression Muscle of mastication develop from 1st pharyngeal arch Nerve - mandibular branch of trigeminal.",
+  "explanationSummary": "Blood of hemorrhoids is from vein > Aery > sinusoids. Hemorrhoids - engorgement of venous plexus at / inside anal sphincter. It has slight genetic predisposition, but obesity, straining during bowel movements, sedentary life- style can predispose to them. Symptoms -irritation, pain, swelling. External hemorrhoids: Hemorrhoids occurring at anal verge (distal boundary of anal canal below pectinate line) Normally have low tendency to bleed on straining at stool. Bleeding comes from inferior rectal vein. Internal hemorrhoids: Occur inside the rectum (above pectinate line) have high tendency to bleed. Bleeding from \"superior rectal vein\" Prolapsed hemorrhoids are internal hemorrhoids that pass outside anal canal & form lump, which may undergo thrombosis & become painful.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "FMGE 2018",
     "keyPoints": [
-      "belly of digastric Depression Muscle of mastication develop from 1st pharyngeal arch Nerve - mandibular branch of trigeminal."
+      "Blood of hemorrhoids is from vein > Aery > sinusoids.",
+      "Hemorrhoids - engorgement of venous plexus at / inside anal sphincter.",
+      "It has slight genetic predisposition, but obesity, straining during bowel movements, sedentary life- style can predispose to them."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

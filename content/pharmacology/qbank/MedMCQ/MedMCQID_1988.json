@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1988",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Amoxicillin + clavulanic acid is active against the following organisms EXCEPT :",
+  "options": [
+    "Methicillin resistant Staph. aureus",
+    "Penicillinase producing Staph. aureus",
+    "Penicillinase producing N. gonorrhoeae",
+    "β-lactamase producing E. coli"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Staphylococcus aureus develops resistance to methicillin by acquiring altered penicillin-binding proteins that have low affinity. No Beta-lactam antibiotic is effective against MRSA. Clavulanic acid is an inhibitor of β-lactamase. It can restore the sensitivity of penicillins against the organisms who have developed penicillinases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Staphylococcus aureus develops resistance to methicillin by acquiring altered penicillin-binding proteins that have low affinity.",
+      "No Beta-lactam antibiotic is effective against MRSA.",
+      "Clavulanic acid is an inhibitor of β-lactamase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

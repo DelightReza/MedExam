@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_7235",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42 year old male has strong positive Benedict's test, random blood sugar is > 163 mg%, fasting blood sugar is > 200mg%. Next line of investigation is:",
+  "options": [
+    "Urine glucose chaing 5 hourly",
+    "Oral GTT",
+    "Repeat benedict's test",
+    "24 hr urine sugar estimation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is B (Oral GTT): Oral glucose tolerance test (Oral GTT) should be performed when the diagnosis of diabetes is in doubt The patient in question has a random blood glucose of 163 mg/dl which is lower than the required level (200 mg/dl) to consider diabetes. He however has a fasting blood glucose level of 200mg/d1 which is well above the desired level (126 mg/dl) to consider diabetes. Although fasting blood glucose is the more reliable test for ident5ing DM, and diabetes may be diagnosed with a fasting blood glucose > 126mg/d1 such diagnosis should not be made if only a single fasting blood glucose meets the criterion. The next best step is either to repeat the test on a different day (preferred) or perform an oral GTT.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "He however has a fasting blood glucose level of 200mg/d1 which is well above the desired level (126 mg/dl) to consider diabetes.",
+      "The next best step is either to repeat the test on a different day (preferred) or perform an oral GTT."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

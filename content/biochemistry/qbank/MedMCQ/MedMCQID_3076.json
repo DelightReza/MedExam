@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3076",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "dna_replication",
+  "topicName": "DNA Replication",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Okazaki fragments are formed during -",
+  "options": [
+    "Transcription",
+    "Translation",
+    "DNA replication",
+    "None"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "DNA replication o DNA polymerases responsible for copying the DNA templates are only able to \"read\" the parental nucleotide sequence in 31 - 51 direction, and they synthesize the new DNA strands only in 51 - 31direction.o Therefore, 2 newly synthesized chains must grow in opposite directionsThe DNA chain which runs in the 31-51 direction towards replication fork as continued strand is called leading strand. This requires only one RNA primerThe DNA chain which runs in the 51-31 direction away from replication fork is called lagging strand. It is synthesized discontinously and requires numerous RNA primers. As the replication fork moves, RNA primers are synthesized at specific intervals. These RNA primers are extended by DNA polymerase III into short pieces of DNA called Okazaki fragments.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "DNA Replication",
+    "keyPoints": [
+      "This requires only one RNA primerThe DNA chain which runs in the 51-31 direction away from replication fork is called lagging strand.",
+      "It is synthesized discontinously and requires numerous RNA primers.",
+      "As the replication fork moves, RNA primers are synthesized at specific intervals."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

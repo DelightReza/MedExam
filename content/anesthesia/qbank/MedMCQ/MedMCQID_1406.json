@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1406",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Why is the effect of local anaesthesia slow in infected tissues",
+  "options": [
+    "Less vascularity causing poor diffusion of drug",
+    "Rich in enzymes that metabolize the drug",
+    "Low extracellular pH that hinders diffusion of drug into cell",
+    "Rich in K+ that inhibits binding of the drug to the receptor"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In case of infection there is acidic pH of tissue, and in that case local anaesthetics are mostly in ionized form. Ionized form of local anaesthetics is the one that binds to sodium channels, but non-ionized form is the one that is important for membrane penetration. That is the reason for delayed onset of local anaesthetics in site of infection.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "In case of infection there is acidic pH of tissue, and in that case local anaesthetics are mostly in ionized form.",
+      "Ionized form of local anaesthetics is the one that binds to sodium channels, but non-ionized form is the one that is important for membrane penetration.",
+      "That is the reason for delayed onset of local anaesthetics in site of infection."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

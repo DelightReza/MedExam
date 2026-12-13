@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5311",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_1",
+  "topicName": "Respiratory System Pa 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "With each quiet inspired breath, the fraction of alveolar air getting replaced would be:",
+  "options": [
+    "1/2 (half)",
+    "1/3rd",
+    "1/7th",
+    "1/10th"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "At the end of a quiet expiration, the volume of air remaining in the lung is functional residual capacity (FRC). The volume of FRC = 2300 mL. This is the existing alveolar air. With next quiet breath, about 500 mL (TV) is inspired. Of this, 150 mL stays in the dead space and 350 mL air will reach alveoli. This 350 mL air (with oxygen) will replace 350 mL alveolar air (containing CO2) to be mixed with dead space air and exhaled out. Out of 2300 mL of existing alveolar air, 350 mL air is getting replaced. 350/2300 = (approx.) 1/7th fraction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 1",
+    "keyPoints": [
+      "At the end of a quiet expiration, the volume of air remaining in the lung is functional residual capacity (FRC).",
+      "The volume of FRC = 2300 mL.",
+      "This is the existing alveolar air."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

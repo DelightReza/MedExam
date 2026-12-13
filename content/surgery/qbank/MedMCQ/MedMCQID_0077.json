@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0077",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A Patient presented to emergence after A with multiple rib fractures. He is conscious speaking single words. On examination, respiratory rate was 40/minute and BP was 90/40 mmHg. What is immediate next step?",
+  "stem": "A 27 years old lady with 20 weeks pregnancy presented with a thyroid nodule on right side. FNAC from the nodule was suggestive of papillary carcinoma. Which of the following is contraindicated in her management?",
   "options": [
-    "Urgent IV fluid administration",
-    "Intubate the patient",
-    "Chest X-ray",
-    "Needle inseion in 2nd intercostal space"
+    "Total thyroidectomy plus neck node dissection",
+    "Right lobectomy",
+    "Radioactive iodine ablation",
+    "Total thyroidectomy"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "A + Multiple Rib Hemothorax Pneumothorax Tension Pneumothorax Flail chest with pulmonary contusion Conscious + Speaking Single words Dyspnea Tachypnea - RR - 40 min - Tachypnea - BP - 90/40 mmHg - Low BP TENSION Pneumothorax Multiple Rib Dyspnea Tachypnea Low BP Tension Pneumothorax: d/t \"One-way valve\" air leak Complete collapse of punctured lung Mediastinum - opposite side displacement | venous return M/C Penetrating chest trauma. Blunt chest trauma with air leak Latrogenic Clinical Picture: Restlessness Tachypnea Dyspnea Distended neck veins. Management: Clinical dx with dire emergency T/t should be never delayed for radiological confirmation. Hence, CXR is not performed.",
+  "explanationSummary": "Answer- BRadioactive iodine ablation is contraindicated in pregnancy because of severe teratogenic effects.Contraindications-ChildhoodPregnancyLactationThe standard primary treatment for patients with thyroid cancer remains total or near total thyroidectomy. In a pregnant woman, both maternal and fetal outcomes shall be considered before taking the decision of surgery.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Blunt chest trauma with air leak Latrogenic Clinical Picture: Restlessness Tachypnea Dyspnea Distended neck veins.",
-      "Management: Clinical dx with dire emergency T/t should be never delayed for radiological confirmation.",
-      "Hence, CXR is not performed."
+      "In a pregnant woman, both maternal and fetal outcomes shall be considered before taking the decision of surgery."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

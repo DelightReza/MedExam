@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3079",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient complains to a physician of epigastric pain that fails to respond to antacids. Endoscopy demonstrates an ulcerated mass on the greater curvature of the stomach. Genetic studies on the tumor demonstrate an altered DCC gene. Which of the following tumor suppressor genes is found on the same chromosome as DCC?",
+  "options": [
+    "BRCA-1",
+    "DPC",
+    "NF-1",
+    "NF-2"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The tumor is gastric carcinoma, which is associated with the DCC oncogene located on the long arm of chromosome 18 (18q). DCC is also associated with carcinomas of colon. 18q also has the DPC gene, associated with pancreatic cancer. The BRCA-1 gene is associated with breast cancer and ovarian cancer, is on 17q. The NF-1 gene is associated with neurofibromatosis type I, is on 17q. The NF-2 gene is associated with neurofibromatosis type II, is on 22q.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The tumor is gastric carcinoma, which is associated with the DCC oncogene located on the long arm of chromosome 18 (18q).",
+      "DCC is also associated with carcinomas of colon.",
+      "18q also has the DPC gene, associated with pancreatic cancer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

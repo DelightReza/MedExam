@@ -2,34 +2,33 @@
   "qid": "MedMCQID_ENT_0016",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A patient of carcinoma larynx with stridor presents in casualty, immediate management is -",
+  "stem": "Which of the following sinus grows till early adulthood:-",
   "options": [
-    "Planned tracheostomy",
-    "Immediate tracheostomy",
-    "High dose steroid",
-    "Intubate, give bronchodilator and wait for 12 hours, if no response, proceed to tracheostomy"
+    "Maxillary",
+    "Ethmoidal",
+    "Frontal",
+    "Sphenoid"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Carcinoma larynx presenting with stridor means it is subglottic laryngeal carcinoma .Ideally in such cases emergency laryngectomy should be performed. “In the case of a large subglottic tumour presenting with respiratory obstruction a case could be made for doing an emergency laryngectomy.” But it is not given in the options: Intubation can not be done as growth is seen in subglottic area therefore tube can not be put. Planned tracheostomy can not be done as patient is suffering from stridor, which is an emergency. Therefore we will have to do emergency tracheostomy. With the precaution that the area of cancer should be removed within 72 hours.",
+  "explanationSummary": "Development of paranasal sinuses Sinus Present at bih 1st X-Ray appearance, Adult size Maxillary Yes 4-5 months after bih 15-18 yrs. Ethmoid Yes 1yr 12yr Sphenoid Yes 6-7yr 15yr Frontal No 4-5yr 18yr",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Carcinoma larynx presenting with stridor means it is subglottic laryngeal carcinoma .Ideally in such cases emergency laryngectomy should be performed.",
-      "Planned tracheostomy can not be done as patient is suffering from stridor, which is an emergency.",
-      "Therefore we will have to do emergency tracheostomy."
+      "Development of paranasal sinuses Sinus Present at bih 1st X-Ray appearance, Adult size Maxillary Yes 4-5 months after bih 15-18 yrs.",
+      "Ethmoid Yes 1yr 12yr Sphenoid Yes 6-7yr 15yr Frontal No 4-5yr 18yr"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

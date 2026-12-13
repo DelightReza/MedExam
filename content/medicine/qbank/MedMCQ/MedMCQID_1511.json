@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_1511",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "electrolyte_imbalance",
+  "topicName": "Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35 year old, 70 kg female presents with sodium =160 mEq/L. Calculate the free water deficit for this patient:",
+  "options": [
+    "5 L",
+    "12 L",
+    "15",
+    "20 L"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Approximate percentage water of total body mass. Patient % Children 60 Non-elderly males 60 Non-elderly females 50 Elderly males 50 Elderly females 45 Water deficit=Total body water x (current sodium -140)/140 TBW(female) = 0.5 x weight = 35 L for the patient mentioned in question Water deficit =35 x (160-140)/140 Water deficit = 5 liters",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Electrolyte Imbalance",
+    "keyPoints": [
+      "Approximate percentage water of total body mass."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

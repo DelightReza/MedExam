@@ -2,37 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0022",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A 50 year old female patient complains of difficulty in swallowing. Patient gives h/o multiple diagnostic CT-scans of the head and neck region. This patient may be predominantly susceptible to which of the following?",
+  "stem": "Density of radiograph is affected by all, except:",
   "options": [
-    "Medullary thyroid carcinoma",
-    "Follicular thyroid carcinoma",
-    "Anaplastic thyroid carcinoma",
-    "Papillary thyroid carcinoma"
+    "mA",
+    "kVp",
+    "Cone angulation",
+    "Thickness of object"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The incidence of thyroid carcinomas, predominantly papillary thyroid carcinomas, increases in humans after radiation exposure. There is strong dependence on age at exposure—susceptibility to radiation-induced thyroid cancer is higher in children than adults. There is little evidence for a dose response for individuals exposed during adulthood. Females are 2 to 3 times more susceptible than males to radiogenic and spontaneous thyroid cancers. Reference: White and Pharoah, Oral radiology, ed 8th, pg-92",
+  "explanationSummary": "Images should have optimal density and contrast to facilitate interpretation. Although milliamperage (mA), peak kilovoltage (kVp), and exposure time are crucial parameters influencing density and contrast, faulty processing can adversely affect the quality of a properly exposed radiograph. White and Pharoah, 7th ed, pg-91",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "The incidence of thyroid carcinomas, predominantly papillary thyroid carcinomas, increases in humans after radiation exposure.",
-      "There is strong dependence on age at exposure—susceptibility to radiation-induced thyroid cancer is higher in children than adults.",
-      "There is little evidence for a dose response for individuals exposed during adulthood."
+      "Images should have optimal density and contrast to facilitate interpretation.",
+      "White and Pharoah, 7th ed, pg-91"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

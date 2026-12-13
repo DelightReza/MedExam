@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2561",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "urea_cycle",
+  "topicName": "Urea cycle",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "THEME AND FOCUS: UREA CYCLE Case Study: A patient presented to casualty with nausea, vomiting. Intravenous glucose was given and the patient recovered. After few months, patient presented with same complaints. Blood glutamine was found to be increased. Also uracil levels were raised. Lead Question: What is the diagnosis?",
+  "options": [
+    "CPS-I deficiency",
+    "Arginino succinate synthetase deficiency",
+    "CPS-II deficiency",
+    "Ornithine trans carbamoylase deficiency"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Glutamine increase or Hyperammonemia is a common feature of all the urea cycle enzyme but in this case uric acid levels are also increased so it is more specifically indicating ornithine Trans Carbamoylase deficiency (See fig and treasure) and not other enzymes. Hence the diagnosis is OTC deficiency. NOTE:- CPS-II (Carbamoyl Phosphate Synthetase-II) is enzyme involved in pyrimidine synthesis, not in urea cycle.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Urea cycle",
+    "keyPoints": [
+      "Hence the diagnosis is OTC deficiency.",
+      "NOTE:- CPS-II (Carbamoyl Phosphate Synthetase-II) is enzyme involved in pyrimidine synthesis, not in urea cycle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_0459",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "g_i_t",
+  "topicName": "G.I.T",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The following is a marker of acute hepatitis B infection-",
+  "options": [
+    "DNA polymerase",
+    "Hepatitis core antigen",
+    "Anti HBs",
+    "IgG to core antigen"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "HBV-DNA can be measured by PCR in the blood. Viral loads are usually in excess of 105 copies/mL in the presence of active viral replication, as indicated by the presence of e antigen. In contrast, in individuals with low viral replication, who are HBsAg- and anti-HBe-positive, viral loads are less than 105 copies/mL. The exception is in patients who have a mutation in the pre-core protein, which means they cannot secrete e antigen into serum . Such individuals will be anti-HBe-positive but have a high viral load and often evidence of chronic hepatitis. These mutations are common in the Far East, and those patients affected are classified as having e antigen-negative chronic hepatitis. They respond differently to antiviral drugs from those with classical e antigen-positive chronic hepatitis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "G.I.T",
+    "keyPoints": [
+      "HBV-DNA can be measured by PCR in the blood.",
+      "Viral loads are usually in excess of 105 copies/mL in the presence of active viral replication, as indicated by the presence of e antigen.",
+      "In contrast, in individuals with low viral replication, who are HBsAg- and anti-HBe-positive, viral loads are less than 105 copies/mL."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

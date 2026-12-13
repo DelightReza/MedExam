@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4281",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_carbohydrate",
+  "topicName": "Metabolism of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ATP generated per TCA cycle is",
+  "options": [
+    "6",
+    "8",
+    "10",
+    "12"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ATP Generating Steps in TCA Cycle:- There are 3 NADH molecules generated during one cycle, each of them will give rise to 2 1/2 ATPs on oxidation by electron transpo chain (ETC); so altogether they will give 3 x 2 1/2 = 7 1/2 (7.5) high energy phosphates. The FADH2 will generate 1 1/2 molecules of ATP. In addition, one molecule of GTP (equivalent to one molecule of ATP) is formed by substrate-level phosphorylation. Hence, per turn of the cycle, 10 high energy phosphates are producedRef: DM Vasudevan, 7th edition, page no: 250",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of carbohydrate",
+    "keyPoints": [
+      "The FADH2 will generate 1 1/2 molecules of ATP.",
+      "In addition, one molecule of GTP (equivalent to one molecule of ATP) is formed by substrate-level phosphorylation.",
+      "Hence, per turn of the cycle, 10 high energy phosphates are producedRef: DM Vasudevan, 7th edition, page no: 250"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

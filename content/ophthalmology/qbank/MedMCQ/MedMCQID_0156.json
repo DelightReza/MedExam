@@ -2,36 +2,38 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0156",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "all_india_exam",
-  "topicName": "All India exam",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A 25 year-old-male presents with sudden painless loss of vision. The ocular and systemic examination is normal. What is probable diagnosis?",
+  "stem": "Chalky white optic disc on fundus examination is seen in all, except:",
   "options": [
-    "Retinal detachment",
-    "Eale's disease",
-    "Glaucoma",
-    "Optic neuritis"
+    "Syphilis",
+    "Lebers hereditary optic neuropathy",
+    "Post papilledema optic neuritis",
+    "Traumatic injury to the optic nerve"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Optic neuritis is an inflammatory, demyelinating condition that causes acute, usually monocular, visual loss. Most cases of acute demyelinating optic neuritis occur in women (two-thirds) and typically develop in patients between the ages of 20 and 40.",
+  "explanationSummary": "Chalky white optic disc is not seen in traumatic injury of the optic nerve. Ref: Practical Approach to Ophthalmoscopic Retinal Diagnosis By A. K. Gupta, Shahana Mazumdar, Saurabh Choudhry, M.D, Page 68 ; Clinical Ophthalmology By Kanski, 4th Edition, Pages 588-9",
   "distractorExclusions": [],
   "pearl": {
-    "title": "All India exam",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Optic neuritis is an inflammatory, demyelinating condition that causes acute, usually monocular, visual loss.",
-      "Most cases of acute demyelinating optic neuritis occur in women (two-thirds) and typically develop in patients between the ages of 20 and 40."
+      "Chalky white optic disc is not seen in traumatic injury of the optic nerve.",
+      "Ref: Practical Approach to Ophthalmoscopic Retinal Diagnosis By A.",
+      "Gupta, Shahana Mazumdar, Saurabh Choudhry, M.D, Page 68 ; Clinical Ophthalmology By Kanski, 4th Edition, Pages 588-9"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

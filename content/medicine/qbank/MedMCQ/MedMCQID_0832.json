@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0832",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 63-year-old man becomes oliguric 2 days following an open cholecystectomy. Which of the following findings would suggest that prerenal ARF is a major factor in the etiology?",
+  "options": [
+    "postural hypotension",
+    "fractional excretion of sodium is 3%",
+    "specific gravity is 1.012",
+    "the urine sodium is 30 mEq/L"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Although evidence of volume contraction cannot confirm prerenal ARF, as this can progress into intrinsic renal failure, it suggests that prerenal factors are contributing. In prerenal ARF, specific gravity is usually > 1.020 and sodium concentration is < 10 mmol/L. The fractional excretion of sodium relates sodium clearance to creatinine clearance and is more sensitive than direct measurements of sodium excretion. In prerenal azotemia, sodium is avidly resorbed from glomerular filtrate, but not in intrinsic renal azotemia because of tubular epithelial cell injury. Creatinine is resorbed less efficiently in both conditions. Therefore, the fractional excretion of sodium is <1% in prerenal azotemia (often much less) whereas it is >1% in intrinsic renal azotemia. Fractional excretion of sodium(%)=UNa/PCrxPNa/UCrx100.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "Although evidence of volume contraction cannot confirm prerenal ARF, as this can progress into intrinsic renal failure, it suggests that prerenal factors are contributing.",
+      "In prerenal ARF, specific gravity is usually > 1.020 and sodium concentration is < 10 mmol/L.",
+      "The fractional excretion of sodium relates sodium clearance to creatinine clearance and is more sensitive than direct measurements of sodium excretion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

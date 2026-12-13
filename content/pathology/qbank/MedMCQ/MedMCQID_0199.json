@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0199",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "general_concepts",
-  "topicName": "General Concepts",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is essential for tumor metastasis?",
+  "stem": "A patient arrives at the emergency department complaining of midsternal chest pain. Which of the following nursing action should take priority?",
   "options": [
-    "Angiogenesis",
-    "Tumorogenesis",
-    "Apoptosis",
-    "Inhibition of tyrosine kinase activity"
+    "A complete history with emphasis on preceding events.",
+    "An electrocardiogram",
+    "Careful assessment of vital signs",
+    "Chest exam with auscultation"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Metastasis is a complex series of steps in which cancer cells leave the original tumor site and migrate to other pas of the body the bloodstream or the lymphatic system. One of the critical events required for metastasis is the growth of a new network of blood vessels, called tumor angiogenesis.",
+  "explanationSummary": "The priority nursing action for a patient arriving at the ED in distress is always assessment of vital signs. This indicates the extent of physical compromise and provides a baseline by which to plan further assessment and treatment. A thorough medical history, including onset of symptoms, will be necessary and it is likely that an electrocardiogram will be performed as well, but these are not the first priority. Similarly, chest exam with auscultation may offer useful information after vital signs are assessed.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General Concepts",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Metastasis is a complex series of steps in which cancer cells leave the original tumor site and migrate to other pas of the body the bloodstream or the lymphatic system.",
-      "One of the critical events required for metastasis is the growth of a new network of blood vessels, called tumor angiogenesis."
+      "The priority nursing action for a patient arriving at the ED in distress is always assessment of vital signs.",
+      "This indicates the extent of physical compromise and provides a baseline by which to plan further assessment and treatment.",
+      "A thorough medical history, including onset of symptoms, will be necessary and it is likely that an electrocardiogram will be performed as well, but these are not the first priority."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

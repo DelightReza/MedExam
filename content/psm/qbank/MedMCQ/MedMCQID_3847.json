@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3847",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "classification_coho_study",
+  "topicName": "Classification, Coho Study",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a study carried out prospectively, out of 1000 truck drivers who were using mobile while driving, 300 met an accident. During the same period, out of 5000 truck drivers who were not using mobile while driving, 300 met an accident. Relative Risk is:-",
+  "options": [
+    "1",
+    "3",
+    "5",
+    "0.2"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Exposure is mobile usage while driving, incidence of accidents under consideration is that of: Incidence of exposed (IE)= 300/1000 Incidence of non-exposed (INE) = 300/5000 RR(Relative Risk) = = 5 ( thus mobile usage is associated with 5 times increased incidence of accident)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Classification, Coho Study",
+    "keyPoints": [
+      "Key answer: 5"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

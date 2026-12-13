@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4922",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 58-year-old man is referred to your office after evaluation in the emergency room for abdominal pain. The patient was diagnosed with gastritis, but a CT scan with contrast performed during the work-up of his pain revealed a 2-cm adrenal mass. The patient has no history of malignancy and denies erectile dysfunction (ED). Physical examination reveals a BP of 122/78 with no gynecomastia or evidence of Cushing syndrome. His serum potassium is normal. What is the next step in determining whether this patient's adrenal mass should be resected?",
+  "options": [
+    "Plasma aldosterone/renin ratio",
+    "Estradiol level",
+    "Plasma metanephrines and dexamethasone-suppressed cortisol level",
+    "Testosterone level"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has what is commonly referred to as an adrenal incidentaloma. If the mass is greater than 1 cm, the first step is to determine whether it is a functioning or nonfunctioning tumor via measurement of serum metanephrines (pheochromocytoma) and dexamethasone-suppressed cortisol (Cushing syndrome) levels. As the patient has no history of malignancy, a CT-guided fine-needle aspiration is not required. The patient has normal BP and potassium; therefore, plasma aldosterone/plasma renin ratio to evaluate primary hyperaldosteronism is not required. There are no signs of feminization or erectile dysfunction, so sex-steroid measurement is not indicated. Contrast-enhanced CT after appropriate serum work-up determines true size and characteristics (Hounsfield units ).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "This patient has what is commonly referred to as an adrenal incidentaloma.",
+      "As the patient has no history of malignancy, a CT-guided fine-needle aspiration is not required.",
+      "The patient has normal BP and potassium; therefore, plasma aldosterone/plasma renin ratio to evaluate primary hyperaldosteronism is not required."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

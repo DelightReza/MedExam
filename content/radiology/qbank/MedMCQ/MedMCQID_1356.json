@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1356",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals In Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True regarding X ray production",
+  "options": [
+    "Reducing the actual focal spot reduces the heat load on the target",
+    "Increasing the tube voltage increases the heat production at target",
+    "A rotating anode cannot take a higher heat load than a stationary anode",
+    "Increasing the target increases the target heat rating for a given effective spot size."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer: b) Increasing the tube voltage increases the heat production at targetStatementExplanationReducing the actual focal spot reduces the heat load on the targetFalse. This results in the heat being spread over a reduced areaIncreasing the tube voltage increases the heat production at the targetTrue. Increasing the tube voltage increases the kinetic energy of the electrons, the majority of which is lost as heat on collision with the target.A rotating anode cannot take a higher heat load than a stationary anodeA rotating anode results in the heat being spread over a larger area and is oneof the methods used to reduce target heatingIncreasing the target angle increases the target heat rating for a given effective spot sizeFalse.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals In Radiology",
+    "keyPoints": [
+      "Answer: b) Increasing the tube voltage increases the heat production at targetStatementExplanationReducing the actual focal spot reduces the heat load on the targetFalse.",
+      "This results in the heat being spread over a reduced areaIncreasing the tube voltage increases the heat production at the targetTrue."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

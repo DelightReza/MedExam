@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OBGYN_0011",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following will not decrease mother to child transmission of HIV?",
+  "stem": "During pregnancy baby can be affected in utero in all except:",
   "options": [
-    "Avoid breastfeeding",
-    "Vaginal delivery",
-    "Zidovudine given to mother antenataly and to neonate after bih",
-    "Vitamin A supplementation given to mother"
+    "Candida",
+    "Syphilis",
+    "Toxoplasmosis",
+    "Polio"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B (Vaginal delievery)Vaginal delivery increases risk of mother to childhood transmission of HIV.'HIV can be transmitted through breast milk, avoiding breast feeding decreases the mother to child transmission of HIV.'",
+  "explanationSummary": "In case of polio only feco-oral transmission is known, no placental transmission has been reported yet All other disease mentioned may be transmitted to fetus by mother I am in doubt about candida, because although congenital candidiasis can occur, the mode of transmission is not transplacental but ascending infection from external genitals of mother or during parturition. But as far as the answer is concerned it is undoubtedly “POLIO”.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Vaginal delivery"
+      "But as far as the answer is concerned it is undoubtedly “POLIO”."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

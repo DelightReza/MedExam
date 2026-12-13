@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_7303",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "In Wolf Parkinson white syndrome all are true except",
+  "options": [
+    "Digoxin is contraindicated",
+    "Short PR interval",
+    "RBBB pattern seen in type B WPW syndrome",
+    "Broad QRS complex"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "WPW type - A: left sided accessory pathway → RBBB pattern WPW type - B: right sided accessory pathway → LBBB pattern",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "WPW type - A: left sided accessory pathway → RBBB pattern WPW type - B: right sided accessory pathway → LBBB pattern"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

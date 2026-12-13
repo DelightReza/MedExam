@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_2169",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "thyroid",
+  "topicName": "Thyroid",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Whole-body iodine scan after total thyroidectomy is not recommended for which thyroid cancer ?",
+  "options": [
+    "Papillary thyroid cancer",
+    "Anaplastic thyroid cancer",
+    "Medullary thyroid cancer",
+    "Follicular thyroid cancer"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Whole-body iodine scan is recommended for differentiated thyroid cancer , which fulfill following conditions : Tumors - between 1cm-4cm Confined to the thyroid Do not have nodal or distant metastasis, Adverse histologic subtype (tall cell) Vascular invasion. =Unlike differentiated thyroid cancer, Medullary thyroid carcinoma cells do not concentrate radioactive iodine and are not sensitive to manipulation of thyroid-stimulating hormone.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Thyroid",
+    "keyPoints": [
+      "=Unlike differentiated thyroid cancer, Medullary thyroid carcinoma cells do not concentrate radioactive iodine and are not sensitive to manipulation of thyroid-stimulating hormone."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

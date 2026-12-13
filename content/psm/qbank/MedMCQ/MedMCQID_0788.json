@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0788",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "dnb_2018",
+  "topicName": "DNB 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cross product ratio is used in:-",
+  "options": [
+    "Cross- sectional study",
+    "Case control study",
+    "Coho study",
+    "Ecological study"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Framework of a case control study (The 2 x 2 contigency table) Suspected or risk factors Cases (Disease present) Control (Disease absent) Present Absent ac bd a+c b+d Cross product ratio is another name for Odds ratio. It used to calculate strength of association between risk factor and outcome in case of case control studies. Odds Ratio (OR) = (a x d)/(b x c) Since it involves cross multiplying the values in the 2x2 Contingency table, it is called cross product ratio In coho study , Relative Risk (or Risk Ratio) is determined Cross sectional studies deal with determining prevalence of disease Ecological study is used to determine correlation",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "DNB 2018",
+    "keyPoints": [
+      "It used to calculate strength of association between risk factor and outcome in case of case control studies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

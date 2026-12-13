@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0601",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "nervous_system",
+  "topicName": "Nervous System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "During a voluntary movement, the Golgi tendon organ provides the central nervous system with information about",
+  "options": [
+    "The length of the muscle being moved",
+    "The velocity of the movement",
+    "The blood flow to the muscle being moved",
+    "The tension developed by the muscle being moved"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "(D) The tension developed by the muscle being moved # The Golgi tendon organ (GTO) is located in the tendon of skeletal muscles & therefore is in series with the muscle.> Each time the muscle contracts, the tension developed by the muscle causes the GTO to be stretched. It helps to control the tension developed in the muscle.> The 1b afferent fibers, which innervate the GTO, fire in proportion to the amount of GTO stretch, and therefore their firing rate provides the CNS with information about the amount of tension developed by the muscle.> The muscle length and speed of shortening are sent to the CNS by la afferents that innervate the intrafusal fibers within muscle spindles.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nervous System",
+    "keyPoints": [
+      "Key answer: The tension developed by the muscle being moved"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

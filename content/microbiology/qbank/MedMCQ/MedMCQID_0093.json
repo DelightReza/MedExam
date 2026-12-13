@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0093",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "R-factor in bacteria is transferred by",
+  "stem": "Mammalian Mitochondria are involved in all of the following Except",
   "options": [
-    "Transduction",
-    "Transformation",
-    "Conjugation",
-    "Vertical transmission"
+    "Fatty acid synthesis",
+    "DNA synthesis",
+    "Fatty acid oxidation (b-oxidation)",
+    "Protein synthesis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Conjugation Bacterial conjugation is the transfer of genetic material between bacteria through direct cell to cell contact or through a bridge- like the connection between two cells. Conjugation is a process whereby a donor (male) bacterium makes physical contact with a recipient (female) bacterium. Donor status is determined by the presence of plasmid. This plasmid codes for specialized fimbria (sex pilus) and for self-transfer. Sex pilus (conjugation tube) helps in transfer of genetic material from male bacterium to female bacterium. The plasmid is known as transfer factor (sex factor or fertility factor). The plasmid may be R factory which codes for transferrable multiple drug resistance.",
+  "explanationSummary": "Protein synthesis is a cytoplasmic process.Fatty acid synthesis stas with the production of Acetyl Co-A within the mitochondria. b-oxidation of fatty acid oxidation also occurs in mitochondria. Mitochondrial DNA synthesis occurs within the mitochondria.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "All India exam",
     "keyPoints": [
-      "Conjugation Bacterial conjugation is the transfer of genetic material between bacteria through direct cell to cell contact or through a bridge- like the connection between two cells.",
-      "Conjugation is a process whereby a donor (male) bacterium makes physical contact with a recipient (female) bacterium.",
-      "Donor status is determined by the presence of plasmid."
+      "Protein synthesis is a cytoplasmic process.Fatty acid synthesis stas with the production of Acetyl Co-A within the mitochondria.",
+      "b-oxidation of fatty acid oxidation also occurs in mitochondria.",
+      "Mitochondrial DNA synthesis occurs within the mitochondria."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

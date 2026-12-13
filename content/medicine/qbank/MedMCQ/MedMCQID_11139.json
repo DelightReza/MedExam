@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_11139",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "oncology",
+  "topicName": "Oncology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 25-year-old woman complains of persistent bleeding for 5 days after a dental extraction. She has noticed easy bruisability since childhood and was given a blood transfusion at age 17 because of prolonged bleeding after an apparently minor cut. She denies ecchymoses or bleeding into joints. Her father has noticed similar symptoms but has not sought medical care. Physical examination is normal except for mild oozing from the dental site. She does not have splenomegaly or enlarged lymph nodes. Her CBC is normal, with a platelet count of 230,000. Her prothrombin time is normal, but the partial thromboplastin time is mildly prolonged. The bleeding time is 12 minutes (normal 3-9 minutes). What is most appropriate way to control her bleeding?",
+  "options": [
+    "Factor VIII concentrate",
+    "Fresh frozen plasma",
+    "Desmopressin (DDAVP)",
+    "Whole blood transfusion"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This woman's lifelong history of excessive bleeding suggests an inherited bleeding problem, as does the positive family history. The prolonged PTT indicates a deficiency of factors VIII, IX, XI, or XII, but the commonest of these deficiencies (classic hemophilia A and Christmas disease, or hemophilia B) are vanishingly rare in women. Furthermore, the continued oozing from dental sites and the absence of ecchymoses or hemarthroses suggest a platelet function disorder, as does the prolonged bleeding time. Von Willebrand disease is an autosomal dominant condition that leads to both platelet and factor VIII dysfunction and is the likeliest diagnosis in this patient.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oncology",
+    "keyPoints": [
+      "This woman's lifelong history of excessive bleeding suggests an inherited bleeding problem, as does the positive family history.",
+      "Furthermore, the continued oozing from dental sites and the absence of ecchymoses or hemarthroses suggest a platelet function disorder, as does the prolonged bleeding time.",
+      "Von Willebrand disease is an autosomal dominant condition that leads to both platelet and factor VIII dysfunction and is the likeliest diagnosis in this patient."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

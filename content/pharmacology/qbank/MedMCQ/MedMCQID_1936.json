@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1936",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ACE inhibitors should not be used along with ?",
+  "options": [
+    "Amiloride",
+    "CCB",
+    "Spironolactone",
+    "Thiazides"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Spironolactone ACE inhibitor and diuretics ACE inhibitors cause hyperkalemia, therefore they can be combined with furosemide or thiazide diuretics which cause hypokalemia and nullify the hyperkalemic effect of ACE inhibitors. On the other hand potassium sparing diuretics (spironolactone, eplerenone, amiloride, triamterene) are contraindicated as they cause hyperkalemia and aggrevate the hyperkalemia caused by ACE inhibitors.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Key answer: Spironolactone"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

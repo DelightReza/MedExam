@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2785",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two normal, healthy subjects volunteer for a study on insulin secretion. In Patient 1, blood glucose is increased to 150 mg/dL by direct intravenous infusion. In Patient 2, blood glucose is increased to 150 mg/dL by ingestion of oral glucose. The peak plasma insulin concentration produced in Patient 1 is 70 uU/mL while in Patient 2, it is 95 uU/mL. Which of the following best explains the higher insulin concentration in Patient 2?",
+  "options": [
+    "Ingested glucose activates a sympathetic reflex that increases b cell release of insulin",
+    "Ingested glucose increases duodenal secretion of gastric inhibitory peptide (GIP), increasing b cell release of insulin",
+    "Intravenous glucose increases islet cell secretion of somatostatin, inhibiting b cell release of insulin",
+    "Intravenous glucose increases islet cell secretion of glucagon, inhibiting b cell release of insulin"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ingestion of glucose results in secretion of a \"gut factor\" into the blood that subsequently increases insulin secretion by b cells. The most likely candidate for this action is the intestinal peptide known as gastric inhibitory peptide (GIP), which obviously was named for its effects on the stomach. GIP secretion is increased during ingestion of glucose and the blood level produced is sufficient to stimulate insulin secretion. Because of this effect on insulin secretion, GIP is sometimes referred to as glucose-dependent insulinotropic peptide. Activation of the sympathetic innervation to the pancreas inhibits insulin secretion an a2-adrenergic mechanism. Hence, any sympathetic reflexes activated during ingestion of glucose would decrease insulin secretion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Ingestion of glucose results in secretion of a \"gut factor\" into the blood that subsequently increases insulin secretion by b cells.",
+      "The most likely candidate for this action is the intestinal peptide known as gastric inhibitory peptide (GIP), which obviously was named for its effects on the stomach.",
+      "GIP secretion is increased during ingestion of glucose and the blood level produced is sufficient to stimulate insulin secretion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

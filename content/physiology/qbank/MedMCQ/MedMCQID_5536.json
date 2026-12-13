@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5536",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "endocrine_system",
+  "topicName": "Endocrine System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient has a goiter associated with high plasma levels of both TRH and TSH. Her hea rate is elevated. This patient most likely has which condition?",
+  "options": [
+    "An endemic goiter",
+    "A hypothalamic tumor secreting large amounts of TRH",
+    "A pituitary tumor secreting large amounts of TSH",
+    "Graves' disease"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A hypothalamic tumor secreting large amounts of TRH would stimulate the pituitary gland to secrete increased amounts of TSH. As a result, the secretion of thyroid hormones would increase, which would result in an elevated hea rate. In comparison, a patient with either a pituitary tumor secreting large amounts of TSH or Graves' disease would have low plasma levels of TRH because of feedback. Both TRH and TSH levels would be elevated in an endemic goiter, but the hea rate would be depressed because of the low rate of T4 secretion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrine System",
+    "keyPoints": [
+      "A hypothalamic tumor secreting large amounts of TRH would stimulate the pituitary gland to secrete increased amounts of TSH.",
+      "As a result, the secretion of thyroid hormones would increase, which would result in an elevated hea rate.",
+      "In comparison, a patient with either a pituitary tumor secreting large amounts of TSH or Graves' disease would have low plasma levels of TRH because of feedback."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

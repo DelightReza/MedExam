@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_0698",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "electrolyte_imbalance",
+  "topicName": "Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "29 year old female with history of Sjogren's syndrome presents with a 2 day episode of watery diarrhea 2 days ago. Physical examination is unremarkable. Because of her history, the physician decides to check her urine electrolytes. Urine chemistry: K = 31, Na = 100, Cl = 105. Her current diagnosis is?",
+  "options": [
+    "Renal tubular acidosis",
+    "Hypochloremic Metabolic alkalosis",
+    "Malignant hypeension",
+    "Respiratory alkalosis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "* The urine electrolytes are used to distinguish between A and diarrhea * UAG is an indirect measure of ammonium excretion * UAG = (Na + K) - Cl * UAG = ( 100 + 31 ) - 105 = 26 * A positive UAG suggest A because in the setting of diarrhea, ammonium chloride concentration in the urine would be high and the UAG would be negative. * A positive value suggests that the kidney is unable to adequately excrete ammonium, leading to a reduction in net acid excretion and thus metabolic acidosis. Hyperkalemia, acidemia is seen in type IV A Type IV A associated with Diabetes Mellitus",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Electrolyte Imbalance",
+    "keyPoints": [
+      "* A positive value suggests that the kidney is unable to adequately excrete ammonium, leading to a reduction in net acid excretion and thus metabolic acidosis.",
+      "Hyperkalemia, acidemia is seen in type IV A Type IV A associated with Diabetes Mellitus"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

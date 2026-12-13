@@ -2,37 +2,38 @@
   "qid": "MedMCQID_ENT_0097",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "larynx",
+  "topicName": "Larynx",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A 38-year-old gentleman repos of decreased hearing in the right ear for the last two years. On testing with a 512 Hz tuning fork, the Rinne&;s test without masking is negative in the right ear and positive on the left ear. With Weber&;s test, the tone is perceived as louder in the right ear. The most likely diagnosis in the patient is",
+  "stem": "All are true about vocal cord nodule except:",
   "options": [
-    "Right conductive hearing loss",
-    "Right sensorineural hearing loss",
-    "Left sensorineural hearing loss",
-    "Left conductive hearing loss"
+    "Caused by phonotrauma",
+    "Commonly occur at Junction of middle & posterior 1/3",
+    "Common at junction of A 1/3 with P 2/3",
+    "Common in teachers"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The characteristics of conductive hearing loss are: 1. Negative Rinne test, i.e. BC > AC. 2. Weber lateralized to poorer ear. 3. Normal absolute bone conduction. 4. Low frequencies affected more. 5. Audiometry shows bone conduction better than air conduction with air-bone gap. Greater the air-bone gap, more is the conductive loss 6. Loss is not more than 60 dB. 7. Speech discrimination is good. Ref: Dhingra 7e pg 31.",
+  "explanationSummary": "(Commonly occur at Junction of middle & posterior 1/3 ) VOCAL NODULES (SINGER'S OR SCREAMER S NODES)PL Dhingra 6th/303-04# Their size varies from tha t of pin-head to half a peaThey are the result of vocal trauma when person speaks in unnatural low tones for prolonged periods or at high intensitiesThey mostly affect teachers, actors, vendors or pop singers. They are also seen in school going children who are too assertive <PS# talkativePatients complains of hoarseness. Vocal fatigue & pain in the neck on prolonged phonation are other common symptomsEarly cases of vocal nodules can he treated conservatively by educating the patient in proper use of voice. With this treatment, many nodules in children disappear completelySurgery is required for large nodules or nodules of long standing in adults.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Larynx",
     "keyPoints": [
-      "The characteristics of conductive hearing loss are: 1.",
-      "Negative Rinne test, i.e.",
-      "Weber lateralized to poorer ear."
+      "They are also seen in school going children who are too assertive <PS# talkativePatients complains of hoarseness.",
+      "Vocal fatigue & pain in the neck on prolonged phonation are other common symptomsEarly cases of vocal nodules can he treated conservatively by educating the patient in proper use of voice.",
+      "With this treatment, many nodules in children disappear completelySurgery is required for large nodules or nodules of long standing in adults."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

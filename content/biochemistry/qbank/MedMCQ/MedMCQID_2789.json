@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2789",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "nutrition_digestion",
+  "topicName": "Nutrition & Digestion",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A medical student has been studying for exams and neglects to eat anything for 12 hours. At this point, the student opens a large bag of pretzels and eats every one of them in a short period. Which one of the following effects will this meal have on the student's metabolic state?",
+  "options": [
+    "Liver glycogen stores will be replenished.",
+    "The rate of gluconeogenesis will be increased.",
+    "The rate at which fatty acids are converted to adipose triacylglycerols will be reduced.",
+    "Blood glucagon levels will increase."
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "After a meal of carbohydrates (the major ingredient of pretzels), glycogen is stored in the liver and in muscle, and triacylglycerols are stored in adipose tissue. Owing to the rise in glucose level in the blood (from the carbohydrates in the pretzels), insulin is released from the pancreas, and the level of glucagon in the blood decreases. Because blood glucose levels have increased, there is no longer a need for the liver to synthesize glucose, and gluconeogenesis decreases. The change in insulin to glucagon ratio also inhibits the breakdown of triacylglycerols and favors their synthesis. The brain oxidizes glucose to CO2 andH2 O, whereas the red blood cells produce lactate from glucose because red blood cells cannot carry out aerobic metabolism.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nutrition & Digestion",
+    "keyPoints": [
+      "After a meal of carbohydrates (the major ingredient of pretzels), glycogen is stored in the liver and in muscle, and triacylglycerols are stored in adipose tissue.",
+      "Owing to the rise in glucose level in the blood (from the carbohydrates in the pretzels), insulin is released from the pancreas, and the level of glucagon in the blood decreases.",
+      "Because blood glucose levels have increased, there is no longer a need for the liver to synthesize glucose, and gluconeogenesis decreases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

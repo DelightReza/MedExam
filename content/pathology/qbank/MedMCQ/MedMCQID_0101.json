@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0101",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following statement is not true about glomerular basement membrane?",
+  "stem": "A 10-year old boy was presented with a mass in abdomen. On imaging, the para-aoic lymph nodes were enlarged. On biopsy, starry sky appearance was seen. What is the underlying abnormality?",
   "options": [
-    "Type III collagen is present",
-    "Glomerular basement membrane is stained with PAS",
-    "Glomerular basement membrane acts as filtration barrier",
-    "Glomerular basement membrane is involved in charge dependent filtration"
+    "p53 gene mutation",
+    "Rb gene mutation",
+    "Translocation involving BCR-ABL gene",
+    "Translocation involving Myc gene"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Type III collagen is present Type IV collagens (not the type HI collagen) are the main components of the basement membrane, together with laminin.\"The basement membrane is synthesized by contributions from the overlying epithelium and underlying mesenchymal cells, forming a flat lamellar \"chicken wire\" mesh (although labeled as a membrane; it is quite porous). The major constituents are amorphous nonfibrillar type IV collagen and lantinin.\" '\"Type IV collagens have long but interrupted triple-helical domains and form sheets instead of fibrils; they are the main components of the basement membrane, together with laminin",
+  "explanationSummary": "Translocation involving Myc geneStarry eye pattern on biopsy - Highly suggestive of Burkitt lymphoma.All forms of Burkitt lymphoma associated with translocations of c-MYC gene on chromosome 8.Burkitt lymphoma:Tumor exhibiting high mitotic index & contains numerous apoptotic cells.Nuclear remnants of apoptopic cells are phagocytosed by interspersed benign macrophages.These phagocytes with abundant clear cytoplasm, creating a characteristic \"starry sky\" pattern.\"Etiology:All forms of Burkitt lymphoma are associated with translocations of c-MYC gene on chromosome S.Genetic mutation & associated conditions:TranslocationGene (Chromosome)Malignancy(9;22) (q34;q11)ABL-BCRChronic myeloid leukemia(11;14)(q13;q32)BCL1-IgHMantle cell lymphoma(8;21)RUNX1-RUNX1T1 (15;17)PML-RARAAcute myeloid leukemia(16;16)CBFB-MYH11 (11;22)(q24;q12)FLII-EWSEwing's sa…",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Type III collagen is present"
+      "Key answer: Translocation involving Myc gene"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4483",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood_transfusion",
+  "topicName": "Blood transfusion",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ABO incompatibility not seen with:",
+  "options": [
+    "Fresh frozen plasma",
+    "Platelet rich plasma",
+    "Single donor platelets",
+    "Cryoprecipitate"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ABO incompatibility is seen with Whole Blood Plasma Platelets -ABO incompatible plasma carries a high risk of transfusion reactions, therefore, plasma transfusions should always be ABO compatible. -The platelets bear the intrinsic ABO antigens. So, platelet-rich plasma and single donor platelets also should be preferably ABO compatible. -So, the answer of exclusion is cryoprecipitate. It is not carrying ABO antigens but should preferably be ABO compatible to avoid even the minimal risk of hemolytic reaction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood transfusion",
+    "keyPoints": [
+      "ABO incompatibility is seen with Whole Blood Plasma Platelets -ABO incompatible plasma carries a high risk of transfusion reactions, therefore, plasma transfusions should always be ABO compatible.",
+      "-The platelets bear the intrinsic ABO antigens.",
+      "So, platelet-rich plasma and single donor platelets also should be preferably ABO compatible."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

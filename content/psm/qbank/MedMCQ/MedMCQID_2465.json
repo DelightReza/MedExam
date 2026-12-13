@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2465",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person has received complete immunization against tetanus 10 years ago, now he presents with a clean wound without any lacerations from an injury sustained 3 hours ago. What should he now be given?",
+  "options": [
+    "Full course of tetanus toxoid",
+    "Single dose of tetanus toxoid",
+    "Human tetanus globulin",
+    "Human tetanus globulin and single dose of toxoid"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "As the person has recieved last booster dose 10 years ago, he needs to be given both human immunoglobulins and tetanus toxoids. Also know: If the last booster was received within last 5 years there is no need to give TT dose. If last booster has been received between 5 - 10 years of time period, only one dose of TT is to be given. Ref: Park 20/e, Page 287",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "As the person has recieved last booster dose 10 years ago, he needs to be given both human immunoglobulins and tetanus toxoids.",
+      "Also know: If the last booster was received within last 5 years there is no need to give TT dose.",
+      "If last booster has been received between 5 - 10 years of time period, only one dose of TT is to be given."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3840",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "neet_jan_2020",
+  "topicName": "NEET Jan 2020",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with pH of 7, pCO2 of 30 mmHg and Bicarbonate levels of 10 meq. What is the acid base abnormality?",
+  "options": [
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "Metabolic Acidosis",
+    "Respiratory Acidosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Since pH is less, and HCO3 is less, it implies metabolic acidosis Now for compensation pCO2 = HCO3 + 15 = 10 + 15 = 25 mm Hg The value predicted is not matching with given pCO2 of 30 mmHg. Implies compensation is not there and it is a mixed disorder. Conclusion metabolic acidosis with respiratory acidosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "NEET Jan 2020",
+    "keyPoints": [
+      "Since pH is less, and HCO3 is less, it implies metabolic acidosis Now for compensation pCO2 = HCO3 + 15 = 10 + 15 = 25 mm Hg The value predicted is not matching with given pCO2 of 30 mmHg.",
+      "Implies compensation is not there and it is a mixed disorder.",
+      "Conclusion metabolic acidosis with respiratory acidosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

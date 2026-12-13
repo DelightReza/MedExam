@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_0992",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "cll_cml",
+  "topicName": "CLL & CML",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice"
+  ],
+  "stem": "First line treatment of T315I mutation in CML management is?",
+  "options": [
+    "Bosutinib",
+    "Tofacitinib",
+    "Ponatinib",
+    "Nilotinib"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "T315I mutation is a mutation in the critical BCR-ABL kinase in the ATP-binding pocket This prevents imatinib binding and hence leads to resistance to imatinib, nilotinib, bosutinib, and dasatinib. Only drug effective for T315I mutation CML = Ponatinib. Otherwise DOC CML= Imatinib. DOC for Imatinib resistant CML = Bosutinib DOC in case of failure of > 2 Tyrosine kinase inhibitor = OMACETAXINE",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CLL & CML",
+    "keyPoints": [
+      "T315I mutation is a mutation in the critical BCR-ABL kinase in the ATP-binding pocket This prevents imatinib binding and hence leads to resistance to imatinib, nilotinib, bosutinib, and dasatinib.",
+      "Only drug effective for T315I mutation CML = Ponatinib.",
+      "Otherwise DOC CML= Imatinib."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

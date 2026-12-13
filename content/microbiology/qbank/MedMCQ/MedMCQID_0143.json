@@ -2,35 +2,33 @@
   "qid": "MedMCQID_MICROBIOLOGY_0143",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "general_microbiology_sterilization_and_bacterial",
-  "topicName": "General Microbiology (Sterilization and Bacterial Genetics)",
+  "topicId": "bacteriology",
+  "topicName": "Bacteriology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following is the most widespread method of genetic transfer among bacteria?",
+  "stem": "Hemolytic uremic syndrome is caused by",
   "options": [
-    "Transformation",
-    "Transduction",
-    "Lysogenic conversion",
-    "Conjugation"
+    "EIEC",
+    "Shigella",
+    "Salmonella",
+    "Cholera"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Option a, b, c, d * There are three mechanisms of horizontal gene transfer in bacteria:- 1.Transformation 2. Transduction 3. Conjugation (Most common mechanism), It was discovered first by Lederberg and Tatum. * Conjugation plays an impoant role in the transfer of plasmids coding for antibacterial drug resistance and bacteriocin production . * R factor (or the resistance factor) is a plasmid which has two components. o Resistance transfer factor (F) is the plasmid responsible for conjugational transfer(similar to F factor) o Resistance determinant (r): Codes for resistance to one drug. An R factor can have several r determinants.",
+  "explanationSummary": "Shigella dysenteriae type 1 causes toxemia due to the production of exotoxin.the complication includes polyneuritis, ahritis, conjunctivitis, parotitis and hemolytic uremic syndrome. Ref: Textbook of microbiology; Ananthanarayan and paniker's;10th edition; Pg:293",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General Microbiology (Sterilization and Bacterial Genetics)",
+    "title": "Bacteriology",
     "keyPoints": [
-      "Option a, b, c, d * There are three mechanisms of horizontal gene transfer in bacteria:- 1.Transformation 2.",
-      "Conjugation (Most common mechanism), It was discovered first by Lederberg and Tatum.",
-      "* Conjugation plays an impoant role in the transfer of plasmids coding for antibacterial drug resistance and bacteriocin production ."
+      "Shigella dysenteriae type 1 causes toxemia due to the production of exotoxin.the complication includes polyneuritis, ahritis, conjunctivitis, parotitis and hemolytic uremic syndrome.",
+      "Ref: Textbook of microbiology; Ananthanarayan and paniker's;10th edition; Pg:293"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

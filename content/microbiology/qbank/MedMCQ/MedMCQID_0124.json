@@ -2,35 +2,34 @@
   "qid": "MedMCQID_MICROBIOLOGY_0124",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "virology",
+  "topicName": "Virology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Botulism is a disease of ?",
+  "stem": "Mad Cow Disease has been highly publicized in Great Britain. This disease, which is similar to scrapie, is caused by",
   "options": [
-    "Neural transmission caused by the toxin of the bacterium clostridium botulinum",
-    "Muscular transmission caused by the toxin of the bacterium clostridium botulinum",
-    "Neuromuscular transmission caused by the toxin of the bacterium clostridium botulinum",
-    "Non neuromuscular transmission caused by the toxin of the bacterium clostridium botulinum"
+    "A prion",
+    "A virus",
+    "Rickettsiae",
+    "An autoimmune reaction"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Neuromuscular transmission caused by the toxin of the bacterium clostridium botulinum Botulinum Toxin Cl. botulinum produces a powerful exotoxin that is responsible for its pathogenicity. The toxin differs from other exotoxins in that it is not released during the life of organism. It is produced intracellularly and appears in the medium only on the death and autolysis of the cell. It is the most toxic substance known. Toxin is heat labile, but spores are highly heat resistant. It acts by blocking the release of acetylcholine at synapses and neuromuscular junction. It acts presynaptically. Toxin of all types (A, B, C, D, E, F, G) are neurotoxin except C2 which is a cytotoxin (enterotoxin).",
+  "explanationSummary": "Mad Cow Disease is related to both scrapie in sheep and bovine spongiform encephalopathy virus. The fear in Great Britain is the potential for acquiring Creutzfeldt-Jakob disease, which is a slowly progressive neurodegenerative disease. Theoretically, such acquisition could be through ingestion of beef from infected cows. A prion consists of protein material without nucleic acid. While related to a virus, a prion is a proteinaceous infectious particle that replicates within cells.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "Virology",
     "keyPoints": [
-      "Neuromuscular transmission caused by the toxin of the bacterium clostridium botulinum Botulinum Toxin Cl.",
-      "botulinum produces a powerful exotoxin that is responsible for its pathogenicity.",
-      "The toxin differs from other exotoxins in that it is not released during the life of organism."
+      "Mad Cow Disease is related to both scrapie in sheep and bovine spongiform encephalopathy virus.",
+      "The fear in Great Britain is the potential for acquiring Creutzfeldt-Jakob disease, which is a slowly progressive neurodegenerative disease.",
+      "Theoretically, such acquisition could be through ingestion of beef from infected cows."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

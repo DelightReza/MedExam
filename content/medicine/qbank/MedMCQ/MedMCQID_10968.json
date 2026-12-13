@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_10968",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50 year old breast cancer patient presents with breathlessness. What does the ECG show?",
+  "options": [
+    "Normal tracing",
+    "AV dissociation",
+    "Electrical Alternans",
+    "Electromechanical dissociation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "HR is about 150/min with variation in electrical axis due to fluctuation in amplitude of QRS complex on beat to beat variation. Malignancies like breast cancer and lung cancer can metastasize to the hea leading to cardiac tamponade.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "HR is about 150/min with variation in electrical axis due to fluctuation in amplitude of QRS complex on beat to beat variation.",
+      "Malignancies like breast cancer and lung cancer can metastasize to the hea leading to cardiac tamponade."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

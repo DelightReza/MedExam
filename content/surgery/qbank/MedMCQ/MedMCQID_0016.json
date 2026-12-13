@@ -2,33 +2,34 @@
   "qid": "MedMCQID_SURGERY_0016",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Best guide for the management of Resuscitation is:",
+  "stem": "Self injury most likely caused after extraction in children is",
   "options": [
-    "CVP",
-    "Urine output",
-    "Blood pressure",
-    "Saturation of Oxygen"
+    "Inadvertent lip biting after anesthesia",
+    "Chemical burn",
+    "Permanent palsy",
+    "Trismus"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The best measure of organ perfusion and the best monitor of the adequacy of shock therapy remains the urine output\". Minimum urine output in ADULTS - 1ml/min Minimum urine output in CHILDRENS - (0.5 - 1) ml/min",
+  "explanationSummary": "Inadvertent lip biting after inferior alveolar nerve block is most commonly seen in children after extraction. This self-injury mostly occurs due to dentist fail to mention/provide important instructions to child/ their parents that he/she should not eat anything till effect of anesthesia completely wears off as it leads to unknowing/ Inadvertent lip biting during eating. Sometimes this also happens if child/parents fail to follow the instructions mentioned by dentist.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "The best measure of organ perfusion and the best monitor of the adequacy of shock therapy remains the urine output\".",
-      "Minimum urine output in ADULTS - 1ml/min Minimum urine output in CHILDRENS - (0.5 - 1) ml/min"
+      "Inadvertent lip biting after inferior alveolar nerve block is most commonly seen in children after extraction.",
+      "Sometimes this also happens if child/parents fail to follow the instructions mentioned by dentist."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

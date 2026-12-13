@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_4018",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A women undergoes a chorionic villous sampling at 11 weeks gestation. The result shows two cell lines - 46 xy and 47 xy + 21 what is your next step",
+  "options": [
+    "Repeat CVS at 13 weeks gestation",
+    "No need to evaluate further",
+    "Do amniocentesis for further confirmation",
+    "Diagnose as Down syndrome and counsel the couple"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This is a case of mosaicism. In most cases, the mosaicism reflects confined placental mosaicism rather than true second cell line within fetus. Amniocentesis should be offered, and if results are normal, mosaicism is presumed to be confined to placenta. Confined placental mosaicism can cause IUGR and stillbirth.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "This is a case of mosaicism.",
+      "In most cases, the mosaicism reflects confined placental mosaicism rather than true second cell line within fetus.",
+      "Amniocentesis should be offered, and if results are normal, mosaicism is presumed to be confined to placenta."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

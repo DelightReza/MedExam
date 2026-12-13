@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4971",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "respiratory_chain",
+  "topicName": "Respiratory chain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Substrate for ATP synthase is",
+  "options": [
+    "AMP",
+    "ADP",
+    "IMP",
+    "GMP"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "1. ADP and Pi bind to L binding site 2. LT conversion is by energy-driven conformational change that catalyses the formation of ATP 3. T state reves to O state when ATP is released. 4. L state is regenerated for fuher ADP binding. For the complete rotation of F1 head through the 3 states, 10 protons are translocated. Protons entering the system, cause conformational changes in the F1 paicle. Initially the ADP and Pi are loosely bound to the catalytic site on F1. As the Fo accepts protons, the affinity for ADP is increased (step 1, Fig.19.16). Fuher conformational change induces catalytic activity, and ATP is synthesized (step 2, Fig.19.16). This moves protons to the matrix side. As the ATPs are released, the original conformation of the enzyme is assumed (step 3, Fig.19.16).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory chain",
+    "keyPoints": [
+      "ADP and Pi bind to L binding site 2.",
+      "LT conversion is by energy-driven conformational change that catalyses the formation of ATP 3.",
+      "T state reves to O state when ATP is released."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

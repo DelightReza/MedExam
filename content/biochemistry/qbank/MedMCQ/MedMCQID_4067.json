@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4067",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two sisters are diagnosed with hemolytic anemia. Their older brother was previously diagnosed with the same disorder. Two other brothers are asymptomatic. The mother and father are second cousins. Deficiency of which of the following enzymes would be most likely to cause this disorder?",
+  "options": [
+    "Debranching enzyme",
+    "Glucose-6-phosphatase",
+    "Glucose-6-phosphate dehydrogenase",
+    "Pyruvate kinase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In general, you should associate hemolytic anemia with defects in glycolysis or the hexose monophosphate shunt (pentose phosphate pathway). Only two enzymes of those listed in the answer choices specifically involve these pathways and cause hemolytic anemia: pyruvate kinase and glucose-6-phosphate dehydrogenase. Glucose-6-phosphate dehydrogenase (G6PD) deficiency is inherited as an X-linked recessive trait, so females would not be affected. Pyruvate kinase is a glycolytic enzyme; pyruvate kinase deficiency is an autosomal recessive disorder, affecting males and females approximately equally. If this enzyme is deficient, red cells have trouble producing enough ATP to maintain the Na+/K+ pump on the plasma membrane, secondarily causing swelling and lysis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "In general, you should associate hemolytic anemia with defects in glycolysis or the hexose monophosphate shunt (pentose phosphate pathway).",
+      "Only two enzymes of those listed in the answer choices specifically involve these pathways and cause hemolytic anemia: pyruvate kinase and glucose-6-phosphate dehydrogenase.",
+      "Glucose-6-phosphate dehydrogenase (G6PD) deficiency is inherited as an X-linked recessive trait, so females would not be affected."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

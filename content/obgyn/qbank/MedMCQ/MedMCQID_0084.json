@@ -2,36 +2,36 @@
   "qid": "MedMCQID_OBGYN_0084",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#DrugOfChoice"
+    "#MostCommon"
   ],
-  "stem": "A 16 years old girl came for evaluation of primary amenorrhea. She was having hirsutism, irregular bleeding and infeility, diagnosed as PCOS. Which of the following drugs should not be given?",
+  "stem": "Most common cause of post neonatal mortality is:",
   "options": [
-    "Spironolactone",
-    "Tamoxifen",
-    "OCPs",
-    "Clomiphene citrate"
+    "Genetic cause",
+    "Maternal health during pregnancy",
+    "Environmental causes",
+    "Conditions effecting in early neonatal period"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. TamoxifenMedical Treatment of PCOSEstrogen best given with progesterone (combined OCPs) with no androgenic propeiesHirsutism is treated with cyproterone acetate or spironolactone.Infeility is treated with Clomiphene, 80% ovulate and 40% conceive.In Clomiphene failed group, ovulation can be induced with FSH or GnRH analogues.Metformin treats the root cause of PCOS, rectifies endocrine and metabolic functions and improves feility and isdrug of choice.",
+  "explanationSummary": "Deaths occurring from 28 days of life to under one year are called postneonatal death.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Tamoxifen"
+      "Deaths occurring from 28 days of life to under one year are called postneonatal death."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

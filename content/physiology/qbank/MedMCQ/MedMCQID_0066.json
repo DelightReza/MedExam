@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0066",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "general_physiology",
-  "topicName": "General physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Fever associated with infection",
+  "stem": "The WBC that is considered “second line of defence” is:",
   "options": [
-    "Accelerates bacterial and viral replication",
-    "Left shifts the oxygen dissociation curve",
-    "Is due to interleukin-1 released from CD4 T-helper cells",
-    "Increase oxygen release to tissue"
+    "Neutrophil",
+    "Eosinophil",
+    "Basophil",
+    "Monocyte"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Fever right shifts the oxygen dissociation curve, which allows for a greater release of oxygen to the tissue, making oxygen easily available to neutrophils and monocytes for use in the oxygen-dependent myeloperoxidase system of bactericidal killing. Having more oxygen available to tissue also enhances wound healing. In addition, fever interferes with bacterial and viral replication by providing a hostile environment for incubation. Fever is produced by the release of interleukin-I from macrophages. Interleukin-I, in turn, stimulates the hypothalamus to synthesize prostaglandins, which interact with the thermoregulatory center to produce fever.",
+  "explanationSummary": "Monocyte is considered as the second line of defence. Phagocytosis by Macrophages. Macrophages are the end-stage product of monocytes that enter the tissues from the blood. When activated by the immune system, they are much more powerful phagocytes than neutrophils, often capable of phagocytizing as many as 100 bacteria. They also have the ability to engulf much larger particles, even whole RBCs or, occasionally, malarial parasites, whereas neutrophils are not capable of phagocytizing particles much larger than bacteria. Also, after digesting particles, macrophages can extrude the residual products and often survive and function for many more months. Reference: GUYTON AND HALL TEXTBOOK OF MEDICAL PHYSIOLOGY, THIRTEENTH EDITION(INTERNATIONAL EDITION ) page no 458",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General physiology",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Having more oxygen available to tissue also enhances wound healing.",
-      "In addition, fever interferes with bacterial and viral replication by providing a hostile environment for incubation.",
-      "Fever is produced by the release of interleukin-I from macrophages."
+      "Monocyte is considered as the second line of defence.",
+      "Phagocytosis by Macrophages.",
+      "Macrophages are the end-stage product of monocytes that enter the tissues from the blood."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

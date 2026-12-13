@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4543",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "introduction",
+  "topicName": "Introduction",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is the most likely inheritance pattern of the disease in the family pedigree cha given below?",
+  "options": [
+    "Autosomal recessive type",
+    "Autosomal dominant type",
+    "X-Linked dominant type",
+    "X-linked recessive type"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Circle indicates female, square indicated male. Completely shaded box/circle indicates person having the disease. A daughter always inherits one X chromosome from father & another from mother. A son inherits the Y chromosome from his father and one X chromosome from mother. In the first generation, female is affected by the disease. In the second generation, son is affected by the same disease. In the third generation, all the daughters are affected, not the sons. The given pedigree cha shows that all daughters of affected males have disease, while none of their sons have disease. This is suggestive of X-Linked dominant inheritance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Introduction",
+    "keyPoints": [
+      "Circle indicates female, square indicated male.",
+      "Completely shaded box/circle indicates person having the disease.",
+      "A daughter always inherits one X chromosome from father & another from mother."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

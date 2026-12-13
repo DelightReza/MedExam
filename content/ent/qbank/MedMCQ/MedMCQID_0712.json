@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ENT_0712",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following factor is determined by higher auditory centre in normal individuals?",
+  "options": [
+    "Sound frequency",
+    "Loudness",
+    "Speech pitch",
+    "Sound localization"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Determination of the direction from which a sound emanates in the horizontal plane depends on detecting the difference in time between the arrival of the stimulus in the two ears. Neurons in the auditory coex that receive input from both ears respond maximally or minimally when the time of arrival of a stimulus at one ear is delayed by a fixed period relative to the time of arrival at the other ear.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "Determination of the direction from which a sound emanates in the horizontal plane depends on detecting the difference in time between the arrival of the stimulus in the two ears."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

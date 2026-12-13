@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6740",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30 y.o. female patient is undergoing hemodialysis with an internal arteriovenous fistula in place. What do you do to prevent complications associated with this device?",
+  "options": [
+    "Insert I.V. lines above the fistula",
+    "Avoid taking blood pressures in the arm with the fistula.",
+    "Palpate pulses above the fistula",
+    "Report a bruit or thrill over the fistula to the doctor."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Don’t take blood pressure readings in the arm with the fistula because the compression could damage the fistula. Option A: IV lines shouldn’t be inserted in the arm used for hemodialysis. Option C: Palpate pulses below the fistula. Option D: Lack of bruit or thrill should be reported to the doctor.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Don’t take blood pressure readings in the arm with the fistula because the compression could damage the fistula.",
+      "Option A: IV lines shouldn’t be inserted in the arm used for hemodialysis.",
+      "Option C: Palpate pulses below the fistula."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

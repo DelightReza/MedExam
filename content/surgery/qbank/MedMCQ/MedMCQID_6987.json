@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_6987",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-yr-old male presents with obstructive symptoms. Biopsy of stomach reveals Gastrointestinal stromal tumor (GIST). Most appropriate marker for GIST is:",
+  "options": [
+    "CD 34",
+    "CD 117",
+    "CD 30",
+    "CD 10"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "GISTs express the Kit (CD117, stem cell factor receptor) protein. The kit is a transmembrane tyrosine kinase receptor. The Kit protein is detected by immunohistochemistry and can reliably distinguish GISTs from true smooth muscle neoplasms. Most GISTs also are positive for CD34, a hematopoietic progenitor cell antigen. KIT is used not only for diagnosis but also for targeted therapy of GISTs. Imatinib, a tyrosine kinase inhibitor, is widely used in the treatment of advanced and metastatic GISTs and has been recently employed in the neoadjuvant and adjuvant set-up with encouraging results.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "GISTs express the Kit (CD117, stem cell factor receptor) protein.",
+      "The kit is a transmembrane tyrosine kinase receptor.",
+      "The Kit protein is detected by immunohistochemistry and can reliably distinguish GISTs from true smooth muscle neoplasms."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

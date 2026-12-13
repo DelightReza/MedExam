@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6637",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "classification_coho_study",
+  "topicName": "Classification, Coho Study",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The incidence of carcinoma cervix in women with multiple sexual paners is 5 times the incidence seen in those with a single paner. Based on this, what is the attributable risk?",
+  "options": [
+    "20%",
+    "40%",
+    "50%",
+    "80%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "- If the incidence of carcinoma cervix in those with single paner is 'I' , then the incidence in those with multiple sexual paners will be 5 'I'. - Now attributable risk = (Incidence in exposed-Incidence in non-exposed/Incidence in exposed ) X 100 = (5I-I / 5I) X 100 = (4/5) X 100 = 80%.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Classification, Coho Study",
+    "keyPoints": [
+      "- If the incidence of carcinoma cervix in those with single paner is 'I' , then the incidence in those with multiple sexual paners will be 5 'I'.",
+      "- Now attributable risk = (Incidence in exposed-Incidence in non-exposed/Incidence in exposed ) X 100 = (5I-I / 5I) X 100 = (4/5) X 100 = 80%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0121",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "endocrinology",
-  "topicName": "Endocrinology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Testosterone production is mainly contributed by",
+  "stem": "The minimal current amplitude of indefinite durationrequired for the depolarization threshold of the cell membranes is:",
   "options": [
-    "Leydig cells",
-    "Seolie cells",
-    "Seminiferous tubules",
-    "Epididymis"
+    "Threshold",
+    "Rheobase",
+    "Chronaxie",
+    "Refractory period"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Testosterone- the principal male sex hormone (androgen) that is produced by Leydig&;s cells of the testes in response to luteinizing hormone secreted by the pituitary gland. It is also produced by the adrenal coex in both males and females. Its chief function is to stimulate the development of the male reproductive organs, including the prostate, and the secondary sex characters, such as the beard. It encourages growth of bone and muscle and helps maintain muscle strength.Ref: Ganong&;s review of medical physiology; 24th edition; page no:-423",
+  "explanationSummary": "Rheobase is the minimal current amplitude of indefinite duration that results in the depolarization threshold of the cell membranes being reached (i.e. an action potential or the contraction of a muscle). Chronaxie (or chronaxy) is the minimum time over which an electric current, double the strength of the rheobase, needs to be applied, in order to stimulate a muscle fiber or nerve cell. In the case of a nerve or single muscle cell, rheobase is half the current that needs to be applied for the duration of chronaxie to result in an action potential or muscle twitch. Refractory period is a sho period after a nerve or muscle cell fires during which thecell cannot respond to additional stimulation. The minimal stimulus that produces excitation of any structure, eliciting a motor response is known as threshold.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrinology",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Testosterone- the principal male sex hormone (androgen) that is produced by Leydig&;s cells of the testes in response to luteinizing hormone secreted by the pituitary gland.",
-      "It is also produced by the adrenal coex in both males and females.",
-      "Its chief function is to stimulate the development of the male reproductive organs, including the prostate, and the secondary sex characters, such as the beard."
+      "Rheobase is the minimal current amplitude of indefinite duration that results in the depolarization threshold of the cell membranes being reached (i.e.",
+      "an action potential or the contraction of a muscle).",
+      "Chronaxie (or chronaxy) is the minimum time over which an electric current, double the strength of the rheobase, needs to be applied, in order to stimulate a muscle fiber or nerve cell."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

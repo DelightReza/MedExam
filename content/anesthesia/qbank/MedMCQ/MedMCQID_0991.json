@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0991",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "modes_of_ventilation",
+  "topicName": "Modes of Ventilation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All true about pressure control ventilation except-",
+  "options": [
+    "The desired inflation pressure is preselected",
+    "There is accelerating flow rate",
+    "Tidal volume can be variable",
+    "Alveolar pressure is fixed"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "With pressure control ventilation (PCV), the desired inflation pressure is preselected, and a decelerating inspiratory flow rate provides high flows at the onset of the lung inflation, to attain the desired inflation pressure quickly. Pressure control modes of ventilation In a pressure controlled mode of ventilation, the inspiratory pressure is the control variable, and is maintained during the inspiratory phase. As a result of this, the pressure waveform is \"square\". This increases the mean airway pressure (i.e. the area under the pressure/time graph is greater). During the early inspiratory phase, the ventilator provides a high inspiratory flow rate to rapidly achieve the pressure limit variable (\"PC above PEEP\" on a SERVO-i).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Modes of Ventilation",
+    "keyPoints": [
+      "Pressure control modes of ventilation In a pressure controlled mode of ventilation, the inspiratory pressure is the control variable, and is maintained during the inspiratory phase.",
+      "As a result of this, the pressure waveform is \"square\".",
+      "This increases the mean airway pressure (i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

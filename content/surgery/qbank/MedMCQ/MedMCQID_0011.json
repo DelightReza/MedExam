@@ -2,34 +2,34 @@
   "qid": "MedMCQID_SURGERY_0011",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Self injury most likely caused after extraction in children is",
+  "stem": "Which of the following is not the component of qSOFA?",
   "options": [
-    "Inadvertent lip biting after anesthesia",
-    "Chemical burn",
-    "Permanent palsy",
-    "Trismus"
+    "Respiratory rate >22/min",
+    "Systolic BP<100 mmHg",
+    "Altered mental status",
+    "Unequally dilated pupils"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Inadvertent lip biting after inferior alveolar nerve block is most commonly seen in children after extraction. This self-injury mostly occurs due to dentist fail to mention/provide important instructions to child/ their parents that he/she should not eat anything till effect of anesthesia completely wears off as it leads to unknowing/ Inadvertent lip biting during eating. Sometimes this also happens if child/parents fail to follow the instructions mentioned by dentist.",
+  "explanationSummary": "qSOFA: Quick - SOFA Sequential 0rgan Failure Assessment Score. QRS - MS Score*Mn: Q- Quick SofaR- RR > 22/min - 1S- SBP < 100 mmHg -1MS= Altered Mental Status. - 1 Score Moality0 - < 1%1 - 2-3%2 - > 10%",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Inadvertent lip biting after inferior alveolar nerve block is most commonly seen in children after extraction.",
-      "Sometimes this also happens if child/parents fail to follow the instructions mentioned by dentist."
+      "qSOFA: Quick - SOFA Sequential 0rgan Failure Assessment Score.",
+      "QRS - MS Score*Mn: Q- Quick SofaR- RR > 22/min - 1S- SBP < 100 mmHg -1MS= Altered Mental Status.",
+      "- 1 Score Moality0 - < 1%1 - 2-3%2 - > 10%"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

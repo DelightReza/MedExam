@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1359",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The glomerular filtration rate (GFR), the maximum rate for tubular reabsorption (Tm), and the plasma concentration (P) are known values for a reabsorbed substance. The amount of the substance appearing in the urine per unit time, at a plasma concentration above that for saturation of reabsorption, would be:",
+  "options": [
+    "P (GFR) - Tm",
+    "Tm (GFR) - P",
+    "Tm (GFR) + P",
+    "Tm - P (GFR)"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The amount of the substance filtered per unit time (assuming that it is freely filtered) equals the plasma concentration (P) times the glomerular filtration rate (GFR). The amount of the substance filtered that appears in the urine per unit time will be the amount filtered per unit time minus the amount reabsorbed per unit time. Because the plasma concentration is above that necessary to completely saturate the reabsorptive process, the amount reabsorbed per unit time will be equal to the maximum rate of reabsorption (Tm). Therefore, the amount excreted equals P (GFR) - Tm.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The amount of the substance filtered per unit time (assuming that it is freely filtered) equals the plasma concentration (P) times the glomerular filtration rate (GFR).",
+      "The amount of the substance filtered that appears in the urine per unit time will be the amount filtered per unit time minus the amount reabsorbed per unit time.",
+      "Because the plasma concentration is above that necessary to completely saturate the reabsorptive process, the amount reabsorbed per unit time will be equal to the maximum rate of reabsorption (Tm)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

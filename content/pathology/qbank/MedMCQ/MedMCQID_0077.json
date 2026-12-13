@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PATHOLOGY_0077",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Gene which inhibits cell cycle is -",
+  "stem": "Which one of the following is not a criterion for making a diagnosis of chronic myeloid leukemia in accelerated phase:",
   "options": [
-    "p53",
-    "RB",
-    "p16",
-    "Notch receptor"
+    "Blasts 10-19% of WBC's in peripheral blood",
+    "Basophils 10-19% of WBC'S in peripheral blood",
+    "Increasing spleen size unresponsive to therapy",
+    "Persistent thrombocytosis (>1000 x 109/L) unresponsive to therapy"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer-A. p53Cell cycle inhibitorsCIP/KIP family - p21, p27, p57INK4a/ARF family - p161 NK4a, pl4ARFA G1 arrest can result simply by the p53 induced expression of p21 WAF1/CIP1/Sdi1 P53 also down regulates the expression of cyclin A, providing a secondary break on cell cycle progression into the through the S phase.",
+  "explanationSummary": "Answer is D (Persistent thrombocytosis > 1000 x 109/L positive to therapy)Accelerated phase is associated with thrombocytopenia (9/L) and not thrombocytosis.Although multivariate analysis derived criteria also place blood or marrow basophils > 20% in disease criteria, other criteria do consider marrow and peripheral basophils > 10% as a criteria and hence option (D) is the single best answer here.Accelerated phase of CML: It is defined by the development of increasing degrees of anemia unaccounted for by bleeding or chemotherapy and is defined by several criteria.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: p53"
+      "Key answer: Persistent thrombocytosis (>1000 x 109/L) unresponsive to therapy"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

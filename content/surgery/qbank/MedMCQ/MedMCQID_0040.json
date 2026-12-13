@@ -2,37 +2,36 @@
   "qid": "MedMCQID_SURGERY_0040",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "How will you check the functioning of an ICD tube?",
+  "stem": "After a surgery, the surgeon asked the intern to remove the Foley's catheter but he could not do it. The surgeon himself tried to remove the Foley's catheter but he was unsuccessful. What should be done next?",
   "options": [
-    "By observing for continuous air bubbles coming out of the underwater drain",
-    "By observing the movement of air water column in the tube during respiration",
-    "By taking X ray chest repeatedly",
-    "By auscultation"
+    "CT-guided rupture of bulb of Foley's",
+    "Inject ether to dissolve the balloon and pull it out",
+    "Inject water to overdistend the balloon until it bursts and Foley's can be removed",
+    "Use ultrasound guidance to locate and prick the balloon and then remove the catheter."
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Chest drainage system: Follow-up: Patency of chest tube is assessed by observing the oscillations in water seal chamber with respiratory movements. Position of chest tube & resolution of intrapleural air or liquid is checked by x-ray (AP & cross table lateral). Tube should be pulled back if it crosses the mediastinum Removal: Chest tubes are generally removed when there has been air or fluid drainage of <200 ml in 24 hours for >24 hours .",
+  "explanationSummary": "Use ultrasound guidance to locate and prick the balloon and then remove the catheter.http://www.aafp. orglafp12000109151p1397).Best technique in this situation is ultrasound-guided rupture of balloon.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Chest drainage system: Follow-up: Patency of chest tube is assessed by observing the oscillations in water seal chamber with respiratory movements.",
-      "Position of chest tube & resolution of intrapleural air or liquid is checked by x-ray (AP & cross table lateral).",
-      "Tube should be pulled back if it crosses the mediastinum Removal: Chest tubes are generally removed when there has been air or fluid drainage of <200 ml in 24 hours for >24 hours ."
+      "Use ultrasound guidance to locate and prick the balloon and then remove the catheter.http://www.aafp.",
+      "orglafp12000109151p1397).Best technique in this situation is ultrasound-guided rupture of balloon."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

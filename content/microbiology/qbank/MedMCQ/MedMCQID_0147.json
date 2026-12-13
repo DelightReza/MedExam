@@ -2,35 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0147",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "bacteriology",
-  "topicName": "Bacteriology",
+  "topicId": "general_microbiology_sterilization_and_bacterial",
+  "topicName": "General Microbiology (Sterilization and Bacterial Genetics)",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#ExceptTrap"
+    "#MostCommon"
   ],
-  "stem": "Gas gangrene is caused by all except",
+  "stem": "Which of the following is the most widespread method of genetic transfer among bacteria?",
   "options": [
-    "Cl. Histolyticum",
-    "Cl. novyi",
-    "Cl. septicum",
-    "Cl. Sporogenes"
+    "Transformation",
+    "Transduction",
+    "Lysogenic conversion",
+    "Conjugation"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Gas gangrene is rapidly spreading, edematous myonecrosis occurring characteristically in association with a severe wound of extensive muscle mass contaminated by pathogenic clostridia. Most frequently encountered is clostridium perfringes. Also caused by clostridium novyi, Clostridium septicum and clostridium histolyticum. Reference: Textbook of Microbiology; Anathanarayan and paniker's; 10th edition; Page no: 261",
+  "explanationSummary": "Option a, b, c, d * There are three mechanisms of horizontal gene transfer in bacteria:- 1.Transformation 2. Transduction 3. Conjugation (Most common mechanism), It was discovered first by Lederberg and Tatum. * Conjugation plays an impoant role in the transfer of plasmids coding for antibacterial drug resistance and bacteriocin production . * R factor (or the resistance factor) is a plasmid which has two components. o Resistance transfer factor (F) is the plasmid responsible for conjugational transfer(similar to F factor) o Resistance determinant (r): Codes for resistance to one drug. An R factor can have several r determinants.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Bacteriology",
+    "title": "General Microbiology (Sterilization and Bacterial Genetics)",
     "keyPoints": [
-      "Gas gangrene is rapidly spreading, edematous myonecrosis occurring characteristically in association with a severe wound of extensive muscle mass contaminated by pathogenic clostridia.",
-      "Most frequently encountered is clostridium perfringes.",
-      "Also caused by clostridium novyi, Clostridium septicum and clostridium histolyticum."
+      "Option a, b, c, d * There are three mechanisms of horizontal gene transfer in bacteria:- 1.Transformation 2.",
+      "Conjugation (Most common mechanism), It was discovered first by Lederberg and Tatum.",
+      "* Conjugation plays an impoant role in the transfer of plasmids coding for antibacterial drug resistance and bacteriocin production ."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

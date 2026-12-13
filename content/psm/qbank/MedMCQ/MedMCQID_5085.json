@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5085",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "central_tendency_dispersion",
+  "topicName": "Central tendency, Dispersion",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which can have more than one value?",
+  "options": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Any of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "MODE: Most frequently occurring value in data distribution. May be multiple. (Bimodal, trimodal, etc) Advantages: Easy to understand, Unaffected by extreme values. Disadvantages : Exact location is unceain, often not clearly defined. Not used in biological or medical studies.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Central tendency, Dispersion",
+    "keyPoints": [
+      "MODE: Most frequently occurring value in data distribution.",
+      "(Bimodal, trimodal, etc) Advantages: Easy to understand, Unaffected by extreme values.",
+      "Disadvantages : Exact location is unceain, often not clearly defined."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

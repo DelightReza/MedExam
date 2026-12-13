@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1999",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Fick's law, flux of Geomembrane increased in",
+  "options": [
+    "Concentration across",
+    "Temperature",
+    "Increased size of molecule",
+    "Area"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "There is a net flux of solute paicles from areas of high to areas of low concentration. The time required for equilibrium by diffusion is propoionate to the square of the diffusion distance. The magnitude of the diffusing tendency from one region to another is directly propoionate to the cross-sectional area across which diffusion is taking place and the concentration gradient, or chemical gradient, which is the difference in concentration of the diffusing substance divided by the thickness of the boundary(Fick's law of diffusion).Thus,J = -DA Dc/Dxwhere J is the net rate of diffusion, D is the diffusion coefficient, A is the area, and D c/ D x is the concentration gradient. (REF.Ganong's review of medical physiology 23rd Edition page no.5)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "There is a net flux of solute paicles from areas of high to areas of low concentration.",
+      "The time required for equilibrium by diffusion is propoionate to the square of the diffusion distance.",
+      "(REF.Ganong's review of medical physiology 23rd Edition page no.5)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

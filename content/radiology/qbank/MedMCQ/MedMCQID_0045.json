@@ -2,32 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0045",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Distribution of functional renal tissue is seen by –",
+  "stem": "Isotope (s) used in high dose rate brachytherapy – a) lr192b) Co–60c) Cs–l33d) Ra 226 e) Pd103",
   "options": [
-    "DMSA",
-    "DTPA",
-    "MAG3 – Tc99",
-    "1123 iodocholesterol"
+    "ac",
+    "a",
+    "ab",
+    "bc"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Static renal scintigraphy (Tc-99 DMSA) can be used to locate functional renal mass.",
+  "explanationSummary": "\"Although cobalt - 60 and cesium - 137 have been used in the past, iridium - 192 is the most commonly used radioisotope in HDR brachytherapy\". — The physics of radiation therapy Note - Cs-137 is used in HDR brachytherapy, while option c i.e. Cs - 133 (not Cs - 137).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Static renal scintigraphy (Tc-99 DMSA) can be used to locate functional renal mass."
+      "\"Although cobalt - 60 and cesium - 137 have been used in the past, iridium - 192 is the most commonly used radioisotope in HDR brachytherapy\".",
+      "— The physics of radiation therapy Note - Cs-137 is used in HDR brachytherapy, while option c i.e."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

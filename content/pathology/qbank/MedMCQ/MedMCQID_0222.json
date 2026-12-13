@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0222",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Long thyroid stimulating agent is",
+  "options": [
+    "Antibody to thyroid globulin",
+    "Antibody to thyroid cell receptors",
+    "Antibody to thyroxine",
+    "Antibody to thyroid cells"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is option 2, antibody to thyroid receptors. Thyrotropin receptor (TSHR) antibodies that stimulate the thyroid (TSAb) cause Graves' hypehyroidism and TSHR antibodies which block thyrotropin action (TBAb) are occasionally responsible for hypothyroidism. Unusual patients switch from TSAb to TBAb (or vice versa) with concomitant thyroid function changes. We have examined case repos to obtain insight into the basis for \"switching.\"",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Answer is option 2, antibody to thyroid receptors.",
+      "Unusual patients switch from TSAb to TBAb (or vice versa) with concomitant thyroid function changes.",
+      "We have examined case repos to obtain insight into the basis for \"switching.\""
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

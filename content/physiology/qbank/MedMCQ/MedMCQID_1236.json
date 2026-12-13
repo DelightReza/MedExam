@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1236",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_of_pain",
+  "topicName": "Physiology of Pain",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the basis for referred pain?",
+  "options": [
+    "Visceral pain signals and pain signals from the skin synapse with separate populations of neurons in the dorsal horn",
+    "Visceral pain transmission and pain transmission from the skin are received by a common set of neurons in the thalamus",
+    "Visceral pain signals are rarely of sufficient magnitude to exceed the threshold of activation of dorsal horn neurons",
+    "Some visceral pain signals and pain signals from the skin provide convergent input to a common set of neurons in the dorsal horn"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Visceral pain fibers provide input to anterolateral tract cells that also receive somatic pain from the skin surface. The convergence of these two types of pain signals onto single spinal cord neurons is the basis for referred pain.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology of Pain",
+    "keyPoints": [
+      "Visceral pain fibers provide input to anterolateral tract cells that also receive somatic pain from the skin surface.",
+      "The convergence of these two types of pain signals onto single spinal cord neurons is the basis for referred pain."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

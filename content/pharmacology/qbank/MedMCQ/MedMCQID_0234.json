@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0234",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "anti_hiv_drugs",
+  "topicName": "Anti-HIV Drugs",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following anti-tubercular drug is avoided in a HIV positive patient on zidovudine, lamivudine and indinavir therapy who develops TB?",
+  "options": [
+    "Pyrazinamide",
+    "Isoniazid",
+    "Ethambutol",
+    "Rifampicin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "RIFAMPACIN: Powerful enzyme inducer of the Hepatic Cytochrome P450 system. It increasesmetabolism of many drugs and as a consequence, can make them less effective, or even ineffective in some cases, by decreasing their levels in the plasma. Rifampicin can induce the metabolism of Indinavir and can result in therapeutic failure. Therfore rifampicin is avoided in the above patient. ISOENZYMES INDUCED BY RIFAMPACIN: CYP2C9 CYP2C19 CYP3A4 CYP1A2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anti-HIV Drugs",
+    "keyPoints": [
+      "RIFAMPACIN: Powerful enzyme inducer of the Hepatic Cytochrome P450 system.",
+      "It increasesmetabolism of many drugs and as a consequence, can make them less effective, or even ineffective in some cases, by decreasing their levels in the plasma.",
+      "Rifampicin can induce the metabolism of Indinavir and can result in therapeutic failure."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

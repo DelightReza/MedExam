@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1040",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the half-life of p53 protein in normal cells?",
+  "options": [
+    "20 minutes",
+    "60 minutes",
+    "12 hours",
+    "1 day"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In non stressed, healthy cells, p53 has a sho half-life (20 minutes), because of its association with MDM2, a protein that targets it for destruction. When the cell is stressed, for example by an assault on its DNA, p53 undergoes post-transcriptional modifications that release it from MDM2 and increase its half-life. Unshackled from MDM2, p53 also becomes activated as a transcription factor. Ref: Robbins 8th edition Chapter 7.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "In non stressed, healthy cells, p53 has a sho half-life (20 minutes), because of its association with MDM2, a protein that targets it for destruction.",
+      "When the cell is stressed, for example by an assault on its DNA, p53 undergoes post-transcriptional modifications that release it from MDM2 and increase its half-life.",
+      "Unshackled from MDM2, p53 also becomes activated as a transcription factor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

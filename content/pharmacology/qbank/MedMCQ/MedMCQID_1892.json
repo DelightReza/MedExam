@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1892",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "anti_cancer",
+  "topicName": "Anti-Cancer",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Following a myocardial infarct, a patient is stabilized on warfarin, with the dose adjusted to give a prothrombin time of 22 seconds. Which one of the following statements regarding potential drug interactions in this patient is accurate?",
+  "options": [
+    "Cholestyramine will increase prothrombin time.",
+    "Cimetidine is likely to decrease prothrombin time.",
+    "Antibacterial sulfonamides may enhance the effects of warfarin.",
+    "Vitamin K would restore prothrombin time to normal within 30 minutes."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Warfarin binds extensively (98%) but weakly to plasma proteins and can be displaced by other drugs (e.g., ASA, chloral hydrate, phenytoin, sulfinpyrazone, and sulfonamides), resulting in an increase in its anticoagulant effects. Bile acid sequestrants bind acidic drugs like warfarin, preventing their GI absorption (| prothrombin time, PT), and cimetidine, which inhibits the metabolism of warfarin, causing an increase in PT. Vitamin K restores levels of prothrombin and several other coagulation factors, but the action is slow (24-48 h). Due to antiplatelet effects, even low doses of ASA may enhance bleeding in patients on warfarin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anti-Cancer",
+    "keyPoints": [
+      "Bile acid sequestrants bind acidic drugs like warfarin, preventing their GI absorption (| prothrombin time, PT), and cimetidine, which inhibits the metabolism of warfarin, causing an increase in PT.",
+      "Vitamin K restores levels of prothrombin and several other coagulation factors, but the action is slow (24-48 h).",
+      "Due to antiplatelet effects, even low doses of ASA may enhance bleeding in patients on warfarin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PATHOLOGY_0012",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Histopathologic study of lichen planus shows:",
+  "stem": "All are diseases of skin except",
   "options": [
-    "Mixed cellular inflammatory infiltrate",
-    "Presence of T-Lymphocytes predominantly",
-    "Antiepithelial antibodies",
-    "Scattered infiltrate with ill-defined lower border"
+    "Erythema multiforme",
+    "Keratosis folticularis",
+    "Erythema migrans",
+    "Psoriasis form lesion"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Histologic features of lichen planus include: Saw, tooth appearance of retepegs Liquefaction degeneration of basal layer which is replaced by thin band of eosinophilic coagulum Presence of civatte bodies Characteristic band Like subepithelial mononuclear infiltrate consisting of T- lymphocytes and histiocytes sharply limited to papillary and most superficial portion of the reticular layers of connective tissue Hyperparakeratosis or hyperorthokeratosis Thickening of granular layer",
+  "explanationSummary": "Option 'C' erythema migrans is other name of ectopic geographic tongue / annulus migrans in which lesions are not always restricted to the tongue, and similar irregular or circinate lesions occurring elsewhere in the oral cavity.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Presence of T-Lymphocytes predominantly"
+      "Key answer: Erythema migrans"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

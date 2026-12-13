@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0107",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "ultrasonography_ct_and_mri",
-  "topicName": "Ultrasonography, CT, and MRI",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "An absolute contraindication of MRI is:",
+  "stem": "Which radiological procedure is used for studying vesico-ureteric reflux?",
   "options": [
-    "Automatic Cardioverter-defibrillators",
-    "Prosthetic cardiac valves",
-    "Insulin pump",
-    "Cochlear implants"
+    "Ascending pyelogram",
+    "Cystogram",
+    "Intravenous urogram",
+    "Micturition cystourethrogram"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Automatic Cardioverter-defibrillators MR is considered among the safest imaging modalities for patients, even at very high field strengths, more than 3-4 tesla. But Ferromagnetic objects under magnetic field can be vulnerable to 4 adverse effects: Movement (causing structural injury), Current conduction (potentially causing electrical shock), Heating (possibly causing bum injury), and Artifact generation Serious injuries can be caused by attraction of ferromagnetic objects into the magnet, which would act as missiles if brought too close to the magnet. Ferromagnetic implants, such as aneurysm clips, may torque (turn or twist) due to the magnetic field, causing damage to vessels and even death. Metallic foreign bodies in the eye have moved and caused intraocular hemorrhage.",
+  "explanationSummary": "The diagnosis of vesico ureteric reflux is made using micturition cystourethrogram. Other techniques used in diagnosing vesico ureteric reflux are simple or delayed cystography or voiding cinefluoroscopy. In a case of vesico ureteral reflux, cystogram may show one of the following findings: Persistently dilated lower ureter, areas of dilatation in the ureter, ureter visualized throughout its entire length shows, presence of hydroureteronephrosis with a narrow juxtavesical ureteral segment or changes of healed pyelonephritis. Ref: Smith's General Urology, 17e, Chapter 12",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ultrasonography, CT, and MRI",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Automatic Cardioverter-defibrillators MR is considered among the safest imaging modalities for patients, even at very high field strengths, more than 3-4 tesla.",
-      "Ferromagnetic implants, such as aneurysm clips, may torque (turn or twist) due to the magnetic field, causing damage to vessels and even death.",
-      "Metallic foreign bodies in the eye have moved and caused intraocular hemorrhage."
+      "The diagnosis of vesico ureteric reflux is made using micturition cystourethrogram.",
+      "Other techniques used in diagnosing vesico ureteric reflux are simple or delayed cystography or voiding cinefluoroscopy.",
+      "Ref: Smith's General Urology, 17e, Chapter 12"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

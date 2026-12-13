@@ -1,33 +1,36 @@
 {
   "qid": "MedMCQID_PSM_0003",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2007,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
-  "repeatTags": [],
+  "repeatTags": [
+    "AIIMS May 2007"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Denominator in perinatal moality rate",
+  "stem": "Common to both acute and chronic malnutrition is:",
   "options": [
-    "Total bihs",
-    "Total live bihs",
-    "Live bihs + Still bih",
-    "Total number of newborns"
+    "Weight for age",
+    "Weight for height",
+    "Height for age",
+    "BMI"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Total bihs* PERINATAL MOALITY RATE is the sum of the number of resident fetal deaths of 28 or more weeks gestation plus the number of resident newborns dying under 7 days of age in a specified geographic area (country, state, county, etc.) divided by TOTAL BIHS includes the sum of the number of resident live bihs plus the number of resident fetal deaths of 28 or more weeks gestation for the same geographic area (for a specified time period, usually a calendar year) and multiplied by 1,000.",
+  "explanationSummary": "Weight for age For both acute and chronic malnutrition, best assessment can be done by weight for age. (AIIMS May 2007 Repeat) Indicators of Malnutrition Indicator Parameter InterpretationQ Stunting Low height for age Chronic malnutritionQ Wasting Low weight for height Acute malnutritionQ Under weight Low weight for age Both acute and chronic malnutritionQ",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Total bihs"
+      "Weight for age For both acute and chronic malnutrition, best assessment can be done by weight for age."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

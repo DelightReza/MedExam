@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1928",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An young boy presents to you with history of breathlessness on exertion .You being an intern proceed with auscultation of the patient's chest. Your findings are ejection systolic murmur in the left 2nd intercostal space , S1 is normal and has wide and fixed split S2. You then send the patient for an ECG , what would be the most likely finding in the ECG report?",
+  "options": [
+    "Right axis deviation",
+    "Left axis deviation",
+    "Large p waves",
+    "Absent p waves"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The history given is typical of ASD . It is characterized by right axis deviation and right bundle branch block pattern. Left axis deviation can happen if it is osmium primum ASD",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The history given is typical of ASD .",
+      "It is characterized by right axis deviation and right bundle branch block pattern.",
+      "Left axis deviation can happen if it is osmium primum ASD"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

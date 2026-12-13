@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_3409",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Most number of false positives by a screening test is because of?a) High specificityb) High sensitivityc) High prevalenced) Low prevalence",
+  "options": [
+    "c",
+    "d",
+    "ab",
+    "bd"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "If a population has more false positive cases : - Screening test is more sensitive Positive predictive value of the test is low. Prevalence of disease is low. If a population has more false negative cases i) Screening test is more specific ii) Negative predictive value of the test is low",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "If a population has more false positive cases : - Screening test is more sensitive Positive predictive value of the test is low.",
+      "Prevalence of disease is low.",
+      "If a population has more false negative cases i) Screening test is more specific ii) Negative predictive value of the test is low"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

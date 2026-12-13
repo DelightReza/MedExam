@@ -2,37 +2,35 @@
   "qid": "MedMCQID_ENT_0044",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ca_larynx",
-  "topicName": "Ca Larynx",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A tracheostomised patient, with poex tracheostomy tube, in the ward, developed sudden complete blockage of the tube. Which of the following is best next step in the management?",
+  "stem": "Position of vocal cord in cadaver is:",
   "options": [
-    "Immediate removal of the tracheostomy tube",
-    "Suction of tube with sodium bicarbonate",
-    "Suction of tube with saline",
-    "Jet ventilation"
+    "Median",
+    "Paramedian",
+    "Intermediate",
+    "Full Abduction"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Immediate removal of the tracheostomy tube is best next step in the management in the above case -Suction of tube with sodium bicarbonate is done to avoid the blockage. -Suction of the tube with saline can't be used when there's a complete obstruction. - Jet ventilation is done below the level of larynx, when we're operating on the larynx.",
+  "explanationSummary": "The vocal fold of the excised larynx is known to be located at an intermediate position(the so-called cadaver position).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ca Larynx",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Immediate removal of the tracheostomy tube is best next step in the management in the above case -Suction of tube with sodium bicarbonate is done to avoid the blockage.",
-      "-Suction of the tube with saline can't be used when there's a complete obstruction.",
-      "- Jet ventilation is done below the level of larynx, when we're operating on the larynx."
+      "The vocal fold of the excised larynx is known to be located at an intermediate position(the so-called cadaver position)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

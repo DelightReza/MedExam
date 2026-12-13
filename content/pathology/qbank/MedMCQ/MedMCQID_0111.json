@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0111",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "neoplasia",
-  "topicName": "Neoplasia",
+  "topicId": "bleeding_disorders",
+  "topicName": "Bleeding Disorders",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Gene involved in Cowden syndrome is",
+  "stem": "Test used for factor VIII deficiency identification is-",
   "options": [
-    "P53",
-    "PTEN",
-    "RB",
-    "Ras"
+    "PT",
+    "APTT",
+    "D dimer",
+    "FDP"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "(B) PTENo\"Phosphatase and Tensin'' homolog (PTEN) - protein in humans encoded by the PTEN gene. Gene mutations promotes development of cancers.[?]Cowden's disease/Multiple Hamartoma Syndrome:-Part of PTEN hamartoma tumor syndrome-An autosomal dominant syndrome-Trichilemmomas - Numerous tumors of hair follicles in face-Multiple hamartomatous polyps in GI tract, Lipomas, Granulomas-Very high risk of breast, Follicular endometrail carcinoma & thyroid carcinomaoTreatment: Bilateral mastectomies recommended-Contraindicated are mammography & other radiation exposure of breast tissue.-Mean age at presentation <10 years-Very high risk of breast, follicular carcinoma of thyroid & Endometrial carcinomaoPTEN (phosphatase and tensin homologue) is a membrane-associated phosphatase encoded by a gene on chromosome 10q23 that is mutated in Cowden syndrom…",
+  "explanationSummary": "APTT o Factor VIII is a part of the intrinsic pathway of coagulation. The test used to identity1 the defects in the intrinsic and common pathways of coagulation is PTT. Thus prolonged PTT is a feature of patient with factor VIII deficiency.o Patients with hemophilia have deficiency of factor VIII that results in prolonged PTT.o Tests used to evaluate different aspects of hemostasis.Bleeding timeo It is not a test for coagulation rathers it tests the ability of the vessels to vasoconstrict and the platelets to form a hemostatic plug.o It is the time taken for a standardized skin puncture to stop bleeding,o Normal reference value is between 2-9 minutes.o Prolongation generally indicates the defect in platelet number or function.Prothrombin time (PT)o This assay tests the extrinsic and common coagulation pathway.o So, a Prolonged PT can resu…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Neoplasia",
+    "title": "Bleeding Disorders",
     "keyPoints": [
-      "(B) PTENo\"Phosphatase and Tensin'' homolog (PTEN) - protein in humans encoded by the PTEN gene."
+      "APTT o Factor VIII is a part of the intrinsic pathway of coagulation.",
+      "The test used to identity1 the defects in the intrinsic and common pathways of coagulation is PTT."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

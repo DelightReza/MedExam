@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0166",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "respiration",
-  "topicName": "Respiration",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "A 60 yr old person presents with a mass located at central bronchus causing distal bronchiectasis and recurrent pneumonia. Which of the following findings is expected from biopsy of the mass?",
+  "stem": "Increased osmotic fragility is characteristic of:September 2009",
   "options": [
-    "Abundant osteoid matrix formation",
-    "Contains all three germ layers",
-    "Spindle cells with abundant stromal matrix",
-    "Small round cells and hyperchromatic nuclei with nuclear moulding"
+    "Hereditary spherocytosis",
+    "Sickle cell anemia",
+    "Thalassemia",
+    "Iron deficiency anemia"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Small round cells and hyperchromatic nuclei with nuclear moulding(Ref: Robbins 9th/pg 715-717)This typical presentation of 60 yr/M presenting with a mass located at central bronchus causing distal bronchiectasis and recurrent pneumonia is suggestive of small cell Carcinoma.In Small cell Ca lung, location in lungs are most commonly central and usually presents with mass within the bronchus.Light Microscopy feature of Small cell Ca is:Small cells with salt and pepper pattern, hyperchromatic nuclei, Q, nuclear molding Q is prominentBasophilic staining of vascular walls due to encrustation by DNA from necrotic tumor cells (Azzopardi effect) QAbout other options:A. Abundant osteoid matrix formation points towards metastatic Osteosarcoma;B. Contains all three germ layers: is consistent with a Teratoma;C.",
+  "explanationSummary": "Hereditary spherocytosisThe normal red blood cell is a relatively impermeable biconcave disc which maintains osmotic equilibrium with the surrounding medium. As the surrounding medium becomes hypotonic, fluid will be taken into the cell to maintain stability. Eventually under very hypotonic conditions the cell will fill to capacity and rupture. Spherocytic red blood cells have a decreased capacity to expand, and will rupture in mildly hypotonic conditions that fail to lyse normal red cells. They thus exhibit increased osmotic fragility.Osmotic fragility is determined by measuring the degree of hemolysis in hypotonic saline solution. With the unincubated test, red cell osmotic fragility is considered to be increased if hemolysis occurs in a sodium chloride concentration > 0.5%.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Respiration",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Abundant osteoid matrix formation points towards metastatic Osteosarcoma;B.",
-      "Contains all three germ layers: is consistent with a Teratoma;C."
+      "Hereditary spherocytosisThe normal red blood cell is a relatively impermeable biconcave disc which maintains osmotic equilibrium with the surrounding medium.",
+      "As the surrounding medium becomes hypotonic, fluid will be taken into the cell to maintain stability.",
+      "Eventually under very hypotonic conditions the cell will fill to capacity and rupture."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

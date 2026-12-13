@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6533",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Interpret the following ABG values: PaCo2 - 65, HCO3 - 15 mEq/L and pH - 7.21:",
+  "options": [
+    "Uncompensated metabolic alkalosis",
+    "Mixed respiratory and metabolic acidosis",
+    "Fully compensated metabolic acidosis",
+    "Compensated respiratory acidosis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "pH - 7.21 , HCO3 - 15 mEq/L , PaCo2 - 65, HCO3 - 15 mEq/L = Mixed respiratory and metabolic acidosis The patient has acidosis. The decreased bicarbonate points to metabolic etiology. For compensation in metabolic acidosis, patient will hyperventilate and carbon dioxide washout will occur. There is a linear relationship between PaCO2 and serum HCO3 in metabolic acidosis. Winter's formula: expected PaCO2= + Expected PaCO2= (1.5X15) +8+-2 = 22.5 + 8 +- 2= 28-32 Interpretation from Winter's formula If PaCO2 is lower than normal, there is a concomitant primary respiratory alkalosis If PaCO2 is higher than normal, there is a concomitant primary respiratory acidosis Note : Salicylate poisoning is characterised by Both Metabolic and respiratory acidosis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System",
+    "keyPoints": [
+      "pH - 7.21 , HCO3 - 15 mEq/L , PaCo2 - 65, HCO3 - 15 mEq/L = Mixed respiratory and metabolic acidosis The patient has acidosis.",
+      "The decreased bicarbonate points to metabolic etiology.",
+      "For compensation in metabolic acidosis, patient will hyperventilate and carbon dioxide washout will occur."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

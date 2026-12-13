@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1402",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "muscle_relaxant",
+  "topicName": "Muscle Relaxant",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Effects of d-tubocurarine are reversed by?",
+  "options": [
+    "Atropine",
+    "Neostigmine",
+    "Succinylcholine",
+    "Barbiturates"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Neostagmine * d-tubocurarine is a non-depolarizing blocker. For reversal of non-depolarizing blocker, anticholinesterases are used. They increase the concentration of Ach by inhibiting its degradation by cholinesterase.* Most commonly neostigmine is used. Other drugs are edrophonium, Pyridostigmine, Physiostigmine.* Atropine is given to prevent muscarinic side effects of neostigmine (it does not cause reversal).Remember* Neostigmine does not antagonise depolarising blockers (Therefore cannot be used for reversal). Infact neostigmine can potentiate the block as neostigmine and other anti- cholinesterase also inhibits pseudocholinesterase which metabolizes Sch.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle Relaxant",
+    "keyPoints": [
+      "Neostagmine * d-tubocurarine is a non-depolarizing blocker.",
+      "For reversal of non-depolarizing blocker, anticholinesterases are used.",
+      "They increase the concentration of Ach by inhibiting its degradation by cholinesterase.* Most commonly neostigmine is used."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1486",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which finding would be present following selective destruction of Seoli cells?",
+  "options": [
+    "Increased plasma testosterone levels",
+    "Increased plasma inhibin levels",
+    "Increased plasma luteinizing hormone (LH) levels",
+    "Increased plasma follicle-stimulating hormone (FSH) levels"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Seoli cells are stimulated by follicle-stimulating hormone (FSH) to secrete the hormone inhibin. Inhibin is a polypeptide hormone with a structure that is similar to that of insulin (i.e., an A chain and a B chain connected by two disulfide bonds). Its physiologic function is to selectively suppress pituitaty release of FSH. Therefore, if Seoli cells are destroyed, plasma levels of inhibin would decrease and plasma levels of FSH would increase as a result of loss of feedback inhibition. Luteinizing hormone (LH) is suppressed by testosterone of Leydig cell origin. Selective destruction of Seoli cells with Leydig cells left intact would have no effect on circulating levels of testosterone or LH. Finally, Seoli cells are vital for normal spermatogenesis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Seoli cells are stimulated by follicle-stimulating hormone (FSH) to secrete the hormone inhibin.",
+      "Inhibin is a polypeptide hormone with a structure that is similar to that of insulin (i.e., an A chain and a B chain connected by two disulfide bonds).",
+      "Its physiologic function is to selectively suppress pituitaty release of FSH."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

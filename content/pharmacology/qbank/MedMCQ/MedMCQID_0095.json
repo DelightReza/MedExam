@@ -2,35 +2,32 @@
   "qid": "MedMCQID_PHARMACOLOGY_0095",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Cephalosporins have all of the following interactions & uses, except:",
+  "stem": "Which of the following drugs is a P-glycoprotein inducer?",
   "options": [
-    "Show cross sensitivity with penicillins",
-    "Are penicillinase resistant",
-    "Have a broad spectrum but are inactive against anaerobes",
-    "Are used in upper respiratory tract infections"
+    "Azithromycin",
+    "Ketoconazole",
+    "Itraconazole",
+    "Rifampicin"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "CEPHALOSPORINS These are a group of semisynthetic antibiotics derived from 'cephalosporin-C obtained from a fungus Cephalosporium. They are chemically related to penicillins; the nucleus consists of a beta-lactam ring fused to a dihydrothiazine ring, (7-aminocepha losporanic acid). By addition of different side chains at position 7 of beta-lactam ring (altering spectrum of activity) and at position 3 of dihydrothiazine ring (affecting pharmacokinetics), a large number of semisynthetic compounds have been produced. Some salient features are: These are not penicillinase resistance (just like penicillins). Attributed to the similar chemical structure to penicillins they show cross sensitivity with penicillins. These are broadspectrum antibiotics but are inactive against anaerobes.",
+  "explanationSummary": "Answer- D. RifampicinRifampicin induces the isoenqymes CYP3A4, 2C8, 2C9, 2CI9, 286, and the transpoer P-glycoprotein. When coadministeredwith drugs that are substrates of the same enzymes, their metabolism may be accelerated resulting in lowerconcentration and less efficacy.Inducer-AmprenavirClotrimazoleDexamethasoneIndinavirMorphineNelfinavirPhenothiazineRetinoic acidRifampinRitonavirSaquinavirSt John's wo",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "CEPHALOSPORINS These are a group of semisynthetic antibiotics derived from 'cephalosporin-C obtained from a fungus Cephalosporium.",
-      "They are chemically related to penicillins; the nucleus consists of a beta-lactam ring fused to a dihydrothiazine ring, (7-aminocepha losporanic acid).",
-      "Some salient features are: These are not penicillinase resistance (just like penicillins)."
+      "RifampicinRifampicin induces the isoenqymes CYP3A4, 2C8, 2C9, 2CI9, 286, and the transpoer P-glycoprotein."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

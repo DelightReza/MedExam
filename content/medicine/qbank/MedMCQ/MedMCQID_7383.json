@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_7383",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diseases_of_thyroid",
+  "topicName": "Diseases of Thyroid",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with thyrotoxicosis and both eyeballs protruded. Thyroid test done would reveal?",
+  "options": [
+    "T3 increased, T4 increased TSH normal",
+    "T3 deceased, T4 decreased, TSH increases",
+    "T3 increased, T4 increased, TSH decreased",
+    "T3 decreased, T4 normal, TSH decreased"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The presence of proptosis along with thyrotoxicosis indicates the diagnosis of GRAVE'S DISEASE. It is characterized by suppressed TSH and elevated T3, T4, FT3 and FT4.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diseases of Thyroid",
+    "keyPoints": [
+      "The presence of proptosis along with thyrotoxicosis indicates the diagnosis of GRAVE'S DISEASE.",
+      "It is characterized by suppressed TSH and elevated T3, T4, FT3 and FT4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

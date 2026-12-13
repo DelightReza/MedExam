@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0731",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The following information is available about the body fluid volumes of a normal male: total body water, 40 liters; intracellular water, 25 liters; plasma water, 4 liters. The volume of the interstitial water is?",
+  "options": [
+    "19 liters",
+    "15 liters",
+    "21 liters",
+    "11 liters"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Subtracting the intracellular water from the total body water gives the extracellular water (15 liters). Since the extracellular water exists primarily of the plasma water and the interstitial water, subtracting the plasma water (4 liters) from the extracellular water (15 liters) gives the interstitial water (11 liters). Ref: Barrett K.E., Barman S.M., Boitano S., Brooks H.L. (2012). Chapter 1. General Principles & Energy Production in Medical Physiology. In K.E. Barrett, S.M. Barman, S. Boitano, H.L. Brooks (Eds), Ganong's Review of Medical Physiology, 24e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Subtracting the intracellular water from the total body water gives the extracellular water (15 liters).",
+      "Ref: Barrett K.E., Barman S.M., Boitano S., Brooks H.L.",
+      "General Principles & Energy Production in Medical Physiology."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

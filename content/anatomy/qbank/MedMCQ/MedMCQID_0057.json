@@ -2,33 +2,33 @@
   "qid": "MedMCQID_ANATOMY_0057",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
   "topicId": "anatomy_high_yield",
   "topicName": "Anatomy High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The typical cervical differs from thoracic vertebra in that it",
+  "stem": "All the following nerves are related to the mandible except:",
   "options": [
-    "Has a triangular body",
-    "Has a foramen transversarium",
-    "Superior articular facet directed backwards and upwards",
-    "Has a large vertebral body"
+    "Lingual nerve",
+    "Auriculotemporal nerve",
+    "Chorda tympani",
+    "Mental nerve"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The cervical vertebrae are identified by the presence of foramen transversarium in the transverse process. This is an unique identification feature of cervical vertebrae, and is not present in thoracic and lumbar vertebra.",
+  "explanationSummary": "The sensory information form the mucous membranes of the nasopharynx and palate is carried along the greater petrosal nerve, while the chorda tympani nerve (and lingual nerve) carries taste input from the anterior two thirds of the tongue, floor of mouth, and palate.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Anatomy High-Yield",
     "keyPoints": [
-      "The cervical vertebrae are identified by the presence of foramen transversarium in the transverse process.",
-      "This is an unique identification feature of cervical vertebrae, and is not present in thoracic and lumbar vertebra."
+      "Key answer: Chorda tympani"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

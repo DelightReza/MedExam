@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0063",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "lesions_of_the_visual_pathway",
-  "topicName": "Lesions of the Visual Pathway",
+  "topicId": "ocular_motility",
+  "topicName": "Ocular Motility",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Characteristic visual field defect in optic chiasma lesion -",
+  "stem": "Sixth cranial nerve palsy causes of left eye causes?",
   "options": [
-    "Homonymous hemianopia",
-    "Bitemporal hemianopia",
-    "Upper quadrantanopia",
-    "Lower quadrantanopia"
+    "Accomodation paresis in left gaze",
+    "Ptosis of left eye",
+    "Adduction weakness of left eye",
+    "Diplopia in left gaze"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Ans, is 'b' i.e,. Bitemporal hemianopia Site of lesionVisual field defectOptic nerveBlindnessOptic cbiasmaBitemporal hemianopiaOptic tractIncongruent homonymous hemianopiaLateral geniculate bodyHomonymous hemianopiaOptic radiation (Total)Homonymous hemianopia, sometimes with macular sparingOptic radiation lower fibres (temporal lobe)Homonymous upper quadrantanopiaOptic radiation upper fibres (parietal lobe)Homonymous lower quadrantanopiaVisual cortex (anterior occipital cortex)Homonymous hemianopia with macular sparingOccipital cortex tipHomonymous macular defect",
+  "explanationSummary": "Diplopia in left gaze o Sixth nerve supplies lateral rectus, therefore its palsy results in abduction weakness (not adduction weakness)o In left gaze, there is abduction of left eye and adduction of right eye. If there is paralysis of lateral rectus of left eye (6th nerve paralysis), abduction of left eye will not be possible in left gaze, while adduction of right eye is normal. Therefore, there will be diplopia in left gaze.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Lesions of the Visual Pathway",
+    "title": "Ocular Motility",
     "keyPoints": [
-      "Key answer: Bitemporal hemianopia"
+      "If there is paralysis of lateral rectus of left eye (6th nerve paralysis), abduction of left eye will not be possible in left gaze, while adduction of right eye is normal.",
+      "Therefore, there will be diplopia in left gaze."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

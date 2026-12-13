@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1597",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person presents with following parameters PCO2 – 30 mm of Hg, PO2 – 105 mm of Hg, pH – 7.45 is having partially compensated -",
+  "options": [
+    "Metabolic acidosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Increase in pH suggests alkalosis PCO2 is decreased, this suggests respiratory alkalosis. The metabolic component cannot be evaluated as data is not provided. So the diagnosis seems to be respiratory alkalosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Increase in pH suggests alkalosis PCO2 is decreased, this suggests respiratory alkalosis.",
+      "The metabolic component cannot be evaluated as data is not provided.",
+      "So the diagnosis seems to be respiratory alkalosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

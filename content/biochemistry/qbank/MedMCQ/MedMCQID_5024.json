@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5024",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Amino acids not coded by triplet codona) Lysineb) Hydroxyprolinec) Selenocysteined) Pyrrolysinee) Ornithine",
+  "options": [
+    "be",
+    "ad",
+    "bc",
+    "ce"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Selenocysteine is 21st AA coded by UGA which is normally a stop codon. Pyrrolysine is 22nd AA coded by UGA which is also a stop codon normally. Lysine is also an essential amino acid so has to be coded by codon (AAA, AAG). Hydroxyproline and hydroxylysine are not coded by a codon, i.e. they are not incorporated into protein during translation. Rather, they are formed in protein, by post-translational modification (hydroxylation) of proline and lysine, respectively. \"Ornithine is not an amino acid coded for by DNA, and, in that sense, is not involved in protein synthesis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Selenocysteine is 21st AA coded by UGA which is normally a stop codon.",
+      "Pyrrolysine is 22nd AA coded by UGA which is also a stop codon normally.",
+      "Lysine is also an essential amino acid so has to be coded by codon (AAA, AAG)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

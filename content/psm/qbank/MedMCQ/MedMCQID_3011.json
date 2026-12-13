@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3011",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A Test with high sensitivity & low specificity will have",
+  "options": [
+    "High true positives",
+    "High false negatives",
+    "Less true negatives",
+    "Less true positives"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "50. (A) High true positives > Sensitivity = probability of a positive test among patients with disease> Specificity = probability of a negative test among patients without disease> So sensitivity tests for true positives so high sensitivity means high true positives",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Key answer: High true positives"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

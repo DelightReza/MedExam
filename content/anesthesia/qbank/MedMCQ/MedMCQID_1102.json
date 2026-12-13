@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1102",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 74-year-old woman with a history of a previous total abdominal hysterectomy presents with abdominal pain and distention for 3 days. She is noted on plain films to have dilated small-bowel and air-fluid levels. She is taken to the operating room for a small-bowel obstruction. Which of the following inhalational anesthetics should be avoided because of accumulation in air-filled cavities during general anesthesia?",
+  "options": [
+    "Diethyl ether",
+    "Nitrous oxide",
+    "Halothane",
+    "Methoxyflurane"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Nitrous oxide has a low solubility compared with other inhalation anesthetics; nitrous oxide is more soluble in blood than nitrogen and is the only anesthetic gas less dense than air. As a result of these propeies, nitrous oxide may cause progressive distension of air-filled spaces during prolonged anesthesia. Since nitrous oxide diffuses into gas-filled compaments faster than nitrogen can diffuse out, its use can lead to worsened distention, which may be undesirable (eg, in an operation for intestinal obstruction).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Nitrous oxide has a low solubility compared with other inhalation anesthetics; nitrous oxide is more soluble in blood than nitrogen and is the only anesthetic gas less dense than air.",
+      "As a result of these propeies, nitrous oxide may cause progressive distension of air-filled spaces during prolonged anesthesia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

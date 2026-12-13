@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_8088",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Surgical wound of gastrojejunostomy is an example for",
+  "options": [
+    "Clean wound",
+    "Clean contaminated wound",
+    "Contaminated wound",
+    "Diy wound"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "GIT is breached (hence no clean), no gross spillage, so not contaminated. GI breached with no gross spillage is clean contaminated wound. These have less than 10% chance of post op infections",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "GIT is breached (hence no clean), no gross spillage, so not contaminated.",
+      "GI breached with no gross spillage is clean contaminated wound.",
+      "These have less than 10% chance of post op infections"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

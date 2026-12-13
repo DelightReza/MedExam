@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5466",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Denominator in sensitivity is ?",
+  "options": [
+    "Total number of healthy people",
+    "Total number of diseased people",
+    "Total number of people showing positive results",
+    "Total number of people showing negative results"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Total number of diseased people i) SensitivityIt is the percentage of diseased people that who are diagnosed as having disease.Total number of diseased people = True positive + False negative.Number of people (among diseased people) diagnosed as having disease = True positives. ii) SpecificityIt is the percentage of healthy people who are identified as healthy.Total number of healthy people = True negatives + False positivesNumber of healthy people who are identified as healthy = True negatives",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Total number of diseased people"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

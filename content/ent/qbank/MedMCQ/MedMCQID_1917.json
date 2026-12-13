@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ENT_1917",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ear",
+  "topicName": "Ear",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 7-year-old child developed acute otitis media. He was treated with antibiotics for 10 days. His pain and fever subsided completely but still had conductive hearing loss. Your next line of treatment is:",
+  "options": [
+    "Give another course of a different antibiotic",
+    "Do a myringotomy and culture the middle ear fluid",
+    "Do a myringotomy and insert a grommet",
+    "Wait and watch for 3 months for fluid to drain spontaneously"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Since antibiotic treatment has been effective to relieve pain and fever, the child is left with a sterile fluid in the middle ear. If this fluid does not drain spontaneously in another 12 weeks treat the case as one of otitis media with effusion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ear",
+    "keyPoints": [
+      "Since antibiotic treatment has been effective to relieve pain and fever, the child is left with a sterile fluid in the middle ear.",
+      "If this fluid does not drain spontaneously in another 12 weeks treat the case as one of otitis media with effusion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

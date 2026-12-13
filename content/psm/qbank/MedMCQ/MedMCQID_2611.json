@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2611",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mean value of weight of a group of 10 boys was found to be 18.2 kg. Later it was found that weight of one of the boys was wrongly recorded as 2.0 kg that should have been 20 kg. The true mean weight of the group is",
+  "options": [
+    "18.2 kg",
+    "20.2 kg",
+    "16.4 kg",
+    "20 kg"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The weight of one boy was recorded wrongly that means the weight of other 9 child was recorded correctly. So, when the weight is wrongly recorded",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The weight of one boy was recorded wrongly that means the weight of other 9 child was recorded correctly.",
+      "So, when the weight is wrongly recorded"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

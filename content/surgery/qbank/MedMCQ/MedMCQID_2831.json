@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_2831",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All the following can be used to predict severe acute pancreatitis except:-",
+  "options": [
+    "Glasgow score >= 3",
+    "APACHE II score >= 8",
+    "CT severity score >= 6",
+    "reactive protein <100"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Tools for predicting severity in Acute pancreatitis ready for clinical use On admission At 24 hours At 48 hours APACHE II score >= 8 IL-6 Urea >60 mmol/L Polymorphonuclear elastase Urinary trypsinogen 2 Urinary trypsinogen activation peptide Ranson/Glasgow score >= 3 CRP >= 130 mg/mL",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "Key answer: reactive protein <100"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

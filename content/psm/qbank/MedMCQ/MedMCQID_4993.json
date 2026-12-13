@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4993",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a village of 1 lakh populations, among 20,000 exposed to smoking, 200 developed cancer, and among 40,000 people enexposed, 40 developed cancer. The relative risk of smoking in the development of cancer is -",
+  "options": [
+    "20",
+    "10",
+    "5",
+    "15"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Relative risk = incidence in exposed/incidence of disease in non exposed Relative risk = 1 no association between disease and risk factor >1;there is positive association between disease and risk factor Incidence in exposed =200/20000= Incidence in nonexposed =40/40000 Relative risk = .01/.001 =10 Ref: Parks textbook of preventive and social medicine, 23rd Edition, Pg no: 78",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: 10"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

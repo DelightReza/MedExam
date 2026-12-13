@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1387",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient was given a 160 mg dose of a drug IV, and 80 mg was eliminated during the first 120 minutes. If the drug follows first-order elimination kinetics, how much of the drug will remain 6 hours after its administration?",
+  "options": [
+    "None",
+    "10 mg",
+    "20 mg",
+    "40 mg"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "One half of the drug dose is eliminated in 120 min, so its elimination half-life = 2 hours. With the passage of each half-life, the amount in the body (or in the blood) will decrease to 50% of a former level. Thus, at 6 hours after drug administration, the amount of drug remaining is 160 divided by (2x2x2) or 160/8=20mg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "One half of the drug dose is eliminated in 120 min, so its elimination half-life = 2 hours.",
+      "With the passage of each half-life, the amount in the body (or in the blood) will decrease to 50% of a former level.",
+      "Thus, at 6 hours after drug administration, the amount of drug remaining is 160 divided by (2x2x2) or 160/8=20mg."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1620",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "The scan with highest sensitivity to detect adrenal metastasis due to bronchogenic carcinoma is:",
+  "options": [
+    "Contrast Enhanced CT abdomen with Adrenal protocol",
+    "PET scan",
+    "MRI scan",
+    "Radionuclide scan"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Scans to differentiate adrenal adenoma from adrenal metastasis are: CECT - Chemical shift MRI FDG-PET PETscan has almost 100 % sensitivity for detecting adrenal metastasis, so a negative study excludes the possibility of adrenal mets. But adenomas can give false positive test. Ref: Fundamentals of Diagnostic Radiology, Edition - 4, Page - 427.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "But adenomas can give false positive test.",
+      "Ref: Fundamentals of Diagnostic Radiology, Edition - 4, Page - 427."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

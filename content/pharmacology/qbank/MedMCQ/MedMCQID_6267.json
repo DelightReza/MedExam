@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6267",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 44 year old man sustains a myocardial infarction, and is admitted to the hospital from the emergency room. Serum chemistries reveal two-fold elevation of his LDL cholesterol. He is prescribed lovastatin, which acts by inhibiting which of the following enzymes?",
+  "options": [
+    "Acetyl-CoA carboxylase",
+    "Carbamoyl phosphate synthetase I",
+    "Hydroxymethylglutaryl-CoA reductase",
+    "Pyruvate dehydrogenase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Hydroxymethylglutaryl-CoA reductase (HMG-CoA reductase) catalyzes the rate-limiting step in cholesterol synthesis, in which HMG-CoA (formed from 3 acetyl-CoA molecules) is reduced to mevalonic acid, using 2 NADPH. Lovastatin and pravastatin reduce cholesterol synthesis and lower serum cholesterol levels by inhibiting this enzyme. Lovastatin is metabolized by the CYP3A isoform of cytochrome P450. In contrast, gemfibrozil and clofibrate lower cholesterol by increasing the activity of lipoprotein lipase, which is produced by the endothelial cells of the vasculature of adipose and muscle tissue. Acetyl-CoA carboxylase catalyzes the first step in fatty acid synthesis. Carbamoyl phosphate synthetase catalyzes the rate-limiting step in urea synthesis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Lovastatin and pravastatin reduce cholesterol synthesis and lower serum cholesterol levels by inhibiting this enzyme.",
+      "Lovastatin is metabolized by the CYP3A isoform of cytochrome P450.",
+      "In contrast, gemfibrozil and clofibrate lower cholesterol by increasing the activity of lipoprotein lipase, which is produced by the endothelial cells of the vasculature of adipose and muscle tissue."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

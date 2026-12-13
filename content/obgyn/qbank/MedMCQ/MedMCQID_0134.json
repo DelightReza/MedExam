@@ -2,35 +2,37 @@
   "qid": "MedMCQID_OBGYN_0134",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is done for screening of Down's syndrome in first trimester?",
+  "stem": "A pregnant lady with persistent late, variable deceleration with cervical dilatation of 6 cm shifted to OT for surgery. Which of the following is not done in Mmn:",
   "options": [
-    "Beta HCG and PAPP-A",
-    "Unconjugated estradiol and PAPPA",
-    "AFP and Inhibin A",
-    "AFP and Beta HCG"
+    "Supine position",
+    "O2 inhalation",
+    "I.V. fluid",
+    "Subcutaneous terbutaline"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Beta HCG and PAPP-A1st trimester aneuploidy screening:Human chorionic gonadotropin (either intact or free (b-hCG).Pregnancy-associated plasma protein A (PAPP-A).Fetal Down syndrome in 1st trimester:Higher serum free beta-hCG level.Lower PAPP-A levels.Trisomy 18 & 13:Lowered levels of both HCG PAPPP-A.2nd trimester analytes:Serum integrated screening.Accuracy of aneuploidy detection:Greater on combination with,Sonographic NT measurement.",
+  "explanationSummary": "“Deceleration is defined as a decrease in fetal heart rate below the base line of 15 beats per minute or more.” Variable deceleration is seen in case of cord-compression/prolapse. In case of cord-compression/prolapse patient should not be allowed to rest in supine position as it will lead to more pressure on the cord. In cord prolapse the patient is allowed to rest in exaggerated elevated Sims position with a pillow under the hip. Management of Non-reassuring fetal status (Fetal Distress) Lateral positioning avoids compression of vena cava and aorta by the gravid uterus. This increases cardiac output and uteroplacental perfusion. Oxygen is administered to the mother with mask to improve fetal SaO2. Correction of dehydration by IV fluids (crystalloids) improves intravascular volume and uterine perfusion.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Beta HCG and PAPP-A"
+      "“Deceleration is defined as a decrease in fetal heart rate below the base line of 15 beats per minute or more.” Variable deceleration is seen in case of cord-compression/prolapse.",
+      "In case of cord-compression/prolapse patient should not be allowed to rest in supine position as it will lead to more pressure on the cord.",
+      "In cord prolapse the patient is allowed to rest in exaggerated elevated Sims position with a pillow under the hip."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

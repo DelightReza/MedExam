@@ -2,35 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0041",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "skeletal_system",
-  "topicName": "Skeletal system",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Calcification of interveebral disc is seen in -",
+  "stem": "Abdominal ultra-sonography in a 3 year old boy show a solid circumscribed hypoechnoic renal mass. Most likely diagnosis is -",
   "options": [
-    "Gout",
-    "Rheumatoid ahritis",
-    "Alkaptonuria",
-    "Psoriasis"
+    "Wilm's tumor",
+    "Renal cell carcinoma",
+    "Mesoblastic nephroma",
+    "Oncocytoma"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Interveebral disc calcification seen in : Ochronosis /Alkaptonuria Ankylosing spondylitis Pseudogout Hemochromatosis Hypervitaminosis D Transient interveebral disc calcification Juvenile chronic ahritis Hyperparathyroidism Amyloidosis Poliomyelitis Acromegaly",
+  "explanationSummary": "Amongst the given options only Wilms tumor is common at 3 years of age :- Wilm's tumor → young children (mean 3 years) Mesoblastic nephroma → < 1 year Renal cell carcinoma → > 40 years Oncocytoma → 25-95 years (mean 65)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Skeletal system",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Key answer: Alkaptonuria"
+      "Key answer: Wilm's tumor"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

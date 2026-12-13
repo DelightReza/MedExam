@@ -2,36 +2,38 @@
   "qid": "MedMCQID_SURGERY_0163",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Lalita, a female pt. presents with pigmentation of the lips and oral mucosa and intestinal polyps. Her sister also gives the same history. Most probable diagnosis is -",
+  "stem": "All of the swelling moves with deglutition except: March 2012",
   "options": [
-    "Carcinoid tumor",
-    "Melanoma",
-    "Villous adenoma",
-    "Peutz-Jegher syndrome"
+    "Thyroglossal cyst",
+    "Thyroid swelling",
+    "Branchial cyst",
+    "Tuberculous lymph nodes"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "ie. Peutz-jeghers syndrome Peutz-Jeghers syndorme consists of: hamaomatous polyps throughout the intestine with maximum density in the jejunum* melanosis of the oral mucous membrane and the lips. The melanosis takes the form of melanin spots sometimes presents on the digits and the perianal skin, but the pigmentation of the lips is the sine quanon.",
+  "explanationSummary": "Branchial cyst Swellings which are adherent to the larynx and trachea moves on swallowing, e.g. thyroid swelling, thyroglossal cyst & subhyoid bursitis. Tuberculous & malignant lymph nodes when they become fixed to the larynx or trachea will also move on deglutition",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Peutz-jeghers syndrome Peutz-Jeghers syndorme consists of: hamaomatous polyps throughout the intestine with maximum density in the jejunum* melanosis of the oral mucous membrane and the lips.",
-      "The melanosis takes the form of melanin spots sometimes presents on the digits and the perianal skin, but the pigmentation of the lips is the sine quanon."
+      "Branchial cyst Swellings which are adherent to the larynx and trachea moves on swallowing, e.g.",
+      "thyroid swelling, thyroglossal cyst & subhyoid bursitis.",
+      "Tuberculous & malignant lymph nodes when they become fixed to the larynx or trachea will also move on deglutition"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1246",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Values are calculated in descending order to calculate:",
+  "options": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Discrete variable"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Median is calculated only either by arranging in ascending or descending order. In other condition it is not necessary. Ref: Park 21st edition, page 646.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Median is calculated only either by arranging in ascending or descending order.",
+      "In other condition it is not necessary.",
+      "Ref: Park 21st edition, page 646."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

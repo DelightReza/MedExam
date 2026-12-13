@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3601",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Methods of introducing gene in target cells are allexcept:",
+  "options": [
+    "Electroporation",
+    "Transfection",
+    "Site directed recombination",
+    "FISH"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "FISH Fluorescent In Situ Hybridization (FISH) is a method to detect or comfirm gene or chromosome abnormalities. It utilizes fluorescently labeled DNA probes. The sample DNA is first denatured (a process that separates the complimentary strands within the DNA double helix structure) then fluorescently labeled probe of interest is added to the denatured sample mixture and hybridizes with the sample DNA at the target site as it reanneals (or reforms itself) back into a double helix. The probe signal can then be seen through a fluorescent microscope and the sample DNA scored for the presence or absence of the signal. Gene therapy is a technique for correcting defective genes responsible for disease development. inseed into a nonspecific location within the genome to replace a nonfunctional gene.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "FISH Fluorescent In Situ Hybridization (FISH) is a method to detect or comfirm gene or chromosome abnormalities.",
+      "It utilizes fluorescently labeled DNA probes.",
+      "The probe signal can then be seen through a fluorescent microscope and the sample DNA scored for the presence or absence of the signal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

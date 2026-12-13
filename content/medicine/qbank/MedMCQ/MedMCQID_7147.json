@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7147",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with IDDM injects a mixture of NPH insulin and crystalline zinc (Regular) insulin before breakfast (at 7 AM) and before dinner (at 8 PM) each day. She repos the following average self-monitored RBS for the past weekTimeBlood glucose level (mg/dl)Before Breakfast115Before lunch190Before dinner135Bed time185These data indicate that the patient should adjust her insulin regimen by",
+  "options": [
+    "Increasing the 7 AM dose of NPH insulin",
+    "Increasing both 7 AM and 8 PM doses of NPH insulin",
+    "Increasing the 7 AM dose of regular insulin",
+    "Increasing both the 7 PM and 8 PM dose of regular insulin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This patient should increase both the 7 AM (pre break fast) and pre-dinner doses of crystalline zinc (regular) insulin. The dosage of rapid-acting regular insulin administered before breakfast and dinner can be adjusted on the basis of the pre-lunch and bedtime blood glucose values, because the peak effect of the regular insulin injections will occur at these times. Because both the pre-lunch and the bedtime glucose levels are significantly elevated, both doses of regular insulin should be increased. The dosage of neutral protamine Hagedorn (NPH) insulin can be monitored using the pre-dinner and pre-breakfast blood glucose determinations, because the morning and evening NPH injections will have their peak effect at these times. Because both pre-dinner and pre-breakfast levels are normal, there is no need to adjust NPH dosage.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "This patient should increase both the 7 AM (pre break fast) and pre-dinner doses of crystalline zinc (regular) insulin.",
+      "Because both the pre-lunch and the bedtime glucose levels are significantly elevated, both doses of regular insulin should be increased.",
+      "Because both pre-dinner and pre-breakfast levels are normal, there is no need to adjust NPH dosage."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

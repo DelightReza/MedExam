@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6768",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Range of current used by biphasic defibrillator",
+  "options": [
+    "30-100 joules",
+    "100-300 joules",
+    "300-1000 joules",
+    "1000-2000 joules"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Modern units deliver a biphasic shock, during which shock polarity is reversed mid-shock. This reduces the total energy required to depolarise the hea. The energy of first and second shocks should be 150joules and thereafter up to 200joules. Reference Harrison 20th edition pg 1576",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "Modern units deliver a biphasic shock, during which shock polarity is reversed mid-shock.",
+      "This reduces the total energy required to depolarise the hea.",
+      "The energy of first and second shocks should be 150joules and thereafter up to 200joules."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

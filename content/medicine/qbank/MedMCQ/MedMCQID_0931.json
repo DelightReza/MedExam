@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_0931",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory",
+  "topicName": "Respiratory",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 63-year-old man who has been previously healthy is admitted to the hospital with a 2-day history of cough, rigors, fever, and right-sided pleuritic chest pain. Chest x-ray shows consolidation of the right lower lobe (RLL) and a free-flowing right pleural effusion. Thoracentesis is performed, and the pleural fluid has the following characteristics:Cell count=1110/mm3Glucose=75 mg/dL (serum glucose=85 mg/dL)Protein=4.0 g/dL (serum protein=7.0 g/dL)LDH=400 U/Lserum LDH=200 U/L, normal=100-200 U/LpH=7.35What is the pathogenesis of the pleural effusion?",
+  "options": [
+    "Increase in hydrostatic pressure",
+    "Decrease in oncotic pressure",
+    "Increased permeability of visceral pleural membrane capillaries",
+    "Bacterial infection in the pleural space"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Clinical conditions associated with either an increase in hydrostatic pressure (such as congestive heart failure) or a decrease in oncotic pressure (such as nephrotic syndrome) are associated with transudative pleural effusions. This patient's pleural fluid is exudative by all three of the Light criteria: pleural fluid/serum protein ratio is greater than 0.5, pleural fluid LDH/serum LDH ratio is greater than 0.6, and pleural fluid LDH is greater than two-thirds the upper limits of the normal serum LDH. The most likely explanation for an exudative pleural effusion in the setting of an acute pneumonia is a parapneumonic effusion. Parapneumonic effusions occur in about 40% of patients with bacterial pneumonia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory",
+    "keyPoints": [
+      "The most likely explanation for an exudative pleural effusion in the setting of an acute pneumonia is a parapneumonic effusion.",
+      "Parapneumonic effusions occur in about 40% of patients with bacterial pneumonia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

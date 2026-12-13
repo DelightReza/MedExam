@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3854",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excitation_and_action_potiential",
+  "topicName": "Excitation and Action Potiential",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If this cell were permeable only to K+, what would be the effect of reducing the extracellular K concentration from 5 to 2.5 millimolar? Intracellular (mM) Extracellular (mM) 140 K+ 5 K+ 12 Na+ 145 Na+ 5 CI- 125 CI- 0.0001 Ca++ 5 Ca++",
+  "options": [
+    "19 millivolts depolarization",
+    "19 millivolts hyperpolarization",
+    "38 millivolts depolarization",
+    "38 millivolts hyperpolarization"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "If a membrane is permeable to only a single ion Vm is equal to the equilibrium potential for that ion. In this hypothetical cell, EK+ = 88 millivolts. If the extracellular K+ concentration is reduced by half, EK+ = 61 x log (2.5/140) = 107 millivolts, (Hyperpolarisation of 19 millivolts.)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excitation and Action Potiential",
+    "keyPoints": [
+      "If a membrane is permeable to only a single ion Vm is equal to the equilibrium potential for that ion.",
+      "In this hypothetical cell, EK+ = 88 millivolts.",
+      "If the extracellular K+ concentration is reduced by half, EK+ = 61 x log (2.5/140) = 107 millivolts, (Hyperpolarisation of 19 millivolts.)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

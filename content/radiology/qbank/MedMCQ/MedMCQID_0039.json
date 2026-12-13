@@ -2,36 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0039",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Mesencephalo-oculo-facial-angiomatosis is seen in:",
+  "stem": "An 18 year old male patient presented to the clinic with pain and swelling in the lower jaw. Intraoral examination\nrevealed localized gingival bleeding in the right posterior region. On palpation, pulsations can be appreciated. Lesions are also appreciated on the frontal bone on a radiograph. Which condition is present in this patient?",
   "options": [
-    "KTW Syndrome",
-    "NF-1 & 2",
-    "Sturge-Weber syndrome",
-    "Wyburn-Mason syndrome"
+    "Vascular malformation",
+    "Cherubism",
+    "Eosinophilic granuloma",
+    "Brown tumor"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "D i.e. Wyburn-Mason syndrome - Wyburn-Mason syndrome (or Bonnet-Dechaume Blanc syndrome mesencephalo-oculo-facial or mesencephalo-optico retinal angiomatosis syndrome) is characterized by neuro (mesencephalo) - optico / oculo / retinal - facial angiomatosis (vascular-malformations). - Wyburn-Mason syndrome presents with telangiectasia of skinQ (i.e cutaneous vascular nevi) on face + retinal cirsoid aneurysmQ and aerio-venous malformation (AVM) involving the visual pathways and midbrainQ (= entire optic tract = optic nerve, thalamus, geniculate bodies and calcarine coex). The lesions are typically unilateral mostly. It may be a/w AVMs of postrior fossa, neck, mandible/maxilla presenting in childhood.",
+  "explanationSummary": "Vascular malformation (VM) in bone occurs more frequently than the central hemangioma (CH) of bone. Some 35% of VMs occur in bone, whereas CHs of bone are rare. The CH of bone is a benign tumor that rarely occurs in the jaws; it occurs more frequently in the skull and vertebrae. It may be congenital or traumatic in origin and may be difficult to differentiate from VM. The usual complaint of a patient with a VM or CH is of a slow-growing asymmetry of the jaw or localized gingival bleeding. Numbness and tenderness or pain may also be described. This solitary tumor is found approximately twice as often in female patients, and about 65% occur in the mandible. Some tumors demonstrate pulsation and bruits. Paresthesia is occasionally a feature.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "The lesions are typically unilateral mostly.",
-      "It may be a/w AVMs of postrior fossa, neck, mandible/maxilla presenting in childhood."
+      "Vascular malformation (VM) in bone occurs more frequently than the central hemangioma (CH) of bone.",
+      "Some 35% of VMs occur in bone, whereas CHs of bone are rare.",
+      "The CH of bone is a benign tumor that rarely occurs in the jaws; it occurs more frequently in the skull and vertebrae."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

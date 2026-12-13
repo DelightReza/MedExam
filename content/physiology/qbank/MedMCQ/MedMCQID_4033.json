@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4033",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 65-year-old man had an ECG at a local emergency after a biking accident. His weight was 80 kg, and his blood pressure was 160/90 mm Hg. The QRS voltage was 0.5 millivolt in lead I and 1.5 millivolts in lead III. What is the QRS voltage in lead II?",
+  "options": [
+    "0.5 millivolt",
+    "1.0 millivolt",
+    "1.5 millivolts",
+    "2.0 millivolts"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Einthoven's law states that the voltage in lead I plus the voltage in lead III is equal to the voltage in lead II, i.e. II = I + III which in this case is 2.0 millivolts",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "Einthoven's law states that the voltage in lead I plus the voltage in lead III is equal to the voltage in lead II, i.e.",
+      "II = I + III which in this case is 2.0 millivolts"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

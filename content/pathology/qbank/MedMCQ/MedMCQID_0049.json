@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0049",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Translocation seen in Ewing's sarcoma is:",
+  "stem": "A radiograph of the mandibular posteriors in a patient reveals radiopacity above the apices of right 1st molar. No restoration or cavity present. There is no pain or swelling and the pulp is vital. The diagnosis is:",
   "options": [
-    "t(8,11)",
-    "t(11,22)",
-    "t(11,18)",
-    "t(14,18)"
+    "Periapical granuloma",
+    "Cementoblastoma",
+    "Radicular cyst",
+    "Chronic abscess"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "t(11,22)Genetic exchange between chromosomes can cause cells to become cancerous. Most cases of Ewing's sarcoma (85%) are the result of a translocation between chromosomes 11 and 22, which fuses the EWS gene of chromosome 22 to the FLI1 gene of chromosome 11. Other translocations are at t(21;22) and t(7;22).",
+  "explanationSummary": "Radiographic Features: The tumor mass is attached to the tooth root and appears as a well-circumscribed dense radiopaque mass often surrounded by a thin, uniform radiolucent line. The outline of the affected root is generally obliterated, because of resorption of the root and fusion of the mass to the tooth. The associated tooth is vital, unless coincidentally involved. The lesion is slow-growing and may cause expansion of cortical plates of bone, but is usually otherwise asymptomatic. Ref: Shafer's textbook of oral pathology 7th edition page 736",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "t(11,22)Genetic exchange between chromosomes can cause cells to become cancerous.",
-      "Most cases of Ewing's sarcoma (85%) are the result of a translocation between chromosomes 11 and 22, which fuses the EWS gene of chromosome 22 to the FLI1 gene of chromosome 11.",
-      "Other translocations are at t(21;22) and t(7;22)."
+      "Radiographic Features: The tumor mass is attached to the tooth root and appears as a well-circumscribed dense radiopaque mass often surrounded by a thin, uniform radiolucent line.",
+      "The outline of the affected root is generally obliterated, because of resorption of the root and fusion of the mass to the tooth.",
+      "The associated tooth is vital, unless coincidentally involved."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

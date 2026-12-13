@@ -2,10 +2,10 @@
   "qid": "MedMCQID_ENT_0130",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "larynx",
+  "topicName": "Larynx",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "HARD",
@@ -14,22 +14,21 @@
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "All of the following structures can be viewed through a bronchoscope, EXCEPT:",
+  "stem": "Hyponasal voice is seen in all except",
   "options": [
-    "Trachea",
-    "Vocal cords",
-    "Subcarinal lymph nodes",
-    "First segmental division of bronchi"
+    "Adenoids",
+    "Nasal Polyp",
+    "Cleft palate",
+    "Habitual"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Subcarinal lymph nodes are mediastinal lymph nodes located around the carina on the other side of the tracheal wall and hence not visualized on bronchoscopy. Involvement of subcarinal nodes may be suspected on bronchoscopy by widening and fixity of the carina and/or paralysis of the vocal cords but these nodes cannot be 'directly visualized'.",
+  "explanationSummary": "Causes of hyponasality are Common cold Nasal allergy Nasal polyp Nasal growth Adenoids Nasopharyngeal mass Familial speech pattern Habitual Ref: PL Dhingra; Textbook of EAR, NOSE and THROAT; edition 7; Page - 357",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Larynx",
     "keyPoints": [
-      "Subcarinal lymph nodes are mediastinal lymph nodes located around the carina on the other side of the tracheal wall and hence not visualized on bronchoscopy.",
-      "Involvement of subcarinal nodes may be suspected on bronchoscopy by widening and fixity of the carina and/or paralysis of the vocal cords but these nodes cannot be 'directly visualized'."
+      "Key answer: Cleft palate"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0279",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 50 year old male patient complains of reduced mouth opening. Patient gives h/o RTA 1 week back. A panoramic X-ray was taken using fast intensifying screen. Which of the following is not true about the screen used in this patient?",
+  "options": [
+    "They have large phosphor crystals",
+    "They produce images with lower resolution",
+    "They have a thicker phosphor layer and a reflective layer",
+    "They increase image sharpness"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Fast screens have large phosphor crystals and efficiently convert X-ray photons to visible light, but produce images with lower resolution. Fast screens also have a thicker phosphor layer and a reflective layer, but these properties also decrease sharpness. In deciding on the combination to use, the practitioner must consider the resolution requirements of the task for which the image will be used. Screen-film combinations are rated for speed, a measure of the amount of radiation required for proper exposure. For dental extraoral diagnostic tasks, it is recommended to use screen-film combinations that have a speed of 400 or faster. White and Pharoah, Oral radiology, ed 7th, pg-67",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Fast screens have large phosphor crystals and efficiently convert X-ray photons to visible light, but produce images with lower resolution.",
+      "Fast screens also have a thicker phosphor layer and a reflective layer, but these properties also decrease sharpness.",
+      "In deciding on the combination to use, the practitioner must consider the resolution requirements of the task for which the image will be used."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

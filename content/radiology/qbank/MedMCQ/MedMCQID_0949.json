@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0949",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The working of an MRI machine is based on the propeies of which of the follwoing?",
+  "options": [
+    "Protons",
+    "Electrons",
+    "CO2",
+    "O2"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The patient is placed in a strong magnetic field. The protons (H-atoms) in the body align themselves in the body either in the same direction or in the opposite direction. A strong radio signal is sent at the level where an image needs to be taken. The vibration or spin of te atoms is used to record the tissue images. It is best suited for non-calcified tissue. It is contraindicated with pacemaker and chips. It has no ionising radiation. It is generally not useful for lung and bone pathology.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "The patient is placed in a strong magnetic field.",
+      "The protons (H-atoms) in the body align themselves in the body either in the same direction or in the opposite direction.",
+      "A strong radio signal is sent at the level where an image needs to be taken."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

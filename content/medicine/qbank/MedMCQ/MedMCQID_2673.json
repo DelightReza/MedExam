@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_2673",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "abg_analysis_simplified",
+  "topicName": "ABG Analysis Simplified",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Lab values: pH 7.42, paCO2- 25, HCO3- 18. Interpret-",
+  "options": [
+    "Metabolic acidosis, paially compensated",
+    "Respiratory acidosis, paially compensated",
+    "Respiratory acidosis, fully compensated",
+    "Respiratory alkalosis, fully compensated"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "pH - 7.42 (N) PaCO2 - 25 (low) since Value of pH is towards alkaline side,low pCO2 explains alkaline pH.(Respiratory alkalosis) HCO3 - 18 (low) | in CO2 = 40-25 = 15 * For chronic change for every 10 mmHg fall in PCO2- HCO3 | by 4 mEq. HCO3 to be | by 4 x1 .5 = 6 HCO3 = 18 -means compensation is going fine . since pH is normal so we can say that condition is fully compensated so this is the case of Respiratory alkalosis,fully compensated.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ABG Analysis Simplified",
+    "keyPoints": [
+      "HCO3 to be | by 4 x1 .5 = 6 HCO3 = 18 -means compensation is going fine .",
+      "since pH is normal so we can say that condition is fully compensated so this is the case of Respiratory alkalosis,fully compensated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

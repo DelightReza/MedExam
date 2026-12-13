@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3621",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A male patient is observed to be HBs Ag antigen positive HBe Ag antigen negative and anti-HBe antibody positive. HBV DNA copies are observed to be 100,000/ml while SGOT and SGPT are elevated to 6 times the upper limit of normal value. What is the likely diagnosis?",
+  "options": [
+    "HBV surface mutant",
+    "HBV precore mutant",
+    "Wild HBs Ag",
+    "Inactive HBV carrier"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Patient in the question stem is showing features of chronic active hepatitis. HBeAg is negative due to the pre core mutant variant of hepatitis B. Pre core mutation is responsible for the decrease or non production of HBeAg. Such mutations often occur at the time of seroconversion from HBe Ag to anti HBe Ab. Ref: Digestive Involvement in Systemic Autoimmune Diseasesedited by Josep Font, Page 192; Detection of Bacteria, Viruses, Parasites and Fungi: Bioterrorism Prevention By Mariapia Viola Magni, Page 248; Sherlock's Diseases of the Liver and Biliary System edited by James S. DooleypGE 367, 8.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Patient in the question stem is showing features of chronic active hepatitis.",
+      "HBeAg is negative due to the pre core mutant variant of hepatitis B.",
+      "Pre core mutation is responsible for the decrease or non production of HBeAg."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

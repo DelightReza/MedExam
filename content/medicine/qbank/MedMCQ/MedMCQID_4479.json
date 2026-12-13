@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4479",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40-year-old lady intraoperatively develops HR = 220 bpm and Blood pressure of 70/40, ECG shows qRS complex =120 milliseconds. What is the best management?",
+  "options": [
+    "Adenosine 6 mg/12 mg",
+    "Amiodarone",
+    "DC cardioversion",
+    "Esmolol"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Here in the question vital are unstable. so best therapy will be DC cardioversion Normal qRS complex = 0.08-0.1 sec. Prolonged QRS suggestive of: 1. Atrial fibrillation with ventricular pre-excitation (AVN) 2. Ventricular tachycardia Diagnostic criteria for ventricular tachycardia are: Presence of qRS duration >140 ms in the absence of drug therapy. Superior and rightward qRS frontal plane axis, Bizarre qRS complex that does not mimic the characteristic qRS pattern associated with left or right bundle branch block Slurring of the initial poion of the qRS Hence the pt. is not having Ventricular Tachycardia. In patients who manifest pre-excitation and AF--> therapy should be aimed at preventing a rapid ventricular response. In life-threatening situations, DC cardioversion should be used to terminate the AF.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "Here in the question vital are unstable.",
+      "so best therapy will be DC cardioversion Normal qRS complex = 0.08-0.1 sec.",
+      "Prolonged QRS suggestive of: 1."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8157",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The transition from G2 to M phase is controlled by",
+  "options": [
+    "Rb gene product",
+    "P53 protein",
+    "Cyclin E",
+    "Cyclin B"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The cell cycle is regulated by activators and inhibitors. Cell cycle progression is driven by proteins called cyclins. cyclin D-CDK4, cyclin D-CDK6, and cyclin E-CDK2 regulate the G1-to-S transition by phosphorylating the Rb protein (pRb). Cyclin A-CDK2 and cyclin A-CDK1 are active in the S phase. Cyclin B-CDK1 is essential for the G2-to-M transition.Reference: Robbins and Cotran Pathologic Basis of Disease; 9th edition; Chapter 1; The Cell as a Unit of Health and Disease",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "The cell cycle is regulated by activators and inhibitors.",
+      "Cell cycle progression is driven by proteins called cyclins.",
+      "cyclin D-CDK4, cyclin D-CDK6, and cyclin E-CDK2 regulate the G1-to-S transition by phosphorylating the Rb protein (pRb)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

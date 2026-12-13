@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0141",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "central_nervous_system",
-  "topicName": "Central Nervous system",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A patient on lithium therapy was found to be hypeensive also. Which of the following antihypeensive drugs is contraindicated in a patient on lithium therapy in order to prevent toxicity?",
+  "stem": "Beta 2 agonist used in rescue therapy in acute respiratory conditions are all except?",
   "options": [
-    "Clonidine",
-    "Beta blockers",
-    "Calcium channel blockers",
-    "Diuretics"
+    "Formoterol",
+    "Salbutamol",
+    "Bambuterol",
+    "Ketotifen"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Diuretics (thiazide, furosemide) by causing Na+ loss promote proximal tubular reabsorption of Na+ as well as Li+ --plasma levels of lithium rise. ref : KD Tripati 8th ed.",
+  "explanationSummary": "Ketotifen Formoterol, Salbutomol and bambuterol are p 2 agonists. o Ketotifen is a mast cell stabilizer.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Central Nervous system",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Diuretics (thiazide, furosemide) by causing Na+ loss promote proximal tubular reabsorption of Na+ as well as Li+ --plasma levels of lithium rise."
+      "Ketotifen Formoterol, Salbutomol and bambuterol are p 2 agonists.",
+      "o Ketotifen is a mast cell stabilizer."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_OBGYN_0042",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
@@ -11,25 +11,24 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Amniotic fluid contains acetyl cholinesterase enzyme. What is the diagnosis ?",
+  "stem": "In a female, intraocular metastasis most commonly occurs from which of the following gynaecological primary?",
   "options": [
-    "Open spina bifida",
-    "Gastroschisis",
-    "Omphalocele",
-    "Osteogenesis imperfecta"
+    "Breast",
+    "Ovary",
+    "Cervix",
+    "Endometrium"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Amniotic fluid Acetylcholineesterase level is elevated in open neural tube defect: It has a better diagnostic value than AFP. In case of suspected neural tube defect, on Amniocentesis, if amniotic fluid AFP levels are raised but Acetylcholinesterase levels are normal, patient should be reassured that elevated AFP levels are probably caused by fetal blood contamination but, if acetyl cholinesterase is also elevated along with AFP it is indicative of NTD. It also helps to distinguish between neural tube defect and abdominal wall defects (both of which cause elevated MSAFP): – Acetyl cholinesterase is raised in open NTD, but is low in abdominal wall defects. – In patients with NTD, the ratio of acetylcholinesterase to butyrlcholinesterase levels is 0.14 or more. In case of abdominal wall defects this ratio is less than 0.14.",
+  "explanationSummary": "Answer- A (Breast)Breast cancer is the most common tumor to metastasize to the eye followed by lung cancer.Intraocular metastases are the most common malignancy of eye, and the primary cause is breast cancer.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Amniotic fluid Acetylcholineesterase level is elevated in open neural tube defect: It has a better diagnostic value than AFP.",
-      "– In patients with NTD, the ratio of acetylcholinesterase to butyrlcholinesterase levels is 0.14 or more.",
-      "In case of abdominal wall defects this ratio is less than 0.14."
+      "Key answer: Breast"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

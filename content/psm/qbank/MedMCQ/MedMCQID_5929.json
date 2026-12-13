@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5929",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Population of 4000 people,the crude birth rate is 10 / 1000 population.calculate the number of pregnant females",
+  "options": [
+    "40",
+    "44",
+    "54",
+    "70"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CBR = 10 / 1000 population means number of live birth per 1000 population is 10. Number of live births for 4000 population is 40 this implies number of pregnent females is 40. to this add 10% of pregnancy wastage , 44 is the answer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "CBR = 10 / 1000 population means number of live birth per 1000 population is 10.",
+      "Number of live births for 4000 population is 40 this implies number of pregnent females is 40.",
+      "to this add 10% of pregnancy wastage , 44 is the answer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

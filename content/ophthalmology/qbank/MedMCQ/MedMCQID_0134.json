@@ -2,35 +2,33 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0134",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "systemic_disease",
+  "topicName": "Systemic Disease",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#ExceptTrap"
+    "#MostCommon"
   ],
-  "stem": "All of the following are ocular symptom seen in Herpes ophthalmicus, EXCEPT:",
+  "stem": "Most commonly associated Fungus with orbital cellulitis in patients with Diabetic Ketoacidosis is",
   "options": [
-    "Oculomotor nerve involvement",
-    "Disciform keratitis",
-    "Anterior uveitis",
-    "Nummular keratitis"
+    "Candida",
+    "Mucor",
+    "Aspergillus",
+    "Histoplasma"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Herpes Zoster ophthalmicus involves ophthalmic branch of the trigeminal nerve. Herpes Zoster affecting the second and third division of the trigeminal nerve, and other cranial nerves is likely uncommon. When it occurs it may produce lesions in the mouth, ear, pharynx or larynx. Signs of Herpes Ophthalmicus are: Acute vesicular dermatomal skin rash along 1st division of trigeminal nerve Hutchinson sign Corneal pseudodendrites Stromal keratitis Nummular, Disciform keratitis Uveitis Sectoral iris atrophy Scleritis Retinitis Choroiditis Optic neuritis Elevated intraocular pressure Ref: Herpes Zoster: Recent Aspects of Diagnosis and Control ; 18 Tables edited by Gerd Gross, Hans Wilhelm Doerr vol 26, page 25. The Chicago Eye and Emergency Manual By Thomas John page 228.",
+  "explanationSummary": "(B) MucorRhino - Orbital mucormycosis:Mucormycosis is a very rare opportunistic infection caused by fungi of the family Mucoraceae, which typically affects patients with diabetic ketoacidosis or immunosuppression. This aggressive and often fatal infection.Specific infections - rhinocerebral mucormycosis:Fungal infection caused by order of mucorales (mucor, rhizopus, absidia).Usually seen in diabetic ketoacidosis.Fungus inhaled into paranasal sinuses, germinates and invades palate, sphenoid, cavernous sinus, orbit, brain.Neurological deficits occur when fungus involves vessels.Proptosis, visual loss ophthalmoplegia, cranial nerve palsies occur.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Systemic Disease",
     "keyPoints": [
-      "Herpes Zoster ophthalmicus involves ophthalmic branch of the trigeminal nerve.",
-      "Herpes Zoster affecting the second and third division of the trigeminal nerve, and other cranial nerves is likely uncommon.",
-      "When it occurs it may produce lesions in the mouth, ear, pharynx or larynx."
+      "Key answer: Mucor"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

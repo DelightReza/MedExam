@@ -1,38 +1,33 @@
 {
   "qid": "MedMCQID_PHARMACOLOGY_0203",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2016,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "asthma",
-  "topicName": "Asthma",
-  "repeatTags": [
-    "AIIMS Nov 2016"
-  ],
+  "topicId": "autonomic_nervous_system",
+  "topicName": "Autonomic nervous system",
+  "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a case of acute exacerbation of asthma, salbutamol was given and no improvement noticed, intravenous corticosteroids and aminophylline was given and condition improved. What is the mechanism of corticosteroid in acute asthma?",
+  "stem": "What is the probable diagnosis in a patient with a dilated pupil not responsive to 1% pilocarpine",
   "options": [
-    "Corticosteroid increase bronchial responsiveness to salbutamol",
-    "Corticosteroids cause direct bronchodilation when used with xanthines",
-    "Corticosteroids indirectly increase the effect of xanthines on adenosine receptor",
-    "Corticosteroids increase mucociliary clearance."
+    "Diabetic third nerve palsy",
+    "Ade's pupil",
+    "Uncal Herniation",
+    "Pharmacological block"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Corticosteroids has a dual effect in acute asthma with an early facilitatory effect on airway beta 2 adrenoreceptor sensitivity and a later effect on airway inflammation, which further emphasizes the need for corticosteroids to be administered as early as possible during an acute asthma attack.# Newer monoclonal antibodies in respiratory condition1. Pitakinra: IL-3 and 4 antagonist (used in bronchial asthma)2. Resilizumab: IL-5 antagonist (used in bronchial asthma)3. Mepolizumab: IL-5 blocker (useful in hypereisnophilic vasculitis)4. Omalizumab: Against IG E (in bronchial asthma)5. Pavilizumab: Used against respiratory syncitial virus (AIIMS November 2016).",
+  "explanationSummary": "Refer Goodman and Gilman 12e 1777 Looking at the option one by one diabetic third nerve palsy: third Nerve Palsy due to any reason will result in mydriasis( because oculomotor people milk supplies constrictor pupillae). As only one nerve is destroyed and but the receptors remain intact , so it will respond to 1% pilocarpine anthers miosis will occur adie's tunic pupil: it manifests as the denervation super sensitivity. Normal people respond to 1% pilocarpine but does not contract with highly diluted solution may also result in constriction Uncal herniation : IT results in pressure on 3rd cranial nerve and presents as dilated pupil but it will respond to pilocarpine as the receptors are intact",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Asthma",
+    "title": "Autonomic nervous system",
     "keyPoints": [
-      "Pitakinra: IL-3 and 4 antagonist (used in bronchial asthma)2.",
-      "Resilizumab: IL-5 antagonist (used in bronchial asthma)3.",
-      "Mepolizumab: IL-5 blocker (useful in hypereisnophilic vasculitis)4."
+      "Key answer: Pharmacological block"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

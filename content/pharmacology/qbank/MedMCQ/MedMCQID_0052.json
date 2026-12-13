@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0052",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is used for the treatment of paucibacillary leprosy?",
+  "stem": "A hypeensive patient was on metoprolol treatment. Verapamil was added to the therapy of this patient. This can result in:-",
   "options": [
-    "2 drugs for 6 months",
-    "2 drugs for 12 months",
-    "3 drugs for 6 months",
-    "3 drugs for 12 months"
+    "Atrial fibrillation",
+    "Bradycardia with AV block",
+    "Torsades de pointes",
+    "Tachycardia"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "According to the latest guidelines treatment of multibacillary and paulibacillary leprosy is same expect for duration of treatment. Multibacillary Paulibacillary Rifampin 600 mg once a month supervised 600 mg once a month supervised Clofazimine 300 mg once a month supervised + 50 mg daily self administered 300 mg once a month supervised + 50 mg daily self administered Dapsone 100 mg daily self administered 100 mg daily self administered Duration 12 months 6 months",
+  "explanationSummary": "Metoprolol (Cardioselective beta blocker) decrease hea rate and AV conduction. Verapamil and Diltiazem: CCB (calcium channel blocker): These also inhibits SA Node and AV Node, hence depress the hea. So, when verapamil (or Diltiazem) is combined with metoprolol, they both depress hea and lead to bradycardia with AV block. Other CCBs include dihydropyridines (like amlodipine etc). These dipines can be used with Metoprolol as they cause reflex tachycardia.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "According to the latest guidelines treatment of multibacillary and paulibacillary leprosy is same expect for duration of treatment."
+      "Metoprolol (Cardioselective beta blocker) decrease hea rate and AV conduction.",
+      "Verapamil and Diltiazem: CCB (calcium channel blocker): These also inhibits SA Node and AV Node, hence depress the hea.",
+      "So, when verapamil (or Diltiazem) is combined with metoprolol, they both depress hea and lead to bradycardia with AV block."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

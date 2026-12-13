@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0535",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A chemical is tested for carcinogenicity by examining its mutagenic effects on bacterial cells in culture. Which of the following tests is used to make this determination?",
+  "options": [
+    "Ames test",
+    "Nitroblue tetrazolium test",
+    "Watson-Schwaz test",
+    "Widal test"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The test described is the Ames test, which measures damage to DNA and correlates well with carcinogenicity in vitro. It is relatively inexpensive to perform, compared to other tests of carcinogenicity, and is frequently used as a screening test for potential carcinogens. The nitroblue tetrazolium test is used to examine the ability of neutrophils to undergo a respiratory burst, and is used in the diagnosis of hereditary immunodeficiencies. The Watson-Schwaz test detects porphobilinogen in urine, and is used in the diagnosis of porphyrias. The Widal test is used to diagnose typhoid fever. Ref: Lichtman M.A., Tefferi A. (2010). Chapter 91. Primary Myelofibrosis. In J.T. Prchal, K. Kaushansky, M.A. Lichtman, T.J. Kipps, U. Seligsohn (Eds), Williams Hematology, 8e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The test described is the Ames test, which measures damage to DNA and correlates well with carcinogenicity in vitro.",
+      "It is relatively inexpensive to perform, compared to other tests of carcinogenicity, and is frequently used as a screening test for potential carcinogens.",
+      "The nitroblue tetrazolium test is used to examine the ability of neutrophils to undergo a respiratory burst, and is used in the diagnosis of hereditary immunodeficiencies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

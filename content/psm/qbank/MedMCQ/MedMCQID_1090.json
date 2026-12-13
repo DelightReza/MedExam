@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_1090",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calculate the prevalence if incidence is 2 cases per 1000 population oer year and mean duration is 4 years -",
+  "options": [
+    "8 cases per 1000 population",
+    "2 cases per 1000 population",
+    "0.5 cases per 1000 population",
+    "32 cases per 1000 population"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "the relationship between incidence and prevalence can be calculated as,prevalence =incidence*mean duration ,here in this case it equals 2*4 that is 8 cases per 1000 population. ref:park&;s textbook of preventive and social medicine,22nd edition,pg no 58",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "the relationship between incidence and prevalence can be calculated as,prevalence =incidence*mean duration ,here in this case it equals 2*4 that is 8 cases per 1000 population.",
+      "ref:park&;s textbook of preventive and social medicine,22nd edition,pg no 58"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

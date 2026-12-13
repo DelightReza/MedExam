@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_2495",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are true regarding direct standardization except:",
+  "options": [
+    "Age specific death rate is required for comparison",
+    "Age composition of population is required",
+    "Vital statistics are required",
+    "Without knowledge of the age compositions, the two populations can be compared"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Without knowledge of the composition , the two population can be compared Standardization is carried out by one of the method direct or indirect standardization. Both the method being by choosing a standard population. 1st step : Standard population is selected (standard population is defined as one for which the number in each age and sex group are known). It means age composition are known. 2nd step : Age specific rate is applied on standard population whose crude death rate is to be adjusted or standardized. As a result for each group an excepted number of death ( or event) in the standard population is obtained, these are added for all age group to give the total expected death. Finally : Divide the excepted total number of death by the total of the standard population. This yield standardized or age adjusted rate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Without knowledge of the composition , the two population can be compared Standardization is carried out by one of the method direct or indirect standardization.",
+      "Both the method being by choosing a standard population.",
+      "1st step : Standard population is selected (standard population is defined as one for which the number in each age and sex group are known)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

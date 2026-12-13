@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4643",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diabetes_mellitus",
+  "topicName": "Diabetes Mellitus",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following anti-diabetic drugs can be used safely in renal failure?",
+  "options": [
+    "Metformin",
+    "Sitagliptin",
+    "Linagliptin",
+    "Canagliflozin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Metformin is excreted the kidney and hence urine MICRAL (Microalbuminuria) test and KFT should be done to estimate GFR of the kidney. Failure to perform these tests can result in accumulation of metformin and development of metabolic acidosis. Both Sitagliptin and Canagliflozin (SGLT-2 inhibitor acting on PCT) are metabolised by the kidney. Linagliptin has non-linear pharmacokinetics and unlike other DPP-4 inhibitors, has a largely non-renal excretion route. It is excreted unchanged in the faeces and urine. The effective half-life is 12 hours.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes Mellitus",
+    "keyPoints": [
+      "Metformin is excreted the kidney and hence urine MICRAL (Microalbuminuria) test and KFT should be done to estimate GFR of the kidney.",
+      "Failure to perform these tests can result in accumulation of metformin and development of metabolic acidosis.",
+      "Both Sitagliptin and Canagliflozin (SGLT-2 inhibitor acting on PCT) are metabolised by the kidney."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

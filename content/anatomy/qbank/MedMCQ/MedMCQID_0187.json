@@ -2,35 +2,38 @@
   "qid": "MedMCQID_ANATOMY_0187",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "general_anatomy",
-  "topicName": "General anatomy",
+  "topicId": "anatomy_high_yield",
+  "topicName": "Anatomy High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Phase 2 of Damage control surgery occurs at",
+  "stem": "A 41 year old man presented with swelling over parotid area. He has only mild pain. Which is the commonest tumor of the parotid?",
   "options": [
-    "Pre hospital management",
-    "Resuscitation in ICU",
-    "Resuscitation in operating room",
-    "Definitive repair"
+    "Pleomorphic adenoma",
+    "Monomorphic adenoma",
+    "Wahin's tumor",
+    "Adenocarcinoma"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Deadly triad of trauma Following a trauma protracted surgery in physiologically unstable patient, the three factors that carry moality are Hypothermia Acidosis Coagulopathy Hence originated a phenomenon - DAMAGE CONTROL SURGERY Phases of damage control surgery Phase1 :Initial exploration Phase 2: Secondary Resucitation Phase 3: Definitive operation Phase 1(initial exploration) Control of active hemorrhage and contamination Midline incision--4 quadrant packing done GIT perforation done with sutures or staples External drains kept for pancreatic or bile duct injuries Temporary closure of abdomen using plastic sheet known as OPSITE This technique of closure is known as VACPAC or OPSITE SANDWICH Phase 2( secondary resuscitation) Transfer to ICU Ventilatory suppo Correct the deadly triad Hypothermia, acidosis, Coagulopathy Phase 3(definitive t…",
+  "explanationSummary": "Pleomorphic adenomas or benign mixed tumors, are the most common neoplasms of the salivary glands. They represent approximately 60-70% of all parotid tumors and 90% of submandibular benign tumors. These neoplasms affect females more than males and are commonly seen in the third to sixth decades of life. Histologically, pleomorphic adenomas arise from the distal poions of the salivary ducts, including the intercalated ducts and acini.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General anatomy",
+    "title": "Anatomy High-Yield",
     "keyPoints": [
-      "Key answer: Resuscitation in ICU"
+      "Pleomorphic adenomas or benign mixed tumors, are the most common neoplasms of the salivary glands.",
+      "They represent approximately 60-70% of all parotid tumors and 90% of submandibular benign tumors.",
+      "These neoplasms affect females more than males and are commonly seen in the third to sixth decades of life."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1572",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 34 year old female with Cushing's syndrome is taken for a surgery. Which anaesthetic agent is known to produce adrenocoical suppression?",
+  "options": [
+    "Thiopentone",
+    "Etomidate",
+    "Ketamine",
+    "Propofol"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Etomidate inhibits the enzyme, 11- hydroxylase, which is necessary for the production of coisol, aldosterone, and coicosterone. Even single doses of etomidate can produce adrenocoical suppression lasting 24 hours or more in healthy patients. Etomidate is contraindicated in patients with established or evolving septic shock because of its inhibition of coisol synthesis. Ref: Pharmacology and Physiology in Anesthetic Practice By Robe K. Stoelting, Simon C. Hillier, 2012, Chapter 6; Procedures and Techniques in Intensive Care Medicine, 4e By Richard S Irwin, MD, James M Rippe, M.D., 2007, Page 172.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Etomidate inhibits the enzyme, 11- hydroxylase, which is necessary for the production of coisol, aldosterone, and coicosterone.",
+      "Even single doses of etomidate can produce adrenocoical suppression lasting 24 hours or more in healthy patients.",
+      "Etomidate is contraindicated in patients with established or evolving septic shock because of its inhibition of coisol synthesis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1098",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "airway",
+  "topicName": "Airway",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Reynolds number is related to",
+  "options": [
+    "Laminar flow",
+    "Ventimask",
+    "Dissolved oxygen in blood",
+    "Intraalveolar tension"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Flow through a tube can be described by the modified Bernoulli Equation, which states: Po = P + 1/2 r*U^2 Where Po is a constant called the \"stagnation pressure,\" P is pressure, r is density, U and is equal to fluid velocity. Pressure does not always decrease in the direction of flow - if one assumes friction is negligible (and thus the total energy of the system remains constant), any change in the kinetic energy of a fluid (ex. a reduction as U^2 falls) must be accompanied by an oppositional change in potential energy increases(P rises) Whether flow is laminar or turbulent is dependent on the Reynolds Number (Re), defined as: Re = rUL/u Where r is density, U is equal to fluid velocity, L is the length of the tubing, and u is the viscosity of the fluid.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Airway",
+    "keyPoints": [
+      "Key answer: Laminar flow"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

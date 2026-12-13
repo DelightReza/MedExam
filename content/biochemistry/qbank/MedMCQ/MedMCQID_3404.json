@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3404",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_nucleic_acids",
+  "topicName": "Metabolism of nucleic acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Formation of DNA using RNA template is done by",
+  "options": [
+    "DNA dependent RNA polymerase",
+    "Reverse transcriptase",
+    "DNA polymerase",
+    "RNA polymerase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "There exists in one species of animal viruses (retroviruses) a class of enzymes capable of synthesizing a single-stranded and then a dsDNA molecule from a single-stranded RNA template. This polymerase termed RNA-dependent DNA polymerase, or \"reverse transcriptase,\" first synthesizes a DNA-RNA hybrid molecule utilizing the RNA genome as a template. A specific virus-encoded nuclease, RNase H, degrades the hybridized template RNA strand, and the remaining DNA strand, in turn, serves as a template to form a dsDNA molecule containing the information originally present in the RNA genome of the animal virus.Ref: Harpers Illustrated Biochemistry, 30th edition, page no: 387",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of nucleic acids",
+    "keyPoints": [
+      "There exists in one species of animal viruses (retroviruses) a class of enzymes capable of synthesizing a single-stranded and then a dsDNA molecule from a single-stranded RNA template.",
+      "This polymerase termed RNA-dependent DNA polymerase, or \"reverse transcriptase,\" first synthesizes a DNA-RNA hybrid molecule utilizing the RNA genome as a template."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

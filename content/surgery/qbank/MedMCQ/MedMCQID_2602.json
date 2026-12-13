@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_2602",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 3-month-old infant has suffered recurrent episodes of fever, skin pustules, and pneumonia since the first week of life. Repeated blood counts have shown absolute neutrophil count (ANC) to be less than 500/mm3, whereas hemoglobin and platelet count are normal. The most likely diagnosis is",
+  "options": [
+    "Aplastic anemia",
+    "Congenital leukemia",
+    "Kostmann disease",
+    "cyclic neutropenia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The patient has a severe congenital cytopenia that is limited to the neutrophil lineage; thus, aplastic anemia and acute leukemia, which affect all hemic lineages, are very unlikely. Cyclic neutropenia is characterized by a periodicity in absolute neutrophil count (ANC) rather than a constant lowering of ANC. The use of granulocyte colony-stimulating factor to stimulate neutrophil production has markedly improved the prognosis for patients with both Kostmann agranulocytosis and cyclic neutropenia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The patient has a severe congenital cytopenia that is limited to the neutrophil lineage; thus, aplastic anemia and acute leukemia, which affect all hemic lineages, are very unlikely.",
+      "Cyclic neutropenia is characterized by a periodicity in absolute neutrophil count (ANC) rather than a constant lowering of ANC.",
+      "The use of granulocyte colony-stimulating factor to stimulate neutrophil production has markedly improved the prognosis for patients with both Kostmann agranulocytosis and cyclic neutropenia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

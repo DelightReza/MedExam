@@ -2,37 +2,35 @@
   "qid": "MedMCQID_ENT_0055",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A young male presents with ear discharge since three years; recently developed swelling in the neck below and behind the angle of mandible, toicollis; on the examination, the external auditory canal was filled with granulation tissue. What is the diagnosis?",
+  "stem": "Pain sensations from the ethmoidal sinus are carried by-",
   "options": [
-    "Luc's abscess",
-    "Citelli's abscess",
-    "Bezold's abscess",
-    "Parapharyngeal abscess"
+    "Frontal Nerve",
+    "Lacrimal Nerve",
+    "Nasocilliary Nerve",
+    "Infra orbital Nerve"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Bezold's abscess It can occur following acute coalescent mastoiditis when pus breaks through the thin medial side of the tip of the mastoid and presents as a swelling in the upper pa of the neck. The abscess may Lie deep to sternocleidomastoid, pushing the muscle outwards. Follow the posterior belly of digastric and present as swelling between the tip of mastoid and angle of the jaw. Present in the upper pa of the posterior triangle. Reach the parapharyngeal space. Track down along the carotid vessels. Clinical features: Onset is sudden. Pain Fever Tender swelling in the neck Toicollis The patient gives a history of purulent otorrhoea. (Ref: Textbook of diseases of ENT, PL Dhingra, 7th edition, pg no. 87)",
+  "explanationSummary": "As discussed in preceeding text, nasociliary nerve–branch of opthalmic division of trigeminal nerve carries pain sensation from ethmoid sinus.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Bezold's abscess It can occur following acute coalescent mastoiditis when pus breaks through the thin medial side of the tip of the mastoid and presents as a swelling in the upper pa of the neck.",
-      "The abscess may Lie deep to sternocleidomastoid, pushing the muscle outwards.",
-      "Follow the posterior belly of digastric and present as swelling between the tip of mastoid and angle of the jaw."
+      "As discussed in preceeding text, nasociliary nerve–branch of opthalmic division of trigeminal nerve carries pain sensation from ethmoid sinus."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

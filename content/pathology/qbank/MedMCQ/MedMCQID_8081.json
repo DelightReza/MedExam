@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8081",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Oxygen dependent killing is done through which of the following enzymes?",
+  "options": [
+    "NADPH oxidase",
+    "Super oxide dismutase",
+    "Catalase",
+    "Glutathione peroxidase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Oxygen dependent killing is done through NADPH oxidase, which oxidases NADPH and reduces oxygen to superoxide anion. Superoxide is then conveed to hydrogen peroxide by spontaneous dismutation. In presence of chloride, myeloperoxidase in neutrophils can conve hydrogen peroxide to hypochlorous acid, which is bactericidal. Catalase, Superoxide dismutase and Glutathione peroxidase are free radical scavenging enzymes that break down hydrogen peroxide and superoxide anion. Ref: Pathologic Basis Of Disease, Robbins, 6th Edition, Page 62; 7th Edition, Page 60, 16.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Oxygen dependent killing is done through NADPH oxidase, which oxidases NADPH and reduces oxygen to superoxide anion.",
+      "Superoxide is then conveed to hydrogen peroxide by spontaneous dismutation.",
+      "In presence of chloride, myeloperoxidase in neutrophils can conve hydrogen peroxide to hypochlorous acid, which is bactericidal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

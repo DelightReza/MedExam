@@ -2,33 +2,35 @@
   "qid": "MedMCQID_PSM_0142",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "nutrition_and_health",
-  "topicName": "Nutrition and health",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Single most sensitive tool for evaluating the iron status is",
+  "stem": "Which of the following statements regarding live vaccines is false?",
   "options": [
-    "Haemoglobin concentration",
-    "Serum ion concentration",
-    "Serum ferritin",
-    "Serum transferrin saturation"
+    "Two live vaccines cannot be administered simultaneously",
+    "Booster doses are not required when live vaccines are administered",
+    "Single dose gives life long immunity",
+    "Live vaccine contains both major and minor antigens"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Serum ferritin is the single most sensitive tool for evaluating the iron status.It reflects the size of Iron stores in the body. Values below 10 mcg/L indicate an absence of stored iron.Park 23e pg: 623",
+  "explanationSummary": "When the administration of two live vaccines is mandatory, it can be given simultaneously but either: ? at different sites of injection or ? at an interval of at least 3 weeks Ref: Park's Textbook of Preventive and Social Medicine By K. Park, 19th Edition, Page 97; Immunology for The Health Sciences By Nicholas J. Vardaxis, Pages 101-4",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nutrition and health",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Serum ferritin is the single most sensitive tool for evaluating the iron status.It reflects the size of Iron stores in the body.",
-      "Values below 10 mcg/L indicate an absence of stored iron.Park 23e pg: 623"
+      "When the administration of two live vaccines is mandatory, it can be given simultaneously but either: ?",
+      "at different sites of injection or ?",
+      "at an interval of at least 3 weeks Ref: Park's Textbook of Preventive and Social Medicine By K."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

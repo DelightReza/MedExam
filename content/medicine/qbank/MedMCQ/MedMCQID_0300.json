@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0300",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A patient is passing stones recurrently in urine for past few years. All are due to be restrlcted in diet except-",
+  "options": [
+    "Protein restriction",
+    "Calcium restriction",
+    "Salt restricted diet",
+    "Phosphate restriction"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The inverse relationship between low dietary calcium intake and an increase in stone formation is likely due to a secondary increase in urinary oxalate. While urinary calcium levels decreased in both groups, urinary oxalate levels increased in men on the low calcium diet and decreased in men on the normal calcium diet Ref Harrison20th edition pg 277",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "The inverse relationship between low dietary calcium intake and an increase in stone formation is likely due to a secondary increase in urinary oxalate.",
+      "While urinary calcium levels decreased in both groups, urinary oxalate levels increased in men on the low calcium diet and decreased in men on the normal calcium diet Ref Harrison20th edition pg 277"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

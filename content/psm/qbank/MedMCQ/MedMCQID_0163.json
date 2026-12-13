@@ -2,36 +2,37 @@
   "qid": "MedMCQID_PSM_0163",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Emporiatrics deals with the health of the following group of people:",
+  "stem": "A collection of information in a table has been arranged as satisfied, very satisfied and dissatisfied. Which of the following will be the right term for such information?",
   "options": [
-    "Farmers",
-    "Travellers",
-    "Industrial workers",
-    "Mine workers"
+    "Interval data",
+    "Ratio data",
+    "Nominal data",
+    "Ordinal data"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Emporiatrics is the term coined to describe the science of the health of travellers. Health maintenance recommendations are based not only on the traveler's destination but also on assessment of risk, which is determined by such variables as health status, specific itinerary, purpose of travel, season, and lifestyle during travel. Ref: Park's Textbook of Social and Preventive Medicine, 19th edition, Page 107.",
+  "explanationSummary": "Ordinal data is that data which has a meaningful arrangement of order but no valuable data or information can be obtained from the order arrangement. For example in the above question, though the data is arranged as satisfied, very satisfied and dissatisfied no information is obtainable as to what is the difference between satisfied and very satisfied and the difference between very satisfied and dissatisfied and so on. Thus this data is a ordinal data. Ref: High-Yield Bio statistics By Anthony N. Glaser; 3rd Edition; Page 4; Statistics for Management and Economics By Gerald Keller; Pages 13 - 16",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Emporiatrics is the term coined to describe the science of the health of travellers.",
-      "Ref: Park's Textbook of Social and Preventive Medicine, 19th edition, Page 107."
+      "Ordinal data is that data which has a meaningful arrangement of order but no valuable data or information can be obtained from the order arrangement.",
+      "Thus this data is a ordinal data.",
+      "Ref: High-Yield Bio statistics By Anthony N."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -2,32 +2,34 @@
   "qid": "MedMCQID_ENT_0083",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ent_high_yield",
   "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "At which level sound is painful -",
+  "stem": "In emergency tracheostomy following structures are damaged except:",
   "options": [
-    "100-120dB",
-    "80-85dB",
-    "60-65dB",
-    "20-25dB"
+    "Isthmus of thyroid",
+    "Inferior thyoid vein",
+    "Inferior thyroid aery",
+    "Thyroid ima"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Intensity Whisper - 30 dB Normal conversation - 60 dB Shout - 90 dB Discomfort of ear - 120 dB Pain in ear -130 dB Ref. Dhingra, 6/e, p 19",
+  "explanationSummary": "Structures which lie below the midline viz. isthmus of thyroid and thyroid ima aery can be damaged in emergency tracheostomy. Inferior thyroid veins emerge at the lower border of the isthmus form a plexus in front of the trachea and drains into brachiocephalic vein can be damaged during tracheostomy but inferior thyroid aery, a branch of thyrocervical trunk of subclan aery lies laterally away from midline and can thus escape injury.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ent High-Yield",
     "keyPoints": [
-      "Intensity Whisper - 30 dB Normal conversation - 60 dB Shout - 90 dB Discomfort of ear - 120 dB Pain in ear -130 dB Ref."
+      "Structures which lie below the midline viz.",
+      "isthmus of thyroid and thyroid ima aery can be damaged in emergency tracheostomy."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

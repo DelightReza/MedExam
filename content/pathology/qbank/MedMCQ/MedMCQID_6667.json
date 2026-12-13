@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6667",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "jipmer_2017",
+  "topicName": "JIPMER 2017",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Apoptotic gene which is also associated with autophagy is",
+  "options": [
+    "p53",
+    "BAX",
+    "BCL-2",
+    "BID"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In autophagy, senescent organelles or denatured proteins are targeted for lysosome-driven degradation by encircling them with a double membrane derived from the endoplasmic reticulum and marked by LC3 proteins (microtubule-associated protein 1A/1B-light chain 3). Gene associated with autophagy: ATG-3. Marker of autophagy: LC-3. Protein responsible for autophagy: BECLIN-1. Beclin -1 when it forms a complex with BCL-2 which inhibit apoptosis, the complex inhibits the autophagy process. Inhibition of autophagy might lead to malignancy. Exposure of cells to radiation or chemotherapeutic agents induces apoptosis by a mechanism that is initiated by DNA damage (genotoxic stress) and that involves the tumor-suppressor gene TP53.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "JIPMER 2017",
+    "keyPoints": [
+      "Gene associated with autophagy: ATG-3.",
+      "Marker of autophagy: LC-3.",
+      "Protein responsible for autophagy: BECLIN-1."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

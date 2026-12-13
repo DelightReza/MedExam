@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0148",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Blockade of nerve conduction by a local anaesthetic is characterized by -",
+  "stem": "All of the following statements about Heparin are true, except:",
   "options": [
-    "Greater potential to block a resting nerve as compared to a stimulated nerve",
-    "Need to cross the cell membrane to produce the block",
-    "Large myelinated fibers are blocked before small myelinated fibers",
-    "Cause consistant change of resting membrane potential"
+    "Causes Alopecia",
+    "Non Teratogenic",
+    "Releases Lipoprotein Lipase",
+    "Causes Hypokalemia"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Need to cross the cell membrane to produce the block Penetration of axonal membrane by L.A. o Local anaesthetics are weak bases and are used in the form of acid salts (usually HCL). o They penetrate the axoplasmic membrane in unionized form (unionize molecules are lipid soluble and diffusible). o Inside axon they becomes ionized and act from inside of Na+ channel. Sodium bicarbonate speeds the onset of action of LAs by increasing the unionized form (weak bases are unionized at alkaline pH). About other option Stimulated fibers are blocked rapidly (not resting fibers) Smaller fibers are more sensitive than larger o LA does not effect resting membrane potential as it does not block the Na+ channel in resting state (see above explanantion). LA inhibits depolarization as it prolonges the inactive state and prolongs the refractory period.",
+  "explanationSummary": "Heparin inhibits the production of aldosterone. It thus lead to severe Hyperkalemia and not hypokalemia as mentioned in the choice above. Ref: Harrison's Textbook of Internal Medicine, 16th edition, Page 1261; K D Tripathi Textbook of Pharmacology, 5th Edition, Pages 561-63",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Need to cross the cell membrane to produce the block Penetration of axonal membrane by L.A.",
-      "o Local anaesthetics are weak bases and are used in the form of acid salts (usually HCL).",
-      "o They penetrate the axoplasmic membrane in unionized form (unionize molecules are lipid soluble and diffusible)."
+      "Heparin inhibits the production of aldosterone.",
+      "It thus lead to severe Hyperkalemia and not hypokalemia as mentioned in the choice above.",
+      "Ref: Harrison's Textbook of Internal Medicine, 16th edition, Page 1261; K D Tripathi Textbook of Pharmacology, 5th Edition, Pages 561-63"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

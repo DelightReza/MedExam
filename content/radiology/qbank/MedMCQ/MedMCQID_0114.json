@@ -2,36 +2,38 @@
   "qid": "MedMCQID_RADIOLOGY_0114",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Maximum radiation dose tolerable tissue is-",
+  "stem": "The patho-physiological phenomenon that occurs during atheromatous plaque formation and is used for screening of 'asymptomatic coronary plaques' on CT scan is:",
   "options": [
-    "Hemopoietic tissue",
-    "Testis",
-    "Ovary",
-    "Bone"
+    "Increased outer diameter of coronary aery",
+    "Decreased inner diameter of coronary aery",
+    "Calcium deposition in the atheromatous plaque",
+    "Lipoid degeneration in the plaque."
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "A bone is a rigid organ that constitutes part of the vertebrate skeleton. Bones support and protect the various organs of the body, produce red and white blood cells, store minerals, provide structure and support for the body, and enable mobility.",
+  "explanationSummary": "C i.e. Calcium deposition in the atheromatous plaque Screening of asymptomatic coronary plaques on. CT scan (EBCT & MDCT) uses calcium depositionQ as a surrogate marker for detecting the presence & amout of atherosclerosis. CT attenuation within non calcified fibrous pique (91-116) is greater than within noncalcified lipid-rich plaques (47-71 HU). However, large variability currently prevents accurate classification of non calcified plaques by CT. Agatston Coronary Aery Calcification Scoring Coronary calcium is used as a surrogate marker to detect the presence and quantify the amount of atherosclerosis. Both electron beam (EB) CT and MD-CT permit accurate detection and quantification of coronary aery calcium. With the exception of renal failure patients, calcification occurs almost exclusively in the context of atherosclerosis.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "A bone is a rigid organ that constitutes part of the vertebrate skeleton.",
-      "Bones support and protect the various organs of the body, produce red and white blood cells, store minerals, provide structure and support for the body, and enable mobility."
+      "Calcium deposition in the atheromatous plaque Screening of asymptomatic coronary plaques on.",
+      "CT scan (EBCT & MDCT) uses calcium depositionQ as a surrogate marker for detecting the presence & amout of atherosclerosis.",
+      "CT attenuation within non calcified fibrous pique (91-116) is greater than within noncalcified lipid-rich plaques (47-71 HU)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

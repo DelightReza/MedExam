@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_4829",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory",
+  "topicName": "Respiratory",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "False about CURB-65 criteria to assess pneumonia severity is:",
+  "options": [
+    "Urea >7 mmol/L",
+    "Respiratory rate >=30/min",
+    "Systolic blood pressure <=100 mmHg",
+    "Diastolic blood pressure <=60 mmHg"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Systolic blood pressure <=100mmHgCURB-65 includes systolic blood pressure <=90mmHg as criteria, not <=100mmHg.The CURB-65 is used to assess the severity of pneumonia.It includes five variables:* Confusion* Urea >7mmol/L* Respiratory rate >=30/min* Blood pressure, systolic <=90mmHgor diastolic<=60mmHg* Age >= 65 years",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory",
+    "keyPoints": [
+      "Key answer: Systolic blood pressure <=100 mmHg"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

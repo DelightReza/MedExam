@@ -1,33 +1,37 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0002",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2016,
   "subjectId": "radiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
-  "repeatTags": [],
+  "topicId": "skeletal_system",
+  "topicName": "Skeletal System",
+  "repeatTags": [
+    "AIIMS 2016"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Empty Thecal sac sign in:",
+  "stem": "The most likely diagnosis in this child is:(AIIMS 2016)",
   "options": [
-    "Arachnoiditis",
-    "Tethered Cord syndrome",
-    "Veebral osteomyelitis",
-    "Discitis"
+    "Scurvy",
+    "Rickets",
+    "Salter Harris injury",
+    "Greenstick fracture"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "* Arachnoiditis is chronic inflammation of meninges and can occur after intrathecal injection of contrast agent, infections, drugs leading to nerve root getting adhered into peripheral meninges giving the appearance of EMPTY THECAL SAC sign on T2 weighted MRI * Tethered Cord Syndrome is when the spinal cord extends below the elbow level due to lipoma of Filum terminal or post op scarring/ adhesions that prevent spinal cord from ascending upward and it remains below L2 level.",
+  "explanationSummary": "RicketsClassical WideningQ FrayingQ and CuppingQ of metaphysis with widened epiphyseal plate of cartilage - suggests Rickets. Appearance of band of metaphyseal calcificationQ - is earliest radiological sign of healing rickets.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Skeletal System",
     "keyPoints": [
-      "Key answer: Arachnoiditis"
+      "RicketsClassical WideningQ FrayingQ and CuppingQ of metaphysis with widened epiphyseal plate of cartilage - suggests Rickets.",
+      "Appearance of band of metaphyseal calcificationQ - is earliest radiological sign of healing rickets."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1107",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a variable performance face mask",
+  "options": [
+    "High patient inspiratory flow rate reduces oxygen concentration",
+    "Oxygen concentration decreases during an expiratory pause",
+    "Carbon dioxide concentration decreases during an expiratory pause",
+    "Side holes allow venting of expired gases and entrainment of air."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "During expiratory pause, there is no tidal flow from the patient, oxygen accumulates in the mask, thereby washing out carbon dioxide.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "During expiratory pause, there is no tidal flow from the patient, oxygen accumulates in the mask, thereby washing out carbon dioxide."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0123",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "virology_pa_2_rna_virus_pa_1_2_miscellaneous_vir",
-  "topicName": "Virology Pa-2 (RNA Virus Pa-1,2 & Miscellaneous Viruses)",
+  "topicId": "parasitology_pa_2_helminthology",
+  "topicName": "Parasitology Pa 2 (Helminthology)",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Epidemic hemorrhagic conjunctivitis is caused by -",
+  "stem": "A 35 years old man presented with dry cough and rusty coloured sputum; He has history of eating in chinese restraunt very often with consumption of crabs often; What is the probable causative agent in this condition?",
   "options": [
-    "HSV",
-    "HZV",
-    "HIV",
-    "Picorna virus"
+    "Diphyllobothrium latum",
+    "Pneumocystis jirovecii",
+    "Paragonimus westermani",
+    "Strongyloides stercoralis"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Epidemic hemorrhagic conjunctivitis is caused by Coxsackie Virus A24 or Enterovirus 70 (members of the Family Picornaviridae). HSV (Herpes Simplex Virus)- causes oral herpes and genital herpes. HZV (Herpes Zoster Virus) -causes Shingles. HIV -cause AIDS.",
+  "explanationSummary": "from above mentioned clinical scenerion Paragonimus westermani (lung fluke) is moste likely to be causitive organism:- Paragonimus westermani first intermediate host- snail 2nd intermediate host - crab in crab metacercarie larva which is cyst like stage is seen. It causes Red Brown sputum or endemic hemoptysis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Virology Pa-2 (RNA Virus Pa-1,2 & Miscellaneous Viruses)",
+    "title": "Parasitology Pa 2 (Helminthology)",
     "keyPoints": [
-      "Epidemic hemorrhagic conjunctivitis is caused by Coxsackie Virus A24 or Enterovirus 70 (members of the Family Picornaviridae).",
-      "HSV (Herpes Simplex Virus)- causes oral herpes and genital herpes.",
-      "HZV (Herpes Zoster Virus) -causes Shingles."
+      "It causes Red Brown sputum or endemic hemoptysis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

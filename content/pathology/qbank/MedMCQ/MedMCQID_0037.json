@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0037",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a platelet poor plasma sample calcium and tissue thromboplastin is added. This is used to assess which of the following pathway?",
+  "stem": "In a patient with Hepatitis B infection. Which one of the markers will be increased?",
   "options": [
-    "Extrinsic",
-    "Intrinsic",
-    "Fibrinolytic",
-    "Common"
+    "HbsAg",
+    "HbcAg",
+    "Anti HbsAg IgG",
+    "Anti HbcAg IgG"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Whenever we want to assess the Extrinsic or Intrinsic pathway, the sample that is taken is Platelet poor plasma sample. Assessment of EXTRINSIC PATHWAY - tissue thromboplastin is added along with calcium Intrinsic pathway - addition of Ca2+ along with negatively charged substance like Kaolin or Cephalin.",
+  "explanationSummary": "Answer- D. Anti HbcAg IgGBest marker for diagnosing acute hepatitis B is IgM anti-HBc as it is found only in the acute phase of hepatitis B (In chronic hepatitis IgG anti-HBc is found).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Whenever we want to assess the Extrinsic or Intrinsic pathway, the sample that is taken is Platelet poor plasma sample.",
-      "Assessment of EXTRINSIC PATHWAY - tissue thromboplastin is added along with calcium Intrinsic pathway - addition of Ca2+ along with negatively charged substance like Kaolin or Cephalin."
+      "Anti HbcAg IgGBest marker for diagnosing acute hepatitis B is IgM anti-HBc as it is found only in the acute phase of hepatitis B (In chronic hepatitis IgG anti-HBc is found)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

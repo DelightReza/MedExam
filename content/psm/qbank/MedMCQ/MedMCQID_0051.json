@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0051",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Mass Drug Administration is not helpful for",
+  "stem": "If the distribution of intraocular pressure (IOP) seen in 100 glaucoma patients has an average 30 mm with an SD of 1, what is the lower limit of the average that can be expected 95% of times -",
   "options": [
-    "Lymphatic Filariasis",
-    "Vitamin A Deficiency",
-    "Worm infestation",
-    "Scabies"
+    "28",
+    "26",
+    "32",
+    "25"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "- Lymphatic Filariasis is treated with Diethyl carbamazine (DEC) (Or) a combination of DEC + Albendazole/ Ivermectin - Vitamin A deficiency - Prophylaxis- 2 lakhs IU to 1-6 years of age - Worm infestation - Ascariasis once every 2-3 months; it does not interrupt transmission but useful in reduction of worm load in community - Scabies - No mass drug administration done along with patient his/her family members should be treated not the whole community.",
+  "explanationSummary": "In the given question, Mean (μ) = 30 mm and SD (σ) = 1.0 mm Thus, 95% values are contained in the range of Mean ± 2 SD (µ ± 2s) or 30 ± 2 (1) So, 95% values are contained in the range 30 – 2 mm and 30 + 2 mm OR between 28 and 30 mm.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Scabies"
+      "Key answer: 28"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

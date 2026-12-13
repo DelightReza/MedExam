@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_3539",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "glaucoma",
+  "topicName": "Glaucoma",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#ExceptTrap"
+  ],
+  "stem": "What is the investigation going on in Ophthalmology examination",
+  "options": [
+    "Pachymetry",
+    "Tonometry",
+    "Biometry",
+    "LASER interferometry"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Goldmann Applanation tonometry Gold standard. Based on Imbe Fick law. If cornea is thinner than reading is falsely low. If cornea is thicker, it is falsely high. Applanation tonometry Other Options Pachymetry: Corneal thickness Biometry: Calculation of Power of IOL to be implanted after cataract surgery LASER interferometry: used to detect the maximum visual potential of the eye",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glaucoma",
+    "keyPoints": [
+      "Goldmann Applanation tonometry Gold standard.",
+      "If cornea is thinner than reading is falsely low.",
+      "If cornea is thicker, it is falsely high."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

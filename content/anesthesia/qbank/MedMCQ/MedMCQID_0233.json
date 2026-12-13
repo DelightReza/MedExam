@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0233",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cardiac or central nervous system toxicity may result when standard lidocaine doses are administered to patients with circulatory failure. This may be due to the following reason –",
+  "options": [
+    "Lidocaine concentration are initially higher in relatively well perfused tissues such as brain and heart",
+    "Histamine receptors in brain and heart gets suddenly activated in circulatroy failure",
+    "There is a sudden out-burst of release of adreneline, noradreneline and dopamine in brain and heart",
+    "Lidocaine is converted into a toxic metabolite due to its longer stay in liver"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Lidocaine is a rapidly acting drug because of its rapid distribution to well perfused tissues such as brain and heart. Circulatory failure is characterized by decreased cardiac output and a consequent decrease in hepatic blood flow. As a result metabolic clearance of Lidocaine in liver is diminshed and its elimination is increased. Consequently Lidocaine concentration is initially increased in these relatively well perfused tissues (brain and heart) even with usual doses and toxicity results.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Lidocaine is a rapidly acting drug because of its rapid distribution to well perfused tissues such as brain and heart.",
+      "Circulatory failure is characterized by decreased cardiac output and a consequent decrease in hepatic blood flow.",
+      "As a result metabolic clearance of Lidocaine in liver is diminshed and its elimination is increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

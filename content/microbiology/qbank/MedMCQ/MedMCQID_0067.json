@@ -2,10 +2,10 @@
   "qid": "MedMCQID_MICROBIOLOGY_0067",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "general_microbiology",
-  "topicName": "general microbiology",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "True regarding lag phase is?",
+  "stem": "In chronic allergy which lg are more persistent in the body?",
   "options": [
-    "Time taken to adpt in the new environment",
-    "Growth occurs exponentially",
-    "The plateau in lag phase is due to cell death",
-    "It is the 2nd phase in bacterial growth curve"
+    "lg G",
+    "lg E",
+    "lg A",
+    "lg M"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Lag phase: Immediately following the seeding of a culture medium, there is no appreciable number, though there may be an increase in the size of the cells. This initial period is the time required for the adaptation to the new environment, during which the necessary enzymes and metabolic intermediates are built up in adequate quantities for multiplication to proceed. The duration of the lag phase varies with the species, sizes of the inoculation, nature of the culture media and the environmental factors such as temperature REF:Ananthanarayan & Panicker's Textbook of Microbiology 8th edition pg no: 24",
+  "explanationSummary": "IgE is highly potent and mediates type I hypersensitivity reactions by binding to the mast cells causing its degranulation. lgE response is seen in various allergic (both acute and chronic) conditions, such as asthma, anaphylaxis, hay fever, etc. lgE has : lowest serum concentration, Shoest half-life, minimum daily production, only heat labile antibody (inactivated at 56degC in one hour), has affinity for the surface of tissue cells (mainly mast cells) of the same species (homocytotropism).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "general microbiology",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Lag phase: Immediately following the seeding of a culture medium, there is no appreciable number, though there may be an increase in the size of the cells."
+      "IgE is highly potent and mediates type I hypersensitivity reactions by binding to the mast cells causing its degranulation.",
+      "lgE response is seen in various allergic (both acute and chronic) conditions, such as asthma, anaphylaxis, hay fever, etc."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

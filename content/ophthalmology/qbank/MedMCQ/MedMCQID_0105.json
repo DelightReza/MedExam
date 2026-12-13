@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0105",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "retina",
+  "topicName": "Retina",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Complications of cataract surgery –a) Endophthalmitisb) Optic neuropathyc) Retinal detachmentd) Vitreous losse) Lagophthalmos",
+  "stem": "Smoke stake pattern is characteristic of?",
   "options": [
-    "abcd",
-    "bcde",
-    "abde",
-    "acd"
+    "Sickle cell retinopathy",
+    "Sarcoidosis",
+    "Acute retinal necrosis",
+    "Central serous retinopathy"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Important complications of cataract surgery After cataract (opacification of the capsule) Vitreous prolapse & loss Cystoid macular edema Endophthalmitis Aphakic glaucoma Retinal detachment Fibrous & endothelial growth Neovascular glaucoma Iris prolapse Anterior uveitis (iridocyclitis) Strait keratopathy & pseudophakic bullous keratopathy Corneal endothelial damage",
+  "explanationSummary": "Central serous retinopathy * Smoke stack pattern (small hyper fluorescent spot which ascends vertically like a smoke-stack), which gradually spreads laterally to take a mushroom or umbrella configuration, is a Fundus Fluorescein Angiography (FFA) finding of Central Serous Retinopathy.* Another important FFA finding of CSR is Ink-blot or enlarging dot pattern (small hyperfluorescent spot which gradually increases in size.* Among these the most common FFA finding is ink-blot pattern.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Retina",
     "keyPoints": [
-      "Key answer: acd"
+      "Key answer: Central serous retinopathy"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

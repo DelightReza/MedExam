@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0486",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "preoperative_assessment_and_monitoring_in_anaest",
+  "topicName": "Preoperative assessment and monitoring in anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cirrhotic patient with abnormal coagulation studies due to hepatic synthetic dysfunction requires an urgent cholecystectomy. A transfusion of FFP is planned to minimize the risk of bleeding due to surgery. What is the optimal timing of this transfusion?",
+  "options": [
+    "The day before surgery",
+    "The night before surgery",
+    "On call to surgery",
+    "Intraoperatively"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Transfusions with FFP to replenish vitamin K-dependent clotting factors should be administered on call to the operating room. The timing of transfusion is dependent on the quantity of each factor delivered and its half-life. The half-life of the most stable clotting factor, factor VII, is 4 to 6 hours. Thus, transfusion of FFP on call to the operating room ensures that the transfusion is complete prior to the incision, with circulating factors to cover the operative and immediate postoperative period.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Preoperative assessment and monitoring in anaesthesia",
+    "keyPoints": [
+      "Transfusions with FFP to replenish vitamin K-dependent clotting factors should be administered on call to the operating room.",
+      "The timing of transfusion is dependent on the quantity of each factor delivered and its half-life.",
+      "The half-life of the most stable clotting factor, factor VII, is 4 to 6 hours."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

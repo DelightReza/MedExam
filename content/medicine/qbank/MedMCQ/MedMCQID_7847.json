@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7847",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "drugs",
+  "topicName": "Drugs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the most likely reason why fentanyl does not disturb cardiovascular stability as much as morphine?",
+  "options": [
+    "is water soluble",
+    "is lipid soluble",
+    "does not stimulate histamine release",
+    "is long acting"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Morphine releases histamine and can cause cardiovascular instability. Fentanyl does not release histamine, and causes only mild decreases in heart rate and blood pressure. Fentanyl, a lipid-soluble drug, has an elimination half-life between 3 and 4 hours. It is 100 times more potent than morphine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Drugs",
+    "keyPoints": [
+      "Morphine releases histamine and can cause cardiovascular instability.",
+      "Fentanyl does not release histamine, and causes only mild decreases in heart rate and blood pressure.",
+      "Fentanyl, a lipid-soluble drug, has an elimination half-life between 3 and 4 hours."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1963",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Arrange the following according to good outcome\na - zone of stasis\n b - zone of coagulation\n c - zone of hyperemia",
+  "options": [
+    "a = c > b",
+    "c > a > b",
+    "a > c > b",
+    "a > b > c"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Zone of hyperemia - vasodilation only - usually heals well. Zone of stasis - outside burnt area - healing depend on mgt. Zone of coagulation - area of burnt tissue - necrosed tissue.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Zone of hyperemia - vasodilation only - usually heals well.",
+      "Zone of stasis - outside burnt area - healing depend on mgt.",
+      "Zone of coagulation - area of burnt tissue - necrosed tissue."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

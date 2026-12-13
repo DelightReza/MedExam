@@ -2,36 +2,36 @@
   "qid": "MedMCQID_ORTHOPEDICS_0128",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
+  "topicId": "forearm_wrist_and_hand_injuries",
+  "topicName": "Forearm wrist and hand injuries",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "45-year-old female has history of slip in bathroom complaints of pain right hip, tenderness in scarpas triangle and normal X-ray. Next investigation is:",
+  "stem": "Coronary ligaments of the knee joint connect ?",
   "options": [
-    "USG guided aspiration",
-    "CT",
-    "MRI",
-    "Bone scan"
+    "Menisci to tibia",
+    "Menisci to femur",
+    "Lateral meniscus to capsule",
+    "Anterior horns of both menisci"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(c)This case refers to post-traumatic pain in proximal femur, scarpas triangle refers to area of femoral neck and for stress or occult fracture of neck femur where traumatic marrow edema is seen - MRI is investigation of choice.",
+  "explanationSummary": "CORONARY LIGAMENT * Fibrous Capsule is attached to periphery of Menisci. * Connects the periphery of the menisci to the tibia * They are the poion of the capsule that is stressed in rotary movements of the knee ref : maheswari 9th ed",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Forearm wrist and hand injuries",
     "keyPoints": [
-      "Key answer: MRI"
+      "CORONARY LIGAMENT * Fibrous Capsule is attached to periphery of Menisci.",
+      "* Connects the periphery of the menisci to the tibia * They are the poion of the capsule that is stressed in rotary movements of the knee ref : maheswari 9th ed"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_ORTHOPEDICS_0030",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "supracondylar_fracture",
-  "topicName": "Supracondylar Fracture",
+  "topicId": "osteogenic_sarcoma",
+  "topicName": "Osteogenic Sarcoma",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 6-year-old child has an accident and had elbow, after 4 years presented with tingling and numbness in the ulnar side of finger, fracture is",
+  "stem": "Which soft tissue sarcoma commonly gives to bone secondaries: (PGI June 2008)",
   "options": [
-    "supra condylar humerus",
-    "lateral condylar humerus",
-    "olecranon",
-    "dislocation of elbow"
+    "Fibrosarcoma",
+    "Liposarcoma",
+    "Osteosarcoma",
+    "Neurofibroma"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "lateral condyle humerus This child had lateral condyle of humerus 4 yrs back. He is now presenting with symptoms of tardy ulnar palsy. Lateral condyle of humerus may lead to cubitus valgus deformity because of diminished growth at the lateral side of distal humeral epiphyses. Cubitus valgus deformity leads to late ulnar palsy (tardy ulnar nerve palsy) because of friction neuritis of the ulnar nerve as it moves over the medial epicondyle every time the elbow is flexed and extended. Ulnar nerve palsy presents as tingling and numbness in the distribution of ulnar nerve.Treatment- Anterior transposition of ulnar nerve.",
+  "explanationSummary": "(Osteosarcoma) \"Any cancer can spread to bone ,but in adults more than 75% of skeletal metastases originate from cancers of the prostate,breast,kidney & lung. In children, metastases to bone originate from Neuroblastoma, Wilm's tumor, Osteosarcoma, Ewing sarcoma & Rhabdomyosarcoma\"- Robbins7th/1303Sarcoma Metastasizing through lymhatics (causing L.N involvement) LymhosarcomaQ RhabdomyosarcomaQ AngiosarcomaQ Clear cell sarcomaQ Epithelial sarcoma M aligna nt fibrous histiocytomaQ Synovial cell sarcomaQ",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Supracondylar Fracture",
+    "title": "Osteogenic Sarcoma",
     "keyPoints": [
-      "lateral condyle humerus This child had lateral condyle of humerus 4 yrs back.",
-      "He is now presenting with symptoms of tardy ulnar palsy.",
-      "Lateral condyle of humerus may lead to cubitus valgus deformity because of diminished growth at the lateral side of distal humeral epiphyses."
+      "(Osteosarcoma) \"Any cancer can spread to bone ,but in adults more than 75% of skeletal metastases originate from cancers of the prostate,breast,kidney & lung."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

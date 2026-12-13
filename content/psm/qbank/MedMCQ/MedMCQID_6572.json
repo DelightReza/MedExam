@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6572",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "case_control_study_combined_designs",
+  "topicName": "Case Control Study, Combined Designs",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A study is looking at breast cancer of women compared cases with non-cases, and found that 75/100 cases used calcium supplements compared with 25/100 of the non-cases. Calculate Cross product ratio",
+  "options": [
+    "9",
+    "6",
+    "3",
+    "12"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Odds ratio = ad/bc Breast cancer cases Non-cases Used Ca supplements 75 (a) 25 (b) Did not use Ca supplements 25 (c) 75 (d) 100 100 Odds ratio = ad/bc = 75*75/25*25 = 9",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Case Control Study, Combined Designs",
+    "keyPoints": [
+      "Odds ratio = ad/bc Breast cancer cases Non-cases Used Ca supplements 75 (a) 25 (b) Did not use Ca supplements 25 (c) 75 (d) 100 100 Odds ratio = ad/bc = 75*75/25*25 = 9"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

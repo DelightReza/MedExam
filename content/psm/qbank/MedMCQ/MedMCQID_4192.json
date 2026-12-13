@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_4192",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Denominator in specificity is",
+  "options": [
+    "True positive",
+    "True negative",
+    "True positive plus false negative",
+    "True negative plus false positive"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "True negative plus false positive Skewed distribution (deviation) o Skewed distribution means data is assymmetrically distributed around the mean with either large number of low values & less high values, or large number of high values & less number of low values, o So, the distribution curve has a tail towards the values which are in lower number. o Depending upon the values (high or low) skewed distribution can be divided into two types - Negative skewed (left handed) distribution Large number of high values (right sided values) with less no. of low values (left sided values). So, the tail is on left side. Called negative skewed because tail is in negative direction (left side). Mode > median > mean Positive skewed (right handed) distribution Large number of low values (left sided values) with few high values (right sided values).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "o Depending upon the values (high or low) skewed distribution can be divided into two types - Negative skewed (left handed) distribution Large number of high values (right sided values) with less no.",
+      "of low values (left sided values).",
+      "So, the tail is on left side."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

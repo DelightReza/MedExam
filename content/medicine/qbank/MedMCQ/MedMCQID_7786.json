@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7786",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year-old male diabetic and smoker came with 3 hours of substernal pain. Which of the following statements is true regarding his ECG?",
+  "options": [
+    "Hea rate is 45/min",
+    "ECG shows acute anterior myocardial infarction",
+    "Patient should be given IV lidocaine",
+    "ECG is suggestive of hypokalemia"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The hea rate of the patient is about 75 BPM. The current ECG shows presence of ST elevation in lead I, aVL and the precordial leads V2-V5 suggestive of anterior wall MI Patient should be given lidocaine, in case of post-Ml ventricular tachycardia ST elevation and Tall tented T waves should be present in all leads. P wave should disappear. qRS should be wide complex. These findings suggestive of HyperK+ not hypoK+",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "The hea rate of the patient is about 75 BPM.",
+      "qRS should be wide complex.",
+      "These findings suggestive of HyperK+ not hypoK+"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

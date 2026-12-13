@@ -2,34 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0143",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory System",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Dye for myelography is injected in which space :",
+  "stem": "Not true regarding Pectus excavatum?",
   "options": [
-    "Subdural",
-    "Epidural",
-    "Subarachnoid",
-    "Extradural"
+    "Heart shifted towards left side",
+    "Features may suggest RML consolidation",
+    "Anterior ribs are more vertically oriented - 7 shaped ribs",
+    "Heart shifted towards right side."
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Myelography is the radiographic investigation of the spinal canal for the diagnosis of space occupying an obstructive lesion. It requires the contrast agent to be injected into subarachnoid space. MRI has replaced myelography, these days.",
+  "explanationSummary": "In pectus excavatum the heart is shifted towards left side. As right heart border goes behind the sternum it is obscured and can thus mimic right middle lobe disease.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Respiratory System",
     "keyPoints": [
-      "Myelography is the radiographic investigation of the spinal canal for the diagnosis of space occupying an obstructive lesion.",
-      "It requires the contrast agent to be injected into subarachnoid space.",
-      "MRI has replaced myelography, these days."
+      "In pectus excavatum the heart is shifted towards left side.",
+      "As right heart border goes behind the sternum it is obscured and can thus mimic right middle lobe disease."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

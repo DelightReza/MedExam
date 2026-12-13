@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0163",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "genito_urinary_system",
-  "topicName": "Genito Urinary System",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not evaluated using 99mm Tc- DMSA scintigraphy?",
+  "stem": "Target sign on USG is seen in",
   "options": [
-    "Renal anomalies",
-    "Renal pseudomass",
-    "Renal scarring",
-    "Renal artery stenosis"
+    "Congenital hypertrophic pyloric Stenosis",
+    "Gastric ulcers",
+    "Achalasia",
+    "All the above"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "DMSA scan is used to study renal morphology thus out of given options only renal artery stenosis is not a renal morphological defect. Renal artery stenosis is studied by Captopril-DTPA scan",
+  "explanationSummary": "Target sign - hypoechoic ring and hypertrophied pyloric muscle around echogenic mucosa Centrally on transverse Scan - Seen in CHPS.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Genito Urinary System",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "DMSA scan is used to study renal morphology thus out of given options only renal artery stenosis is not a renal morphological defect.",
-      "Renal artery stenosis is studied by Captopril-DTPA scan"
+      "Target sign - hypoechoic ring and hypertrophied pyloric muscle around echogenic mucosa Centrally on transverse Scan - Seen in CHPS."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

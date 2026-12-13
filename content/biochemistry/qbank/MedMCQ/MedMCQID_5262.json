@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5262",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following metabolic process occur in the mitochondria, EXCEPT:",
+  "options": [
+    "Urea cycle",
+    "TCA cycle",
+    "Beta oxidation of fatty acids",
+    "Fatty acid synthesis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Fatty acid and triacylglycerol synthesis occur in the cytoplasm, but its precursor acetyl CoA is formed in the mitochondrial matrix. Beta oxidation of fatty acid occur in the matrix of the mitochondrion. Beta oxidation begins as soon as fatty acyl CoA appear in the matrix using repeated cycle of 4 steps. With each step fatty acyl CoA is broken down into new fatty acyl CoA shoened by two carbon atoms plus an acetyl CoA. Gluconeogenesis occur in the cytosol but depends on the mitochondrial compament for its staing substrate oxaloacetate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Fatty acid and triacylglycerol synthesis occur in the cytoplasm, but its precursor acetyl CoA is formed in the mitochondrial matrix.",
+      "Beta oxidation of fatty acid occur in the matrix of the mitochondrion.",
+      "Beta oxidation begins as soon as fatty acyl CoA appear in the matrix using repeated cycle of 4 steps."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

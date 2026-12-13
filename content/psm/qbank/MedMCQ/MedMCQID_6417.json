@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6417",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Autosomal recessive disease have incidence of 1/ 250000 in a population. What is the carrier state of population?",
+  "options": [
+    "1\\/250",
+    "1\\/500",
+    "1\\/1000",
+    "1\\/5000"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": ".incidence is calculated as the total number new cases in a given time period divided by population at risk during that period.multiplied by 1000.so here total no of carrier states is given by 1divided by 250000 multiplied by 1000,that is 1/250. ref:park&;s textbook,ed 22,pg no 58",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "ref:park&;s textbook,ed 22,pg no 58"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,35 +1,38 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0004",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2018,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
-  "repeatTags": [],
+  "topicId": "skeletal_system",
+  "topicName": "Skeletal System",
+  "repeatTags": [
+    "AIIMS 2018"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The principal reason for placing an aluminium filter in\nthe primary beam of radiation is to:",
+  "stem": "This diagnosis is:(AIIMS 2018)",
   "options": [
-    "Reduce exposure time",
-    "Decrease development time of the films",
-    "Reduce radiation to the skin of the patient",
-    "Obtain greater definition of the images of teeth"
+    "Rheumatoid arthritis",
+    "Scapho-lunatedissociation",
+    "Lunate dislocation",
+    "Scaphoid fracture"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Although an x-ray beam consists of a continuous spectrum of x-ray photon energies, only photons with sufficient energy to penetrate through anatomic structures and reach the image receptor (digital or film) are useful for diagnostic radiology. Low-energy photons that cannot reach the receptor contribute to patient risk but do no offer any benefit. Consequently, it is desirable to remove these low-energy photons from the beam. This removal can be accomplished in part by placing a metallic disk (filter) in the beam path. A filter preferentially removes low-energy photons from the beam, while allowing high energy photons that are able to contribute to making an image to pass through. Ref: Oral Radiology, Principles and Interpretation / Stuart C. White, Michael J. Pharoah - 7th ed - pg - 10",
+  "explanationSummary": "Scaphoid fractureFrontal radiograph with ulnar deviation of wristQ - is best radiograph for demonstration of scaphoid fractures. Often radiologically occult fractureQ. Cast is applied in glass holding positionQ. At risk of Avascular necrosisQ - more proximal the fracture - more the risk of AVNQ.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Skeletal System",
     "keyPoints": [
-      "Low-energy photons that cannot reach the receptor contribute to patient risk but do no offer any benefit.",
-      "Consequently, it is desirable to remove these low-energy photons from the beam.",
-      "This removal can be accomplished in part by placing a metallic disk (filter) in the beam path."
+      "Scaphoid fractureFrontal radiograph with ulnar deviation of wristQ - is best radiograph for demonstration of scaphoid fractures.",
+      "Often radiologically occult fractureQ.",
+      "Cast is applied in glass holding positionQ."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

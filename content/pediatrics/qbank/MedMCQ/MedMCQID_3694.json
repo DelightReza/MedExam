@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_3694",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "new_born_infants",
+  "topicName": "New born infants",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Normal Apgar score in a neonate with acidosis is associated with _____",
+  "options": [
+    "Spinal cord trauma",
+    "Choanal atresia",
+    "Diaphragmatic hernia",
+    "High fetal catecholamines"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Normal APGAR score in a neonate with acidosis is associated with High fetal catecholamine level. High catecholamines in the baby increases all components of the APGAR score except for the skin color. Hence, the resulting high scores indicate that the baby is normal when infact it has an underlying abnormality. This results in a false-negative APGAR score(i.e., it was supposed to be low, but falsely high making the neonate appear normal in the presence of acidosis) Neonatal acidosis indicates a compromised gas exchange between maternal and fetal compament during labor.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "New born infants",
+    "keyPoints": [
+      "Normal APGAR score in a neonate with acidosis is associated with High fetal catecholamine level.",
+      "High catecholamines in the baby increases all components of the APGAR score except for the skin color.",
+      "Hence, the resulting high scores indicate that the baby is normal when infact it has an underlying abnormality."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

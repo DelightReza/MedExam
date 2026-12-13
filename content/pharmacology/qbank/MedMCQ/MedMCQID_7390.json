@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7390",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A drug X is secreted through renal tubules, tubular secretion of this drug can be confirmed if renal clearance of drug X is:",
+  "options": [
+    "More than the GFR",
+    "Equal to the GFR",
+    "Less than the GFR",
+    "More than volume of distribution"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "* After filtration from glomerulus, a drug may undergo two processes (tubular reabsorption and tubular secretion) before going out from the body i.e. renal clearance *Suppose 100 mg of a drug is filtered by glomerulus and the renal clearance is 150 mg, it means 50 mg is coming from somewhere else, i.e. tubular secretion must be present. However, we cannot say that reabsorption is not occuring because if 20 mg is reabsorbed and 70 mg is secreted, same thing can happen. * Suppose, 100 mg of a drug is filtered but renal clearance is 50 mg. Therefore, 50 mg must have gone somewhere i.e. tubular reabsorption must be occurring. Again, we cannot say that tubular secretion is not present.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "* After filtration from glomerulus, a drug may undergo two processes (tubular reabsorption and tubular secretion) before going out from the body i.e.",
+      "renal clearance *Suppose 100 mg of a drug is filtered by glomerulus and the renal clearance is 150 mg, it means 50 mg is coming from somewhere else, i.e.",
+      "tubular secretion must be present."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

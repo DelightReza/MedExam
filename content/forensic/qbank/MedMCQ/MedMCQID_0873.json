@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_FORENSIC_0873",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "forensic",
+  "topicId": "forensic_high_yield",
+  "topicName": "Forensic High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Widmark's formula is used for estimating ?",
+  "options": [
+    "Time since death",
+    "Stature of a person",
+    "Quantity of alcohol consumed",
+    "Time since infliction of injury"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Widmark evolved a formula which takes into account the size and sex of the person and the type of alcoholic liquor consumed. The formula is a = prc,where a, is weight of alcohol(in g)in the body,p,is the body weight(in kg);c, is the concentration of alcohol in the blood(in mg per kg);and r is a constant(0.6 for men and 0.5 for women) Ref: K.S.N.Reddy 29th Ed Page 516",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Forensic High-Yield",
+    "keyPoints": [
+      "Widmark evolved a formula which takes into account the size and sex of the person and the type of alcoholic liquor consumed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

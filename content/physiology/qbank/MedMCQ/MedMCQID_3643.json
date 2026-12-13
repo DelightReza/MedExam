@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3643",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient has a GFR of 100 ml/min, her urine flow rate is 2.0 ml/min, and her plasma glucose concentration is 200 mg/100 ml. If the kidney transpo maximum for glucose is 250 mg/min, what would be her approximate rate of glucose excretion?",
+  "options": [
+    "0 mg/min",
+    "50 mg/min",
+    "100 mg/min",
+    "150 mg/min"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The filtration rate of glucose in this example is: = GFR x plasma glucose concentration =(100 ml/min) x (200 mg/100 ml, or 2 mg/ml) =200 mg/min. Because the transpo maximum for glucose in this example is 250 mg/min, All of the filtered glucose would be reabsorbed and the renal excretion rate for glucose would be zero(0 mg/min).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "The filtration rate of glucose in this example is: = GFR x plasma glucose concentration =(100 ml/min) x (200 mg/100 ml, or 2 mg/ml) =200 mg/min.",
+      "Because the transpo maximum for glucose in this example is 250 mg/min, All of the filtered glucose would be reabsorbed and the renal excretion rate for glucose would be zero(0 mg/min)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8333",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 62-year old patient has been diagnosed with a restrictive pulmonary disease. Which of his following measurements is likely to be normal?",
+  "options": [
+    "FEV1",
+    "FVC",
+    "FEV1/FVC",
+    "FRC"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In restrictive lung diseases, FEV1 and FVC are reduced, but FEV1 is larger in comparison. So the FEV1/FVC ratio will be normal or slightly increased.RV, TLC, and FRC are also decreased in restrictive lung diseases(fibrosis). Reduction in FEV1 and FVC are related to the reduction in TLC. In obstructive lung diseases, FVC and FEV1 are reduced, FEV1 is much smaller. As a result, the FEV1/FVC ratio will be decreased. Here, RV and FRC will be increased due to obstruction and hyperinflation. Reference: Harrison'ss Medicine-18th edition, page no:2086.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "In restrictive lung diseases, FEV1 and FVC are reduced, but FEV1 is larger in comparison.",
+      "So the FEV1/FVC ratio will be normal or slightly increased.RV, TLC, and FRC are also decreased in restrictive lung diseases(fibrosis).",
+      "Reduction in FEV1 and FVC are related to the reduction in TLC."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

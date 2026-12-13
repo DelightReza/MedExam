@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_5884",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the clearance of a substance when its concentration in the plasma is 10mg/dl, its concentration in the urine is 100mg/dl and urine flow is 2ml/min?",
+  "options": [
+    "0.2ml/min",
+    "2ml/min",
+    "20ml/min",
+    "200ml/min"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The Clearance of a Substance &;X&; is equal to the concentration of substance X in urine (UX) times the urine flow per unit of time (V) divided by the aerial plasma level of X (PX), or UXV/PX.This value is called the clearance of X (CX).Coming to the above question: 100 mg/dl X 2 ml/min / 10 mg/dl = 20 ml/min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Key answer: 20ml/min"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

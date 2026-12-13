@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_2984",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "drugs_for_peptic_ulcer",
+  "topicName": "Drugs for Peptic Ulcer",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Why should one avoid combination of Ranitidine and Sucralfate in a patient of Peptic Ulcer Disease?",
+  "options": [
+    "Sucralfate decreases the efficacy of Ranitidine",
+    "Sucralfate becomes ineffective in presence of Ranitidine",
+    "Combination of these 2 drugs causes Agranulocytosis",
+    "This combination has no added benefit"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The Acidic nature of the stomach is necessary for the action of Sucralfate as Sucralfate polymerizes at a pH<4 (acidic).The sticky gel-like consistency of it is due to crosslink formation within the molecule at acidic pH. Simultaneous use of H2 receptor blocker results in decrease acid production in the stomach, leading to increase in pH of the stomach which would prevent polymerization of Sucralfate in stomach, causing Failure of treatment . Sucralfate also binds bile salts; thus, some clinicians use Sucralfate to treat individuals with the syndromes of Biliary esophagitis or Gastritis (the existence of which is controversial).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Drugs for Peptic Ulcer",
+    "keyPoints": [
+      "Sucralfate also binds bile salts; thus, some clinicians use Sucralfate to treat individuals with the syndromes of Biliary esophagitis or Gastritis (the existence of which is controversial)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

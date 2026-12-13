@@ -2,36 +2,37 @@
   "qid": "MedMCQID_ENT_0103",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "facial_nerve_and_its_disorders",
+  "topicName": "Facial Nerve And Its Disorders",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "EASY",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A patient of CSOM has choleastatoma and presents with vertigo. Treatment of choice would be -",
+  "stem": "Typical clinical features of Homer's syndrome include all except:",
   "options": [
-    "Antibiotics and labyrinthine sedative",
-    "Myringoplasty",
-    "Immediate mastoid exploration",
-    "Labyrinthectomy"
+    "Dilated pupil",
+    "Ptosis",
+    "Enophthalmos",
+    "Nasal stuffiness"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The patient is presenting with CSOM and vertigo which means cholesteatoma has led to fistula formation involving semicircular canals which in turn has caused vertigo. So the management is immediate mastoid exploration to remove the cholesteatoma.",
+  "explanationSummary": "Homer's syndrome is due to interruption of sympathetic fibres and therefore causes meiosis (constriction of pupil). Nasal stuffiness is due to dilatation of blood vessels.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Facial Nerve And Its Disorders",
     "keyPoints": [
-      "The patient is presenting with CSOM and vertigo which means cholesteatoma has led to fistula formation involving semicircular canals which in turn has caused vertigo.",
-      "So the management is immediate mastoid exploration to remove the cholesteatoma."
+      "Homer's syndrome is due to interruption of sympathetic fibres and therefore causes meiosis (constriction of pupil).",
+      "Nasal stuffiness is due to dilatation of blood vessels."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

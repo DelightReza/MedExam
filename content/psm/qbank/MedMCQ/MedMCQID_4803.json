@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4803",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If coefficient of correlation between height and weight is 2.6, TRUE is -",
+  "options": [
+    "Positive correlation",
+    "No association",
+    "Negative correlation",
+    "Calculation of coeffecient is wrong"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Calculation of coefficient is wrong o Coefficient of correlation lies between -1 and +1. It never occurs outside this range. So if the coefficient of correlation is 2.6 then there is some mistake in calculation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Calculation of coefficient is wrong o Coefficient of correlation lies between -1 and +1.",
+      "It never occurs outside this range.",
+      "So if the coefficient of correlation is 2.6 then there is some mistake in calculation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

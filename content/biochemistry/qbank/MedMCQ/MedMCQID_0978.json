@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0978",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The sigma (σ) subunit of prokaryotic RNA polymerase",
+  "options": [
+    "Binds the antibiotic rifampicin",
+    "Is inhibited by α-amanitin",
+    "Specifically recognizes the promoter site",
+    "Is part of the core enzyme"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Sigma (σ) factor recognizes promotor sequences on the DNA template. Different factors recognize a different group of genes. α-amanitin inhibit RNA polymerase II of eukaryotes. Rifampicin inhibits β-subunit of RNA polymerase. Sigma unit is not a part of core enzyme; it is a part of holoenzyme. RNA polymerase (holoenzyme) = core enzyme (2α, β,( β’) + sigma (σ) subunit",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Sigma (σ) factor recognizes promotor sequences on the DNA template.",
+      "Different factors recognize a different group of genes.",
+      "α-amanitin inhibit RNA polymerase II of eukaryotes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

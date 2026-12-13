@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0519",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Concerning pulse oximetry true is",
+  "options": [
+    "Oxyhemoglobin and deoxyhemoglobin light absorption is equal at the isobestic point of 660nm",
+    "Measurements are accurate in the presence of high levels of bilirubin",
+    "Measurements are accurate in presence of carboxyhaemoglobin",
+    "Measurements are accurate in presence of pigmented skin."
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Light absorption of both oxy and deoxy haemoglobin is equal at isobestic point of 805 nm. Bilirubin, carboxyhemoglobin and methaemoglobin can affect the reading of pulse oximeter. Pigmented skin doesn’t influence the reading.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Light absorption of both oxy and deoxy haemoglobin is equal at isobestic point of 805 nm.",
+      "Bilirubin, carboxyhemoglobin and methaemoglobin can affect the reading of pulse oximeter.",
+      "Pigmented skin doesn’t influence the reading."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

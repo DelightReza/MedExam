@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0026",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "neuroradiology",
-  "topicName": "Neuroradiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Tigroid white matter on MRI is seen in?",
+  "stem": "For a maxillary premolar in a radiograph, the facial root appears distal to the palatal root, the film was exposed with:",
   "options": [
-    "Pantothenate kinase deficiency",
-    "Pelizaeus-merzbacher disease",
-    "Neuroferritinopathy",
-    "Aceruloplasminemia"
+    "Increased vertical angulation",
+    "Decreased vertical angulation",
+    "From mesial side of the tooth",
+    "From distal side of the tooth"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The tigroid pattern/ leopard skin sign occurs on MRI head is seen in Pelizaeus-merzbacher disease, due to creation of islands of perivascular myelin due patchy myelin deficiency. It is a rare hypomyelination syndrome caused by mutation in proteolipid protein, PLP 1 gene at chromosome Xq22. Child will show slow psychomotor development with nystagmus(pendular eye movements), hypotonia, extrapyramidal symptoms and spasticity. Tigroid pattern is also seen in metachromatic leucodystrophy.",
+  "explanationSummary": "If the tube is shifted mesially and the object in question appears to move distally, it lies on the buccal aspect of the reference object. These relationships can be easily remembered by the acronym SLOB: same lingual, opposite buccal. Thus, If the object in question appears to move in the same direction with respect to the reference structures as does the X-ray tube, it is on the lingual aspect of the reference object. If it appears to move in the opposite direction as the X-ray tube, it is on the buccal aspect. If it does not move with respect to the reference object, it lies at the same depth (in the same vertical plane) as the reference object. Ref: ORAL RADIOLOGY Principles and Interpretation, Stuart C. White, Michael J. Pharoah Edition 7 page no 88",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Neuroradiology",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "The tigroid pattern/ leopard skin sign occurs on MRI head is seen in Pelizaeus-merzbacher disease, due to creation of islands of perivascular myelin due patchy myelin deficiency.",
-      "It is a rare hypomyelination syndrome caused by mutation in proteolipid protein, PLP 1 gene at chromosome Xq22.",
-      "Child will show slow psychomotor development with nystagmus(pendular eye movements), hypotonia, extrapyramidal symptoms and spasticity."
+      "If the tube is shifted mesially and the object in question appears to move distally, it lies on the buccal aspect of the reference object.",
+      "These relationships can be easily remembered by the acronym SLOB: same lingual, opposite buccal.",
+      "Thus, If the object in question appears to move in the same direction with respect to the reference structures as does the X-ray tube, it is on the lingual aspect of the reference object."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,38 +2,37 @@
   "qid": "MedMCQID_ANATOMY_0125",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "lower_extremity",
-  "topicName": "Lower Extremity",
+  "topicId": "general_anatomy",
+  "topicName": "General anatomy",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "A 27-year female wearing high heels stumbled and sustained inversion injury at ankle. Which ligament is most likely to be injured in the given case?",
+  "stem": "The pharmakokinetic change occurring in geriatric patient is due to",
   "options": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Gastric absorption",
+    "Liver metabolism",
+    "Renal clearance",
+    "Hypersensitivity"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "(A)A. Anterior Talofibular ligamentAnkle sprains: Usually caused by the falls from height or twists of ankle. When the plantar-flexed foot is excessively inverted, the anterior and posterior talofibular and calcaneofibular ligaments are stretched and torn. The anterior talofibular ligament is most commonly torn.",
+  "explanationSummary": "One of the most impoant pharmacokinetic changes associated with aging is decreased renal elimination of drugs. After age 40, creatinine clearance decreases an average of 8 mL/min/1.73 m2/decade; however, the age-related decrease varies substantially from person to person. Serum creatinine levels often remain within normal limits despite a decrease in GFR because older adults generally have less muscle mass and are generally less physically active than younger adults and thus produce less creatinine. Maintenance of normal serum creatinine levels can mislead clinicians who assume those levels reflect normal kidney function. Decreases in tubular function with age parallel those in glomerular function. Refer katzung 11/e p1039",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Lower Extremity",
+    "title": "General anatomy",
     "keyPoints": [
-      "Anterior Talofibular ligamentAnkle sprains: Usually caused by the falls from height or twists of ankle.",
-      "When the plantar-flexed foot is excessively inverted, the anterior and posterior talofibular and calcaneofibular ligaments are stretched and torn.",
-      "The anterior talofibular ligament is most commonly torn."
+      "One of the most impoant pharmacokinetic changes associated with aging is decreased renal elimination of drugs.",
+      "After age 40, creatinine clearance decreases an average of 8 mL/min/1.73 m2/decade; however, the age-related decrease varies substantially from person to person.",
+      "Maintenance of normal serum creatinine levels can mislead clinicians who assume those levels reflect normal kidney function."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

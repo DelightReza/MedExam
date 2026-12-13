@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_5238",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Following are true about COPD, except",
+  "options": [
+    "Reduced FEV1",
+    "Increased Residual Volume",
+    "Decreased Diffusion capacity (DLco)",
+    "Decreased Maximal Expiratory Flow Rate (MEFR)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "COPD is an obstructive lung disease. Obstructive diseases have reduced FEV1, FVC and reduced FEV1/FVC. Flow rates like MEFR (Maximal Expiratory Flow Rate ) are also reduced. Due to air-trapping, the residual volume is increased. Reduction in DLco is seen interstitial lung diseases or pneumonias, not in COPD . DLco may be reduced in Emphysema due to alveolar damage.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "COPD is an obstructive lung disease.",
+      "Obstructive diseases have reduced FEV1, FVC and reduced FEV1/FVC.",
+      "Flow rates like MEFR (Maximal Expiratory Flow Rate ) are also reduced."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

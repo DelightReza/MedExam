@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1702",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 33-year-old previously healthy man with persistent fever and heart murmur is diagnosed with infective endocarditis. He receives a high dosage of a cephalosporin antibiotic during the next 10 days. He now has increasing fatigue. On physical examination, he has tachycardia and scleral icterus. Laboratory studies show a hemoglobin level of 7.5 g/dL, platelet count of 261,000/ mm3, and total WBC count of 8300/ mm3. The direct Coombs test is positive. The peripheral blood smear shows reticulocytosis. Which of the following is the most likely cause of his anemia?",
+  "options": [
+    "Dietary nutrient deficiency",
+    "Disseminated intravascular coagulopathy",
+    "Immune-mediated hemolysis",
+    "Infection with parvovirus"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Drug-induced hemolytic anemias are neither common nor severe enough to be recognized since the hemolysis is mainly extravascular. However, many patients receive drugs, so the potential for a drug reaction exists, and this immune-mediated mechanism must be distinguished from other causes for anemia. Cephalosporins are the most frequent drugs implicated. Treatment consists of cessation of therapy with the drug because most cases are due to drug-dependent antibody formation. Nutrient deficiencies reduce marrow production, so reticulocytosis is unlikely. DIC is unlikely with a normal platelet count. Parvovirus infection may suppress erythropoiesis transiently in individuals with normal red cells but may precipitate an aplastic crisis in those with a hemoglobinopathy. Persons with abnormal red cells are likely to have a history of anemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Drug-induced hemolytic anemias are neither common nor severe enough to be recognized since the hemolysis is mainly extravascular.",
+      "However, many patients receive drugs, so the potential for a drug reaction exists, and this immune-mediated mechanism must be distinguished from other causes for anemia.",
+      "Cephalosporins are the most frequent drugs implicated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10185",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_3",
+  "topicName": "ECG and Arrhythmia 3",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Feature of Torsades de pointes is?",
+  "options": [
+    "Normal P waves",
+    "Sho QRS complex",
+    "Prolonged QTc interval",
+    "Sho QTc interval"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Torsades de pointes/Polymorphic V. Tachycardia-Prolonged QTc interval QTc=''C'' means corrected T wave,as it does not end immediately. T wave goes in slight gradual slope, so we exactly cannot pin point end of the T wave. So to pin point end of T wave ,mathematical scenario called as QTc is used",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 3",
+    "keyPoints": [
+      "Torsades de pointes/Polymorphic V.",
+      "Tachycardia-Prolonged QTc interval QTc=''C'' means corrected T wave,as it does not end immediately.",
+      "T wave goes in slight gradual slope, so we exactly cannot pin point end of the T wave."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

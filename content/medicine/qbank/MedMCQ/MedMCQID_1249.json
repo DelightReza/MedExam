@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1249",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 62-year-old man reports early satiety, fatigue, and generally feeling unwell. On examination he has a large spleen, appears pale, and the rest of the examination is normal. His blood count is abnormal; the WBC is 50,000/mL with increased mature granulocytes, hemoglobin 9.5 g/dL, and platelets 450,000/mL. Which of the following cytogenetic changes is most characteristic of his condition?",
+  "options": [
+    "deletion of chromosome 14",
+    "reciprocal translocation of 9 and 22 (Philadelphia chromosome)",
+    "translocation of the renal artery stenosis (RAS) oncogene",
+    "trisomy 21"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This is a case of chronic myelogenous leukemia. The reciprocal translocation involves the long arms of 22 and 9, and results in translocation of the ABL proto-oncogene from chromosome 9 adjacent to a portion of the BCR gene on chromosome 22. The resultant abnormal chromosome 22 is known as the Philadelphia (Phi) chromosome.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "This is a case of chronic myelogenous leukemia.",
+      "The reciprocal translocation involves the long arms of 22 and 9, and results in translocation of the ABL proto-oncogene from chromosome 9 adjacent to a portion of the BCR gene on chromosome 22.",
+      "The resultant abnormal chromosome 22 is known as the Philadelphia (Phi) chromosome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

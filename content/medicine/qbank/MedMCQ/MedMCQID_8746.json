@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8746",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the most likely effect of insulin at the cellular receptor level?",
+  "options": [
+    "stimulating tyrosine kinase",
+    "binding to ion channels",
+    "binding to intracellular erb A receptors",
+    "stimulating guanylate cyclase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Insulin binding to its receptor stimulates tyrosine kinase activity. Other stimulators of protein kinases include platelet-derived growth factor and epidermal growth factor. Tyrosine phosphorylation results from this interaction. Insulin-resistant states can be caused by pre-receptor resistance (mutated insulin, anti-insulin antibodies) or receptor and post receptor resistance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Insulin binding to its receptor stimulates tyrosine kinase activity.",
+      "Other stimulators of protein kinases include platelet-derived growth factor and epidermal growth factor.",
+      "Tyrosine phosphorylation results from this interaction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

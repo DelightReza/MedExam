@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PATHOLOGY_0043",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
@@ -11,23 +11,24 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "IgA deposits in dermal papilla are characteristically seen in?",
+  "stem": "False about Bone marrow biopsy",
   "options": [
-    "Dermatitits herpetiformis",
-    "Pemphigus vulgaris",
-    "Bullous pemphigoid",
-    "IgA dermatosis of childhood"
+    "Can be done in prone or lateral position",
+    "To find out infiltrative and granulomatous disorders",
+    "Breath holding not necessary",
+    "Contraindicated when platelet count is below 40,000"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "A. Dermatitits herpetiformisDermatitits herpetiformis is diagnosed by a blood test for IgA antibodies, and by a skin biopsy in which the pattern of IgA deposits in the dermal papillae, revealed by direct immunofluorescence, distinguishes it from linear IgA bullous dermatosis and other forms of dermatitis.",
+  "explanationSummary": "Contraindicated when platelet count is below 40,000CT-guided bone marrow biopsy is safe in thrombocytopenic patients, with a hemorrhagic complication rate below 1.6% for patients with a platelet count of 20,000-50,000/mL. Routine preprocedure platelet transfusion may not be necessary for patients with a platelet count of 20,000-50,000/mL.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Dermatitits herpetiformis"
+      "Routine preprocedure platelet transfusion may not be necessary for patients with a platelet count of 20,000-50,000/mL."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

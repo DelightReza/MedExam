@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2699",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Patient diagnosed with HIV and Tuberculosis. How to sta ATT and c-A.R.T",
+  "options": [
+    "Sta ATT first",
+    "Sta cA first",
+    "Sta both simultaneously",
+    "Sta cA only"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Sta ATT first In a case when HIV and TB are diagnosed together ATT should be staed first. ATT staed first, because of IRIS (Immune Reconstitution Inflammatory syndrome). If A staed first, it may improve CD4 cells at first, but later a previously acquired infection (TB, Herpes), responds with an overshelming inflammatory response that paradoxically makes the symptom of infection worse. Therefore, staing of ATT-2 weeks before A, have shown to decrease the incidence of IRIS.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Sta ATT first In a case when HIV and TB are diagnosed together ATT should be staed first.",
+      "ATT staed first, because of IRIS (Immune Reconstitution Inflammatory syndrome).",
+      "Therefore, staing of ATT-2 weeks before A, have shown to decrease the incidence of IRIS."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

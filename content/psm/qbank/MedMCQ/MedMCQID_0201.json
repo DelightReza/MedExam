@@ -1,36 +1,33 @@
 {
   "qid": "MedMCQID_PSM_0201",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2005,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "statistical_tests",
-  "topicName": "Statistical Tests",
-  "repeatTags": [
-    "AIIMS May 2005"
-  ],
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a study following interpretation are obtained: Satisfied, Very satisfied, Dissatisfied. Which type of scale is this?",
+  "stem": "Time period between entry of organism to body to maximum infectivity is -",
   "options": [
-    "Nominal",
-    "Ordinal",
-    "Interval",
-    "Ratio"
+    "Lead time",
+    "Median incubation period",
+    "Generation time",
+    "Serial inverval"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Ordinal Repeat from All India 07, AIIMS May 2005, Nov. 2003Statistical data can be of two types -Qualitative data -Quantitative dataQualitative DataIn such data there is no notion of magnitude or size of the variables as they cannot be measuredVariables can be categorized according to some characteristics or quality.eg: Sex, occupation marital status, education level, vaccinated or not vaccinated, acquired the disease or not, died or cured, grades in the class.The qualitative data can be placed on 2 scales -NominalOrdinal.Nominal scaleNominal scale data are divided into qualitative categories or groups, such as male / female, black / white, died / cured, attacked/not attacked, vaccinated/not vaccinate, urban/sub urban/ruralThere is no implication of order or ratio, means that the data cannot be placed in a meaningful order.Ordinal ScaleHe…",
+  "explanationSummary": "Generation time * Generation time - Period from receipt of infection to maximal infectivity.* Serial interval - Gap between onset of primary case and secondary case.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Statistical Tests",
+    "title": "Epidemiology",
     "keyPoints": [
-      "Ordinal Repeat from All India 07, AIIMS May 2005, Nov."
+      "Generation time * Generation time - Period from receipt of infection to maximal infectivity.* Serial interval - Gap between onset of primary case and secondary case."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

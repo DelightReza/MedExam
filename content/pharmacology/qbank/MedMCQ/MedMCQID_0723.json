@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0723",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Action of the alpha subunit of G-protein is:",
+  "options": [
+    "Binding of antagonist",
+    "Breakdown of GTP to GDP",
+    "Conversion of GDP to GTP",
+    "All of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The α-subunit has GTPase activity: the bound GTP is slowly hydrolysed to GDP: the α-subunit then dissociates from the effector to rejoin its other subunits, but not before the effector has been activated / inhibited for several seconds (much longer than the life-time of the activated receptor, which is in milliseconds) and the signal has been greatly amplified. The rate of GTP hydrolysis by the α subunit and thus the period for which it remains activated is regulated by another protein called ‘regulator of G protein signaling’ (RGS). The onset time of response through GPCRs is in seconds. KEY CONCEPT:- Alpha subunit of G protein contains GTPase which breaks GTP into GDP. Reference: Essentials of Medical Pharmacology Eighth Edition KD TRIPATHI page no 55",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The rate of GTP hydrolysis by the α subunit and thus the period for which it remains activated is regulated by another protein called ‘regulator of G protein signaling’ (RGS).",
+      "The onset time of response through GPCRs is in seconds.",
+      "KEY CONCEPT:- Alpha subunit of G protein contains GTPase which breaks GTP into GDP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6366",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetic_basics_of_carcinogenesis",
+  "topicName": "Genetic Basics Of Carcinogenesis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 63-year-old woman discovers a lump in her right breast. Mammography confirms the presence of a suspicious \"lump,\" and a needle core biopsy is performed to determine whether the mass is malignant. The pathology repo confirms that the mass is indeed cancerous and that the tissue demonstrates amplification of the Her-2/neu oncogene. The gene product of Her-2/neu is what kind of protein?",
+  "options": [
+    "GTPase",
+    "GTPase-activating protein",
+    "Nuclear transcription factor",
+    "Receptor tyrosine kinase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Her-2/neu, also known as c-erbb2, is a receptor tyrosine kinase related to epidermal growth factor receptor and is amplified at the DNA level and overexpressed at the protein level in some breast cancers. -Ras is a GTPase that is mutated in a number of cancers. -NF-1 is a GTPase-activating protein (GAP) aberrantly expressed in neurofibromatosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetic Basics Of Carcinogenesis",
+    "keyPoints": [
+      "-Ras is a GTPase that is mutated in a number of cancers.",
+      "-NF-1 is a GTPase-activating protein (GAP) aberrantly expressed in neurofibromatosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

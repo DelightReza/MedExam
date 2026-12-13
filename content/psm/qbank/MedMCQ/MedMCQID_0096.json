@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0096",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "epidemiology",
-  "topicName": "Epidemiology",
+  "topicId": "communicable_diseases",
+  "topicName": "Communicable diseases",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Best disinfectant of cholera stool is-",
+  "stem": "Pre-exposure prophylaxis for rabies is given on days",
   "options": [
-    "Bleaching powder",
-    "Cresol",
-    "Phenol",
-    "Lime"
+    "0, 3, 7, 14, 28, 90",
+    "0, 3, 7, 28, 90",
+    "0, 3",
+    "0, 7, 28"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Cresol is an excellent coal-tar disinfectant. It is 3 to 10 times as powerful as phenol, yet no more toxic. Cresol is best used in 5 to 20 percent strength for disinfection of farces and urine. Cresol is an all-purpose general disinfectant. (refer pgno :128 park 23 rd edition)",
+  "explanationSummary": "New recommended regimen/Schedule (New guidelines( Type of prophylaxis Regimen Post exposure Intramuscular Essen Regimen (1-1-1-1-1) Day 0,3,7,14,28 Post exposure intradermal Updated Thai Red Cross Regimen (2-2-2-0-2) Day 0,3,7,28 Post exposure in vaccinated individuals Day 0,3 Pre-exposure prophylaxis Day 0,7,21/28 Minimum potency: 2.5 IU per IM dose Zagreb regimen of rabies Vaccine (Intramuscular Post-exposure) : 1. 4-dose abbreted multisite regimen 2-0-1-0-1 (2 doses on Day 0,1 dose on Day 7, 1 dose on day 21 Ref: Park 25th edition Pgno : 297-298",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Epidemiology",
+    "title": "Communicable diseases",
     "keyPoints": [
-      "Cresol is an excellent coal-tar disinfectant.",
-      "It is 3 to 10 times as powerful as phenol, yet no more toxic.",
-      "Cresol is best used in 5 to 20 percent strength for disinfection of farces and urine."
+      "4-dose abbreted multisite regimen 2-0-1-0-1 (2 doses on Day 0,1 dose on Day 7, 1 dose on day 21 Ref: Park 25th edition Pgno : 297-298"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

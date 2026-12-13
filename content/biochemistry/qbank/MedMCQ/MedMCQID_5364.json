@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5364",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Stop codons are all except -",
+  "options": [
+    "UAG",
+    "UAA",
+    "UGA",
+    "UGG"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "UGG* Out of 64 codons, 3 are stop codons. The three stop codons are UGA, UAG, UAA.# Exception is mitochondrial DNA - in mitochondria, UGA is not a stop codon. It codes for Tryptophan. Instead AGA and AGG act as stop codons in mitochondrial DNA.* 61 codons code for 21 aminoacids. Hence more than one codon code for a single aminoacid. This is called as degeneracy of Codon.# Exceptions are Methionine and Tryptophan. Both Methionine and Tryptophan are coded by only one codon each# Methionine is coded by AUG and Tryptophan is coded by UGG* Hence UGG is not a stop codon. It codes for Tryptophan",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "UGG* Out of 64 codons, 3 are stop codons.",
+      "The three stop codons are UGA, UAG, UAA.# Exception is mitochondrial DNA - in mitochondria, UGA is not a stop codon.",
+      "Instead AGA and AGG act as stop codons in mitochondrial DNA.* 61 codons code for 21 aminoacids."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

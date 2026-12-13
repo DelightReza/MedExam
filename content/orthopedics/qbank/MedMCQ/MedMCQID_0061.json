@@ -2,32 +2,33 @@
   "qid": "MedMCQID_ORTHOPEDICS_0061",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
   "topicId": "orthopedics_high_yield",
   "topicName": "Orthopedics High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The given below instrument is used for:",
+  "stem": "Painful are syndrome is seen in all except -",
   "options": [
-    "For cutting ribs in spinal surgery",
-    "For smoothening of the edges in amputation surgery",
-    "Used as nibbler and remove fibrous tissue from non-union site",
-    "To hold the hard tissues"
+    "Complete tear of supraspinatus",
+    "# greater tuberosity",
+    "Subacromial bursitis",
+    "Supraspinatus tendinitis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Used as nibbler and remove fibrous tissue from non-union siteRef: Textbook of Orthopedics 4th Ed by John Ebnezar; Page No- 861* It is a Double-action bone nibbler (Rounger). The double- action nibblers are mechanically superior.* Bone nibbler is available in various sizes and with different angle of the nose.# Curved nibbler - use for spinal surgery# Straight nibbler -general use# Double action nibbler - straight or curved.",
+  "explanationSummary": "Painful are syndrome is seen in incomplete tear of supraspinatus tendon (not in complete tear).",
   "distractorExclusions": [],
   "pearl": {
     "title": "Orthopedics High-Yield",
     "keyPoints": [
-      "Used as nibbler and remove fibrous tissue from non-union siteRef: Textbook of Orthopedics 4th Ed by John Ebnezar; Page No- 861* It is a Double-action bone nibbler (Rounger)."
+      "Painful are syndrome is seen in incomplete tear of supraspinatus tendon (not in complete tear)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

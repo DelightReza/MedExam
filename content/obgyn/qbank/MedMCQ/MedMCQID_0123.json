@@ -2,37 +2,36 @@
   "qid": "MedMCQID_OBGYN_0123",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "An 18 years old girl presents with primary amenorrhea. On evaluation, she was having a karyotype of 45X0 and infantile uterus. What should he done next?",
+  "stem": "Anti D prophylaxis is administered in all except?",
   "options": [
-    "H to induce pubey",
-    "Vaginoplasty",
-    "Clitoroplasty",
-    "Bilateral gonadectomy"
+    "MTP at 63 days",
+    "Amniocentesis at 16 weeks",
+    "Manual removal of placenta",
+    "Intra-uterine transfusion 28 weeks"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Bilateral gonadectomyHistory of primary amenorrhea, karyotype of 45X0 & infantile uterus is suggestive of Turner's syndrome. Approximately 5% of women with Turner's syndrome have a karyotype with Y chromosome (45X/46XY). It is impoant to identify' a Y chromosome because affected individuals are at significant risk of gonadoblastoma (20 to 30%). Therefore, prophylactic gonadectomy should be performed.",
+  "explanationSummary": "Intra uterine transfusionAnti D prophylaxis is not given after intrauterine transfusion.Intrauterine transfusion is done to prevent the fetus from dying.If the hydropic fetus is too immature for early delivery, intrauterine transfusion is done.Transfusion is done through intraperitoneal and intravascular routes.This is performed using O-negative, cytomegalovirus negative, washed irradiated packed red cell.The volume to be transfused is roughly calculated by the formula: (weeks of gestation-20) multiplied by 10.Transfusion is repeated whenever fetal hemoglobin levels falls below 10gm/dl.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Bilateral gonadectomyHistory of primary amenorrhea, karyotype of 45X0 & infantile uterus is suggestive of Turner's syndrome.",
-      "Approximately 5% of women with Turner's syndrome have a karyotype with Y chromosome (45X/46XY).",
-      "It is impoant to identify' a Y chromosome because affected individuals are at significant risk of gonadoblastoma (20 to 30%)."
+      "Key answer: Intra-uterine transfusion 28 weeks"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

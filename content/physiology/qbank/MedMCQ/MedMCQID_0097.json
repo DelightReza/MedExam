@@ -2,32 +2,35 @@
   "qid": "MedMCQID_PHYSIOLOGY_0097",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "nervous_system",
-  "topicName": "Nervous system",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "\"Inflation of lungs induces fuher inflation\" this is explained by",
+  "stem": "All of the following cause hyperventilation except",
   "options": [
-    "Hering-Breuer inflation reflex",
-    "Hering-Breuer deflation reflex",
-    "Head's paradoxical reflex",
-    "J-reflex"
+    "Decreased pH in CSF",
+    "Decreased plasma HCO3",
+    "CO poisoning",
+    "Increased adrenergic levels"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Head's paradoxical reflex is paradoxical to Hering- Breuer inflation reflex This reflex might be the cause for inflation of the lungs in the newborn when the newborn takes the first breath",
+  "explanationSummary": "Arterial hypoxemia is defined as an arterial P02 (partial pressure of oxygen) less than 80 mmHg, who is breathing room air at sea level. And because the partial pressure of a gas is determined by the soluble fraction of gas and not by the amount carried chemically bound to hemoglobin - the Hb does not determine P02 and hypoxemia does not depend on Hb level. In CO poisoning effective hemoglobin that can carry O2 decreases (because CO occupies Hb binding site) since P02 or arterial blood O2 remains normal, peripheral chemoreceptors are not stimulated and hyperventilation is not seen. In hypoxia, with the reduction of PO2 cerebral blood flow increases (d/t vaso dilatation)to maintain O2 delivery in the brain. The cerebral cortex can tolerate acute hypoxia for 5-10 min at 28°C, 20 min at 20°C, and 50 min at 50°C.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nervous system",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Head's paradoxical reflex is paradoxical to Hering- Breuer inflation reflex This reflex might be the cause for inflation of the lungs in the newborn when the newborn takes the first breath"
+      "Arterial hypoxemia is defined as an arterial P02 (partial pressure of oxygen) less than 80 mmHg, who is breathing room air at sea level.",
+      "In hypoxia, with the reduction of PO2 cerebral blood flow increases (d/t vaso dilatation)to maintain O2 delivery in the brain.",
+      "The cerebral cortex can tolerate acute hypoxia for 5-10 min at 28°C, 20 min at 20°C, and 50 min at 50°C."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

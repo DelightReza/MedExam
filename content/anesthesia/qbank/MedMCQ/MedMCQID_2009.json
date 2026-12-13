@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_2009",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True statements about local anaesthesia – a) It inhibits the generation of action potentialb) Unmyelinated thin fibers are most susceptible than myelinated large fibersc) Toxicity is reduced by addition of vasoconstrictord) Blocks all modalities of sensation at the same time",
+  "options": [
+    "ac",
+    "bc",
+    "ad",
+    "b"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Local anesthetics block generation and conduction of nerve impulse (action potential). Myelinated fibers are more susceptible than nonmyelinated fibers and small fibers are more sensitive than large fibers. Addition of vasconstrictor decreases systemic absorption and toxicity. All modalities of sensation are not blocked at the same time because different sensory fibers have different sensitivity. Order of block of sensory modalities :- Temperature > Pain > touch > deep pressure > Proprioception.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Local anesthetics block generation and conduction of nerve impulse (action potential).",
+      "Myelinated fibers are more susceptible than nonmyelinated fibers and small fibers are more sensitive than large fibers.",
+      "Addition of vasconstrictor decreases systemic absorption and toxicity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

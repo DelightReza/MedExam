@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2256",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "nervous_system",
+  "topicName": "Nervous System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Saltatory conduction in myelinated axons results from the fact that:",
+  "options": [
+    "Salt concentration is increased beneath the myelin segments",
+    "Nongated ion channels are present beneath the segments of myelin",
+    "Membrane resistance is decreased beneath the segments of myelin",
+    "Voltage-gated sodium channels are concentrated at the nodes of Ranvier"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Voltage-gated sodium channels are concentrated at the nodes of Ranviera. A specialization occurs in myelinated axons in which the voltage-gated sodium channels are preferentially distributed to the axonal membrane beneath the nodes of Ranvier.b. Since these channels are required for the generation of an action potential, the action potential jumps from node to node.c. This process is facilitated by an increased membrane resistance and a decreased capacitance associated with the myelinated regions of the axon, both of which promote the electrotonic spread of the positive charge that accumulates beneath one node of Ranvier at the peak of the action potential.d. Non gated ion channels are not involved in the generation of action potential.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nervous System",
+    "keyPoints": [
+      "Voltage-gated sodium channels are concentrated at the nodes of Ranviera.",
+      "A specialization occurs in myelinated axons in which the voltage-gated sodium channels are preferentially distributed to the axonal membrane beneath the nodes of Ranvier.b.",
+      "Since these channels are required for the generation of an action potential, the action potential jumps from node to node.c."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

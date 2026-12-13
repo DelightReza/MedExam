@@ -2,35 +2,35 @@
   "qid": "MedMCQID_SURGERY_0029",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Marathon runner had pain in anteromedial tibia on regular walking/jogging for long hours. X ray is normal. Doctor orders a bone scan. What may be the probable diagnosis",
+  "stem": "Injury to which of the following vessels is least likely to result in significant damage:",
   "options": [
-    "Jones fracture",
-    "Shin splint",
-    "Lisfranc fracture",
-    "Nutcracker"
+    "Renal aery",
+    "Superior mesenteric aery",
+    "Inferior mesenteric aery",
+    "Celiac trunk"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer: B. Shin splintShin splints (medial tibial stress syndrome) is an inflammation of the muscles, tendons, and bone tissue around your tibia.Pain typically occurs along the inner border of the tibia, where muscles attach to the bone.Shin splint pain most often occurs on the inside edge of your tibia",
+  "explanationSummary": "Inferior mesenteric aeryInjury to inferior mesenteric aery is least likely to result in significant damage among the given options.Occlusion of the inferior mesenteric aery does not always result in irreversible ischaemia of the descending and sigmoid colon, because the marginal aery of the colon usually receives an adequate supply from the left branch of the middle colic aery.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Shin splint"
+      "Key answer: Inferior mesenteric aery"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

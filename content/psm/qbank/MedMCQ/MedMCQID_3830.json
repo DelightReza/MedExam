@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_3830",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "In a population of pregnant female, Hb is estimated on 100 women with standard detion of 1gm %. The standard error is:",
+  "options": [
+    "1",
+    "0.1",
+    "0.01",
+    "10"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The most common parameters of interest in health are mean (m) and propoion (p). They tend to vary from sample to sample, if we take repeated samples from a target population the sample means and propoion will have a gaussian or non-gaussian distribution, called sampling distribution. The sample means will tend to vary around a population standard detion, but this variability is now called standard error of mean (SEM). Similarly we can get a standard error of propoion. The larger the standard error, larger will be the variability and less is our confidence in the sample results.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The most common parameters of interest in health are mean (m) and propoion (p).",
+      "The sample means will tend to vary around a population standard detion, but this variability is now called standard error of mean (SEM).",
+      "Similarly we can get a standard error of propoion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

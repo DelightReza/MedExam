@@ -2,35 +2,37 @@
   "qid": "MedMCQID_ENT_0197",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "ear",
+  "topicName": "Ear",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Alkaline douch solution of nose does not contain:",
+  "stem": "A child aged 3 years presented with severe sensorineural deafness, he was prescribed hearing aids but showed no improvement. What is the next line of management?",
   "options": [
-    "NaCI",
-    "Na biborate",
-    "NaHCO3",
-    "Glucose"
+    "Fenestration surgery",
+    "Stapes mobilisation",
+    "Cochlear implant",
+    "Conservative"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Nasal irrigation and removal of crusts - warm normal saline or an alkaline solution made by Soda bicarbonate 1 pa Sodium biborate 1 pa Sodium chloride 2 pas in 280 ml of water Initially irrigation are done 2 or 3 times a day but later every 2 or 3 days is sufficient 25 % glucose in glycerine - nose is painted this inhibits the growth of proteolytic organisms which are responsible for foul smell.",
+  "explanationSummary": "The patient suffers from sensorineural deafness, so fenestration and stapes mobilisation cannot be done. Such patients require heating aid or cochlear implant. Since hearing aid has not shown any benefit, cochlear implant will be indicated to provide hearing and develop speech and language. There is no conservative treatment.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Ear",
     "keyPoints": [
-      "Key answer: Glucose"
+      "The patient suffers from sensorineural deafness, so fenestration and stapes mobilisation cannot be done.",
+      "Such patients require heating aid or cochlear implant.",
+      "Since hearing aid has not shown any benefit, cochlear implant will be indicated to provide hearing and develop speech and language."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

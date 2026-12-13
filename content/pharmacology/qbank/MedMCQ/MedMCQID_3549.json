@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3549",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A postoperative patient developed septicemia and was empirically started on combination chemotherapy by a new resident doctor. However, when the patient did not respond even after 10 days of antibiotics treatment, the review of the charts was done. It was found that the resident doctor had started the combination of antibiotics which was mutually antagonistic in action. Which of the following is the most likely combination that was given?",
+  "options": [
+    "Vancomycin and Amikacin",
+    "Cephalexin and Gentamicin",
+    "Ampicillin and Chloramphenicol",
+    "Ciprofloxacin and Piperacillin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Combination of a bactericidal (ampicillin) and a bacteriostatic drug (chloramphenicol) is usually antagonistic in nature. This is because cidal drugs are usually acting on a fast multiplying organisms whereas static drugs decrease this multiplication.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Combination of a bactericidal (ampicillin) and a bacteriostatic drug (chloramphenicol) is usually antagonistic in nature.",
+      "This is because cidal drugs are usually acting on a fast multiplying organisms whereas static drugs decrease this multiplication."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

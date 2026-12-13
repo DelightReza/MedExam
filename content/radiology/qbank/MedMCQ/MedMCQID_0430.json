@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0430",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals In Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "CT number of water and bones respectively",
+  "options": [
+    "100,0",
+    "0,-1000",
+    "0, +1000",
+    "+1000,-100"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer: c) 0, + 1000CT- scan or CAT scanInvented by God Frey Hounsfield in 1963, awarded Nobel Prize.Basic principle of CT is linear attenuation of x-rays.Incident x-rays are linearly attenuated by their interaction with orbital electrons of tissues.Measurement of attenuation of emerging / detected beam - gives density of intervening tissues and this density forms basis of signal intensity variation obtained in x-ray tomograms.Two type of contrast agents are usedIonic - water soluble iodide dyes (e.g. Na- diatrizoate, megliumine, conray, urograffin, angiografin) - may cause anaphylaxisNon ionic- Safer but expensive e.g. iohexol (Omnipaque), lopamiroElectron density of tissues in numbered as Hounsfield number (H.N.) or Hounsfield units.Air have a value of -1000 HUFat:-120 to-200 HUWater-0 HUSoft tissue: 20-60 HUBlood: 50-60 HUBone:+1000 HU",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals In Radiology",
+    "keyPoints": [
+      "Na- diatrizoate, megliumine, conray, urograffin, angiografin) - may cause anaphylaxisNon ionic- Safer but expensive e.g."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

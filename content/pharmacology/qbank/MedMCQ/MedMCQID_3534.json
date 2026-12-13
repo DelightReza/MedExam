@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3534",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True statement about first order kinetics is:",
+  "options": [
+    "A constant amount of a drug is eliminated in unit time",
+    "The half-life increases with an increase in dose",
+    "The rate of elimination is constant",
+    "The rate of elimination is proportional to the plasma concentration"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Drugs may follow zero order or first order kinetics. It depends on the following formula: Rate of Elimination α {Plasma Concentration}order Thus, if a drug follows zero order kinetics, {Plasma Concentration}0 is equal to one, in other words rate of elimination is independent of plasma concentration or rate of elimination is constant. From the above formula, rate of elimination is proportional to plasma concentration for the drugs following first order kinetics.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Drugs may follow zero order or first order kinetics.",
+      "From the above formula, rate of elimination is proportional to plasma concentration for the drugs following first order kinetics."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

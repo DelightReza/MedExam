@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3596",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Entacapone may be useful in patients being treated with levodopa-carbidopa combination because it :",
+  "options": [
+    "Activates COMT",
+    "Decreases formation of 3–OMD",
+    "Inhibits monoamine oxidase type B",
+    "Inhibits dopamine uptake"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Levodopa is converted to dopamine by dopa decarboxylase (that cannot cross the blood-brain barrier). Carbidopa is an inhibitor of dopa decarboxylase in the periphery. It therefore increases the amount of l-dopa that reaches the brain (due to inhibition of peripheral metabolism to dopamine). Due to inhibition of l-dopa metabolism (by dopa decarboxylase), an alternative pathway of metabolism by catechol-O-methyl transferase (COMT) is activated. COMT metabolizes l-dopa to 3-O-methyldopa (3-OMD) that can complete with l-dopa for entry in the brain. Entacapone and tolcapone is useful in Parkinsonism by inhibiting COMT.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Levodopa is converted to dopamine by dopa decarboxylase (that cannot cross the blood-brain barrier).",
+      "Carbidopa is an inhibitor of dopa decarboxylase in the periphery.",
+      "It therefore increases the amount of l-dopa that reaches the brain (due to inhibition of peripheral metabolism to dopamine)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

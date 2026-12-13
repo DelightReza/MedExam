@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0168",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "nervous_system",
-  "topicName": "Nervous system",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is true about colour vision",
+  "stem": "Transection of the brain stem at the mid-pontine level with bilateral vagotomy causes ______",
   "options": [
-    "Independent of wavelength of light",
-    "Depends on intensity discrimination",
-    "Involves opponent colour cells",
-    "Minimum at fixation point"
+    "Ceasation of spontaneous respiration",
+    "Continuation of regular breathing",
+    "Irregular but rhythmic respiiration",
+    "Apneusis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Opponent theory for colour vision is proposed by Hering This theory states that the three primary colours red, blue and green oppose one another so that the opponent processing cells can't detect the presence of both colours at the same time Neurotransmitter stored in rods and cones is glutamate Ref: Ganong 25th ed/page 191",
+  "explanationSummary": "Transection of the brainstem at the midpoint level with bilateral vagotomy causes apneusis. At mid pontine level lesion, the apneustic centre is intact while the pneumotaxic centre is seperated. Concurrent removal of vagus inputs causes this kind of abnormal pattern of breathing characterized by deep, gasping inspiration with a pause at full inspiration followed by a breif insufficient release. Effect of various Lesions and Brainstem Transection Label Level of transection Vagi intact vagi cut A Complete transection above pons Regular breathing continues Regular breathing continues but depth of inspiration increases B Mid-pontine level section Regular breathing continues Apneusis develops C Transection midway between pons and medulla Irregular but rhythmic respiration Irregular but rhythmic respiration D Complete transection below medulla…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nervous system",
+    "title": "Respiratory system",
     "keyPoints": [
-      "Key answer: Involves opponent colour cells"
+      "Transection of the brainstem at the midpoint level with bilateral vagotomy causes apneusis.",
+      "At mid pontine level lesion, the apneustic centre is intact while the pneumotaxic centre is seperated."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

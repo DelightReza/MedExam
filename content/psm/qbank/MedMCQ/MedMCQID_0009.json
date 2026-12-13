@@ -2,35 +2,33 @@
   "qid": "MedMCQID_PSM_0009",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "A screening test is used in same way in two similar populations, but the proportion of false positive results among those who test positive in population A is lower than among those who test positive in population B. What is the likely explanation for this finding?",
+  "stem": "Which of the following statements regarding the National Programme for Non-communicable diseases-Cancer, Diabetes, Cardiovascular diseases (CVD) and stroke (NPCDCS) is true?",
   "options": [
-    "The prevalence of disease is higher in population A",
-    "The prevalence of disease is lower in population A",
-    "The specificity of the test is lower in population A",
-    "The specificity of the test is higher in population A"
+    "The plan is to implement the programme in 10 districts across the 5 states during 2010-2012",
+    "The diagnosis or treatment of non-communicable diseases to be carried out at the subcentre level",
+    "Coronary care unit and cancer care facility to be established at the district level hospital",
+    "All the components of the programme to be addressed separately- cancer, diabetes, CVD and stroke"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Total population having the disease : ‘a + c’ (TP + FN) Total population not having the disease : ‘b + d’ (FP + TN) Total population: a + b + c + d = TP + FP + FN + TN PPV depends on sensitivity, specificity and prevalence of disease in the population. Now in this question, a screening test is used in same way in two similar populations; thereby the screening test will have similar sensitivity and specificity in both populations. PPV = a/ (a + (b) X 100, thus b (False Positive rate) is inversely proportional to PPV; and PPV is directly proportional to Prevalence of disease in a population. So, False Positive rate (FP rate) is inversely proportional to the prevalence of disease in the population.",
+  "explanationSummary": "Coronary care unit and cancer care facility to be established at the district level hospital (Ref: NPCDCS Operational Guidelines, DGHS, GOI, Page 6)The NPCDCS program has two components viz. (i) Cancer and (ii) Diabetes, CVDs and Stroke.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Now in this question, a screening test is used in same way in two similar populations; thereby the screening test will have similar sensitivity and specificity in both populations.",
-      "PPV = a/ (a + (b) X 100, thus b (False Positive rate) is inversely proportional to PPV; and PPV is directly proportional to Prevalence of disease in a population.",
-      "So, False Positive rate (FP rate) is inversely proportional to the prevalence of disease in the population."
+      "Coronary care unit and cancer care facility to be established at the district level hospital (Ref: NPCDCS Operational Guidelines, DGHS, GOI, Page 6)The NPCDCS program has two components viz.",
+      "(i) Cancer and (ii) Diabetes, CVDs and Stroke."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

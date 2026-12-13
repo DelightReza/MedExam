@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1904",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "inhalational_anesthetic_agents",
+  "topicName": "Inhalational Anesthetic Agents",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Effect of inhalational agent on neuromuscular system which is true -",
+  "options": [
+    "They relax skeletal muscle and decreases the effect of neuromuscular blocking drugs (NMBD)",
+    "They contract skeletal muscle and potentiate the effect of NMBD",
+    "They directly relax skeletal muscle and they potentiate the action of NMBD",
+    "No effect on neuromuscular system"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Halogenated volatile anesthetics have a potentiating effect on nondepolarizing muscle relaxants. The mechanism appears to be incompletely understood, but is likely a combination of: effect on central motor neurons augmentation of the NMB's affinity for the receptor site inhibition of post-synaptic nicotinic acetylcholine receptors Clinically, the presence of inhaled anesthetics will decrease the ED50, as well as both prolong the duration of action and recovery from neuromuscular blockade. The degree of potentiation depends on the specific agent and concentration used. For example, desflurane > sevoflurane > isoflurane. With deeper planes of anesthesia, the degree of potentiation is enhanced due to a dose-dependent inhibition of current through the nicotinic receptor at the neuromuscular junction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Inhalational Anesthetic Agents",
+    "keyPoints": [
+      "Halogenated volatile anesthetics have a potentiating effect on nondepolarizing muscle relaxants.",
+      "The degree of potentiation depends on the specific agent and concentration used.",
+      "For example, desflurane > sevoflurane > isoflurane."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

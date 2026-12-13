@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1554",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The latent period of muscle twitch is 10ms and the contraction period is 40ms. What is the tetanizing frequency (Hz)?",
+  "options": [
+    "25",
+    "50",
+    "100",
+    "75"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Tetanizing frequency = 1/Contraction period = 1/40ms = 25Hz Tetanizing Frequency As the contractile mechanism does not have a refractory period, on rapid stimulation of a muscle, each new contraction occurs before the preceeding one is over. As a result, the second contraction is added paially to the first, and thus the total strength of contraction rises progressively with increasing frequency . Such a response is called a tetanus (tetanic contraction). It is a complete tetanus when no relaxation occurs between stimuli. Tetany occurs because enough calcium ions are maintained in the muscle sarcoplasm throughout the period of stimulation. Ref: Ganong's Review of Medical Physiology 26th edition Pgno: 107",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "As a result, the second contraction is added paially to the first, and thus the total strength of contraction rises progressively with increasing frequency .",
+      "Such a response is called a tetanus (tetanic contraction).",
+      "It is a complete tetanus when no relaxation occurs between stimuli."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

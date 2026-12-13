@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1200",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "techniques_in_molecular_biology",
+  "topicName": "Techniques in molecular biology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "SYBR Green Dye is used for:",
+  "options": [
+    "HPLC",
+    "Immuno-fluorescence",
+    "PCR",
+    "ELISA"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Dyes used in real time PCR SYBR based detection TaqMan based detection Uses SYBR Green dye ds-DNA binding dye Not sequence specific Uses a fluorogenic probe specific to target gene It accumulates during PCR. Real Time PCR / Quantitative Fluorescence PCR (QF-PCR) / q PCR: Products are detected by fluorescence during (NOT after) the PCR reaction (in real time), not end time PCR.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Techniques in molecular biology",
+    "keyPoints": [
+      "Real Time PCR / Quantitative Fluorescence PCR (QF-PCR) / q PCR: Products are detected by fluorescence during (NOT after) the PCR reaction (in real time), not end time PCR."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

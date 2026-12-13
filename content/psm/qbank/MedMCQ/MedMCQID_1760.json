@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1760",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cardiologist wants to study the effect of an atorvastatin drug. He notes down the initial cholesterol levels of 50 patients and then administers the drug on them. After a month&;s treatment, he measures the cholesterol level again. Which of the following is the most appropriate to test the statistical significance of the change in blood cholesterol.",
+  "options": [
+    "Paired t-test",
+    "Unpaired or independent t-test",
+    "Analysis of variance",
+    "Chi-square test"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, a cardiologist wants to study the effect of an atorvastatin drug; he notes down the initial cholesterol levels of 50 patients and administers the drug on them and after a months treatment, he measures the cholesterol level again. Since, mean cholesterol levels are being measured in the same group of individuals before and after an intervention, this is PAIRED DATA. Thus,, the most appropriate to test the statistical significance of the change in blood cholesterol will be students (paired(d) t-test. Ref: Simple Biostatistics By Indrayan and Indrayan 1st edition Pgno: 164",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Since, mean cholesterol levels are being measured in the same group of individuals before and after an intervention, this is PAIRED DATA.",
+      "Thus,, the most appropriate to test the statistical significance of the change in blood cholesterol will be students (paired(d) t-test.",
+      "Ref: Simple Biostatistics By Indrayan and Indrayan 1st edition Pgno: 164"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

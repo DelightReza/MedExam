@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5015",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycolysis",
+  "topicName": "Glycolysis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ATP's formed in anaerobic glycolysis of glucose are:",
+  "options": [
+    "2",
+    "8",
+    "10",
+    "15"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ATP's formed in anaerobic glycolysis are 2: NADH is used by Lactate Dehydrogenase under anaerobic conditions (Step 11). So 5 ATPs which are derived from NADH in Aerobic condition, are not obtained in Anaerobic conditions. So energetics is : 2 Substrate Level Phosphorylations - + 4 ATPs Hexokinase and PFK-1 uses ATPs - - 2 ATPs Total 4-2 - 2 ATPs So, only 2 ATPs are obtained in case of Anaerobic Glycolysis ADDITIONAL EDGE: ATP's formed in aerobic glycolysis are 7. Energetics of Aerobic Glycolysis: 2 NADH + 5 ATPs (from ETC) 2 Substrate level Phosphorylations - + 4 ATPs Hexokinase and PFK-1 uses ATPs - - 2 ATPs Total - 9-2 = 7 ATPs So, 7 ATPs are obtained in case of Aerobic Glycolysis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycolysis",
+    "keyPoints": [
+      "ATP's formed in anaerobic glycolysis are 2: NADH is used by Lactate Dehydrogenase under anaerobic conditions (Step 11).",
+      "So 5 ATPs which are derived from NADH in Aerobic condition, are not obtained in Anaerobic conditions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_5644",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Bacteria are simple genetic units with all of the following properties, EXCEPT:",
+  "options": [
+    "They are diploid",
+    "Their genetic material is organized into a single chromosome",
+    "Their DNA has intervening sequences (introns) in almost all genes",
+    "They use same genetic code as all the eukaryotes"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Prokaryotes can't have introns, because they have transcription coupled to translation. They don't have time/space for that, since intron splicing will stop the coupling. Eukaryotes evolved the nucleus, where splicing can be done. The parts of the gene sequence that are expressed in the protein are called exons, because they are expressed, while the parts of the gene sequence that are not expressed in the protein are called introns, because they come in between the exons.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Prokaryotes can't have introns, because they have transcription coupled to translation.",
+      "They don't have time/space for that, since intron splicing will stop the coupling.",
+      "Eukaryotes evolved the nucleus, where splicing can be done."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

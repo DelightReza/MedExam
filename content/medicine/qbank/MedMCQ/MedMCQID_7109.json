@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7109",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two students from a university dormitory building have contracted meningitis due to Neisseria meningitides. Which of the following students in the dormitory are most likely to benefit from chemoprophylaxis?",
+  "options": [
+    "everybody in the dormitory, with oral amoxicillin",
+    "close contacts only, with oral amoxicillin",
+    "everybody in the dormitory, with oral rifampin",
+    "close contacts only, with oral rifampin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Although only close contacts need chemo-prophylaxis, it is sometimes given more widely than recommended because of community concern. Meningococcal vaccine is effective against serotype A and C, and will prevent late secondary infection in close contacts. Ciprofloxacin or ofloxacin are alternatives to rifampin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Although only close contacts need chemo-prophylaxis, it is sometimes given more widely than recommended because of community concern.",
+      "Meningococcal vaccine is effective against serotype A and C, and will prevent late secondary infection in close contacts.",
+      "Ciprofloxacin or ofloxacin are alternatives to rifampin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

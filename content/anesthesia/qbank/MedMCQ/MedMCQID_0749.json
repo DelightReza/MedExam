@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0749",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "38 year old hypothyroid female patient presents for uterine fibroid excision. She is 5’5” and weighs 60 kg. She ate at 8 PM the previous night and took thyroxine tablet with sip of water in the morning. If the case is supposed to start at 8 AM, what is fluid deficit",
+  "options": [
+    "1.5L",
+    "1.2L",
+    "1.4L",
+    "1.6L"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Remember 4:2:1 rule = for maintenance fluid, the first 10 kg should receive 4ml/hr, the second 10 kg of the patient should receive 2ml/hr and rest after that should receive 1ml/hr 40+20+40=100 Since patient was nil per orally for 12 hours = 12 * 100 = 1200ml is the fluid deficit.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Key answer: 1.2L"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

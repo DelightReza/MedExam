@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8742",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 70 year old lady who had previously had a few attacks of dizziness, fell and broke her hip. She was found to have slow pulse, ECG was performed. Which is the next best step for management of this patient?",
+  "options": [
+    "Temporary pacemaker",
+    "Permanent pacemaker",
+    "I.C.D",
+    "Proceed with hip joint Repair surgery"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Image shows ventricular rate of 30/min with no relation between P waves and qRS complexes. QRS complexes are broad indicating origin from the ventricle and presence of escape rhythm. All these findings indicate presence of complete hea block. She needs a permanent pacemaker. However in the current circumstances she needs ohopaedic surgery --> to reduce moality -> temporary pacemaker should be the next best step.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "Image shows ventricular rate of 30/min with no relation between P waves and qRS complexes.",
+      "QRS complexes are broad indicating origin from the ventricle and presence of escape rhythm.",
+      "All these findings indicate presence of complete hea block."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_2400",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The number of degree of freedom in a table of ( 4 x 4 ) is :",
+  "options": [
+    "4",
+    "8",
+    "9",
+    "16"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Degree of freedom = (c-1) x (r-1) Where c = no. of columns r = no. of rows In question: Number of rows = 4 Number of columns = 4 So degree of freedom = (4-1) (4-1) = 3 x 3 = 9",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Degree of freedom = (c-1) x (r-1) Where c = no.",
+      "of rows In question: Number of rows = 4 Number of columns = 4 So degree of freedom = (4-1) (4-1) = 3 x 3 = 9"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

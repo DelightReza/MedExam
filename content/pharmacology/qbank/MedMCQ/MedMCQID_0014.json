@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0014",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Treatment of choice for anaphylactic shock is:",
+  "stem": "All are topical hemostatic agents except?",
   "options": [
-    "Adrenaline 0.5 mL of 1:1000 solution by intramuscular route",
-    "Adrenaline 1 mL of 1:10000 by intravenous route",
-    "Atropine 3 mg intravenously",
-    "Adenosine 12 mg intravenously"
+    "Bone wax & patty",
+    "HemCon bandage",
+    "Quikclot",
+    "Fixclot"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "DOC is adrenaline.Route is intramuscular > subcutaneous.Dose: 0.5 ml of 1:1000(1mg/ml solution).This dose is repeated once gain within 10 minutes.If it's still not improving; then intravenous 1:10,000 dose is given.",
+  "explanationSummary": "Fixclot Topical hemostatic agents are used when surgical hemostasis is inadequate or impractical. The majority of routine, elective operations are performed in patients with normal hemostasis and with minimal blood loss.The two main categories of topical hemostatic agents are physical agents, which promote hemostasis using a passive substrate, and biologically active agents, which enhance coagulation at the bleeding site",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Key answer: Adrenaline 0.5 mL of 1:1000 solution by intramuscular route"
+      "Fixclot Topical hemostatic agents are used when surgical hemostasis is inadequate or impractical."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1567",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Features of competitive inhibition is/are:",
+  "options": [
+    "Vmax increases",
+    "Km increases",
+    "Vmax decreases",
+    "Km decreases"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Competitive inhibition: This type of inhibition occurs when the inhibitor binds reversibly to the same site that the substrate would normally occupy and, therefore, competes with the substrate for that site. Effect on Vmax: The effect of a competitive inhibitor is reversed by increasing the concentration of substrate. At a sufficiently high , the reaction velocity reaches the Vmax observed in the absence of inhibitor, that is, Vmax is unchanged. Effect on Km: A competitive inhibitor increases the apparent Km for a given substrate. This means that, in the presence of a competitive inhibitor, more substrate is needed to achieve one half Vmax. Key Concept: In Competitive Inhibition Vmax remains constant Km increases Ref :Lippincott’s illustrated reviews for biochemistry , 7th edition.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Effect on Vmax: The effect of a competitive inhibitor is reversed by increasing the concentration of substrate.",
+      "At a sufficiently high , the reaction velocity reaches the Vmax observed in the absence of inhibitor, that is, Vmax is unchanged.",
+      "Effect on Km: A competitive inhibitor increases the apparent Km for a given substrate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

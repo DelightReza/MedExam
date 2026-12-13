@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2256",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are true about randomized control trial except?",
+  "options": [
+    "Baseline characteristics of intervention and control groups must be similar",
+    "Investigator bias can be minimized by double blinding",
+    "The sample size depends on the hypothesis tested",
+    "Drop outs should be excluded from the analysis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Based on Intention to Treat analysis, the drop outs should also be included in the analysis to prevent an error in the result Ref : Park's Textbook of Preventive medicine",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Based on Intention to Treat analysis, the drop outs should also be included in the analysis to prevent an error in the result Ref : Park's Textbook of Preventive medicine"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

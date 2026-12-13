@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2570",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True statement about 'instantaneous mean vector' a) Equal & same as mean QRS vectorb) It is drawn through the centre of vector in a direction from base toward apexc) Summated vector of generated potential at particular instant caused by inflowing septal depolarizationd) When a vector is exactly horizontal and directed toward the person's left side, the vector is said to extend in the direction of 0 degrees",
+  "options": [
+    "abc",
+    "acd",
+    "bcd",
+    "bd"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In a normal heart, the current flows from the base towards apex. So the vector is pointed towards the apex at an angle of +59o. The angle is calculated from a vector running horizontally towards left, which is 0o. Instantaneous mean vector is the summated vector of general potential at a given instant due to septal depolarization.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "In a normal heart, the current flows from the base towards apex.",
+      "So the vector is pointed towards the apex at an angle of +59o.",
+      "The angle is calculated from a vector running horizontally towards left, which is 0o."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

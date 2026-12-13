@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2696",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Shine dalgarno sequence in prokaryotes is associated with which of the following?",
+  "options": [
+    "Transcription",
+    "Translation",
+    "Replication",
+    "Translocation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Shine dalgarno sequence is a ribosomal binding site in the mRNA generally located 8 base pairs upstream of the sta codon AUG. This sequence helps in recruiting the ribosome to the mRNA to initiate protein synthesis by aligning it with the sta codon. Thus this sequence is needed in initation stage of translation. Mutations in the Shine-Dalgarno sequence can reduce translation. There is a complementary sequence called anti-Shine-Dalgarno sequence located at the 3' end of the 16S rRNA in the ribosome. The eukaryotic equivalent of the Shine-Dalgarno sequence is called the Kozak sequence. Ref: Textbook of Biochemistry By D M Vasudevan, 3rd Edition, Page 357",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Shine dalgarno sequence is a ribosomal binding site in the mRNA generally located 8 base pairs upstream of the sta codon AUG.",
+      "This sequence helps in recruiting the ribosome to the mRNA to initiate protein synthesis by aligning it with the sta codon.",
+      "Thus this sequence is needed in initation stage of translation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

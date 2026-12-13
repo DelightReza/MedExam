@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0246",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 7-year-old boy has severe microcytic anemia due to beta-thalassemia major (homozygous). He requires frequent blood transfusions (once every 6 weeks) to prevent the skeletal and developmental complications of thalassemia. Which of the following medications is also indicated in the treatment of patients requiring frequent blood transfusions?",
+  "options": [
+    "oral calcium supplements",
+    "fresh frozen plasma (FFP)",
+    "desferrioxamine",
+    "penicillamine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Iron chelation with desferrioxamine will reduce the toxicity from iron overload if given regularly in high doses. The most lethal toxicity of iron overload is iron infiltration of the myocardium, with resultant dysfunction and death. Penicillamine has no role in the treatment of thalassemia patients requiring frequent transfusions. As well FFP, and cryoprecipitate are not indicated in the management of patients with thalassemia as there are no defects in thrombosis or coagulation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Iron chelation with desferrioxamine will reduce the toxicity from iron overload if given regularly in high doses.",
+      "The most lethal toxicity of iron overload is iron infiltration of the myocardium, with resultant dysfunction and death.",
+      "Penicillamine has no role in the treatment of thalassemia patients requiring frequent transfusions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

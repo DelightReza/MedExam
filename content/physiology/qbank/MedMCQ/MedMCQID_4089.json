@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4089",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "special_senses",
+  "topicName": "Special Senses",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which substance is most likely to increase in the rods of the retina when the light is turned on?",
+  "options": [
+    "Cyclic adenosine monophosphate (cAMP)",
+    "Cyclic guanosine monophosphate (cGMP)",
+    "Metarhodopsin II",
+    "Rhodopsin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Photons activate rhodopsin to become metarhodopsin II in the rods of the retina, which means that exposure to light decreases the concentration of rhodopsin and increases the concentration of metarhodopsin II, also called activated rhodopsin. Metarhodopsin II leads to a decrease in cGMP through a series of biochemical reactions cAMP levels are unchanged. Vitamin A levels are not likely to change with exposure to light",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Special Senses",
+    "keyPoints": [
+      "Metarhodopsin II leads to a decrease in cGMP through a series of biochemical reactions cAMP levels are unchanged.",
+      "Vitamin A levels are not likely to change with exposure to light"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

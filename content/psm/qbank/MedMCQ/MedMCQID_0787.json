@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0787",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Study done on a group of patients showed coefficient of variance for BP and serum creatinine to be 20%& 15% respectively. Inference is that -",
+  "options": [
+    "Variation in BP is more than in serum creatinine",
+    "Variation in serum creatinine is more than in BP",
+    "Standard deviation of BP is more than of creatinine",
+    "Standard deviation of creatinine is more than of BP"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Coefficient of variance Coefficient of variance indicates how large standard deviation is relative to mean, i.e. Coefficient of variance is a relative comparison of a standard deviation to its mean. It is expressed as percentage. CV = Standard deviation / mean x 100 For example, if the standard deviation of a sample is 8 and the sample mean is 44. The CV will be 18.2% . That means the standard deviation is 18.2% of the value of mean. Significance of coefficient of variance CV is a measure used to Compare relative variability when the mean is different in sample to be compared or in character (variables) to be compared — CV compares variability of two different characteristics (e.g., BP, Serum creatinine, height, weight etc.) in the same group of subjects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Coefficient of variance Coefficient of variance indicates how large standard deviation is relative to mean, i.e.",
+      "Coefficient of variance is a relative comparison of a standard deviation to its mean.",
+      "It is expressed as percentage."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

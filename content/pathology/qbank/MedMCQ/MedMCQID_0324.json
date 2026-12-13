@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0324",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Interleukin secreted by macrophages, stimulating lymphocytes is:",
+  "options": [
+    "IL-1",
+    "INF alpha",
+    "TNF alpha",
+    "IL-6"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Macrophages release IL-1 which stimulates the T-helper cells. The T-cells in response proliferate and release IL-2 which in turn stimulates still further T-cell proliferation and B cell proliferation and differentiation into plasma cells. Thus Macrophages release→IL-1* T-helper cells release→ IL-2*",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Macrophages release IL-1 which stimulates the T-helper cells.",
+      "The T-cells in response proliferate and release IL-2 which in turn stimulates still further T-cell proliferation and B cell proliferation and differentiation into plasma cells.",
+      "Thus Macrophages release→IL-1* T-helper cells release→ IL-2*"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

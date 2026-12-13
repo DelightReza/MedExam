@@ -2,32 +2,34 @@
   "qid": "MedMCQID_PSM_0185",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "epidemiology",
-  "topicName": "Epidemiology",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Point Prevalence is defined as-",
+  "stem": "Non immunized susceptible diphtheria contacts should receive:",
   "options": [
-    "Number of new cases at a given point of time",
-    "Number of new cases in a given year",
-    "Number of total cases in a given year",
-    "Number of total cases at a given point of time"
+    "Erythromycin",
+    "Penicillin and diphtheria antitoxin",
+    "Penicillin, diphtheria antitoxin and DPT vaccine",
+    "No treatment is required"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Number of total cases at a given point of time * Prevalence refers specifically to all current cases (old and new) existing at a given point in time or over a period of time in a given population.* Prevalence is of two types: (i) Point prevalence, and (ii) Period prevalencei) Point prevalence# Point prevalence is defined as the number of all current cases (old and new) of a disease at one point of time, in relation to a defined population.Point prevalence =No.",
+  "explanationSummary": "Non immunized contacts should receive prophylactic penicillin or erythromycin. They should also be given 1000 to 2000 units of antitoxin and actively immunized against diphtheria. Ref: Park 21st edition, page 151.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Epidemiology",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Number of total cases at a given point of time"
+      "Non immunized contacts should receive prophylactic penicillin or erythromycin.",
+      "They should also be given 1000 to 2000 units of antitoxin and actively immunized against diphtheria.",
+      "Ref: Park 21st edition, page 151."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5527",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetics",
+  "topicName": "Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A newly described neurologic disorder is found to affect multiple family members in three generations that were available for study. In the first generation, two sisters and one brother were affected. In the second generation, all of the children of the first-generation sisters were affected, but none of the descendants of the first-generation son. In the third generation, all of the children of the affected second-generation women were affected, but none of the descendants of the second generation men. The mode of inheritance exemplified here is",
+  "options": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "Mitochondrial",
+    "X-linked dominant"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In mitochondrial inheritance, inheritance is entirely maternal in transmission. Affected males do not transmit the trait to any of their children, and affected females transmit the trait to all of their children. Abnormalities of mitochondrial inheritance typically involve genes that code for enzymes of oxidative phosphorylation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetics",
+    "keyPoints": [
+      "In mitochondrial inheritance, inheritance is entirely maternal in transmission.",
+      "Affected males do not transmit the trait to any of their children, and affected females transmit the trait to all of their children.",
+      "Abnormalities of mitochondrial inheritance typically involve genes that code for enzymes of oxidative phosphorylation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

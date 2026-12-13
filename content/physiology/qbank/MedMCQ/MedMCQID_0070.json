@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PHYSIOLOGY_0070",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "endocrinology",
-  "topicName": "Endocrinology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "1-a hydroxylation in Vitamin-D metabolism takes place in",
+  "stem": "Which of the following is freely filtered by kidney across glomerular capillariesa) Albumin (across glomerular capillaries)b) Globulinc) Creatinined) HCO3 e) Glucose",
   "options": [
-    "Skin",
-    "Liver",
-    "Kidney",
-    "Blood"
+    "cde",
+    "acd",
+    "bde",
+    "ade"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Vitamin D is a fat-soluble vitamin molecule found in fish liver oils, and also produced in the skin when subjected to ultraviolet rays from sunlight. The main function of the vitamin is to increase the utilization of calcium and phosphorus in bones and teeth. A mixture of several forms of vitamin D: Vitamin D3 is synthesized in the skin upon exposure to ultraviolet light; in contrast, vitamin D2 is obtained only from the diet. Both vitamins D2 and D3 are metabolized to 25-hydroxyvitamin D in the liver, and then to the active 1,25 dihydroxy form in the kidney. Vitamin D has a major role in the intestinal absorption of calcium, bone calcium balance and renal excretion of calcium.Ref: Ganong&;s review of medical physiology;24th edition; page no-379",
+  "explanationSummary": "Freely filterable substances by glomerulus - Water - Na+ - Cl- - HCO3- - Inulin - Glucose - Creatinine - Free Calcium or phosphate",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Endocrinology",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Vitamin D is a fat-soluble vitamin molecule found in fish liver oils, and also produced in the skin when subjected to ultraviolet rays from sunlight.",
-      "The main function of the vitamin is to increase the utilization of calcium and phosphorus in bones and teeth.",
-      "A mixture of several forms of vitamin D: Vitamin D3 is synthesized in the skin upon exposure to ultraviolet light; in contrast, vitamin D2 is obtained only from the diet."
+      "Freely filterable substances by glomerulus - Water - Na+ - Cl- - HCO3- - Inulin - Glucose - Creatinine - Free Calcium or phosphate"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -2,35 +2,32 @@
   "qid": "MedMCQID_RADIOLOGY_0145",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "cardiovascular_system",
-  "topicName": "Cardiovascular system",
+  "topicId": "musculoskeletal_radiology",
+  "topicName": "Musculoskeletal Radiology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "What is the MOST common radiographic manifestation of acute papillary muscle rupture?",
+  "stem": "What is the abnormality shown in this shoulder Radiograph?",
   "options": [
-    "Pulmonary edema",
-    "Left atrial enlargement",
-    "Left ventricular enlargement",
-    "Pericardial effusion"
+    "Anterior Dislocation Of Shoulder",
+    "Posterior Dislocation Of Shoulder",
+    "Chondrosarcoma",
+    "Simple Bone cyst"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The papillary muscles are connected to the mitral valve leaflets by the chordae tendinae. When there is rupture of the chordae tendinae or the papillary muscle itself, the mitral valve is unable to function properly, resulting in mitral regurgitation. Because this is an acute process, accommodation does not occur, resulting in acute pulmonary edema. Edema predominantly affecting the right upper lobe can be seen if the jet of regurgitant blood is directed into the right superior pulmonary vein, which drains the right upper lobe. The left atrium will enlarge over time in the setting of mitral valve regurgitation due to the increased volume of blood that is directed into the left atrium during systole. However, this change occurs over time and will not be seen in the setting of acute papillary muscle rupture.",
+  "explanationSummary": "Electric Bulb/Light Bulb Appearance on Shoulder Radiograph Is suggestive of posterior Dislocation of Shoulder.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cardiovascular system",
+    "title": "Musculoskeletal Radiology",
     "keyPoints": [
-      "The papillary muscles are connected to the mitral valve leaflets by the chordae tendinae.",
-      "When there is rupture of the chordae tendinae or the papillary muscle itself, the mitral valve is unable to function properly, resulting in mitral regurgitation.",
-      "Because this is an acute process, accommodation does not occur, resulting in acute pulmonary edema."
+      "Electric Bulb/Light Bulb Appearance on Shoulder Radiograph Is suggestive of posterior Dislocation of Shoulder."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

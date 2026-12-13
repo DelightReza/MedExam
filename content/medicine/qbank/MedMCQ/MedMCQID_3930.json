@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3930",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A client comes into the ER after hitting his head in an MVA. He’s alert and oriented. Which of the following nursing interventions should be done first?",
+  "options": [
+    "Assess full ROM to determine extent of injuries",
+    "Call for an immediate chest x-ray",
+    "Immobilize the client’s head and neck",
+    "Open the airway with the head-tilt-chin-lift maneuver"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "All clients with a head injury are treated as if a cervical spine injury is present until x-rays confirm their absence. The airway doesn’t need to be opened since the client appears alert and not in respiratory distress. Option A: ROM would be contraindicated at this time. Option B: There is no indication that the client needs a chest x-ray. Option D: In addition, the head-tilt-chin-lift manoeuvre wouldn’t be used until the cervical spine injury is ruled out.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "All clients with a head injury are treated as if a cervical spine injury is present until x-rays confirm their absence.",
+      "The airway doesn’t need to be opened since the client appears alert and not in respiratory distress.",
+      "Option A: ROM would be contraindicated at this time."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4113",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "95% of confidence limit exist between -",
+  "options": [
+    "+- 1. S.D.",
+    "+-2 S.D.",
+    "+-3 S.D",
+    "+- 4 S.D."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "+- 2 SD 1 SD --> Coveres 68% of area (68% confidence limit) 2 SD --4 Coveres 95% of area (95% confidence limit) 3 SD --> Coveres 99.7% of area (99.7% confidence limit)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "+- 2 SD 1 SD --> Coveres 68% of area (68% confidence limit) 2 SD --4 Coveres 95% of area (95% confidence limit) 3 SD --> Coveres 99.7% of area (99.7% confidence limit)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

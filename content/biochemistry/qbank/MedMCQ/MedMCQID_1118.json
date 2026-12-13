@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1118",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "One of the following mutation is potentially lethal",
+  "options": [
+    "Substitution of adenine for cytosine",
+    "Substitution of methylcytosine for cytosine",
+    "Substitution of guanine for cytosine",
+    "Insertion of one base"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Insertion of one base causes frame shift mutation. This result in production of garbled protein (protein with completely different AA sequence). So, this can be lethal.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Insertion of one base causes frame shift mutation.",
+      "This result in production of garbled protein (protein with completely different AA sequence)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

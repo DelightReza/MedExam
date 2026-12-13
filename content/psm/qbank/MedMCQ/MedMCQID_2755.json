@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_2755",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "sensitivity_specificity_ppv_npv",
+  "topicName": "Sensitivity, Specificity, PPV, NPV",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Taking diabetes as our example,if the cut-off point for blood glucose is lowered to detect Diabetes (say less than 120 mg per cent):",
+  "options": [
+    "Sensitivity of the test is increased",
+    "Specificity of the test is increased",
+    "Predictive accuracy of the test is decreased",
+    "None of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The sensitivity of the test is increased as we lower the cut off. The no. of False Positives will also increase. This Increase in sensitivity occurs at Expense of Specificity. i.e Specificity will decrease ( As sensitivity and specificity are inversely related to each other.so if Sensitivity Increases ---> Specificity Decreases and Vice Versa) Extra edge: - As test's false negative value increases, sensitivity decreases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sensitivity, Specificity, PPV, NPV",
+    "keyPoints": [
+      "The sensitivity of the test is increased as we lower the cut off.",
+      "of False Positives will also increase.",
+      "This Increase in sensitivity occurs at Expense of Specificity."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

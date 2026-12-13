@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0157",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "neoplasia",
-  "topicName": "Neoplasia",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "A clinical study involves patients diagnosed with carcinoma whose tumor stage is T4N1M1. The patients' survival rate 5 years from the time of diagnosis is less than 50%, regardless of therapy. Which of the following clinical findings is most likely to be characteristic of this group of patients?",
+  "stem": "All the following malignancies are associated with HIV, except-",
   "options": [
-    "Cachexia",
-    "Cardiac murmur",
-    "Icterus",
-    "Loss of sensation"
+    "Kaposi's Ca.",
+    "Non Hodgkin's lymphoma",
+    "Astrocytoma",
+    "Gastric adeno Ca."
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Cachexia is a common finding in advanced cancers, and weight loss without dieting in an adult is a \"red flag\" for malignancy. The exact cause for this is unknown, but increases in circulating factors such as tumor necrosis factor (TNF) may play a role. Cardiac murmurs may occur in the development of nonbacterial thrombotic endocarditis, a feature of a hypercoagulable state that may occur with advanced malignancies. Icterus is most likely to occur when there is obstruction of the biliary tract by a mass (e.g., as in pancreatic cancer), but metastases are unlikely to cause such an obstruction. Neurologic abnormalities may occur in local tumor growth impinging on nerves, but dull constant pain is the most likely abnormality in malignant neoplasms that invade nerves. Metastases to the spleen are uncommon.",
+  "explanationSummary": "Astrocytoma Neoplastic disease in AIDS o Kaposi sarcoma (most common tumor) o Non Hodgkin lymphoma Immunoblastic lymphoma (most common lymphoma) Primary CNS lymphoma (associated with EBV) Burkitt's lymphoma Other less common neoplasm are Hodgkin's disease Leukemia Cervical Ca Brain tumor Testicular Ca Multiple myeloma Melanoma Lung Ca Anal Ca Oral Ca o Not sure about option",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Neoplasia",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Cachexia is a common finding in advanced cancers, and weight loss without dieting in an adult is a \"red flag\" for malignancy.",
-      "The exact cause for this is unknown, but increases in circulating factors such as tumor necrosis factor (TNF) may play a role.",
-      "Cardiac murmurs may occur in the development of nonbacterial thrombotic endocarditis, a feature of a hypercoagulable state that may occur with advanced malignancies."
+      "Key answer: Astrocytoma"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

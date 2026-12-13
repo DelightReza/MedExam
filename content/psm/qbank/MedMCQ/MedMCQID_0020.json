@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PSM_0020",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All the statements are true about standardization, except",
+  "stem": "If the distribution of intra-ocular pressure (IOP) seen in 100 glaucoma patients has an average 30 mm with a SD of 1.0, what is the lower limit of the average IOP that can be expected 95% of times?",
   "options": [
-    "Standardization allows comparison to be made between two different populations",
-    "The national population is always taken as the standard population",
-    "For direct standardization age specific rates of the study population are applied to that of the standard population",
-    "For indirect standardization age specific rates of the standard population are applied to the study population"
+    "26",
+    "28",
+    "32",
+    "259"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Standard population: Is a population where numbers in each age and sex group are known Two frequently used standard populations are: Segi world population European standard population Choice of standard population is arbitrary: Available standard populations may be used Standard population may also be created using 2 populations The national population need not always be taken as the standard population Is commonly used in occupational studies: Comparison of mortality in an industry and general population Can be used for occurrence of disease (rather than death)",
+  "explanationSummary": "In the given question, Mean (μ) = 30 mm and SD (σ) = 1.0 mm Thus, 95% values are contained in the range of Mean ± 2 SD (µ ± 2σ) or 30 ± 2 (1) So, 95% values are contained in the range 30 – 2 mm and 30 + 2 mm OR between 28 and 30 mm.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: The national population is always taken as the standard population"
+      "Key answer: 28"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

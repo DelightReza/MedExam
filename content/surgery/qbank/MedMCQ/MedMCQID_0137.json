@@ -2,38 +2,37 @@
   "qid": "MedMCQID_SURGERY_0137",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "testis_and_scrotum",
-  "topicName": "Testis and scrotum",
+  "topicId": "thyroid",
+  "topicName": "Thyroid",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following statement is false about hydrocele?",
+  "stem": "A young lady with symptoms of hypehyroidism with elevated T4 and TSH levels. On examination, patient was not experiencing Tachycardia or excessive sweating.Fuher examination reveals bitemporal hemianopia. Next step of management",
   "options": [
-    "Arises due to patent processus vaginalis",
-    "Wait for 5 years for spontaneous closure of congenital hydrocele",
-    "Lord's plication of sac for small hydrocele",
-    "Jaboulay's eversion of sac for medium hydrocele"
+    "Sta beta blockers immediately",
+    "Conservative management sufficient",
+    "Sta antithyroid drugs and wait for symptoms to resolve.",
+    "Sta antithyroid drugs and do urgent MRI"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Treatment of Hydrocele Congenital Hydrocele: Usually spontaneous obliteration by 2 years age. If persists then Herniotomy. Treatment of Vaginal Hydrocele 1. Small hydrocele: Lord's procedure (Plication of sac)Q 2. Medium hydrocele: Jaboulay's procedure (Eversion of sac)Q 3. Large hydrocele: Excision of sacQ",
+  "explanationSummary": "Hypehyroidism with elevated levels of T4 and TSH levels and bitemporal hemianopia is highly suggestive of TSH secreting adenoma. Urgent MRI should be done to confirm the diagnosis of TSH secreting pituitary adenoma along with antithyroid drugs. Thyrotropin-secreting pituitary tumors (TSH-omas) are a rare cause of hypehyroidism and account for less than 1% of all pituitary adenomas. - Origin - anterior pituitary- MC cause of hyper pituitarism - Pituitary adenoma C/F Functional (Secreting) Non-Functional (Non-Secreting)Early Presentation due to physiologic Delayed presentation (Big enough toeffect cause neurological deficit) | Bitemporal Hemianopia Seen on 3rd / 4th Decade- M = F- MC type of pituitary adenoma is Prolactinoma IOC for diagnosis - MRIOther work-up done Full Endocrinologic ProfileFormal visual field testing TreatmentBromocripti…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Testis and scrotum",
+    "title": "Thyroid",
     "keyPoints": [
-      "Treatment of Hydrocele Congenital Hydrocele: Usually spontaneous obliteration by 2 years age.",
-      "If persists then Herniotomy.",
-      "Treatment of Vaginal Hydrocele 1."
+      "Hypehyroidism with elevated levels of T4 and TSH levels and bitemporal hemianopia is highly suggestive of TSH secreting adenoma.",
+      "Urgent MRI should be done to confirm the diagnosis of TSH secreting pituitary adenoma along with antithyroid drugs.",
+      "Thyrotropin-secreting pituitary tumors (TSH-omas) are a rare cause of hypehyroidism and account for less than 1% of all pituitary adenomas."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

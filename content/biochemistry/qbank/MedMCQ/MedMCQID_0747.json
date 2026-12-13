@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0747",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person with type 1 diabetes ran out of her prescription insulin and has not been able to inject insulin for the past 3 days. An overproduction of which of the following could cause a metabolic acidosis?",
+  "options": [
+    "Hb",
+    "Ketone bodies",
+    "HCl",
+    "Bicarbonate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ketone bodies are weak acids. In diabetic ketoacidosis, the liver produces ketone bodies, which will reduce the brain's dependency on glucose as its sole energy source. This is due to the lack of insulin and the liver switching to starvation mode owing to the constant signaling by glucagon. Hb in the red blood cells and bicarbonate, both in the red blood cells and the plasma, are two of the body's major buffers, and their overproduction would not lead to an acidosis. HCl overproduction within the stomach might lead to duodenal ulcers or gastroesophageal reflux, but not to an overall metabolic acidosis, because the protons do not find their way into the circulation. A loss of chloride, if severe enough, could produce a metabolic alkalosis, but not an acidosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "Ketone bodies are weak acids.",
+      "In diabetic ketoacidosis, the liver produces ketone bodies, which will reduce the brain's dependency on glucose as its sole energy source.",
+      "This is due to the lack of insulin and the liver switching to starvation mode owing to the constant signaling by glucagon."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

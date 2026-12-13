@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2476",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycolysis",
+  "topicName": "Glycolysis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A genetic disorder renders fructose 1,6 bisphosphatase in liver less sensitive to regulation by fructose 2,6- bisphosphate. All of the following metabolic changes occur EXCEPT:",
+  "options": [
+    "Level of fructose 1,6 bisphosphate is higher than normal",
+    "Level of fructose 1,6 bisphosphate is lower than normal",
+    "Less Pyruvate formed",
+    "Less ATP formed"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Note that question is asking about the wrong statement. as shown in flow cha below, The level of fructose 1,6 bisphosphate is lower than normal not higher in case of mutation. so option a is wrong. Explanation: Normally Fructose 2, 6 bisphosphate is the inhibitor of Fructose 1,6 bisphosphatase (an enzyme of gluconeogenesis). So, it decreases the activity of Fructose 1,6 bisphosphatase. Thus increases the rate of glycolysis. BUT now due to mutation, activity of Fructose 1,6 bisphosphatase is not decreased. So, Fructose 1,6 bisphosphatase will increase. So its substrate (Fructose 1, 6 bisphosphate ) is decreased. This is committed molecule of glycolysis. So glycolysis decreases. Therefore, ATP & Pyruvate decreases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycolysis",
+    "keyPoints": [
+      "Note that question is asking about the wrong statement.",
+      "as shown in flow cha below, The level of fructose 1,6 bisphosphate is lower than normal not higher in case of mutation.",
+      "Explanation: Normally Fructose 2, 6 bisphosphate is the inhibitor of Fructose 1,6 bisphosphatase (an enzyme of gluconeogenesis)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_2447",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 55-year-old woman with metastatic lung cancer presents with dyspnea and pedal edema. On examination, the JVP is at 10 cm, with a negative Kussmaul sign. The heart sounds are diminished and the lungs have bibasilar crackles. The ECG shows QRS complexes of variable height.For the above patient with shortness of breath and peripheral edema, select the most likely diagnosis.",
+  "options": [
+    "cardiac tamponade",
+    "constrictive pericarditis",
+    "restrictive cardiomyopathy",
+    "right ventricle myocardial infarction (RVMI)"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Electrical alternans (a beat-to-beat alternation in one or more component of the ECG signal) can occur in pericardial effusion and numerous other conditions. Total electrical alternans (P-QRS-T) and sinus tachycardia is relatively specific for pericardial effusion (often with tamponade).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "Electrical alternans (a beat-to-beat alternation in one or more component of the ECG signal) can occur in pericardial effusion and numerous other conditions.",
+      "Total electrical alternans (P-QRS-T) and sinus tachycardia is relatively specific for pericardial effusion (often with tamponade)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

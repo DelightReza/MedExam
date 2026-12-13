@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0087",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
@@ -13,21 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 56 years old patient came to casualty with history of massive hemoptysis. His routine investigations and chest X-ray was normal. Which of the following is not done to prevent hemoptysis?",
+  "stem": "An intubated patient with eye opening to pain with abnormal flexion. What is the GCS score?",
   "options": [
-    "Bronchial aery embolization",
-    "Pulmonary aery embolization",
-    "Bronchoscopic laser cauterization",
-    "Lobectomy of the affected segment"
+    "E2VNTM3",
+    "E2VTM3",
+    "E2V1M3",
+    "E2VTM4"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Lobectomy of the affected segmentAll of the given options are used for control of hemoptysis in the following order: Bronchoscopic laser cauterization +Bronchial aery embolization + Pulmonary aery embolization + Lobectomy of the affected segment.\"Large-volume hemoptysis, referred to as massive hemoptysis, is variobly defined as hemoptysis of >200-600 mL in 24h. Massive hemoptysis should be considered a medical emergency.",
+  "explanationSummary": "Revised Glasgow Coma Scale 2014 Revised GCS (2014) Eye Opening Verbal Response Best Motor Response(M) Spontaneous 4 Oriented 5 Obeying commands 6 To speech 3 Confused 4 Localizing 5 To pressure 2 Words 3 Normal flexion(withdraw) 4 None 1 Sounds 2 Abnormal flexion 3 None 1 Extension 2 None 1 GCS specifically recommends avoiding sternal rubs as it causes bruising & responses can be difficult to interpret. They also do not recommend routine use of retromandibular pressure.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Massive hemoptysis should be considered a medical emergency."
+      "They also do not recommend routine use of retromandibular pressure."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

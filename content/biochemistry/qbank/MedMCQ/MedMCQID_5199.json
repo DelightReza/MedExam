@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5199",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True about Polymerase Chain Reaction are all except-",
+  "options": [
+    "Thermostable enzyme",
+    "DNA denaturation, followed by annealing",
+    "Specific primers are required",
+    "Thermolabile enzymes"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Thermolab lie enzymes* Polymerase Chain Reaction is invitro amplification of a desired fragment of DNA* Specific amplification of a desired fragment of DNA is possible only because this process uses specific primers which are complementary to flanking sequences of the desired fragment.* It involves three steps in every cycle# Denaturation at 94 or 95degC# Annealing at (Tm - 5)degC# Elongation at 72degC* This way if Polymerase Chain Reaction is allowed to go through n number of cycles, by the end we get 2n products. Hence it is a sensitive technique.* Hence it involves DNA denaturation followed by annealing.* As the DNA polymerase that is used in this process should be capable of withstanding repeated cycles of 94 or 95degC, the enzyme should be thermostable.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "Key answer: Thermolabile enzymes"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1767",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "respiration",
+  "topicName": "Respiration",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 68-year-old man has had worsening dyspnea and orthopnea for the past 3 years with increased production of frothy sputum. On examination, crackles are auscultated at lung bases. A chest radiograph shows bilateral interstitial infiltrates, distinct Kerley B lines, and a prominent left heart border. Laboratory studies show Na+, 135 mmol/L; K+, 3.8 mmol/L; Cl-, 99 mmol/L; CO2, 25 mmol/L; glucose, 76 mg/ dL; creatinine, 1.5 mg/dL; and urea nitrogen, 30 mg/dL. Fractional excretion of sodium is less than 1%. Plasma renin, aldosterone, and antidiuretic hormone levels all are increased. B-type natriuretic peptide (BNP) is 200 pg/mL (normal <100 pg/mL). Which of the following pathologic findings is this man most likely to have?",
+  "options": [
+    "Aldosteronoma",
+    "Bilateral adrenal atrophy",
+    "Chronic glomerulonephritis",
+    "Ischemic heart disease"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "He has left-sided heart failure with pulmonary edema and congestion. His reduced cardiac output leads to diminished renal blood flow that stimulates the renin-angiotensin mechanism to retain salt and water to increase plasma volume. He has prerenal azotemia with a high BUN-to-creatinine ratio and low fractional excretion of sodium. The other options do not explain his pulmonary edema. An aldosterone- secreting adrenal adenoma (Conn syndrome) would increase aldosterone, but decrease the plasma renin. In chronic adrenal failure (Addison disease), there should be hyperkalemia and hypoglycemia accompanying hyponatremia. Chronic glomerulonephritis with chronic renal failure would be associated with a BUN-to-creatinine ratio around 10:1.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiration",
+    "keyPoints": [
+      "He has left-sided heart failure with pulmonary edema and congestion.",
+      "His reduced cardiac output leads to diminished renal blood flow that stimulates the renin-angiotensin mechanism to retain salt and water to increase plasma volume.",
+      "He has prerenal azotemia with a high BUN-to-creatinine ratio and low fractional excretion of sodium."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

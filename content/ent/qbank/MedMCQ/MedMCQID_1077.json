@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ENT_1077",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ear",
+  "topicName": "Ear",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 38-year-old gentleman reports of decreased hearing in the right ear for the last 2 years. On testing with a 512-Hz tuning fork, the Rinne's test (without masking) is negative on the right ear and positive on the left ear. With the Weber's test the tone is perceived louder in the left ear. The patient most likely has:",
+  "options": [
+    "Right conductive hearing loss",
+    "Right sensorineural hearing loss",
+    "Left sensorineural hearing loss",
+    "Left conductive hearing loss"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Negative Rinne on the right means bone conduction better than air conduction, meaning thereby conductive deafness. But this test has been done without masking the left ear which is normal in this case. Response to bone conduction could be from the left ear. Thus right ear suffers from sensorineural deafness. Rinne's test in this case is \"false negative\".",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ear",
+    "keyPoints": [
+      "Negative Rinne on the right means bone conduction better than air conduction, meaning thereby conductive deafness.",
+      "But this test has been done without masking the left ear which is normal in this case.",
+      "Response to bone conduction could be from the left ear."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

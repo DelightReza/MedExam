@@ -2,35 +2,36 @@
   "qid": "MedMCQID_PATHOLOGY_0089",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Biopsy from an eight-year-old child with leg swelling showed smallround blue tumor cells consistent with diagnosis of Ewing's sarcoma. What will be the best method to detect translocation t(ll;22) in this malignancy?",
+  "stem": "Which of the following is activated by intrinsic or extrinsic pathway's?",
   "options": [
-    "Conventional karyotyping",
-    "Next generation sequencing",
-    "FISH",
-    "PCR"
+    "Necroptosis",
+    "Apoptosis",
+    "Necrosis",
+    "Pyroptosis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "FISHFISH is a molecular cytogenetic technique that uses fluorescent probes that bind to only those pas of the chromosome with a high degree of sequence complementarity.",
+  "explanationSummary": "Apoptosis results from the activation of enzymes called caspases (so named because they are cysteine proteases that cleave proteins after aspaic residues). Two distinct pathways converge on caspase activation: the mitochondrial pathway (Intrinsic pathway) and the death receptor pathway( Extrinsic Pathway).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "FISHFISH is a molecular cytogenetic technique that uses fluorescent probes that bind to only those pas of the chromosome with a high degree of sequence complementarity."
+      "Apoptosis results from the activation of enzymes called caspases (so named because they are cysteine proteases that cleave proteins after aspaic residues).",
+      "Two distinct pathways converge on caspase activation: the mitochondrial pathway (Intrinsic pathway) and the death receptor pathway( Extrinsic Pathway)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

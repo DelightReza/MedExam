@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5494",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system_kidney_bladder_acid_base_balanc",
+  "topicName": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If a substance \"X\" has more renal clearance than the GFR, it means:",
+  "options": [
+    "\"X\" is only being reabsorbed by the tubules",
+    "\"X\" is being secreted by the tubules",
+    "\"X\" is being secreted as well as reabsorbed by the tubules",
+    "\"X\" is neither secreted nor reabsorbed"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "For the given substance \"X\": > GFR {That is, clearance of \"X\" is greater than GFR.} It means, urinary excretion of the substance (Ux x V) is greater than the total filtration of the substance (Px x GFR). So the substance must have been secreted by the tubules. Option B is correct. If is greater than , it means the amount of total filtered substance is greater than its urinary excretion. In that case, the substance is being reabsorbed from the tubules. Option C: If a substance is being reabsorbed as well as secreted (for instance, K+), and if the amount of its secretion is greater than its reabsorption, there would be net secretion of the substance. And, its renal clearance would be greater than GFR. Hence, this option could have qualified as a correct statement.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System (Kidney, Bladder) Acid-Base Balance",
+    "keyPoints": [
+      "So the substance must have been secreted by the tubules.",
+      "If is greater than , it means the amount of total filtered substance is greater than its urinary excretion.",
+      "In that case, the substance is being reabsorbed from the tubules."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

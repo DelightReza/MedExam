@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_4367",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An anesthetized patient is mechanically ventilated at her normal tidal volume but at twice her normal frequency. When mechanical ventilation is stopped, the patient fails to breathe spontaneously for 1 minute. This temporary cessation of breathing occurs because",
+  "options": [
+    "The elevated aerial oxygen tension (Pao2) reduced peripheral chemoreceptor activity",
+    "The elevated (Pao2) reduced central chemoreceptor activity",
+    "Low levels of nitrogen are known to inhibit ventilation",
+    "The lowered carbon dioxide tension (Pao2) reduced central chemoreceptor activity"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The apnea observed in this patient following her removal from the ventilator resulted from a lowered cerebrospinal fluid carbon dioxide tension (PCO2), which, in turn, reduced central chemoreceptor activity. Doubling the frequency of breathing while maintaining the tidal volume doubles alveolar ventilation, according to the formula:VA = (V T - VD) f,where VA is the alveolar ventilation per minute, VT is the tidal volume, VD is the volume of the dead space, and f is the frequency of breathing.Increasing alveolar ventilation increases the aerial oxygen tension (Pao2) and lowers the aerial and cerebrospinal fluid PCO2. It is the low cerebrospinal fluid PCO2 and the concomitant alkalosis in the cerebrospinal fluid that is responsible for the apnea observed after periods of hyperventilation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "It is the low cerebrospinal fluid PCO2 and the concomitant alkalosis in the cerebrospinal fluid that is responsible for the apnea observed after periods of hyperventilation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

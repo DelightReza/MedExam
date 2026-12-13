@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_5383",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are true about Chi-Square test except",
+  "options": [
+    "It is a 'non-parametric test' of significance",
+    "It is used to 'test significance of association between 2 or more qualitative characteristics'",
+    "Sample must be randomly selected",
+    "Lowest expected frequency should be less than 5"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Chi-Square test: It is a 'non-parametric test' of significance. It is used to 'test significance of association between 2 or more qualitative characteristics'. Sample must be randomly selected. Lowest expected frequency should be more than 5. The Fisher exact test tends to be employed instead of<a href=\" test</a> when sample sizes are small.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "Chi-Square test: It is a 'non-parametric test' of significance.",
+      "It is used to 'test significance of association between 2 or more qualitative characteristics'.",
+      "Sample must be randomly selected."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

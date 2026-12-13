@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4153",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Calcium is pumped back into sarcoplasmic reticulum by",
+  "options": [
+    "SERCA",
+    "Sodium pump",
+    "Rinotidine receptor",
+    "None"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Depolarization of the T tubule membrane activates the sarcoplasmic reticulum dihydropyridine receptors (DHPR), named for the drug dihydropyridine, which blocks them. DHPR are voltage-gated Ca2+ channels in the T tubule membrane. In cardiac muscle, influx of Ca2+ these channels triggers the release of Ca2+ stored in the sarcoplasmic reticulum (calcium-induced calcium release) by activating the ryanodine receptor (RyR). The RyR is named after the plant alkaloid ryanodine that was used in its discovery. It is a ligand-gated Ca2+ channel with Ca2+ as its natural ligand. In skeletal muscle, Ca2+ entry from the extracellular fluid (ECF) by this route is not required for Ca2+ release. Instead, the DHPR that serves as the voltage sensor unlocks release of Ca2+ from the nearby sarcoplasmic reticulum physical interaction with the RyR.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General physiology",
+    "keyPoints": [
+      "Depolarization of the T tubule membrane activates the sarcoplasmic reticulum dihydropyridine receptors (DHPR), named for the drug dihydropyridine, which blocks them.",
+      "DHPR are voltage-gated Ca2+ channels in the T tubule membrane.",
+      "In cardiac muscle, influx of Ca2+ these channels triggers the release of Ca2+ stored in the sarcoplasmic reticulum (calcium-induced calcium release) by activating the ryanodine receptor (RyR)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

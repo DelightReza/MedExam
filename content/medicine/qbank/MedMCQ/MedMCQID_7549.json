@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7549",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70-year-old man with a history of coronary artery disease presents to the emergency department with 2 hours of substernal chest pressure, diaphoresis, and nausea. He reports difficulty \"catching his breath.\" An electrocardiogram shows septal T-wave inversion. The patient is given 325 mg aspirin and sublingual nitroglycerin while awaiting the results of his blood work. His troponin I is 0.65 ng/mL (normal <0.04 ng/mL). The physician in the emergency department starts the patient on low-molecular-weight heparin. His pain is 3/10. Blood pressure is currently 154/78 and heart rate is 72. You are asked to assume care of this patient. What is the best next step in management?",
+  "options": [
+    "Arrange for emergent cardiac catheterization",
+    "Begin intravenous thrombolytic therapy",
+    "Admit the patient to a monitored cardiac bed and repeat cardiac enzymes and ECG in 6 hours",
+    "Begin intravenous beta-blocker therapy"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The patient's history suggests acute coronary syndrome (ACS). The combination of elevated troponin and lack of ST segment elevation on ECG is most consistent with non-ST elevation myocardial infarction (NSTEMI). Initial therapy for acute coronary syndrome includes aspirin, nitroglycerin, anticoagulation, and morphine. An intravenous beta-blocker, such as metoprolol, is frequently given in the immediate management of ACS to decrease myocardial oxygen demand, limit infarct size, reduce pain, and decrease the risk of ventricular arrhythmias. Elevated blood pressure also increases myocardial oxygen demand. Given this patient's increased blood pressure and continued pain, administration of a beta-blocker is the appropriate next step in his management.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "The patient's history suggests acute coronary syndrome (ACS).",
+      "The combination of elevated troponin and lack of ST segment elevation on ECG is most consistent with non-ST elevation myocardial infarction (NSTEMI).",
+      "Initial therapy for acute coronary syndrome includes aspirin, nitroglycerin, anticoagulation, and morphine."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

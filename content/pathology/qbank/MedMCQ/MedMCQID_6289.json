@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6289",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "haematology",
+  "topicName": "Haematology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 9 year old boy with elevation in both PT and A PTT. What is the diagnosis? -",
+  "options": [
+    "Defect in extrinsic pathway",
+    "Defect in intrinsic pathway",
+    "Platelet function defect",
+    "Defect in common pathway"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "APTT is used to measure the intrinsic system factors as well as factors common to both intrinsic and extrinsic system. PT measures extrinsic system factor as well as factors in common pathway. As both are affected defect is in common pathway. Reference : Harsh Mohan textbook of pathology, 7th edition.Pg no.307,308",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Haematology",
+    "keyPoints": [
+      "APTT is used to measure the intrinsic system factors as well as factors common to both intrinsic and extrinsic system.",
+      "PT measures extrinsic system factor as well as factors in common pathway.",
+      "As both are affected defect is in common pathway."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

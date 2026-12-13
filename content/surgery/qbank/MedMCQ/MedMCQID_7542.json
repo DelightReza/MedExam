@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_7542",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "burns",
+  "topicName": "Burns",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A woman was brought to the casualty 8 hours after sustaining burns on the abdomen, both the limbs and back. What will be the amount of fluid to be used for resuscitation in the first 24 hours as per Parkland formula?",
+  "options": [
+    "2 mL/kg x %TBSA",
+    "4 mL/kg x %TBSA",
+    "8 mL/kg x %TBSA",
+    "4 mL/kg x %TBSA in first 8 hours followed by 2 mL/kg x%TBSA"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Calculation for fluid requirement Parkland Formula* It is Crystalloid based* 24 hrs. fluid requirement = 4ml x body weight (kg) x % of burned surface area* Time stas when the patient gets burned* First degree burns are not included* Maximum fluid given should be taken for 50% TBSA - to avoid fluid overload* Half of calculated fluid is given in first 8 hours and rest half of fluid is given innext 16 hours* 2nd day fluid requirement should be 40- 60% of first day fluid requirement Brooke formula* Both Crystalloid & Colloid based* Fluid requirement = 1.5 ml/kg/ %TBSA of crystalloids + 0.5 ml/kg/ %TBSA ofColloids + 2 litres of free water Galveston* It's a Pediatric formula* Fluid requirement = 500 ml/m2 of Total burned surface area + 1500 ml/m2of Total body surface area",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Burns",
+    "keyPoints": [
+      "Calculation for fluid requirement Parkland Formula* It is Crystalloid based* 24 hrs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

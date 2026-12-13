@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3237",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A genetic disorder renders fructose 1, 6–biphosphatase in liver less sensitive to regulation by fructose 2, 6–biphosphate. All of the following metabolic changes are observed in this disorder except",
+  "options": [
+    "Level of fructose 1, 6–biphosphate is higher than normal",
+    "Level of fructose 1, 6–biphosphate is lower than normal",
+    "Less pyruvate is formed",
+    "Less ATP is generated"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Level of fructose 1, 6-biphosphate is higher than normal Fructose-1, 6-bisphosphatase is inhibited by fructose-2, 6-bisphosphate. If fructose-1, 6-bisphosphatase becomes less sensitive to inhibition caused by fructose-2, 6-bisphosphate, its activity will increase and there will be increased conversion of fructose-1, 6-bisphosphate into fructose-6-phosphate (reaction catalyzed by fructose-1, 6-bisphosphatase). Thus, level of fructose-1, 6-bisphosphate will decrease. Fructose-1, 6-bisphosphatase is a regulating enzyme for gluconeogenesis, and therefore gluconeogenesis will increase. As the cycle will shift more toward gluconeogenesis, glycolysis will decrease with a resultant decrease in production of ATP and pyruvate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Level of fructose 1, 6-biphosphate is higher than normal Fructose-1, 6-bisphosphatase is inhibited by fructose-2, 6-bisphosphate.",
+      "Thus, level of fructose-1, 6-bisphosphate will decrease.",
+      "Fructose-1, 6-bisphosphatase is a regulating enzyme for gluconeogenesis, and therefore gluconeogenesis will increase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

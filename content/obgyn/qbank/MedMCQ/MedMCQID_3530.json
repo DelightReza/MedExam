@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_3530",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A pathologist is examining five placentas from five different bihs. He notes the following characteristics in the five placentas: Patient A: fused dichorionic diamniotic Patient B: dichorionic diamniotic Patient C: circumvallate placenta Patient D: monochorionic diamniotic Which of the patients unquestionably gave bih to identical twins?",
+  "options": [
+    "Patient A",
+    "Patient B",
+    "Patient C",
+    "Patient D"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Patient D is the lucky mother of identical (monozygotic) twins. The chorion forms before the amnion, so the possible combinations are monoamniotic and monochorionic; diamniotic and monochorionic; and diamniotic and dichorionic (either fused or separated). The first two of these possibilities are seen only in identical twins. However, the latter can be seen either in fraternal or identical twins. Exactly what happens in the case of identical twins depends on the precise point at which twinning occurs: very early separation produces completely separate membranes with duplication of both chorion and amnion; somewhat later separation produces one chorion and two amnions; and very late separation produces one chorion and one amnion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "Patient D is the lucky mother of identical (monozygotic) twins.",
+      "The chorion forms before the amnion, so the possible combinations are monoamniotic and monochorionic; diamniotic and monochorionic; and diamniotic and dichorionic (either fused or separated).",
+      "The first two of these possibilities are seen only in identical twins."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

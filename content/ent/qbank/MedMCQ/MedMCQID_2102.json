@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ENT_2102",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A middle aged women presented with right sided hearing loss Rinne's test shows positive result on left side and negative result on right side. Weber's test showed lateralization to left side,diagnosis is -",
+  "options": [
+    "Right sided conductive deafness",
+    "Right sided sensorineural deafness",
+    "Left sided sensorineural deafness",
+    "Left sided conductive deafness"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Rinne’s Test Negative on right side means either there is: Conductive deafness of Right side or Severe SNHL on right side (leading to false negative Rinne test) To differentiate between the 2 conditions: Let us see the result of Weber’s test: Patient is complaining of decreased hearing in right ear and Weber’s test is lateralized to left ear (as stated in the question) i.e. to the better ear. As discussed in the text: Weber’s test is lateralized to the better ear in case of SNHL. So, diagnosis is right sided severe SNHL. Remember: If Rinne’s test is negative and Weber’s test shows lateralization toward healthy side, it indicates severe SNHL",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "As discussed in the text: Weber’s test is lateralized to the better ear in case of SNHL.",
+      "So, diagnosis is right sided severe SNHL.",
+      "Remember: If Rinne’s test is negative and Weber’s test shows lateralization toward healthy side, it indicates severe SNHL"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

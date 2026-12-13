@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0897",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "techniques_in_molecular_biology",
+  "topicName": "Techniques in molecular biology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Real-time PCR is used for:",
+  "options": [
+    "DNA detection only",
+    "RNA detection only",
+    "Protein detection only",
+    "For monitoring the amplification of target DNA"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Real-time PCR is used for monitoring the amplification of target DNA. In this PCR, we use SYBR-green dye, which has a propey of giving fluorescence when bound to dsDNA. When DNA synthesis is occurring then gradually ds DNA is increased in amount so fluorescence is also increased. This fluorescence can be measured and then amount of DNA can be calculated from that. Therefore it is known as Quantitative PCR (q PCR). Dyes used in qPCR: SYBR Based Detection: Uses SYBR Green dye (ds-DNA binding dye) - NOT sequence specific. TaqMan Based Detection: Uses a fluorogenic probe specific to target gene to detect target, as it accumulates during PCR.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Techniques in molecular biology",
+    "keyPoints": [
+      "Real-time PCR is used for monitoring the amplification of target DNA.",
+      "In this PCR, we use SYBR-green dye, which has a propey of giving fluorescence when bound to dsDNA.",
+      "When DNA synthesis is occurring then gradually ds DNA is increased in amount so fluorescence is also increased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

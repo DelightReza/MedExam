@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0022",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "What is responsible for rhythm generation of inspiration?",
+  "stem": "Which of the following hormone crosses the plasma membrane for its action?",
   "options": [
-    "Dorsal nucleus of vagus",
-    "Pre botzinger complex",
-    "ventral respiratory neurons",
-    "Pneumotaxic center"
+    "Epinephrine",
+    "Glucagon",
+    "Insulin",
+    "Thyroxine"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Pre botzinger complexRhythmic respiration is initiated by a small group of synaptically coupled pacemaker cells in the pre-Botzinger complex (pre-BOTC) on either side of the medulla between the nucleus ambiguus and the lateral reticular nucleus.The main components of the respiratory control pattern generator responsible for automatic respiration are located in the medulla.Rhythmic respiration is initiated by a small group of synaptically coupled pacemaker cells in the pre-Botzinger complex (pre-BOTC) on either side of the medulla between the nucleus ambiguus and the lateral reticular nucleus.",
+  "explanationSummary": "Intracellular hormone receptors: - - Several hormones, including adrenal & gonadal steroid hormones, thyroid hormones, retinoid hormones and vitamin D, bind with protein receptors inside the cell. - Because these hormones are lipid soluble. Cell surface receptors: - - All the peptide hormones uses it - They are water soluble. - They act secondary messengers (CGMP, CAMP etc.) Examples: Catecholamines (epinephrine, dopamine) Insulin Glucagon Prolactin Growth hormone etc.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Pre botzinger complex"
+      "Intracellular hormone receptors: - - Several hormones, including adrenal & gonadal steroid hormones, thyroid hormones, retinoid hormones and vitamin D, bind with protein receptors inside the cell.",
+      "- Because these hormones are lipid soluble.",
+      "Cell surface receptors: - - All the peptide hormones uses it - They are water soluble."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

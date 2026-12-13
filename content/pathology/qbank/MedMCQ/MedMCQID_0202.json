@@ -1,39 +1,39 @@
 {
   "qid": "MedMCQID_PATHOLOGY_0202",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2016,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "c_v_s",
-  "topicName": "C.V.S",
-  "repeatTags": [
-    "AIIMS 2016"
-  ],
-  "format": "CLINICAL_VIGNETTE",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A 30-year-old male patient presented with dyspnea ECHO showed mitral stenosis with left atrial hypertrophy. Excised mitral valve is as shown. What is the diagnosis?",
+  "stem": "Which of the following glomerular disease is associated with Crescent formation?",
   "options": [
-    "Tuberculosis",
-    "Sarcoidosis",
-    "Rheumatic heart diseases",
-    "Fungal granuloma"
+    "Minimal change disease",
+    "Rapidly progressive glomerulonephritis",
+    "Focal and segmental glomerulosclerosis",
+    "Rapidly non progressive glomerulonephritis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Vegetations in various conditionsAnother important question in cardiology is gross and microscopic changes in myocardial infarction (May AIIMS 2016)Morphologic changes of myocardial infarctionTime after onsetGross examinationLight microscopy4-12No obvious changeCoagulation necrosis; edema; hemorrhage<24Dark mottlingCoagulation necrosis (eosinophilia)Pyknosis of nuclei and vacuolar degeneration \"Wavy fibers\"1-3 daysMottling with yellow- tan infarct centerCoagulation necrosisLoss of nuclei and striationsNeutrophilic infiltration3-7 daysCentral yellow- tan softening with hyperemic borderMyofibers desolutionNeutrophilic decreasePhagocytosis of dead cells by macrophages at infarct border7-10 daysDepressed red-tan marginsGranulation tissue formation10-14 daysNoticible infarct bordersWell-established granulation tissue with collagen deposition2-…",
+  "explanationSummary": "The most common histological picture of Rapidly progressive glomerulonephritis is the presence of crescents in most of glomeruli. Crescents are formed by proliferation of parietal cells and by migration of monocytes and macrophages in the Bowman's space. The prognosis can be roughly related to the number of crescents. Ref: Robbins Pathologic Basis of Disease, 6th Edition, Page 951",
   "distractorExclusions": [],
   "pearl": {
-    "title": "C.V.S",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Rheumatic heart diseases"
+      "The most common histological picture of Rapidly progressive glomerulonephritis is the presence of crescents in most of glomeruli.",
+      "Crescents are formed by proliferation of parietal cells and by migration of monocytes and macrophages in the Bowman's space.",
+      "The prognosis can be roughly related to the number of crescents."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

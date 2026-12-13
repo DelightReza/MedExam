@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0031",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Histopathologically rosettes are seen in",
+  "stem": "A 68 years old man had severe chest pain. The patient died on the way to the hospital. In the hospital, at autopsy tetrazolium chloride staining of the hea was done. What will be the color of ble myocardium?",
   "options": [
-    "Retinoblastoma",
-    "Neurocysticercosis",
-    "PNET",
-    "Medulloblastoma"
+    "Red",
+    "Blue",
+    "Dark brown",
+    "Pink"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "retinoblastomaRosettes are little round groupings of cells found in tumors.Usually consist of cells in a spoke-wheel or halo arrangement surrounding a central, acellular region seen commonly in Retinoblastoma.In well-differentiated retinoblastomas, the tumor cells are characteristically arranged in rosettes. The rosettes may be of 2 types-- Flexner-Wintersteiner rosettes characterized by small tumor cells arranged around a lumen with their nuclei away from the lumen, and Homer-Wright rosettes having the radial arrangement of tumor cells around the central neurofibrillar structurePNET (Primitive Neuro-Ectodermal Tumour) :A PNET is composed of sheets of uniform small, round cells that are slightly larger than lymphocytes,Medulloblastoma:Individual tumor cells of medulloblastoma are small, with little cytoplasm and hyperchromatic nuclei that…",
+  "explanationSummary": "Answer- A. RedTriphenyltetrazolium chloride (TTC) stain impas a brick-red color to intact, non-infarcted myocardium where the dehydrogenase enzymes are preserved.If the infarct preceded death by 2 to 3 hours, it is possible to highlight the area of necrosis by immersion of tissue slices in a solution of triphenyltetrazolium chloride. This gross histochemical stain impas a brick-red color to intact, non-infarcted myocardium where lactate dehydrogenase activily is preserved.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "Key answer: Retinoblastoma"
+      "This gross histochemical stain impas a brick-red color to intact, non-infarcted myocardium where lactate dehydrogenase activily is preserved."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

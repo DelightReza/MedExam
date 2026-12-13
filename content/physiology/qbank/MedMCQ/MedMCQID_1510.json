@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1510",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following statements regarding activity at the neuromuscular junction are true except:",
+  "options": [
+    "Action potentials on the alpha motor neuron release acetylcholine (Ach) from the axon terminal",
+    "Ach stimulates nicotinic cholinergic receptors on the muscle endplate",
+    "Cholinergic receptors on the muscle endplate are cation channels",
+    "Alpha motor neurons excite, and Renshaw cells inhibit, the muscle endplate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "There are no Renshaw cells at the neuromuscular junction. Renshaw cells inhibit motor neurons in the anterior gray horn of the spinal cord. Action potentials on the alpha motor neuron release acetylcholine (ACh) from the axon terminal. The ACh diffuses across the synaptic cleft and stimulates nicotinic receptors on the muscle endplate, generating an action potential that causes contraction of the muscle fiber. Cholinergic receptors on the muscle endplate are cation channels.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "There are no Renshaw cells at the neuromuscular junction.",
+      "Renshaw cells inhibit motor neurons in the anterior gray horn of the spinal cord.",
+      "Action potentials on the alpha motor neuron release acetylcholine (ACh) from the axon terminal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

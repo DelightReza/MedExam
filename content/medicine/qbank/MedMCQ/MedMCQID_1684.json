@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1684",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following tests is not used for detection of specific aneuploidy:",
+  "options": [
+    "FISH",
+    "#NAME?",
+    "QF-PCR",
+    "Microarray"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "D i.e. Microarray - FISH (Fluorescent in situ hybridisation) and PCR (polymerase chain reaction) like -PCR and QF PCR tests can detect specific anemploidyQ. - Whereas, microarray based CGH (comparative genomic hybridization) test can be used as high resolution whole genome scan for the detection or screening of unknown (non specific) abnormalities, mutation or genomic imbalance including deletions, duplication and aneuploidies. Microarray based CGH cannot detect balanced translocations or inversions. So FISH and PCR can detect specific (known) chromosomal abnormalities whereas microarray based CGH is better suited for screening unknown (non specific) chromosomal abnormalities.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Microarray - FISH (Fluorescent in situ hybridisation) and PCR (polymerase chain reaction) like -PCR and QF PCR tests can detect specific anemploidyQ.",
+      "Microarray based CGH cannot detect balanced translocations or inversions.",
+      "So FISH and PCR can detect specific (known) chromosomal abnormalities whereas microarray based CGH is better suited for screening unknown (non specific) chromosomal abnormalities."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_7179",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "oncology",
+  "topicName": "Oncology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice"
+  ],
+  "stem": "A 62-year-old man is evaluated in the ER for sudden onset of swelling of the right calf with pain for past 2 days. The patient noticed the swelling after he woke up from sleep and had pain while walking. He cannot recollect any history of trauma, denies any recent travel, and has never had a blood clot in the past His medical history is remarkable for hypertension, adequately controlled with lisinopril, and stage-III squamous cell carcinoma of the lung for which he recently completed six cycles of chemotherapy. On physical examination, there is tender swelling of the right calf without erythema. His D-dimer is 640 ng/mL. Venous Doppler of the right leg reveals occlusive thrombi in the deep veins. A plan is made to initiate anticoagulation and to extend the treatment for 6 months.What will be the drug of choice for anticoagulation for this patient?",
+  "options": [
+    "Rivaroxaban",
+    "Low-molecular-weight heparin",
+    "Warfarin",
+    "Low dose aspirin (81 mg/d)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Malignancy is a recognized risk factor for venous thromboembolism (VTE), and VTE is the second leading cause of death in cancer patients. Procoagulant molecules expressed both by cancer cells and host tissue contribute to this condition. Low-molecular-weight heparin (LMWH) is the preferred anticoagulant for long-term treatment in patients with cancer. When compared with warfarin, LMWH reduces the rate of recurrent VTE without significant risk of bleeding. Newer anticoagulants such as rivaroxaban have not been adequately tested for cancer-induced VTE yet.Young patients with unprovoked VTE, a history of unexplained VTE, or family history of VTE raise the suspicion of an inherited hypercoagulable disorder.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oncology",
+    "keyPoints": [
+      "Malignancy is a recognized risk factor for venous thromboembolism (VTE), and VTE is the second leading cause of death in cancer patients.",
+      "Procoagulant molecules expressed both by cancer cells and host tissue contribute to this condition.",
+      "Low-molecular-weight heparin (LMWH) is the preferred anticoagulant for long-term treatment in patients with cancer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

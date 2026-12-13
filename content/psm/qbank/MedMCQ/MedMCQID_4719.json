@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4719",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When two tests done together what is the result?",
+  "options": [
+    "Increased sensitivity and specificity",
+    "Decreased sensitivity and specificity",
+    "Increased sensitivity, decreased specificity",
+    "Decreased sensitivity, increased specificity"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Increased sensitivity, decreased specificity Diognostic test in 'Series mode' It means that a paicular diagnostic test (or more than one diagnostic tests) are performed sequentially. The pt. is considered positve for the diseases only when all the tests performed in the sequence give positive results. Even if one of the test is negative the pt. is considered negative for diseases. Thus as quite apparent 'serial testing' increases specificity but decreases the sensitivity. Parallel testing In parallel testing multiple diognostic tests are given concurrently and the pt is considered positive for disease if any of the tests give positive result. For exmaple ECG and Echocardiography are two procedures used in the diagnosis of VSD. When used in Parallel mode the pt.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Increased sensitivity, decreased specificity Diognostic test in 'Series mode' It means that a paicular diagnostic test (or more than one diagnostic tests) are performed sequentially.",
+      "is considered positve for the diseases only when all the tests performed in the sequence give positive results.",
+      "Even if one of the test is negative the pt."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

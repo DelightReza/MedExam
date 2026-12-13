@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5567",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "hematology",
+  "topicName": "Hematology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following statements is false about unfractionated heparin?",
+  "options": [
+    "It is effective both in-vitro and in-vivo",
+    "It inhibits factor Xa",
+    "It inhibit anti-thrombin III",
+    "It inhibit factor IIa"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Heparins act by activating anti-thrombin III (not inhibition) Unfractionated heparin acts by activating antithrombin III (AT III) in plasma. Normally AT III inactivates several clotting factors, most impoantly factor Xa and IIa (thrombin) but the reaction is very slow. Heparin accelerates this inactivation process by binding to ATIII and inducing the conformational change in it to expose the binding sites. Only conformational change is required for inactivation of factor Xa whereas inactivation of thrombin is also dependent on formation of scaffolding by heparin (that binds both ATIII and IIa). Unfractionated heparin provides this scaffolding and thus inhibits both factor IIa and Xa whereas LMW heparins and fondaparinux only cause conformational change in ATIII and thus inhibit only factor Xa.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hematology",
+    "keyPoints": [
+      "Heparins act by activating anti-thrombin III (not inhibition) Unfractionated heparin acts by activating antithrombin III (AT III) in plasma.",
+      "Normally AT III inactivates several clotting factors, most impoantly factor Xa and IIa (thrombin) but the reaction is very slow.",
+      "Heparin accelerates this inactivation process by binding to ATIII and inducing the conformational change in it to expose the binding sites."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

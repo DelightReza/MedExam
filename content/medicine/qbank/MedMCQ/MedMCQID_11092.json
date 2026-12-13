@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_11092",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a normal ECG which lead does it represent?",
+  "options": [
+    "aVL",
+    "aVR",
+    "V1",
+    "V6"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The aVR is often neglected lead. It is an unipolar lead facing the right superior surface. As all the depolarization are going away from lead aVR, all waves are negative in aVR (P, QRS, T) in normal sinus rhythm.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "The aVR is often neglected lead.",
+      "It is an unipolar lead facing the right superior surface.",
+      "As all the depolarization are going away from lead aVR, all waves are negative in aVR (P, QRS, T) in normal sinus rhythm."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

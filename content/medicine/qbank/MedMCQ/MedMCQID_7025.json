@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_7025",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 25 year old male is diagnosed to have ASD. On examination, a murmur similar to MR is heard and his ECG is showing left axis detion of 40 degrees. What is he most likely suffering from ?",
+  "options": [
+    "TGA",
+    "Ostium secundum",
+    "Ostium primum",
+    "Floppy mitral valve"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The murmur is the clinching point here as the patient is having ostium primum type of ASD with MR. Ostium primum defect alone cannot produce such a murmur and in the question it is already mentioned that the patient is having ASD, so Floppy mitral valve should be the answer. \"Presence of pansystolic murmur of mitral regurgitation (MR) in a patient with ASD suggests the presence of ostium primum defect with cleft in mitral leaflet or floppy mitral valve with mitral valve prolapsed\" \"ECG shows right axis detion in ostium secundum ASD and extreme left axis detion in ostium primum ASD\". \"Clinical presentation of ostium primum is similar to ostium secundum except that there may be a mitral systolic murmur due to MR and ECG shows left axis detion\"",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The murmur is the clinching point here as the patient is having ostium primum type of ASD with MR.",
+      "Ostium primum defect alone cannot produce such a murmur and in the question it is already mentioned that the patient is having ASD, so Floppy mitral valve should be the answer.",
+      "\"Clinical presentation of ostium primum is similar to ostium secundum except that there may be a mitral systolic murmur due to MR and ECG shows left axis detion\""
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

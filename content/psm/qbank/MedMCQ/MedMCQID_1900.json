@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1900",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A sample is a subset of the population, selected so as to be representative of the larger population. All of the following are TRUE about cluster sampling, EXCEPT:",
+  "options": [
+    "Sample size is same as that of simple random sampling",
+    "It is a two stage sampling",
+    "It is cheaper than other methods of sampling",
+    "It has the disadvantage of higher sampling error"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A cluster random sample results from a two-stage process in which the population is divided into clusters and a subset of the clusters is randomly selected. Cluster sampling is somewhat less efficient than the other sampling methods because it requires a larger sample size. The recommended way to select a simple random sample is to use a table of random numbers or a computer-generated list of random numbers. So that the sample size is not same as that of cluster random sampling. Ref: Dawson B., Trapp R.G. (2004). Chapter 4. Probability & Related Topics for Making Inferences About Data. In B. Dawson, R.G. Trapp (Eds), Basic & Clinical Biostatistics, 4e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "A cluster random sample results from a two-stage process in which the population is divided into clusters and a subset of the clusters is randomly selected.",
+      "Cluster sampling is somewhat less efficient than the other sampling methods because it requires a larger sample size.",
+      "The recommended way to select a simple random sample is to use a table of random numbers or a computer-generated list of random numbers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

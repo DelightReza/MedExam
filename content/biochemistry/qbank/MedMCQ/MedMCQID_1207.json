@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1207",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "How many ATP's are formed from one turn of b oxidation?",
+  "options": [
+    "3",
+    "5",
+    "7",
+    "12"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Beta oxidation is the process by which fatty acids are processed progressively to release two carbon segments in the form of acetyl CoA. These reactions produce acetyl CoA and 1 molecule of FADH2 and 1 NADH per turn of beta oxidation. 1 NADH yields 3 molecules of ATP and 1 FADH2 yields 2 molecules of ATP releasing a total of 5 molecules of ATP. Beta oxidation of fatty acids occur in the matrix of the mitochondrion. Oxidation of odd carbon fatty acids result in acetyl CoA and propionyl CoA. Ref: Quantitative Human Physiology: An Introduction By Joseph J Feher page 194.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Beta oxidation is the process by which fatty acids are processed progressively to release two carbon segments in the form of acetyl CoA.",
+      "These reactions produce acetyl CoA and 1 molecule of FADH2 and 1 NADH per turn of beta oxidation.",
+      "1 NADH yields 3 molecules of ATP and 1 FADH2 yields 2 molecules of ATP releasing a total of 5 molecules of ATP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2891",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old man was admitted to the hospital emergency with sudden onset of symptoms and signs of severe left ventricular failure. What would be the best management of this patient?",
+  "options": [
+    "Esmolol",
+    "Ibultilide",
+    "Digoxin",
+    "DC Shock 25-50J"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ECG shows atrial flutter with 2:1 block. Since the patient is in acute LVF, Beta blockers are contraindicated. Since the circulation of patient is compromised, Cardioversion ( DC shock 25-50 J) is indicated. Ibutilide is used for rhythm control but at the moment prompt treatment is warranted. Digoxin is not an answer because: -It is a pro-arrythmogenic drug -Takes time to achieve therapeutic levels",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "ECG shows atrial flutter with 2:1 block.",
+      "Since the patient is in acute LVF, Beta blockers are contraindicated.",
+      "Since the circulation of patient is compromised, Cardioversion ( DC shock 25-50 J) is indicated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

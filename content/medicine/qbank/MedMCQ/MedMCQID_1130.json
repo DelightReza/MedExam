@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1130",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 23-year-old woman with no other medical history was diagnosed with hypertension 6 months ago. She was initially treated with hydrochlorothiazide, followed by the addition of lisinopril, followed by a calcium channel blocker, but her blood pressure has not been well controlled. She assures the provider that she is taking all of her medicines. On examination her blood pressure is 165/105 in each arm, and 168/105 when checked by large cuff in the lower extremities. Her pulse is 60. Cardiac examination reveals an S4 gallop but no murmurs. She has a soft mid-abdominal bruit. Distal pulses are intact and equal. She does not have hyperpigmentation, hirsutism, genital abnormalities, or unusual distribution of fat. Her sodium is 140, potassium 4.0, HCO3 22, BUN 15, and creatinine 1.5. Which of the following is the most likely cause of her difficult-to-control hypertension?",
+  "options": [
+    "Primary hyperaldosteronism (Conn syndrome)",
+    "Cushing syndrome",
+    "Congenital adrenal hyperplasia",
+    "Renal artery fibromuscular dysplasia"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This patient is abnormally young to have essential hypertension, and the renal bruit is highly suggestive of a secondary cause of the condition: renal artery stenosis caused by fibromuscular dysplasia (FMD). FMD is more common in young females (85%-90% of patients are women). The exact etiology of the condition is unknown, but renal artery stenosis causing hypertension is a common presentation. Renal angiography is the diagnostic modality of choice, although duplex ultrasonography, CT angiography, and MR angiography can also be utilized. Etiologies that can mimic fibromuscular dysplasia include atherosclerosis and vasculitis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "FMD is more common in young females (85%-90% of patients are women).",
+      "The exact etiology of the condition is unknown, but renal artery stenosis causing hypertension is a common presentation.",
+      "Renal angiography is the diagnostic modality of choice, although duplex ultrasonography, CT angiography, and MR angiography can also be utilized."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

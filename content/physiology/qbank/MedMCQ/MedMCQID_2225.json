@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2225",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "muscle",
+  "topicName": "Muscle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True statement regarding malignant hypehermia is:",
+  "options": [
+    "Increased Ca++ transpo T-type calcium channels in T-tubules",
+    "Increased Ca++ transpo T-type calcium channels in L-tubules",
+    "Increased Ca++ transpo L-type calcium channels in T-tubules",
+    "Increased Ca++ transpo L-type calcium channels in L-tubules"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Malignant hypehermia is a genetic disorder; there is a defect in the gene that codes for the protein ryanodine receptor (RyR) in skeletal muscle. Ryanodine receptor is a Ca2+-release channel present in the membrane of L-tubule of skeletal muscle. When it couples with dihydropyridine receptor (DHPR)from T Tubules , there is release of Ca2+ into the sarcoplasm, initiating muscle contraction.So Increased Ca++ transpo L-type calcium channels in T-tubules leads to malignant hypehermia DHPR is an L-type voltage-sensitive Ca2+ channel. Rarely inhalational anaesthetics can cause A malignant hypehermia manifesting as muscle rigidity, sweating and masseteric spasm",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle",
+    "keyPoints": [
+      "Malignant hypehermia is a genetic disorder; there is a defect in the gene that codes for the protein ryanodine receptor (RyR) in skeletal muscle.",
+      "Ryanodine receptor is a Ca2+-release channel present in the membrane of L-tubule of skeletal muscle.",
+      "Rarely inhalational anaesthetics can cause A malignant hypehermia manifesting as muscle rigidity, sweating and masseteric spasm"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

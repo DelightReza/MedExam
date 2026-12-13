@@ -1,34 +1,37 @@
 {
   "qid": "MedMCQID_ANATOMY_0006",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "FMGE",
+  "year": 2018,
   "subjectId": "anatomy",
-  "topicId": "anatomy_high_yield",
-  "topicName": "Anatomy High-Yield",
-  "repeatTags": [],
+  "topicId": "fmge_2018",
+  "topicName": "FMGE 2018",
+  "repeatTags": [
+    "FMGE Dec 2018"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Reticular fibers of collagen tissues are present in all of the following except:",
+  "stem": "Trismus is due to spasm of which of the following muscle (FMGE Dec 2018)",
   "options": [
-    "Thymus",
-    "Spleen",
-    "Bone marrow",
-    "Lymph node"
+    "Buccinator",
+    "Lateral pterygoid",
+    "Medial pterygoid",
+    "Mentalis"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "ThymusReticular fibers of collagen tissues are present in Spleen, Bone marrow & Lymph node but not in thymus.Reticulin:Type of fiber in connective tissue.Composed of type III collagen.Secreted by reticular cells.Reticular fibers crosslink to form a fine meshwork.Acts as a suppoing mesh in soft tissues such as liver, bone marrow & tissues and organs of lymphatic system.",
+  "explanationSummary": "M - Medial pterygoid - inseed to ramus of mandible from inner side T - Temporalis - inseed into coronoid process of mandible M -Masseter-- inseed to ramus of mandible from outside Lateral pterygoid - depressor of mandible - pull mandible antero-inferiorly and open the mouth Antagonize (MTM muscles) *Tetanus neonatorum - spasm of masseter *Trismus - spasm of muscles of mastication especially medial pterygoid muscle. Mentalis: Deepest muscle of lower group arising from mandible just inferior to incisor teeth, with fibers passing downward & medially to inse into skin of chin. It raises & protrudes lower lip as it wrinkles skin of chin Help position lip when drinking from cup / when pouting Buccinator: Compresses cheek against teeth & is used in acts like blowing",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy High-Yield",
+    "title": "FMGE 2018",
     "keyPoints": [
-      "Key answer: Thymus"
+      "Mentalis: Deepest muscle of lower group arising from mandible just inferior to incisor teeth, with fibers passing downward & medially to inse into skin of chin.",
+      "It raises & protrudes lower lip as it wrinkles skin of chin Help position lip when drinking from cup / when pouting Buccinator: Compresses cheek against teeth & is used in acts like blowing"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

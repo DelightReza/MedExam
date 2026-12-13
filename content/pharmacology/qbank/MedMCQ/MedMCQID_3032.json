@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3032",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "chemotherapy",
+  "topicName": "Chemotherapy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Methotrexate resistance is due to :",
+  "options": [
+    "Depletion of folate",
+    "Overproduction of DHFRase",
+    "Overproduction of thymidylate kinase",
+    "Decreased DHFRase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Mechanisms of pharmacokinetic and cellular resistance to methotrexate. Metabolism of methotrexate in the liver to paly inactive 7-hydroxymethotrexate reduces plasma concentrations of methotrexate and creates competition for cellular uptake RFC, which also internalizes reduced folates and folic acid, although with low affinity for the latter. Folate receptors mediate low affinity endocytosis of methotrexate. Quantitative or qualitative alterations in RFCs or folate-receptor expression confer transpo-related resistance to methotrexate, as do high levels of exogenous folates competing for cell entry. Intracellularly, methotrexate is metabolized to polyglutamated forms by FPGS, and these are broken down by FPGH. The monoglutamated forms and, to some extent, polyglutamated forms are expelled transpoers ABCC1-ABCC5 and ABCG2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Chemotherapy",
+    "keyPoints": [
+      "Mechanisms of pharmacokinetic and cellular resistance to methotrexate.",
+      "Folate receptors mediate low affinity endocytosis of methotrexate.",
+      "Quantitative or qualitative alterations in RFCs or folate-receptor expression confer transpo-related resistance to methotrexate, as do high levels of exogenous folates competing for cell entry."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

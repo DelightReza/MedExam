@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_3456",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "bacterial_infection",
+  "topicName": "Bacterial infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 26 year old presents with history suggestive of tuberculosis. On examination he has pleural effusion. All of the following parameters will be used for analysis of pleural fluid except?",
+  "options": [
+    "Gene XPE",
+    "LDH",
+    "Albumin",
+    "ADA"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Pleural effusion in TB could be a presentation of primary TB due to sub-pleural location of Ghon's focus or can present as extrapulmonary TB. Gene XPE is a nucleic acid amplification based test which in matter of few hours can tell if MTB is present and can also determine resistance. The values of LDH are taken in Light's criteria for pleural effusion to determine exudative nature of the fluid Adenosine deaminase has 90% sensitivity and 92 % specificity for determining the tubercular nature of fluid. Albumin values in serum and ascitic fluid are evaluated in patients of Ascites",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Bacterial infection",
+    "keyPoints": [
+      "Pleural effusion in TB could be a presentation of primary TB due to sub-pleural location of Ghon's focus or can present as extrapulmonary TB.",
+      "Gene XPE is a nucleic acid amplification based test which in matter of few hours can tell if MTB is present and can also determine resistance.",
+      "Albumin values in serum and ascitic fluid are evaluated in patients of Ascites"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

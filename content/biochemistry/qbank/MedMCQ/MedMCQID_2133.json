@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2133",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "miscellaneous_bio_chemistry",
+  "topicName": "Miscellaneous (Bio-Chemistry)",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 45-year-old woman has been admitted to a substance abuse center for her alcoholism. As a first attempt to curb the patient's drinking, she is given a drug that will lead to an elevation of which one of the following metabolites if she drinks alcohol?",
+  "options": [
+    "Acetic acid",
+    "Acetaldehyde",
+    "Ethanol",
+    "Carbon dioxide"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "One treatment for chronic alcoholism is to inhibit the enzyme aldehyde dehydrogenase, which would lead to the accumulation of acetaldehyde if ethanol has been imbibed. Ethanol metabolism, at the first step, converts ethanol to acetaldehyde (the enzyme is alcohol dehydrogenase). Aldehyde dehydrogenase then converts the acetaldehyde to acetic acid, which is eventually converted to acetylCoA. The accumulation of acetaldehyde initiates the symptoms associated with a hangover, such as headache and nausea. The theory behind the treatment is that, if the individual drinks alcohol while on the drug, the buildup of acetaldehyde will make the person feel very uncomfortable and will lead to a reduction, or cessation, of drinking alcohol.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous (Bio-Chemistry)",
+    "keyPoints": [
+      "One treatment for chronic alcoholism is to inhibit the enzyme aldehyde dehydrogenase, which would lead to the accumulation of acetaldehyde if ethanol has been imbibed.",
+      "Ethanol metabolism, at the first step, converts ethanol to acetaldehyde (the enzyme is alcohol dehydrogenase).",
+      "Aldehyde dehydrogenase then converts the acetaldehyde to acetic acid, which is eventually converted to acetylCoA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

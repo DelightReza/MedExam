@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_2957",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Select false statement regarding Receiver Operating Characteristic (ROC):-",
+  "options": [
+    "Trading off between sensitivity and specificity is achieved by ROC curve",
+    "Higher is the curve better is the screening test/ cut-off",
+    "It represents Likelihood ratio of positive test",
+    "None of above"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Receiver Operating Characteristic(ROC)curve:- Trading off b/w sensitivity & specificity is achieved by ROC curve. Black: No use Red: Fair Blue: Good Higher is the curve better is the screening test. It represents LR+ (likelihood ratio of positive test) Uses of ROC curve:- Determining the threshold for screening/ diagnosis of a positive test. Comparison of two or more screening/ diagnosis test of a disease with each other.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Receiver Operating Characteristic(ROC)curve:- Trading off b/w sensitivity & specificity is achieved by ROC curve.",
+      "Black: No use Red: Fair Blue: Good Higher is the curve better is the screening test.",
+      "It represents LR+ (likelihood ratio of positive test) Uses of ROC curve:- Determining the threshold for screening/ diagnosis of a positive test."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

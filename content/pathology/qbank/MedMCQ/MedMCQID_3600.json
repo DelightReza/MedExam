@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3600",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "iron_deficiency_anemia",
+  "topicName": "Iron deficiency anemia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The pathogenesis of hypochromic anemia in lead poisoning is due to -",
+  "options": [
+    "Lead blocks transferrin receptors of erythroid precursors",
+    "Binding of lead to transferrin, inhibiting the transpo of iron",
+    "Inhibition of enzymes involved in heme biosynthesis",
+    "Inhibiting breakdown of ferritin into hemosiderin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Iron should be combined with protoporphyrin to synthesize Heme. To synthesize protoporphyrin and combine it with iron, enzymes like ALA synthase, ALA dehydratase & Ferrochelatase are required. Lead inhibits heme synthesis by inhibiting enzymes ALA dehydratase & Ferrochelatase resulting in microcytic hypochromic anemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Iron deficiency anemia",
+    "keyPoints": [
+      "Iron should be combined with protoporphyrin to synthesize Heme.",
+      "To synthesize protoporphyrin and combine it with iron, enzymes like ALA synthase, ALA dehydratase & Ferrochelatase are required.",
+      "Lead inhibits heme synthesis by inhibiting enzymes ALA dehydratase & Ferrochelatase resulting in microcytic hypochromic anemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,37 +2,36 @@
   "qid": "MedMCQID_OBGYN_0056",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#DrugOfChoice"
+    "#ExceptTrap"
   ],
-  "stem": "A 36 week primigravida was admitted in view of a single seizure episode. On examination her BP is 170/100, PR is 90/min, fetal hea rate is present. Immediate next step in management is?",
+  "stem": "All of the following constitute the active management of third stage of labour for the prevention of postpaum hemorrhage (PPH) except:",
   "options": [
-    "Inj. mgso4",
-    "Inj. Calcium gluconate",
-    "Inj Phenetoin",
-    "MRI brain"
+    "Direct injection of oxytocin after delivery of anterior shoulder",
+    "Constant controlled cord traction",
+    "Early cord clamping and cutting",
+    "Prophylactic misoprostol"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "This patient appears to have Eclampsia as her BP is raised, immediate management of such seizure episode is inj MgSO4, which is the drug of choice for prevention and management of eclampsia. Management of eclampsia involves Inj MgSO4, IV labetalol (drug of choice for control of BP in pre eclampsia), definitive management is termination of pregnancy.",
+  "explanationSummary": "Answer- C (Early cord clamping and cutting) Current evidence shows that delayed cord clamping is beneficial for the babv.Immediate cord clamping has been shown to increase the incidence of iron deficiency and anemia.For premature and low bih weight babies immediate cord clamping can also increase the risk of intraventricular hemorrhage and late onset sepsis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "This patient appears to have Eclampsia as her BP is raised, immediate management of such seizure episode is inj MgSO4, which is the drug of choice for prevention and management of eclampsia.",
-      "Management of eclampsia involves Inj MgSO4, IV labetalol (drug of choice for control of BP in pre eclampsia), definitive management is termination of pregnancy."
+      "Key answer: Early cord clamping and cutting"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

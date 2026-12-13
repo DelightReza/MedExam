@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_1536",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Single best mortality indicator-",
+  "options": [
+    "CDR",
+    "PMR",
+    "ASDR",
+    "CFR"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ASDR o Age standardized death rate (ASDR) is best mortality' indicator.o Age adjustment or age standardization removes the confounding effect of different age structures of two different population and yields a single standardized rate, by which the mortality' experience can be compared directly.Direct standardizationIndirect standardizationo Age specific death rates of study population are applied to standard population,o Can not be used when age specific death rates are not available. So, following 2 are requiredPopulation in each are groupNumber of deaths in each age groupo Age specific death rates of standard population are applied to study population,o Can be used wrhen age specific death rates are not available.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Key answer: ASDR"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

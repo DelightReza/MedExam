@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4846",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Drug X is normally administered to patients at a rate of 50 mg/hour. Elimination of the drug X from body takes place as: - Hepatic Metabolism 10% - Biliary Secretion 10% - Renal Excretion 80% This drug has to be administered to a 65 years old patient Uttaam Singh, with a GFR of 60 ml/min. (assuming normal GFR is 120ml/min). Liver and biliary functions are normal in this patient. What should be the dose rate of drug X in this patient?",
+  "options": [
+    "50 mg/hour",
+    "30 mg/hr",
+    "25 mg/hr",
+    "100 mg/hr."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "* In this question 80 percent of drug is eliminated by renal route and 20 percent by non-renal routes (10 percent by hepatic metabolism and 10 percent by biliary secretion). * This patient has 50 percent renal function (60 ml/min of GFR instead of 120 ml/min). Thus, the drug that can be eliminated in this person is 20 percent (Non-renal route) + 40 percent (Renal route; 50 percent of 80 percent) = 60 percent * Thus, the dose rate should be 60 percent of the original. i.e. 50 mg/hr x 60 percent = 30 mg/hr.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "* In this question 80 percent of drug is eliminated by renal route and 20 percent by non-renal routes (10 percent by hepatic metabolism and 10 percent by biliary secretion).",
+      "* This patient has 50 percent renal function (60 ml/min of GFR instead of 120 ml/min).",
+      "50 mg/hr x 60 percent = 30 mg/hr."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

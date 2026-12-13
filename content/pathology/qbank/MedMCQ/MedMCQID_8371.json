@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8371",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetics",
+  "topicName": "Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A pregnant woman with a family history of fragile X syndrome undergoes prenatal testing of her fetus. PCR analysis to amplify the appropriate region of the FMR1 gene is attempted using DNA from amniotic fluid cells, but no amplified products are obtained. Which of the following is the most appropriate next step?",
+  "options": [
+    "Routine karyotyping of the amniotic fluid cells",
+    "Routine karyotyping of the unaffected father",
+    "Southern blot analysis of DNA from the amniotic fluid cells",
+    "PCR analysis of the mother's FMR1 gene"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Failure to find amplified product by PCR analysis in such a case could mean that the fetus is not affected, or that there is a full mutation that is too large to be detected by PCR. The next logical step is a Southern blot analysis of genomic DNA from fetal cells. Routine karyotyping of the amniotic fluid cells is much less sensitive than a Southern blot analysis. Karyotyping of the unaffected father cannot provide information about the status of the FMR1 gene in the fetus because amplification of the trinucleotide occurs during oogenesis. For the same reason, PCR analysis of the mother's FMR1 gene is of no value.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetics",
+    "keyPoints": [
+      "Failure to find amplified product by PCR analysis in such a case could mean that the fetus is not affected, or that there is a full mutation that is too large to be detected by PCR.",
+      "The next logical step is a Southern blot analysis of genomic DNA from fetal cells.",
+      "Routine karyotyping of the amniotic fluid cells is much less sensitive than a Southern blot analysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

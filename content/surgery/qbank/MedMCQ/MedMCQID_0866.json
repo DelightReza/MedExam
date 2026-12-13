@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0866",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "breast",
+  "topicName": "Breast",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following pathologic findings is/are the strongest contraindication to breast preservation (lumpectomy with breast radiation) as primary treatment for a newly diagnosed breast cancer?",
+  "options": [
+    "Grade 3, poorly differentiated, infiltrating ductal carcinoma",
+    "Extensive intraductal cancer around the invasive lesion",
+    "Tumor size less than 3 cm",
+    "Positive surgical margin for invasive cancer"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The only firm contraindication to wide excision and radiation (breast preservation, lumpectomy) as the primary surgical treatment for a newly discovered breast cancer is the inability to achieve an uninvolved surgical margin after excision of the tumor. A positive surgical margin requires, at least, reoperation with an attempt at re-excision of cancer. If the margin of removal is positive after attempts at re-excision, this is a strong reason to recommend mastectomy in preference to breast conservation. Tumor size is a relative contraindication when the cancer is so large in relation to the breast that excision to a clean surgical margin seems unreasonable. Other histologic findings, such as tumor grade or vascular invasion, are not strong reasons to recommend a mastectomy if the patient would prefer breast conservation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Breast",
+    "keyPoints": [
+      "A positive surgical margin requires, at least, reoperation with an attempt at re-excision of cancer.",
+      "If the margin of removal is positive after attempts at re-excision, this is a strong reason to recommend mastectomy in preference to breast conservation.",
+      "Tumor size is a relative contraindication when the cancer is so large in relation to the breast that excision to a clean surgical margin seems unreasonable."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

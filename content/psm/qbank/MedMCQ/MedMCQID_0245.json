@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0245",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "infectious_disease_epidemiology",
+  "topicName": "Infectious Disease Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Measure of communicability of a disease -",
+  "options": [
+    "Case fatality rate",
+    "Secondary attack rate",
+    "Sullivan index",
+    "Incubation period"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Secondary attect rate Secondary attack rateo SAR is defined as \"the number of exposed persons developing the disease within the range of incubation period, following exposure to primary caseSAR =No of exposed persons developing disease within the range of the incubation period------------------------------------------Total number of exposed/susceptible contactx 100o The important features of SAR are:-i) The primary case is excluded from both the numerator and denominator.ii) Denominator is restricted to susceptible contacts of primary case.iii) In denominator, person should be suscetible - Immune person (to disease) are not susceptible to develop the disease, So they are excluded.iv) Disease should develop within the range of incubation period.o SAR is an important measure of communicability.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infectious Disease Epidemiology",
+    "keyPoints": [
+      "Key answer: Secondary attack rate"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3441",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When the pH of a solution of a weak acid, HA, is equal to the pKa, the ratio of the concentrations of the salt and the acid (/) is which one of the following?",
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The pKa is the pH at which the functional group is 50% dissociated, which in this case is the pH at which = The Henderson-Hasselbalch equation, pH=pKa +log10/, gives the relationship between these parameters. If pH=pKa , log10/=0,and/=1",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "If pH=pKa , log10/=0,and/=1"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

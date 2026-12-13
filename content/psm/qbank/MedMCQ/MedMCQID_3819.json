@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3819",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Kata thermometer is used to measure: September 2007",
+  "options": [
+    "Air pressure",
+    "Degree of hotness in air",
+    "Air cooling power",
+    "Air density"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Air cooling power A kata thermometer measures the cooling power of the environment; it is used to estimate the personal comfo of workers. A spirit-in-glass thermometer it used: its bulb is heated to above body temperature, removed from the heat source and allowed to cool. The time taken for the thermometer reading to drop from above to below normal body temperature (e.g., from 38 degC to 35degC) is used to calculate the cooling power of the atmosphere, using a calibration factor F engraved on the thermometer by the manufacturer. Cooling power = F/(time of cooling).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Air cooling power A kata thermometer measures the cooling power of the environment; it is used to estimate the personal comfo of workers.",
+      "A spirit-in-glass thermometer it used: its bulb is heated to above body temperature, removed from the heat source and allowed to cool.",
+      "Cooling power = F/(time of cooling)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

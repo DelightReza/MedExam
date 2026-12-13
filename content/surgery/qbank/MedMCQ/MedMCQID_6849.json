@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_6849",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "fluid_electrolyte",
+  "topicName": "Fluid & Electrolyte",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In fluid replacement following a 20% BSA burn, the fluid requirement for the initial 24-hour period is dependent on which of the following?",
+  "options": [
+    "Patient's weight",
+    "Serum Na",
+    "CO level",
+    "Acid base status"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In burns, the Parkland formula is used to calculate initial fluid management. Fluid requirement =4xweight(kg)x% second and third degree BSA. Half this volume is given over the first 8 hours from time of the burn and the other half over the next 16 hours. After the initial 24-hour period, clinical parameters are used to guide fluid management.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fluid & Electrolyte",
+    "keyPoints": [
+      "In burns, the Parkland formula is used to calculate initial fluid management.",
+      "Fluid requirement =4xweight(kg)x% second and third degree BSA.",
+      "Half this volume is given over the first 8 hours from time of the burn and the other half over the next 16 hours."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

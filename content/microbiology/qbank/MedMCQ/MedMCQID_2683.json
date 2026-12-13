@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2683",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A clinical laboratory performs real-time PCR for detection of MRSA in the area where specimens are plated. The supervisor discovers that the last 50 specimens tested were positive. However, companion cultures were positive for only 15 of the specimens. What is the most likely reason for this discrepancy?",
+  "options": [
+    "Real-time PCR is more sensitive than culture",
+    "Real-time PCR is more specific than culture",
+    "The PCR instrument needs to be calibrated",
+    "The PCR workstation has been contaminated with MRSA DNA"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In general, real-time PCR is more sensitive than culture (a), due to the ability of the assay to detect very few copies of bacterial DNA present in the specimen. Recently, many clinical laboratories have begun using real-time PCR for the mecA gene or the SCC mec cassette that carries mecA to detect the presence of MRSA in nasal specimens collected from patients upon admission to the hospital. Numerous studies have shown that the sensitivity of real-time PCR is slightly higher than that of optimally performed chromogenic culture for MRSA. However, even at 85% sensitivity, if the 50 positive samples were true positives, one would expect to have recovered 42 to 43 isolates in the companion cultures rather than 15.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "In general, real-time PCR is more sensitive than culture (a), due to the ability of the assay to detect very few copies of bacterial DNA present in the specimen.",
+      "Numerous studies have shown that the sensitivity of real-time PCR is slightly higher than that of optimally performed chromogenic culture for MRSA.",
+      "However, even at 85% sensitivity, if the 50 positive samples were true positives, one would expect to have recovered 42 to 43 isolates in the companion cultures rather than 15."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

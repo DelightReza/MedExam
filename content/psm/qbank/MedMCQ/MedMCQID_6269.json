@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_6269",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A test has a high false positive rate in a community. True is",
+  "options": [
+    "High prevalence",
+    "Low prevalence",
+    "High sensitivity",
+    "High specificity"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The propoion of false-positive results among those who test positive is 1 minus the positive predictive value. False positive (discovery) rate = 1- positive predictive valueAs the disease prevalence increases, the positive predictive value increases. (PPV)As prevalence increase, PPV increase, False positive rate decrease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      "The propoion of false-positive results among those who test positive is 1 minus the positive predictive value.",
+      "False positive (discovery) rate = 1- positive predictive valueAs the disease prevalence increases, the positive predictive value increases.",
+      "(PPV)As prevalence increase, PPV increase, False positive rate decrease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

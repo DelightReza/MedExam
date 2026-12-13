@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4370",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The regression between height and age follows y=a+bx. The curve is -",
+  "options": [
+    "Hyperbola",
+    "Sigmoid",
+    "Straight line",
+    "Parabola"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Straight line Regression o Regression is not the same as correlation, but the two are related. Correlation quantifies how well the two variables X and Y are related together, but one can not predict one unit change of one variable will cause how much change of the other variable . For this regression equation is needed. o If two variables are highly correlated, it then becomes possible to predict the value of the dependent variable from the value of the independent variable by using regression teachnique .Regression analysis is the mathematical modelling to describe the effect that one or more independent variables have on a dependent variable. o So, when there is distinct relation between two variables, one has to perform both the calculations, i.e. correlation coefficient followed by regression.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Straight line Regression o Regression is not the same as correlation, but the two are related.",
+      "Correlation quantifies how well the two variables X and Y are related together, but one can not predict one unit change of one variable will cause how much change of the other variable .",
+      "For this regression equation is needed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

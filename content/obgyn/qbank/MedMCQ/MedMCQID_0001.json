@@ -1,35 +1,36 @@
 {
   "qid": "MedMCQID_OBGYN_0001",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2010,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
-  "repeatTags": [],
+  "topicId": "radiotherapy_chemotherapy",
+  "topicName": "Radiotherapy & Chemotherapy",
+  "repeatTags": [
+    "AIIMS May 2010"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A mother is Hbs Ag positive and anti Hbe Ag positive. Risk of transmission of Hep. B in child is:",
+  "stem": "Which of the following is true about clomiphenc citrate?",
   "options": [
-    "20%",
-    "50%",
-    "0%",
-    "90%"
+    "Enclomiphene is anti-estrogenic",
+    "Increases pregnancy rate 3 times as compared to placebo",
+    "Incidence of twin pregnancy is 5-6%",
+    "It has been shown to increase fertility in oligospermic males in randomized controlled trials"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Before answering these questions lets first discuss hepatitis in brief. Maternal infection: The acute infection is manifested by flu like illness as malaise, anorexia, nausea and vomiting. In majority, it remains asymptomatic. Jaundice is rare and fever is uncommon. Clinical course (HBV): Nearly 90–95% of patients clear the infection and have full recovery. 1% develop fulminant hepatitis resulting massive hepatic necrosis. 10-15% become chronic and 10% of these chronic cases suffer from chronic active hepatitis, cirrhosis and hepatocellular carcinoma. Diagnosis is confirmed by serological detection of HBsAg, HBeAg (denote high infectivity) and antibody to hepatitis B core antigen (HBcAg) and HBV DNA titer (107–1011).",
+  "explanationSummary": "Enclomipheneis anti-estrogenic Eticlomiphene is more potent isomer and antiestrogenic whereas zuclomiphene is weak antiestrogenic (AIIMS May 2010, May 2009 Repeat).Clomiphene Citrate: It is usual first choice for ovulation induction in most patients because of relative safety, efficacy, route of administration and relatively low cost. Novak s 14/e p1064\"Clomiphene Citrate: Multiple ovulation and multiple pregnancy in IOdeg/k \"- Shaw 15/e p3l4Pregnancy occurs in 40-50% of women following treatment and even though the dosage is carefully monitored. 5-10% of the conceptions are multiple.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "Radiotherapy & Chemotherapy",
     "keyPoints": [
-      "Before answering these questions lets first discuss hepatitis in brief.",
-      "Maternal infection: The acute infection is manifested by flu like illness as malaise, anorexia, nausea and vomiting.",
-      "In majority, it remains asymptomatic."
+      "5-10% of the conceptions are multiple."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

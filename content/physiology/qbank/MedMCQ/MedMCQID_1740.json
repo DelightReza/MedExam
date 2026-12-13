@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1740",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The action potential of the sinoatrial node",
+  "options": [
+    "Reuslts from the activation of rapid Na+ channels",
+    "Results from opening of the slow Ca2+ channels",
+    "Is equivalent in height and conduction velocity to that of the atrial muscle",
+    "Results from an increase in conductance to K+"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The action potential of the sinoatrial node and atrioventricular node results from the opening of the slow Ca2+ channels and the influx of Ca2+ (some Na+ may also enter through these slow Ca2+ channels). An action potential is elicited when the membrane potential reaches threshold. Spontaneous depolarization is an intrinsic propey of nodal tissue and can occur in the absence of nerves. The low resting potential results in a small action potential that propagates slowly. The rapid Na+ channels are inactivated in nodal tissue. An increase in the conductance to K+ would hyperpolarize the membrane.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiovascular system",
+    "keyPoints": [
+      "An action potential is elicited when the membrane potential reaches threshold.",
+      "Spontaneous depolarization is an intrinsic propey of nodal tissue and can occur in the absence of nerves.",
+      "The low resting potential results in a small action potential that propagates slowly."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

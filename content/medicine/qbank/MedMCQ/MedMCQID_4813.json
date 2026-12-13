@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_4813",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "ABG analysis of a patient on ventilator, shows decreased pCO2, normal pO2, pH 7.5, diagnosis is -",
+  "options": [
+    "Resp. acidosis",
+    "Metabolic alkalosis",
+    "Resp. alkalosis",
+    "Metabolic acidosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "First step Determine whether academia or alkalemia is present by observing the pH. pH is increased, indicating alkalosis Second step Inspect HCO3- /CO2 to determine the cause of academia or alkalemia pCO2 is decreased indicating respiratory alkalosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "First step Determine whether academia or alkalemia is present by observing the pH.",
+      "pH is increased, indicating alkalosis Second step Inspect HCO3- /CO2 to determine the cause of academia or alkalemia pCO2 is decreased indicating respiratory alkalosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

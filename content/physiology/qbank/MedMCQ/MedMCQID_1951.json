@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1951",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiac_output",
+  "topicName": "Cardiac Output",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following findings is indicative of compromised LV performance?",
+  "options": [
+    "increased left ventricular ejection time (LVET); normal pre-ejection period (PEP) and normal QS2 duration",
+    "PEP/LVET ratio = 0.35; shoened QS2 duration",
+    "PEP/LVET ratio > 0.35; no change in QS2duration",
+    "Reduction in PEP, LVET, and QS2 duration"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "LV systole has the phases of pre-ejection isovolumic contraction and ejection. If total systole duration remains normal, but isovolumic contraction duration increases, it would mean the ejection time has reduced. It is indicative of a compromised LV performance. Exact measurement of the duration of isovolumetric ventricular contraction is done by using the following parameters: Total electromechanical systole (QS2), Pre-ejection period (PEP), and LV ejection time (LVET) These can be measured by recording: ECG ~ for the QRS complex; the Q wave indicates sta of ventricular depolarization or electrical systole, Phonocardiogram ~ to record hea sounds; 2nd hea sound will mark the end of systole, and Carotid pulse ~ to record LVET, which is from the beginning of carotid pressure rise to the dicrotic notch. QS2 = electromechanical systole;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiac Output",
+    "keyPoints": [
+      "LV systole has the phases of pre-ejection isovolumic contraction and ejection.",
+      "If total systole duration remains normal, but isovolumic contraction duration increases, it would mean the ejection time has reduced.",
+      "It is indicative of a compromised LV performance."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

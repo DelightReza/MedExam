@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_5114",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "electrolyte",
+  "topicName": "Electrolyte",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 12-year-old child with Renal tubular acidosis type 1 is having muscle cramps and weakness. ECG shows all except?",
+  "options": [
+    "T wave inversion with U waves",
+    "ST depression",
+    "Heart rate of 75 beats per minute",
+    "Absent P waves"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Absent P waves.In hypokalemia, the ECG shows1. Increased amplitude and width of the P wave2. Prolongation of the PR interval3. T wave flattening and inversion4. ST depression5. Prominent U waves (best seen in the precordial leads)6. Apparent long QT interval due to fusion of the T and U waves = long QU interval.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Electrolyte",
+    "keyPoints": [
+      "Absent P waves.In hypokalemia, the ECG shows1.",
+      "Increased amplitude and width of the P wave2.",
+      "Prolongation of the PR interval3."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

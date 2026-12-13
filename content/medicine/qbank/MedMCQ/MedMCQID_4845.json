@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4845",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A neurological examination of a 47 year old woman reveals a normal corneal reflex in her right eye, but no consensual corneal reflex in her left eye. Which of the following additional findings might be expected?",
+  "options": [
+    "Absence of pupillary light reflex of the left eye",
+    "Hyperacusis of the left ear",
+    "Inability to abduct the right eye",
+    "Loss of pain and temperature of the left face"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The first trick to this question is to determine where the lesion is. The corneal reflex is tested by touching a cotton wisp to the eye. A normal response would be blinking of the ipsilateral eye as well as the contralateral eye (consensual reflex). The afferent limb of the corneal reflex is contained within the ophthalmic division of the ipsilateral ophthalmic nerve (V1), the efferent limb is by both (right and left) facial nerves (VII). This woman had a normal corneal reflex in her right eye, indicating a normal right V1 and right VII. However, she lacked a consensual reflex, indicating an abnormal left VIIth nerve. The next trick to this question is to determine what other signs a lesion in the left VIIth nerve could produce.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The first trick to this question is to determine where the lesion is.",
+      "The corneal reflex is tested by touching a cotton wisp to the eye.",
+      "A normal response would be blinking of the ipsilateral eye as well as the contralateral eye (consensual reflex)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

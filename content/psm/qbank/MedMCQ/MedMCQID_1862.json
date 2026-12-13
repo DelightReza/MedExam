@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_1862",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Screening tests could give high false positives if it satisfies which of the following epidemiologcal parameter?",
+  "options": [
+    "High specificity",
+    "High sensitivity",
+    "High prevalence",
+    "Low prevalence"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "More prevalent disease gives less is the number of false positive. Less prevalent disease gives more is the number of false positive. Highly specific screening test gives few false positive. Highly sensitive screening test gives few false negative.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "More prevalent disease gives less is the number of false positive.",
+      "Less prevalent disease gives more is the number of false positive.",
+      "Highly specific screening test gives few false positive."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

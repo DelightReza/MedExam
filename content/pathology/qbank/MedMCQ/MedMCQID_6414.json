@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6414",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Which of the following is absent in cryoprecipitate?",
+  "options": [
+    "vWf",
+    "Factor XIII",
+    "Factor VIIIc",
+    "Protein C"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Protein C * Cryoprecipitate contains fibrinogen, factor VIIIc and vWF, and factor XIII. It is most commonly used in hypofibrinogenemia (e.g. in DIC).* It can also be used in hemophilia A and von-Willebrand disease (but recombinant factor and desmopressin are preferred in these conditions).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Protein C * Cryoprecipitate contains fibrinogen, factor VIIIc and vWF, and factor XIII.",
+      "It is most commonly used in hypofibrinogenemia (e.g.",
+      "in DIC).* It can also be used in hemophilia A and von-Willebrand disease (but recombinant factor and desmopressin are preferred in these conditions)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

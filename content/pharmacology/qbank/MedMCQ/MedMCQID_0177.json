@@ -2,38 +2,36 @@
   "qid": "MedMCQID_PHARMACOLOGY_0177",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "histamine_5_ht_and_pgs",
-  "topicName": "Histamine, 5-HT and PGs",
+  "topicId": "anaesthesia",
+  "topicName": "Anaesthesia",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "A three year old child is brought to the emergency depament having just ingested a large overdose of an antihistaminic drug. This drug is a weak base capable of entering most tissues including the brain. On physical examination the hea rate is 100/ minute, blood pressure is 110/60 mm Hg and the respiratory rate is 20/ minute. In this case of poisoning:",
+  "stem": "Thiopentone is absolutely contraindicated in",
   "options": [
-    "Urinary excretion would be accelerated by administration of NH4Cl, an acidifying agent",
-    "Urinary excretion would be accelerated by administration of NaHCO 3, an alkalinizing agent",
-    "More of the drug would be ionized at blood pH than at stomach pH",
-    "Absorption of the drug would be faster from the stomach than from the small intestine."
+    "Porphyria",
+    "Moribund patients",
+    "Increased intracranial pressure",
+    "Meningitis"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "This question can be solved by the knowledge that basic drugs are ionized in the acidic medium and vice-a-versa. This antihistaminic drug is a weak base and will be highly ionized in the acidic urine. As ionized drugs cannot be reabsorbed in the nephron, urinary acidifying agents like NH4Cl will accelerate the excretion of this agent. On the other hand, NaHCO3 will decrease its excretion by increasing the unionized form. Blood pH is slightly alkaline (7.4) whereas gastric pH is highly acidic. Basic drugs are ionized more in the acidic pH, therefore option (c) is false. Only unionized molecules can cross the membranes, therefore more drug will be absorbed by the small intestine (alkaline pH).",
+  "explanationSummary": "(Porphyria): (381 -- KDT 7th edition; 536- Goodman 12th7or variegate)Thiopentone can precipitate acut intermittent or variegate porphyria in susceptible individuals therefore contraindicated. The abnormal synthesis of protoporphyrin (important in hemoglobin production) results in excess porphobilinogen. Barbiturates induce amino levulinic acid synthase, an enzyme responsible for phosphobilinogen synthesis, This leads to excessive porphobilinogen levels and can precipitate acute porphyric crises, that are manifested by severe abdominal pain, nausea, vomiting, psychiatric disorders and neurologic abnormalities",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Histamine, 5-HT and PGs",
+    "title": "Anaesthesia",
     "keyPoints": [
-      "This question can be solved by the knowledge that basic drugs are ionized in the acidic medium and vice-a-versa.",
-      "This antihistaminic drug is a weak base and will be highly ionized in the acidic urine.",
-      "As ionized drugs cannot be reabsorbed in the nephron, urinary acidifying agents like NH4Cl will accelerate the excretion of this agent."
+      "(Porphyria): (381 -- KDT 7th edition; 536- Goodman 12th7or variegate)Thiopentone can precipitate acut intermittent or variegate porphyria in susceptible individuals therefore contraindicated.",
+      "The abnormal synthesis of protoporphyrin (important in hemoglobin production) results in excess porphobilinogen."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

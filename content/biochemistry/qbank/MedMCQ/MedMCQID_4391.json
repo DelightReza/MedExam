@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4391",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "tca_cycle",
+  "topicName": "TCA Cycle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "2 carbon atoms which leave in the form of CO2 in TCA, are derived from:",
+  "options": [
+    "Acetyl CoA",
+    "Oxaloacetate",
+    "CO2",
+    "Citrate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "2 molecules of CO2 which are lost in TCA, are from Oxaloacetate. Acetyl CoA in one turn of the cycle gives it's carbons to oxaloacetate, not CO2. In the 2nd turn of the cycle , these two carbons from Oxaloacetate will be lost in the form of CO2. Answer oxaloacetate >>Acetyl CoA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "TCA Cycle",
+    "keyPoints": [
+      "2 molecules of CO2 which are lost in TCA, are from Oxaloacetate.",
+      "Acetyl CoA in one turn of the cycle gives it's carbons to oxaloacetate, not CO2.",
+      "In the 2nd turn of the cycle , these two carbons from Oxaloacetate will be lost in the form of CO2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

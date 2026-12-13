@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0679",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is a better predictor of vagal tone",
+  "options": [
+    "Basal heart rate",
+    "Ejection fraction",
+    "Stroke volume",
+    "LVET"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In the given options, all are influenced by sympathetic and parasympathetic activity. Right vagus mainly innervates SA node, right atrium and left vagus innervates left atrium, AV node, a bundle of His. But vagal innervation of the ventricle is sparse. Hence, vagal stimulation strongly inhibits heart rate (strong - negative chronotropic effect) and poorly affects the force of contraction (weak - negative inotropic effect). Moreover, vagus dominates sympathetic nerve in controlling SA node activity at rest. Therefore, basal heart rate mainly depends on the vagal tone. Ejection fraction, stroke volume, LVET (Left Ventricular Ejection Time) are mainly influenced by sympathetic stimulation as the vagus has a weaker inotropic effect.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "In the given options, all are influenced by sympathetic and parasympathetic activity.",
+      "Right vagus mainly innervates SA node, right atrium and left vagus innervates left atrium, AV node, a bundle of His.",
+      "But vagal innervation of the ventricle is sparse."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

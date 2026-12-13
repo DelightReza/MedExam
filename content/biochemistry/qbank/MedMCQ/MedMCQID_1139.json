@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1139",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following sequences places the lipoproteins in the order of most dense to least dense?",
+  "options": [
+    "HDL/VLDL/chylomicrons/LDL",
+    "HDL/LDL/VLDL/chylomicrons",
+    "LDL/chylomicrons/HDL/VLDL",
+    "VLDL/chylomicrons/LDL/HDL"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Because chylomicrons contain the most triacylglycerol, they are the least dense of the blood lipoproteins. Because VLDL contains more protein than chylomicrons, it is denser than chylomicrons, but less dense than LDL. Because LDL is produced by the degradation of the triacylglycerols of VLDL, LDL is denser than VLDL. HDL is the most dense of the blood lipoproteins. It has the most protein and the least triacylglycerol (see Tables below).The Four Major Statin Benefit GroupsPatient StatusStatin TreatmentPatient exhibits clinical atherosclerotic cardiovasculardisease (ASCVD)aIf age<=75 years, a high-intensity statina; if >75 years, or not a candidate for a high-intensity statin, a moderate-intensity statincPatient with LDL-cholesterol >=190 mg/dL;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "Because chylomicrons contain the most triacylglycerol, they are the least dense of the blood lipoproteins.",
+      "Because VLDL contains more protein than chylomicrons, it is denser than chylomicrons, but less dense than LDL.",
+      "Because LDL is produced by the degradation of the triacylglycerols of VLDL, LDL is denser than VLDL."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

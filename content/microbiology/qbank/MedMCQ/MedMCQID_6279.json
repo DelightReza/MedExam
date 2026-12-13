@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_6279",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "T helper cells recognizes -",
+  "options": [
+    "MHC class I",
+    "MHC class II",
+    "Processed peptides",
+    "Surface Ig"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "MHC restriction T cells (in contrast to B cells) cannot be activated by soluble antigens. Therefore, presentation of processed antigen by antigen presenting cells is required for induction of cell mediated immunity. T cell receptors recognizes peptide antigens that are displayed by major histo compatibility complex (MHC) molecules on the surface of antigen presenting cells. T cells develop MHC restriction so that :- Helper (CD4) T cells respond only to foreign antigens presented along with HLA class II (MHC class II). CD8 T cells respond to antigens presented along with HLA class I (MHC class I). MHC restriction refers to the fact that a given T cell will recognize a peptide antigen only when it is bound to a particular MHC molecule.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "MHC restriction T cells (in contrast to B cells) cannot be activated by soluble antigens.",
+      "Therefore, presentation of processed antigen by antigen presenting cells is required for induction of cell mediated immunity.",
+      "T cell receptors recognizes peptide antigens that are displayed by major histo compatibility complex (MHC) molecules on the surface of antigen presenting cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

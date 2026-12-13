@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_0201",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diabetes_mellitus",
+  "topicName": "Diabetes Mellitus",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Hyperglycemia is seen in all except?",
+  "options": [
+    "Cirrhosis",
+    "Myotonic dystrophy",
+    "Lipodystrophy",
+    "Sarcoma"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In cirrhosis, blood sugar is elevated, due to reduced uptake of sugar by liver. In myotonic dystrophy and lipodystrophy, there is tissue insensitivity to insulin leading to hyperglycemia. Sarcoma especially large retroperitoneal sarcomas secrete IGF-2 and lead to hypoglycaemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes Mellitus",
+    "keyPoints": [
+      "In cirrhosis, blood sugar is elevated, due to reduced uptake of sugar by liver.",
+      "In myotonic dystrophy and lipodystrophy, there is tissue insensitivity to insulin leading to hyperglycemia.",
+      "Sarcoma especially large retroperitoneal sarcomas secrete IGF-2 and lead to hypoglycaemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

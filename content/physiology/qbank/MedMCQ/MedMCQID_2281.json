@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2281",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Nitrogen washout method is used for estimating:",
+  "options": [
+    "Dead space volume",
+    "Functional residual capacity",
+    "Tidal volume",
+    "Diffusion capacity"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "B i.e. Functional residual Capacity- Residual volume is the amount of air left inside the lungs at the end of forced expiration. It cannot be measured by simple spirometerQ because the air in the residual volume of lungs can not be expired into spirometer. Because spirometer cannot measure RV, it can't be used to measure lung capacities requiring RV such as functional residual capacity (RFC =ERV + RV) and total lung capacity (TLC = VC + RV). Spirometery can not be used in a direct way to measure - Functional residual capacity (FRC), residual volume (RV) and total lung capacity (TLC)Q. Helium dilution method is used to measure them.Spirometry can measure tidal volume (TV), inspiratory reserve volume (IRV), inspiratory capacity (IC), expiratory reserve volume (ERV) and vital capacity (VC).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Functional residual Capacity- Residual volume is the amount of air left inside the lungs at the end of forced expiration.",
+      "It cannot be measured by simple spirometerQ because the air in the residual volume of lungs can not be expired into spirometer.",
+      "Because spirometer cannot measure RV, it can't be used to measure lung capacities requiring RV such as functional residual capacity (RFC =ERV + RV) and total lung capacity (TLC = VC + RV)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

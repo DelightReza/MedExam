@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4023",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following oral hypoglycemic agents is not an insulin secretogogue ?",
+  "options": [
+    "Gliclazide",
+    "Glimiperide",
+    "Repaglinide",
+    "Rosiglitazone"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Rosiglitazone is a thiazolidinedione which reduce insulin resistance by binding to the PPAR-g (peroxisome proliferator-activated receptor g) nuclear receptor (which forms a heterodimer with the retinoid X receptor). The PPAR-g receptor is found at highest levels in adipocytes. Agonists of this receptor regulate a large number of genes, promote adipocyte differentiation, reduce hepatic fat accumulation, and promote fatty acid storage. Thiazolidinediones promote a redistribution of fat from central to peripheral locations. Thus it enhances the actions of endogenous insulin. Reference : page 2415 Harrison's Principles of Internal Medicine 19th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "The PPAR-g receptor is found at highest levels in adipocytes.",
+      "Agonists of this receptor regulate a large number of genes, promote adipocyte differentiation, reduce hepatic fat accumulation, and promote fatty acid storage.",
+      "Thiazolidinediones promote a redistribution of fat from central to peripheral locations."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

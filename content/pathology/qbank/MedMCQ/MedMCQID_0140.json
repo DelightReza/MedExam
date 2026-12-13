@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PATHOLOGY_0140",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "g_i_t",
-  "topicName": "G.I.T",
+  "topicId": "female_genital_tract",
+  "topicName": "Female Genital Tract",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Increased Ig A levels are seen in",
+  "stem": "For diagnosis of carcinoma cervix, PAP smear screening is done to",
   "options": [
-    "Alcoholic hepatitis",
-    "Alcoholic cirrhosis",
-    "Microvescicular fatty change",
-    "Macrovesicular fatty change"
+    "100% Informative",
+    "Detects to change into sarcoma",
+    "Prevents progress of the disease",
+    "Every six months cervical smear in all sexually active women."
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Serum IgA increased in - Alcoholic cirrhosis Serum IgM increased in -Primary biliary cirrhosis (Ref: Clin Exp Immunol.2009 Oct; 158(1): 115-124, Liver.1984 Jun;4(3): 214-8)",
+  "explanationSummary": "C. i.e. (Prevents progress of the disease) (721- Basic pathology 8th)* PAP smear is highly effective screening tool in the detection of cervical dysplasia and carcinoma and has reduced the incidence of cervical carcinoma* Flow cytometry is used routinely in the classification of leukemias and lymphomas* Pap smear is 90- 95% accurate in detecting early lesions such as CIN but is less sensitive in detecting cancer when frankly invasive cancer or fungating masses are present. Inflammation, necrosis and hemorrhage may produce false- positive smears (608 - Harrisons 17th)* Annual cervical smear in all sexually active women (above the age of 18 years) having any risk factors",
   "distractorExclusions": [],
   "pearl": {
-    "title": "G.I.T",
+    "title": "Female Genital Tract",
     "keyPoints": [
-      "Serum IgA increased in - Alcoholic cirrhosis Serum IgM increased in -Primary biliary cirrhosis (Ref: Clin Exp Immunol.2009 Oct; 158(1): 115-124, Liver.1984 Jun;4(3): 214-8)"
+      "Inflammation, necrosis and hemorrhage may produce false- positive smears (608 - Harrisons 17th)* Annual cervical smear in all sexually active women (above the age of 18 years) having any risk factors"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

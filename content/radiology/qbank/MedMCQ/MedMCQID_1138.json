@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1138",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ct_scan",
+  "topicName": "CT SCAN",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Viual non-contrast CT is obtained in",
+  "options": [
+    "Spiral CT",
+    "Multidetector CT",
+    "Dual source CT",
+    "HRCT"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Dual-energy (DE) CT implies acquiring of data sets simultaneously at two different photon spectra in a single CT acquisition. Using the DE data sets obtained with Iodinated contrast material, an un-enhanced CT image, or 'Viual non-contrast' (VNC)-CT image of the abdomen can be generated using DE post-processing algorithms.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CT SCAN",
+    "keyPoints": [
+      "Dual-energy (DE) CT implies acquiring of data sets simultaneously at two different photon spectra in a single CT acquisition.",
+      "Using the DE data sets obtained with Iodinated contrast material, an un-enhanced CT image, or 'Viual non-contrast' (VNC)-CT image of the abdomen can be generated using DE post-processing algorithms."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

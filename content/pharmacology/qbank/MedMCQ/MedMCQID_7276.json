@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7276",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "protein_synthesis_inhibitors",
+  "topicName": "Protein Synthesis Inhibitors",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Time dependent Killing is exhibited by all the following drugs except:",
+  "options": [
+    "Ceftriaxone",
+    "Vancomycin",
+    "Gentamicin",
+    "Meropenem"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "* Time dependent killing(TDK) : Here, the killing activity depends upon the length of time, plasma concentration is above MIC. It is shown by:* Beta Lactams.* Vancomycin Concentration dependent killing(CDK) : Here, killing activity depends upon the ratio of plasma concentration to MIC.It is shown by:* Aminoglycosides.* Flouroquinolone* MetronidazoleSo, Gentamicin is the answer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Protein Synthesis Inhibitors",
+    "keyPoints": [
+      "* Time dependent killing(TDK) : Here, the killing activity depends upon the length of time, plasma concentration is above MIC."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

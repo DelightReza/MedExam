@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9108",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year-old male patient is receiving aspirin, atorvastatin, isosorbide mononitrate, and a beta-blocker for chronic stable angina. He presents to the ER with episodes of unusually severe and long-lasting anginal chest pain each day over the past 3 days. His ECG and cardiac enzymes are normal. Which of the following is the best course of action?",
+  "options": [
+    "Admit the patient and add intravenous digoxin",
+    "Admit the patient and begin low-molecular-weight (LMW) heparin and clopidogrel",
+    "Admit the patient for thrombolytic therapy",
+    "Admit the patient for observation with no change in medication"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This patient presents with acute coronary syndrome (ACS) as indicated by an increase in the frequency and severity of his previously stable angina. The unchanged ECG and normal cardiac biomarkers indicate unstable angina (UA) rather than non-ST segment elevation myocardial infarction (NSTEMI). Patients with ACS should be admitted to a cardiac unit and their medical regimen intensified, in this case with the addition of antithrombotic therapy (IV unfractionated heparin or subcutaneous low-molecular-weight heparin) and additional antiplatelet therapy (such as clopidogrel). Intravenous nitrates, glycoprotein IIb/IIIa inhibitors, and early coronary angiography can be considered. There is no role for digoxin, which would increase myocardial oxygen consumption and exacerbate the situation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "This patient presents with acute coronary syndrome (ACS) as indicated by an increase in the frequency and severity of his previously stable angina.",
+      "The unchanged ECG and normal cardiac biomarkers indicate unstable angina (UA) rather than non-ST segment elevation myocardial infarction (NSTEMI).",
+      "Intravenous nitrates, glycoprotein IIb/IIIa inhibitors, and early coronary angiography can be considered."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

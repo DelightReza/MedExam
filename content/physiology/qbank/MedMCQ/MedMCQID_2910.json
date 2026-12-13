@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2910",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "kidneys_and_body_fluids",
+  "topicName": "Kidneys and Body Fluids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Renal artery lumen is reduced by half, what will be the blood flow?",
+  "options": [
+    "Reduce by 1/2",
+    "Reduce by 1/4",
+    "Reduce by 1/16",
+    "Come to normal after autoregulation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Reduce by 1/16Option c is correct because the flow of fluids can be described by Poiseuille's Law.In which flow of liquid is directly proportional to R4, So if lumen is reduced to half then blood flow will get reduce by 1/16.Other points related to blood flow...Poiseuille's Law states that the flow (Q) of fluid is related to a number of factors:The viscosity (n) of the fluidThe pressure gradient across the vessel (P)Length (L) and diameter(r) of the vesselDiameter: Doubling the diameter of tube increases the flow rate by 16 fold (r4).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidneys and Body Fluids",
+    "keyPoints": [
+      "Key answer: Reduce by 1/16"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

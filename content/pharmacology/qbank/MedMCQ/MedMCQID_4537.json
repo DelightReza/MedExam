@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4537",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Why is a combination of Ranitidine and Sucralfate better avoided in patient with peptic ulcer disease?",
+  "options": [
+    "Ranitidine combines with sucralfate and prevents its action",
+    "Sucralfate inhibits ranitidine absorption",
+    "Ranitidine increases the gastric pH so sucralfate is not able to act",
+    "Combination of these two drugs produces serious side effects like agranulacytosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Sucralfate polymerizes at pH < 4 by cross linking of molecules, assumes a sticky gel like consistency, and then preferentially and strongly adheres to ulcer base. Ranitidine would increase the gastric pH (lower acidity) and prevent action of sucralfate by preventing its polymenzation which occurs at pH values < 4. Ref: KD Tripathi, 5th Edition, Page 596 ; Katzung, 9th Edition, Page 1043",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Sucralfate polymerizes at pH < 4 by cross linking of molecules, assumes a sticky gel like consistency, and then preferentially and strongly adheres to ulcer base.",
+      "Ranitidine would increase the gastric pH (lower acidity) and prevent action of sucralfate by preventing its polymenzation which occurs at pH values < 4.",
+      "Ref: KD Tripathi, 5th Edition, Page 596 ; Katzung, 9th Edition, Page 1043"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0590",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old female patient complains of excessive bleeding. Patient gives a history of road traffic accident 5 hours ago and had a lacerated wound on lower back region. Blood grouping test reveals presence of antigen A and antigen H. Anti Rh D antibody and anti B antibody are also present. This patient can receive transfusion from a donor with blood group?",
+  "options": [
+    "A positive",
+    "O positive",
+    "B negative",
+    "Bombay blood group"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "→ Apart from A< B and O, RBC of type O contains large amount of another antigen called H substance. → H substance is genetically different from ABO, but is a precursor of A and B antigens. → An O group individual who inherits A or B genes, but fails to inherit H gene from either parent is called Oh phenotype or Bombay blood group.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "→ Apart from A< B and O, RBC of type O contains large amount of another antigen called H substance.",
+      "→ H substance is genetically different from ABO, but is a precursor of A and B antigens.",
+      "→ An O group individual who inherits A or B genes, but fails to inherit H gene from either parent is called Oh phenotype or Bombay blood group."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5183",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is TRUE regarding excitation contraction coupling mechanism in smooth muscles?",
+  "options": [
+    "Presence of troponin is essential",
+    "Sustained contraction occurs with high calcium concentration",
+    "Phosphorylation of actin is required for contraction",
+    "Presence of cellular calcium is essential to cause muscle contraction"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Depending on the activating stimulus, Ca2+ increase can be due to influx through voltage- or ligand-gated plasma membrane channels, efflux from intracellular stores through the RyR receptors, efflux from intracellular stores through the inositol trisphosphate receptor (IP3R) Ca2+ channel, or a combination of these channels. The lack of troponin in smooth muscle prevents Ca2+ activation troponin binding. They do not have the troponin system, and the light chains of smooth muscle myosin molecules differ from those of striated muscle myosin. Myosin in smooth muscle must be phosphorylated for activation of the myosin ATPase. Sustained contraction is by latch bridge mechanism by which myosin cross-bridges remain attached to actin for some time after the cytoplasmic Ca2+ concentration falls.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The lack of troponin in smooth muscle prevents Ca2+ activation troponin binding.",
+      "They do not have the troponin system, and the light chains of smooth muscle myosin molecules differ from those of striated muscle myosin.",
+      "Myosin in smooth muscle must be phosphorylated for activation of the myosin ATPase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_1536",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 20-year-old man is being treated for acute lymphoblastic leukemia. While neutropenic, he becomes severely hypotensive with a temperature of 38.5degC. His blood pressure is 80/60 mm Hg, pulse 120/min, and heart sounds are normal. The JVP is below the sternal angle, lungs are clear, and his extremities are warm and flushed. What would central hemodynamic monitoring reveal?For the above patient, select the hemodynamic parameters that are most likely to apply.",
+  "options": [
+    "decreased right atrial pressure (RAP), low cardiac output (CO), and increased systemic vascular resistance (SVR)",
+    "increased RAP, decreased CO, increased SVR",
+    "increased RAP, decreased CO, decreased SVR",
+    "decreased RAP, increased CO, decreased SVR"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In septic shock, right atrial pressure, and systemic vascular resistance are low. Cardiac output can be normal or high in early sepsis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "In septic shock, right atrial pressure, and systemic vascular resistance are low.",
+      "Cardiac output can be normal or high in early sepsis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0880",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Therapeutic index of drug is indicator of:",
+  "options": [
+    "Potency",
+    "Safety",
+    "Efficacy",
+    "All"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "SafetyTherapeutic index is ratio of LD50 and ED50. LD50 is defined as lethal dose which kill 50 % animals who are given the dose. ED50 is defined as effective dose which is effective in 50 % of the population. It is also known as margin of safety.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "SafetyTherapeutic index is ratio of LD50 and ED50.",
+      "LD50 is defined as lethal dose which kill 50 % animals who are given the dose.",
+      "ED50 is defined as effective dose which is effective in 50 % of the population."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PHYSIOLOGY_0139",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Maximum regenerative capacity is of ?",
+  "stem": "Constriction of the afferent aeriole to the kidney glomerulus results in:",
   "options": [
-    "Liver cells",
-    "Kidney cells",
-    "Intestinal epithelium",
-    "Neurons"
+    "Reduction of glomerular filtration rate and decreased urinary output",
+    "Increased urine output",
+    "Increased glomerular filtration rate and no change in urine output.",
+    "Decreased urine output"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Intestinal epitheliumCells with good regenerative capacityi) Surface epithelium (stratified squamous) of skin, oral cavity, vagina and cervix.ii) Lining mucosa of all excretory ducts of glands (Salivary gland, pancreas, biliary duct).iii) Columinar epithelium of GIT (Intestinal mucosa) and uterus.iv) Transitional epithelium of the urinary tract.v) Bone marrow cells and hematopoietic cells.vi) Basal cells of epithelia.Cells with limited regenerative capacity i) Parenchymal cells of liver, kidney and pancreas.ii) Mesenchymal cells, e.g., fibroblast and smooth muscles.iii) Vascular endotheliumiv) Osteoblast, chondroblastv) Resting lymphocytes and other leukocytes.Cells with no regenerative capacity i) Neuronsii) Cardiac muscleiii) Skeletal muscle.",
+  "explanationSummary": "The kidney is innervated primarily by the sympathetic nervous system, and as such, regulates the contraction of the smooth muscle surrounding the afferent and efferent aerioles of the glomerulus. Sympathetic stimulation to the efferent glomerular aerioles causes their constriction and increases the filtration rate, leading to an increase in urinary output. Similarly, with the loss of sympathetic innervation, such as due to sympathectomy of the kidney, relaxation of tone of the afferent aeriole occurs and the filtration rate increases, which results in an increased urine output. Decreased urine output may result from the constriction of the afferent aerioles, leading to a decrease in glomerular filtration rate.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "Key answer: Intestinal epithelium"
+      "The kidney is innervated primarily by the sympathetic nervous system, and as such, regulates the contraction of the smooth muscle surrounding the afferent and efferent aerioles of the glomerulus.",
+      "Sympathetic stimulation to the efferent glomerular aerioles causes their constriction and increases the filtration rate, leading to an increase in urinary output.",
+      "Decreased urine output may result from the constriction of the afferent aerioles, leading to a decrease in glomerular filtration rate."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

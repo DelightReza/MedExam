@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2721",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "maternal_and_child_care",
+  "topicName": "Maternal and child care",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a subcenter population, Crude bih rate(CBR) is 20. What is the minimum expected number of pregnancies registered with ANM?",
+  "options": [
+    "110",
+    "120",
+    "55",
+    "100"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Total subcenter population= 5000 In the given question, Total CBR= 20 per 1000 mid-year population So, for 5000 population, expected number of bihs in a year = 20/1000 * 5000= 100 bihs. Now since, Aboions and still bihs account for 10% of wasted pregnancies. So, expected number of total pregnancies in 1 year= 100+(10% of 100) = 100+10 = 110 pregnancies As per thumb rule , ANM should have atleast 50% pregnancies registered with her. Hence, total minimum expected registered pregnancies with ANM= 50% of 110= 55 Ref: Park 25th edition Pgno: 559",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Maternal and child care",
+    "keyPoints": [
+      "Total subcenter population= 5000 In the given question, Total CBR= 20 per 1000 mid-year population So, for 5000 population, expected number of bihs in a year = 20/1000 * 5000= 100 bihs.",
+      "Now since, Aboions and still bihs account for 10% of wasted pregnancies.",
+      "So, expected number of total pregnancies in 1 year= 100+(10% of 100) = 100+10 = 110 pregnancies As per thumb rule , ANM should have atleast 50% pregnancies registered with her."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

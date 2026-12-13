@@ -2,33 +2,34 @@
   "qid": "MedMCQID_RADIOLOGY_0141",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "genitourinary_radiology",
-  "topicName": "Genitourinary radiology",
+  "topicId": "skeletal_system",
+  "topicName": "Skeletal system",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Imaging modality employed in PI-RAD repoing scheme for prostate glands is all except:-",
+  "stem": "Based upon this PA ulnar detion view of the wrist, what is the MOST likely diagnosis?",
   "options": [
-    "MR spectroscopy",
-    "Dynamic contrast enhancement",
-    "Diffusion weighted MRI",
-    "T2W imaging"
+    "Osteomyelitis",
+    "De Quervain tenosynovitis",
+    "Hyperophic osteoahropathy",
+    "Rheumatoid ahritis"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "PI-RADS is for prostate lesions based on multi-parametric MRI. It includes:- T2 weighted imaging for transitional zone of prostate - Diffusion weighted imaging/ADC score for peripheral zone of prostate- Dynamic contrast enhancement PI-RADS PI-RADS 1 = Very low (clinically significant cancer highly unlikely) PI-RADS 2 = Low (clinically significant cancer unlikely) PI-RADS 3 = Intermediate (clinically significant cancer equivocal) PI-RADS 4 = High (clinically significant cancer likely) PI-RADS 5 = Very high (clinically significant cancer highly likely)",
+  "explanationSummary": "There is focal periostitis at the radial styloid. The radial styloid itself is normal. This is secondary to adjacent inflammation at the extensor pollicis brevis and abductor pollicis longus tendons (De Quervains tenosynovitis). The periosteal reaction of osteomyelitis is usually associated with abnormal underlying bone. The periosteal reaction of hyperophic osteoahropathy is more diffuse involving both the radius and ulna. New bone formation is not a feature of rheumatoid ahritis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Genitourinary radiology",
+    "title": "Skeletal system",
     "keyPoints": [
-      "PI-RADS is for prostate lesions based on multi-parametric MRI."
+      "There is focal periostitis at the radial styloid.",
+      "The radial styloid itself is normal.",
+      "This is secondary to adjacent inflammation at the extensor pollicis brevis and abductor pollicis longus tendons (De Quervains tenosynovitis)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

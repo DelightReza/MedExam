@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3495",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "structure_and_function_of_protein",
+  "topicName": "Structure and function of protein",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "False about signal recognition paicle ?",
+  "options": [
+    "SRP R is a docking protein",
+    "SRP-SRP R are GTP bound",
+    "Binding of signal sequence to SRP resumes translation",
+    "Sec 61 complex is a 3 membrane protein conducting channel"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Binding of a signal sequence to SRP temporarily blocks the translation SIGNAL RECOGNITION: Signal recognition sequence originates from ribosomes & bind to SRP. This causes temporary arrest in elongation of translation. SRP guides the protein to SRP-R. SRP-ribosome -nascent protein binds to SRP-R then SRP guides the protein to SRP-R. The SRP is released from SRP-R. The ribosome binds to sec 61 complex ( translocon ), then the signal peptide gets inseed into the channel in translocon and translation resumes. Interaction of SRP - SRP-R occurs GTP hydrolysis Reference: Harper; 30th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Structure and function of protein",
+    "keyPoints": [
+      "Binding of a signal sequence to SRP temporarily blocks the translation SIGNAL RECOGNITION: Signal recognition sequence originates from ribosomes & bind to SRP.",
+      "This causes temporary arrest in elongation of translation.",
+      "SRP guides the protein to SRP-R."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

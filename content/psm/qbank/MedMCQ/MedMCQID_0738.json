@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0738",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a 4 x 5 table for Chi-square test, what is the degree of freedom?",
+  "options": [
+    "20",
+    "16",
+    "12",
+    "9"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Used to test ignificanc of association between two quantititve dataRef : K. Park 23rd ed. / 852* DEGREE OF FREEDOM: it is the no. of observations in a dataset that can freely vary once the parameters have been estimated.* It is used in chi-square test and t-test.* DOF: (c-1) (r-1), where c is no. of columns and r is no. of rows.* In the given question there are 4 columns and 5 rows.* Therefore (4-1) (5-1) gives 12.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "Used to test ignificanc of association between two quantititve dataRef : K.",
+      "/ 852* DEGREE OF FREEDOM: it is the no.",
+      "of observations in a dataset that can freely vary once the parameters have been estimated.* It is used in chi-square test and t-test.* DOF: (c-1) (r-1), where c is no."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

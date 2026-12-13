@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_8700",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "copd_and_asthma",
+  "topicName": "COPD and Asthma",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the best management option in a patient with COPD, with low SpO2 at rest?",
+  "options": [
+    "Quit smoking",
+    "Bronchodilators",
+    "Low flow Oxygen",
+    "Mucolytics"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In COPD, non-uniform ventilation and ventilation-perfusion mismatching leads to localized vasoconstriction Supplemental oxygen abolishes this constriction, leading to improved ventilation/perfusion ratio. High flow oxygen is not tolerated as it leads to crusting, dryness and epistaxis. While continuous therapy is required for patients who show hypoxemia at rest, intermittent treatment during specific periods may be used for patients who demonstrate intermittent hypoxemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "COPD and Asthma",
+    "keyPoints": [
+      "High flow oxygen is not tolerated as it leads to crusting, dryness and epistaxis.",
+      "While continuous therapy is required for patients who show hypoxemia at rest, intermittent treatment during specific periods may be used for patients who demonstrate intermittent hypoxemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

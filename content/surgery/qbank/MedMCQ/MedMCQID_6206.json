@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_6206",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "breast",
+  "topicName": "Breast",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 65-year-old woman undergoes a lumpectomy and sentinel lymph node biopsy and is found to have a 5 mm tubular cancer ER and PR positive and a negative sentinel lymph node. What adjuvant treatment should be recommended?",
+  "options": [
+    "Chemotherapy and radiation",
+    "Radiation treatment only",
+    "Hormonal therapy only",
+    "Radiotherapy and hormonal therapy"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Generally, patients with small (<1 cm) breast cancers, which are pathologically node negative, are spared from chemotherapy. Radiation and hormonal therapy is indicated. Partial breast irradiation can be offered though there is no current randomized data to show the best modality of treatment (currently an ongoing NSABP/RTOG trial).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Breast",
+    "keyPoints": [
+      "Generally, patients with small (<1 cm) breast cancers, which are pathologically node negative, are spared from chemotherapy.",
+      "Radiation and hormonal therapy is indicated.",
+      "Partial breast irradiation can be offered though there is no current randomized data to show the best modality of treatment (currently an ongoing NSABP/RTOG trial)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6651",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_failure",
+  "topicName": "Respiratory Failure",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "pH = 7.30, pCO2 = 38, HCO3 = 18 signifies:",
+  "options": [
+    "Metabolic acidosis with compensatory respiratory alkalosis",
+    "Respiratory acidosis with compensatory metabolic alkalosis",
+    "Respiratory alkalosis with compensatory metabolic acidosis",
+    "Metabolic acidosis with respiratory acidosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "* Since pH is less, and HCO3 is less it implies metabolic acidosis. * Now for compensation pCO2= HCO3+15 = 18 + 15 = 33. * The value predicted is not matching with given pCO2 of 38 mm Hg. * It implies compensation is not there and it is a Mixed disorder * Conclusion metabolic acidosis with respiratory acidosis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory Failure",
+    "keyPoints": [
+      "* Since pH is less, and HCO3 is less it implies metabolic acidosis.",
+      "* Now for compensation pCO2= HCO3+15 = 18 + 15 = 33.",
+      "* The value predicted is not matching with given pCO2 of 38 mm Hg."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

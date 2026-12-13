@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0069",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Example of Dystrophic calcification-",
+  "stem": "Which of the following causes vasodilation?",
   "options": [
-    "Hyperparathyroidism",
-    "Sarcoidosis",
-    "Hypervitaminosis D",
-    "Myositis ossificans"
+    "Thromboxane A2",
+    "Prostaglandin E2",
+    "Histamine",
+    "Serotonin"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Myositis ossificansMyositis Ossificans (MO) is an unusual pathological entity still largely unknown, characterized by dystrophic calcification leading to heterotopic ossification of intramuscular connective tissue.DYSTROPHIC CALCIFICATION may occur due to 2 types of causes:Calcification in dead tissueCalcification of degenerated tissue.Calcification in dead tissue:Caseous necrosis in tuberculosisLiquefaction necrosis in chronic abscessesFat necrosis following acute pancreatitis or traumatic fatnecrosis in the breast results in the deposition of calcium soaps.Gamma-Gandy bodies in chronic venous congestion (CVC) of the spleen is characterized by calcific deposits admixed with haemosiderin on fibrous tissue.Infarcts may sometimes undergo dystrophic calcification.Thrombi, especially in the veins, may produce phleboliths.Haematomas…",
+  "explanationSummary": "Major vasoactive amine responsible for vasodilation is Histamine. It causes dilation of aerioles and increases the permeability of venules. Prostaglandins can also cause vasodilation but major chemical responsible is histamine. Serotonin (5hydroxytryptamine) is a preformed vasoactive mediator present in platelets and ceain neuroendocrine cells, such as in the gastrointestinal tract, and in mast cells in rodents but not humans.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Myositis ossificans"
+      "Major vasoactive amine responsible for vasodilation is Histamine.",
+      "It causes dilation of aerioles and increases the permeability of venules.",
+      "Prostaglandins can also cause vasodilation but major chemical responsible is histamine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

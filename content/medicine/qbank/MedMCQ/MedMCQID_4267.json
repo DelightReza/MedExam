@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_4267",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "drugs",
+  "topicName": "Drugs",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Disinterest in food with protein/calorie malnutritionFor each of the above mention side effects, select the most likely medication to cause them.",
+  "options": [
+    "selective serotonin reuptake inhibitors (SSRIs)",
+    "mineral oil",
+    "diuretics",
+    "INH"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Tricyclic antidepressants and SSRIs are both effective treatments for depression, but their side effect profiles are different. Tricyclics can promote weight gain while weight loss is more common with SSRIs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Drugs",
+    "keyPoints": [
+      "Tricyclic antidepressants and SSRIs are both effective treatments for depression, but their side effect profiles are different.",
+      "Tricyclics can promote weight gain while weight loss is more common with SSRIs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

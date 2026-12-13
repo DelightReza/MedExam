@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10196",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cytotoxic T cells induced by infection with virus A will kill target cells",
+  "options": [
+    "From the same host infected with any virus",
+    "Infected by virus A and identical at class I MHC loci to the cytotoxic T cells",
+    "Infected by virus A and identical at class II MHC loci to the cytotoxic T cells",
+    "Infected with any virus and identical at class I MHC loci to the cytotoxic cells"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The CD8+ cytotoxic T cells have antigen specific T-cell receptors (TCR) on their membranes that will recognize and bind to self class I antigens. Since the viral peptides are presented as a complex with the self class I antigens, the CD8+ cells can now recognize and react to the virus A peptides. Remember that class I antigens are expressed on all nucleated cells and platelets. Ref: Levinson W. (2012). Chapter 58. Cellular Basis of the Immune Response. In W. Levinson (Ed), Review of Medical Microbiology & Immunology, 12e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The CD8+ cytotoxic T cells have antigen specific T-cell receptors (TCR) on their membranes that will recognize and bind to self class I antigens.",
+      "Since the viral peptides are presented as a complex with the self class I antigens, the CD8+ cells can now recognize and react to the virus A peptides.",
+      "Remember that class I antigens are expressed on all nucleated cells and platelets."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

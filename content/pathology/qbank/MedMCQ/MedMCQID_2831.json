@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2831",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Father has a blood group B : Mother has AB : Children are not likely to have the following blood group -",
+  "options": [
+    "0",
+    "A",
+    "B",
+    "AB"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Blood group 0'A' antigen, 'B' allel gives Type 'EV antigen, and 0 allel gives type '0' antigen.o Both A and B are dominant over '0'.o So, person with AA antigen & AO antigen will have 'A' blood group, person with BB antigen & BO antigen will have`Er blood group, and only 00 people have type '0' blood.o When both A and B antigen are present then the case is different -o A and B antigen show codominance when present together. So, an individual with AB allel will have phenotype of both A and B --> AB blood group.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "So, an individual with AB allel will have phenotype of both A and B --> AB blood group."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

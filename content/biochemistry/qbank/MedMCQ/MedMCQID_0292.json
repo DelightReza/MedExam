@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0292",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Patients with diabetes frequently report changing visual acuities when their glucose levels are chronically high. Which of the following could explain the fluctuating acuity with high blood glucose levels?",
+  "options": [
+    "Increased sorbitol in the lens",
+    "Decreased fructose in the lens",
+    "Increased oxidative phosphorylation in the lens",
+    "Macular degeneration"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Fluctuating levels of sugars and sugar alcohols in the lens can cause fluctuating visual acuity. With high blood glucose, there would be increased levels of sorbitol in the lens. The lens does not contain mitochondria and cannot use the TCA cycle/electron transport chain to generate energy. Galactitol causes the same problems as sorbitol, but galactitol is derived from galactose, whereas sorbitol is produced from glucose. The patient has high glucose levels, so galactitol would not be expected to accumulate in the lens. Macular degeneration affects the retina, but in this case, it is the lens that is the affected tissue. Reducing fructose levels in the lens would reduce sorbitol levels, which would ease the visual acuity problem, not make it occur.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "Fluctuating levels of sugars and sugar alcohols in the lens can cause fluctuating visual acuity.",
+      "With high blood glucose, there would be increased levels of sorbitol in the lens.",
+      "The lens does not contain mitochondria and cannot use the TCA cycle/electron transport chain to generate energy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

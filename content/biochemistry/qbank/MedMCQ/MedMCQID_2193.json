@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2193",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "After overnight fasting, levels of Glucose transporters are reduced in",
+  "options": [
+    "Brain cells",
+    "Hepatocytes",
+    "Adipocytes",
+    "RBCs"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Overnight fasting causes insulin levels to fall. This decreases the number of glucose transporters which are insulin dependent. Insulin-dependent glucose transporters are GLUT-4, present in adipocytes, skeletal and cardiac muscles. Rest of the glucose transporters are not insulin dependent.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Overnight fasting causes insulin levels to fall.",
+      "This decreases the number of glucose transporters which are insulin dependent.",
+      "Insulin-dependent glucose transporters are GLUT-4, present in adipocytes, skeletal and cardiac muscles."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,32 +2,33 @@
   "qid": "MedMCQID_RADIOLOGY_0175",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiotherapy_pa_1",
-  "topicName": "Radiotherapy Pa 1",
+  "topicId": "ct_scan",
+  "topicName": "CT SCAN",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Radioisotope study preferred for detection of parathyroid adenoma is?",
+  "stem": "One side weakness, On NCCT No hemorrhage seen, BP is 160/100 what you should do as clinician?",
   "options": [
-    "I-131",
-    "Sestamibi scan",
-    "Thallium-201 scan",
-    "Tc 99m-MDP"
+    "Manage BP",
+    "Do Nothing",
+    "Thrombolytics",
+    "Aspirin plus Clopidogril"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Sestamibi Scan Is preferred isotope study used for Parathyroid Adenoma I-131 is used for Systemic Radiotherapy of Thyroid Cancers Thallium-201 scan is used for Myocardial Perfusion Tc99m-MDP/Medronate is used for Bone scan",
+  "explanationSummary": "- One sided weakness indicates stroke. Stroke - IOC for stroke - NCCT - IOC for acute infarct / ischemic stroke is MRI (Diffusion weighted MRI) NCCT Hyperdense Hypodense / normal Haemorrhagic stroke Ischemic stroke / acute infarct - If MRI cannot be done and ischemic stroke is suspected: Sta thrombolytics. - BP should not be managed unless more than 180/110- ONLY aspirin is proven to be useful as an antiplatelet in the management of acute infarcts.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiotherapy Pa 1",
+    "title": "CT SCAN",
     "keyPoints": [
-      "Key answer: Sestamibi scan"
+      "- One sided weakness indicates stroke.",
+      "- BP should not be managed unless more than 180/110- ONLY aspirin is proven to be useful as an antiplatelet in the management of acute infarcts."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

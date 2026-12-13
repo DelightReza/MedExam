@@ -2,34 +2,34 @@
   "qid": "MedMCQID_OBGYN_0019",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#InvestigationOfChoice"
   ],
-  "stem": "A 32 weeks pregnant female presented with labor pains and minimal vaginal discharge, on analysis of the cervicovaginal discharge showed presence of fetal fibronectin. What is the probable diagnosis?",
+  "stem": "What is the Ilekt step in management of a 32 years old woman with a 5 years history of primary infeil-ity with bilateral tubal block seen at cornu on hys-terosalpingogram?",
   "options": [
-    "Preterm labour",
-    "IUGR",
-    "IUD",
-    "Cervical infection"
+    "In vitro feilization",
+    "Laparoscopy and hysteroscopy",
+    "Intracytoplasmic sperm injection",
+    "Tuboplasty"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Fibronectin is a glycoprotein that binds amnion and chorion to the decidua of uterus. Normally present in the cervicovaginal secretions before 22 weeks and after 37 weeks of pregnancy. Presence of Fibronectin (>50ng/ml) in between these weeks is suggestive of preterm labor. When the test is negative it reassures that delivery will not occur within next 7 days.",
+  "explanationSummary": "Answer- B. Laparoscopy and hysteroscopyBilateral tubal block at cornu should be confirmed using Laparoscopy and hysteroscopy (Chromopeubation test), which is the gold standard. Trestment of choice will be tuboplosty, but other causes like spasm shoukl be ruled out ss hysterosalpingogram is not a very reliable test.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Fibronectin is a glycoprotein that binds amnion and chorion to the decidua of uterus.",
-      "Normally present in the cervicovaginal secretions before 22 weeks and after 37 weeks of pregnancy.",
-      "Presence of Fibronectin (>50ng/ml) in between these weeks is suggestive of preterm labor."
+      "Laparoscopy and hysteroscopyBilateral tubal block at cornu should be confirmed using Laparoscopy and hysteroscopy (Chromopeubation test), which is the gold standard.",
+      "Trestment of choice will be tuboplosty, but other causes like spasm shoukl be ruled out ss hysterosalpingogram is not a very reliable test."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

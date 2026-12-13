@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4174",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "infectious_lung_disease_pneumonia",
+  "topicName": "Infectious Lung Disease: Pneumonia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 80-year-old woman, a retirement home resident, has multiple bouts of pneumonia caused by Streptococcus pneumoniae. In an attempt to prevent such infections, polyvalent vaccines directed at multiple serotypes of the organism have been administered but have not elicited long-acting immunity. Which of the following is the probable explanation for this phenomenon?",
+  "options": [
+    "Memory T lymphocytes respond poorly to polysaccharide antigens.",
+    "S. pneumoniae evades host immune response response by forming capsular coatings composed of host proteins and recognized as \"self\" antigens.",
+    "The bacterial capsule binds C3b, facilitating activation of the alternative complement pathway, inducing complement-mediated lysis, and preventing immunization.",
+    "The capsular polysaccharides of S. pneumoniae have limited hapten potential"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Antibody responses to the more than 80 differing carbohydrate capsular antigens of the various strains of S. pneumoniae are generally T-cell-independent, and antibody formation is entirely B-cell-mediated. Because of this, memory cells are not formed, and long-lasting immunity is not achieved.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infectious Lung Disease: Pneumonia",
+    "keyPoints": [
+      "Antibody responses to the more than 80 differing carbohydrate capsular antigens of the various strains of S.",
+      "pneumoniae are generally T-cell-independent, and antibody formation is entirely B-cell-mediated.",
+      "Because of this, memory cells are not formed, and long-lasting immunity is not achieved."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

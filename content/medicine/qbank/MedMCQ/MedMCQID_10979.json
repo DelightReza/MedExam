@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_10979",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "flow_volume_curve_spirometry_and_dlco",
+  "topicName": "Flow Volume curve, Spirometry and DLCO",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of these pulmonary changes are seen in restrictive lung disease except:",
+  "options": [
+    "|FEV1/FVC",
+    "|TLC",
+    "|RV",
+    "| VC"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Vital capacity is sum of ERV + TV + IRV. All these lung volumes are Reduced in Restrictive lung disease due to pulmonary fibrosis. Do not mix with Timed vital capacity which is a ratio of FEV1/ FVC and is increased in restrictive lung disease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Flow Volume curve, Spirometry and DLCO",
+    "keyPoints": [
+      "Vital capacity is sum of ERV + TV + IRV.",
+      "All these lung volumes are Reduced in Restrictive lung disease due to pulmonary fibrosis.",
+      "Do not mix with Timed vital capacity which is a ratio of FEV1/ FVC and is increased in restrictive lung disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

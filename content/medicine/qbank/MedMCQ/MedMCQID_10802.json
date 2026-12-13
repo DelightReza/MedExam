@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10802",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "interstitial_lung_disease",
+  "topicName": "Interstitial Lung Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The chest CXR of patient shows?",
+  "options": [
+    "Emphysema",
+    "Reticular shadows",
+    "Batwing edema",
+    "Kerley B lines"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CXR shows the presence of reticular nodular shadows in both lung fields. Choice A is ruled out since emphysema shows hyperinflation with flattening of the diaphragm. Choice C and D are associated with increased CT ratio and cardiac borders can be ruled out. Hence answer by exclusion is choice B",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Interstitial Lung Disease",
+    "keyPoints": [
+      "CXR shows the presence of reticular nodular shadows in both lung fields.",
+      "Choice A is ruled out since emphysema shows hyperinflation with flattening of the diaphragm.",
+      "Choice C and D are associated with increased CT ratio and cardiac borders can be ruled out."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

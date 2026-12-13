@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0608",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year-old nursing home resident presents with a 3-day history of progressive shortness of breath and cough. The lung examination reveals right basilar crackles. The chest x-ray shows right lower lobe consolidation. Sputum culture grows methicillin-resistant Staphylococcus aureus (MRSA) Select the most appropriate isolation precaution.",
+  "options": [
+    "Standard precautions",
+    "Contact precautions",
+    "Droplet precautions",
+    "Airborne precautions"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "There are four types of isolation precautions that can be implemented in health care settings. Any given patient might require more than one type of precaution. Standard precautions apply when interacting with any patient, regardless of the diagnosis. They include hand washing before and after contact with every patient and the use of gloves, gowns, masks, and eye protection when contact with open sores, blood, or body secretions is anticipated. Contact precautions reduce the risk of spreading microorganisms that are transmitted by direct or indirect contact. They include private room placement of the patient and the use of gloves and gowns when in contact with the patient or the immediate environment.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "There are four types of isolation precautions that can be implemented in health care settings.",
+      "Any given patient might require more than one type of precaution.",
+      "Standard precautions apply when interacting with any patient, regardless of the diagnosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

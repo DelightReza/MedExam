@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1432",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with history of episodic painful edema of face and larynx. Which of the following is likely to be deficient in this patient?",
+  "options": [
+    "Properidin",
+    "Complement C3",
+    "Complement C5",
+    "CI Esterase Inhibitor"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "History of recurrent episodes of painful edema of face and larynx suggests a diagnosis of hereditary angioneurotic edema which is caused by deficiency of C1 esterase inhibitor. C1 esterase inhibitor (C1 INH) is an alpha-globulin, which controls the first stage of the classic complement pathway and inhibits thrombin, plasmin, and kallikrein. Deficiency results in spontaneous activation of C1, leading to consumption of C2 and C4. It is decreased in Hereditary angioedema. Ref: Pocket Guide to Diagnostic Tests, 5th Edition By Diana Nicoll, 5th Edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "History of recurrent episodes of painful edema of face and larynx suggests a diagnosis of hereditary angioneurotic edema which is caused by deficiency of C1 esterase inhibitor.",
+      "C1 esterase inhibitor (C1 INH) is an alpha-globulin, which controls the first stage of the classic complement pathway and inhibits thrombin, plasmin, and kallikrein.",
+      "Deficiency results in spontaneous activation of C1, leading to consumption of C2 and C4."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

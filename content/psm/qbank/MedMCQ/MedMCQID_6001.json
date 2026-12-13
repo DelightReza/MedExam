@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6001",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You have diagnosed a patient clinically as having SLE and ordered 6 tests. Out of which 4 tests have come positive and 2 are negative. To determine the probability of SLE at negative. To determine the probability of SLE at this point, you need to know-",
+  "options": [
+    "Prior Probability of SLE; sensibility and specificity of each test",
+    "Incidence of SLE predictive value of each test",
+    "Incidence and prevalence of SLE",
+    "Relative risk of SLE in this patient"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": ".sensitivity is the ability of a test to identify correctly those who actually have the disease,that is true positives.specificity is the ability of a test to identify correctly those who in actual do not have the disease.prior probability of disease such as SLE can be calculated by knowing these. ref:park&;s textbook,22 nd ed,pg 131",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      "ref:park&;s textbook,22 nd ed,pg 131"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

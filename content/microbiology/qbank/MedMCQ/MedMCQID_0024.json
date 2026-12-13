@@ -2,36 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0024",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Adult stage of filarial worms responsible for diseases in all of the following except:",
+  "stem": "A 6-month child presented with diarrhea and vomiting for three days. Which of the following enterotoxin is most likely responsible for the condition?",
   "options": [
-    "Brugia malayi",
-    "Onchocerca volvulus",
-    "Mansonella ozzardi",
-    "Wuchereria bancrofti"
+    "NSP4",
+    "NSP6",
+    "VP3",
+    "VP7"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Onchocerca volvulus Adult stage of Onchocerca volvulus filarial worms does not cause any illness or disease.Onchocerciasis:Primarily affects skin, eyes & lymph nodes.In contrast to pathology in lymphatic filariasis, onchocerciasis damage elicited by microfilariae & not by adult parasites.Onchocerca microfilariae:Released from female worms causing most severe damage.Migrating microfilariae (exclusively found in interstitial fluids of skin & subdermal tissues not bloodstream).Cause changes in skin pigment & loss of elastic fibers a \"hanging groin, severe intractable & intolerable pruritus.Blindness (primarily men) develops over many years - Due to microfilariae accumulation in vitreous humor.Are not blood borne & hence, concentrate & remain in eye.Visual clouding, photophobia & ultimately retinal damage a Incurable blindness.(Ref: Harrison…",
+  "explanationSummary": "NSP4Rotavirus nonstractural protein 4 (NSP4) is known to function as an intracellalar receptor at the endoplssmic reticalam (ER) critical to virul morphogenesis and is the first characterized virul enterotoxin.The associntion of NSP4 snd cuveolin-I contributes to NSP4 intrqcellular trfficking from the ER to the cell surfuce and speculate that exogenously added NSP4 stimulutes sigaaling molecules located in caveola microdomains.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Key answer: Onchocerca volvulus"
+      "Key answer: NSP4"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -2,35 +2,36 @@
   "qid": "MedMCQID_RADIOLOGY_0133",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiotherapy_pa_1",
-  "topicName": "Radiotherapy Pa 1",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Intraoperative Radiotherapy for treating pancreatic carcinoma mainly uses",
+  "stem": "Right anterior oblique view of chest X–ray true is/are – a) Cassette near right shoulderb) Cassette near left shoulderc) Arch of Aorta best seend) Left atrial enlargement can be diagnosede) Mitral & tricuspid valves better seen",
   "options": [
-    "Alpha Rays",
-    "Gamma Rays",
-    "Electron Beam",
-    "Proton beam"
+    "ad",
+    "c",
+    "ac",
+    "ab"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Electron Beam is preferred for intraoperative Radiotherapy. The Intraoperative radiotherapy (IO) appears to be an ideal therapeutic strategy for pancreatic cancer, Having the advantage of enabling the delivery of high doses of radiation to areas that are at risk for microscopic disease, saving critical organs and reducing the possibility of inducing radiotoxicity.",
+  "explanationSummary": "In RAO view of chest, the patient is rotated 45° to the left (right side is more forward) and the cassette is close to the right front (right shoulder) of the patient. The RAO view is generally used for the assessment of the pulmonary artery, right ventricle, and size of the left atrium.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiotherapy Pa 1",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Electron Beam is preferred for intraoperative Radiotherapy."
+      "In RAO view of chest, the patient is rotated 45° to the left (right side is more forward) and the cassette is close to the right front (right shoulder) of the patient.",
+      "The RAO view is generally used for the assessment of the pulmonary artery, right ventricle, and size of the left atrium."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

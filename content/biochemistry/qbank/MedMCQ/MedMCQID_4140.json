@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4140",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following enzymes is stimulated by glucagon?",
+  "options": [
+    "Acetyl-CoA carboxylase",
+    "Glycogen phosphorylase",
+    "Glycogen synthase",
+    "HMG-CoA reductase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Before you staed analyzing all of the answer choices you should have reminded yourself that glucagon increases serum glucose. So an enzyme stimulated by glucagon might be involved in either the breakdown of glycogen to glucose (glycogenolysis) or in the creation of glucose from noncarbohydrate precursors (gluconeogenesis). Glycogen phosphorylase catalyzes the first step in glycogenolysis; it makes sense that it would be stimulated by glucagon. Acetyl-CoA carboxylase catalyzes the first step in fatty acid synthesis, an anabolic process that would be stimulated by insulin, not glucagon. As its name implies, glycogen synthase is involved in the synthesis of glycogen. Glucagon (and epinephrine) stimulate the phosphorylation and inactivation of glycogen synthase. HMG-CoA reductase is the key enzyme involved in the synthesis of cholesterol.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Before you staed analyzing all of the answer choices you should have reminded yourself that glucagon increases serum glucose.",
+      "So an enzyme stimulated by glucagon might be involved in either the breakdown of glycogen to glucose (glycogenolysis) or in the creation of glucose from noncarbohydrate precursors (gluconeogenesis).",
+      "Glycogen phosphorylase catalyzes the first step in glycogenolysis; it makes sense that it would be stimulated by glucagon."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

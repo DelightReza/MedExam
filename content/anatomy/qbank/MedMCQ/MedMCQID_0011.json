@@ -1,35 +1,36 @@
 {
   "qid": "MedMCQID_ANATOMY_0011",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "FMGE",
+  "year": 2018,
   "subjectId": "anatomy",
-  "topicId": "anatomy_high_yield",
-  "topicName": "Anatomy High-Yield",
-  "repeatTags": [],
+  "topicId": "fmge_2018",
+  "topicName": "FMGE 2018",
+  "repeatTags": [
+    "FMGE Dec 2018"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Nucleus in brain common to IX, X and XI cranial nerves:",
+  "stem": "Which branch of fascial nerve supplies muscles of lower lip (FMGE Dec 2018)",
   "options": [
-    "Nucleus solitarius",
-    "Nucleus ambiguus",
-    "Dentate nucleus",
-    "Red nucleus"
+    "Temporal",
+    "Cervical",
+    "Buccal",
+    "Mandibular"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The nucleus ambiguus is a group of large motor neurons, situated deep in the medullary reticular formation. The nucleus ambiguus contains the cell bodies of nerves that innervate the muscles of the soft palate, pharynx, and larynx which are strongly associated with speech and swallowing. Nucleus in brain common to IX, X and XI cranial nerves is nucleus ambiguous.",
+  "explanationSummary": "-TEMPORAL BRANCH-Supply upper pa of orbicularis oculi and frontalis -ZYGOMATIC BRANCH-Supply lower pa of orbicularis oculi -BUCCAL BRANCH-Supply upper orbicularis oris, zygomaticus minor/major -MARGINAL MANDIBULAR BRANCH-Supply lower lip-Mentalis, lower orbicularis oris, depressor labii inferioris -CERVICAL BRANCH -Supply Platysma",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy High-Yield",
+    "title": "FMGE 2018",
     "keyPoints": [
-      "The nucleus ambiguus is a group of large motor neurons, situated deep in the medullary reticular formation.",
-      "The nucleus ambiguus contains the cell bodies of nerves that innervate the muscles of the soft palate, pharynx, and larynx which are strongly associated with speech and swallowing.",
-      "Nucleus in brain common to IX, X and XI cranial nerves is nucleus ambiguous."
+      "Key answer: Mandibular"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

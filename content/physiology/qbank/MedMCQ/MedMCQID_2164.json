@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2164",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "blood_physiology",
+  "topicName": "Blood Physiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A woman whose blood type is A, Rh positive and a man whose blood type is B, Rh positive come to the clinic with a 3-year-old girl whose blood type is O, Rh negative. What can be said about the relationship of these two adults to this child?",
+  "options": [
+    "The woman can be the child's natural mother, but the man cannot be the natural father",
+    "The man can be the child's natural father, but the woman cannot be the natural mother",
+    "Neither adult can be the natural parent of this child",
+    "This couple can be the natural parents of this child"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Each parent needs only a single allele for either the A or B antigen or the Rh(D) antigen to express these antigens on their blood cells and other cell types. Thus, if each parent also carries an allele for blood type O, as well as a null allele for the Rh(D) antigen, then the child can be homozygous for the recessive O allele and the Rh(D)-negative allele.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood Physiology",
+    "keyPoints": [
+      "Each parent needs only a single allele for either the A or B antigen or the Rh(D) antigen to express these antigens on their blood cells and other cell types.",
+      "Thus, if each parent also carries an allele for blood type O, as well as a null allele for the Rh(D) antigen, then the child can be homozygous for the recessive O allele and the Rh(D)-negative allele."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

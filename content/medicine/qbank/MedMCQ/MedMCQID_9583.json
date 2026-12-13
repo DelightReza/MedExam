@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9583",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following represents ventricular depolarization on ECG?",
+  "options": [
+    "PQ",
+    "PR",
+    "QRS",
+    "ST"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "P wave which represents atrial depolarization. The QRS complex represents ventricular depolarization and the ST-T-U complex (ST segment, T wave, and U wave) represents ventricular repolarization. The J point is the junction between the end of the QRS complex and the beginning of the ST segment. Atrial repolarization (ST and T) is usually too low in amplitude to be detected, but it may become apparent in conditions such as acute pericarditis and atrial infarction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "P wave which represents atrial depolarization.",
+      "The QRS complex represents ventricular depolarization and the ST-T-U complex (ST segment, T wave, and U wave) represents ventricular repolarization.",
+      "The J point is the junction between the end of the QRS complex and the beginning of the ST segment."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

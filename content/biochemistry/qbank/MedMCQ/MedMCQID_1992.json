@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1992",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "translation",
+  "topicName": "Translation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is an example of post-translational modification?",
+  "options": [
+    "Glutamate to Glutamine",
+    "Proline to Hydroxyproline",
+    "Aspaate to Asparagine",
+    "Leucine to Isoleucine"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Proline has its own codons, hydroxy proline does not have. hydroxyproline is formed from proline by post-translational modification. Glutamate to glutamine is mutation, not post-translational modification. The same is true for option c and d.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Translation",
+    "keyPoints": [
+      "Proline has its own codons, hydroxy proline does not have.",
+      "hydroxyproline is formed from proline by post-translational modification.",
+      "Glutamate to glutamine is mutation, not post-translational modification."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

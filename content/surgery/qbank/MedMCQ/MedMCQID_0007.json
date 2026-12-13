@@ -2,36 +2,35 @@
   "qid": "MedMCQID_SURGERY_0007",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Most common mediastinal tumor:",
+  "stem": "A 60 years old male presented with fever, chills and dysuria. Patient was hospitalized in emergency for 5 days. PSA level was 7.4. Next best step in this patient:",
   "options": [
-    "Neurogenic tumor",
-    "Thymoma",
-    "Lymphoma",
-    "Bronchogenic cyst"
+    "Repeat PSA",
+    "TURP",
+    "TRUS guided biopsy",
+    "Antibiotics and admit"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "M/C Mediastinal tumor - Neurogenic tumor M/C anterior mediastinal tumor - Thymoma Mediastinal Tumors in Adults Tumor Type Percentage of Total Location Neurogenic tumors 21 Posterior Cysts 20 All Thymomas 19 Anterior Tumor Type Percentage of Total Location Lymphomas 13 Anterior/middle Germ cell tumors 11 Anterior Mesenchymal tumors 7 All Endocrine tumors 6 Anterior/middle Mediastinal Tumors in Children Tumor Type Percentage of Total Location Neurogenic tumors 400 Posterior Lymphomas 180 Anterior/middle Cysts 18 All Germ cell tumors 11 Anterior Mesenchymal tumors 9 All Thymomas Rare Anterior MEDIASTINAL MASSES (MM) MC anterior MM: Thymoma Q MC middle MM: Cyst (Pericardial cyst is MC) MC posterior MM: Neurogenic tumors MC MM (overall): Neurogenic tumors MM seen in all three compaments of mediastinum: Lymphoma, bronchogenic cyst & mesenchymal…",
+  "explanationSummary": "Answer- D. Antibiotics and admitTreatment for acute bacterial prostatitis:MC used antibiotics are: TMP-SMX and Ciprofloxacin (Both are having better concentration in prostatic tissue)Around 4-6 weeks of antibiotic therapy is used to ave chronic bacterial prostatitis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Neurogenic tumor"
+      "Key answer: Antibiotics and admit"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

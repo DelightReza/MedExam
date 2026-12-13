@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8416",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 60-year-old white woman presents for an office visit. Her mother recently broke her hip, and the patient is concerned about her own risk for osteoporosis. She weighs 165 lb and is 5 ft 6 in tall. She has a 50-pack-year history of tobacco use. Medications include a multivitamin and levothyroxine 50 mg/d. Her exercise regimen includes mowing the lawn and taking care of the garden. She took hormone replacement therapy for 6 years after menopause, which occurred at age 49. Which recommendation for osteoporosis screening is most appropriate for this patient?",
+  "options": [
+    "Nuclear medicine bone scan",
+    "Dual-x-ray absorptiometry (DXA) scan",
+    "Quantitative CT bone densitometry",
+    "Peripheral bone densitometry"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This woman has an increased risk of fragility fracture; so screening before age 65 is recommended. Her risk factors include estrogen deficiency, positive family history of hip fracture, and tobacco use; therefore peripheral bone densitometry, such as a heel quantitative ultrasound, would not be sufficient. The heel ultrasound, which does predict fracture risk in women over 65, is less accurate than DXA and is useful for population-wide screening programs, not individual treatment recommendations. A nuclear medicine bone scan has no role in the diagnosis of osteoporosis. Quantitative CT allows for adequate prediction of vertebral fractures but is not considered standard of care at this time and exposes the patient to greater radiation than DXA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "This woman has an increased risk of fragility fracture; so screening before age 65 is recommended.",
+      "The heel ultrasound, which does predict fracture risk in women over 65, is less accurate than DXA and is useful for population-wide screening programs, not individual treatment recommendations.",
+      "A nuclear medicine bone scan has no role in the diagnosis of osteoporosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

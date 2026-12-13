@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0902",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What percent of electron energy is converted into heat during production of X-rays?",
+  "options": [
+    "99%",
+    "94%",
+    "89%",
+    "84%"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The purpose of the target in an x-ray tube is to convert the kinetic energy of the colliding electrons into x-ray photons. The conversion of the kinetic energy of the electrons into x-ray photons is an inefficient process, with more than 99% of the electron kinetic energy converted to heat. The target is made of tungsten, an element that has several characteristics of an ideal target material, including the following: High atomic number (74), allows for efficient x-ray production. High melting point (3422°C), to withstand heat produced during x-ray production. High thermal conductivity(173 Wm-1K-1), to dissipate the heat produced away from the target. Low vapor pressure at the working temperatures of an x-ray tube, to help maintain vacuum in the tube at high operating temperatures.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "The purpose of the target in an x-ray tube is to convert the kinetic energy of the colliding electrons into x-ray photons.",
+      "The conversion of the kinetic energy of the electrons into x-ray photons is an inefficient process, with more than 99% of the electron kinetic energy converted to heat.",
+      "The target is made of tungsten, an element that has several characteristics of an ideal target material, including the following: High atomic number (74), allows for efficient x-ray production."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

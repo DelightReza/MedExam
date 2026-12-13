@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0807",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An infant presents with mild anemia, jaundice, and splenomegaly. A complete blood count with differential reveals spherocytosis; the reticulocyte count is elevated. The parents state that several relatives have also suffered from a similar illness.The infant's condition is most likely caused by defective?",
+  "options": [
+    "Clathrin",
+    "Connexon",
+    "Dynein",
+    "Spectrin"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The infant is suffering from hereditary spherocytosis, a disease that can result from defective erythrocyte cytoskeletal proteins such as spectrin or ankyrin. Spectrin is a cytoskeletal protein in the erythrocyte that binds to the ankyrin/band 3 protein complex. It also binds to a protein 4.1/actin complex to form a stable suppoing cytoskeletal network just below the plasma membrane. This helps to maintain the biconcave shape of the cell. Defective spectrin can lead to a destabilization of this network and a tendency of the affected cells to assume a spherical shape and become osmotically fragile. Such cells often become trapped in the splenic cords, and are subsequently destroyed by phagocytes. This can lead to hemolytic anemia, jaundice and splenomegaly. Clathrin is a protein found on the cytoplasmic side of the plasma membrane.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The infant is suffering from hereditary spherocytosis, a disease that can result from defective erythrocyte cytoskeletal proteins such as spectrin or ankyrin.",
+      "Spectrin is a cytoskeletal protein in the erythrocyte that binds to the ankyrin/band 3 protein complex.",
+      "It also binds to a protein 4.1/actin complex to form a stable suppoing cytoskeletal network just below the plasma membrane."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

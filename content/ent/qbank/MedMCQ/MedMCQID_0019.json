@@ -2,10 +2,10 @@
   "qid": "MedMCQID_ENT_0019",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not a cause of Squamous cell Carcinoma for Head & Neck:",
+  "stem": "A patient of carcinoma larynx with stridor presents in casualty, immediate management is -",
   "options": [
-    "EBV",
-    "HPV",
-    "Betel Nut",
-    "Vitamin A"
+    "Planned tracheostomy",
+    "Immediate tracheostomy",
+    "High dose steroid",
+    "Intubate, give bronchodilator and wait for 12 hours, if no response, proceed to tracheostomy"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Risk factors for head and neck cancer Tobacco Alcohol Prolonged sun exposure Viruses (HPV) & (EBV) Gender M>F, age > 40yrs Poor oral / dental hygiene; betel nut consumption Environmental or occupational factors Poor nutrition - vitamin A & B deficiency, iron deficiency In question they have mentioned vitamin A NOT vitamin A deficiency",
+  "explanationSummary": "Carcinoma larynx presenting with stridor means it is subglottic laryngeal carcinoma .Ideally in such cases emergency laryngectomy should be performed. “In the case of a large subglottic tumour presenting with respiratory obstruction a case could be made for doing an emergency laryngectomy.” But it is not given in the options: Intubation can not be done as growth is seen in subglottic area therefore tube can not be put. Planned tracheostomy can not be done as patient is suffering from stridor, which is an emergency. Therefore we will have to do emergency tracheostomy. With the precaution that the area of cancer should be removed within 72 hours.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Key answer: Vitamin A"
+      "Carcinoma larynx presenting with stridor means it is subglottic laryngeal carcinoma .Ideally in such cases emergency laryngectomy should be performed.",
+      "Planned tracheostomy can not be done as patient is suffering from stridor, which is an emergency.",
+      "Therefore we will have to do emergency tracheostomy."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

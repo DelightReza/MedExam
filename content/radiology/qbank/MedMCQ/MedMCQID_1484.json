@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1484",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ct_scan",
+  "topicName": "CT SCAN",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is true about Lipoma on USG, MRI & CT",
+  "options": [
+    "it is hypoechoic,hypointense,hypodense",
+    "it is hyperechoic,hyperintense,hyperdense",
+    "it is hypoechoic,hypointense hyperdense",
+    "it is hyperechoic,hyperintense,hypodense"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Fat is hyperechoic (white) on Ultrasound. Fat is hyperintense(white) on both T1 & T2 W MRI in modern MRI sequences. Fat is hypodense (black) on CT with Hu of around -100 HU. On CT, lipomas are well-demarcated homogeneous masses of hypodensity (-90 to -150 HU). USG of lipoma of thigh CT axial view showing lipoma in right lateral aspect of neck. MRI T1 W image axial view showing lipoma in left cheek.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CT SCAN",
+    "keyPoints": [
+      "Fat is hyperechoic (white) on Ultrasound.",
+      "Fat is hyperintense(white) on both T1 & T2 W MRI in modern MRI sequences.",
+      "Fat is hypodense (black) on CT with Hu of around -100 HU."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

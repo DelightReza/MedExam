@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_3404",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 2-year-old had been treated three times with ampicillin for acute otitis media. Fluid aspirated from his middle ear during placement of tympanostomy tubes grows Moraxella catarrhalis, which is resistant to ampicillin. Which enzyme is responsible for this resistance?",
+  "options": [
+    "Acetyltransferase",
+    "Lactamase",
+    "Catalase",
+    "DNase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Most isolates of Moraxella catarrhalis, a common cause of acute otitis media, produce b-lactamase (b) making them resistant to the penicillin. They are almost all susceptible to third-generation cephalosporins, macrolides, tetracycline (contraindicated in a 2-year-old), trimethoprim/sulfamethoxazole, and ampicillin/sulbactam. Chloramphenicol acetyltransferase (a) is responsible for naturally occurring chloramphenicol resistance in bacteria. Aminoglycoside phosphotransferases (e) confer resistance to aminoglycoside antibiotics. Catalase (c) is an enzyme involved in the detoxification of the reactive oxygen species H2 O2 ; DNase (d) is an enzyme that destroys DNA. Both are produced by M. catarrhalis, but neither is involved in antibiotic resistance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Most isolates of Moraxella catarrhalis, a common cause of acute otitis media, produce b-lactamase (b) making them resistant to the penicillin.",
+      "They are almost all susceptible to third-generation cephalosporins, macrolides, tetracycline (contraindicated in a 2-year-old), trimethoprim/sulfamethoxazole, and ampicillin/sulbactam.",
+      "Chloramphenicol acetyltransferase (a) is responsible for naturally occurring chloramphenicol resistance in bacteria."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

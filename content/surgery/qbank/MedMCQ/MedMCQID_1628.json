@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1628",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A female presented with a pigmented lesion with irregular border and variegated coloring diagnosed as melanoma. Which classification can be used for staging melanoma?",
+  "options": [
+    "Breslow",
+    "Clark",
+    "Both",
+    "Bethseda"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Melanoma Staging Committee of the American Joint Committee on cancer (AJCC) published the most recent melanoma TNM staging classification. Depth of invasion is the most impoant histologic prognostic parameter in primary melanoma. Breslow depth and Clark level are two different classifications of depth of invasion. Breslow depth is a quantitative measurement of the depth of invasion by measuring the tumor thickness with an ocular micrometer. Clark's staging refers to the histologic level of invasion, using the epidermis, papillary dermis, reticular dermis, and subcutaneous fat as the histologic boundaries. With the 2002 AJCC staging classification, tumor thickness measured by Breslow depth was determined to be primary factor for T staging.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Melanoma Staging Committee of the American Joint Committee on cancer (AJCC) published the most recent melanoma TNM staging classification.",
+      "Depth of invasion is the most impoant histologic prognostic parameter in primary melanoma.",
+      "Breslow depth and Clark level are two different classifications of depth of invasion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

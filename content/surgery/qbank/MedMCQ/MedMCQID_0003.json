@@ -1,33 +1,36 @@
 {
   "qid": "MedMCQID_SURGERY_0003",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2013,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
-  "repeatTags": [],
+  "repeatTags": [
+    "AIIMS May 2013"
+  ],
   "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In a couple for treatment of infeility from the last four years, female paner is normal. Male paner has 0.8 ml semen volume per ejaculate on two repeated samples and absent fructose, with no sperms on examination under microscope. What is the next line of management?",
+  "stem": "A 17-year-old female underwent Fine Needle Aspiration cytology (FNAC) for a lump in the breast which was non-tender, firm and mobile. Which of the following features would suggest finding of a benign breast disease?",
   "options": [
-    "Per-rectal examination to check ejaculatory duct obstruction",
-    "Give antioxidants",
-    "Testicular biopsy",
-    "Transrectal ultrasound to detect duct obstruction"
+    "Dyscohesive ductal epithelial cells without cellular fragments",
+    "Tightly arranged ductal epithelial cells with dyscohesive bare nuclei",
+    "Stromal predominance with spindle cells",
+    "Polymorphism with single or arranged ductal epithelial cells"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Transrectal ultrasound to detect duct obstructionAbsent fructose with no sperms in ejaculate is suggestive of obstruction of vas deferens with seminal vesicle agenesis or obstruction. Next line of management in this patient would be transrectal ultrasound to detect duct obstruction.Transrectal Ultrasound-High-frequency (5-7) mHz transrectal ultrasound (TRUS) offers superb imaging of the prostate, seminal vesicles, and ejaculatory ducts.Due to both accuracy and convenience, TRUS has replaced surgical vasography in the diagnosis of obstructive lesions that cause infeility.",
+  "explanationSummary": "Tightly arranged ductal epithelial cells with dyscohesive bare nuclei Non-tender, firm and mobile breast lump in a female of age 17 years is suggestive of fibroadenoma, in which tightly arranged ductal epithelial cells with dyscohesive bare nuclei are seen on FNAC. (AIIMS May 2013 repeat) Fibroadenoma: Diagnostic findings on needle biopsy consist of: Abundant stromal cells which appear as bare bipolar nuclei Sheets of fairly uniform-size epithelial cells that are typically arranged in either an antler like pattern or a honeycomb pattern. Foam cells and apocrine cells may also be seen, although these are less diagnostic features.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Transrectal ultrasound to detect duct obstructionAbsent fructose with no sperms in ejaculate is suggestive of obstruction of vas deferens with seminal vesicle agenesis or obstruction."
+      "Foam cells and apocrine cells may also be seen, although these are less diagnostic features."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

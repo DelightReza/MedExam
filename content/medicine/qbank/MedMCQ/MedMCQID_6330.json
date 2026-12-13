@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6330",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "emergency_clinical_scenario",
+  "topicName": "Emergency Clinical Scenario",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "This patient, previously healthy, came with dyspnea and low grade fever since 4 months. His lungs are clear. JVP is normal. ECG showed low voltage complexes. What is the possible diagnosis?",
+  "options": [
+    "Syphilitic aoic aneurysm",
+    "Hyperophic cardiomyopathy",
+    "Rheumatic mitral stenosis",
+    "Tuberculous pericardial effusion"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The presence of low grade fever and dyspnea indicates an infective pathology. CXR shows an increased CT Ratio which could be Tuberculous pericardial effusion. The diagnosis is given more credence due to ECG showing low voltage ECG which is seen with an effusion. Disease Features Syphilitic Aoic aneurysm Vasa vasorum undergo hyperplastic thickening of their walls, restricting blood flow and causing ischemia of outer 2/3rd of the aoic wall.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Emergency Clinical Scenario",
+    "keyPoints": [
+      "The presence of low grade fever and dyspnea indicates an infective pathology.",
+      "CXR shows an increased CT Ratio which could be Tuberculous pericardial effusion.",
+      "The diagnosis is given more credence due to ECG showing low voltage ECG which is seen with an effusion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

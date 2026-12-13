@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4626",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Transamination reaction isa) Net deamination with splitting of NH3 b) α-ketoglutarate is NH2 donorc) Transaminase enzyme & pyridoxal PO4 binding is covalentd) Glutamate is formede) Non reversible pingpong reaction",
+  "options": [
+    "ab",
+    "bc",
+    "cd",
+    "ac"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Transamination and deamination are a different process (option 'a' is wrong):- i) Transamination: Transfer of amino group from α-amino acid to α-keto acid. ii)Deamination: Release of nitrogen as ammonia from glutamate. α-Ketoglutarate is an acceptor of the amino group (not donor). The donor of the amino group is a-amino acid. Transamination is catalyzed by transaminases and coenzyme pyridoxal phosphate (PLP) is present at the catalytic site of all transaminases. During transamination, glutamate is formed. Transamination reactions are readily reversible and therefore also function in amino acid biosynthesis. Transamination occurs via a 'ping-pong mechanism' in which the first substrate bound and its product is released prior to the binding of the second substrate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Transamination and deamination are a different process (option 'a' is wrong):- i) Transamination: Transfer of amino group from α-amino acid to α-keto acid.",
+      "ii)Deamination: Release of nitrogen as ammonia from glutamate.",
+      "α-Ketoglutarate is an acceptor of the amino group (not donor)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

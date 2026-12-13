@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_9358",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An elective surgery is to be done in a patient taking heavy doses of Aspirin. Management consists of :",
+  "options": [
+    "Proceed with surgery",
+    "Stopping aspirin for 7 days and then do surgery",
+    "Preoperative platelet transfusion",
+    "Intra operative platelet transfusion"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Stop aspirin for 7 days and then do surgery \"Aspirin should be stopped 1 week before elective surgery.\" - KDT Aspirin, even in small doses, irreversibly inhibits Thrombooxane A2 (TXA2) synthesis by platelets. Thus it interferes with platelet aggregation and increase the bleeding time. This effect lasts for a week, the turnover time of platelets.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Thus it interferes with platelet aggregation and increase the bleeding time.",
+      "This effect lasts for a week, the turnover time of platelets."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2546",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "oncology",
+  "topicName": "Oncology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 56-year-old man is evaluated for recent onset painful skin lesion which involves his abdominal wall. The lesion started 3 days ago as a small erythematous macule which has gradually increased in size to a large purpuric lesion with bulla formation. He is afebrile and does not recall any trauma. His medical history is significant for atrial fibrillation; he was recently switched from rivaroxaban to warfarin due to the high cost of rivaroxaban.What is the most probable cause of the condition?",
+  "options": [
+    "Rivaroxaban",
+    "Low-molecular-weight heparin",
+    "Warfarin",
+    "Low dose aspirin (81 mg/d)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Malignancy is a recognized risk factor for venous thromboembolism (VTE), and VTE is the second leading cause of death in cancer patients. Procoagulant molecules expressed both by cancer cells and host tissue contribute to this condition. Low-molecular-weight heparin (LMWH) is the preferred anticoagulant for long-term treatment in patients with cancer. When compared with warfarin, LMWH reduces the rate of recurrent VTE without significant risk of bleeding. Newer anticoagulants such as rivaroxaban have not been adequately tested for cancer-induced VTE yet.Young patients with unprovoked VTE, a history of unexplained VTE, or family history of VTE raise the suspicion of an inherited hypercoagulable disorder.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oncology",
+    "keyPoints": [
+      "Malignancy is a recognized risk factor for venous thromboembolism (VTE), and VTE is the second leading cause of death in cancer patients.",
+      "Procoagulant molecules expressed both by cancer cells and host tissue contribute to this condition.",
+      "Low-molecular-weight heparin (LMWH) is the preferred anticoagulant for long-term treatment in patients with cancer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

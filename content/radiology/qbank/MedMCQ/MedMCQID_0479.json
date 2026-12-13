@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0479",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ct_scan",
+  "topicName": "CT SCAN",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All The following are true statements except?",
+  "options": [
+    "MRI is preferred investigation in evaluating superior sulcus tumors",
+    "CECT is preferred in evaluating patients with abdominal trauma",
+    "Spiral Ct with contrast is preferred modality in evaluating patients with Head Trauma",
+    "MRI is preferred modality for evaluating posterior mediastinal masses"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "*IOC for Head Trauma is NCCT *IOC for Abdominal Trauma Is CECT, Initial Investigation is FAST.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "CT SCAN",
+    "keyPoints": [
+      "*IOC for Head Trauma is NCCT *IOC for Abdominal Trauma Is CECT, Initial Investigation is FAST."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

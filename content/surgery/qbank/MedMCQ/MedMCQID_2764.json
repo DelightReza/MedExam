@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_2764",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "breast",
+  "topicName": "Breast",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40-year-old patient is diagnosed with a localized 1 cm infiltrating ductal cancer after a needle core biopsy of the lesion. She is clinical node negative; a lumpectomy and sentinel lymph node biopsy are performed. The patient develops an anaphylactic response during the case. Which of the following substances was the likely causative agent?",
+  "options": [
+    "Fluorescein",
+    "99 Tc radiolabeled colloid",
+    "Isosulfan blue dye",
+    "Methylene blue dye"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Both methylene blue or isosulfan (lymphazurin) blue dye can be used for sentinel lymph node identification and have been associated with some allergic reactions. Isosulfan blue has been associated with rare anaphylactic reactions in <1% of patients. Methylene blue can cause skin necrosis if injected too superficially. Fluorenscein and indigo carmine are not given in these surgeries. 99 Tc is given for the lymphoscintigraphy and gamma probe isolation of the sentinel node and has no known anaphylactic reactions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Breast",
+    "keyPoints": [
+      "Both methylene blue or isosulfan (lymphazurin) blue dye can be used for sentinel lymph node identification and have been associated with some allergic reactions.",
+      "Isosulfan blue has been associated with rare anaphylactic reactions in <1% of patients.",
+      "Methylene blue can cause skin necrosis if injected too superficially."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

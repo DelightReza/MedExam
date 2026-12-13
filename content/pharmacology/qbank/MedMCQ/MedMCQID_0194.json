@@ -2,33 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0194",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which laxative acts by opening of Chloride channels ?",
+  "stem": "All of the following drugs can be administered in acute hypeension during labour,except",
   "options": [
-    "Docusate",
-    "Anthraquinone",
-    "Lubiprostone",
-    "Bisacodyl"
+    "IV Labetalol",
+    "IV Nitroprusside",
+    "IV Hydralazine",
+    "IV Esmolol"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Lubiprostone o Lubiprostone is used for chronic constipation, it acts by - o Stimulating Cl- channel opening in the intestine. Increasing liquid secretion in gut. Decreasing transit time.",
+  "explanationSummary": "Sodium nitroprusside is contraindicated in eclampsia. Contraindications. Sodium nitroprusside should not be used for compensatory hypeension (e.g. due to an anteriovenous stent or coarctation of the aoa). It should not be used in patients with inadequate cerebral circulation or in patients who are near death. Refer kDT 7/e p732",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "Cardiovascular system",
     "keyPoints": [
-      "Lubiprostone o Lubiprostone is used for chronic constipation, it acts by - o Stimulating Cl- channel opening in the intestine.",
-      "Increasing liquid secretion in gut."
+      "Sodium nitroprusside is contraindicated in eclampsia.",
+      "Sodium nitroprusside should not be used for compensatory hypeension (e.g.",
+      "due to an anteriovenous stent or coarctation of the aoa)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

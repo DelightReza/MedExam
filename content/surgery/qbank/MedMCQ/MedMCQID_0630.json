@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_SURGERY_0630",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "trauma",
+  "topicName": "Trauma",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
+  ],
+  "stem": "A hemodynamically stable patient with blunt abdominal trauma, the best investigation is ?",
+  "options": [
+    "CECT abdomen",
+    "MRI abdomen",
+    "DPL",
+    "FAST"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "CT Scan of Abdomen: It is most commonly used and better investigation for abdominal trauma. It is useful in blunt/penetrating trauma, suspected pancreas, spleen, liver, duodenal, retroperitoneal injuries. Smaller injuries, early haemoperitoneum are better detected. It is noninvasive, highly specifi c, highly accurate (96%), with low false-positive/low false-negative, noninvasive. Diagnostic Peritoneal Lavage (DPL) (by Perry) It is useful in blunt injury abdomen. It is not very useful in penetrating injury, bowel injury, retroperitoneal and pelvic injuries. Focused abdominal sonar trauma (FAST): It is rapid, noninvasive, poable bedside method of investigation focusing on pericardium, splenic, hepatic and pelvic areas. It is not reliable for bowel or penetrating injuries. It often needs to be repeated.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Trauma",
+    "keyPoints": [
+      "CT Scan of Abdomen: It is most commonly used and better investigation for abdominal trauma.",
+      "It is useful in blunt/penetrating trauma, suspected pancreas, spleen, liver, duodenal, retroperitoneal injuries.",
+      "Smaller injuries, early haemoperitoneum are better detected."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

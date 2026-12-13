@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1291",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "oxygen_dependent_bacterial_killing",
+  "topicName": "Oxygen dependent bacterial killing",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following molecules/enzymes may contribute in generating free oxygen radicals within neutrophils for killing intracellular bacteria, except-",
+  "options": [
+    "Nitric oxide",
+    "Fenton's reaction",
+    "NADPH oxidase",
+    "Catalase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "* Catalase, present in peroxisomes, catalyzes the decomposition of hydrogen peroxide (2H2O2 - O2 + 2H2O). It is one of the most active enzymes known, capable of degrading millions of molecules of H2O2 per second. *iNOS, the type that is involved in microbial killing, is expressed when macrophages are activated by cytokines (e.g., IFN-g)or microbial products, and induces the production of NO.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oxygen dependent bacterial killing",
+    "keyPoints": [
+      "* Catalase, present in peroxisomes, catalyzes the decomposition of hydrogen peroxide (2H2O2 - O2 + 2H2O).",
+      "It is one of the most active enzymes known, capable of degrading millions of molecules of H2O2 per second.",
+      "*iNOS, the type that is involved in microbial killing, is expressed when macrophages are activated by cytokines (e.g., IFN-g)or microbial products, and induces the production of NO."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

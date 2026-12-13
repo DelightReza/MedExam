@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0786",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anaesthesia",
+  "topicName": "General anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old female underwent surgery.Postoperatively she told the anesthetist that she was aware of preoperative events.Intraoperative awareness is evaluated by",
+  "options": [
+    "Pulse oximetry",
+    "Colour doppler",
+    "Bispectral imaging",
+    "End tidal CO2"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A bispectral index (BIS) monitor is commonly utilized to assess depth of sedation when administering sedative, hypnotic, or anesthetic agents during surgical and medical procedures. The depth of sedation is calculated by measuring cerebral electric activity an electroencephalogram (EEG). The BIS algorithm processes the frontal EEG and conves the signal to a waveform on the BIS monitor 100 to 90-awake and responding appropriately to verbal stimulation 80 to 70-responsive to loud commands or mild shaking 70 to 60-intense tactile stimulation is needed for a response 60 to 40-unresponsive to verbal stimulus; general anesthesia obtained with a low chance for explicit recall less than 40-deep hypnotic state; possible protective responses still intact.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anaesthesia",
+    "keyPoints": [
+      "A bispectral index (BIS) monitor is commonly utilized to assess depth of sedation when administering sedative, hypnotic, or anesthetic agents during surgical and medical procedures.",
+      "The depth of sedation is calculated by measuring cerebral electric activity an electroencephalogram (EEG)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

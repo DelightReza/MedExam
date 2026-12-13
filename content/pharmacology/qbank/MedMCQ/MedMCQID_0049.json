@@ -2,34 +2,36 @@
   "qid": "MedMCQID_PHARMACOLOGY_0049",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#DrugOfChoice",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following hormone is/are under inhibitory control of hypyothalamus?",
+  "stem": "All of the following can be used to decreased intraocular pressure in glaucoma except?",
   "options": [
-    "Prolactin",
-    "Only Prolactin",
-    "Only Growth hormone",
-    "Both Prolactin and Growth hormone"
+    "Mannitol",
+    "Methazolamide",
+    "Clonidine",
+    "Dexamethasone"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine. Somatostatin inhibits GH, ACTH, TSH. Dopamine inhibits prolactin. GH is under both stimulatory (GHRH) and inhibitory control (Somatostatin) Prolactin is only under inhibitory control (dopamine). Note: Read the question carefully; if they ask which hormones of anterior pituitary are under inhibitory control (as in this question), answer should be both prolactin and GH. However, if they ask the question, which hormone is ONLY under inhibitory control, then answer should be only prolactin.",
+  "explanationSummary": "Explanation- Dexamethasone is a coicosteroid. coicosteroids are contraindicated in Glaucoma , as they result in fuher increase in the intraocular pressure. Mannitol is drug of choice for acute congestive glaucoma. For acute attack of close angle glaucoma mannitol is given IV it result in considerable decrease in Intraocular pressure.Hypeonic mannitol decongest the eye by osmotic action. TOPICAL DRUGS FOR GLAUCOMA b-Adrenergic blockers a-Adrenergic agonists Prostaglandin analogues Carbonic anhydrase inhibitors Miotics Timolol Betaxolol Levobunolol Caeolol Dipivefrine Apraclonidine Brimonidine Latanoprost Travoprost Bimatoprost Dorzolamide Brinzolamide Pilocarpine Physostigmine Echothiophate Methazolamide is carbonic anhydride inhibitor and clonidine is alpha 2 agonist. These can also cause decrease in intra ocular pressure.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Inhibitory hormones secreted by hypothalamus are somatostatin and dopamine.",
-      "Somatostatin inhibits GH, ACTH, TSH.",
-      "Dopamine inhibits prolactin."
+      "Explanation- Dexamethasone is a coicosteroid.",
+      "coicosteroids are contraindicated in Glaucoma , as they result in fuher increase in the intraocular pressure.",
+      "Mannitol is drug of choice for acute congestive glaucoma."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0826",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A drug X has affinity to bind with albumin and Y has 150 times more affinity to bind with albumin than X. TRUE statement is :",
+  "options": [
+    "Drug X will available more in tissues",
+    "Drug Y will be more available in tissues",
+    "Free cone, of drug X in blood will me more",
+    "Toxicity of Y will be more"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Drug X will be available more in tissues In the question drug X has 150 times lower affinity to bind with albumin than drug Y and it is clearly given in the book that highly plasma protein bound drugs are largely restricted to the vascular compartment and tends to have lower volume of distribution. So it is clear that volume of distribution of drug X will be greater than drug Y and thus it will be more available to the tissue.Now don't get confused with the option \"Free concentration of drug X in blood will be more,\" Make it clear that free concentration of the drug does not depend upon the plasma protein binding.The other clinically significant implications of plasma protein binding are :Bound fraction is not available for action.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "Key answer: Drug X will available more in tissues"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

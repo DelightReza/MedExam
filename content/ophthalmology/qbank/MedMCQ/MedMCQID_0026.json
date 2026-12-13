@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0026",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The spectacles are used in:",
+  "stem": "All of the following can be used to decrease IOP in glaucoma except",
   "options": [
-    "Progressive glasses for presbyopia",
-    "Bifocal glasses for presbyopia",
-    "Bifocals for pediatric pseudophakia",
-    "Bifocals for adult aphakia"
+    "Mannitol",
+    "Carbonic anhydrase inhibitor",
+    "Apraclonidine",
+    "Dexamethasone"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The image shows bifocal glasses of executive type which is especially used in case of paediatric pseudophakia and not in adult aphakia or presbyopia. Other types of bifocals are K or D bifocals which are used for adults with presbyopia Progressive glasses avoid the sudden jump in power in the lenses and provide a smooth transition from the power for distance vision to the power for the near vision thereby providing good distance, intermediate and near vision",
+  "explanationSummary": "Answer: D. DexamethasoneSteroids cannot be given in glaucoma as they can themselves lead to increase in intraocular pressure",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "The image shows bifocal glasses of executive type which is especially used in case of paediatric pseudophakia and not in adult aphakia or presbyopia."
+      "DexamethasoneSteroids cannot be given in glaucoma as they can themselves lead to increase in intraocular pressure"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

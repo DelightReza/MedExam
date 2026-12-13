@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_1725",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A newborn with a hea rate of 110, has been crying vigorously. The baby has got good muscle tone with active movements. She has got good respiratory effo and rate. The body of the baby is pink in colour but the extremities are blue. What is the APGAR score of the child?",
+  "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The highest possible score is 10. Here the baby has got a score of 9 because it gets only one point for colour. To get 2 points the entire body should have been pink. Ref: Mudaliar and Menon's Clinical Obstetrics, 9th Edition, Page 378.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "The highest possible score is 10.",
+      "Here the baby has got a score of 9 because it gets only one point for colour.",
+      "To get 2 points the entire body should have been pink."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

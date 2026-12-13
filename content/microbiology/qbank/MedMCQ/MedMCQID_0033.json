@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0033",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "1-3 beta - d - glucan assay is done for which infection?",
+  "stem": "What is not true regarding Zika Virus:",
   "options": [
-    "Invasive candidiasis",
-    "Cryptococcus",
-    "Penicillium",
-    "Rhinicerebral mucormycosis"
+    "Belong to family flaviviridae",
+    "Transmission happens by Mosquitoes",
+    "Not transmitted from mother to newborn",
+    "Possibly can cause microcephaly"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Beta-d- glucan is an attractive antigen in that it is found in a broad range of fungal agents, including the commonly encountered agents Candida spp., Aspergillus spp., Pneumocystis jirovecii. Cryptococcus- capsular antigen detection from CSF or serum by latex agglutination test is a rapid and sensitive test. Pneumocystis carinii- no serological test available Mucormycosis- Can be diagnosed by KOH mount showing , non-septated hyphae branching at obtuse angle",
+  "explanationSummary": "Zika Virus belongs to family flaviviridae( which comes under Arbovirus). It is transmitted through mosquitoes (Aedes aegypticus) or sexual transmission .It also shows veical transmission i.e. from mother to child. If pregnant female gets infected with zika virus it may cause Microcephaly and GBS (Guillian Barre syndrome) in new born.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Beta-d- glucan is an attractive antigen in that it is found in a broad range of fungal agents, including the commonly encountered agents Candida spp., Aspergillus spp., Pneumocystis jirovecii.",
-      "Cryptococcus- capsular antigen detection from CSF or serum by latex agglutination test is a rapid and sensitive test.",
-      "Pneumocystis carinii- no serological test available Mucormycosis- Can be diagnosed by KOH mount showing , non-septated hyphae branching at obtuse angle"
+      "Zika Virus belongs to family flaviviridae( which comes under Arbovirus).",
+      "It is transmitted through mosquitoes (Aedes aegypticus) or sexual transmission .It also shows veical transmission i.e.",
+      "If pregnant female gets infected with zika virus it may cause Microcephaly and GBS (Guillian Barre syndrome) in new born."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

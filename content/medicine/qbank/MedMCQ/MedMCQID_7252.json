@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_7252",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "As per GOLD criteria, COPD is termed very severe when FEV1 is",
+  "options": [
+    ">=80% predicted",
+    ">=50% but <80%",
+    ">=30% but <50%",
+    "<30% predicted"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "GOLD Criteria for Severity of Airflow Obstruction in COPDGOLD stageSeveritySpirometryIMildFEV1/FVC <0.7 and FEV1 >=80% predictedIIModerateFEV1/FVC <0.7 and FEV1 >=50% but <80%predictedIIISevereFEV1/FVC <0.7 and FEV1 >=30% but <50%predictedIVVery severeFEV1/FVC <0.7 and FEV1 <30% predictedRef: Harrison 19e pg: 1704",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "Key answer: <30% predicted"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

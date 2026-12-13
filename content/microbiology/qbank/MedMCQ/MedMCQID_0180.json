@@ -2,34 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0180",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "parasitology_pa_1_protozoology",
-  "topicName": "Parasitology Pa 1 (Protozoology)",
+  "topicId": "general_microbiology_sterilization_and_bacterial",
+  "topicName": "General Microbiology (Sterilization and Bacterial Genetics)",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The diagnostic characteristics of Plasmodium falciparum are best described by which one of the following statements?",
+  "stem": "Chromosomal mutation can be identified by all except:",
   "options": [
-    "An impoant diagnostic feature is the irregular appearance of the edges of the infected RBC.",
-    "A period of 72 hours is required for the development of the mature schizont, which resembles a rosette with only 8 to 10 oval merozoites.",
-    "Except in infections with very high parasitemia, only ring forms of early trophozoites and the gametocytes are seen in the peripheral blood.",
-    "Schuffner stippling is routinely seen in RBC's that harbor parasites."
+    "Single strand polymorphism",
+    "Agarose gel electrophoresis",
+    "Denaturating Gradient gel electrophoresis",
+    "Dideoxynucleotide trail sequencing"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "P. Falciparum infection Distinguished by the appearance of ring forms of early trophozoites and gametocytes, both of which can be found in the peripheral blood. The size of the RBC is usually normal.Double chromatin dots in the rings are common. Schuffner stippling is routinely seen in RBC's that harbor P.vivax.",
+  "explanationSummary": "Chromosomal mutation can't be identified by Agarose gel electrophoresis Agarose Gel electrophoresis Used to separate the DNA by charge or by size. The smaller the fragment, the more rapid the migration. Overall rate of migration and optimal range of size for separation are determined by the chemical nature of the gel and by the degree of its crosslinking. Highly cross-linked gels optimize the separation of small DNA fragments. The dye ethidium bromide forms a brightly fluorescent color as it binds to DNA, and so small amounts of separated DNA fragments can be photographed on gels. Specific DNA fragments can be recognized by probes containing complementary sequences.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Parasitology Pa 1 (Protozoology)",
+    "title": "General Microbiology (Sterilization and Bacterial Genetics)",
     "keyPoints": [
-      "Falciparum infection Distinguished by the appearance of ring forms of early trophozoites and gametocytes, both of which can be found in the peripheral blood.",
-      "The size of the RBC is usually normal.Double chromatin dots in the rings are common.",
-      "Schuffner stippling is routinely seen in RBC's that harbor P.vivax."
+      "Chromosomal mutation can't be identified by Agarose gel electrophoresis Agarose Gel electrophoresis Used to separate the DNA by charge or by size.",
+      "The smaller the fragment, the more rapid the migration.",
+      "Overall rate of migration and optimal range of size for separation are determined by the chemical nature of the gel and by the degree of its crosslinking."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

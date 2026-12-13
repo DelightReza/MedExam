@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0862",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The significance of difference between propoions can also be tested by-",
+  "options": [
+    ".'t' test",
+    "Chi square test",
+    "ANOVA",
+    "Correlation and regression"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "* Chi-Square test offers a method of testing the significance of difference between the propoions. * Its advantage lies in the fact that it can also be used when more than two groups are to be compared. * By using this test, we can find out if the difference between two propoions or ratios has occurred by chance. The steps involved are- 1) Testing the null hypothesis. 2) Applying chi-square test. 3) Calculating the degree of freedom. 4) Comparing with probability tables.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "* Chi-Square test offers a method of testing the significance of difference between the propoions.",
+      "* Its advantage lies in the fact that it can also be used when more than two groups are to be compared.",
+      "* By using this test, we can find out if the difference between two propoions or ratios has occurred by chance."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,32 +2,33 @@
   "qid": "MedMCQID_ORTHOPEDICS_0008",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Which Bone does not form the wrist joint",
+  "stem": "History of fall on outstretched hand with the given xray:",
   "options": [
-    "Radius",
-    "Triquetrum",
-    "Scaphoid",
-    "Ulna"
+    "Galeazzi fracture",
+    "Montaggia fracture",
+    "Colles fracture",
+    "Smith fracture"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "* Bones forming the wrist joint are: radius, scaphoid, lunate, triquetrum and other carpal bones.* The wrist joint is a synol joint between the distal end of radius and the aicular disc overlying the distal end of ulna and the scaphoid, lunate and triquetrum.* Ulna is not pa of wrist joint, only the overlying aicular disc is pa of the wrist joint.",
+  "explanationSummary": "The xray shows fracture of radius + disruption of distal radio-ulnar joint - Galeazzi fracture \"FOOSH\" (Fracture due to fall on outstretched hand)* Fracture clavicle* Surgical neck of humerus fracture* Supracondylar fracture humerus and lateral condyle fracture humerus* Head and neck fracture of radius* Galeazzi fracture dislocation* Colle's fracture (Most common)* Radial styloid fracture* Fracture scaphoid",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Key answer: Ulna"
+      "Key answer: Galeazzi fracture"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

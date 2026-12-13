@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1725",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is a controlled delivery device which is used to deliver a fixed concentration of oxygen?",
+  "options": [
+    "Venturi mask",
+    "Nasal cannula",
+    "Nasal mask",
+    "Non breathing mask"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Venturi mask is a type of HAFOEmask (High Air Flow Oxygen Enrichment Devices). It is used to deliver a controlled oxygen concentration to a patient. The patient breathes a fixed concentration of oxygen enriched air because the gas flow is greater than the peak inspiratory flow rate of the patient. Thus there is minimal dilution from atmospheric air. The high gas flow flushes expired gas from the mask preventing rebreathing. Nasal cannula isused when a low-flow of oxygen is indicated. These do not increase dead space. Inspiratory oxygen concentration depends on the flow rate. No rebreathing occurs. Non-rebreathing mask has a one way valve prevents the exhaled air from entering the reservoir bag. It provides the patient with enriched oxygen during inhalations.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Venturi mask is a type of HAFOEmask (High Air Flow Oxygen Enrichment Devices).",
+      "It is used to deliver a controlled oxygen concentration to a patient.",
+      "The patient breathes a fixed concentration of oxygen enriched air because the gas flow is greater than the peak inspiratory flow rate of the patient."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_7589",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diabetes_mellitus",
+  "topicName": "Diabetes Mellitus",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "An 11 year old type 1 diabetes mellitus patient was on CSII. While on holiday with her family she has become disoriented. On admission Na=126mEq/dl, potassium= 4.3mEq/dl, BUN= 100mg/dl, bicarbonate is 10mEq/dl and blood sugar is 600mg%. All are required for management except?",
+  "options": [
+    "ABG",
+    "Potassium hydrogen phosphate",
+    "Intravenous potassium",
+    "3% saline"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "A patient of type 1 Diabetes mellitus is on Continuous subcutaneous insulin infusion. Due to device malfunction/tubing malfunction the delivery of insulin was halted. Since patients of type 1 diabetes are ketosis prone, she has gone into Diabetic ketoacidosis. The low bicarbonate points to acidosis. The patient's elevated blood sugar is drawing water into the intravascular compament and hence volume expansion explains the sodium deficit. However there is no need of hypeonic saline as correction of hyperglycemia by insulin shall suffice in managing sodium values. Hypeonic saline is only given in acute onset hyponatremia with neurological features. If severe hypophosphatemia can develop (<1mg/dl), phosphate should be replaced at no more than 3-4mmol/h infusion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes Mellitus",
+    "keyPoints": [
+      "A patient of type 1 Diabetes mellitus is on Continuous subcutaneous insulin infusion.",
+      "Due to device malfunction/tubing malfunction the delivery of insulin was halted.",
+      "Since patients of type 1 diabetes are ketosis prone, she has gone into Diabetic ketoacidosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

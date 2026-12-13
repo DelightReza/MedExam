@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1194",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Jit equilibrium the concentrations of Cl- inside and outside a cell are 8 mmol/L and 120 mmol/L, respectively. The equilibrium potential for Cl- at 37degC is calculated to be:",
+  "options": [
+    "+4.07 mV",
+    "-4.07 mV",
+    "+71.7 mV",
+    "-71.7 mV"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "71.7mVBy substituting in the Nernst equationEi-Eo=61/-1xlog10120/8=-61x1.176=-71.7mV inside the cell.Note that for Cl-, the value for z (valence) is -1",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "71.7mVBy substituting in the Nernst equationEi-Eo=61/-1xlog10120/8=-61x1.176=-71.7mV inside the cell.Note that for Cl-, the value for z (valence) is -1"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

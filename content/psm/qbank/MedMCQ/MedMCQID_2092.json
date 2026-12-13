@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2092",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Which of the following is/are true about a screening test ?",
+  "options": [
+    "Sensitivity is 1 - False positive rate",
+    "Sensitivity is 1 - False negative rate",
+    "Post-test probability is pre-test probability multiplied by prevalence",
+    "None of the above"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Ans. is `d' i.e., None of the above False positive rate = 1-specificity or Specificity = 1-false positive rate False negative rate -- 1-sensitivity or Sensitivity = 1-false negative rate Post test probability = Pretest probability Likelihood ratio o Predictive value depends upon prevalance.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: None of the above"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

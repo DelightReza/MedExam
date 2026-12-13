@@ -2,35 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0090",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "ophthalmology_high_yield",
-  "topicName": "Ophthalmology High-Yield",
+  "topicId": "lens",
+  "topicName": "Lens",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A patient presents to the emergency department with uniocular diplopia. Examination with oblique illumination shows golden crescent while examination with coaxial illumination show a dark crescent line. Which of the following is the most likely diagnosis –",
+  "stem": "Sunflower cataract is caused by",
   "options": [
-    "Lenticonus",
-    "Coloboma",
-    "Microspherophakia",
-    "Ectopia lentis"
+    "Siderosis",
+    "Chalcosis",
+    "Lead intoxication",
+    "Silicosis"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Presence of uniocular diplopia together with the finding of the golden crescent on oblique illumination (edge of subluxated lens) or black crecent line on coaxial illumination (edge of subluxated lens) suggests a diagnosis of `subluxation' of the crystalline lens. Ectopic lens refers to the displacement of shows lens from its normal position (subluxation, dislocation).",
+  "explanationSummary": "Chalcosis is copper alloy in the eye Refer: Khurana 6th edition page number 194",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ophthalmology High-Yield",
+    "title": "Lens",
     "keyPoints": [
-      "Ectopic lens refers to the displacement of shows lens from its normal position (subluxation, dislocation)."
+      "Chalcosis is copper alloy in the eye Refer: Khurana 6th edition page number 194"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

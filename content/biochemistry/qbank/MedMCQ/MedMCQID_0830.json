@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0830",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Cytochrome oxidase contains the following metal ion for transfer of four electrons from cytochrome c to O2:",
+  "options": [
+    "Fe",
+    "Cu",
+    "Mg",
+    "Mn"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Reduced cytochrome c is oxidized by Complex IV (cytochrome c oxidase), with the concomitant reduction of O2 to two molecules of water. This transfer of four electrons from cytochrome c to O2 involves two heme groups, a and a3, and Cu. Electrons are passed initially to a Cu center (CuA), which contains 2Cu atoms linked to two protein cysteine-SH groups (resembling an Fe-S), then in sequence to heme a, heme a3, a second Cu center, CuB, which is linked to heme a3, and finally to O2. Ref: Botham K.M., Mayes P.A. (2011). Chapter 13. The Respiratory Chain & Oxidative Phosphorylation. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Reduced cytochrome c is oxidized by Complex IV (cytochrome c oxidase), with the concomitant reduction of O2 to two molecules of water.",
+      "This transfer of four electrons from cytochrome c to O2 involves two heme groups, a and a3, and Cu.",
+      "Ref: Botham K.M., Mayes P.A."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

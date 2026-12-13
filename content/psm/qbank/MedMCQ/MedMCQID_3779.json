@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3779",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A village with a population of 10,000 has a bihrate of 36/1000 population. In one year there has been 5 maternal deaths. The MIVIR in this village is-",
+  "options": [
+    "0.5",
+    "5",
+    "7.2",
+    "None"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Ans. is None o Data is inadequate, we cannot calculate MMR in this case. o Because, the examinar has provided us, bih rate (Live bih + sill bih). o But, for calculation of MMR we require live bih rate --> maternal death per 1000 live bihs.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "is None o Data is inadequate, we cannot calculate MMR in this case.",
+      "o Because, the examinar has provided us, bih rate (Live bih + sill bih).",
+      "o But, for calculation of MMR we require live bih rate --> maternal death per 1000 live bihs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

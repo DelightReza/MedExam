@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0836",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "muscle",
+  "topicName": "Muscle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The coupling agent between electrical excitation and contraction of a muscle is said to be:",
+  "options": [
+    "Dihydropyridine receptor (DHPR)",
+    "Ryanodine receptor",
+    "Ca++",
+    "Troponin C"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Coupling: electrical excitation travels into muscle, releases calcium & this calcium combines with troponin & causes muscle contraction. Events tills the release of calcium is electrical & after that is mechanical. T tubules contain DHPR & L tubules contain RYR.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Muscle",
+    "keyPoints": [
+      "Coupling: electrical excitation travels into muscle, releases calcium & this calcium combines with troponin & causes muscle contraction.",
+      "Events tills the release of calcium is electrical & after that is mechanical.",
+      "T tubules contain DHPR & L tubules contain RYR."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

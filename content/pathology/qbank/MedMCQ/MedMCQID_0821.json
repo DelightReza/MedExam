@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0821",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The client with chronic renal failure who is scheduled for hemodialysis this morning is due to receive a daily dose of enalapril (Vasotec). The nurse should plan to administer this medication:",
+  "options": [
+    "Just before dialysis",
+    "During dialysis",
+    "On return from dialysis",
+    "The day after dialysis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Antihypertensive medications such as enalapril are given to the client following hemodialysis. This prevents the client from becoming hypotensive during dialysis and also from having the medication removed from the bloodstream by dialysis. No rationale exists for waiting a full day to resume the medication. This would lead to ineffective control of the blood pressure.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Antihypertensive medications such as enalapril are given to the client following hemodialysis.",
+      "This prevents the client from becoming hypotensive during dialysis and also from having the medication removed from the bloodstream by dialysis.",
+      "No rationale exists for waiting a full day to resume the medication."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4521",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A kinetic analysis of the effect of a drug on an enzyme's activity was performed, results as below. The drug would be best fit into which of the following group?",
+  "options": [
+    "A competitive inhibitor",
+    "A noncompetitive inhibitor",
+    "An uncompetitive inhibitor",
+    "A competitive activator of the enzyme"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "A noncompetitive inhibitora. Analysis of the data indicates that in the presence of the inhibitor, the Km of the enzyme is the same as in the absence of the inhibitor, but the Vmax is significantly reduced (the extrapolated lines intersect on the x-axis).b. These characteristics are the hallmark of noncompetitive inhibition.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "A noncompetitive inhibitora.",
+      "These characteristics are the hallmark of noncompetitive inhibition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

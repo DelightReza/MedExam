@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0532",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "How will you calculate that how much inspired air actually ventilates the alveoli ?",
+  "options": [
+    "Single breath N2 method",
+    "Dalton's law",
+    "Bohr equation",
+    "Boyle's law"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Single breath N2 method Examiner is simply asking that how will you measure anatomical dead space. When air is breathed in, only the air that reaches the alveoli paicipates in gas exchange. The air in the airways (Trachea, bronchi) is breathed out unchanged as air in them does not paicipate in gaseous diffusion. Hence the airway space behaves as functionally dead so far as gas exhange is concerned. This is called 'anatomical dead space'. The volume of this space is 150 ml. That means only the first 350 ml of the 500 ml inspired with each breath (tidal volume) at rest mixes with the air in the alveoli. Conversely, with each expiration, the first 150 ml expired is gas that occupied the dead space, and only the last 350 ml is gas from the alveoli. So, normally dead space (Vd) : tidal volume (Vi) ratio is 0.30 (150: 500).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Single breath N2 method Examiner is simply asking that how will you measure anatomical dead space.",
+      "When air is breathed in, only the air that reaches the alveoli paicipates in gas exchange.",
+      "The air in the airways (Trachea, bronchi) is breathed out unchanged as air in them does not paicipate in gaseous diffusion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

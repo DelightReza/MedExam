@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1342",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "An 8-year-old boy has failure to thrive, alopecia totalis, localized scleroderma, a small face and jaw, a \"beak\" nose, wrinkled skin, and stiff joints. He is determined to have a single-point mutation in a nuclear protein, which is a silent mutation in terms of the primary structure of the protein. How could such a mutation lead to a disease?",
+  "options": [
+    "Through altering the tertiary structure of the protein",
+    "Inhibiting DNA replication",
+    "By introducing a premature stop codon into the protein",
+    "By creating an alternative splice site in the gene"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The child is expressing the symptoms of Hutchinson-Gilford progeria, a premature aging disease, which is due to a mutation in the LMNA gene, which encodes lamin A, a nuclear protein. The most common mutation is C1824T, in which the normal cytosine at position 1,824 of the gene is replaced by a thymine. This is a silent mutation as far as the protein is concerned-G608G. However, the introduction of the T creates a cryptic splice site in the gene, such that as the hnRNA is processed, a lamin A mRNA is created that is missing 150 nucleotides, corresponding to a loss of 50 amino acids near the carboxy terminal of the protein. Under normal conditions, lamin A is farnesylated, which allows the protein to be attached to the endoplasmic reticulum membrane.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "The child is expressing the symptoms of Hutchinson-Gilford progeria, a premature aging disease, which is due to a mutation in the LMNA gene, which encodes lamin A, a nuclear protein.",
+      "The most common mutation is C1824T, in which the normal cytosine at position 1,824 of the gene is replaced by a thymine.",
+      "This is a silent mutation as far as the protein is concerned-G608G."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

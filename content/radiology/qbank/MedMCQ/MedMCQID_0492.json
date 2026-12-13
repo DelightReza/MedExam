@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0492",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ultrasound",
+  "topicName": "ULTRASOUND",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "POCUS is related to which imaging modality?",
+  "options": [
+    "X-ray",
+    "Ultrasound",
+    "CT",
+    "MRI"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "POCUS is ultrasound that's done at the bedside - it's taking the machine and clinician to the patient in the context of clinical care. It is being increasingly used for COVID-19 patients to do ultrasound of CHEST. Typical features of COVID-19 on USG chest are B-lines and sub-pleural consolidation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ULTRASOUND",
+    "keyPoints": [
+      "POCUS is ultrasound that's done at the bedside - it's taking the machine and clinician to the patient in the context of clinical care.",
+      "It is being increasingly used for COVID-19 patients to do ultrasound of CHEST.",
+      "Typical features of COVID-19 on USG chest are B-lines and sub-pleural consolidation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

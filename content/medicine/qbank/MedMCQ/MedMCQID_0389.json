@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_0389",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "fmge_2019",
+  "topicName": "FMGE 2019",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "40-year-old male presents with fever and abdominal pain and diagnosed with HIV and TB. How will you give treatment?",
+  "options": [
+    "ATT and AIDS treatment simultaneously",
+    "First ATT and then A",
+    "ATT only",
+    "First A and then ATT"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "If a patient is diagnosed with HIV & TB, treatment for TB should be given first, to decrease bacterial load in the body & decrease chances of immune reconstitution inflammatory syndrome. Then, treatment of HIV should be given.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "FMGE 2019",
+    "keyPoints": [
+      "If a patient is diagnosed with HIV & TB, treatment for TB should be given first, to decrease bacterial load in the body & decrease chances of immune reconstitution inflammatory syndrome.",
+      "Then, treatment of HIV should be given."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

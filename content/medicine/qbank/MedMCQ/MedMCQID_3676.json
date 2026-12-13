@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_3676",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 36 year old patient presents to emergency with shock .His ECG shows ST elevation in lead 2 and lead 3 and avF. What is the most likely cause of shock",
+  "options": [
+    "Papillary muscle rupture",
+    "Cardiac rupture",
+    "Right ventricular infarction",
+    "Septal perforation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "ECG features are suggestive of inferior wall MI . Right ventricular infarction presents as hypotension and shock.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "ECG features are suggestive of inferior wall MI .",
+      "Right ventricular infarction presents as hypotension and shock."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

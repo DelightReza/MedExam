@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_8516",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "acute_coronary_syndrome",
+  "topicName": "Acute coronary syndrome",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-year old man who had recently joined a gym collapsed on the treadmill. He was rushed to the hospital where the ECG shows the presence of:",
+  "options": [
+    "Acute extensive anterior wall MI",
+    "Brugada syndrome",
+    "Catecholamine sensitive ventricular tachycardia",
+    "Arrhythmogenic right ventricular dysplasia"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "* The ECG shows patient in sinus Rhythm, normal QRS axis * Upsloping ST-segment elevation is seen in V2-V5 and aVL * In extreme left, premature ventricular beats can be noticed in Lead II and Lead III * Rhythm strip lead II shows ST depression (right at the bottom) Brugada syndrome has ST elevation in VI-V3 and can present with sudden collapse during physical exeion but the collapse occurs due to ventricular tachycardia. ECG strip, however, does not show any tachyarrhythmia. Arrhythmogenic right ventricular dysplasia shows the presence of epsilon waves.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Acute coronary syndrome",
+    "keyPoints": [
+      "ECG strip, however, does not show any tachyarrhythmia.",
+      "Arrhythmogenic right ventricular dysplasia shows the presence of epsilon waves."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

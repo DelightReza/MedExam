@@ -2,32 +2,32 @@
   "qid": "MedMCQID_PSM_0050",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Among a 100 women with average Hb of 10 gm%, the standard deviation was 1, what is the standard error?",
+  "stem": "Mean and standard deviation can be worked out only if data is on",
   "options": [
-    "0.01",
-    "0.1",
-    "1",
-    "10"
+    "Nominal scale",
+    "Dichotomous scale",
+    "Interval/Ratio scale",
+    "Ordinal scale"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "In the given question, n = 100 women, mean Hemoglobin (m) = 10 gm%, standard deviation (s) = 1, Thus standard error (SE) =",
+  "explanationSummary": "Most satisfying scale for measurement of quantities: Metric scale – Mean and SD can only be worked out on: Interval/Ratio scale Measurements are east to handle in: Ratio scale.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "In the given question, n = 100 women, mean Hemoglobin (m) = 10 gm%, standard deviation (s) = 1, Thus standard error (SE) ="
+      "Most satisfying scale for measurement of quantities: Metric scale – Mean and SD can only be worked out on: Interval/Ratio scale Measurements are east to handle in: Ratio scale."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

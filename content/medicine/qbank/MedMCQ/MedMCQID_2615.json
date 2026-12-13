@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2615",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "fluids_and_electrolyte_imbalance",
+  "topicName": "Fluids and Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "pH= 7.30, pCO2= 38, HCO3 = 18, Diagnosis is?",
+  "options": [
+    "Metabolic acidosis with compensatory respiratory alkalosis",
+    "Respiratory acidosis with compensatory metabolic alkalosis",
+    "Respiratory alkalosis with compensatory metabolic acidosis",
+    "Metabolic acidosis with respiratory acidosis"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Since pH is less, and HCO3 is less, it implies metabolic acidosis Now for compensation pCO2 = HCO3+ 15 = 18 + 15 = 33 The value predicted is not matching with given pCO2 of 38 mmHg. It implies compensation is not there and it is a mixed disorder. Conclusion metabolic acidosis with respiratory acidosis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fluids and Electrolyte Imbalance",
+    "keyPoints": [
+      "Since pH is less, and HCO3 is less, it implies metabolic acidosis Now for compensation pCO2 = HCO3+ 15 = 18 + 15 = 33 The value predicted is not matching with given pCO2 of 38 mmHg.",
+      "It implies compensation is not there and it is a mixed disorder.",
+      "Conclusion metabolic acidosis with respiratory acidosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

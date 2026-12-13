@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4296",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A population in Hardy-Weinberg equilibrium has certain individuals expressing a rare autosomal recessive disease. The frequency of affected individuals in the population is 1 in 90,000. What is the frequency of carriers in this population?",
+  "options": [
+    "1 in 100",
+    "1 in 150",
+    "1 in 200",
+    "1 in 250"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "If one squares p+q=1, the Hardy-Weinberg equation is realized, p2+2pq+q2=1.(1). p2 represents the frequency of AA homozygotes in the population (wild-type).(2). q2 represents the frequency of aa homozygotes in the population (those with the autosomal recessive disease).(3). 2pq represents the frequency of carriers (heterozygotes) in the population.For a population in Hardy-Weinberg equilibrium, the formula p2+2pq+q2=1 applies, where p2 refers to the frequency of wild-type homozygotes, 2pq to the frequency of carriers, and q2 to the frequency of mutant homozygotes, p is the gene frequency for the wild-type allele, and q is the gene frequency for the mutated allele. In this problem, q2=1 in 90,000, such that the mutant gene frequency equals 1 in 300.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "If one squares p+q=1, the Hardy-Weinberg equation is realized, p2+2pq+q2=1.(1).",
+      "p2 represents the frequency of AA homozygotes in the population (wild-type).(2).",
+      "q2 represents the frequency of aa homozygotes in the population (those with the autosomal recessive disease).(3)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

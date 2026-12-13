@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3408",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Caffeine, a methyl xanthine, has been added to a variety of cell types. Which one of the following would be expected in various cell types treated with caffeine and epinephrine?",
+  "options": [
+    "Decreased activity of liver PKA",
+    "Decreased activity of muscle PKA",
+    "Increased activity of liver pyruvate kinase",
+    "Decreased activity of liver glycogen synthase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "If the phosphodiesterase that degrades cAMP were inhibited (an effect of caffeine) in the presence of epinephrine, cAMP levels would be elevated. PKA would become more active in the liver and muscle; pyruvate kinase would become less active in the liver; and glycogen synthase activity would be decreased in both the muscle and the liver. Phosphorylase activity would be increased in both the muscle and the liver owing to constant phosphorylation by phosphorylase kinase, which is activated by PKA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "If the phosphodiesterase that degrades cAMP were inhibited (an effect of caffeine) in the presence of epinephrine, cAMP levels would be elevated.",
+      "PKA would become more active in the liver and muscle; pyruvate kinase would become less active in the liver; and glycogen synthase activity would be decreased in both the muscle and the liver.",
+      "Phosphorylase activity would be increased in both the muscle and the liver owing to constant phosphorylation by phosphorylase kinase, which is activated by PKA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

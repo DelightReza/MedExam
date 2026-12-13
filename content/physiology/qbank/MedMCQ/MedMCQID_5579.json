@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5579",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An elderly couple living in a very cold apament turned on the oven, opened the oven door, and went to sleep. The next morning, the neighbors found the couple dead. The direct mechanism by which death was caused most likely involves which of the following?",
+  "options": [
+    "Damage to the plasmalemma",
+    "Decreased oxygen-carrying capacity of blood",
+    "Increased calcium transpo into mitochondria",
+    "Poisoning of oxidative phosphorylation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The scenario described in the question stem is unfounately not at all uncommon. The open oven door is a tip-off that carbon monoxide was involved. Carbon monoxide has a very high affinity for hemoglobin, and binds, nearly irreversibly, to it in such a manner that oxygen cannot bind, drastically decreasing the oxygen-carrying capacity of the blood. Carbon monoxide also causes the oxygen-hemoglobin dissociation curve to shift to the left, making oxygen more difficult to unload. Traditionally, patients with carbon monoxide poisoning have been described as having \"cherry red\" blood and, consequently, skin, but this change is somewhat unreliable in real life. The 1st and 3rd Choices list secondary changes that are commonly observed in injured cells, no matter what the cause of the injury.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "The scenario described in the question stem is unfounately not at all uncommon.",
+      "The open oven door is a tip-off that carbon monoxide was involved.",
+      "Carbon monoxide also causes the oxygen-hemoglobin dissociation curve to shift to the left, making oxygen more difficult to unload."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

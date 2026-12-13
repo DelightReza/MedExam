@@ -1,38 +1,33 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0201",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2016,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "g_i_t",
-  "topicName": "G.I.T.",
-  "repeatTags": [
-    "AIIMS 2016"
-  ],
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "What is this appearance - seen in early pregnancy known as:(AIIMS 2016)",
+  "stem": "The diagnostic procedure not done in case of pheochromocytoma –",
   "options": [
-    "Yolk sac sign",
-    "Double decidual sac sign",
-    "Double bleb sign",
-    "Twin peak sign"
+    "CT scan",
+    "MRI",
+    "FNAC",
+    "MIBG scan"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Double bleb signAntenatal ultrasound image in first trimester - termed as the double bleb signQ. It is formed by Amnion and Yolk sac and is seen between 5 to 6 weeks. It corresponds with the appearance of the fetal poleQ - tiny dot seen between the two blebs.",
+  "explanationSummary": "\"Percutaneous fine-needle aspiration of chromaffin tumors is contraindicated; indeed, pheochromocytoma should be considered before adrenal lesions are aspirated.\" \"Catastrophic hypertensive crisis and fatal cardiac arrhythmias can occur spontaneously or may be triggered by intravenous contrast dye or glucagon injection, needle biopsy of the mass, anesthesia, and surgical procedures.\"",
   "distractorExclusions": [],
   "pearl": {
-    "title": "G.I.T.",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Double bleb signAntenatal ultrasound image in first trimester - termed as the double bleb signQ.",
-      "It is formed by Amnion and Yolk sac and is seen between 5 to 6 weeks.",
-      "It corresponds with the appearance of the fetal poleQ - tiny dot seen between the two blebs."
+      "Key answer: FNAC"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

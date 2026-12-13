@@ -2,35 +2,36 @@
   "qid": "MedMCQID_MICROBIOLOGY_0118",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "parasitology_pa_2_helminthology",
-  "topicName": "Parasitology Pa 2 (Helminthology)",
+  "topicId": "virology",
+  "topicName": "Virology",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A 35 years old man presented with dry cough and rusty coloured sputum; He has history of eating in chinese restraunt very often with consumption of crabs often; What is the probable causative agent in this condition?",
+  "stem": "All are associated with EBV except -",
   "options": [
-    "Diphyllobothrium latum",
-    "Pneumocystis jirovecii",
-    "Paragonimus westermani",
-    "Strongyloides stercoralis"
+    "Infectious mononucleosis",
+    "Nasopharyngeal carcinoma",
+    "Oral hairy leukoplakia",
+    "Epidermodysplasi"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "from above mentioned clinical scenerion Paragonimus westermani (lung fluke) is moste likely to be causitive organism:- Paragonimus westermani first intermediate host- snail 2nd intermediate host - crab in crab metacercarie larva which is cyst like stage is seen. It causes Red Brown sputum or endemic hemoptysis.",
+  "explanationSummary": "EBV causes nadopharyngeal carcinoma,oral hairy luekoplakia&infectious mononucleosis REF:MICROBIOLOGY ANANTHA NARAYANAN NINTH EDITION PAGE.475",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Parasitology Pa 2 (Helminthology)",
+    "title": "Virology",
     "keyPoints": [
-      "It causes Red Brown sputum or endemic hemoptysis."
+      "EBV causes nadopharyngeal carcinoma,oral hairy luekoplakia&infectious mononucleosis REF:MICROBIOLOGY ANANTHA NARAYANAN NINTH EDITION PAGE.475"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

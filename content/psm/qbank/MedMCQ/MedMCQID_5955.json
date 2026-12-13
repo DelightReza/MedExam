@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5955",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "definitions_concepts",
+  "topicName": "Definitions & Concepts",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A contraceptive \"X\" is used by 100 couples for continuous period of 2 years. During this period 20 women become pregnant despite using contraceptive \"X\". What is the pearl index of contraceptive \"X\"?",
+  "options": [
+    "0.1 per HWY",
+    "1 per HWY",
+    "10 per HWY",
+    "1000 per HWY"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "- The Pearl index is defined as the number of \"failures per 100 woman-years of exposure (HWY).\" - This rate is given by the formula : - PI = Total accidental pregnancies x 1200/ Total months of exposure In given question: Total accidental pregnancies=20 Total months of exposure=100 couples x 24 months each=2400 months PI = 20 x1200/ 2400 =10 per HWY",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Definitions & Concepts",
+    "keyPoints": [
+      "Key answer: 10 per HWY"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

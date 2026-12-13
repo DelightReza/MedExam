@@ -2,37 +2,37 @@
   "qid": "MedMCQID_OBGYN_0079",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Amniotic fluid is mainly produced by:",
+  "stem": "A 32-year-old woman is 9 weeks pregnant and has a 10 year old Down's syndrome child. What test would you recommend for the mother so that she can know about her chances of getting a Down's syndrome baby is this present pregnancy. How will you assure the mother about the chances of Down's syndrome in the present pregnancy?",
   "options": [
-    "Placenta",
-    "Fetus",
-    "Chorion",
-    "Amnion"
+    "Blood test",
+    "USG",
+    "Chorionic villus sampling",
+    "Assure her there is no chance since she is less than 35 years of age"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "“The precise origin of the amniotic fluid remains is still not well understood. It is probably of mixed maternal and fetal origin.” Dutta Obs. 8/e, p 43 But this cannot help us to solve this question. Let’s see what Williams Obs. has to say on Origin of Amniotic fluid. “In early pregnancy, amniotic fluid is an ultrafiltrate of maternal plasma. By the beginning of second trimester, it consists largely of extracellular fluid which diffuses through the fetal skin, and thus reflects the composition of fetal plasma”. After 20 weeks, however, the cornification of fetal skin prevents this diffusion and amniotic fluid is composed largely of fetal urine.” Williams Obs.",
+  "explanationSummary": "Friends – In Patients with previous H/O Down’s syndrome the only confirmatory test, which tells us with 100% reliability of the chances of Down’s syndrome in present pregnancy is “Karyotyping”. The sample for karyotyping can be obtained in first-trimester by – chorionic villi sampling and in 2nd trimester by amniocentesis. So obviously we will think of marking option ‘c’ i.e. chorionic villi sampling as the correct answer but, The Question specifically mentions that patient is 9 weeks pregnant and we all know that if CVS is done before 10 weeks– it can lead to limb reduction defects and oromandibular defects in the fetus \\Some people argue CVS is not the correct thing to do at this stage. Read for yourself what Williams has to say on this issue. “Early reports of an association between CVS and limb.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "“The precise origin of the amniotic fluid remains is still not well understood.",
-      "It is probably of mixed maternal and fetal origin.” Dutta Obs.",
-      "8/e, p 43 But this cannot help us to solve this question."
+      "Friends – In Patients with previous H/O Down’s syndrome the only confirmatory test, which tells us with 100% reliability of the chances of Down’s syndrome in present pregnancy is “Karyotyping”.",
+      "The sample for karyotyping can be obtained in first-trimester by – chorionic villi sampling and in 2nd trimester by amniocentesis.",
+      "So obviously we will think of marking option ‘c’ i.e."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

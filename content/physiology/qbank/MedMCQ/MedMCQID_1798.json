@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1798",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "introduction_to_central_nervous_system",
+  "topicName": "Introduction to Central Nervous System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a demyelinating disease (e.g. multiple sclerosis), symptoms worsen with hot bath and improve with decreased temperature because:",
+  "options": [
+    "Lower temperatures slow the gating kinetics of Na+ channels",
+    "AP duration increases with increased temperature",
+    "Activity of K+ channels is increased at lower temperatures",
+    "Inadequate recharging of the denuded axon at higher temperatures"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In demyelinating diseases after myelin is degraded, there is redistribution of Na+ channels along the nerve (normally present at nodes of Ranvier). Lower temperature alters the Na+ channel kinetics in a way to delay the closure, thus extra Na+ can come into the cell, which enable electronic conduction upto the point on the nerve where the next Na+ channel is. At higher temperature: there is increased leakage of charges from the cell membrane k/o increased capacitance of the nerve.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Introduction to Central Nervous System",
+    "keyPoints": [
+      "In demyelinating diseases after myelin is degraded, there is redistribution of Na+ channels along the nerve (normally present at nodes of Ranvier).",
+      "At higher temperature: there is increased leakage of charges from the cell membrane k/o increased capacitance of the nerve."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

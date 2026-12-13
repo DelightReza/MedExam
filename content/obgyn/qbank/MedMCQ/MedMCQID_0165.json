@@ -2,33 +2,34 @@
   "qid": "MedMCQID_OBGYN_0165",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "diagnosis_in_obstetrics",
-  "topicName": "Diagnosis in obstetrics",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Biochemical analytes measured in the triple test are all the following Except",
+  "stem": "The protective bacterium in the normal vagina is:",
   "options": [
-    "hCG",
-    "AFP",
-    "Unconjugated estriol",
-    "Inhibin A"
+    "Peptostreptococcus",
+    "Lactobacillus",
+    "Gardenella vaginalis",
+    "E. coli"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Second-Trimester ScreeningPregnancies with fetal Down syndrome are characterized by lower maternal serum AFP levels--approximately 0.7 MoM, higher hCG levels--approximately 2.0 MoM, and lower unconjugated estriol levels--approximately 0.8 MoM. This triple test can detect 61 to 70 percent of Down syndrome.Levels of all three markers are decreased in the setting of trisomy 18.Ref: William&;s Obstetrics; 24th edition; Chapter 14",
+  "explanationSummary": "Vagina has inhabitant bacteria called as Doderleins bacteria which is a lactobaccilli, and converts the glycogen present in vaginal epithelium into lactic acid. Thus, pH of the vagina is acidic The pH of the vagina in an adult woman is 4 -5.5 with an average of 4.5. The pH of vagina varies with age — for further details see preceding text.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Diagnosis in obstetrics",
+    "title": "Obgyn High-Yield",
     "keyPoints": [
-      "This triple test can detect 61 to 70 percent of Down syndrome.Levels of all three markers are decreased in the setting of trisomy 18.Ref: William&;s Obstetrics; 24th edition; Chapter 14"
+      "Vagina has inhabitant bacteria called as Doderleins bacteria which is a lactobaccilli, and converts the glycogen present in vaginal epithelium into lactic acid.",
+      "Thus, pH of the vagina is acidic The pH of the vagina in an adult woman is 4 -5.5 with an average of 4.5.",
+      "The pH of vagina varies with age — for further details see preceding text."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

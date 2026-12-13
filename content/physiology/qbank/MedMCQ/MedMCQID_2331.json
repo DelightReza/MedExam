@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2331",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "gastrointestinal_system",
+  "topicName": "Gastrointestinal System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Glucose absorption from the gut occurs by:",
+  "options": [
+    "Simple diffusion",
+    "Facilitated diffusion",
+    "Primary active transpo",
+    "Secondary active transpo"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Glucose absorption from the gut occurs as co-transpo (secondary active transpo) with Na+ transpoer is SGLT-1 (sodium-glucose transpoer). SGLT-1 is a sympoer located on the luminal brush border of the enterocytes; it transpos 2 Na+ for every molecule of monosaccharide (glucose/galactose). Glucose moves across the basolateral membrane into the blood by passive transpo or facilitated diffusion GLUT-2 transpoer.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Gastrointestinal System",
+    "keyPoints": [
+      "Glucose absorption from the gut occurs as co-transpo (secondary active transpo) with Na+ transpoer is SGLT-1 (sodium-glucose transpoer).",
+      "SGLT-1 is a sympoer located on the luminal brush border of the enterocytes; it transpos 2 Na+ for every molecule of monosaccharide (glucose/galactose).",
+      "Glucose moves across the basolateral membrane into the blood by passive transpo or facilitated diffusion GLUT-2 transpoer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

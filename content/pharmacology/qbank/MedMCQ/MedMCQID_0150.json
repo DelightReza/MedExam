@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0150",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "anti_parkinsonism",
-  "topicName": "Anti-Parkinsonism",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Patient on treatment on carbidopa + levodopa for 10 yrs now has weaning off effect. What should be added to restore action -",
+  "stem": "Blockade of nerve conduction by a local anaesthetic is characterized by -",
   "options": [
-    "Tolcapone",
-    "Amantadine",
-    "Rasagiline",
-    "Benzhexol"
+    "Greater potential to block a resting nerve as compared to a stimulated nerve",
+    "Need to cross the cell membrane to produce the block",
+    "Large myelinated fibers are blocked before small myelinated fibers",
+    "Cause consistant change of resting membrane potential"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Tolcapone o Both entacapone and tolcapone enhance and prolong the therapeutic effect of levodopa-carbidopa in advanced and fluctuating parkinsons disease. They may be used to smoothen off the 'wearing off', increase 'on' time and decrease loff' time, improve activities of daily living and allow levodopa dose to be reduced,o Treatment of on - off phenomenon in parkinsonism:Add one or two additional doses of levodopa.Continuous delivery of levodopa in duodenum.Avoid proteins in diet.Controlled release oral levodopa.'' peripheral decarboxylase inhibitor.Use of subcutaneous apomorphine.",
+  "explanationSummary": "Need to cross the cell membrane to produce the block Penetration of axonal membrane by L.A. o Local anaesthetics are weak bases and are used in the form of acid salts (usually HCL). o They penetrate the axoplasmic membrane in unionized form (unionize molecules are lipid soluble and diffusible). o Inside axon they becomes ionized and act from inside of Na+ channel. Sodium bicarbonate speeds the onset of action of LAs by increasing the unionized form (weak bases are unionized at alkaline pH). About other option Stimulated fibers are blocked rapidly (not resting fibers) Smaller fibers are more sensitive than larger o LA does not effect resting membrane potential as it does not block the Na+ channel in resting state (see above explanantion). LA inhibits depolarization as it prolonges the inactive state and prolongs the refractory period.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anti-Parkinsonism",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Tolcapone o Both entacapone and tolcapone enhance and prolong the therapeutic effect of levodopa-carbidopa in advanced and fluctuating parkinsons disease."
+      "Need to cross the cell membrane to produce the block Penetration of axonal membrane by L.A.",
+      "o Local anaesthetics are weak bases and are used in the form of acid salts (usually HCL).",
+      "o They penetrate the axoplasmic membrane in unionized form (unionize molecules are lipid soluble and diffusible)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

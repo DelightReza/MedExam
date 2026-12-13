@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0157",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "small_large_intestine",
-  "topicName": "Small & Large Intestine",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Duhamel procedure is done for -",
+  "stem": "Antoni A & Antoni B Pattern's are seen in",
   "options": [
-    "Hirschsprung's disease",
-    "HPSS",
-    "Meckels diverticulum",
-    "Volvulus"
+    "Schwannoma",
+    "Neurofibroma",
+    "Meningioma",
+    "Teratoma"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Hirschsprung's disease * Surgery in Hirschsprung's disease aims to remove the aganglionic segment and 'pull-through' ganglionic bowel to the anus (e.g. Swenson, Duhamel, Soave and transanal procedures) and can be done in a single stage or in several stages after first establishing a proximal stoma in normally innervated bowel.",
+  "explanationSummary": "Schwannoma *Distinctive histologic patterns seen within the peripheral nerve sheath tumor Schwan noma include the Antoni A and Antoni B regions oThese are the classic microscopic appearances of a schwannoma, which is benign. oNote the more cellular \"Antoni A\" pattern on the left with palisading nuclei surrounding pink areas (Verocay bodies). On the right is the \"Antoni B\" pattern with a looser stroma, fewer cells, and myxoid change. oNotice the whirly swirly pattern and how the cell nuclei are closely bunched together ... almost as if they're forming a fence (Verocay bodies). oSchwannomas are benign spindle cell tumors that occur along the edges of peripheral nerves.They can usually be removed without damaging the nerve itself.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Small & Large Intestine",
+    "title": "Surgery High-Yield",
     "keyPoints": [
-      "Hirschsprung's disease * Surgery in Hirschsprung's disease aims to remove the aganglionic segment and 'pull-through' ganglionic bowel to the anus (e.g.",
-      "Swenson, Duhamel, Soave and transanal procedures) and can be done in a single stage or in several stages after first establishing a proximal stoma in normally innervated bowel."
+      "oNote the more cellular \"Antoni A\" pattern on the left with palisading nuclei surrounding pink areas (Verocay bodies).",
+      "On the right is the \"Antoni B\" pattern with a looser stroma, fewer cells, and myxoid change.",
+      "oNotice the whirly swirly pattern and how the cell nuclei are closely bunched together ..."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

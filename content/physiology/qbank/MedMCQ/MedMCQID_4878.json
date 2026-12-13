@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4878",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "One intern calculated the concentration of O2 in blood as 0.0025 ml/ml of blood. Considering atmospheric pressure as 760mmHg, how much approximate O2 tension could have been in the blood?",
+  "options": [
+    "40 mmHg",
+    "60 mmHg",
+    "80 mmHg",
+    "100 mmhg"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "For PO2 to be 100mmHg, the dissolved O2 level has to be around 0.30ml/dL of blood. So when the O2 level is 0.25ml/dL, the PO2 is around 80mmHg.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "For PO2 to be 100mmHg, the dissolved O2 level has to be around 0.30ml/dL of blood.",
+      "So when the O2 level is 0.25ml/dL, the PO2 is around 80mmHg."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

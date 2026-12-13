@@ -2,37 +2,38 @@
   "qid": "MedMCQID_MICROBIOLOGY_0137",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "immunology",
-  "topicName": "Immunology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A young girl has had repeated infections with Candida albicans and respiratory viruses since she was 3 months old. As part of the clinical evaluation of her immune status, her responses to routine immunization procedures should be tested. In this evaluation, the use of which of the following vaccines is contraindicated?",
+  "stem": "Which of the following is not true regarding Chlamydia?",
   "options": [
-    "Bacillus Calmette-Guerin (BCG)",
-    "Bordetella pertussis vaccine",
-    "Diphtheria toxoid",
-    "Inactivated polio"
+    "Has biphasic life",
+    "Elementary body is metabolically active",
+    "Reticulate body undergoes binary fission",
+    "Once it invades into cell it abates phagolysosomal fusion"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Recurrent severe infection is an indication for clinical evaluation of immune status. Live vaccines, including BCG attenuated from M. tuberculosis, should not be used in the evaluation of a patient's immune competence because patients with severe immunodeficiencies may develop an overwhelming infection (disseminated disease) from the vaccine. For the same reason, oral (Sabin) polio vaccine is not advisable for use in such persons. The other vaccines listed are acellular and should be safe to use in this clinical scenario described.",
+  "explanationSummary": "Elementary body is metabolically active Reproductive Cycle of Chlamydiae Elementary body (EB) Stable spherical form, metabolically inactive - Extracellular phase Infectious form 200 - 300 nm diameter Rigid trilaminar cell wall Electron dense nucleoid (contains DNA) DNA = RNA Attach to surface of susceptible epithelial cell near base of microvilli by adhesins (e.g. major outer membrane protein); receptors (heparin sulfate like proteoglycans in case of C. trachomatis) | Engulfment of EB into host cell either by endocytosis into clathrin-coated pits or pinocytosis into non-coated pits. Lysosomal fusion is inhibited by unknown mechanism, so EB form of chlamydiae is protected under membrane bound environment. | Reorganisation of EB by spheroplast-like transformation/loss of cross-linking of EB membrane proteins.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Immunology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Recurrent severe infection is an indication for clinical evaluation of immune status.",
-      "Live vaccines, including BCG attenuated from M.",
-      "For the same reason, oral (Sabin) polio vaccine is not advisable for use in such persons."
+      "major outer membrane protein); receptors (heparin sulfate like proteoglycans in case of C.",
+      "trachomatis) | Engulfment of EB into host cell either by endocytosis into clathrin-coated pits or pinocytosis into non-coated pits.",
+      "Lysosomal fusion is inhibited by unknown mechanism, so EB form of chlamydiae is protected under membrane bound environment."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0474",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Limits of confidence of a hypothesis determined by?",
+  "options": [
+    "Power factor",
+    "Level of significance",
+    "1-power factor",
+    "1 -lev el of significance"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "1-Level of significance First read about these different terms : ? Confidence interval It is the interval within which a parameter value is expected to lie with ceain confidence levels, as could be revealed by repeated samples. o It is the interval (range) around the mean of population in which the means of multiple samples of same population are dispersed. o If independent samples are taken repeatedly from the same population, and a confidence interval is calculated, then a ceain percentage (confidence level) of the intervals will include the unknown population parameter. o For example 95% of sample means will be covered by 2SD from population mean here. Confidence level --> 95%. 95% confidence interval for population mean --> Mean +- 2SD.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "1-Level of significance First read about these different terms : ?",
+      "Confidence interval It is the interval within which a parameter value is expected to lie with ceain confidence levels, as could be revealed by repeated samples.",
+      "o It is the interval (range) around the mean of population in which the means of multiple samples of same population are dispersed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

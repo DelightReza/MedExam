@@ -2,33 +2,34 @@
   "qid": "MedMCQID_PHYSIOLOGY_0157",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "nervous_system",
-  "topicName": "Nervous system",
+  "topicId": "renal_physiology",
+  "topicName": "Renal physiology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Which of the following is not a stimulus for normal/resting ventilation?",
+  "stem": "Which of the following is the least filtered in glomerules? (Which substance is least lost in urine)",
   "options": [
-    "Stretch receptors",
-    "J receptors",
-    "PO2",
-    "PCO2"
+    "Haemoglobin",
+    "Albumin (<150mg/24 hrs normally)",
+    "Myoglobin",
+    "Inulin"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "J receptors are activated by pulmonary congestion, increase in the interstitial fluid volume of the alveolar wall, hyperventilation, and intravenous injection of chemicals like capsaicin. So, J receptors are not a stimulus for normal respiration Ref: Ganong 25th ed/page 658",
+  "explanationSummary": "Hemoglobin is the least filtered in glomerules and when it is secreted in high levels it is called hemoglobinuria most common in porphyrias. Ref: Ganong's review of medical physiology; 24th edition; page no; 678",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nervous system",
+    "title": "Renal physiology",
     "keyPoints": [
-      "J receptors are activated by pulmonary congestion, increase in the interstitial fluid volume of the alveolar wall, hyperventilation, and intravenous injection of chemicals like capsaicin.",
-      "So, J receptors are not a stimulus for normal respiration Ref: Ganong 25th ed/page 658"
+      "Hemoglobin is the least filtered in glomerules and when it is secreted in high levels it is called hemoglobinuria most common in porphyrias.",
+      "Ref: Ganong's review of medical physiology; 24th edition; page no; 678"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

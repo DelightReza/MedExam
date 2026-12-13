@@ -2,35 +2,38 @@
   "qid": "MedMCQID_RADIOLOGY_0021",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "25 year old patient Suspected to have a pneumoperitoneum. Patient is unable to stand. Best x-ray view is",
+  "stem": "Which type of laser is used in waterlase system?",
   "options": [
-    "Left lateral decubitus view",
-    "Right lateral decubitus view",
-    "Supine",
-    "Prone"
+    "Argon laser",
+    "Diode Laser",
+    "Nd:YAG laser",
+    "YSGG Laser"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Left lateral decubitus view demonstrates the air between dense shadow of liver and the abdominal wall.",
+  "explanationSummary": "It is an erbium laser (Er,Cr:YSGG) that has the ability to remove both hard and soft tissue safely and effectively. The WaterLase iPlus™ laser from BIOLASE, he says, is exceptionally versatile. “This is an all-tissue laser. Not only can it manipulate soft tissue by removing it for procedures such as biopsies and gingivectomies, it can also safely and effectively ablate tooth and bone structure.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Left lateral decubitus view demonstrates the air between dense shadow of liver and the abdominal wall."
+      "It is an erbium laser (Er,Cr:YSGG) that has the ability to remove both hard and soft tissue safely and effectively.",
+      "The WaterLase iPlus™ laser from BIOLASE, he says, is exceptionally versatile.",
+      "“This is an all-tissue laser."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

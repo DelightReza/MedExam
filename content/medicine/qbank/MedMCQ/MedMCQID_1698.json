@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_1698",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "hepatitis",
+  "topicName": "Hepatitis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about hepatitis with HCV is:",
+  "options": [
+    "Present with fulminant liver failure",
+    "Chronicity is not seen",
+    "Genotyping helps in treatment duration",
+    "Feco/oral transmission"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Genotyping is helpful for predicting the likelihood of response and duration of treatment. Patients with genotypes 1 and 4 are generally treated for 12 months, whereas 6 months of treatment is sufficient for other genotypes. Genotyping can be performed by direct sequence analysis, reverse hybridization to genotype-specific oligonucleotide probes, or restriction fragment length polymorphisms(RFLPs).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hepatitis",
+    "keyPoints": [
+      "Genotyping is helpful for predicting the likelihood of response and duration of treatment.",
+      "Patients with genotypes 1 and 4 are generally treated for 12 months, whereas 6 months of treatment is sufficient for other genotypes.",
+      "Genotyping can be performed by direct sequence analysis, reverse hybridization to genotype-specific oligonucleotide probes, or restriction fragment length polymorphisms(RFLPs)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

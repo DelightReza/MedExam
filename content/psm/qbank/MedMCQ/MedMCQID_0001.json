@@ -1,33 +1,37 @@
 {
   "qid": "MedMCQID_PSM_0001",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2013,
   "subjectId": "psm",
-  "topicId": "psm_high_yield",
-  "topicName": "Psm High-Yield",
-  "repeatTags": [],
+  "topicId": "communicable_diseases",
+  "topicName": "Communicable Diseases",
+  "repeatTags": [
+    "AIIMS Nov 2013"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following committees has recommended a 3-year bachelor degree in medical education for rural health service?",
+  "stem": "All of the following are true about Roll back malaria except:(AIIMS November 2013, Nov 2012)",
   "options": [
-    "High level expe group of universal health program for india",
-    "Central bureau of health investigation",
-    "Srivastava committee",
-    "Sundar committee"
+    "Insecticide treated mosquito nets",
+    "Strengthening health system",
+    "Development of newer insecticide",
+    "Training of health workers"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. High level expe group of universal health program for indiaConcept of 3 years bachelor para-medical course for rural health service was proposed by Ministry of health and family welfare and received backing of Planning Commission of India's High level expe group of universal health program.",
+  "explanationSummary": "Development of newer insecticide (Ref; Harrison 19/e p14,18/e p14 WHO Roll Back Malaria Document] HTM_ MAL 2005. 1101.pdf (Roll Back Malaria)Roll Back Malaria:Messages on malaria case management, intermittent preventive treatment during pregnancy and insecticide- treated netsQ (ITNs) were promoted using volunteers, social marketing of unit-dose, prepackaged antimalarial medicines and trainingQ of patent medicine dealers (BASICS II, 2004).The key to the success of this programme was the shift from supply to demand creation for health servicesQ, increased access to medicines, and community ownershipRoll Back Malaria* In Nigeria, a communication strategy for behavioural change was initiated using both the public and private sectors.* Messages on malaria case management, intermittent preventive treatment during pregnancy and insecticide-treat…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Psm High-Yield",
+    "title": "Communicable Diseases",
     "keyPoints": [
-      "Key answer: High level expe group of universal health program for india"
+      "Development of newer insecticide (Ref; Harrison 19/e p14,18/e p14 WHO Roll Back Malaria Document] HTM_ MAL 2005."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,37 +2,38 @@
   "qid": "MedMCQID_ENT_0184",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "nose_and_paranasal_sinuses",
-  "topicName": "Nose and paranasal sinuses",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Osteomeatal complex(OMC) connects:",
+  "stem": "A 50 year old male chronic smoker complaints of hoarseness of voice for the past 4 months. Microlaryngoscopic biopsy shows it to be keratosis of the larynx. All are suggested treatment modalities for this condition, EXCEPT:",
   "options": [
-    "Nasal cavity with maxillary sinus",
-    "Nasal cavity with sphenoid sinus",
-    "The two nasal cavities",
-    "Ethmoidal sinus with ethmoidal bulla"
+    "Stop smoking",
+    "Laser vaporizer",
+    "Paial laryngectomy",
+    "Stripping of vocal cord"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Osteomeatal complex lies in the middle meatus. It is final common drainage pathway for the maxillary,frontal,and anterior ethmoid sinuses into the nasal cavity. Ref.Scott Brown 7/e,Vol 2 p 1345",
+  "explanationSummary": "Laryngeal keratosis is a precancerous condition. Treatment modalities includes avoidance of aetiological factors such as smoking, stripping of vocal cords and examination of tissues for malignancy and use of laser vaporization. The treatment of Keratosis of the larynx is conservative involving microsurgical excision. Paial laryngectomy may be used in the presence of ceain T1 stage malignancy of Larynx.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nose and paranasal sinuses",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Osteomeatal complex lies in the middle meatus.",
-      "It is final common drainage pathway for the maxillary,frontal,and anterior ethmoid sinuses into the nasal cavity.",
-      "Ref.Scott Brown 7/e,Vol 2 p 1345"
+      "Laryngeal keratosis is a precancerous condition.",
+      "Treatment modalities includes avoidance of aetiological factors such as smoking, stripping of vocal cords and examination of tissues for malignancy and use of laser vaporization.",
+      "The treatment of Keratosis of the larynx is conservative involving microsurgical excision."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

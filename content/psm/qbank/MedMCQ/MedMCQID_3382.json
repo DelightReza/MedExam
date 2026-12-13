@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3382",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_graphs_correlation_locations",
+  "topicName": "Statistical Graphs, Correlation, Locations",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Interpret the Statistical graph given below:-",
+  "options": [
+    "Positive correlation",
+    "Negative correlation",
+    "Absent correlation",
+    "Spurious correlation"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Scatter Diagram /Dot diagram - Used in depiction of correlation (Relation B/W two quantitative variable) Positive correlation : 0 > r > +1 (+1 is perfectly positive/ strong correlation) Negative correlation: -1 < r < 0 (-1 is perfectly negative correlation) No correlation r = 0 EXTRA EDGE: - Pearson product-moment correlation is used for ratio/interval scale data - Spearman rank-order correlation is used forordinal scale data",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Graphs, Correlation, Locations",
+    "keyPoints": [
+      "Key answer: Positive correlation"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

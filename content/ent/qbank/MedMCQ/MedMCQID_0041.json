@@ -2,35 +2,35 @@
   "qid": "MedMCQID_ENT_0041",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
   "topicId": "ent_high_yield",
   "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Position of vocal cord in cadaver is:",
+  "stem": "An elderly male presents with T3NO laryngeal carcinoma. What would be the management?",
   "options": [
-    "Median",
-    "Paramedian",
-    "Intermediate",
-    "Full Abduction"
+    "Neoadjuvant chemotherapy followed by radiotherapy",
+    "Concurrent chemoradiotherapy",
+    "Radical radiotherapy followed by chemotherapy",
+    "Radical radiotherapy without chemotherapy"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The vocal fold of the excised larynx is known to be located at an intermediate position(the so-called cadaver position).",
+  "explanationSummary": "Concurrent chemoradiotherapyAn elderly male presents with T3N0 laryngeal carcinoma. Treatment is concunent chemoradiotherapy.'Advanced laryngeal cancers are ofien treated by combining radiation with concurrent chemotherapy for larynxpresemation and total laryngectomy for bulky T4 disease or salvage.''Concurrent radiation therapy plus Cisplatin resulted in a statistically higher percentage ofpatients with an intact larynxat I0 years.'",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ent High-Yield",
     "keyPoints": [
-      "The vocal fold of the excised larynx is known to be located at an intermediate position(the so-called cadaver position)."
+      "Concurrent chemoradiotherapyAn elderly male presents with T3N0 laryngeal carcinoma."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

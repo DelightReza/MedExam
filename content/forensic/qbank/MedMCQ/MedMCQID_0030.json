@@ -2,35 +2,36 @@
   "qid": "MedMCQID_FORENSIC_0030",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
   "topicId": "forensic_high_yield",
   "topicName": "Forensic High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Segmentation of blood in blood vessel after death is known as:",
+  "stem": "An adult came to casualty with complaints of rapid hea rate. On examination everything else was normal except for episodic tachycardia and occasional extra-systole and amblyopia. Which of the following is the cause of it?",
   "options": [
-    "Kevorkian sign",
-    "Rokitansky sign",
-    "Kennedy phenomenon",
-    "Tache noir"
+    "Nicotine",
+    "Cannabis",
+    "Atropine",
+    "Cocaine"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Kevorkian signKevorkian sign:Fragmentation or segmentation (trucking or shunting) of blood columns after death.Appears in retinal vessels within minutes after death & persists for about an hour.",
+  "explanationSummary": "Answer- A. NicotineNicotine chronic poisoning can lead to cough, wheezing, dyspnoea, anorexia, vomiting, diarrhea, anaemia, faintness,tremors, impaired memory, amblyopia, blindness, irregularities, of the hea with extra-systoles and occasionally attacks pain suggesting angina pectoris.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Forensic High-Yield",
     "keyPoints": [
-      "Kevorkian signKevorkian sign:Fragmentation or segmentation (trucking or shunting) of blood columns after death.Appears in retinal vessels within minutes after death & persists for about an hour."
+      "Key answer: Nicotine"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

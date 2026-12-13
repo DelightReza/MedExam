@@ -2,35 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0060",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Lente insulin is composed of:",
+  "stem": "A patient of HIV is on treatment with indinavir, zidovudine, lamivudine and ketoconazole. He developed nephrolithiasis, hyperlipidemia, central obesity, hyperglycemia and insulin resistance. Which of the following drug is likely to produce above adverse effects?",
   "options": [
-    "30% Amorphous + 70% Crystalline insulin",
-    "30% Crystalline + 70% Amorphous insulin",
-    "Same as NPH insulin",
-    "Only 70% amorphous insulin"
+    "Lamivudine",
+    "Indinavir",
+    "Zidovudine",
+    "Ketoconazole"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. 30% Amorphous + 70% Crystalline insulinLente insulin is a 7:3 mixture of long acting ultralente (crystalline) and sho-acting semilente (amorphous) insulin zincsuspension.Long Actinglnsulin glargineInsulin detemirInsulin degludecProtamine zinc insulin",
+  "explanationSummary": "Protease inhibitors (-navirs) can cause lipodystrophy syndrome characterized by weight gain, increased glucose, increased lipids and insulin resistance. Lipodystrophy syndrome can also be caused by anti-psychotic drugs. Special side effects of various protease inhibitors: Indinavir: Renal stones Tipranavir: Intracranial hemorrhage Saquinavir: QT prolongation. Atazanavir: Hyperbilirubinemia.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: 30% Amorphous + 70% Crystalline insulin"
+      "Protease inhibitors (-navirs) can cause lipodystrophy syndrome characterized by weight gain, increased glucose, increased lipids and insulin resistance.",
+      "Lipodystrophy syndrome can also be caused by anti-psychotic drugs.",
+      "Special side effects of various protease inhibitors: Indinavir: Renal stones Tipranavir: Intracranial hemorrhage Saquinavir: QT prolongation."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

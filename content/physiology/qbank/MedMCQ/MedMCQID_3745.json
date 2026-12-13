@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3745",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A subject inspires a mixture of gases containing carbon monoxide and holds his breath for 10minutes. During those 10seconds, alveolar Pco is 0.5mmHg and the CO uptake is 25ml/min. Which of the following is the diffusing capacity of the lung for CO?",
+  "options": [
+    "5 ml/min/mmHg",
+    "15 ml/min/mmHg",
+    "50 ml/min/mmHg",
+    "150 ml/min/mmHg"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "DLCO = amount of CO entering the blood (VCO) divided by paial pressure of CO in the alveoli (PACO) minus the paial pressure of CO in the blood entering the pulmonary capillaries. Except in habitual cigarette smokers, this latter term is close to zero DLCO = VCO / PACO = 25/0.5 = 50 ml/min/mmHg",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "DLCO = amount of CO entering the blood (VCO) divided by paial pressure of CO in the alveoli (PACO) minus the paial pressure of CO in the blood entering the pulmonary capillaries.",
+      "Except in habitual cigarette smokers, this latter term is close to zero DLCO = VCO / PACO = 25/0.5 = 50 ml/min/mmHg"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

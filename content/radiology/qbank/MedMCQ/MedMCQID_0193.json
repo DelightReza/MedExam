@@ -2,33 +2,33 @@
   "qid": "MedMCQID_RADIOLOGY_0193",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals in Radiology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+    "#MedMCQA"
   ],
-  "stem": "Electron beam therapy is used for which tumor ?",
+  "stem": "Maximum scattering in X-ray plate occurs in",
   "options": [
-    "Renal carcinoma",
-    "Kaposi sarcoma",
-    "Hepatic carcinoma",
-    "AML"
+    "Carbon",
+    "Mercury",
+    "H+",
+    "Ca++"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Ans. is'b'i.e., Kaposi sarcomaElectron-beam radiation therapy is the most common modality employed for the treatment of localized KS.",
+  "explanationSummary": "Scattering is directly propoional to the number of electrons available in the outer shell of the atom. option A : Carbon has 4 outer shell electrons option B : mercury has 2 outer shell electrons option C : H+ has 0 outer shell electrons option D : Ca++ has 0 outer shell electrons",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Fundamentals in Radiology",
     "keyPoints": [
-      "is'b'i.e., Kaposi sarcomaElectron-beam radiation therapy is the most common modality employed for the treatment of localized KS."
+      "Scattering is directly propoional to the number of electrons available in the outer shell of the atom.",
+      "option A : Carbon has 4 outer shell electrons option B : mercury has 2 outer shell electrons option C : H+ has 0 outer shell electrons option D : Ca++ has 0 outer shell electrons"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

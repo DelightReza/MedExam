@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10823",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 64-year-old man with heart failure is recently started on 80 mg/day of furosemide. He now feels weak and tired, but notes that his heart failure symptoms have improved. There is no change in his urine output and he gets a good diuretic response every time he takes his furosemide.Select the characteristic ECG findings.",
+  "options": [
+    "shortened PR interval",
+    "lengthened PR interval",
+    "lengthened QU interval",
+    "shortening of the QT interval"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Hypokalemia results in prolongation of the QU interval. The delayed repolarization in hypokalemia is best expressed at QU rather than QT prolongation since it can be difficult to separate the T wave from the U wave. In severe cases, the ST segments become depressed. Quinidine, even in therapeutic doses, can cause similar ECG findings. This is felt to be a risk factor for ventricular arrhythmias, including Torsades des pointes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "Hypokalemia results in prolongation of the QU interval.",
+      "The delayed repolarization in hypokalemia is best expressed at QU rather than QT prolongation since it can be difficult to separate the T wave from the U wave.",
+      "In severe cases, the ST segments become depressed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

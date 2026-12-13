@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1503",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Filter used in X-ray tube is made up of:",
+  "options": [
+    "Aluminium",
+    "Lead",
+    "Tungsten",
+    "Molybdenum"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "'Filters' : They are metal sheets placed in the x-ray beam between the window and the patient that are used to attenuate the low-energy x-ray photons from the spectrum. Filtering is the removal of these low energy x-rays from the beam spectrum which would otherwise not contribute to image quality but would add to patient dose and scatter. Minimum total filtration of 2.5 mm of aluminium is required for x-ray tubes operating above 70 kVp.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "'Filters' : They are metal sheets placed in the x-ray beam between the window and the patient that are used to attenuate the low-energy x-ray photons from the spectrum.",
+      "Filtering is the removal of these low energy x-rays from the beam spectrum which would otherwise not contribute to image quality but would add to patient dose and scatter.",
+      "Minimum total filtration of 2.5 mm of aluminium is required for x-ray tubes operating above 70 kVp."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

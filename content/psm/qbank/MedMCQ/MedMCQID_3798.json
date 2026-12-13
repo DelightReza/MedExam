@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3798",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The comparison of moality rates between two countries requires the application of direct standardization. Which if the following parameters makes it necessary to have standardization?",
+  "options": [
+    "Numerators",
+    "Denominators",
+    "Causes of death",
+    "Age distributions"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Moality rates between two countries are not comparable because these populations have different Age compositions. The difference in age between two sets of population (two countries) does not allow the moality rates of the two populations to be compared. Direct standardization is used to remove the difference in age distribution thus allowing the comparison of moality rates. Ref: Park's Textbook of Preventive and Social Medicine 19th Edition; Pages 54 - 55.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Moality rates between two countries are not comparable because these populations have different Age compositions.",
+      "The difference in age between two sets of population (two countries) does not allow the moality rates of the two populations to be compared.",
+      "Direct standardization is used to remove the difference in age distribution thus allowing the comparison of moality rates."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

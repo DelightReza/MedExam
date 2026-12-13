@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0319",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 24-year-old accountant complains of a white discharge from his breasts. He is most likely experiencing which one of the following?",
+  "options": [
+    "A tumor of the posterior pituitary that could be surgically removed",
+    "Excessive production of OT in the hypothalamus",
+    "Deficient testosterone receptors in the mammary glands",
+    "A prolactinoma that would decrease its secretory activity in response to bromocriptine (an analog of dopamine)"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The accountant has galactorrhea (inappropriate production of milk) caused by a prolactinoma (a tumor of the anterior pituitary that secretes PRL). Dopamine, the major regulator of PRL secretion, inhibits PRL production and release by the anterior pituitary. Bromocriptine is a drug that acts like dopamine to inhibit PRL release. While OT stimulates the ejection of milk from the mammary gland, PRL is necessary for milk to be produced in the gland. Neither glucagon nor testosterone will affect milk production. PRL is produced in the anterior pituitary, not the posterior pituitary.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "The accountant has galactorrhea (inappropriate production of milk) caused by a prolactinoma (a tumor of the anterior pituitary that secretes PRL).",
+      "Dopamine, the major regulator of PRL secretion, inhibits PRL production and release by the anterior pituitary.",
+      "Bromocriptine is a drug that acts like dopamine to inhibit PRL release."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

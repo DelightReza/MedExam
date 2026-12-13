@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1682",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following factors increases the density of X-ray except:",
+  "options": [
+    "Increasing the kVp",
+    "Reducing the distance between focal spot and film",
+    "Decreasing the mA",
+    "None of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Factors that increase the density of X-ray: Increasing the mA, KVp or exposure time increases the density. Reducing the distance between focal spot and films also increases film density. Density is inversely proportional to subject thickness and subject density due to beam attenuation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Factors that increase the density of X-ray: Increasing the mA, KVp or exposure time increases the density.",
+      "Reducing the distance between focal spot and films also increases film density.",
+      "Density is inversely proportional to subject thickness and subject density due to beam attenuation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

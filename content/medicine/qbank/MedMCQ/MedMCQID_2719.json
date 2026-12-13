@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2719",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "pH is 7.2; PCO2 12; PO2 55 most likely cause is -",
+  "options": [
+    "Metabolic acidosis and respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In this patient pH → Decreased (Normal 7.4) PCO2 → Decreased. First step Determine whether it is acidosis or alkalosis. The decrease in pH suggests acidosis. Second step Observed HCO3-/PCO2 to determine the cause of acidosis or alkalosis Only one value is mentioned and that too is not in sync with the pH PCO2 value of 12 indicates respiratory alkalosis But the pH of the serum indicates acidosis, this suggests the presence of some other disorder besides the respiratory alkalosis which must be producing acidosis Option 'a' appears to be appropriate because the coexisting metabolic acidosis will cause a decrease in pH.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "In this patient pH → Decreased (Normal 7.4) PCO2 → Decreased.",
+      "First step Determine whether it is acidosis or alkalosis.",
+      "The decrease in pH suggests acidosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2086",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Attributable risk is the impoant parameter for:-",
+  "options": [
+    "Clinicians",
+    "Epidemiologists",
+    "Public health program managers",
+    "Microbiologists"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "AR Difference in incidence rates of disease (or death) b/w an exposed group & non-exposed group. It indicates to what extent the disease under study can be attributed to the exposure. Aka \"risk difference\"/ Excess risk/ Absolute risk. Used by epidemiologists. Attributable risk is often expressed as a percent. This is given by the formula :Incidence of disease rate among exposed - incidence of disease rate among non-exposed--- ---------- -------------------------------------------------------------------------------------- xlOOIncidence rate among exposed - RR - used by Clinicians - PAR -useful for National health programmes and policies",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "AR Difference in incidence rates of disease (or death) b/w an exposed group & non-exposed group.",
+      "It indicates to what extent the disease under study can be attributed to the exposure.",
+      "Aka \"risk difference\"/ Excess risk/ Absolute risk."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

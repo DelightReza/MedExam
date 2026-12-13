@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_1401",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 8 year old boy is brought to the emergency room with a 3-day history of fever to 102 degrees F and abdominal pain. He also complains of pain in his right knee and right elbow. He was seen four weeks ago because of a sore throat and a rash. A throat culture performed at that time grew gram-positive cocci in chains. Amoxicillin was prescribed, but the boy's mother did not fill the prescription. On physical exam his temp is 101.7F, HR 96, and BP 100/60. Cardiac exam reveals a pansystolic blowing murmur heard best at the apex. His right elbow is tender on extension and flexion with mild swelling. Laboratory tests reveal a positive C-reactive protein, an ESR of 40 and a WBC of 22,000 with a left shift. ECG shows a prolonged PR interval. Which of the following tests would be positive for the microorganism responsible for this patient's illness?",
+  "options": [
+    "Catalase test",
+    "Coagulase test",
+    "Sensitivity to bacitracin",
+    "Sensitivity to novobiocin"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This case is classic for Rheumatic fever, including two of the major Jones criteria (carditis, polyahritis) and several minor criteria (fever, ahralgia, elevated ESR, leukocytosis, C-reactive protein, prolonged PR interval). Rheumatic fever is a sequelae of untreated infection with Group A Streptococcus (S. pyogenes). S. pyogenes is differentiated from the other beta-hemolytic Strep by its sensitivity to the antibiotic bacitracin. The catalase test is used to differentiate Staphylococci from Streptococci. Staphylococci are catalase positive, Streptococci are catalase negative. So, S. pyogenes would be catalase negative. The coagulase test is used to differentiate Staph aureus from the other Staph spp. Staph aureus is coagulase positive; the others are negative.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "Rheumatic fever is a sequelae of untreated infection with Group A Streptococcus (S.",
+      "pyogenes is differentiated from the other beta-hemolytic Strep by its sensitivity to the antibiotic bacitracin.",
+      "The catalase test is used to differentiate Staphylococci from Streptococci."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

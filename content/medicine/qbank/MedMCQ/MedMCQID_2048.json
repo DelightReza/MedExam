@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2048",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "fluid_and_electrolytes",
+  "topicName": "Fluid and electrolytes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "After administering 'desmopressin', urine osmolality should increase by how much in central diabetes insipidus?",
+  "options": [
+    "At least 10%",
+    "At least 25%",
+    "At least 35%",
+    "At least 50%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "CDI & NDI can be distinguished by administering AVP analogue desmopressin (10 mg intranasally) after careful water restriction. Urine osmolality should increase by at least 50% in CDI & will not change in NDI. Patients with NDI will fail to respond to DDAVP, with a urine osmolality that increases by <50% or <150 mOsm/kg from baseline, in combination with a normal or high circulating AVP level; Patients with central DI will respond to DDAVP, with a reduced circulating AVP. Patients may exhibit a paial response to DDAVP, with a >50% rise in urine osmolality that nonetheless fails to reach 800 mOsm/kg; the level of circulating AVP will help differentiate the underlying cause, i.e., NDI versus central DI. Ref: Harrison 19e pg: 302",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fluid and electrolytes",
+    "keyPoints": [
+      "CDI & NDI can be distinguished by administering AVP analogue desmopressin (10 mg intranasally) after careful water restriction.",
+      "Urine osmolality should increase by at least 50% in CDI & will not change in NDI.",
+      "Ref: Harrison 19e pg: 302"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

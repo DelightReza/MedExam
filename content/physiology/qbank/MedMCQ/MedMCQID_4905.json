@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4905",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "ecg",
+  "topicName": "ECG",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If QRS deflection is large and positive in lead II and 0 in aVL. What is his mean electrical axis in the frontal plane?",
+  "options": [
+    "90 degrees",
+    "60 degrees",
+    "-60 degrees",
+    "-90 degrees"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "When the vector in the hea is in a direction almost perpendicular to the axis of the lead, the voltage recorded in the ECG of this lead is very low. Conversely, when the hea vector has almost exactly the same axis as the lead axis, essentially the entire voltage of the vector will be recorded. aVL=0, means mean cardiac axis is almost perpendicular to aVL, i.e., either 60 or -120 degrees. Depolarization moving toward an active electrode in a volume conductor produces a positive deflection, whereas depolarization moving in the opposite direction produces a negative deflection Large positive wave in lead II means depolarisation wave is travelling towards lead II i.e. mean cardiac axis must be +60 degrees.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG",
+    "keyPoints": [
+      "When the vector in the hea is in a direction almost perpendicular to the axis of the lead, the voltage recorded in the ECG of this lead is very low.",
+      "Conversely, when the hea vector has almost exactly the same axis as the lead axis, essentially the entire voltage of the vector will be recorded.",
+      "aVL=0, means mean cardiac axis is almost perpendicular to aVL, i.e., either 60 or -120 degrees."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5591",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "systemic_pathology",
+  "topicName": "Systemic Pathology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40-year old man with central obesity, \"buffalo hump\" and veical purple striae on abdomen, has fasting blood glucose levels in high normal range. Plasma levels of ACTH and coisol are both increased compared to normal. An overnight high-dose dexamethasone test produces 75% suppression of coisol levels. This patient most likely has",
+  "options": [
+    "Addison's disease",
+    "An ectopic ACTH-secreting tumor",
+    "Conn's syndrome",
+    "Cushing's disease"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "- Given patient has increased coisol & ACTH levels with cushingoid signs & symptoms. - This could result from either functional ACTH-secreting tumor in pituitary (Cushing's disease) or an ectopic tumor (such as a small cell carcinoma of lung, choice B). - To distinguish b/w these two,high doses of potent synthetic glucocoicoid(dexamethasone) is administered High-dose dexamethasone suppresses ACTH secretion at least by 50% in Cushing's disease Whereas secretion from ectopic tumor is not suppressed by dexamethasone. - As 75% suppression of coisol levels is seen in this pt, diagnosis is cushing's disease. OTHER OPTIONS: Addison's disease (choice A) is primary adrenal insufficiency, with increased plasma ACTH (producing hyperpigmentation) & decreased plasma coisol, aldosterone levels compared to normal.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Systemic Pathology",
+    "keyPoints": [
+      "- Given patient has increased coisol & ACTH levels with cushingoid signs & symptoms.",
+      "- This could result from either functional ACTH-secreting tumor in pituitary (Cushing's disease) or an ectopic tumor (such as a small cell carcinoma of lung, choice B).",
+      "- As 75% suppression of coisol levels is seen in this pt, diagnosis is cushing's disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

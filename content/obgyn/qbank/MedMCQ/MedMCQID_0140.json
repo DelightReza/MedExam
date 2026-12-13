@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OBGYN_0140",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Best Age to sta bone mineral density test in female.",
+  "stem": "Possible conversion to choriocarcinoma after hydatidiform mole is denoted by all of the following, except:-",
   "options": [
-    "After 50 years",
-    "After 55 years",
-    "After 60 years",
-    "After 65 years"
+    "Rising hCG",
+    "More Theca lutein cysts",
+    "Increase uterus size",
+    "Sub urethral nodule"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "After 65 yearsNOF recommends:Bone density test :In woman age 65 or older.In man age 70 or older.",
+  "explanationSummary": "Pre-disposing factors for development of choriocarcinoma after molar pregnancy - Rising hCG >100,000 Increased uterus size >6 cm Theca-lutein cysts * Sub urethral nodule indicates vaginal metastasis from choriocarcinoma ,it is not a predisposing factor. * Do not try to biopsy the sub urethral nodule it will result in torrential hemorrhage.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "After 65 yearsNOF recommends:Bone density test :In woman age 65 or older.In man age 70 or older."
+      "* Do not try to biopsy the sub urethral nodule it will result in torrential hemorrhage."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

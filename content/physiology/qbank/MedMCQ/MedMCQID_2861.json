@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2861",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statements about Ventilation/Perfusion ratio is true:",
+  "options": [
+    "In a complete airway obstruction, the ventilation/Perfusion ratio approaches Infinity",
+    "In complete Pulmonary Embolism, the ventilation/perfusion ratio approaches Zero",
+    "Ventilation Perfusion Ratio of Zero indicates Dead space",
+    "Ventilation perfusion ratio of infinity indicates no gas exchange"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "V/Q ratio of infinity indicates Zero perfusion. This creates &;Dead space&; where no Gas exchange occurs since pulmonary blood flow (perfusion) is blocked. Option A: In a complete airway obstruction, the ventilation is Zero hence V/Q ratio approaches Zero (not infinity) Option B: In complete pulmonary embolism, the perfusion is zero and hence the V/Q ratio approaches Infinity (not Zero) Option C: V/Q ratio of Zero a shunt (Not dead space) where perfused blood is shunted without oxygenation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "V/Q ratio of infinity indicates Zero perfusion.",
+      "This creates &;Dead space&; where no Gas exchange occurs since pulmonary blood flow (perfusion) is blocked."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2408",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "immunology",
+  "topicName": "Immunology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 25-year-old man is exposed to Ascaris but does not develop clinical signs of infection. Which of the following mechanisms is likely to be responsible for his resistance to infection?",
+  "options": [
+    "Antibody mediated destruction of worm infected host cells",
+    "CTL induced apoptosis of worm infected host cells",
+    "Complement mediated lysis of worm attached to host tissues",
+    "IgE mediated type I hypersensitivity disrupting worm attachment"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Local inflammatory responses such as that induced by IgE can inhibit attachment of roundworms to the intestinal wall. Ascaris is a large worm and is not damaged by antibodies directed at it or by complement, CTLs or phagocytes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunology",
+    "keyPoints": [
+      "Local inflammatory responses such as that induced by IgE can inhibit attachment of roundworms to the intestinal wall.",
+      "Ascaris is a large worm and is not damaged by antibodies directed at it or by complement, CTLs or phagocytes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0917",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 20 year old college student working pa-time in a pediatric AIDS clinic develops a viral exanthem with a rash. Her blood is drawn and tested for specific antibodies to varicella-zoster (chickenpox). Anti-varicella immunoglobulin belonging to which of the following antibody classes would indicate that she is immune to chickenpox?",
+  "options": [
+    "IgA",
+    "IgD",
+    "IgE",
+    "IgG"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The immunoglobulin that represents past exposure to an antigen is IgG. It is the predominant antibody in the secondary response and is an impoant defense against bacteria and viruses. In the secondary response, a much larger amount of IgG antibody is produced than IgM, and the levels of IgG tend to persist for a much longer time than in the primary response. IgA , the main immunoglobulin found in secretions, prevents the attachment of bacteria and viruses to mucosal surfaces. It does not bind complement. IgD probably functions as an antigen receptor. It is found on the surface of many B lymphocytes and is found in small amounts in serum. IgE is the primary antibody in type I hypersensitivity. It mediates the anaphylactic response and also paicipates in host defenses against parasites (antibody-dependent cell-mediated cytotoxicity-ADCC).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "The immunoglobulin that represents past exposure to an antigen is IgG.",
+      "It is the predominant antibody in the secondary response and is an impoant defense against bacteria and viruses.",
+      "In the secondary response, a much larger amount of IgG antibody is produced than IgM, and the levels of IgG tend to persist for a much longer time than in the primary response."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

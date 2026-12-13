@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3766",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_errors_p_value",
+  "topicName": "Statistical Errors, p-value",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If Confidence limit is increased, then:",
+  "options": [
+    "Previously insignificant data becomes significant",
+    "Previously significant data becomes insignificant",
+    "No effect on significance",
+    "Any change can happen"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "If confidence limit is increased: Then degree of assurance of intervals containing the population mean is increased, BUT getting the value of population mean become less precise Previously significant data will now become less significant",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Errors, p-value",
+    "keyPoints": [
+      "Key answer: Previously significant data becomes insignificant"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

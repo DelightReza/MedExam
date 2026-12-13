@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4899",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The prevalence of diabetes mellitus in a population was found to be 10 per cent. What is the probability that three people selected at random from the population have the disease?",
+  "options": [
+    "0.003",
+    "0.001",
+    "0.03",
+    "0.01"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Three people randomly selected from a population and having diabetes are events occurring together but not associated with each other i.e. they are independent of each other. Hence, the multiplication law of probability is applicable here. Since the probability of one person having the disease is 10 per cent or 1/10, the probability of three people having the disease is 1/10 x 1/10 x 1/10 = 1/1000 or 0.001. Ref: Methods in Biostatistics: For Medical Students and Research Workers, By BK Mahajan, Sixth Edition, Pages 105-108.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Three people randomly selected from a population and having diabetes are events occurring together but not associated with each other i.e.",
+      "they are independent of each other.",
+      "Hence, the multiplication law of probability is applicable here."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

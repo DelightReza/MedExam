@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2385",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "basics_of_amino_acids",
+  "topicName": "Basics of amino acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Detection of proteins by the following methods does not affect its function",
+  "options": [
+    "Detecting with Coomassie blue dye after electrophoresis by SDS-PAGE",
+    "Detecting with heat coagulation",
+    "Detecting with 2-D electrophoresis",
+    "Detecting with UV light at 280 nm"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Option analysis: * Sodium dodecyl sulfate is a protein denaturing agent - option a is excluded Heat coagulation result in loss of higher level of structures other than primary structure - option b is excluded 2-D electrophoresis is SDS-PAGE in one dimension and isoelectric focusing in other dimension - option c is excluded Hence the answer is UV light. In this, protein solution is exposed to UV light and amino acids in protein absorb UV light which can be measured using a spectrophotometer. This technique does not affect the structure of proteins hence does not affect its function.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Basics of amino acids",
+    "keyPoints": [
+      "In this, protein solution is exposed to UV light and amino acids in protein absorb UV light which can be measured using a spectrophotometer.",
+      "This technique does not affect the structure of proteins hence does not affect its function."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

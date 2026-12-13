@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2897",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "iron_deficiency_anemia",
+  "topicName": "Iron deficiency anemia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is downregulated by Hepcidin?",
+  "options": [
+    "Ferropoin",
+    "Transferrin",
+    "DMT 1",
+    "Haphaestin"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Regulates iron absorption. It is synthesized & released by the liver in response to increase in intrahepatic iron levels. When the body is replete with iron, Hepcidin levels increase & inhibit iron transfer from enterocyte to plasma by binding to ferropoin. It also suppresses iron release from macrophages, which is an impoant source of the iron used by erythroid precursors to make hemoglobin.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Iron deficiency anemia",
+    "keyPoints": [
+      "Regulates iron absorption.",
+      "It is synthesized & released by the liver in response to increase in intrahepatic iron levels.",
+      "When the body is replete with iron, Hepcidin levels increase & inhibit iron transfer from enterocyte to plasma by binding to ferropoin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

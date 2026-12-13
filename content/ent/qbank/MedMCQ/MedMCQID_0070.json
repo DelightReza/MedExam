@@ -2,34 +2,33 @@
   "qid": "MedMCQID_ENT_0070",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "nose_and_paranasal_sinuses",
-  "topicName": "Nose and paranasal sinuses",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "Most common cause of U/L mucopurulent rhinorrhea in a child is:",
+  "stem": "Which of the following is not true of caloric test?",
   "options": [
-    "Foreign body",
-    "Adenoids which are blocking the airways",
-    "Deted nasal septum",
-    "Inadequately treated acute frontal sinusitis"
+    "Induction of nystagmus by thermal stimulation",
+    "Normally, cold water induces nystatmus to opposite side and warm water to same side",
+    "In canal paresis, the test is inconclusive",
+    "None"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "A unilateral nasal discharge is nearly always due to foreign body and if duscharge has an unpleasant smell,it is pathognic. If a child presents with unilateral,foul smeling nasal discharge,foreign body must be excluded. Ref Dhingra 6/e,p 161.",
+  "explanationSummary": "Nystagmus can be induced both by cold as well as thermal stimulationCold stimulation causes nystagmus towards opposite side while thermal stimulation causes Nystagmus towards same side. (COWS)In canal paresis either there is a reduced or absent response (causes of U/L canal paresis are-U/L vestibular Schwannoma or vestibular neuritis).B/L absence of caloric nystagmus is seen in case of amminoglycoside ototoxicity or postmeningitis",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Nose and paranasal sinuses",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "A unilateral nasal discharge is nearly always due to foreign body and if duscharge has an unpleasant smell,it is pathognic.",
-      "If a child presents with unilateral,foul smeling nasal discharge,foreign body must be excluded."
+      "Nystagmus can be induced both by cold as well as thermal stimulationCold stimulation causes nystagmus towards opposite side while thermal stimulation causes Nystagmus towards same side."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

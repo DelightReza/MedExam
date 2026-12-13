@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8325",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "immunodeficiency_disorders",
+  "topicName": "Immunodeficiency Disorders",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following methods are used for the diagnosis of HIV infection in a 2 months old child, except:",
+  "options": [
+    "HIV-1 PCR",
+    "Viral culture",
+    "HIV ELISA",
+    "p24 antigen assay"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "HIV ELISA is required for detection of antibodies against the virus. The antibodies may be present in the infant because of maternal infection also because IgG antibodies can cross the placental barrier. So, this test is not reliable for diagnosis of HIV in a 2 month old child. HIV culture method is called as 'peripheral blood mononuclear cells' (PBMC) using the virus microculture in macrophages concept. PBMC are drawn in high concentration from centrifugation of freshly drawn anticoagulated venous blood. HIV-1 PCR and p24 antigen assay are standard techniques used for viral detection in infants and children. HIV-1 PCR detects both RNA and proviral DNA with sensitivity and specificity of more than 98%.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunodeficiency Disorders",
+    "keyPoints": [
+      "HIV ELISA is required for detection of antibodies against the virus.",
+      "The antibodies may be present in the infant because of maternal infection also because IgG antibodies can cross the placental barrier.",
+      "So, this test is not reliable for diagnosis of HIV in a 2 month old child."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

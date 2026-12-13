@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3765",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "endocrinology_and_reproduction",
+  "topicName": "Endocrinology and Reproduction",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which hormone inhibits FSH secretion in feedback-",
+  "options": [
+    "Testosterone",
+    "Progesterone",
+    "Inhibin",
+    "None"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Inhibin * LH is tropic for lyedig cells and the secretion of testosterone is under the control of LH. FSH is tropic for sertoli cells and stimulates sertoli cells to secrete inhibin and androgen binding protein (ABP). ABP binds testosterone, increasing its local concentration in the testes and thereby stimulating spermatogenesis.* Consistent with the phenomenon that the secretion of the target hormone inhibits is tropic hormone (negative feedback), testosterone inhibits LH secretion while estrogen (estradiol) and inhibin inhibit FSH secretion. Testosterone and estrogen have negative feedback at both pituitary and hypothalamic levels (GnRH), whereas inhibin exert negative feedback at pituitary level only.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology and Reproduction",
+    "keyPoints": [
+      "Inhibin * LH is tropic for lyedig cells and the secretion of testosterone is under the control of LH.",
+      "FSH is tropic for sertoli cells and stimulates sertoli cells to secrete inhibin and androgen binding protein (ABP).",
+      "Testosterone and estrogen have negative feedback at both pituitary and hypothalamic levels (GnRH), whereas inhibin exert negative feedback at pituitary level only."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4165",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following reagents would be most useful in determining the N-terminal amino acid of a polypeptide?",
+  "options": [
+    "Trypsin",
+    "Carboxypeptidase",
+    "Phenylisothiocyanate",
+    "Cyanogen bromide"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Phenylisothiocyanate is used in the Edman degradation for N-terminal analysis. Trypsin is an endopeptidase and cleaves internal peptide bonds and therefore is not generally useful in determining the N-terminal amino acid residue. Carboxypeptidase is an exopeptidase that sequentially removes one amino acid at a time from the carboxyl end of the polypeptide chain and is used to determine the C-terminal amino acid. Cyanogen bromide cleaves at internal methionine residues in a polypeptide chain.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Phenylisothiocyanate is used in the Edman degradation for N-terminal analysis.",
+      "Trypsin is an endopeptidase and cleaves internal peptide bonds and therefore is not generally useful in determining the N-terminal amino acid residue.",
+      "Carboxypeptidase is an exopeptidase that sequentially removes one amino acid at a time from the carboxyl end of the polypeptide chain and is used to determine the C-terminal amino acid."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

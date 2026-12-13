@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0415",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "prostate_seminal_vesicles",
+  "topicName": "Prostate & Seminal Vesicles",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "PSA is measured in which units",
+  "options": [
+    "gm/ml",
+    "mg/ml",
+    "mcg/ml",
+    "ng/ml"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ng/ml Prostate specific antigen* It is a glycoprotein produced only in the prostatic cells (both benign & malignant). It facilitates liquefaction of semen.* It is neither sensitive nor specific for early prostate carcinoma (it is prostate specific and not prostate cancer specific)y nevertheless it gives some help in making a diagnosis.# Normal serum level - less than 4 ng/ml# 4-10 ng/ml - this range is common for both BHP and Ca.# More than 10 ng/ml - approx 75% will have cancer.* Since PSA is not specific for Ca, PSA Velocity & PSA density are used to detect Prostate cancer.* PSA velocity is the rate of change in PSA levels over time and is expressed most commonly as the PSA doubling time. For men with a PSA above 4, PSA velocity of more than .75 ng/ml year is suggestive of Ca.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Prostate & Seminal Vesicles",
+    "keyPoints": [
+      "ng/ml Prostate specific antigen* It is a glycoprotein produced only in the prostatic cells (both benign & malignant).",
+      "For men with a PSA above 4, PSA velocity of more than .75 ng/ml year is suggestive of Ca."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

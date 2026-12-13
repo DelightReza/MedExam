@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0303",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_q_bank",
+  "topicName": "Radiology Q Bank",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice",
+    "#ExceptTrap"
+  ],
+  "stem": "True/false. NCCT is the initial investigation of choice in any stroke patient. Hyperdense MCA sign is a sign of acute infarct on MRI. Thrombolysis is contraindicated in haemorrhagic stroke. DWI is the most sensitive sequence for acute stroke. Window period for iv thrombolysis in acute ischemic stroke is 4.5 hours according to ECASS-III trial.",
+  "options": [
+    "TFTTT",
+    "TFFTT",
+    "TFTFF",
+    "TFFFT"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Stroke is characterised by decrease in blood flow to the brain. NCCT is the initial IOC for stroke patients to differentiate haemorrhagic stroke from ischemic stroke. DWI sequence on MRI is most sensitive for detection of acute infarct. Signs of acute infarct on NCCT- Hyperdense MCA sign Syln dot sign Obscuration of lentiform nucleus Insular ribbon sign Iv thrombolysis is given in ischemic stroke if patient present within 4.5 hours of neurological deficit according to ECASS-III trial. IV thrombolysis is contraindicated in haemorrhagic stroke.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology Q Bank",
+    "keyPoints": [
+      "Stroke is characterised by decrease in blood flow to the brain.",
+      "NCCT is the initial IOC for stroke patients to differentiate haemorrhagic stroke from ischemic stroke.",
+      "DWI sequence on MRI is most sensitive for detection of acute infarct."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

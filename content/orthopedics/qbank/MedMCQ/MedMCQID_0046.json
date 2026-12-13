@@ -2,34 +2,35 @@
   "qid": "MedMCQID_ORTHOPEDICS_0046",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "anatomy_and_physiology_of_bone_and_fracture_heal",
-  "topicName": "Anatomy and physiology of bone and fracture healing",
+  "topicId": "avascular_necrosis_and_osteochondroses",
+  "topicName": "Avascular necrosis and osteochondroses",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Initial stage of clinical union of bone is equivalent to",
+  "stem": "All the following are true of Paget disease Except",
   "options": [
-    "Callus formation with woven bone",
-    "Woven bone Formation",
-    "Haematoma formation",
-    "Calcification formation only"
+    "It affects elderly individuals",
+    "It may be monostotic or polyostotic",
+    "There is an imbalance between osteoblastic and osteoclastic activity",
+    "Deformed long bones result from coical bone thinning"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "The first signs of union are seen in stage of hard callus formation A. Clinical sign:fracture is no more mobile B. Radilogical sign :callus is seen on X ray *hard callus is immature woven bone* Ref: Maheshwari 9th/e p 12",
+  "explanationSummary": "Paget disease is a disorder of unknown origin, which occurs in older people and involves either a single bone or several bones. It is not associated with systemic metabolic disturbances, and some pas of the skeleton are always spared. The bones show marked thickening, owing to excessive osteoblastic and reduced osteoclastic activity. Although only a few persons suffering from Paget disease develop sarcoma of bone, in adults the disease remains an impoant predisposing condition for this tumor in long bones. The skull and veebrae are viually never the sites of secondary osteogenic sarcomas. Ref: Maheshwari 6e pg 317.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy and physiology of bone and fracture healing",
+    "title": "Avascular necrosis and osteochondroses",
     "keyPoints": [
-      "The first signs of union are seen in stage of hard callus formation A.",
-      "Clinical sign:fracture is no more mobile B.",
-      "Radilogical sign :callus is seen on X ray *hard callus is immature woven bone* Ref: Maheshwari 9th/e p 12"
+      "Paget disease is a disorder of unknown origin, which occurs in older people and involves either a single bone or several bones.",
+      "It is not associated with systemic metabolic disturbances, and some pas of the skeleton are always spared.",
+      "The bones show marked thickening, owing to excessive osteoblastic and reduced osteoclastic activity."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

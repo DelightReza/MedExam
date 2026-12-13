@@ -2,34 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0135",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Essential atrophy of the choroid is due to inborn error of metabolism of which amino acid?",
+  "stem": "All of the following are ocular symptom seen in Herpes ophthalmicus, EXCEPT:",
   "options": [
-    "Cystine",
-    "Cysteine",
-    "Arginine",
-    "Ornithine"
+    "Oculomotor nerve involvement",
+    "Disciform keratitis",
+    "Anterior uveitis",
+    "Nummular keratitis"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": ") Ornithine. Ornithine aminotransferase deficiency (also known as gyrate atrophy of the choroid and retina) is an inborn error of ornithine metabolism, caused by decreased activity of the enzyme ornithine aminotransferase. Biochemically, it can be detected by elevated levels of ornithine in the blood. Clinically, it presents initially with poor night vision, which slowly progresses to total blindness. It is believed to be inherited in an autosomal recessive manner.",
+  "explanationSummary": "Herpes Zoster ophthalmicus involves ophthalmic branch of the trigeminal nerve. Herpes Zoster affecting the second and third division of the trigeminal nerve, and other cranial nerves is likely uncommon. When it occurs it may produce lesions in the mouth, ear, pharynx or larynx. Signs of Herpes Ophthalmicus are: Acute vesicular dermatomal skin rash along 1st division of trigeminal nerve Hutchinson sign Corneal pseudodendrites Stromal keratitis Nummular, Disciform keratitis Uveitis Sectoral iris atrophy Scleritis Retinitis Choroiditis Optic neuritis Elevated intraocular pressure Ref: Herpes Zoster: Recent Aspects of Diagnosis and Control ; 18 Tables edited by Gerd Gross, Hans Wilhelm Doerr vol 26, page 25. The Chicago Eye and Emergency Manual By Thomas John page 228.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Biochemically, it can be detected by elevated levels of ornithine in the blood.",
-      "Clinically, it presents initially with poor night vision, which slowly progresses to total blindness.",
-      "It is believed to be inherited in an autosomal recessive manner."
+      "Herpes Zoster ophthalmicus involves ophthalmic branch of the trigeminal nerve.",
+      "Herpes Zoster affecting the second and third division of the trigeminal nerve, and other cranial nerves is likely uncommon.",
+      "When it occurs it may produce lesions in the mouth, ear, pharynx or larynx."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

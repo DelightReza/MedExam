@@ -2,32 +2,32 @@
   "qid": "MedMCQID_PHYSIOLOGY_0028",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following site doesn't contain brown adipose tissues?",
+  "stem": "Sequential arrangement question on JVP. Staing with \"a\" wave. A-First hea sound B-T wave C-R wave D-Rapid ejection phase",
   "options": [
-    "Scapula",
-    "Subcutaneous tissue",
-    "Around blood vessel",
-    "Around adrenal coex"
+    "A,B,C,D",
+    "A,C,D,B",
+    "C,A,D,B",
+    "D,C,B,A"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "ScapulaBrown fat:More abundant in infants but also in adults.Location:Between scapulas, at nape of neck, along great vessels in thorax and abdomen & in other scattered locations in body.",
+  "explanationSummary": "Sequential arrangement - JVP waves: - A wave - atrial systole C wave - Iso volumetric contraction V wave - Iso volumetric relaxation Arrangement of ventricular events - Atrial systole - 'A' wave in JVP, | Ventricular systole - 'QRS' complex (ventricular depolarization) | AV valves closes - 1st hea sound | SL valve open - rapid ejection | Ventricular repolarization - T - wave",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "ScapulaBrown fat:More abundant in infants but also in adults.Location:Between scapulas, at nape of neck, along great vessels in thorax and abdomen & in other scattered locations in body."
+      "Key answer: C,A,D,B"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

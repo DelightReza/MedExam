@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0427",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When the time of exposure is doubled:",
+  "options": [
+    "The number of photons generated is doubled",
+    "The energy of photons generated is doubled",
+    "The velocity of photons is doubled",
+    "The mass of photons is doubled"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "EXPOSURE TIME (s): Changing the exposure time—typically measured in fractions of a second (s)—modifies the duration of the exposure and thus the number of photons generated. When the exposure time is doubled, the number of photons generated at all energies in the X-ray emission spectrum is doubled. The range of photon energies is unchanged.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "EXPOSURE TIME (s): Changing the exposure time—typically measured in fractions of a second (s)—modifies the duration of the exposure and thus the number of photons generated.",
+      "When the exposure time is doubled, the number of photons generated at all energies in the X-ray emission spectrum is doubled.",
+      "The range of photon energies is unchanged."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

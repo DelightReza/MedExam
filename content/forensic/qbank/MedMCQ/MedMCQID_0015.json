@@ -2,33 +2,33 @@
   "qid": "MedMCQID_FORENSIC_0015",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "forensic_high_yield",
+  "topicName": "Forensic High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Atropine is not an antidote in:",
+  "stem": "A bomb blast took place in Delhi following which 2 persons died. All of the following are true about their injuries except:",
   "options": [
-    "Tik 20",
-    "Endrin",
-    "Baygon",
-    "Parathion"
+    "Injuries occurred due to burns air blast",
+    "Force of explosion decreases rapidly",
+    "Force of explosion is directional",
+    "Bruise, laceration, fractures are triad of main explosive injuries seen"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Atropine is used for organophosphate and carbamate poisoning but not for organochloride poisoining. Since endrin is an organochloride so atropine is not an antidote for endrin.",
+  "explanationSummary": "Bruise, laceration, fractures are the triad of main explosive injuries seenMarshall's triad is diagnostic of explosive injury.Marshall's triad -Bruises, abrasions & puncture lacerations.Does not include fracture.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Forensic High-Yield",
     "keyPoints": [
-      "Atropine is used for organophosphate and carbamate poisoning but not for organochloride poisoining.",
-      "Since endrin is an organochloride so atropine is not an antidote for endrin."
+      "Key answer: Bruise, laceration, fractures are triad of main explosive injuries seen"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

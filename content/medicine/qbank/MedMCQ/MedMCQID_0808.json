@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0808",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When evaluating an ABG from a client with a subdural hematoma, the nurse notes the PaCO2 is 30 mm Hg. Which of the following responses best describes this result?",
+  "options": [
+    "Appropriate; lowering carbon dioxide (CO2) reduces intracranial pressure (ICP).",
+    "Emergent; the client is poorly oxygenated.",
+    "Normal",
+    "Significant; the client has alveolar hypoventilation."
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A normal PaCO2 value is 35 to 45 mm Hg. CO2 has vasodilating properties; therefore, lowering PaCO2 through hyperventilation will lower ICP caused by dilated cerebral vessels. Option B: Oxygenation is evaluated through PaO2 and oxygen saturation. Option D: Alveolar hypoventilation would be reflected in an increased PaCO2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "A normal PaCO2 value is 35 to 45 mm Hg.",
+      "CO2 has vasodilating properties; therefore, lowering PaCO2 through hyperventilation will lower ICP caused by dilated cerebral vessels.",
+      "Option B: Oxygenation is evaluated through PaO2 and oxygen saturation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

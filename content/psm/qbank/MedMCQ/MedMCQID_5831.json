@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5831",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about correlation coefficient:",
+  "options": [
+    "Denoted by r2",
+    "Its value can never be Zero",
+    "Can be used to calculate value of one variable if other is known",
+    "Value lies between -1 to +1"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Value lies between -1 to +1Correlation: Often we wish to know if there is linear relation between two variables, e.g. height and weight. To find out the strength of association between the two variables we calculate the coefficient of correlation and it is denoted by V.The value of r can lie between -1 to +1If r = 0 then there is no association between the two variables.Regression: Used when we wish to calculate unknown value of a variable, when we know value of another variable.The known variable is called independent variable and denoted by x and the unknown variable is called dependent variable denoted by y.Equation for linear regression is given byy = a + bxWhere y is dependent variable, a is constant, b is the regression coefficient and x is independent variable.Coming to the present questionOption a is wrong as correlation coefficie…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Value lies between -1 to +1Correlation: Often we wish to know if there is linear relation between two variables, e.g."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

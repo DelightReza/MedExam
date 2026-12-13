@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8084",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "hepatitis",
+  "topicName": "Hepatitis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 32-year-old woman seeking to become pregnant visits her physician for a pre-pregnancy examination. Routine prenatal laboratory testing demonstrates the following profile: HBsAg (-), anti-HBsAg (+), anti-HBcAg (-), anti-HBeAg (-), and HBV DNA (-). Which of the following likely represents the status of the patient?",
+  "options": [
+    "Hepatitis B carrier",
+    "Immunized against hepatitis B",
+    "Infected and within the \"window period\"",
+    "Infected with hepatitis B and highly transmissible"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The patient is only positive for antibody to the hepatitis B antigen. This suggests that the patient has been vaccinated for hepatitis B virus (HBV). The vaccine consists of recombinantly produced HBV surface antigen (HBsAg) alone; Antibodies to the core protein (anti-HBcAg) appear during acute illness and between the disappearance of HBsAg and the appearance of anti-HBsAg, the \"window period.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hepatitis",
+    "keyPoints": [
+      "The patient is only positive for antibody to the hepatitis B antigen.",
+      "This suggests that the patient has been vaccinated for hepatitis B virus (HBV)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

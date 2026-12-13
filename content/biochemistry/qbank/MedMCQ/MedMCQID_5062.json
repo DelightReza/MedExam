@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5062",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzyme_basics_and_serine_proteases",
+  "topicName": "Enzyme basics and serine proteases",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Activation energy is the difference between free energy of:",
+  "options": [
+    "Substrate and product",
+    "Substrate and transition state",
+    "Transition state and product",
+    "Substrate and intermediate"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "For a substrate to become product, it goes to a transition state (S++) which is a fleeting, momentary, unstable chemical species. It is neither substrate nor product. It has the highest free energy in a reaction coordinate diagram. This creates an energy barrier for substrate to become a product. This energy is known as activation energy. DGcat and DGuncat is the activation energy (see fig). It is free energy difference between substrate and that of the transition state. Even if the substrate to product formation is exergonic, substrate to transition state formation is always endergonic.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzyme basics and serine proteases",
+    "keyPoints": [
+      "For a substrate to become product, it goes to a transition state (S++) which is a fleeting, momentary, unstable chemical species.",
+      "It is neither substrate nor product.",
+      "It has the highest free energy in a reaction coordinate diagram."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

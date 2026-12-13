@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_2142",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are seen in persisting vomitting EXCEPT -",
+  "options": [
+    "Hypokalemia",
+    "Decreased K+ in urine",
+    "Elevated pH of blood",
+    "Metabolic alkalosis"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Presistant vomitting causes loss of hydrochloric acid, K+ Na+ ions and body fluids. Loss of HCl leads to metabolic alkalosis. Loss of K+ leads to hypokalemia which further increases the pH of blood (intracellular K+ ions come out in the ECF by exchanging with H+ ions of ECF). Hypokalemia should lead to decreased K+ in urine but this does not happen - Low Na+ and hypovolemia would lead to increased aldosterone secretion which would increase the reabsorption of Na+ ions in the distal renal tubular in exchange of K+ ions. Thus K+ ions excretion in urine is increased despite hypokalemia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Presistant vomitting causes loss of hydrochloric acid, K+ Na+ ions and body fluids.",
+      "Loss of HCl leads to metabolic alkalosis.",
+      "Loss of K+ leads to hypokalemia which further increases the pH of blood (intracellular K+ ions come out in the ECF by exchanging with H+ ions of ECF)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

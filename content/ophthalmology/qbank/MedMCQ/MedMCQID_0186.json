@@ -2,35 +2,36 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0186",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "cornea_and_sclera",
-  "topicName": "Cornea and sclera",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Children with apathy, general weakness, loosening of the skin, marasmic features also has X3B Xerophthalmia features. Eye finding will be",
+  "stem": "A 60-years old male patient operated for cataract 6 months back now complains of floaters and sudden loss of vision. The diagnosis is –",
   "options": [
-    "Corneal ulcer with thickening",
-    "Corneal ulcer with full thickness",
-    "Hyperemia",
-    "Conjunctival xerosis"
+    "Vitreous hemorrhage",
+    "Retinal detachment",
+    "Central retinal artery occlusion",
+    "Cystoid macular edema"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "(Refer: AK Khurana Comprehensive Ophthalmology, 6th edition, pg no. 467 - 470)X3A Corneal ulceration/keratomalacia affecting less than a one-third corneal surfaceX3B corneal ulceration/keratomalacia affecting more than a one-third corneal surfaceXS corneal scar due to xerophthalmia XF Xerophthalmic fundus",
+  "explanationSummary": "Late complications of cataract surgery are cystoid macular oedema, retinal detachment, epithelial in growth, fibrous in growth, vitreous touch syndrome, after cataract. Retinal detachment (rhegmatogenous) presents with sudden painless loss of vision with floaters and photopsia.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cornea and sclera",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "(Refer: AK Khurana Comprehensive Ophthalmology, 6th edition, pg no."
+      "Late complications of cataract surgery are cystoid macular oedema, retinal detachment, epithelial in growth, fibrous in growth, vitreous touch syndrome, after cataract.",
+      "Retinal detachment (rhegmatogenous) presents with sudden painless loss of vision with floaters and photopsia."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

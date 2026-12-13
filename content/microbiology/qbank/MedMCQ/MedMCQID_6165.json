@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_6165",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "To fully activate a naive CD4 T cell, the antigen-presenting cell has to express?",
+  "options": [
+    "MHC class I and class II molecules",
+    "Interleukin-2",
+    "B7 and MHC class II molecules",
+    "CD28 and MHC class II molecules"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "MHC class II molecules present antigen to CD4 T cells and co-stimulation binding of B7 to CD28 on the T cell leads to full activation of the naive T cell. Must Know: Feature Class I MHC Proteins Class II MHC Proteins Present antigen to CD4-positive cells No Yes Present antigen to CD8-positive cells Yes No Found on surface of all nucleated cells Yes No Composed of two peptides encoded in the HLA locus No Yes Composed of one peptide encoded in the HLA locus and a 2-beta 2 microglobulin Yes No Ref: Review of Medical Microbiology & Immunology, 12e, Chapter 62. Major Histocompatibility Complex & Transplantation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "MHC class II molecules present antigen to CD4 T cells and co-stimulation binding of B7 to CD28 on the T cell leads to full activation of the naive T cell.",
+      "Major Histocompatibility Complex & Transplantation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

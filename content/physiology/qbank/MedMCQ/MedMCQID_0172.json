@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0172",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "g_i_t",
-  "topicName": "G.I.T",
+  "topicId": "introduction_to_central_nervous_system",
+  "topicName": "Introduction to Central Nervous System",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The major initiating response for peristalsis is",
+  "stem": "Renshaw cell inhibition is an example of:",
   "options": [
-    "Hormonal",
-    "Local stretching of gut",
-    "Neural",
-    "Gastric acid"
+    "Postsynaptic inhibition",
+    "Feed forward inhibition",
+    "Recurrent inhibition",
+    "Collateral inhibition"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "The major initiating response for peristalsis is local stretching of the gut. Peristalsis is a reflex that is initiated when the gut wall is stretched by the contents of the lumen. It occurs in all pas of the gastrointestinal tract from the esophagus to the rectum. The stretch initiates a circular contraction behind the stimulus and an area of relaxation in front of it. The wave of contraction then moves in an oral-to-caudal direction. This propels the contents of the lumen forward at rates that vary from 2 to 25 cm/s Ref: Ganong&;s Review of Medical Physiology 26th edition Pgno: 485",
+  "explanationSummary": "Renshaw cells are inhibitory cells that transmit inhibitory signals to the surrounding motor neurons. This anterior motor neuron gets excitatory impulses from multiple sources, if all these excitatory inputs were sent to the muscles, muscle will fatigue early, so, there is some inherent check to reduce the excitability of these motor neurons & that is in form of Renshaw cell inhibition. This is recurrent type of inhibition. The inhibitory neurotransmitters Glycine and GABA are involved in Renshaw cell inhibition.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "G.I.T",
+    "title": "Introduction to Central Nervous System",
     "keyPoints": [
-      "The major initiating response for peristalsis is local stretching of the gut.",
-      "Peristalsis is a reflex that is initiated when the gut wall is stretched by the contents of the lumen.",
-      "It occurs in all pas of the gastrointestinal tract from the esophagus to the rectum."
+      "Renshaw cells are inhibitory cells that transmit inhibitory signals to the surrounding motor neurons.",
+      "This is recurrent type of inhibition.",
+      "The inhibitory neurotransmitters Glycine and GABA are involved in Renshaw cell inhibition."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

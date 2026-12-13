@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1176",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycolysis",
+  "topicName": "Glycolysis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Reducing equivalants produced in glycolysis are transported from cytosol to mitochondria by -",
+  "options": [
+    "Carnitine",
+    "Creatine",
+    "Malate shuttle",
+    "Glutamate shuttle"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Malate shuttle o Most of the NADH and FADH2, entering the mitochondrial electron transport chain arise from citric acid cycle and b-oxidation of fatty acids, located in the mitochondria itself.o However, NADH is also produced in the cytosol during glycolysis.o To get oxidized, NADH has to be transported into the mitochondria as respiratory chain (ETC) is located inside the mitochondria.o Since, the inner mitochondrial membrane is not permeable to cytoplasmic NADH, there are special shuttle systems which carry reducing equivalents from cytosolic NADH (rather than NADH itself) into the mitochondria by an indirect route.o Two such shuttle systems that can lead to transport of reducing equivalent from the cytoplasm into mitochondria are: -Malate shuttle (malate-aspartate shuttle system).Glycerophosphate shuttle.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycolysis",
+    "keyPoints": [
+      "Key answer: Malate shuttle"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

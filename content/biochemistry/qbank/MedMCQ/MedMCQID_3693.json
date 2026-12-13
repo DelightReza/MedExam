@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3693",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "cholesterol_synthesis_and_bile_acids",
+  "topicName": "Cholesterol synthesis and bile acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are true statements regarding the regulation of cholesterol synthesis, EXCEPT?",
+  "options": [
+    "Binding of SREBP to SRE enhances the transcription of HMG-CoA reductase",
+    "HMG-CoA reductase is active in phosphorylated form",
+    "Insig1 is involved in the degradation of HMG-CoA reductase",
+    "Mevalonate inhibit the HMG-CoA reductase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Transcription of HMG-CoA reductase gene is regulated by a transcription factor known as sterol regulatory element binding protein (SREBP).Binding of this protein to DNA sequences known as sterol regulatory element (SRE) which is located 5' to the HMG-CoA reductase gene increases the transcription (option 1 is true). When the amount of cellular cholesterol is adequate, SREBP remains inactive in endoplasmic reticulum (ER) bound to SREBP cleavage activating protein (SCAP). Binding of SCAP to SREBP is facilitated by another transmembrane protein known as Insig (Insulin induced gene). SCAP is a cholesterol sensor. When cholesterol levels fall, SCAP escos SREBP to the Golgi complex In golgi, SREBP is cleaved by proteases. This releases the DNA-binding domain of SREBP which can go to nucleus and increase the HMG-CoA reductase transcription.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cholesterol synthesis and bile acids",
+    "keyPoints": [
+      "When the amount of cellular cholesterol is adequate, SREBP remains inactive in endoplasmic reticulum (ER) bound to SREBP cleavage activating protein (SCAP).",
+      "Binding of SCAP to SREBP is facilitated by another transmembrane protein known as Insig (Insulin induced gene).",
+      "SCAP is a cholesterol sensor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

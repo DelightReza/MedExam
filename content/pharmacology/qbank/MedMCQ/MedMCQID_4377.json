@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4377",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A new antifungal medication is being tested in clinical trials in Chennai. Examination of the pharmacokinetic propeies of the drug reveals that the half-life of the drug is 6 hours. If a continuous intravenous infusion of this drug were staed on a research subject, how long would it take to reach 75% of steady state?",
+  "options": [
+    "3 hours",
+    "6 hours",
+    "9 hours",
+    "12 hours"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The rule of thumb is that the plasma concentration will reach 50% in one half-life, 75% in two half-lives and 87.5% in three half-lives. So that the difference between the current drug level and 100% halves with each half-life. In this instance, it takes two half-lives to reach 75%. The half-live of this drug is 6 hours, so two half-lives is 12 hours.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The rule of thumb is that the plasma concentration will reach 50% in one half-life, 75% in two half-lives and 87.5% in three half-lives.",
+      "So that the difference between the current drug level and 100% halves with each half-life.",
+      "In this instance, it takes two half-lives to reach 75%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

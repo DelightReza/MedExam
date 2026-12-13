@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1819",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals In Radiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True statement regarding X ray beam",
+  "options": [
+    "For a heterogenous beam, the half value layer (HVL) decreases as the beam passes through the material.",
+    "It reduces in equal quantities as it passes through the material of equal thickness",
+    "No matter how thick the material, it is not possible to completely absorb the primary X ray beam.",
+    "Wearing lead gloves protect the operator form X ray beam"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer: c) No matter how thick the material, it is not possible to completely absorb the primary X ray beamStatementExplanationFor a heterogenous beam; the half value layer decreases as the beam passes through the materialAs a result of beam hardening the penetrating power of the beam increases, resulting in an increase in the HVL.It reduces in equal quantities as it passes through material of equal thicknessThis is only true for a mono-energetic beam. X-ray beams consist of photons with varying energies (poly- energetic).No matter how thick the material, it is not possible to completely absorb the primary X ray beamTrue.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamentals In Radiology",
+    "keyPoints": [
+      "X-ray beams consist of photons with varying energies (poly- energetic).No matter how thick the material, it is not possible to completely absorb the primary X ray beamTrue."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

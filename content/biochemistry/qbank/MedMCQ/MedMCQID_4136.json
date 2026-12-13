@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4136",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about polymerase chain reaction (PCR) -",
+  "options": [
+    "Carried out by thermostable DNA polymerase",
+    "Exponential",
+    "Specific",
+    "All of these"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In PCR, thermostable DNA polymerase (Taq polymerase) is used because, in PCR, DNA is to be heated upto 94-95°C for separation of two strands of DNA. Each cycle doubles the amount of DNA in the sample, leading to exponential increase (not additive) with the repeated cycle of amplification. Specific primers are required, that have a nucleotide sequence complementary to flanking region of target DNA. Double-stranded DNA sequence is amplified in PCR.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "In PCR, thermostable DNA polymerase (Taq polymerase) is used because, in PCR, DNA is to be heated upto 94-95°C for separation of two strands of DNA.",
+      "Each cycle doubles the amount of DNA in the sample, leading to exponential increase (not additive) with the repeated cycle of amplification.",
+      "Specific primers are required, that have a nucleotide sequence complementary to flanking region of target DNA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

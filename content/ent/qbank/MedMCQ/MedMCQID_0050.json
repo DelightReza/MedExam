@@ -2,32 +2,33 @@
   "qid": "MedMCQID_ENT_0050",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ear",
-  "topicName": "Ear",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "When the patient fails to understand normal speech but can understand shouted or amplified speech the hearing loss is termed as",
+  "stem": "All are true statement about tracheostomy and larynx in children except:",
   "options": [
-    "Mild hearing loss",
-    "Moderate hearing loss",
-    "Severe hearing loss",
-    "Profound hearing loss"
+    "Omega shaped epiglottis",
+    "Laryngeal cailages are soft and collapsable",
+    "Larynx is high in children",
+    "Trachea can be easily palpated"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "DEGREES OF HEARING LOSS 0-25dB-Not significant impairment- no significant difficulty with faint speech 26-40dB-Mild impairment-Difficult with faint speech 41-55dB-Moderate impairment -Frequently difficult with normal speech 56-70dB-Moderately severe impairment-Frequently difficult with loud sound 71-91dB-Severe impairment-Can understand only shouted or amplified sound Above 91-Profound impairment-Usually cannot understand even amplified sound Ref: Diseases of EAR, NOSE AND THROAT by PL DHINGRA - 6th Edition. Page no. 39",
+  "explanationSummary": "Infant's larynx differs from adult in:It is situated high up (C2 - C4).Q (in adults = C3 - C6)Of equal size in both sixes (in adults it is larger in males)Larynx is funnel shapedThe narrowest pa of the infantile larynx is the junction of subglottic larynx with trachea and this is because cricoid cailage is very smallEpiglottis is omega shaped, soft, large and patulous.Laryngeal cailages are soft and collapse easilySho trachea and sho neck.Vocal cords are angled and lie at level of C4Trachea bifurcates at level of T2Thyroid cailage is flat.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ear",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Key answer: Severe hearing loss"
+      "Key answer: Trachea can be easily palpated"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

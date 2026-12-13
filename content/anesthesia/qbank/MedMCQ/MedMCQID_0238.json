@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0238",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "fundamental_concepts",
+  "topicName": "Fundamental concepts",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Local anaesthetic acts by inhibition of",
+  "options": [
+    "Na channels",
+    "Mg channels",
+    "Ca channels",
+    "K channels"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The nerve resting membrane potential is little affected by local anesthetics. As the concentration of local anesthetic applied to the nerve is increased, a decrease in the rate of depolarization and in the peak amplitude of the action potential occurs until the impulse is abolished. It is not possible, however, to derive data on the binding of local anesthetics to Na+ channels from measurement of the changes in nerve impulses. By using a \"voltage-clamp\" procedure, Na+ currents and their inhibition by local anesthetics can be directly assayed. When the membrane of isolated neurons is rapidly depolarized to a constant value, the time course of ionic currents is observed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamental concepts",
+    "keyPoints": [
+      "The nerve resting membrane potential is little affected by local anesthetics.",
+      "It is not possible, however, to derive data on the binding of local anesthetics to Na+ channels from measurement of the changes in nerve impulses.",
+      "By using a \"voltage-clamp\" procedure, Na+ currents and their inhibition by local anesthetics can be directly assayed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4832",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "classification_of_carbohydrate",
+  "topicName": "Classification of carbohydrate",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Number of isomers possible for Glucose are:",
+  "options": [
+    "32",
+    "64",
+    "16",
+    "8"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Number of isomers = 2n n= number of asymmetric carbons in the linear structure of the molecule. Glucose, number of asymmetric carbons are 4 (C2, C3, C4, C5) C1 is symmetric as it is C=O. C6 is CH2OH, so symmetric. As 24 = 16, Hence, in Glucose, isomers are 16. Note: Do not use extra asymmetric carbon in cyclic structures in this formula.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Classification of carbohydrate",
+    "keyPoints": [
+      "Number of isomers = 2n n= number of asymmetric carbons in the linear structure of the molecule.",
+      "Glucose, number of asymmetric carbons are 4 (C2, C3, C4, C5) C1 is symmetric as it is C=O.",
+      "C6 is CH2OH, so symmetric."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

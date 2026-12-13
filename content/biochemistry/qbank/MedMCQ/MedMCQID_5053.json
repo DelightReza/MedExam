@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5053",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "During DNA replication, which of the following enzymes produces a sho strand of RNA complementary to the template DNA with a free 3'-OH end?",
+  "options": [
+    "DNA ligase",
+    "Polymerase I",
+    "Polymerase III",
+    "Primase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The primer molecule required by DNA polymerase is a sho strand of RNA (4-10 bases) complementary to the template strand of the DNA molecule. The primer is synthesized by a specific RNA polymerase known as primase. The growing end of the RNA primer is a free 3'-OH group. The primase does not itself require a primer for initiation of nucleotide synthesis. DNA ligase catalyzes the formation of a phosphodiester bond between the 3'-OH of one fragment of DNA and the 5'-monophosphate group of an adjacent DNA fragment. Polymerase I catalyzes the polymerization of nucleotides and also functions in processing and repair mechanisms. Polymerase III is a pa of a multiprotein complex and is the major replicating enzyme in E. coli.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The primer molecule required by DNA polymerase is a sho strand of RNA (4-10 bases) complementary to the template strand of the DNA molecule.",
+      "The primer is synthesized by a specific RNA polymerase known as primase.",
+      "The growing end of the RNA primer is a free 3'-OH group."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

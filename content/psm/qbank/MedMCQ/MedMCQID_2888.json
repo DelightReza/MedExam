@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2888",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A drug that reduces moality but does not cure a disease will gradually lead to",
+  "options": [
+    "Increase in prevalence no change in incidence",
+    "Increase in incidence decrease in prevalence",
+    "Decrease in incidence and prevalence",
+    "Increase in incidence and prevalance"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Relationship between prevalence and incidence Prevalence depends upon 2 factors, the incidence and duration of illness. Given the assumption that the population is stable, and incidence and duration are unchanging, the relationship between incidence and prevalence can be expressed as : P= IxD (incidence x mean duration ) Example (for a stable condition) Incidence = 10 cases per 1000 population per year Mean duration of disease = 5 years Prevalence = 10 x 550 per 1000 population Conversely, it is possible to derive incidence and duration as follows: Incidence= P/D Duration = P/I The above equation (P = I x D) shows that the longer the duration of the disease, the greater its prevalence When we see a change in prevalence from one time period to another, this can result from changes in incidence, changes in duration of disease or both.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Relationship between prevalence and incidence Prevalence depends upon 2 factors, the incidence and duration of illness."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

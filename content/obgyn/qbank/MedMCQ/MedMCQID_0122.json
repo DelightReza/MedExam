@@ -2,36 +2,36 @@
   "qid": "MedMCQID_OBGYN_0122",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Anti D prophylaxis is administered in all except?",
+  "stem": "At 28 weeks gestation, amniocentesis reveals a AOD 450 of 0.20 which is at the top of third zone of the liley curve. The most appropriate management of such a case is:",
   "options": [
-    "MTP at 63 days",
-    "Amniocentesis at 16 weeks",
-    "Manual removal of placenta",
-    "Intra-uterine transfusion 28 weeks"
+    "Immediate delivery",
+    "Intrauterine transfusion",
+    "Repeat Amniocentesis after 1 week",
+    "Plasmapheresis"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Intra uterine transfusionAnti D prophylaxis is not given after intrauterine transfusion.Intrauterine transfusion is done to prevent the fetus from dying.If the hydropic fetus is too immature for early delivery, intrauterine transfusion is done.Transfusion is done through intraperitoneal and intravascular routes.This is performed using O-negative, cytomegalovirus negative, washed irradiated packed red cell.The volume to be transfused is roughly calculated by the formula: (weeks of gestation-20) multiplied by 10.Transfusion is repeated whenever fetal hemoglobin levels falls below 10gm/dl.",
+  "explanationSummary": "Management of Rh negative females depends on whether the female is immunized/ nonimmunized. The question which says- what should be done in case of the paitent with 28 weeks pregnancy if ∆ OD lies at the top of Zone 3.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Intra-uterine transfusion 28 weeks"
+      "Management of Rh negative females depends on whether the female is immunized/ nonimmunized.",
+      "The question which says- what should be done in case of the paitent with 28 weeks pregnancy if ∆ OD lies at the top of Zone 3."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

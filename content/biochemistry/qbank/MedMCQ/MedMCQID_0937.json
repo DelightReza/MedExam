@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0937",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Acetylcholine is the neurotransmitter in the cholinergic neurons. What is the precursor that acetylcholine is derived from?",
+  "options": [
+    "Dicholine",
+    "Tyrosine",
+    "Cholic acid",
+    "Choline"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The conversion of choline by CAT (choline acetyltransferase) is responsible for conveing choline to acetylcholine. Likewise, the conversion of acetylcholine back to choline is by ACH-ase (acetylcholine esterase). CAT ACh-ase Choline ----> Acetylcholine ----------> Choline",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The conversion of choline by CAT (choline acetyltransferase) is responsible for conveing choline to acetylcholine.",
+      "Likewise, the conversion of acetylcholine back to choline is by ACH-ase (acetylcholine esterase).",
+      "CAT ACh-ase Choline ----> Acetylcholine ----------> Choline"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

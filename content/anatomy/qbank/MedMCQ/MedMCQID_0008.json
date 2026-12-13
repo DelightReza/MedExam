@@ -1,35 +1,39 @@
 {
   "qid": "MedMCQID_ANATOMY_0008",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "FMGE",
+  "year": 2018,
   "subjectId": "anatomy",
-  "topicId": "anatomy_high_yield",
-  "topicName": "Anatomy High-Yield",
-  "repeatTags": [],
+  "topicId": "fmge_2018",
+  "topicName": "FMGE 2018",
+  "repeatTags": [
+    "FMGE Dec 2018"
+  ],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "The fifth nerve innervates the following:",
+  "stem": "Sternum attached to scapula (FMGE Dec 2018)",
   "options": [
-    "Mylohyoid, anterior and posterior belly of digastric",
-    "Mylohyoid, anterior belly of digastric, and tensor tympani",
-    "Mylohyoid, posterior belly of digastric and tensor tympani",
-    "Mylohyoid, posterior belly of digastric, Stapedius and tensor tympani"
+    "Manubrium",
+    "Clavicle",
+    "First rib",
+    "Second rib"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Trigeminal nerve is the 5th cranial nerve. It is a mixed nerve containing both the motor and sensory fibres but predominantly it is sensory. It is a motor nerve to the muscles of mastication and several small muscles and the principal sensory nerve of the head and face. It consists of three large nerves: ophthalmic, maxillary, and mandibular, hence the name trigeminal nerve (L. trigeminus = triplet). Key concept: Mandibular nerve supplies muscles of mastication mylohyoid, anterior belly of digastric, and tensor tympani. Posterior belly of digastric and stapedius are supplied by Facial nerve.",
+  "explanationSummary": "By forming sternoclavicular joint & Acromioclavicular joint, clavicle connects sternum (Axial skeleton) to scapula (Appendicular skeleton). Clavicle transmits the weight / force of appendicular skeleton to axial skeleton. acromioclavicular ligament is impoant in this. That's why clavicle is most commonly fractured bone in body -Sternum contains - Manubrium - Body - Xiphoid process * Manubrium of sternum: angled posteriorly on body of sternum at manubriosternal joint, forms sternal angle which is major surface landmark used by clinicians in physical examination. * RIBS: All ribs aiculate with thoracic veebrae posteriorly, most ribs (II to IX) have 3 aiculations with veebral column.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Anatomy High-Yield",
+    "title": "FMGE 2018",
     "keyPoints": [
-      "Trigeminal nerve is the 5th cranial nerve.",
-      "It is a mixed nerve containing both the motor and sensory fibres but predominantly it is sensory.",
-      "It is a motor nerve to the muscles of mastication and several small muscles and the principal sensory nerve of the head and face."
+      "By forming sternoclavicular joint & Acromioclavicular joint, clavicle connects sternum (Axial skeleton) to scapula (Appendicular skeleton).",
+      "Clavicle transmits the weight / force of appendicular skeleton to axial skeleton.",
+      "acromioclavicular ligament is impoant in this."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

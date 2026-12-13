@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7759",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetics",
+  "topicName": "Genetics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 3-year-old boy has had progressive developmental delay, ataxia, seizures, and inappropriate laughter since infancy. The child has a normal karyotype of 46, XY, but DNA analysis shows that he has inherited both of his number 15 chromosomes from his father. These findings are most likely to be indicative of which of the following genetic mechanisms?",
+  "options": [
+    "Genomic imprinting",
+    "Maternal inheritance pattern",
+    "Mutation of mitochondrial DNA",
+    "Trinucleotide repeat expansion"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "This child has features of Angelman syndrome, and the DNA analysis shows uniparental disomy. The Angelman gene encoded on chromosome 15 is subject to genomic imprinting. It is silenced on the paternal chromosome 15, but is active on the maternal chromosome 15. If the child lacks maternal chromosome 15, there is no active Angelman gene in the somatic cells. This gives rise to the abnormalities typical of this disorder. The same effect occurs when there is a deletion of the Angelman gene from the maternal chromosome 15. The other listed options do not occur in uniparental disomy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetics",
+    "keyPoints": [
+      "This child has features of Angelman syndrome, and the DNA analysis shows uniparental disomy.",
+      "The Angelman gene encoded on chromosome 15 is subject to genomic imprinting.",
+      "It is silenced on the paternal chromosome 15, but is active on the maternal chromosome 15."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3395",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Reserve transcriptase sequence in HIV is best described as -",
+  "options": [
+    "RNA-DNA-RNA",
+    "DNA-RNA",
+    "DNA-RNA-DNA",
+    "RNA-DNA"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Reverse transcription is an error-prone process and multiple mutations arise with ongoing replication, which results in considerable viral genetic heterogeneity. Viral DNA is transpoed into the nucleus and integrated within the host cell genome by the integrase enzyme. Integrated virus is known as proviral DNA and persists for the life of the cell. Cells infected with proviral HIV DNA produce new virions only if they undergo cellular activation, resulting in the transcription of viral messenger RNA (mRNA) copies, which are then translated into viral peptide chains. The precursor polyproteins are then cleaved by the viral protease enzyme to form new viral structural proteins and enzymes that migrate to the cell surface and are assembled using the host cellular apparatus to produce infectious viral paicles;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Reverse transcription is an error-prone process and multiple mutations arise with ongoing replication, which results in considerable viral genetic heterogeneity.",
+      "Viral DNA is transpoed into the nucleus and integrated within the host cell genome by the integrase enzyme.",
+      "Integrated virus is known as proviral DNA and persists for the life of the cell."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0773",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are true about atracurium, EXCEPT:",
+  "options": [
+    "Should be avoided in asthmatic patients",
+    "Metabolism is by Hofmann degradation",
+    "Laudanosine toxicity is present",
+    "Histamine release is rare"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Atracurium triggers dose-dependent histamine release that becomes significant at doses above 0.5 mg/kg. Ester hydrolysis (catalyzed by nonspecific esterases) and Hofmann elimination (spontaneous nonenzymatic chemical breakdown) are responsible for metabolism. Laudanosine, a teiary amine, is a breakdown product of atracurium's Hofmann elimination and has been associated with central nervous system excitation, resulting in elevation of the minimum alveolar concentration and even precipitation of seizures. Atracurium should be avoided in asthmatic patients because of severe bronchospasm. Ref: Butterwoh IV J.F., Mackey D.C., Wasnick J.D. (2013). Chapter 11. Neuromuscular Blocking Agents. In J.F. Butterwoh IV, D.C. Mackey, J.D. Wasnick (Eds), Morgan & Mikhail's Clinical Anesthesiology, 5e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Atracurium triggers dose-dependent histamine release that becomes significant at doses above 0.5 mg/kg.",
+      "Ester hydrolysis (catalyzed by nonspecific esterases) and Hofmann elimination (spontaneous nonenzymatic chemical breakdown) are responsible for metabolism.",
+      "Atracurium should be avoided in asthmatic patients because of severe bronchospasm."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

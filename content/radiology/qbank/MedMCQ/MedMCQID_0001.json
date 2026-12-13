@@ -1,33 +1,38 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0001",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2016,
   "subjectId": "radiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
-  "repeatTags": [],
+  "topicId": "g_i_t",
+  "topicName": "G.I.T.",
+  "repeatTags": [
+    "AIIMS 2016"
+  ],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Characteristic of venous blood flow of lower limb in duplex Doppler is?",
+  "stem": "What is this appearance - seen in early pregnancy known as:(AIIMS 2016)",
   "options": [
-    "Monophasic",
-    "Biphasic",
-    "Triphasic",
-    "Non phasic"
+    "Yolk sac sign",
+    "Double decidual sac sign",
+    "Double bleb sign",
+    "Twin peak sign"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "* Doppler is based on frequency shift and color coding depends on the direction of blood flow* Direction of blood flow:- Flow towards the probe- Red- Flow away from probe- Blue Intensity of color depends on velocity of flow Doppler effect: change in frequency because of relative motion between moving source of sound and observer. Direction of flow Color doppler showing CCA bifurcation Spectral doppler: Cursor is placed into the area of blood vessel we want to trace and its velocity is measured.An angle has to be maintained to obtain a proper image- Ideal angle = 0o (practically not possible)- Optimal angle = 45o-60o (never 90o) Spectral doppler of aeries Low resistance High resistance Example:* Brain aeries* ICA* CCA* VA- Renal aeries| Monophasic with pattern pulsatility Example: - Extremity aeries* ECA | Triphasic pattern Normal Peripher…",
+  "explanationSummary": "Double bleb signAntenatal ultrasound image in first trimester - termed as the double bleb signQ. It is formed by Amnion and Yolk sac and is seen between 5 to 6 weeks. It corresponds with the appearance of the fetal poleQ - tiny dot seen between the two blebs.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "G.I.T.",
     "keyPoints": [
-      "Key answer: Monophasic"
+      "Double bleb signAntenatal ultrasound image in first trimester - termed as the double bleb signQ.",
+      "It is formed by Amnion and Yolk sac and is seen between 5 to 6 weeks.",
+      "It corresponds with the appearance of the fetal poleQ - tiny dot seen between the two blebs."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

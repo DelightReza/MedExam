@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PHARMACOLOGY_0112",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Treatment of choice for a patient with gonococcal as well as non-gonococcal urethritis is:",
+  "stem": "Antibiotic that interferes with DNA function is:",
   "options": [
-    "Ceftriaxone 250 mg IM single dose",
-    "Cefixime 400 mg oral single dose",
-    "Ciprofloxacin 500 mg oral single dose",
-    "Azithromycin 2 g oral single dose"
+    "Metronidazole",
+    "Nystatin",
+    "Tetracycline",
+    "Sulphonamides"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Ceftriaxone is DOC for gonococci but is not effective against non gonococcal cause of urethritis like mycoplasma and chlamydia. Azithromycin single dose of 2 g is used for both gonococcal and non gonococcal urethritis. In non gonococcal urethritis, doxycycline can also be used.",
+  "explanationSummary": "Mechanism of Action Metronidazole is a prodrug requiring reductive activation of the nitro group by susceptible organisms. Unlike their aerobic counterparts, anaerobic and microaerophilic pathogens contain electron transport components that have a sufficiently negative redox potential to donate electrons to metronidazole. The single-electron transfer forms a highly reactive nitro radical anion that kills susceptible organisms by radical-mediated mechanisms that target DNA. Reference: Goodman & Gilman’s THE PHARMACOLOGICAL BASIS OF THERAPEUTICS THIRTEENTH EDITION Page no 991",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Ceftriaxone is DOC for gonococci but is not effective against non gonococcal cause of urethritis like mycoplasma and chlamydia.",
-      "Azithromycin single dose of 2 g is used for both gonococcal and non gonococcal urethritis.",
-      "In non gonococcal urethritis, doxycycline can also be used."
+      "Mechanism of Action Metronidazole is a prodrug requiring reductive activation of the nitro group by susceptible organisms.",
+      "Unlike their aerobic counterparts, anaerobic and microaerophilic pathogens contain electron transport components that have a sufficiently negative redox potential to donate electrons to metronidazole.",
+      "The single-electron transfer forms a highly reactive nitro radical anion that kills susceptible organisms by radical-mediated mechanisms that target DNA."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

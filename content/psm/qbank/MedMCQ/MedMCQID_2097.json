@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2097",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "High sensitivity in a study means",
+  "options": [
+    "If the disease is rare, then it means that patient is definitely having it.",
+    "High chance of having a disease if the prevalence is high",
+    "High chance of definitely having the disease",
+    "High chance of not getting the disease."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "* Sensitivity: A/(A+C) x 100Sensitivity is the probability that a test will indicate 'disease' among those with the disease.* Specificity: D/(D+B) x 100Specificity is the fraction of those without disease who will have a negative test result.* Positive Predictive Value: A/(A+B) x 100Positive predictive value--diagnostic power of a screening test to correctly identify the disease.* Negative Predictive Value: D/(D+C) x 100Negative predictive value--diagnostic power of a screening test to exclude the disease.# Important formulas in SPM1.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "Key answer: High chance of having a disease if the prevalence is high"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

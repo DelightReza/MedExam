@@ -2,38 +2,35 @@
   "qid": "MedMCQID_PHYSIOLOGY_0186",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "In transtentorial herniation, a pa of the brain is displaced from the supratentorial to the infratentorial compament through the tentorial opening. It results in all of the following, EXCEPT:",
+  "stem": "Feed forward mechanism is employmed in regulation of:",
   "options": [
-    "Cheyne stokes respiration",
-    "Decerebration",
-    "Ipsilateral hemiparesis",
-    "Ipsilateral oculomotor paresis"
+    "Temperature",
+    "Ph",
+    "Blood pressure",
+    "Blood volume"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The uncus (on the medial aspect of the temporal lobe) herniates under the tentorium cerebelli. The uncus can compress the oculomotor nerve (CN III), compromising the parasympathetic fibers and resulting in ipsilateral pupillary dilation with associated ophthalmoplegia (\"down and out\"). Cheyne-Stokes respirations are commonly seen with mesial temporal transtentorial herniation. If the uncus is forced fuher medially, it compresses the cerebral peduncle, producing contralateral hemiparesis. After the brain herniates, the patients are decerebrate and comatose, have fixed and dilated pupils, and eye movements are absent. Ref: Cowan J.A., Thompson B. (2010). Chapter 36. Neurosurgery. In G.M. Dohey (Ed), CURRENT Diagnosis & Treatment: Surgery, 13e.",
+  "explanationSummary": "Feed forward control ,in which no stimulus is required but the system still anticipates and makes changes.it is also known as anticipatory control or adaptive control .It is seen in: Temperature regulation Cephalic phase of gastric acid secretion Role of cerebellum in motor coordination Thinking about exercise Ref:Guyton and Hall textbook of medical physiology 12th edition,page number:7",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "Endocrinology",
     "keyPoints": [
-      "The uncus (on the medial aspect of the temporal lobe) herniates under the tentorium cerebelli.",
-      "The uncus can compress the oculomotor nerve (CN III), compromising the parasympathetic fibers and resulting in ipsilateral pupillary dilation with associated ophthalmoplegia (\"down and out\").",
-      "Cheyne-Stokes respirations are commonly seen with mesial temporal transtentorial herniation."
+      "Key answer: Temperature"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

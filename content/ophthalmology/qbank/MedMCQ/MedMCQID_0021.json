@@ -2,37 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0021",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
   "topicId": "ophthalmology_high_yield",
   "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is true about degenerative myopia?",
+  "stem": "14 year old child with blindness, sensorineural hearing loss, progressive hematuria, hypeension with similar family history in father",
   "options": [
-    "More common in males as compared to females",
-    "Myopic degeneration can lead to retinal detachment",
-    "It is seen in less than 6 dioptres of myopia.",
-    "The condition has no racial prediliction."
+    "Alpo syndrome",
+    "Goldenhar syndrome",
+    "Goodpasture syndrome",
+    "Nager syndrome"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Myopic degeneration can lead to retinal detachmentDegenerative myopia: ? It is seen in more than 6 dioptres of myopia.? More common in females as compared to males.? The condition has a racial predilection; it is more common in Jews and Japenese people, and most cases are of genetic origin.Patients with degenerative myopia typically complain of decreased vision, headaches, and sensitivity to light. If retinal degeneration or detachment is present, patients may also repo light flashes and floaters, which are associated with retina changes.",
+  "explanationSummary": "Answer: A. Alpo syndrome* Alpo syndrome is a genetic condition characterized by kidney disease, hearing loss, and eye abnormalities.* People with Alpo syndrome experience progressive loss of kidney function.* Almost all affected individuals have blood in their urine (hematuria), which indicates abnormal functioning of the kidneys.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Myopic degeneration can lead to retinal detachmentDegenerative myopia: ?",
-      "It is seen in more than 6 dioptres of myopia.?",
-      "More common in females as compared to males.?"
+      "Key answer: Alpo syndrome"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

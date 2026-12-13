@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1416",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 56-year-old woman with a 75-pack-year history of smoking cigarettes visits her physician in Mumbai because of shoness of breath. The physician sends her to a pulmonary function laboratory for a complete workup. The table below shows pulmonary volumes and capacities obtained using simple spirometry and helium washout techniques. Lung volumes Amount Functional residual capacity 4.5L Inspiratory reserve volume 1.5L Inspiratory capacity 2.0L Vital capacity 3.0L What is the residual volume of this patient?",
+  "options": [
+    "1.5 L",
+    "2.0 L",
+    "2.5 L",
+    "3.5 L"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In this paicular problem, it is first necessary to calculate the total lung capacity (TLC) by adding the functional residual capacity and inspiratory capacity (TLC = 4.5 L + 2.0 L = 6.5 L). The residual volume is then calculated as the difference between TLC and vital capacity, i.e., 6.5 L - 3.0 L = 3.5L. The total lung capacity, functional residual capacity, and residual volume are often increased in the emphysematous lungs of patients with a long-term history of cigarette smoking.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "In this paicular problem, it is first necessary to calculate the total lung capacity (TLC) by adding the functional residual capacity and inspiratory capacity (TLC = 4.5 L + 2.0 L = 6.5 L).",
+      "The residual volume is then calculated as the difference between TLC and vital capacity, i.e., 6.5 L - 3.0 L = 3.5L.",
+      "The total lung capacity, functional residual capacity, and residual volume are often increased in the emphysematous lungs of patients with a long-term history of cigarette smoking."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3769",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 75 year old man who had been on bed rest for the past 14 days, complains of breathlessness and chest pain. The chest X-ray is normal. The next investigation should be:",
+  "options": [
+    "Lung ventilation-perfusion scan",
+    "Pulmonary aeriography",
+    "Pulmonary venous angiography",
+    "Echocardiography"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This patient might be having pulmonary embolism, for which Pulmonary aeriography is diagnostic. Actually Chest CT with contrast has viually replaced invasive pulmonary angiography as a diagnostic test. Lung scanning has become a second-line diagnostic test for PE, used mostly for patients who cannot tolerate intravenous contrast. Echocardiography is not a reliable diagnostic imaging tool for acute PE because most patients with PE have normal echocardiograms. Ref: Harrisons principles of internal medicine, 18th edition, chapter 262.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "This patient might be having pulmonary embolism, for which Pulmonary aeriography is diagnostic.",
+      "Actually Chest CT with contrast has viually replaced invasive pulmonary angiography as a diagnostic test.",
+      "Lung scanning has become a second-line diagnostic test for PE, used mostly for patients who cannot tolerate intravenous contrast."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

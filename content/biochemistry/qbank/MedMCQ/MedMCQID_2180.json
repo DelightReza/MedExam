@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2180",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about competitive inhibition is",
+  "options": [
+    "Increases Vmax",
+    "Increased Km",
+    "Decreased Vmax",
+    "Decreased Km"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In the case of competitive inhibition, the Km is increased in presence of competitive inhibitor. Thus competitive inhibitor apparently increases the Km. In other words, the affinity of the enzyme towards the substrate is apparently decreased in presence of the inhibitor. vii. But Vmax is not changed.Ref: DM Vasudevan, page no: 52",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "In the case of competitive inhibition, the Km is increased in presence of competitive inhibitor.",
+      "Thus competitive inhibitor apparently increases the Km.",
+      "In other words, the affinity of the enzyme towards the substrate is apparently decreased in presence of the inhibitor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5326",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General pharmacology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is calculated as the ratio of the area under the curve (AUC) obtained by oral administration vs. the AUC for intravenous administration of the same drug?",
+  "options": [
+    "Absorption",
+    "Bioavailability",
+    "Clearance",
+    "Elimina on rate constant"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "bioavailabilitygenerally refers to the fraction of drug absorbed systemically, and is thus available to produce a biological effect. This is often measured by quantifying the \"AUC\". In order to determine the respective AUCs, the serum concentration vs. time plots are typically gathered using C-14 labeled drugs and AMS (accelerated mass spectroscopy). Ref k d tripati 6/e p27",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pharmacology",
+    "keyPoints": [
+      "bioavailabilitygenerally refers to the fraction of drug absorbed systemically, and is thus available to produce a biological effect.",
+      "This is often measured by quantifying the \"AUC\".",
+      "In order to determine the respective AUCs, the serum concentration vs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

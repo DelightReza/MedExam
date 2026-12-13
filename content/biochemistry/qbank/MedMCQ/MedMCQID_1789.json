@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1789",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If constitutive sequence of 4 nucleotide codes for 1 amino acid, how many amino acids can be theoretically formed?",
+  "options": [
+    "4",
+    "64",
+    "16",
+    "256"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Codon -The triplet nucleotide sequence present in the mRNA representing specific amino acid: If 1 base represent 1 amino acid, only 4 amino acid. If 2 base represent 1 amino acid, 42 amino acids, i.e. 16 amino acids. If 3 base represent one amino acid, 43 i.e. 64 amino acids. If 4 bases represent 1 amino acid, 44 i.e. 256 amino acids. Reference- Harper 30th edition Pg- 415",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Codon -The triplet nucleotide sequence present in the mRNA representing specific amino acid: If 1 base represent 1 amino acid, only 4 amino acid.",
+      "If 2 base represent 1 amino acid, 42 amino acids, i.e.",
+      "If 3 base represent one amino acid, 43 i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,35 @@
   "qid": "MedMCQID_SURGERY_0160",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Osteoblastic secondaries arises from: March 2003",
+  "stem": "Persistent vomiting in G.O.O. causes -a) Hyponatremic hyperchloremia occurb) Hypernatremia without ↓ed Cl- alkalosisc) Hypokalemic metabolic alkalosisd) Paradoxical aciduria",
   "options": [
-    "Renal carcinoma",
-    "Thyroid carcinoma",
-    "GIT carcinoma",
-    "Prostate carcinoma"
+    "cd",
+    "bc",
+    "bd",
+    "ac"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Prostate carcinoma Metastases to bones are usually osteolytic. Osteoblastic lesions are uncommon.",
+  "explanationSummary": "Repetitive vomiting leads to hypochloremic, hypokalemic metabolic alkalosis. The urine is alkaline initially but eventually it becomes acidic (paradoxical aciduria) Cause of paradoxical aciduria Initially the kidney compensate for metabolic alkalosis by reabsorbing hydrogen and chloride ions in exchange for sodium, potassium and bicarbonate. But gradually as the body stores of sodium and especially potassium become depleted, kidney starts retaining these ions in exchange of hydrogen ions, thus the urine becomes acidic and metabolic alkaline state is further aggravated.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Prostate carcinoma Metastases to bones are usually osteolytic.",
-      "Osteoblastic lesions are uncommon."
+      "Repetitive vomiting leads to hypochloremic, hypokalemic metabolic alkalosis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2300",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Reynolds number describes the relationship between all of the following, EXCEPT:",
+  "options": [
+    "Viscosity of fluid",
+    "Density of fluid",
+    "Velocity of flow",
+    "Direction of flow"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Reynolds number (Re) gives a measure of the ratio of ineial forces to viscous forces. Describes the relation between density of the fluid, diameter of the tube, velocity of flow and viscosity of fluid. The higher the value of Re greater the probability of turbulence. When Re is less than 2000 flow is usually not turbulent. When Re is more than 3000 flow is always turbulent.Re = r x V x D ..............u Ref: Ganong's Review of Medical Physiology, 21st Edition, Page 585",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Reynolds number (Re) gives a measure of the ratio of ineial forces to viscous forces.",
+      "Describes the relation between density of the fluid, diameter of the tube, velocity of flow and viscosity of fluid.",
+      "The higher the value of Re greater the probability of turbulence."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

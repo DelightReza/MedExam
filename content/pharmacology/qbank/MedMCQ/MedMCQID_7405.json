@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7405",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "chemotherapy",
+  "topicName": "Chemotherapy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following drugs combination shows antimicrobial synergism?",
+  "options": [
+    "Penicillin + Streptomycin in SABE",
+    "Ampicillin + Tetracycline in endocarditis",
+    "Sulfamethoxazole + Trimethoprim in UTI",
+    "Amphotericin B + Flucytosine in cryptococcal meningitis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Every AMA has a specific effect on selected microorganisms. Depending on the drug pair as well as the organism involved, either synergism (supra-additive effect), additive action, indifference or antagonism may be observed when two AMAs belonging to different classes are used together Every combination is unique; the same drugs may be synergistic for one organism but antagonistic for another. However, general guidelines are: (a) Two bacteriostatic agents are often additive, rarely synergistic,i.e. combination of tetracyclines, chloramphenicol, erythromycin, etc. (b) Two bactericidal drugs are frequently additive and sometime synergistic if the organism is sensitive to both, e.g.: * Penicillin/ ampicillin + streptomycin/ gentamicin or vancomycin + gentamicin for enterococcal SABE.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Chemotherapy",
+    "keyPoints": [
+      "Every AMA has a specific effect on selected microorganisms.",
+      "However, general guidelines are: (a) Two bacteriostatic agents are often additive, rarely synergistic,i.e.",
+      "combination of tetracyclines, chloramphenicol, erythromycin, etc."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_5470",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Decreased activity of type I 5'-monodeiodinase could lead to which physiologic effects",
+  "options": [
+    "Increased plasma triiodothyronine (T3)",
+    "Increased plasma reverse T3",
+    "Decreased plasma thyroxine T4",
+    "Increased TSH"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Type I 5'-monodeiodinase is the enzyme responsible for the peripheral conversion of thyroxine (T4) to triiodothyronine (T3), primarily in liver and kidney. This enzyme also paicipates in the breakdown of reverse T3 (rT3) by conveing it to 3,3'-diiodothyronine. Decreased activity of type I 5'-monodeiodinase will, therefore, decrease plasma levels of T3 and increase plasma levels of rT3 (by decreasing its breakdown). Type II 5'-monodeiodinase is present in the anterior pituitary and central nervous system. Conversion of T 4 to T 3 within the anterior pituitary by this enzyme is responsible for normal feedback inhibition of thyroid stimulating hormone (TSH) secretion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Type I 5'-monodeiodinase is the enzyme responsible for the peripheral conversion of thyroxine (T4) to triiodothyronine (T3), primarily in liver and kidney.",
+      "This enzyme also paicipates in the breakdown of reverse T3 (rT3) by conveing it to 3,3'-diiodothyronine.",
+      "Decreased activity of type I 5'-monodeiodinase will, therefore, decrease plasma levels of T3 and increase plasma levels of rT3 (by decreasing its breakdown)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

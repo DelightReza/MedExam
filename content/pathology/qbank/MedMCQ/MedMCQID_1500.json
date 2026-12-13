@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1500",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 34-year-old, G, P0, presents for genetic counselling at 12 week's gestation. The patient has two sisters and a brother; her father has hemophilia. Her siblings are not affected, but she has a nephew that is:",
+  "options": [
+    "X-linked inheritance",
+    "Autosomal recessive",
+    "Mitochondrial inheritance",
+    "Multifactorial inheritance"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Hemophilia is an X-linked recessive disease. These diseases are more common in men than in women. An affected male will not pass the diseases to his sons, but all daughters will be carriers. X-linked recessive diseases are transmitted from carrier women to affected men.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Hemophilia is an X-linked recessive disease.",
+      "These diseases are more common in men than in women.",
+      "An affected male will not pass the diseases to his sons, but all daughters will be carriers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

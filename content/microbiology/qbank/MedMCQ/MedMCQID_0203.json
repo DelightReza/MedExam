@@ -1,37 +1,35 @@
 {
   "qid": "MedMCQID_MICROBIOLOGY_0203",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2013,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "immunology",
-  "topicName": "Immunology",
-  "repeatTags": [
-    "AIIMS Nov 2013"
-  ],
+  "topicId": "virology",
+  "topicName": "Virology",
+  "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The role played by Major Histocompatibility Complex (MHC)-1 and -2 is to:(AlIMS November 2014, November 2013)",
+  "stem": "Presence of Hbe Ag in patients with hepatitis indicates -",
   "options": [
-    "Transduce the signal to T-cell following antigen recognition",
-    "Mediate immunogenic class switching",
-    "Present antigens for recognition by T-cell antigen receptors",
-    "Enhance secretion of cytokines"
+    "Simple carriers",
+    "Late convalescence",
+    "High infectivity",
+    "Carrier status"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Present antigens for recognition by T-cell antigen receptors (Ref: Harrison 19/e p372e-1, 18/e p497; Ananthanarayan 8/e p132-135. 7/e p129)The role played by Major Histocompatibility Complex-1 and -2 is to present antigens for recognition by T cell antigen receptors. (AIIMS November 2013 repeat)\"Main function of MHC molecule is to bind peptide fragments of foreign protein for presentation to appropriate antigen specific T cells.'Major Histocompatibility ComplexIn humans the gene encoding MHC or HLA complex are clustered on a small segment (4 megabase region) of chromosome 6 short armQ (6p 21.3)Q.HLA class I and class II genes whose products are critical for immunological specificity and transplantation histocompatibilityQ and they play a major role in susceptibility to a number of autoimmune diseases.Function: Binds peptide fragments of f…",
+  "explanationSummary": "HBeAg appears in blood concurrently with HBsAg or soon afterward. Circulating HBeAg is an indicator of active intrahepatic viral multiplication, and the presence in blood of DNA polymerase, HBV DNA and virions, reflecting high infectivity. REF:ANANTHANARAYAN AND PANIKER'S TEXTBOOK OF MICROBIOLOGY 9TH EDITION PAGE NO-547",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Immunology",
+    "title": "Virology",
     "keyPoints": [
-      "Present antigens for recognition by T-cell antigen receptors (Ref: Harrison 19/e p372e-1, 18/e p497; Ananthanarayan 8/e p132-135.",
-      "7/e p129)The role played by Major Histocompatibility Complex-1 and -2 is to present antigens for recognition by T cell antigen receptors."
+      "HBeAg appears in blood concurrently with HBsAg or soon afterward.",
+      "Circulating HBeAg is an indicator of active intrahepatic viral multiplication, and the presence in blood of DNA polymerase, HBV DNA and virions, reflecting high infectivity.",
+      "REF:ANANTHANARAYAN AND PANIKER'S TEXTBOOK OF MICROBIOLOGY 9TH EDITION PAGE NO-547"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

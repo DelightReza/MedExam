@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3675",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In DNA, the coding region reads 5'-CGT-3'. This would code in the RNA as:-",
+  "options": [
+    "5'-CGU-3'",
+    "5'-GCA-3'",
+    "5'-ACG-3'",
+    "5-UGC-3'"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "5-CGU-3' . In the transcription of DNA to RNA, RNA is synthesized in 5.1-31 direction against the template strand (not the coding strand) In a double-stranded DNA, there are 2 strands. The coding strand Codes of this strand will be transferred or transcripted to the RNA Template strand the RNA is synthesized against this strand in 5'-3' direction Here in this patient: The coding strand reads 5'-CGT-3' So the template strand would be 3* GCA 5' ('G' is the corresponding base pair of 'C ', 'A' is of 'T'). Now the RNA will be synthesized against the template strand. So the corresponding bases on RNA will be -5'-C GU-3' ('U' is the corresponding base pair of A in RNAs. There is no 'T' base pair in RNAs). Hint: If this question is repeated as such, with only change of codons, apply this short-cut method.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "In the transcription of DNA to RNA, RNA is synthesized in 5.1-31 direction against the template strand (not the coding strand) In a double-stranded DNA, there are 2 strands.",
+      "Now the RNA will be synthesized against the template strand.",
+      "So the corresponding bases on RNA will be -5'-C GU-3' ('U' is the corresponding base pair of A in RNAs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

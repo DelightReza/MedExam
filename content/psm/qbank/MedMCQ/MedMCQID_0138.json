@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0138",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "statistical_tests",
-  "topicName": "Statistical Tests",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which test is used to compare kapian-meier survival curve-",
+  "stem": "Disease highly transmitted during incubation period is -",
   "options": [
-    "T-test",
-    "Chi-square test",
-    "Log rank test",
-    "Whitneys test"
+    "Peussis",
+    "Cholera",
+    "Measles",
+    "Brucellosis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Log rank test o The Kaplan-Meier estimator is an estimater for estimating the survival function from life time data. o A plot of the Kaplan-Meier estimate of the survival function is a series of horizontal steps of declining magnitude which, wrhen a large enough sample is taken, approaches the true survial function of that population. The value of the survival function between successive distinct sampled observations is assumed to be constant, o Different Kaplan-Meier curves can be compared by - The log rank test The cox proportional hazards test",
+  "explanationSummary": "Whooping cough is most infectious during the catarrhal stage. The infective period may be considered to extend from a weak after exposure to about 3 weeks after the onset of the paroxysmal stage although communicability diminishes rapidly after the catarrhal stage. (refer pgno:163 park 23 rd edition)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Statistical Tests",
+    "title": "Epidemiology",
     "keyPoints": [
-      "Log rank test o The Kaplan-Meier estimator is an estimater for estimating the survival function from life time data."
+      "Whooping cough is most infectious during the catarrhal stage.",
+      "(refer pgno:163 park 23 rd edition)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,38 +1,33 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0204",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2018,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "skeletal_system",
-  "topicName": "Skeletal System",
-  "repeatTags": [
-    "AIIMS 2018"
-  ],
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "This diagnosis is:(AIIMS 2018)",
+  "stem": "Which of the following is the radiological finding of a benign gastric ulcer?",
   "options": [
-    "Rheumatoid arthritis",
-    "Scapho-lunatedissociation",
-    "Lunate dislocation",
-    "Scaphoid fracture"
+    "Hampton line",
+    "Collar at the neck of the ulcer",
+    "Projection from the lumen of the stomach",
+    "All of the above"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Scaphoid fractureFrontal radiograph with ulnar deviation of wristQ - is best radiograph for demonstration of scaphoid fractures. Often radiologically occult fractureQ. Cast is applied in glass holding positionQ. At risk of Avascular necrosisQ - more proximal the fracture - more the risk of AVNQ.",
+  "explanationSummary": "The radiographic features that suggest a benign gastric ulcer include, Projection from the lumen of the stomach Smooth lucent line (Hampton line) or collar at the neck of the ulcer Normal rugal folds that radiate to the edge of the ulcer collection Complete and permanent healing of the ulcer on repeat radiographic or endoscopic examination of the stomach If at least two or more of these findings are present, a confident radiographic diagnosis of benign gastric ulcer is possible. Ref: Ott D.J. (2011). Chapter 10. Gastrointestinal Tract. In M.Y. Chen, T.L. Pope, D.J. Ott (Eds), Basic Radiology, 2e.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Skeletal System",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Scaphoid fractureFrontal radiograph with ulnar deviation of wristQ - is best radiograph for demonstration of scaphoid fractures.",
-      "Often radiologically occult fractureQ.",
-      "Cast is applied in glass holding positionQ."
+      "Ott (Eds), Basic Radiology, 2e."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

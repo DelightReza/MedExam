@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0949",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following are used to maintain proper oxygen flow to the patient except –",
+  "options": [
+    "Placement of Oxygen flowmeter downstream of the Nitrogen flowmeter",
+    "A proportionater between N2 and O2 control valve",
+    "Different pin index for nitrogen and oxygen",
+    "Calibrated oxygen concentration analyses"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Pin index safety system for cylinders is to prevent incorrect cylinder attachment (not to prevent hypoxia).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Pin index safety system for cylinders is to prevent incorrect cylinder attachment (not to prevent hypoxia)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

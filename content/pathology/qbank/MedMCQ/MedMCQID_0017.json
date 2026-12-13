@@ -2,36 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0017",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 20 years old boy presented with persistent cervical lymphadenopathy for the past 1 year. Histopathology of lymph node shows Reed-Sternberg cells with focal nodularity and background of T reactive lymphocytes. The cells were positive for CD20, LCA, EMA and negative for CD15 and CD30 and EBV negative. Diagnosis is:",
+  "stem": "Which of the following is not a pa of the quadruple test for antenatal detection of Down syndrome?",
   "options": [
-    "Nodular lymphocyte predominant Hodgkin's lymphoma",
-    "Lymphocyte rich Hodgkin's lymphoma",
-    "Diffuse large B-cell lymphoma",
-    "Small cell lymphoma"
+    "AFP",
+    "Estriol",
+    "Beta HCG",
+    "Inhibin B"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. Nodular lymphocyte predominant Hodgkin's lymphomaThis tumor contains so-called L&H (lymphocytic and histiocytic) variants, which have a multilobed nucleus resembling a popcorn kernel (\"popcorn cell\"). Eosinophils and plasma cells are usually scant or absent. In contrast to the Reed-Sternberg cells found in classical forms of HL, L&E variants express B-cell markers typical of germinal-cenler B cells, sach as CD20 and BCL6, and are usually negative for CD15 and CD30.Histological diagnosis is established by presence of Reed-Sterntrerg cells along with background of mixed inflammation consisting of neutrophils, plasma cells, eosinophils & histiocytes.Reed-Sternberg cells are large and are either multinucleated or have a bilobed nucleus (thus resembling an \"owl's eye\" appearance) with prominent eosinophilic inclusion-like nucleoli.R…",
+  "explanationSummary": "TRIPLE TEST b Hcg || a feto protein || Estriol || QUADRAPLE TEST BHcg || A feto protein || Estriol || Inhibin A ||",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Nodular lymphocyte predominant Hodgkin's lymphomaThis tumor contains so-called L&H (lymphocytic and histiocytic) variants, which have a multilobed nucleus resembling a popcorn kernel (\"popcorn cell\").",
-      "Eosinophils and plasma cells are usually scant or absent."
+      "TRIPLE TEST b Hcg || a feto protein || Estriol || QUADRAPLE TEST BHcg || A feto protein || Estriol || Inhibin A ||"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

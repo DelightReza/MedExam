@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PHARMACOLOGY_0109",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "aiims_2018",
   "topicName": "AIIMS 2018",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "'Store in a cool place' is written on a drug label. It means drug should be stored at a temperature of:",
+  "stem": "Which of the following drug must be sold only on production of a prescription by a registered medical practitioner?",
   "options": [
-    "-2 degree Celsius",
-    "0 degree Celsius",
-    "2-8 degree Celsius",
-    "8-15 degree Celsius"
+    "Schedule H",
+    "Schedule G",
+    "Schedule X",
+    "Schedule M"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "STORAGE TEMPRATURES: LABEL WHERE TO KEEP TEMPRATURE Keep frozen Inside freezer -20 degree celsius Keep cold Inside refrigerator; outside freezer 2-8 degree celsius Keep cool Outside refrigerator 8-15 degree Celsius(in USA); 8-25 degree Celsius (in India)",
+  "explanationSummary": "Schedule H: Drugs which can be sold only with prescription. On the strip of drug a long red line is present. Rx is written on the top right corner. NRx- is written on Narcotic (habit forming) drugs. XRx- not available for general market, only given under special conditions where health care provider can give the drug. OTC- Over The Counter drugs can be given without prescription.",
   "distractorExclusions": [],
   "pearl": {
     "title": "AIIMS 2018",
     "keyPoints": [
-      "Key answer: 8-15 degree Celsius"
+      "Schedule H: Drugs which can be sold only with prescription.",
+      "On the strip of drug a long red line is present.",
+      "Rx is written on the top right corner."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

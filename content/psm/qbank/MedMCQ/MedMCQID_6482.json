@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_6482",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In presence of unusually high outliers, preferred measure of central tendency is:",
+  "options": [
+    "Mean",
+    "Mode",
+    "Median",
+    "Range"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The mean is vitiated due to presence of outliers. Outliers are unusually high or unusually low values that do not go with other values. Whenever such values are present, mean is not a good choice. In such cases, the median is used as it is not really affected by unusually high or low values. Ref: Medical biostatistics, 1st edition pg: 115",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The mean is vitiated due to presence of outliers.",
+      "Outliers are unusually high or unusually low values that do not go with other values.",
+      "Whenever such values are present, mean is not a good choice."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

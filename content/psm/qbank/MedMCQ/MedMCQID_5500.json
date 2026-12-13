@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5500",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Incidence of disease in exposed divided by incidence among non-exposed is -",
+  "options": [
+    "Attributable risk",
+    "Population attributable risk",
+    "Odds ratio",
+    "Risk ratio"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Risk ratio Relative risk (risk ratio)* Relative risk is the ratio of the incidence of the disease (or death) among exposed and the incidence among nonexposedRR =Incidence of disease among exposed--------------------------------Incidence of disease among nonexposed* RR is a direct measure of the strength of the association between the suspected cause and effect.* A relative risk of one indicates no association.* A relative risk greater than one indicates positive association between the exposure and the disease under study.* For example, a RR of 2 indicates that the incidence rate of disease is 2 times higher in exposed group as compared with unexposed -> 100% increase in risk.* A relative risk of less than one indicates negative association, i.e. exposure to a factor will decrease the incidence of disease (e.g.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "exposure to a factor will decrease the incidence of disease (e.g."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

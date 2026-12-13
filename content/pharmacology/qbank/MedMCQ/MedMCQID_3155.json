@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3155",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacodynamics",
+  "topicName": "Pharmacodynamics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Therapeutic index of a drug is a measure of its?",
+  "options": [
+    "Safety",
+    "Efficacy",
+    "Potency",
+    "Selectivity"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Therapeutic Index tells about the safety margin of drug; narrow therapeutic index means unsafe drug. TI : LD50/ED50 *LD50 : lethal dose in 50% of population.*ED50 : effective dose in 50% of population or median effective dose.*LD50 and ED50 can be calculated by plotting a quantal DRC. * In this Quantal DRC, x-axis represents the log dose and y-axis represents the percentage of population responding.* Graded dose response curve tells about the potency and efficacy of a given drug in a paicular individual.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacodynamics",
+    "keyPoints": [
+      "Therapeutic Index tells about the safety margin of drug; narrow therapeutic index means unsafe drug.",
+      "TI : LD50/ED50 *LD50 : lethal dose in 50% of population.*ED50 : effective dose in 50% of population or median effective dose.*LD50 and ED50 can be calculated by plotting a quantal DRC."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

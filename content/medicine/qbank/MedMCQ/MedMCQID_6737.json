@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_6737",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "diabetes_mellitus",
+  "topicName": "Diabetes Mellitus",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30 year old nurse is evaluated for recurrent hypoglycaemia. She feels shaky, anxious, and sweaty; her plasma glucose is 50 mg/dl during the attack at work. She then drinks coffee & feels better. These episodes have not happened outside the work environment. She takes no medications and is otherwise healthy. Which is the most appropriate test in this patient?",
+  "options": [
+    "Measurement of IGF-1",
+    "Measurement of fasting insulin and glucose levels",
+    "Measurement of fasting insulin, glucose, and C-peptide levels",
+    "Measurement of insulin, glucose, and C-peptide levels during a symptomatic episode"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Whipple triad of symptoms: (1) Symptoms of hypoglycaemia (2) Low plasma glucose (3) Relief of symptoms with raising the plasma glucose level. The insulin levels must be obtained during an episode. If it is elevated, it suggests either endogenous hyperproduction of insulin or exogenous administration causing factitious hypoglycemia. C-peptide- determine normal cleavage of insulin from its precursor Normal C-peptide level with hypoglycaemia- surreptitious insulin use Low C-peptide level with hyperglycemia- pancreatic failure. Red flags in this case that point to surreptitious insulin use include the patient being a healthcare worker and the presence of symptoms only at work. Failure of counterregulatory hormones is rare cause of hypoglycaemia",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes Mellitus",
+    "keyPoints": [
+      "Whipple triad of symptoms: (1) Symptoms of hypoglycaemia (2) Low plasma glucose (3) Relief of symptoms with raising the plasma glucose level.",
+      "The insulin levels must be obtained during an episode.",
+      "If it is elevated, it suggests either endogenous hyperproduction of insulin or exogenous administration causing factitious hypoglycemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

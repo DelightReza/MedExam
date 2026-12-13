@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2301",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 65 year old woman with ASCVD is complaining of palpitations for last 4 hours. On examination her hea rate is 180/min with BP= 90/60 mmHg. Neck veins are full. On auscultation carotid aery Bruit is present with loud S1 and narrow split S2. Chest has bilateral basal crepitations. Which of the following is not recommended for this patient?",
+  "options": [
+    "Carotid sinus massage",
+    "Face ice pack",
+    "Adenosine",
+    "Verapamil"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ECG shows narrow complex tachycardia with HR of approximately 180/min. P waves are absent. RR interval is reduced and regular. ST segment depression is noted in most leads. Diagnosis is PSVT. First line management: Carotid sinus massage. Carotid sinus massage is contraindicated in carotid aery bruit. Known case of ASCVD (Atherosclerotic Cardiovascular Disease)and atherosclerotic narrowing of carotid aery (Carotid aery bruit). If carotid sinus massage is given to this patient it can lead to development of embolic stroke due to physical damage to atherosclerotic plaque in the carotid aery. Adenosine will restore normal sinus rhythm. If it is unsuccessful, DC cardioversion is indicated. Absolute Contraindications to carotid sinus massage include: MI TIA or stroke within the preceding three months. H/O ventricular fibrillation or tachycardia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "ECG shows narrow complex tachycardia with HR of approximately 180/min.",
+      "RR interval is reduced and regular.",
+      "ST segment depression is noted in most leads."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0135",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "hematology",
+  "topicName": "Hematology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of these following statements is wrong about Tacrolimus?",
+  "stem": "Which of the following drug crosses placenta",
   "options": [
-    "It is one of the macrolide antibiotic",
-    "It can be safely administered with any nephrotoxic drug",
-    "Glucose intolerance is a well known side effect",
-    "It is used as prophylaxis for transplant rejection"
+    "Heparin",
+    "Warfarin",
+    "Dicumarol",
+    "Nicoumalone"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The side effects of Tacrolimus includes, nephro and hepato toxicity. It can also cause hypeension, tremors, seizure, diabetes mellitus and blurred vision. It should be better avoided with other hepato and renal toxicity drugs. Ref: Manzoor M. Khan (2008), Chapter 4 \"Immunesupressive Agents\", In the book, \"Immunopharmacology\", Springer Publications, USA, Page 91 ; Katzung, 9th Edition, Pages 941, 942",
+  "explanationSummary": "(Warfarin) (601-KDT6th)* WARFARIN - It crosses placenta and is secreted in milk however quantity of active form is generally insufficient to affect the suckling infants* HEPARIN - does not cross BBB or placenta**- It is the anticoagulant of choice during pregnancy*** Bleeding due to overdose is the most serious complication of heparin therapy** other side effects are thrombocytopenia, * alopecia, * osteoporosis*, hypersensitivity reactions.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "Hematology",
     "keyPoints": [
-      "The side effects of Tacrolimus includes, nephro and hepato toxicity.",
-      "It can also cause hypeension, tremors, seizure, diabetes mellitus and blurred vision.",
-      "It should be better avoided with other hepato and renal toxicity drugs."
+      "Key answer: Warfarin"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

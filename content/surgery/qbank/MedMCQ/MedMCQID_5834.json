@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_5834",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following events accompanies the rapid voluntary flexion of the arm?",
+  "options": [
+    "An increase in the activity of the Ia afferent fibers from the biceps (the agonist)",
+    "A decrease in the activity of the Ib afferent fibers from the biceps (the agonist)",
+    "An increase in the activity of the Ia afferent fibers from the triceps (the antagonist)",
+    "A decrease in the activity of the Ib afferent fibers from the triceps (the antagonist)"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The firing of the alpha motoneurons to the biceps muscle produces rapid flexion of the arm. Because the arm is rapidly flexed, the Ta afferent neurons innervating the muscle spindles in the biceps, which detect muscle length, will reduce their firing rate. The lb afferents, innervating the Golgi tendon organs (GTO) from the biceps, will detect the contractile activity of the biceps and increase their firing rate. The triceps are stretched during the arm flexion and so their la afferents will increase their firing rate. lb afferents do not respond when muscles are passively stretched, so their firing rate will not change.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The firing of the alpha motoneurons to the biceps muscle produces rapid flexion of the arm.",
+      "Because the arm is rapidly flexed, the Ta afferent neurons innervating the muscle spindles in the biceps, which detect muscle length, will reduce their firing rate.",
+      "The lb afferents, innervating the Golgi tendon organs (GTO) from the biceps, will detect the contractile activity of the biceps and increase their firing rate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

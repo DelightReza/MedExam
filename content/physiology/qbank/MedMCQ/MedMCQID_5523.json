@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5523",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_1",
+  "topicName": "Respiratory System Pa 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In the work of breathing, tissue resistance contributes ___% fraction:",
+  "options": [
+    "7%",
+    "14%",
+    "28%",
+    "65%"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Work done = load x displacement. In the context of lungs, load is analogous to pressure and displacement is volume expansion of lungs. Hence, work of breathing = DP X DV. Thus, work done can be calculated as area covered under the inspiratory curve in compliance diagram. Of the total inspiratory work, 65% work is elastic work or compliance work. Remaining 35% is non-elastic work - (28% is airway resistance work, 7% is tissue resistance work.)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 1",
+    "keyPoints": [
+      "Work done = load x displacement.",
+      "In the context of lungs, load is analogous to pressure and displacement is volume expansion of lungs.",
+      "Hence, work of breathing = DP X DV."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,36 @@
   "qid": "MedMCQID_ORTHOPEDICS_0101",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "orthopedics_high_yield",
-  "topicName": "Orthopedics High-Yield",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Fracture of talus without displacement in x-ray would lead to -a) Osteoarthritis of ankleb) Osteonecrosis of head of talusc) Avascular necrosis of body of talusd) Avascular necrosis of neck of taluse) Non union",
+  "stem": "An eight years old child is suffering from transient synovitis of the hip joint. Which of the following statement is false",
   "options": [
-    "ac",
-    "bc",
-    "ad",
-    "b"
+    "May follow upper respiratory tract infection",
+    "WBC count and ESR are usually normal.",
+    "The hip is typically held in adduction and internal rotation",
+    "Widening of joint space will be seen on ultrasound."
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Complicatiosn of Talar neck fracture Malunion Avascular necrosis (osteonecrosis) of body. Non-union Secondary osteoarthritis of ankle and subtalar joint.",
+  "explanationSummary": "The hip is typically held in adduction and internal rotationIn any type of synovitis, the joint will be held in flexion, abduction and external rotation because in this position joint capacity is maximum causing least pain (Minimal stretching of capsule)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Orthopedics High-Yield",
+    "title": "Miscellaneous",
     "keyPoints": [
-      "Complicatiosn of Talar neck fracture Malunion Avascular necrosis (osteonecrosis) of body.",
-      "Non-union Secondary osteoarthritis of ankle and subtalar joint."
+      "Key answer: The hip is typically held in adduction and internal rotation"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

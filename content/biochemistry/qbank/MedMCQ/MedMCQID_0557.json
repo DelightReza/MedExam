@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0557",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Hormone substrate concentration affects the velocity of enzymatic action. This is based upon the following:",
+  "options": [
+    "Zimmermann reaction",
+    "Salkowski reaction",
+    "Michaelis menten equation",
+    "Liebermann-Burchard reaction"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The Michaelis-Menten equation illustrates in mathematical terms the relationship between initial reaction velocity vi and substrate concentration . Vi=Vmax /Km+ The Michaelis constant Km is the substrate concentration at which vi is half the maximal velocity (Vmax/2) attainable at a paicular concentration of the enzyme. Ref: Kennelly P.J., Rodwell V.W. (2011). Chapter 8. Enzymes: Kinetics. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The Michaelis-Menten equation illustrates in mathematical terms the relationship between initial reaction velocity vi and substrate concentration .",
+      "Vi=Vmax /Km+ The Michaelis constant Km is the substrate concentration at which vi is half the maximal velocity (Vmax/2) attainable at a paicular concentration of the enzyme.",
+      "Ref: Kennelly P.J., Rodwell V.W."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

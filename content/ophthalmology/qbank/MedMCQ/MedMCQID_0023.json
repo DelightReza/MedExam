@@ -2,35 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0023",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A patient with hypeension and diabetes presents with blurred vision. Fluorescein angiography shows",
+  "stem": "Capillary microaneurysms is an earliest sign of:March 2013",
   "options": [
-    "Macular edema",
-    "Sub macular edema",
-    "Papilledema",
-    "Pre macular hemorrhage"
+    "Vitreous hemorrhage",
+    "Non-proliferative diabetic retinopathy",
+    "Trauma",
+    "Hypeensive retinopathy"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "M/C cause of loss of vision in a diabetic = CYSTOID MACULAR EDEMA. PETALLOID APPERENCE",
+  "explanationSummary": "Non-proliferative diabetic retinopathyDiabetic retinopathyFundus examination in DM:- NIDDM: As early as possible- IDDM: 5 years after diagnosis of DMIncidence of diabetic retinopathy increases with disease duration",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "M/C cause of loss of vision in a diabetic = CYSTOID MACULAR EDEMA."
+      "Key answer: Non-proliferative diabetic retinopathy"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -2,37 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0064",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "A nurse got accidental prick from the HIV infected needle. Which of the following is T/F regarding the management of this nurse?a. Lamivudine used as monotherapy in post-exposure prophylaxis (t/f)b. Washing hands advised(t/f)c. Viral markers at the time of prick(t/f)d. Repeat serology at 6 weeks (t/f)",
+  "stem": "Etanercept is a disease-modifying drug used in management of rheumatoid ahritis. What is its mechanism of action?",
   "options": [
-    "b,c,d true a false",
-    "a, b true c,d false",
-    "b,c true a,d false",
-    "All true"
+    "Inhibition of TNF alpha",
+    "COX-2 inhibition",
+    "IL-6 inhibition",
+    "Stabilization of mast cells"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "b,c,d true a false* Lamivudinemonotherapy is the incorrect option. Instead, dual drug therapy of Tenofovir 300mg + Lamivudine 300mg (FDC) is recommended.",
+  "explanationSummary": "Inhibition of TNF alpha Gilman 12/e p182; KDT7/e p883, 6/ep205).Etanercept:Fusion protein produced by recombinant DNA.It fuses the TNF receptor to the constant end of the IgG1 antibody.It reduces the effect of naturally present TNF.Hence a TNF inhibitor, functioning as a decoy receptor that binds to TNF.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "b,c,d true a false* Lamivudinemonotherapy is the incorrect option.",
-      "Instead, dual drug therapy of Tenofovir 300mg + Lamivudine 300mg (FDC) is recommended."
+      "Key answer: Inhibition of TNF alpha"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

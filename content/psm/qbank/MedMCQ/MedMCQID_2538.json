@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2538",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If Hemoccult test is negative for screening of colonic cancer, no fuher test is done. If the hemoccult test is positive the individual will have a second stool sample tested with Hemoccult II test. If this second sample is positive for blood, the individual will be referred for more extensive evaluation. The effect of net sensitivity and net specificity of this method of screening is",
+  "options": [
+    "Net sensitivity and net specificity are both increased",
+    "Net sensitivity is decreased and net specificity is increased",
+    "Net sensitivity is increased and net specificity is decreased",
+    "Net sensitivity remains the same and net specificity is increased"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "SCREENING TEST USED IN SERIES: A population is subjected to one screening test followed by a second screening test is applied on those individuals only who test positive on th e1st screening test. Combined sensitivity of 2 tests A and B in series: Sensitivity (A) * Sensitivity (B) Combined specificity of 2 tests A and B in series: Specificity (A) + Specificiity (B) - SCREENING TEST USED IN PARALLEL: A population is subjected to two or more screening tests at the both (or all) screening tests.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      "SCREENING TEST USED IN SERIES: A population is subjected to one screening test followed by a second screening test is applied on those individuals only who test positive on th e1st screening test."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_SURGERY_5172",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "50 year old male with positive family history of prostate cancer has come to you for a screening test. The most sensitive screening test to pickup prostate cancer is:",
+  "options": [
+    "DRE",
+    "PSA",
+    "DRE + PSA",
+    "Endorectal Coil MRI with T1W and T2W images"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "DRE + PSA CSDT writes - \"Even so, the realities of clinical practice are that the combination of digital rectal examination and serum PSA monitoring is the most effective screening protocol.\" Smith's Urology writes - \"At the present time the data suggest that if screening is done, the combination of DRE & Serum PSA is best.\" But if we have to choose one investigation, it would be PSA. The diagnosis of Ca Prostate is established by TRUS-guided transrectal biopsy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The diagnosis of Ca Prostate is established by TRUS-guided transrectal biopsy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

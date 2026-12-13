@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0182",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "miscellaneous",
-  "topicName": "miscellaneous",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A 22-year-old African American male wants to know if he has sickle cell trait. He has no previous history of the signs or symptoms of sickle cell anemia. What laboratory method or test can be used to detect the presence of hemoglobin S?",
+  "stem": "Mrs A is hesitant about having children because her two sisters had sons who had died from kinky hair disease. Her mother's brother also died of the same condition. What is the mode of inheritance of kinky hair disease which is running in this family?",
   "options": [
-    "Coombs' test",
-    "Osmotic fragility test",
-    "Metabisulfite test",
-    "Sucrose hemolysis test"
+    "X-linked recessive",
+    "X-linked dominant",
+    "Autosomal recessive",
+    "Autosomal dominant"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The metabisulfite test is used to detect the presence of hemoglobin S, but it does not differentiate the heterozygous sickle cell trait from the homozygous sickle cell disease. The test is based on the fact that erythrocytes with a large propoion of hemoglobin S sickle in solutions of low oxygen content. Metabisulfite is a reducing substance that enhances the process of deoxygenation. The osmotic fragility test is a diagnostic test for hereditary spherocytosis. Spherocytes lyse at a higher concentration of salt than do normal cells, thus causing an increased osmotic fragility. The direct antiglobulin test (DAT), or Coombs' test, is used to differentiate autoimmune hemolytic anemia (AIHA) due to the presence of anti-red cell antibodies from other forms of hemolytic anemia.",
+  "explanationSummary": "Menkes syndrome is an X linked recessive disorder characterized by a mutation in ATP7a or MNK gene encoding copper binding ATPase leading to deficient copper transpo and metabolism with subsequently low serum copper. Pili tori is the most common hair manifestation, showing flattening and twisting at 180 degree angles. Children show progressive neurologic degeneration with mental retardation, failure to thrive and hypotonia. X-linked Recessive disease is seen only in males because males have only one X chromosome. There is no male to male transmission. Heterozygous females are clinically normal but may be detected by subtle clinical features. Ref: Embryology By Ronald W. Dudek, 3rd Edition, Page 229 ; The Busy Physician's Guide to Genetics, Genomics and Personalized Medicine By Kevin M. Sweet, Page 41;",
   "distractorExclusions": [],
   "pearl": {
-    "title": "miscellaneous",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "The metabisulfite test is used to detect the presence of hemoglobin S, but it does not differentiate the heterozygous sickle cell trait from the homozygous sickle cell disease.",
-      "The test is based on the fact that erythrocytes with a large propoion of hemoglobin S sickle in solutions of low oxygen content.",
-      "Metabisulfite is a reducing substance that enhances the process of deoxygenation."
+      "Pili tori is the most common hair manifestation, showing flattening and twisting at 180 degree angles.",
+      "Children show progressive neurologic degeneration with mental retardation, failure to thrive and hypotonia.",
+      "X-linked Recessive disease is seen only in males because males have only one X chromosome."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

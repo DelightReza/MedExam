@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_4324",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70-year old hypeensive patient with a complaint of palpitations and pre-syncope. On examination, his hea rate is 72 BPM and BP was 150/100. ECG performed shows?",
+  "options": [
+    "Atrial flutter",
+    "Atrial fibrillation",
+    "Multifocal atrial tachycardia",
+    "PSVT"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ECG in lead II and other inferior leads shows the presence of flutter waves( Saw tooth pattern). 3-4 flutter waves before every narrow QRS complex. Since the ventricular rate is 75 bpm (RR interval), atrial rate shall be obtained by multiplying the ventricular rate by 4 which is 300 bpm The presence of risk factor of hypeension also give clue to diagnosis of atrial flutter.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "ECG in lead II and other inferior leads shows the presence of flutter waves( Saw tooth pattern).",
+      "3-4 flutter waves before every narrow QRS complex."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2243",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_failure",
+  "topicName": "Respiratory Failure",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "On an ABG, pH of 7.2, pO2 of 46, pCO2 of 80 are indicative of:",
+  "options": [
+    "Acute exacerbation of COPD",
+    "Adult respiratory distress syndrome",
+    "Interstitial pneumonitis",
+    "Acute asthma"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "ABG shows severe hypoxia with hypercarbia with acidosis suggestive of type 2 respiratory failure. ARDS and acute asthma both have Type 1 Respiratory Failure and are ruled out. So we have to select between options A and C. Interstitial Pneumonitis on routine presentation will not have such low oxygen values but an acute exacerbation of chronic bronchitis will definitely present with low oxygen values.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory Failure",
+    "keyPoints": [
+      "ABG shows severe hypoxia with hypercarbia with acidosis suggestive of type 2 respiratory failure.",
+      "ARDS and acute asthma both have Type 1 Respiratory Failure and are ruled out.",
+      "So we have to select between options A and C."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5437",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiac_output",
+  "topicName": "Cardiac Output",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A hospitalized patient has an ejection fraction of 0.4, a hea rate of 95 beats/min, and a cardiac output of 3.5 L/min. What is the patient's end-diastolic volume?",
+  "options": [
+    "14 mL",
+    "37 mL",
+    "55 mL",
+    "92 mL"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "First, calculate stroke volume from the cardiac output and hea rate: Cardiac output = stroke volume x hea rate; thus, stroke volume = cardiac output/ hea rate = 3500 mL/95 beats/min = 36.8 mL. Then, calculate end-diastolic volume from stroke volume and ejection fraction: Ejection fraction = stroke volume/end-diastolic volume; thus end-diastolic volume = stroke volume/ejection fraction = 36.8 mL/0.4 = 92 mL.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiac Output",
+    "keyPoints": [
+      "First, calculate stroke volume from the cardiac output and hea rate: Cardiac output = stroke volume x hea rate; thus, stroke volume = cardiac output/ hea rate = 3500 mL/95 beats/min = 36.8 mL."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

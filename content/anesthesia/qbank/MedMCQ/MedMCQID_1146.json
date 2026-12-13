@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1146",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "fundamental_concepts",
+  "topicName": "Fundamental concepts",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All statements are true about gas cylinders except",
+  "options": [
+    "Pressure of N2O is 745 psig at 20 degrees centigrade",
+    "Higher pressure indicates impurity in N2O",
+    "N2O is in liquid form",
+    "Emergency oxygen 'E' cylinder has more gas than 'H' cylinder"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": ".N20 is stored in blue steel cylinders as a colorless liquid under 745 psi pressure and is in equilibrium with the gas phase (approximately 50 atmospheres at room temperature). The tank maintains that pressure until it is empty.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Fundamental concepts",
+    "keyPoints": [
+      ".N20 is stored in blue steel cylinders as a colorless liquid under 745 psi pressure and is in equilibrium with the gas phase (approximately 50 atmospheres at room temperature).",
+      "The tank maintains that pressure until it is empty."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

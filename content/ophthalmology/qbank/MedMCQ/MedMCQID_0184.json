@@ -2,10 +2,10 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0184",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "uveal_tract",
-  "topicName": "Uveal Tract",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "What is phacoanaphylactic Uveitis?",
+  "stem": "Binocular single vision is tested by ?",
   "options": [
-    "Uveitis as a result of lens tissue induced inflam mation following cataract surgery",
-    "Uveitis following cataract extraction in automiimune diseases like rheumatoid arthritis",
-    "Uveitis seen with phacoemulsification cataract surgery",
-    "Uveitis associated with fungal comeal ulcer"
+    "Amsler grid",
+    "Synoptophore",
+    "Maddox rod",
+    "Cardboard test"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Uveitis as a result of lens tissue induced inflam mation following cataract surgery o Due to cataract extraction or lens trauma, lens matter induces inflammation in the uveal tissue, called phacoanaphylactic/phacotoxic uveitis:# Phacoanaphylaxis/lens-induced uveitis occurs in the setting of a ruptured or degenerative lens capsule and is characterized by a granulomatous antigenic reaction to lens protein.# Lens proteins are most likely immunologically privileged, and they may initiate an immunologic sensitization only after entering the aqueous humor. This privilege is probably because of numerous factors, as follows: lens proteins are isolated from the fetal circulation early in embryonic life, the lens is devoid of innervation, and the adult lens is completely avascular.",
+  "explanationSummary": "Synoptophore Grades of binocular single vision There are three grades of binocular single vision, which are best tested with the help of a synoptophore. 1. Grade-I - Simultaneous perception It is the power to see two dissimilar objects stimultaneously. It is tested by projecting two dissimilar objects (which can be joined or superimposed to form a complete picture) in front of the two eyes. For example, when a picture of a bird is projected onto the right eye and that of a cage onto the left eye, an individual with presence of simultaneous perception will see the bird in the cage. 2. Grade-II - Fusion It consists of the power to superimpose two incomplete but similar images to from one complete image.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Uveal Tract",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Key answer: Uveitis as a result of lens tissue induced inflam mation following cataract surgery"
+      "Synoptophore Grades of binocular single vision There are three grades of binocular single vision, which are best tested with the help of a synoptophore.",
+      "Grade-I - Simultaneous perception It is the power to see two dissimilar objects stimultaneously.",
+      "It is tested by projecting two dissimilar objects (which can be joined or superimposed to form a complete picture) in front of the two eyes."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

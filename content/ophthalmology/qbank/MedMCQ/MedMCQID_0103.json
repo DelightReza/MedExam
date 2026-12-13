@@ -2,34 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0103",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "conjunctiva",
-  "topicName": "Conjunctiva",
+  "topicId": "glaucoma",
+  "topicName": "Glaucoma",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#DrugOfChoice"
   ],
-  "stem": "Stocker&;s line is seen in",
+  "stem": "Selective alpha 2 agoinst used in glaucoma -",
   "options": [
-    "Pinguecula",
-    "Pterygium",
-    "Congenital ocular melanosis",
-    "Conjunctival epithelial melanosis"
+    "Timolol",
+    "Epinephrine",
+    "Dipivefrine",
+    "Brimonidine"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Pterygium It presents as a triangular fold of conjunctiva encroaching the cornea in the area of the palpebral apeure, usually on the nasal side, but may also occur on the temporal side. Deposition of iron seen sometimes in corneal epithelium anterior to advancing head of the pterygium called as stocker's line. Pas. A fully developed pterygium consists of three pas: i. Head (apical pa present on the cornea), ii. Neck (limbal pa), and iii. Body (scleral pa) extending between limbus and the canthus. Stocker's line in pterygium. Pterygium is a fibrovascular proliferative disorder in which conjunctival tissue grows medially to cover the clear cornea. On slit-lamp examination showed marked pterygium that extend from the nasal side of bulbar conjunctiva onto the cornea in the left eye Ref: Khurana; 4th ed; Pg 80",
+  "explanationSummary": "Brimonidine (0.2% : 2 times/day). It is a selective alpha-2-adrenergic agonist and lowers IOP by decreasing aqueous production. Because of increased allergic reactions and tachyphylaxis rates it is not considered the drug of first choice in POAG. It is used as second drug of choice and also for combination therapy with other drugs Ref.AK Khurana 4th edition page no 223",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Conjunctiva",
+    "title": "Glaucoma",
     "keyPoints": [
-      "Pterygium It presents as a triangular fold of conjunctiva encroaching the cornea in the area of the palpebral apeure, usually on the nasal side, but may also occur on the temporal side.",
-      "Deposition of iron seen sometimes in corneal epithelium anterior to advancing head of the pterygium called as stocker's line.",
-      "A fully developed pterygium consists of three pas: i."
+      "Brimonidine (0.2% : 2 times/day).",
+      "It is a selective alpha-2-adrenergic agonist and lowers IOP by decreasing aqueous production.",
+      "Because of increased allergic reactions and tachyphylaxis rates it is not considered the drug of first choice in POAG."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

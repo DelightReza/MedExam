@@ -1,39 +1,37 @@
 {
   "qid": "MedMCQID_ANATOMY_0209",
   "sourceType": "QBANK",
-  "exam": "FMGE",
-  "year": 2018,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "anatomy",
-  "topicId": "fmge_2018",
-  "topicName": "FMGE 2018",
-  "repeatTags": [
-    "FMGE Dec 2018"
-  ],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "topicId": "head_and_neck",
+  "topicName": "Head and neck",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which branch of fascial nerve supplies muscles of lower lip (FMGE Dec 2018)",
+  "stem": "The maxillary nerve arises from the trigeminal ganglion in the middle cranial fossa. It passes forward in the lateral wall of the cavernous sinus and leaves the skull through which of the following foramen to enter the pterygopalatine fossa?",
   "options": [
-    "Temporal",
-    "Cervical",
-    "Buccal",
-    "Mandibular"
+    "Foramen ovale",
+    "Foramen spinosum",
+    "Foramen rotundum",
+    "Foramen lacerum"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "-TEMPORAL BRANCH-Supply upper pa of orbicularis oculi and frontalis -ZYGOMATIC BRANCH-Supply lower pa of orbicularis oculi -BUCCAL BRANCH-Supply upper orbicularis oris, zygomaticus minor/major -MARGINAL MANDIBULAR BRANCH-Supply lower lip-Mentalis, lower orbicularis oris, depressor labii inferioris -CERVICAL BRANCH -Supply Platysma",
+  "explanationSummary": "It arises from the trigeminal ganglion, runs forwards in the lateral wall of the cavernous sinus below the ophthalmic nerve, and leaves the middle cranial fossa by passing through the foramen rotundum. Next, the nerve crosses the upper pa of the pterygopalatine fossa. In the pterygopalatine fossa, the nerve is intimately related to the pterygopalatine ganglion and gives off the zygomatic and posterior superior alveolar nerves. The posterior superior alveolar nerve enters the posterior surface of the body of the maxilla and supplies the three upper molar teeth and the adjoining pa of the gum.Ref: BD Chaurasia&;s HUMAN ANATOMY, Volume 3, 6th edition.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "FMGE 2018",
+    "title": "Head and neck",
     "keyPoints": [
-      "Key answer: Mandibular"
+      "Next, the nerve crosses the upper pa of the pterygopalatine fossa.",
+      "In the pterygopalatine fossa, the nerve is intimately related to the pterygopalatine ganglion and gives off the zygomatic and posterior superior alveolar nerves."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

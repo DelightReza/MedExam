@@ -2,33 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0017",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "aiims_2019",
   "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Beta 3 glucan assay testing not done for",
+  "stem": "Most common infection post solid organ transplantation",
   "options": [
-    "Invasive candidiasis",
-    "Aspergillosis",
-    "Pneumocystis carnii",
-    "Mucormycosis"
+    "CMV",
+    "HSV",
+    "EBV",
+    "HPV"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Beta 3 glucan assay is used to detect the presence of beta 3 glucan in the fungal cell wall. It is used for Invasive candidiasis, Aspergillosis, Pneumocystis cranii but not for Mucormycosis.",
+  "explanationSummary": "Cytomegalovirus (CMV) is transmitted post solid organ transplantation whereas herpes simplex virus (HSV) is transmitted post solid organ transplantation only within a month. Epstein-Barr virus (EBV) is a glandular disease so transmitted by close contact where as human papilloma virus (HPV) is transmitted through sexual contact since it is a sexually transmitted disease. So first option is a better option. Infection in Children: Primary infections in older children and adults are usually asymptomatic. However, a heterophile, antibody-negative, infectious mononucleosis may been. This is more common following transfusion of CMV-infected blood (post - transfusion mononucleosis).",
   "distractorExclusions": [],
   "pearl": {
     "title": "AIIMS 2019",
     "keyPoints": [
-      "Beta 3 glucan assay is used to detect the presence of beta 3 glucan in the fungal cell wall.",
-      "It is used for Invasive candidiasis, Aspergillosis, Pneumocystis cranii but not for Mucormycosis."
+      "Cytomegalovirus (CMV) is transmitted post solid organ transplantation whereas herpes simplex virus (HSV) is transmitted post solid organ transplantation only within a month.",
+      "Epstein-Barr virus (EBV) is a glandular disease so transmitted by close contact where as human papilloma virus (HPV) is transmitted through sexual contact since it is a sexually transmitted disease.",
+      "So first option is a better option."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,37 +1,40 @@
 {
   "qid": "MedMCQID_SURGERY_0004",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2014,
   "subjectId": "surgery",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
-  "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
-  "highYieldTags": [
-    "#QBank",
-    "#MedMCQA",
-    "#MostCommon"
+  "topicId": "breast",
+  "topicName": "Breast",
+  "repeatTags": [
+    "AIIMS Nov 2014",
+    "AIIMS May 2013"
   ],
-  "stem": "Most common presentation of abdominal desmoids tumor is?",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#PYQ",
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 17-year-old female underwent Fine Needle Aspiration cytology (FNAC) for a lump in the breast which was non-tender, firm and mobile. Which of the following features would suggest finding of a benign breast disease?(AIIMS November 2014, May 2013)",
   "options": [
-    "Abdominal pain",
-    "Abdominal mass",
-    "Fever",
-    "Urinary retention"
+    "Dyscohesive ductal epithelial cells without cellular fragments",
+    "Tightly arranged ductal epithelial cells with dyscohesive bare nuclei",
+    "Stromal predominance with spindle cells",
+    "Polymorphism with single or arranged ductal epithelial cells"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Desmoid tumors: \"Clinically, the most common areas of origin include the extremity, intraperitoneal, abdominal wall, and chest wall. Affected patients may present with a painful versus asymptomatic firm mass, bowel obstruction, or bowel ischemia.\" -Sabiston 20/e p765 \"Patients with a desmoid tumor present with an asymptomatic mass or with symptoms related to mass effect from the tumor.\" -Sabiston 20/e p1073",
+  "explanationSummary": "Tightly arranged ductal epithelial cells with dyseohesive bare nuclei (Ref: Winfred Grays diagnostic cytopathology 2/e p279-280)Non-tender, firm and mobile breast lump in a female of age 17 years is suggestive of fibroadenoma, in which tightly- arranged ductal epithelial cells with dyscohesive bare nuclei are seen on FNAC. (AIIMS May 2013 repeat)Fibroadenoma:Diagnostic findings on needle biopsy consist of:Abundant stromal cells which appear as bare bipolar nucleiSheets of fairly uniform-size epithelial cells that are typically arranged in either an antler like pattern or a honeycomb pattern.Foam cells and apocrine cells may also be seen, although these are less diagnostic features.FibroadenomaMC benign tumor of female breastQMC age group: 15-30 yearsQKnown as breast mouseQEtiology: Increased sensitivity of focal areas of breast tissue to…",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "Breast",
     "keyPoints": [
-      "Desmoid tumors: \"Clinically, the most common areas of origin include the extremity, intraperitoneal, abdominal wall, and chest wall."
+      "Key answer: Tightly arranged ductal epithelial cells with dyscohesive bare nuclei"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

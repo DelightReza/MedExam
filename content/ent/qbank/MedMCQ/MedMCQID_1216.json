@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ENT_1216",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old man presents to the general medicine clinic complaining of progressive hearing loss in his right ear. He says that over the past year, he has had difficulty hearing conversations in noisy places such as restaurants. In the past few months, he has experienced occasional ringing in his right ear. His hearing in his left ear has not been affected. He denies headache, veigo, otalgia, facial pain, or weakness. He has no medical problems and does not take any medications. Otoscopic examination reveals pearly gray tympanic membranes bilaterally without any bulge or retraction. A Weber's test is performed, and the patient repos hearing the vibration loudest in his left ear. Which of the following findings would MOST likely be observed in this patient?",
+  "options": [
+    "Air conduction equals bone conduction in his left ear",
+    "Air conduction equals bone conduction in his right ear",
+    "Air conduction is greater than bone conduction in his right ear",
+    "Bone conduction is greater than air conduction in his left ear"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has sensorineural deafness in his right ear due to his acoustic neuroma. In the normal ear, air conduction is greater than bone conduction. An ear with sensorineural deafness will still have air conduction greater than bone conduction, however both will be qualitatively decreased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ent High-Yield",
+    "keyPoints": [
+      "This patient has sensorineural deafness in his right ear due to his acoustic neuroma.",
+      "In the normal ear, air conduction is greater than bone conduction.",
+      "An ear with sensorineural deafness will still have air conduction greater than bone conduction, however both will be qualitatively decreased."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

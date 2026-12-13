@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0779",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which statement about first order kinetics is TRUE?",
+  "options": [
+    "Constant amount of drug is eliminated",
+    "Rate of elimination remains constant",
+    "Rate of elimination is directly propoional to drug concentration",
+    "Free drug concentration increases after successive doses"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In first order/exponential kinetics: Rate of elimination is propoional to the plasma drug concentration Clearence and tl/2 remains constant Constant fraction of the drug is eliminated in unit time Most of the drugs follow first order kinetics Zero order/linear kinetics Rate of elimination remains constant irrespective of the plasma drug concentration. CL decreases with increase in plasma drug concentration Constant amount of the drug is eliminated in unit time",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "CL decreases with increase in plasma drug concentration Constant amount of the drug is eliminated in unit time"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

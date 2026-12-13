@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_2496",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Rgarding experimental studies, in a randomized controlled trial (RCT) all are true, EXCEPT:",
+  "options": [
+    "Baseline characteristics are comparable",
+    "Bias can be eliminated by double blinding",
+    "Sample size depends on the type of study",
+    "Dropouts are excluded from the study"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In randomized controlled trial, some losses to follow-up are inevitable due to factors, such as death, migration and loss of interest. This is known as attrition. If the attrition is substantial, it may be difficult to generalize the results of the study to the reference population. Every effo, therefore should be made to minimize the losses to follow-up. Ref: Park's Textbook of Preventive and Social medicine, 19th edition, Page 76-78.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In randomized controlled trial, some losses to follow-up are inevitable due to factors, such as death, migration and loss of interest.",
+      "This is known as attrition.",
+      "If the attrition is substantial, it may be difficult to generalize the results of the study to the reference population."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

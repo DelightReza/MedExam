@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_3471",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "What is the numerator in the calculation the sensitivity of a test",
+  "options": [
+    "True-Positive",
+    "true-negative",
+    "False-Positive",
+    "False-Negative"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Sensitivity = number of true positives / number of true positives + number of false negativesSpecificity = number of true negatives / number of true negatives + number of false positives",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Sensitivity = number of true positives / number of true positives + number of false negativesSpecificity = number of true negatives / number of true negatives + number of false positives"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

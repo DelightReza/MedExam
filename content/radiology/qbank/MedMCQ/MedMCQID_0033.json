@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0033",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "nuclear_medicine",
+  "topicName": "Nuclear medicine",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "I/V contrast is not used in –",
+  "stem": "Which one of the following device conves radioactive emissions to light for detection?",
   "options": [
-    "HRCT",
-    "MRI",
-    "IVP",
-    "Myelography"
+    "Geiger counter",
+    "Photographic film",
+    "Scintillation counter",
+    "Radiotracer"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "IV contrast agent is given in :- X-ray based investigation (Radiocontrast agent) :- Radiography (simple x-ray), CT-Scan. MRI (MR contrast agents). Ultrasound (USG contrast agents). IVP (intravenous pyelography) as the name suggests, the contrast agent is given intravenously. In myelography, the contrast agent is injected into subarachnoid space.",
+  "explanationSummary": "Scintillation counter: It measures ionizing radiation. The sensor, called a scintillator, consists of a transparent crystal, usually phosphor, plastic, or organic liquid that fluoresces when struck by ionizing radiation. A sensitive photomultiplier tube (PMT) measures the light from the crystal. The PMT is attached to an electronic amplifier and other electronic equipment to count and possibly quantify the amplitude of the signals produced by the photomultiplier. Geiger counter: Is a type of paicle detector that measures ionizing radiation. They detect the emission of nuclear radiation: alpha paicles, beta paicles or gamma rays. It detects radiation by ionization produced in a low pressure gas in a Geiger Muller tube.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Nuclear medicine",
     "keyPoints": [
-      "IV contrast agent is given in :- X-ray based investigation (Radiocontrast agent) :- Radiography (simple x-ray), CT-Scan.",
-      "MRI (MR contrast agents).",
-      "Ultrasound (USG contrast agents)."
+      "Scintillation counter: It measures ionizing radiation.",
+      "The sensor, called a scintillator, consists of a transparent crystal, usually phosphor, plastic, or organic liquid that fluoresces when struck by ionizing radiation.",
+      "A sensitive photomultiplier tube (PMT) measures the light from the crystal."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

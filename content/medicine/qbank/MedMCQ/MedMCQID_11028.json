@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_11028",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 78-year-old man with advanced renal disease has the ECG(lead II). What is the diagnosis?",
+  "options": [
+    "hyperkalemia",
+    "hypercalcemia",
+    "hypernatremia",
+    "pericarditis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(a) Source: (Fuster, p. 313)No atrial activity is detected. The ventricular rate is slightly irregular. Beat number 4 is a ventricular premature contraction. The T waves are tall and markedly peaked. This type of T wave is characteristic of hyperkalemia, as is absence of visible atrial activity. The potassium level was 8.2 mmol/L.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "313)No atrial activity is detected.",
+      "The ventricular rate is slightly irregular.",
+      "Beat number 4 is a ventricular premature contraction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

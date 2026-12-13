@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0566",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True regarding anaesthesia apparatus –",
+  "options": [
+    "Rotameter reading may not get affected by dirt inside the tube",
+    "Rotameter reading may not get affected by static electricity",
+    "The Boyle machine is an intermittent flow device",
+    "An oxygen failure safety device operate even in the absences of nitrous oxide"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Oxygen failure safety device operates to detect oxygen supply pressure (not N2O pressure). So, if O2 supply pressure is low it operates to interrupt the flow of N2O.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Oxygen failure safety device operates to detect oxygen supply pressure (not N2O pressure).",
+      "So, if O2 supply pressure is low it operates to interrupt the flow of N2O."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

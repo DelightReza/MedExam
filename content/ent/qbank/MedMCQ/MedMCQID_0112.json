@@ -2,38 +2,38 @@
   "qid": "MedMCQID_ENT_0112",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "MEDIUM",
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "True about Glomus- jugulare tumour -\na) Most common in male\nb) Arises from non- chromaffin cells\nc) Lymph node metastasis seen\nd) Multicentric\ne) Fluctuating tinnitus and conductive type of hearing loss seen",
+  "stem": "True regarding traumatic facial nerve palsy is all, except",
   "options": [
-    "acde",
-    "abc",
-    "bde",
-    "bcde"
+    "Usually occurs with transverse petrous temporal bone fracture",
+    "Usually occurs with longitudinal petrous temporal bone fracture",
+    "Posttraumatic facial nerve palsy may be complete at the time of presentation",
+    "Decompression of the canal can be useful treatment"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Glomus tumor is more common in females. Glomus tumor is also referred to as chemodectomy or nonchromaffin paraganglion. Glomus tumor is a benign tumor, therefore lymph node metastats is not present. Multicentric tumors are found in 3-10% of sporadic cases and in 25-50% of familial cases. Fluctuating (Pulsatile) tinnitus and conductive hearing loss are the earliest symptoms of glomus tumor.",
+  "explanationSummary": "TRAUMA TIC FACIAL NERVE PARALYSIS 1. FRACTURES OF TEMPORAL BONE Fractures of temporal bone may be longitudinal, transverse or mixed. Facial palsy is seen more often in transverse fractures (50%). Paralysis is due to intraneural haematoma, compression by a bony spicule or transection of nerve. In these cases, it is impoant to know whether paralysis was of immediate or delayed onset. Delayed onset paralysis is treated conservatively like Bell palsy while immediate onset paralysis may require surgery in the form of decompression, re-anastomosis of cut ends or cable nerve graft. 2. EAR OR MASTOID SURGERY Facial nerve is injured during stapedectomy, tympanoplasty or mastoid surgery. Paralysis may be immediate or delayed and treatment is the same as in temporal bone trauma.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "All India exam",
     "keyPoints": [
-      "Glomus tumor is more common in females.",
-      "Glomus tumor is also referred to as chemodectomy or nonchromaffin paraganglion.",
-      "Glomus tumor is a benign tumor, therefore lymph node metastats is not present."
+      "TRAUMA TIC FACIAL NERVE PARALYSIS 1.",
+      "FRACTURES OF TEMPORAL BONE Fractures of temporal bone may be longitudinal, transverse or mixed.",
+      "Facial palsy is seen more often in transverse fractures (50%)."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

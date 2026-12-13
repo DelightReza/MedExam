@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6755",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 80 kg patient brought to casualty in shock. Dopamine needs to be started at 10 μg/ kg / min. A 5 ml vial contains 200mg of dopamine. Two vials are diluted to solution of 250ml with the help of normal saline. Calculate drops per minute required to be administered if 1 ml = 16 drops",
+  "options": [
+    "8",
+    "16",
+    "24",
+    "32"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "5 ml vial : 200 mg 2 vials : 400 mg 2 vials in a solution of 250 ml → Each ml contains : 400mg /250ml = 1.6mg 16 drops: 16 mg 1drop: 0.1 mg. Dose of dopamine need to be started: 10 μg / kg / min Dose of dopamine for 80 kg: 800 μg / min Dose of dopamine for 80 kg: 0.8 mg / min (1drop : 0.1 mg) Drops required per minute : 8 drops.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "5 ml vial : 200 mg 2 vials : 400 mg 2 vials in a solution of 250 ml → Each ml contains : 400mg /250ml = 1.6mg 16 drops: 16 mg 1drop: 0.1 mg.",
+      "Dose of dopamine need to be started: 10 μg / kg / min Dose of dopamine for 80 kg: 800 μg / min Dose of dopamine for 80 kg: 0.8 mg / min (1drop : 0.1 mg) Drops required per minute : 8 drops."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

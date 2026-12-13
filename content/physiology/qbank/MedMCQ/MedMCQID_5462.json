@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5462",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "blood_physiology",
+  "topicName": "Blood Physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which transfusion will result in a transfusion reaction? Assume that the patient has never had a transfusion",
+  "options": [
+    "Type O Rh-negative packed cells to an AB Rh-positive patient",
+    "Type A Rh-positive packed cells to an A Rh-negative patient",
+    "Type AB Rh-positive packed cells to an AB Rh-positive patient",
+    "Type A Rh-positive packed cells to an O Rh-positive Patient"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Type O RBCs are considered to be universal donor blood. Reactions occur between the recipient's antibody and donor antigen as shown in the following table. Donor Donor antigen Recipient Recipient Antibody Reaction O - negative None AB - positive None None A - positive A, Rh A - negative B None AB-positive A,B, Rh AB-positive None None A - positive A, Rh O - positive A, B A (antigen and A (antibody)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood Physiology",
+    "keyPoints": [
+      "Type O RBCs are considered to be universal donor blood.",
+      "Reactions occur between the recipient's antibody and donor antigen as shown in the following table."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

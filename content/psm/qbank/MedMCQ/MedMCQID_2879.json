@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2879",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "While testing a hypolipidemic drug, serum lipid levels were tested both before and after its use. Which test is best suited for the statistical analysis of the result -",
+  "options": [
+    "Paired T test",
+    "Student's test",
+    "Chi squre test",
+    "None of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Paired t-test a Paired T - test : is applied to paired data when each individual gives a pair of observation, such as when observations are made both before and after the play of a factor. e.g. Pulse rate before and after administration of a drug. In the question above serum lipid levels were tested both before and after administering a hypolipidemic drug. A paired t-test therefore is most suitable in this case.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Paired t-test a Paired T - test : is applied to paired data when each individual gives a pair of observation, such as when observations are made both before and after the play of a factor.",
+      "Pulse rate before and after administration of a drug.",
+      "In the question above serum lipid levels were tested both before and after administering a hypolipidemic drug."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

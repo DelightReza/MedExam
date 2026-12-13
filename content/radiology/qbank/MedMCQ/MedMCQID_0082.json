@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0082",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "git_and_hepatobiliary_system",
+  "topicName": "GIT and hepatobiliary system",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "String sign is a radiological feature of -",
+  "stem": "In pancreatic scanning radio-isotope used is",
   "options": [
-    "Crohn's disease",
-    "Ulcerative colitis",
-    "Ileocecal tuberculosis",
-    "Ischemic colitis"
+    "Se75",
+    "Cr51",
+    "I131",
+    "Tc99"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "String sign → Congenital hypertrophic pyloric stenosis, Ileocecal tuberculosis. String sign of Kantor → Crohn's disease String of bead sign → Small bowel obstruction",
+  "explanationSummary": "se75 is used for pancreatic scanning Cr51 is used to label red blood cells for measurement of mass or volume I131 is used for treating hypehyroidism and thyroid cancer I123 and Tc99 are used for thyroid scanning",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "GIT and hepatobiliary system",
     "keyPoints": [
-      "String sign → Congenital hypertrophic pyloric stenosis, Ileocecal tuberculosis.",
-      "String sign of Kantor → Crohn's disease String of bead sign → Small bowel obstruction"
+      "Key answer: Se75"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1686",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following statement is true?",
+  "options": [
+    "The standard error of the mean (SEM) is generally larger than the standard detion (SD).",
+    "The standard error of the mean provides a measure of the spread of observation around the mean",
+    "The mean and standard detion of random sample will generally be different from the mean and standard detion of the population.",
+    "The coefficient of variation is derived from the range."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The mean and standard detion of random sample will generally be different from the mean and standard detion of the population. * The standard error (SE) measures the variability of sample statistic in relation to the true population characteristic (how accurate the sample mean is as an estimate of the population mean.). * The SEM is generally smaller than the standard detion (SD). * The standard detion is the measure of the variability of the observations. * Standard error (SE) = * coefficient of variation = 100",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The mean and standard detion of random sample will generally be different from the mean and standard detion of the population.",
+      "* The standard error (SE) measures the variability of sample statistic in relation to the true population characteristic (how accurate the sample mean is as an estimate of the population mean.).",
+      "* The SEM is generally smaller than the standard detion (SD)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

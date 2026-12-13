@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2114",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the best treatment for the new-onset atrial flutter?",
+  "options": [
+    "Cardioversion",
+    "Procainamide",
+    "Bretylium",
+    "Amiodarone"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Recent-onset atrial flutter: Electrical cardioversion of low-intensity 25-50 J can conve 90% of patients into normal sinus rhythm and is most effective therapy. In atrial flutter usage of class I agents(Procainamide) will lead to the slowing of atrial flutter to a point where 1:1 conduction will occur and hea rate can jump up to 200 bpm leading to hemodynamic compromise. Ibutilide: 1 mg infusion over 60 minutes will work in 50-70% of patients reveing them to normal sinus rhythm. However, it is not given in the choices. Recurrent atrial flutter: Anti-arrhythmic drugs like sotalol, amiodarone can be used but 70% will experience recurrence. In this situation catheter ablation at cavotricuspid isthmus is more effective.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "Recent-onset atrial flutter: Electrical cardioversion of low-intensity 25-50 J can conve 90% of patients into normal sinus rhythm and is most effective therapy.",
+      "Ibutilide: 1 mg infusion over 60 minutes will work in 50-70% of patients reveing them to normal sinus rhythm.",
+      "However, it is not given in the choices."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

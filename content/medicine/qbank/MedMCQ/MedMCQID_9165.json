@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_9165",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In an emphysematous patient with bullous leison which is the best investigation to measure lung volumes?",
+  "options": [
+    "Body plethysmography",
+    "Helium dilution",
+    "Trans diaphragmatic pressure",
+    "DLco"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "RV ,FRC,TLC cannot measured by spirometry. This are measured by using the helium dilution technique/ body plethysmographY. In patients with severe COPD,and with large bullae in paicular,body plethysmography is preferred because the use of helium may underestimate lung volumes. Reference:Davidson's Medicine -22nd edition,page no:675",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "RV ,FRC,TLC cannot measured by spirometry.",
+      "This are measured by using the helium dilution technique/ body plethysmographY.",
+      "In patients with severe COPD,and with large bullae in paicular,body plethysmography is preferred because the use of helium may underestimate lung volumes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

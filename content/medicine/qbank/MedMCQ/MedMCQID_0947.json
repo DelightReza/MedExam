@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0947",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If blood gas analysis reveal pH = 7.52, pCO = 30 ; pO2 = 105. This will be compensated by ?",
+  "options": [
+    "Compensatory respiratory acidosis",
+    "Compensatory respiratory alkalosis",
+    "Compensatory metabolic acidosis",
+    "Compensatory metabolic alkalosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "First step Determine whether it is acidosis or alkalosis Increase in pH suggests alkalosis Second step Look at CO2 or HCO3- to determine the cause Decreased PCO2 suggests respiratory alkalosis Respiratory alkalosis Respiratory alkalosis occurs because CO2 is blown off in excess equation shifts to left and H+ conc. decrease which leads to alkalosis. Now the kidneys compensate for this alkalosis by excreting more HCOO3-. This shifts the equation to right thus H+ conc. decreases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "decrease which leads to alkalosis.",
+      "Now the kidneys compensate for this alkalosis by excreting more HCOO3-.",
+      "This shifts the equation to right thus H+ conc."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

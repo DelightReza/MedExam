@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6233",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about Standard Deviation Curve",
+  "options": [
+    "Mean = Median",
+    "Mean = 2 X Median",
+    "Median = variance",
+    "Standard deviation = 2 variance"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(A) Mean = Median# STANDARD DEVIATION:> The standard deviation is the most frequently used measure of deviation. In simple terms, it is defined as 'Root -Means - Square- Deviation'.> SD is the \"average\" degree to which scores deviate from the mean.> More precisely, you measure how far all your measurements are from the mean, square each one, and add them all up. The result is called the variance.> Take the square root of the variance, and you have the standard deviation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "(A) Mean = Median# STANDARD DEVIATION:> The standard deviation is the most frequently used measure of deviation.",
+      "The result is called the variance.> Take the square root of the variance, and you have the standard deviation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

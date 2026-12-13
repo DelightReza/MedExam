@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0998",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You are about to perform surgery on a patient with an ASA score of 3 (American society of Anaesthesiologists). What does the score of 3 mean?",
+  "options": [
+    "The patient has mild systemic disease, but no limitation of activity",
+    "The patient has severe systemic disease that limits activity but not incapacitating",
+    "The patient is moribund and not expected to survive 24 hours even with operation",
+    "The patient has incapacitating systemic disease which poses a threat to life"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "ASA score: a) Normal healthy - 1 b) Mild systemic disease, but no limitation of activity - 2 c) Severe systemic disease that limits activity but not incapacitating - 3 d) Incapacitating systemic disease which poses a threat to life - 4 e) Moribund and not expected to survive 24 hours even with operation - 5 Ref: Oxford Handbook of Clinical Specialities, Edition 8, Page 618",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Key answer: The patient has severe systemic disease that limits activity but not incapacitating"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

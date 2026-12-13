@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0410",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Body temperature in Fahrenheit is an example of which of the following scales?",
+  "options": [
+    "Nominal",
+    "Ordinal",
+    "Interval",
+    "Ratio"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Metric scale is fuher divided into interval and ratio scales. In an interval scale, there is no absolute zero, such as in body temperature. A temperature of 105? F cannot be interpreted as 5% higher than 100? F. Ref: Medical biostatistics, 1st edition pg: 99",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Metric scale is fuher divided into interval and ratio scales.",
+      "In an interval scale, there is no absolute zero, such as in body temperature.",
+      "F cannot be interpreted as 5% higher than 100?"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

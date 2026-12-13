@@ -2,37 +2,35 @@
   "qid": "MedMCQID_SURGERY_0080",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "aiims_2017",
-  "topicName": "AIIMS 2017",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 10 year old child came to the OPD with pain and mass in right lumbar region with no fever, with right hip flexed. The pain increased on extension and X ray showed spine changes. Most probable diagnosis is:",
+  "stem": "Which of the following scoring system is used for wound infection?",
   "options": [
-    "Psoas abscess",
-    "Pyonephrosis",
-    "Appendicular lump in retrocecal position",
-    "Torsion of Right undescended testis"
+    "ASA score",
+    "SIRS score",
+    "Southampton score",
+    "Glasgow score"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "From the given history: No fever Mass in right lumbar region Spine changes - Pyonephrosis, Appendicular lump in retrocecal position, Torsion of Right undescended testis can be ruled out as these conditions wont present with these clinical features Psoas abscess: Psoas Abscesses: The psoas muscle is another location in which abscesses are encountered. Psoas abscesses may arise from a hematogenous source, by contiguous spread from an intra- abdominal or pelvic process, or by contiguous spread from nearby bony structures (e.g., veebral bodies). Associated osteomyelitis due to spread from bone to muscle or from muscle to bone is common in psoas abscesses. When pott's disease was common, Mycobacterium tuberculosis was a frequent cause of psoas abscess. Currently, either S.",
+  "explanationSummary": "Southampton Wound Grading System Grade/Appearance Subtype/Appearance 0: Normal healing I: Normal healing with mild bruising or erythema la: some bruising lb: Considerable bruising Ic: Mild erythema II: Erythema plus other signs of inflammation IIa: At one point IIb: Around sutures IIc: Along wound IId: Around wound III: Clear or hemoserous discharge IIIa: At one point only (<2 cm) IIIb: Along wound (>2 cm IIIc: Large volume IIId: Prolonged (>3 days) IV: Pus IVa: At one point only (<2 cm) IVb: Along wound (>2 cm)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2017",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Psoas abscesses may arise from a hematogenous source, by contiguous spread from an intra- abdominal or pelvic process, or by contiguous spread from nearby bony structures (e.g., veebral bodies).",
-      "Associated osteomyelitis due to spread from bone to muscle or from muscle to bone is common in psoas abscesses.",
-      "When pott's disease was common, Mycobacterium tuberculosis was a frequent cause of psoas abscess."
+      "Key answer: Southampton score"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

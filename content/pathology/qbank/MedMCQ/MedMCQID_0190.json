@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0190",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "pathology_high_yield",
-  "topicName": "Pathology High-Yield",
+  "topicId": "haematology",
+  "topicName": "Haematology",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Lobar pneumonia is caused predominantly by:",
+  "stem": "Features of histocytosis are all except -",
   "options": [
-    "Klebsiella pneumoniae",
-    "Staphylococcus pyogenes",
-    "Haemophilus influenzae",
-    "Streptococcus pneumoniae"
+    "Antigen processing cells",
+    "CD1a marker present",
+    "CD127 marker",
+    "Osteolytic lesions"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Most cases of lobar pneumonia are caused by S. pneumoniae (reclassification of the pneumococcus). Streptococcal or pneumococcal pneumonia involves one or more lobes and is often seen in alcoholics or debilitated persons.",
+  "explanationSummary": "Answee is option 3,CD127 marker The tumor cells of malignant histiocytosis generally expressed the monocyte markers CD11b, CD11c, CD14, and CD45, especially after induction with phorbol ester. In contrast, the tumor cells of true histiocytic lymphoma exhibited a marker expression very similar to that of Reed-Sternberg cells in Hodgkin's disease. These cells expressed markers CD30, 2H9, and 1A2, but rarely expressed CD11b, CD11c, CD14, or CD45.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pathology High-Yield",
+    "title": "Haematology",
     "keyPoints": [
-      "Most cases of lobar pneumonia are caused by S.",
-      "pneumoniae (reclassification of the pneumococcus).",
-      "Streptococcal or pneumococcal pneumonia involves one or more lobes and is often seen in alcoholics or debilitated persons."
+      "Answee is option 3,CD127 marker The tumor cells of malignant histiocytosis generally expressed the monocyte markers CD11b, CD11c, CD14, and CD45, especially after induction with phorbol ester.",
+      "In contrast, the tumor cells of true histiocytic lymphoma exhibited a marker expression very similar to that of Reed-Sternberg cells in Hodgkin's disease.",
+      "These cells expressed markers CD30, 2H9, and 1A2, but rarely expressed CD11b, CD11c, CD14, or CD45."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

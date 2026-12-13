@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_3994",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Twenty-five children are chosen randomly from a school playground. Their heights are measured in 2 consecutive months. What statistical test could be used to test the hypothesis that their heights are not different in consecutive months?",
+  "options": [
+    "Unpaired t-test",
+    "Paired t-test",
+    "Z-test",
+    "Regression"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Paired Sample T-Test The paired sample t-test, sometimes called the dependent sample t-test, is a statistical procedure used to determine whether the mean difference between two sets of observations is zero. In a paired sample t-test, each subject or entity is measured twice, resulting in pairs of observations. Common applications of the paired sample t-test include case-control studies or repeated-measures designs. Ref :",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "In a paired sample t-test, each subject or entity is measured twice, resulting in pairs of observations.",
+      "Common applications of the paired sample t-test include case-control studies or repeated-measures designs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

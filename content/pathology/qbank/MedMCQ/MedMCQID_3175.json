@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3175",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with microcytic hypochromic anemia. Hb9%, serum iron-20 micro/di, ferritin level-800mg/ ml, transferrin percentage saturation-64. What is possible diagnosis?",
+  "options": [
+    "Atransferrinemia",
+    "Iron deficiency anemia",
+    "DMT 1 mutation",
+    "Hemochromatosis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Atransferrinemia Information provided in the question are :? i) Microcytic hypochromic anemia ift Low serum iron --> Normal (50-170 microgm/dl) iii) High serum ferritin Normal ( 30-400ng/m1) iv) High serum transferrin -4 Normal (30-50%) o In iron deficiency anemia, serum ferritin is low ( in question it is high) and in hemochromatosis, serum iron is increased (in question it is normal). So, option b and d are ruled out. o Now we are left with option a and c, both of which are genetic forms of iron deficiency anemia. Genetic forms of iron deficiency anemia o Iron deficiency anemia is an acquired disease. It is generally associated with low cost diet and bleeding. o Recent advances in iron metabolism led to the recognition of new entitities of iron deficiency anemia in non bleeding and \"high cost diet\" nourished individuals.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Atransferrinemia Information provided in the question are :?",
+      "So, option b and d are ruled out.",
+      "o Now we are left with option a and c, both of which are genetic forms of iron deficiency anemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

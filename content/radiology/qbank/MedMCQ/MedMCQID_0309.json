@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0309",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Regarding CT scan all are true except:",
+  "options": [
+    "50% reduction in kVp reduces 50% radiation dose",
+    "Decrease in mA (milli amperes) decreases radiation dose exposure significantly in pediatric chest",
+    "Quality of the radiation generated depends upon voltage",
+    "Radiation dose exposure is directly related to the time of exposure"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "50% reduction in KVP reduces 50% radiation dose Quantity of exposure is directly propoional to (kVp)2. Thus reducing kVp by 1/2 would reduce the radiation dose to 1/4 . X rays are produced by energy conversion when a fast-moving stream of electrons is suddently decelerated in the target of an x-ray tube. The target of an x-ray tube is usually tungsten or an alloy of tungsten. The exposure dose to the patient depends on Quantity and Quality of the x ray beam. X ray Quantity, also referred to as radiation exposure, refers to the number of photons in the x ray beam. More photons increase the dose to the patient. X ray Quality refers to the energy or penetrating power of the photons in the beam. Several factors affect the quality and quantity of the x ray beam. kVp: The kVp affects both the quantity and the quality of the radiation beam.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "50% reduction in KVP reduces 50% radiation dose Quantity of exposure is directly propoional to (kVp)2.",
+      "Thus reducing kVp by 1/2 would reduce the radiation dose to 1/4 .",
+      "X rays are produced by energy conversion when a fast-moving stream of electrons is suddently decelerated in the target of an x-ray tube."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0964",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Interval between primary and secondary cases ?",
+  "options": [
+    "Latent period",
+    "Communicable period",
+    "Serial interval",
+    "Generation time"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Serial interval Latent period, serial interval and generation time, all are approximate measure of incubation period, i.e., these period can give some idea about incubation period. Latent period The period from disease initiation to disease detection. It is used in non-infectious disease as the equivalent of incubation period in infectious disease. Serial interval The gap time between onset of primary case and secondary case. By collecting information about a whole series of such onset, we get a distribution of secondary cases from which we can guess the incubation period. Generation time Interval between receipt of infecton by host and maximal infectivity of the host. Generation time is roughly equal to the incubation period.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Serial interval Latent period, serial interval and generation time, all are approximate measure of incubation period, i.e., these period can give some idea about incubation period.",
+      "Latent period The period from disease initiation to disease detection.",
+      "It is used in non-infectious disease as the equivalent of incubation period in infectious disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

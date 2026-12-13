@@ -2,32 +2,34 @@
   "qid": "MedMCQID_PATHOLOGY_0003",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Amyloid protein in Hemodialysis associated with amyloidosis is-",
+  "stem": "If the Rb gene phosphorylation is defective, which of the following will happen?",
   "options": [
-    "AA",
-    "A b",
-    "2 microglobulin",
-    "Transthyretin"
+    "Cell cycle will stop at GI phase",
+    "Cell cycle will stop at G2 phase",
+    "The cell cycle will progress and the cell will divide",
+    "There will be no effect on cell cycle as for Rb gene phosphorylation is not needed"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Answer-C. b- 2 microglobulinHemodialysis-associated amyloidosis-Associated disease is Chronic renal failureMajor fibril protein is A",
+  "explanationSummary": "Answer- A. Cell cycle will stop at GI phaseRb is a tumor suppressor gene. It normally arrests cell division at G1-S phase. Phosphorylation of Rb gene allows the cell to divide, hence inhibition of phosphorylation (which is the constitutive scenario for Rb gene) arrests the cell in GI phase.RB (Retinoblastoma) geneLocated on chromosome on 13q14Tumor suppressive pocket protein that binds E2F transcription factors in hypophophorylated stateKey negative regulator of G1/S cell cycle transition . Tumors associated: Retinoblastoma, osteosarcoma, Glioblastoma, small cell carcinoma of lung, CA breast & CA bladderSequence: Go- G1- S- G2 - M",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "b- 2 microglobulinHemodialysis-associated amyloidosis-Associated disease is Chronic renal failureMajor fibril protein is A"
+      "Cell cycle will stop at GI phaseRb is a tumor suppressor gene.",
+      "It normally arrests cell division at G1-S phase.",
+      "Tumors associated: Retinoblastoma, osteosarcoma, Glioblastoma, small cell carcinoma of lung, CA breast & CA bladderSequence: Go- G1- S- G2 - M"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_OBGYN_1515",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "general_obstetrics",
+  "topicName": "General obstetrics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mrs X, G2P1L1 at 26weeks of gestation with monochorionic twin pregnancy has done a routine obstetric scan, which showed oligohydramnios is one fetus and polyhydramnios in other. What do you suspect?",
+  "options": [
+    "Normal repo",
+    "TTTS",
+    "TRAP",
+    "Discordant twins"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Twin-Twin Transfusion Syndrome (TTTS):Blood is transfused from a donor twin to its recipient sibling such that the donor may eventually become anaemic and its growth may be restricted. In contrast, the recipient becomes polycythemic and may develop circulatory overload manifest as hydrops.The donor twin is pale, and its recipient sibling is Plethoric.Diagnosed based on two criteria: (1) presence of a monochorionic diamniotic pregnancy, and (2) hydramnios defined if the largest veical pocket is >8 cm in one twin and oligohydramnios defined if the largest veical pocket is < 2 cm in the other twin.Once identified, TTTS is typically staged by the Quintero staging system:Stage I--discordant amnionic fluid volumes, but urine is still visible sonographically within the bladder of the donor twin.Stage II--criteria of stage I, but urine is not vis…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General obstetrics",
+    "keyPoints": [
+      "Twin-Twin Transfusion Syndrome (TTTS):Blood is transfused from a donor twin to its recipient sibling such that the donor may eventually become anaemic and its growth may be restricted."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

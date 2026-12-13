@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4375",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 25 year old man is paicipating in a clinical study to determine the cardiovascular response to physical exercise. Basal measurements are Respiratory rate:15,Blood pressure: 120/80,Cardiac output: 5L,Hea rate:50/min.What is his stroke volume during resting conditions (in mL/min)?",
+  "options": [
+    "50",
+    "75",
+    "100",
+    "125"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The cardiac output (CO) is equal to the volume of blood ejected from the hea during each systole (i.e., the stroke volume; SV) multiplied by the number of times the hea beats each minute (hea rate; HR). In other words, CO = SV x HR. Therefore, SV = CO/HR, and since CO = 5000 mL/min, and HR = 50/min, SV = 5000/50 = 100 mL. Ref: Mohrman D.E., Heller L.J. (2010). Chapter 1. Overview of the Cardiovascular System. In D.E. Mohrman, L.J. Heller (Eds), Cardiovascular Physiology, 7e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "In other words, CO = SV x HR.",
+      "Therefore, SV = CO/HR, and since CO = 5000 mL/min, and HR = 50/min, SV = 5000/50 = 100 mL.",
+      "Ref: Mohrman D.E., Heller L.J."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

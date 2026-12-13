@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6349",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If the probability of full recovery following polio is 0.3 and the probability of paial recovery is 0.4, then the total probability of full or paial recovery following polio is:",
+  "options": [
+    "0.12",
+    "0.7",
+    "1.2",
+    "0.1"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In case of mutually exclusive events, for example total and paial recovery, the total probability can be calculated by applying the law of addition. i.e. P (full or paial recovery)= P(full recovery)+ P(paial recovery) = 0.4+0.3=0.7 Ref: Medical biostatistics, 1st edition pg: 191",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In case of mutually exclusive events, for example total and paial recovery, the total probability can be calculated by applying the law of addition.",
+      "P (full or paial recovery)= P(full recovery)+ P(paial recovery) = 0.4+0.3=0.7 Ref: Medical biostatistics, 1st edition pg: 191"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

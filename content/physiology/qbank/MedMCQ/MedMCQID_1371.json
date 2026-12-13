@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1371",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "circulation",
+  "topicName": "Circulation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following occur when the blood flows through the capillaries except:",
+  "options": [
+    "Increase in haemotocrit",
+    "Hb curve shift to the left",
+    "Decreased protein content",
+    "Decrease in pH"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Capillaries in tissue have CO2 diffused from cells; it would displace O2 from Hb (Bohr Effect). The curve shifts to right Fluid leaks out of the capillaries. Hence, hematocrit (the ratio of cells to plasma) would increase. However, this is a generalized statement. In some capillary beds (e.g. muscle), hematocrit may become as low as 20%. Reason: red cells at the center have faster velocities. Cell-free poion near the vessel wall is much slower. Mean transit time of the plasma, which moves more uniformly across the wall, is slower. There is some leakage of proteins across the capillary wall. Hence, protein content would be decreased. Acidic metabolites released by the cells would decrease the pH of capillary blood.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Circulation",
+    "keyPoints": [
+      "Capillaries in tissue have CO2 diffused from cells; it would displace O2 from Hb (Bohr Effect).",
+      "The curve shifts to right Fluid leaks out of the capillaries.",
+      "Hence, hematocrit (the ratio of cells to plasma) would increase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

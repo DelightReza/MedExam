@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_0465",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostats",
+  "topicName": "Biostats",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "If we say that here is no significant association between two variable and if truly an association exists. Then it is called:",
+  "options": [
+    "Type I error",
+    "Type II error",
+    "Systematic error",
+    "Random error"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Null hypothesis (H0) there is No significant association In the given question, In reality an association exists, So Null hypothesis is false We say no significant association exists, so we are accepting Null hypothesis Hence its Type II error",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostats",
+    "keyPoints": [
+      "Key answer: Type II error"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

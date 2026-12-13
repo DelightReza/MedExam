@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PSM_5851",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "definition_and_concepts_examples_from_nhps",
+  "topicName": "Definition and Concepts, Examples from NHPs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "True about Kaplan Meier analysis are all except:-",
+  "options": [
+    "It is a type of Survival analysis",
+    "Used as moality indicator",
+    "To see how patient survival is increasing/benefitiing with treatment",
+    "Non-parametric statistic used to estimate the survival function from lifetime data"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Kaplan Meier Analysis:- Kaplan-Meier estimator, also known as the product limit estimator, is a non-parametric statistic used to estimate the survival function from lifetime data. In medical research, it is often used to measure the fraction of patients living for a ceain amount of time after treatment. Done for chronic diseases like cancer at 5 yearly intervals to see how patient's survival is decreasing with/without treatment.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Definition and Concepts, Examples from NHPs",
+    "keyPoints": [
+      "Kaplan Meier Analysis:- Kaplan-Meier estimator, also known as the product limit estimator, is a non-parametric statistic used to estimate the survival function from lifetime data.",
+      "In medical research, it is often used to measure the fraction of patients living for a ceain amount of time after treatment.",
+      "Done for chronic diseases like cancer at 5 yearly intervals to see how patient's survival is decreasing with/without treatment."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

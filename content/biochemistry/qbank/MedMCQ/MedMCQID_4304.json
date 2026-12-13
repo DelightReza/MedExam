@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4304",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "enzymes",
+  "topicName": "Enzymes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "True about reversible non-competitive inhibitors",
+  "options": [
+    "Lower V max",
+    "Lower Km",
+    "Not affected Km",
+    "Not affect V max"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A variety of poisons, such as iodoacetate, heavy metal ions (lead, mercury) and oxidising agents act as irreversible non-competitive inhibitors. There is no competition between substrate and inhibitor. The inhibitor usually binds to a different domain on the enzyme, other than the substrate binding site. Since these inhibitors have nostructural resemblance to the substrate, an increase in the substrate concentration generally does not relieve this inhibition. The inhibitor combines with the enzymes by forming a covalent bond and then the reaction becomes irreversible. The velocity (Vmax) is reduced. But Km value is not changed, because the remaining enzyme molecules have the same affinity for the substrate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Enzymes",
+    "keyPoints": [
+      "A variety of poisons, such as iodoacetate, heavy metal ions (lead, mercury) and oxidising agents act as irreversible non-competitive inhibitors.",
+      "There is no competition between substrate and inhibitor.",
+      "The inhibitor usually binds to a different domain on the enzyme, other than the substrate binding site."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

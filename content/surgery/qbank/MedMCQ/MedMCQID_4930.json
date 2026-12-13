@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_4930",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "heart_pericardium",
+  "topicName": "Heart & Pericardium",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Eight days after undergoing a hysterectomy, a 64-year-old woman complains of chest pain. After 12 hours, the internist orders tests to exclude MI. Which test will most likely support this diagnosis?",
+  "options": [
+    "Serum glutamic oxaloacetic transaminase (SGOT) elevation",
+    "Increased sedimentation rate",
+    "Tc 99m pyrophosphate scintigraphy showing a \"hot spot\"",
+    "Thallium 201 (Tl 201) scintigraphy showing a (\"hot spot"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "99mTc pyrophosphate scintigraphy showing a \"hot spot\". Following injection of 99mTc pyrophosphate, scintigraphy may show a hot spot in the infarcted area. The hot spot is developed as the radiotracer forms a complex with calcium in necrotic tissue. The test should be requested within the first 18 hours following the onset of acute MI. It is not sensitive enough to detect small infarctions. Following 201Tl scintigraphy, a \"cold spot\" occurs because of hypoperfusion. The test is performed where exercise or dipyridamole (Persantine) injection can be given. SGOT levels are elevated in liver disease. The HIDA scan is used to exclude gallbladder disease. Cardiac enzyme levels and ECG findings are useful to establish a diagnosis of MI.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Heart & Pericardium",
+    "keyPoints": [
+      "99mTc pyrophosphate scintigraphy showing a \"hot spot\".",
+      "Following injection of 99mTc pyrophosphate, scintigraphy may show a hot spot in the infarcted area.",
+      "The hot spot is developed as the radiotracer forms a complex with calcium in necrotic tissue."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

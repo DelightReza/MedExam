@@ -2,34 +2,35 @@
   "qid": "MedMCQID_RADIOLOGY_0018",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "In an internal derangement of TMJ fracture, panoramic view has been taken for the patient. To confirm our diagnosis, we may take the help of",
+  "stem": "In intraoral radiograph, patient radiation is decreased by\nall except:",
   "options": [
-    "MRI",
-    "CT scan",
-    "Arthroscopy",
-    "Bone scan"
+    "High speed film",
+    "Intensifying screens",
+    "Lead apron",
+    "Decreasing kVp"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Soft tissues of the joint (articular disk) can be imaged with MRI or Arthrography. MRI produces superb images of the soft tissues in internal derangement of the disk. Arthrography is invasive and has the risk of infection and allergic reaction due to the contrast agent.",
+  "explanationSummary": "Kilovoltage: The optimal operating potential of dental X-ray units is between 60 and 70 kVp (ADA 2012). Although image diagnosis may be improved slightly with increased image contrast (low kVp) images, the patient dose is reduced with higher kVp exposures. Most intraoral machines use 60 to 70 kVp. The availability of constant-potential (fully rectified), high-frequency or direct current (DC) dental X-ray units have made possible the production of radiographs with lower kilovoltage and at reduced levels of radiation. The surface exposure required to produce a comparable radiographic density using a constant-potential unit is approximately 25% less than that of a conventional self-rectified unit operating at the same kilovoltage. At the present time, several manufacturers produce DC units.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Soft tissues of the joint (articular disk) can be imaged with MRI or Arthrography.",
-      "MRI produces superb images of the soft tissues in internal derangement of the disk.",
-      "Arthrography is invasive and has the risk of infection and allergic reaction due to the contrast agent."
+      "Kilovoltage: The optimal operating potential of dental X-ray units is between 60 and 70 kVp (ADA 2012).",
+      "Although image diagnosis may be improved slightly with increased image contrast (low kVp) images, the patient dose is reduced with higher kVp exposures.",
+      "Most intraoral machines use 60 to 70 kVp."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

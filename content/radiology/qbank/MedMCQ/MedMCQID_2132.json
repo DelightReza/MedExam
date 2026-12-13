@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2132",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which MRI sequence is called as Tractography?",
+  "options": [
+    "DWI",
+    "SWI",
+    "DTI",
+    "FLAIR"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Tractography: Is a 3D modelling technique used to visually represent nerve tracts using data collected by Diffusion Tensor Imaging. It uses special techniques of magnetic resonance imaging (MRI) and computer-based diffusion tensor imaging.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "Tractography: Is a 3D modelling technique used to visually represent nerve tracts using data collected by Diffusion Tensor Imaging.",
+      "It uses special techniques of magnetic resonance imaging (MRI) and computer-based diffusion tensor imaging."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

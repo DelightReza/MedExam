@@ -2,33 +2,32 @@
   "qid": "MedMCQID_PHARMACOLOGY_0018",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "aiims_2018",
   "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All of the following drugs require dose reduction in renal failure except?",
+  "stem": "Major determinant of loading dose of a drug is",
   "options": [
-    "Amphotericin B",
-    "Vancomycin",
-    "Gentamicin",
-    "Doxycycline"
+    "Half life",
+    "Clearance",
+    "Volume of distribution",
+    "Bioavailability"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Those drugs which are secreted in bile do not require dose reduction in renal disease. Doxycycline is secreted in bile, so it is safe in renal failure Drugs (commonly asked) safe in renal diseases include: Safe (Cef): Cefoperazone, Ceftriaxone In The: Tigecycline R: Rifampicin E: Erythromycin N: Nafcillin A: Ampicillin L: Lincosamides (Clindamycin) Disease: Doxycycline",
+  "explanationSummary": "LOADING DOSE = Vd * target plasma concentration MAINTENANCE DOSE = Clearance * target plasma concentration",
   "distractorExclusions": [],
   "pearl": {
     "title": "AIIMS 2018",
     "keyPoints": [
-      "Those drugs which are secreted in bile do not require dose reduction in renal disease."
+      "LOADING DOSE = Vd * target plasma concentration MAINTENANCE DOSE = Clearance * target plasma concentration"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3768",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "renal_physiology",
+  "topicName": "Renal physiology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with salicylic acid poisoning has the following aerial blood gas analysis repo: pH= 7.1, pCO2 = 18mmHg, HCO3- = 12 mmol/L. The acid-base disorder here is ________",
+  "options": [
+    "Metabolic acidosis with respiratory alkalosis",
+    "Respiratory acidosis with compensatory metabolic alkalosis",
+    "Metabolic acidosis with uncompensated respiratory alkalosis",
+    "Respiratory acidosis with metabolic alkalosis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The acid-base disorder here is a mixed disorder of metabolic acidosis and respiratory alkalosis. It should not be confused with metabolic acidosis with uncompensated respiratory alkalosis. This can be understand by the following calculation: Step 1: The pH in this patient is 7.1 (pH < 7.35) which indicates acidosis Step 2: HCO3- is 12mmol/L (Normal HCO3- : 22-30 mmol/L). In metabolic acidosis, HCO3- levels decrease. Hence, this is a case of metabolic acidosis. Step 3: As per Winter&;s formula , the expected respiratory compensation in metabolic acidosis can be calculated using, pCO2= (1.5*) + 8 +/- 2 = 26+/- 2 = 24-28 mmHg. The pCO2 in this patient is 18 mmHg, which implies there is an overcompensation of pCO2. This overcompensation can happen only if there is an additional component of respiratory alkalosis contributing to reduce pCO2.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Renal physiology",
+    "keyPoints": [
+      "The acid-base disorder here is a mixed disorder of metabolic acidosis and respiratory alkalosis.",
+      "It should not be confused with metabolic acidosis with uncompensated respiratory alkalosis.",
+      "This can be understand by the following calculation: Step 1: The pH in this patient is 7.1 (pH < 7.35) which indicates acidosis Step 2: HCO3- is 12mmol/L (Normal HCO3- : 22-30 mmol/L)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

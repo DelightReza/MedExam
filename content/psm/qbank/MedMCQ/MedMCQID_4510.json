@@ -1,0 +1,40 @@
+{
+  "qid": "MedMCQID_PSM_4510",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
+  ],
+  "stem": "Number of cases of malaria detected in 10yrs are 100, 160, 190, 250, 300, 300, 320, 320, 550, 380. How to calculate the average number of cases per year-",
+  "options": [
+    "Arithmetic mean",
+    "Geometric mean",
+    "Mode",
+    "Median"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In this question there is no extreme value. When there is no extreme value, arithmetic mean is the most commonly used statistical average. Option 'b' requires specific mention here - Geometric means Geometric mean is a type of average, which indicates the central tendency of a set of number. It is similar to arithmetic mean, except that instead of adding the set of numbers and then dividing the sum by the count of numbers in the set, in geometric mean the numbers are multiplied and then nth root of the resulting product is taken (n is the count of numbers in the set).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In this question there is no extreme value.",
+      "When there is no extreme value, arithmetic mean is the most commonly used statistical average.",
+      "Option 'b' requires specific mention here - Geometric means Geometric mean is a type of average, which indicates the central tendency of a set of number."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

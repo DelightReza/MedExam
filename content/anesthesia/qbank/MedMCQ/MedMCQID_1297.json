@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1297",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "After Hyperventilating for some time holding the breath is dangerous because –",
+  "options": [
+    "Decrease CO2 shift the O2 dissociation curve to the left",
+    "Alkalosis can lead to tetany",
+    "It can lead to CO2 Narcosis",
+    "Due to lack of stimulation by CO2, anoxia can go into dangerous levels"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In our body its not O2, but CO2 that maintains the respiratory drive (though main function of respiration is to maintain adequate oxygen level in the body) Thus its not hypoxia but hypercarbia that is required to inform the brain that respiration is inadequate. If normally a person holds his breath he will soon have decrease O2 level (hypoxia) and increase CO2 level (hypercarbia) Hypercarbia will stimulate the brain and increase the respiratory drive, forcing the person to take breath. Lets see what happens when a person hyperventilates Decreased PaCO2 of blood Normal O2 saturation (despite hyperventilation arterial O2 saturation remains same as blood is almost fully saturated at normal ventilation rate) Lets see what happens when such a person holds his breath.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Key answer: Due to lack of stimulation by CO2, anoxia can go into dangerous levels"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

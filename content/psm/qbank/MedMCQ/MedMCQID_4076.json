@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4076",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The PEFR of a group of 11 year old girls follow a normal distribution with mean 300 1/min and standard deviation 201/min",
+  "options": [
+    "About 5% of girls have PEFR below 260 l/min",
+    "The girls have healthy lungs",
+    "About 95% of the girls have PEFR between 260 and 340 l/min",
+    "All the PEFR must be less than 340 l/min"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In Normal distribution, – Mean ± 1SD (m ± 1σ) covers 68% values – Mean ± 2SD (m ± 2σ) covers 95% values – Mean ± 3SD (m ± 3σ) covers 99% values In the given question, Mean of PEFR (μ) = 300 l/min Standard deviation of PEFR (σ) = 20 l/min Thus, 68% of girls will have PEFR in the range Mean ± 1SD (m ± 1σ) = 300 ± 20 l/min, i.e. between (300 – 20) and (300 + 20) 1/min – 280 – 320 l/min range covers 68% of girls 95% of girls will have PEFR in range Mean ± 2SD (m ± 2σ) = 300 ± 2(20) l/min, i.e. between (300 – 40) and (300 + 40) 1/min – 260 – 340 l/min range covers 95% of girls 99% of girls will have PEFR in range Mean ± 3SD (m ± 3σ) = 300 ± 3(20) l/min, i.e. between (300 – 60) and (300 + 60) 1/min – 240 – 360 l/min range covers 99% of girls Now, 260 – 340 l/min range covers 95% of girls, thus rest 5% of girls are outside this range, i.e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "between (300 – 20) and (300 + 20) 1/min – 280 – 320 l/min range covers 68% of girls 95% of girls will have PEFR in range Mean ± 2SD (m ± 2σ) = 300 ± 2(20) l/min, i.e.",
+      "between (300 – 40) and (300 + 40) 1/min – 260 – 340 l/min range covers 95% of girls 99% of girls will have PEFR in range Mean ± 3SD (m ± 3σ) = 300 ± 3(20) l/min, i.e.",
+      "between (300 – 60) and (300 + 60) 1/min – 240 – 360 l/min range covers 99% of girls Now, 260 – 340 l/min range covers 95% of girls, thus rest 5% of girls are outside this range, i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

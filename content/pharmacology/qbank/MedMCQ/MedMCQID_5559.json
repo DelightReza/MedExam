@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5559",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "sympathetic_system",
+  "topicName": "Sympathetic System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "During your rural posting after the internship, you encounter a patient of acute cardiac failure. Your preferred drug for this condition is dobutamine. However, it is not available there. Which of the following other drugs, or combination of drugs, would be a suitable alternative, giving the pharmacologic equivalent of what you want the dobutamine to do?",
+  "options": [
+    "Dopamine (at a very high dose)",
+    "Ephedrine plus propranolol",
+    "Norepinephrine plus phentolamine",
+    "Methoxamine plus atropine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Dobutamine acts mainly on b1 receptor. Dopamine at very high dose stimulates D1,b1, a1. Ephedrine leads to release of noradrenaline which will stimulate a1,a2 and b1 receptors but propanolol will block b receptor. So net effect of Ephedrine + propranolol would be stimulation of a1,a2 receptors. Noradrenaline stimulates a1,a2 and b1 receptors but phentolamine is an a blocker. So, net effect of this combination would be stimulation of b1 receptor. Methoxamine is a1 agonist and atropine is muscarinic blocker. So , the combination providing same effect as of dobutamine is Noradrenaline + phentolamine.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sympathetic System",
+    "keyPoints": [
+      "Dobutamine acts mainly on b1 receptor.",
+      "Dopamine at very high dose stimulates D1,b1, a1.",
+      "Ephedrine leads to release of noradrenaline which will stimulate a1,a2 and b1 receptors but propanolol will block b receptor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

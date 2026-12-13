@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3283",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": ". 5' TTACGTAC-3' after transcription what will be the RNA:",
+  "options": [
+    "5-TTACGTAC-3'",
+    "3'- TTACGTAC-5'",
+    "5' CATGCATT-3",
+    "5'- GUACGUAA-3'"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "D i.e. 5'- GUACGUAA-3'The template strand (5'-TTACGTAC-3') is read in 3'-5' direction and RNA product after transcription has sequence that is complementary to the sequence of template strand but Thymine (T) is replaced by Uracil (U) in RNA.The coding strand of DNA is complementry to its template strand. So it matches the RNA transcript except that T is replaced by U. The information is read in 5'-->3' direction. So",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "So it matches the RNA transcript except that T is replaced by U.",
+      "The information is read in 5'-->3' direction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

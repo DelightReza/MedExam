@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2023",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following non ionizing radiations used in thermography?",
+  "options": [
+    "Visible light",
+    "Microwaves",
+    "Infrared",
+    "Radio waves"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Infrared thermography is the process of using a thermal imager to detect infrared radiation (heat) that is emitted by an object. Thermography detects the radiant heat of the body by using infrared rays. Breast cancers have higher blood flow to the mitotically active tumor cells and hence will have a difference in temperature than surrounding normal breast which can be detected using thermography.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "Infrared thermography is the process of using a thermal imager to detect infrared radiation (heat) that is emitted by an object.",
+      "Thermography detects the radiant heat of the body by using infrared rays.",
+      "Breast cancers have higher blood flow to the mitotically active tumor cells and hence will have a difference in temperature than surrounding normal breast which can be detected using thermography."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

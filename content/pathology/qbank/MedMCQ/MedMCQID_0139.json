@@ -2,37 +2,37 @@
   "qid": "MedMCQID_PATHOLOGY_0139",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "central_nervous_system",
-  "topicName": "Central Nervous System",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 1-year-old boy presents with a delay in motor development. Progressive muscle weakness and blindness ensue, and the patient dies within a year. The brain at autopsy shows swollen neurons that contain numerous lysosomes filled with lipid. Which of the following is the most likely diagnosis?",
+  "stem": "Bone marrow finding in myelofibrosis-",
   "options": [
-    "AL amyloidosis",
-    "Hurler syndrome",
-    "Phenylketonuria",
-    "Tay-Sachs disease"
+    "Dry tap (hypocellular)",
+    "Megaloblastic cells",
+    "Microcytic cells",
+    "Thrombocytosis"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Tay-Sachs disease is a lethal, autosomal recessive disorder caused by an inborn deficiency of hexosaminidase A, which permits the accumulation of ganglioside GM1 in CNS neurons. The disease is fatal in infancy and early childhood. Retinal involvement increases macular transparency and is responsible for a cherry-red spot in the macula. On histologic examination, lipid droplets are seen in the cytoplasm of distended nerve cells of the CNS and peripheral nervous system. Electron microscopy reveals the lipid within lysosomes in the form of whorled \"myelin figures.\" Swollen neurons that exhibit marked vacuolization of the perikaryon and contain lysosomes filled with lipid can also occur in other lipid-storage diseases (e.g., Gaucher disease, Niemann-Pick disease).",
+  "explanationSummary": "Dry tap is usually defined as a \"failure to obtain bone marrow on attempted marrow aspiration\". The diagnosis and management of many haematological diseases depends on examination of the bone marrow, which involves two separate specimens i.e. a cytologic and a histologic preparation.Bone marrow examination refers to the pathologic analysis of samples of bone marrow obtained by bone marrow biopsy (often called a trephine biopsy) and bone marrow aspiration. Bone marrow examination is used in the diagnosis of a number of conditions, including leukemia, multiple myeloma, lymphoma, anemia, and pancytopenia. The bone marrow produces the cellular elements of the blood, including platelets, red blood cells and white blood cells.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Central Nervous System",
+    "title": "General pathology",
     "keyPoints": [
-      "Tay-Sachs disease is a lethal, autosomal recessive disorder caused by an inborn deficiency of hexosaminidase A, which permits the accumulation of ganglioside GM1 in CNS neurons.",
-      "The disease is fatal in infancy and early childhood.",
-      "Retinal involvement increases macular transparency and is responsible for a cherry-red spot in the macula."
+      "Dry tap is usually defined as a \"failure to obtain bone marrow on attempted marrow aspiration\".",
+      "The diagnosis and management of many haematological diseases depends on examination of the bone marrow, which involves two separate specimens i.e.",
+      "Bone marrow examination is used in the diagnosis of a number of conditions, including leukemia, multiple myeloma, lymphoma, anemia, and pancytopenia."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

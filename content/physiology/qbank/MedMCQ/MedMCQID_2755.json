@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2755",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "cardiac_output",
+  "topicName": "Cardiac Output",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 25-year old athlete has an ejection fraction of 0.50 and an end-systolic volume of 50 mL. What is his end-diastolic volume?",
+  "options": [
+    "75 mL",
+    "100 mL",
+    "125 mL",
+    "150 mL"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ejection fraction = X 100 EDV - SV = ESV (end-systolic volume) If ejection fraction is 0.5 or 50%, it means 50% of the EDV is pumped out as stroke volume; and remaining 50% is left behind as end-systolic volume (ESV). ESV given is 50 mL; so EDV would be 100 mL.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardiac Output",
+    "keyPoints": [
+      "ESV given is 50 mL; so EDV would be 100 mL."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

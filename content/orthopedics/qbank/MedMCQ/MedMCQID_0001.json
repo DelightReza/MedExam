@@ -2,36 +2,39 @@
   "qid": "MedMCQID_ORTHOPEDICS_0001",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 2013,
   "subjectId": "orthopedics",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
-  "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "topicId": "pelvis_injuries",
+  "topicName": "Pelvis & Injuries",
+  "repeatTags": [
+    "NEET PG 2013"
+  ],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "A 55 yr old patient presented to the opd with complaint of pain in back. On examination his limbs seemed to be bent with overlying warm and thick skin. Patient also complain of decreased hearing over a few days. On biochemical analysis his serum ALP was raised. X-ray obtained showed the following features. Most probable diagnosis?",
+  "stem": "Most common complication of intertrochanteric fracture femur is:(NEET 2013; WB 1999; AI 1998, 1988; DELHI 1997)",
   "options": [
-    "Osteoporosis",
-    "Osteopetrosis",
-    "Pagets disease",
-    "Renal osteodystrophy"
+    "Malunion",
+    "Non-union",
+    "Osteoarthritis",
+    "Nerve injury"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Given scenario suggests diagnosis of Paget's disease. Image shows- a) Ivory veebra, b) Picture frame veebra Osteoporosis- Cod fish veebra Osteopetrosis- bone within a bone appearance Renal osteodystrophy- Rugger jersey spine",
+  "explanationSummary": "(a) Malunion- Most common complications of intracapsular fracture -AVN followed by non-union.- Most common complication of extracapsular fracture - Malunion.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "Pelvis & Injuries",
     "keyPoints": [
-      "Given scenario suggests diagnosis of Paget's disease.",
-      "Image shows- a) Ivory veebra, b) Picture frame veebra Osteoporosis- Cod fish veebra Osteopetrosis- bone within a bone appearance Renal osteodystrophy- Rugger jersey spine"
+      "(a) Malunion- Most common complications of intracapsular fracture -AVN followed by non-union.- Most common complication of extracapsular fracture - Malunion."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

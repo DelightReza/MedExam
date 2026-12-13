@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7605",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Prolongation of QRS complex in ECG represents:",
+  "options": [
+    "Acute cor pulmonale",
+    "Chronic cor pulmonale",
+    "Left ventricular hypertrophy",
+    "Bundle branch block"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Intrinsic impairment of conduction in either the right or the left bundle system (intraventricular conduction disturbances) leads to prolongation of the QRS interval. With complete bundle branch blocks, the QRS interval is >120 ms in duration. With incomplete blocks, the QRS interval is between 100 and 120 ms.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Intrinsic impairment of conduction in either the right or the left bundle system (intraventricular conduction disturbances) leads to prolongation of the QRS interval.",
+      "With complete bundle branch blocks, the QRS interval is >120 ms in duration.",
+      "With incomplete blocks, the QRS interval is between 100 and 120 ms."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

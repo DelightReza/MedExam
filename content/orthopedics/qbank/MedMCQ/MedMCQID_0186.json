@@ -2,35 +2,36 @@
   "qid": "MedMCQID_ORTHOPEDICS_0186",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "hand_injuries",
-  "topicName": "Hand Injuries",
+  "topicId": "giant_cell_tumor_gct_or_osteoclastoma",
+  "topicName": "Giant Cell Tumor (GCT) or Osteoclastoma",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which of the following is true regarding mallet finger?",
+  "stem": "The differential diagnosis of lesion, histologically resembling giant cell tumour in the small bones of the hands or feet, includes all of the following except:",
   "options": [
-    "Also known as Badminton finger",
-    "Rupture of extensor tendon",
-    "Contraction deformity of flexor tendon",
-    "Treatment is Open reduction and internal fixation"
+    "Aneursymal bone cyst",
+    "Fibrosarcoma",
+    "Osteosarcoma",
+    "Hyperparathyroidism"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Rupture of extensor tendon * Mallet finger Has been explained in previous sessions",
+  "explanationSummary": "Fibrosarcoma Histological differential diagnosis of Giant cell tumorGiant cell reparative granuloma (a benign reactive condition)Brown tumor of hyperparathyroidism Non-ossifying fibroma Benign fibrous histiocytoma Aneurysmal bone cyst Osteosarcoma with prominent giant cells.Metastatic ca with giant cells.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Hand Injuries",
+    "title": "Giant Cell Tumor (GCT) or Osteoclastoma",
     "keyPoints": [
-      "Rupture of extensor tendon * Mallet finger Has been explained in previous sessions"
+      "Key answer: Fibrosarcoma"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

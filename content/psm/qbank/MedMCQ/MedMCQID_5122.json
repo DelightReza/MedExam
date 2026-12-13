@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_5122",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Outliers have the most marked effect on which of the following?",
+  "options": [
+    "Mean",
+    "Mode",
+    "Median",
+    "Range"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The mean is vitiated due to presence of outliers. Outliers are unusually high or unusually low values that do not go with other values. Ref: Medical biostatistics, 1st edition pg: 115",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The mean is vitiated due to presence of outliers.",
+      "Outliers are unusually high or unusually low values that do not go with other values.",
+      "Ref: Medical biostatistics, 1st edition pg: 115"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

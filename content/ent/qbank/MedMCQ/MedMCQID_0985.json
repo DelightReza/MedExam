@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ENT_0985",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ent",
+  "topicId": "ear",
+  "topicName": "Ear",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is placed inside the ear during surgery for cochlear implant",
+  "options": [
+    "Microphone",
+    "Speech processor",
+    "Transmitting coil",
+    "Receiver stimulator"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Principles of cochlear implants The electrical impulses are sent from the processor to the transmitting coil which in turn sends the signal to the surgically implanted receiver/stimulator radiofrequency. The receiver/stimulator decodes the signal and transmits it to the electrode array. Current day implants are multichannel processors with the electrode having a linear array of electrode contacts used to deliver multiple channels of current to different places along the basilar membrane. The electrode array which has been placed in the scala tympani of the cochlea stimulates the spiral ganglion cells. The auditory nerve is thus stimulated and sends these electrical pulses to the brain which are finally interpreted as sound. Ref : Dhingra 7e pg 139.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ear",
+    "keyPoints": [
+      "The receiver/stimulator decodes the signal and transmits it to the electrode array.",
+      "The electrode array which has been placed in the scala tympani of the cochlea stimulates the spiral ganglion cells.",
+      "The auditory nerve is thus stimulated and sends these electrical pulses to the brain which are finally interpreted as sound."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

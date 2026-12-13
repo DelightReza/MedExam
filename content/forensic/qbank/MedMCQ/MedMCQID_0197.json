@@ -2,33 +2,35 @@
   "qid": "MedMCQID_FORENSIC_0197",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
-  "topicId": "toxicology_1",
-  "topicName": "Toxicology - 1",
+  "topicId": "death_and_postmortem_changes",
+  "topicName": "Death and postmortem changes",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The toxic substance responsible for floppy baby syndrome is",
+  "stem": "following are decomposition changes except",
   "options": [
-    "Lithium",
-    "Cadmium",
-    "Antimony",
-    "Barium"
+    "Discoloration",
+    "Discharge",
+    "Degloving",
+    "Dilatation"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "It is seen in newborn babies breastfed by lithium-ingesting mothers due to disruption of afferent inputs from stretch receptors. Manifesting as hypotonicity, lethargy, and cyanosis (floppy baby syndrome).",
+  "explanationSummary": "Decomposition changes Discoloration: greenish discoloration of right iliac fossa due to sulphmethemoglobin, marbling, discoloration under surface of liver, staining of aoa, blackish discoloration of skin is due to formation of ferric sulphide. Distension: abdomen, breasts, penis, scrotum, face bloated, eyes budget out from sockets, gas rigidity, crepitus felt on soft tissues due to gas formation. Discharge: purging, fecal discharge, postmoem delivery of fetus. Detachment: peeling of skin, loosening of tissues, hair. Degloving: of hands and feet. Degradation: anatomy integrity of tissues and organs will be lost, softening. Dissolution: liquefaction of tissue and organs. Ref: FORENSIC MEDICINE AND TOXICOLOGY Dr PC IGNATIUS THIRD EDITION PAGE 33",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Toxicology - 1",
+    "title": "Death and postmortem changes",
     "keyPoints": [
-      "It is seen in newborn babies breastfed by lithium-ingesting mothers due to disruption of afferent inputs from stretch receptors.",
-      "Manifesting as hypotonicity, lethargy, and cyanosis (floppy baby syndrome)."
+      "Distension: abdomen, breasts, penis, scrotum, face bloated, eyes budget out from sockets, gas rigidity, crepitus felt on soft tissues due to gas formation.",
+      "Discharge: purging, fecal discharge, postmoem delivery of fetus.",
+      "Detachment: peeling of skin, loosening of tissues, hair."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

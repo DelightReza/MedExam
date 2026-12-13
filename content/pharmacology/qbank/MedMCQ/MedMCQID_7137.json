@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7137",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "general_pharmacology",
+  "topicName": "General Pharmacology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Loading of dose of a drug primarily depends on:",
+  "options": [
+    "Volume of distribution",
+    "Clearance",
+    "Rate of administration",
+    "Half life"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Volume of distributionLoading dose is dependent on volume of distribution; whereas maintenance dose depends on the clearance.Loading doseMaintenance dose* It is the initial high dose which is given to achieve the desired plasma concentration after saturating (loading) the tissue binding sites.* Just enough drug is given in each dose to replace the drug eliminated* When time to reach steady state is long, as it is for drugs with long half-lives, it is desirable to give a loading dose that promptly raises the concentration of drug in plasma * LD=Vdx Desired plasma concentration (mg/L)* MD = Clearance x Desired plasma concentration (mg/L)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Pharmacology",
+    "keyPoints": [
+      "Key answer: Volume of distribution"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

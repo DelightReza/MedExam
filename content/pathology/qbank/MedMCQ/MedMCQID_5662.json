@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5662",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "immunity",
+  "topicName": "Immunity",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 14-month-old child has had multiple infections since birth, including pneumonia with Pseudomonas aeruginosa, adenovirus, and Aspergillus fumigatus; diarrhea with Isospora belli; otitis media with Haemophilus influenzae; and urinary tract infection with Candida albicans. Laboratory studies show hemoglobin, 13.2 g/dL; hematocrit, 39.7%; platelet count, 239,100/mm3; and WBC count, 3450/mm3 with 85% segmented neutrophils, 6% bands, 2% lymphocytes, and 7% monocytes. Serum immunoglobulin levels are IgG, 118 mg/dL; IgM, 14 mg/dL; and IgA, 23 mg/dL. The child dies of pneumonia. At autopsy, a hypoplastic thymus, small lymph nodes that lack germinal centers, and scant gut- associated lymphoid tissue are seen. Which of the following is the most likely cause of this disease?",
+  "options": [
+    "Abnormal CD40 ligand",
+    "Adenosine deaminase deficiency",
+    "BTK gene mutation",
+    "Chromosome 22q11 deletion"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Severe combined immunodeficiency (SCID) can be treated with allogeneic bone marrow transplantation. The transplanted stem cells in the bone marrow give rise to normal T and B cells. Half of SCID cases are caused by an X-linked mutation in the common g chain for cytokine receptors, and the rest are due to autosomal recessive mutations in the gene encoding for adenosine deaminase, which leads to accumulation of metabolites toxic to lymphocytes. An abnormal CD40 ligand interaction with CD40 leads to lack of isotype switching in patients with hyper-IgM syndrome. The BTK gene product is required for differentiation of pro-B cells and pre-B cells, and a mutation leads to agammaglobulinemia. The 22q11 deletion is seen in infants with DiGeorge anomaly and results in lack of T cell development.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Immunity",
+    "keyPoints": [
+      "Severe combined immunodeficiency (SCID) can be treated with allogeneic bone marrow transplantation.",
+      "The transplanted stem cells in the bone marrow give rise to normal T and B cells.",
+      "An abnormal CD40 ligand interaction with CD40 leads to lack of isotype switching in patients with hyper-IgM syndrome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5227",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A cardiologist asks for measurement of electromechanical systole (QS2) and left ventricular ejection time (LVET), and pre-ejection period (PEP). The cardiologist is informed by the technician that the carotid transducer is not functioning. Which of the following readings could not be obtained",
+  "options": [
+    "QS2",
+    "QS2 and LVET",
+    "QS2 and PEP",
+    "LVET and PEP"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Electromechanical systole (QS2)- Time interval between the beginning of Q wave and beginning of the second heart sound. It requires ECG and phonocardiogram. Left ventricular ejection time (LVET)- Interval between the beginning of carotid pressure to the dicrotic notch. Requires carotid pulse tracing. Pre-ejection systole (PEP)- Difference between QS2 and LVET.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Electromechanical systole (QS2)- Time interval between the beginning of Q wave and beginning of the second heart sound.",
+      "It requires ECG and phonocardiogram.",
+      "Left ventricular ejection time (LVET)- Interval between the beginning of carotid pressure to the dicrotic notch."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

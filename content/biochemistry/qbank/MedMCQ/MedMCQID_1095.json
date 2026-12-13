@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1095",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are true regarding G protein Except?",
+  "options": [
+    "It have a trimeric structure",
+    "It is activated by GTP binding",
+    "Alpha subunit has GTPase activity",
+    "Active conformation has all three subunits"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "G Protein have trimeric structure with alpha,beta and gamma subunits.But activated form has only GTP bound alpha subunit-GTP-alpha. The action is terminated when the GTPase activity of alpha subunit hydrolyses GTP to GDP.ADP ribosylation of alpha subunit leads to inhibition of GTPase activity. Ref:Murray R.K. (2011). Chapter 46. Intracellular Traffic & Soing of Proteins. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "G Protein have trimeric structure with alpha,beta and gamma subunits.But activated form has only GTP bound alpha subunit-GTP-alpha.",
+      "The action is terminated when the GTPase activity of alpha subunit hydrolyses GTP to GDP.ADP ribosylation of alpha subunit leads to inhibition of GTPase activity.",
+      "Intracellular Traffic & Soing of Proteins."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_2041",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "nuclear_medicine",
+  "topicName": "Nuclear medicine",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which is used for calculation of ejection fraction?",
+  "options": [
+    "MUGA",
+    "SPECT using thallium 201",
+    "PET myocardial perfusion imaging",
+    "Sestamibi scan with pharmacological stress"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Nuclear Imaging of hea: MUGA scan (Multi-gated acquisition scan): Tc 99m labeled RBC is used Evaluate ventricular function / ejection fraction- Cardiac ventriculography (but most accurate investigation for ventricular function is -MRI) Tc99m labeled RBC is very sensitive investigation for detecting minimal lower GIT bleeding (as low as 0.1 ml per minute) PET scanning in hea: - N-13 ammonia PET = very sensitive for myocardial perfusion -18 FDG-PET = Myocardial bility If N-13 ammonia PET (-) & 18 FDG PET (-) - Suggestive of scar tissue If N-13 ammonia PET (-) & 18 FDG PET (+) - Hibernating myocardium Note: C-11 methionine PET is better than 18 FDG PET - for brain tumors",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nuclear medicine",
+    "keyPoints": [
+      "Key answer: MUGA"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

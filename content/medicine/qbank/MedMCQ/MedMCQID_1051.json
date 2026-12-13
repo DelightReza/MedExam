@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_1051",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Bacteria aquires restriction endonuclease by horizontal transfer. The result would be",
+  "options": [
+    "Bacteria can undergo mutation",
+    "Bacteria causes death of host DNA",
+    "Bacteria cannot survive because it lacks DNA methylase that protects the host DNA",
+    "It helps in DNA proof reading in bacteria"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "C i.e. Bacteria cannot survive because it lacks DNA methylase that protects the host DNA Any bacteria is protected against its own restriction endonuclease (RE) by a companion enzyme site specific DNA methylase which methylates the restriction sites recognized by that paicular REQ. In other wors, every bacteria has its own pair of RE & site specific DNA methylase - So if any bacteria aquires new/ different RE by horizontal transfer (i.e. from other bacteria) this restriction enzyme will cleave (lyse) the bacterial DNA and kill bacteriaQ because the restriction sites for this RE are not methylated & protected.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "In other wors, every bacteria has its own pair of RE & site specific DNA methylase - So if any bacteria aquires new/ different RE by horizontal transfer (i.e.",
+      "from other bacteria) this restriction enzyme will cleave (lyse) the bacterial DNA and kill bacteriaQ because the restriction sites for this RE are not methylated & protected."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

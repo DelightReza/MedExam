@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2015",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycolysis",
+  "topicName": "Glycolysis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Post prandial utilization of glucose is done by which enzyme:",
+  "options": [
+    "Fructokinase",
+    "Glucokinase",
+    "Hexokinase",
+    "All of above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Post prandial (fed state) utilization of glucose, it is done by Glucokinase enzyme. In other words, The main enzyme which works on glucose after a meal is glucokinase as glucose is present in abundance under this condition. Hexokinase due to its low Km and High affinity for glucose can work even if glucose concentration are low such as fasting condition. But glucokinase cannot work in fasting due to high Km for glucose. Hexokinase Glucokinase Phosphorylates all hexoses Phospharylates only glucose Present in all cells Present in liver and pancreas (GLUT-2) High affinity Low affinity less required more required active in fasting state active in fed state low km high km low Vmax high Vmax Feedback inhibition by glucose-6-phosphate Induced by Insulin",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycolysis",
+    "keyPoints": [
+      "Post prandial (fed state) utilization of glucose, it is done by Glucokinase enzyme.",
+      "In other words, The main enzyme which works on glucose after a meal is glucokinase as glucose is present in abundance under this condition.",
+      "Hexokinase due to its low Km and High affinity for glucose can work even if glucose concentration are low such as fasting condition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

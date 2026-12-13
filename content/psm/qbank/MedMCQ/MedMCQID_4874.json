@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4874",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Total cholesterol level = a+b (calorie intake) + c (physical activity) + d (body mass index); is an example of :",
+  "options": [
+    "Simple linear regression",
+    "Simple curvilinear regression",
+    "Multiple linear regression",
+    "Multiple logistic regression"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The total cholesterol level in the given question is shown to depend on several (multiple) independent variables viz. calorie intake, physical activity and body mass index. It is thus an example of multiple regression. Also the relationship depicted in the equation is not logarithmic (log) but linear and hence multiple linear regression is the answer here. Ref: High Yield Biostatistics By Anthony Glaser, Page 49",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The total cholesterol level in the given question is shown to depend on several (multiple) independent variables viz.",
+      "calorie intake, physical activity and body mass index.",
+      "It is thus an example of multiple regression."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

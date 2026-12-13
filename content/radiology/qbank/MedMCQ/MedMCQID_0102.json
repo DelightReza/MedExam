@@ -2,7 +2,7 @@
   "qid": "MedMCQID_RADIOLOGY_0102",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "radiology_high_yield",
   "topicName": "Radiology High-Yield",
@@ -11,23 +11,26 @@
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Looser's zones is seen in – a) Osteoporosis b) Hyperparathyrodismc) Osteomalacia d) Renal osteodystrophye) Paget's disease",
+  "stem": "Coffee bean sign is a radiologic finding in which of the following abdominal condition?",
   "options": [
-    "bcde",
-    "abd",
-    "abcd",
-    "acde"
+    "Ileocaecal TB",
+    "Sigmoid volvulus",
+    "Ulcerative colitis",
+    "Crohn's disease"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Looser's zone or pseudofracture is pathognomonic for osteomalacia, However, it may occur rarely also in Paget's disease, Fibrous dysplasia, Hyperparathyroidism, Renal osteodystrophy, Hyperphosphatasia, and osteogenesis imperfecta.",
+  "explanationSummary": "Volvulus refers to torsion of the bowel. It most commonly occurs in the sigmoid colon or caecum of constipated elderly adults who have redundant loops of colon on a long mesentery and are therefore at risk of the colon twisting around its mesenteric axis. Coffee bean sign is a radiologic feature of sigmoid volvulus which occur when two grossly distended loops of bowel are closely apposed their compressed medial walls forms a central cleft resembling o coffee bean. Other abdominal X ray features of volvulus are: Grossly distended inveed U shaped loop of sigmoid colon extending from the pelvis to the diaphragm with a curved inner colonic wall. RUQ pointing loop suggests sigmoid volvulus and LUQ pointing loop suggests cecal volvulus. Loss of haustral folds due to distention. Ref: Radiology at a Glance By Rajat Chowdhury, page 43.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Radiology High-Yield",
     "keyPoints": [
-      "Key answer: bcde"
+      "Volvulus refers to torsion of the bowel.",
+      "Other abdominal X ray features of volvulus are: Grossly distended inveed U shaped loop of sigmoid colon extending from the pelvis to the diaphragm with a curved inner colonic wall.",
+      "RUQ pointing loop suggests sigmoid volvulus and LUQ pointing loop suggests cecal volvulus."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

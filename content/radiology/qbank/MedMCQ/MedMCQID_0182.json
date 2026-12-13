@@ -2,38 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0182",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#InvestigationOfChoice"
+    "#MedMCQA"
   ],
-  "stem": "What is least useful as diagnostic procedure in case of acute haemetemesis",
+  "stem": "A 53-year-old female nonsmoker is being evaluated with symptoms of progressive shoness of breath. She has a past history of trauma to the right side of the chest. There is no history of asthma, sputum production, or recent chest pain. CXR is shown in,The likely diagnosis is",
   "options": [
-    "Barium meal",
-    "Endoscopy",
-    "Gastric content aspiration",
-    "Angiography"
+    "Calcified cyst",
+    "Organized hemothorax",
+    "Blastomycosis",
+    "Asbestosis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "C i.e. Gastric content aspiration - Patient is already having frank haematemesis (upper GI bleed coming through mouth). So there is no diagnostic role of gastric aspiration. It may be of some value, when there is doubt of upper GI bleed. Endoscopy is the investigation of choice for upper GI bleedQ. Endoscopy is helpful in dx of Oesophagitis, gastritis, ulcer, reflux, carcinoma, varicose veins. Barium meal is helpful in diagnosing ulcer & gastritis. Angiography tells about bleeding vessel.",
+  "explanationSummary": "There is a large, well-demarcated, calcified pleural-based opacity abutting the lateral chest occupying two-thirds of the left hemithorax. It has a rounded, intensely calcified inferior and medial border and thus suggests a pleural origin. The shadow is most consistent with a large, old organized hemothorax. The calcified and organized pleuralbased opacity is consistent with an old hemothorax secondary to previous trauma. The pulmonary functions in this case would show restrictive limitation due to fibrosis of the pleural space and decreased lung compliance.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Respiratory system",
     "keyPoints": [
-      "Gastric content aspiration - Patient is already having frank haematemesis (upper GI bleed coming through mouth).",
-      "So there is no diagnostic role of gastric aspiration.",
-      "It may be of some value, when there is doubt of upper GI bleed."
+      "There is a large, well-demarcated, calcified pleural-based opacity abutting the lateral chest occupying two-thirds of the left hemithorax.",
+      "It has a rounded, intensely calcified inferior and medial border and thus suggests a pleural origin.",
+      "The shadow is most consistent with a large, old organized hemothorax."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

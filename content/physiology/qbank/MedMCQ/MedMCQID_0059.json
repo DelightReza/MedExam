@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0059",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "physiology_high_yield",
-  "topicName": "Physiology High-Yield",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "What is the rise of blood flow if the radius of blood vessels is increased by 50%?",
+  "stem": "Baroreceptor is which type of feedback?",
   "options": [
-    "5 times",
-    "10 times",
-    "20 times",
-    "100 times"
+    "Negative feedback",
+    "Positive feedback",
+    "Both negative and positive",
+    "Feed forward control"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "5 times. Poiseuille's law:* Also referred as \"Hagen-Poiseuille law\".* Poiseuille's equation states, - Q = P1 - P2 * { (P r4) / (8 e L)} - Q - Flow rate - (P1 - P2) - Pressure difference across vessel (provided P1 > P2). - e - Blood viscosity. - r - Radius. - L - Tube length.* If parameter values remain constant, - Blood flow is directly propoional to 4th power of radius.* Resistance of vessel to blood flow can be calculated by combining Ohm's law with Poiseuille's equation. - By substituting values of Q from Poiseuille's law in Ohm's law. - Implying, resistance is mainly affected by, 1. Blood vessel radius, 2. Vasodilatation/vasoconstriction.* Thus ultimately, if parameter values remain constant, - Resistance to blood flow is inversely propoional to the 4th power of radius.",
+  "explanationSummary": "Feedforward mechanism comes into action even before the change has occurred In feedback mechanisms, change occurs in controlled variable & the change is fedback to controller & the controller then takes the action. In negative feedback, the controller does the opposite, the change is negated or error is minimized. In positive feedback mechanism, controller does the same in direction of error & error is amplified. If the BP is increased, baroreceptor acts in a way as to decrease it or vice- versa. Increased pressure in blood vessels containing baroreceptor causes increased impulse firing. Baroreceptor signal enters the nucleus tractus solitarius, inhibit the vasoconstrictor center of the medulla, excite the vagal center.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Physiology High-Yield",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "- By substituting values of Q from Poiseuille's law in Ohm's law.",
-      "- Implying, resistance is mainly affected by, 1.",
-      "Vasodilatation/vasoconstriction.* Thus ultimately, if parameter values remain constant, - Resistance to blood flow is inversely propoional to the 4th power of radius."
+      "In negative feedback, the controller does the opposite, the change is negated or error is minimized.",
+      "In positive feedback mechanism, controller does the same in direction of error & error is amplified.",
+      "If the BP is increased, baroreceptor acts in a way as to decrease it or vice- versa."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

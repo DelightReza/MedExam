@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_1817",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A QRS duration between 100 and 120 milliseconds suggests all of the following, Except:",
+  "options": [
+    "Normal",
+    "Left anterior Fascicular Block",
+    "Left posterior Fascicular Block",
+    "Left Bundle Branch Block"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is D (Left Bundle Branch Block) Left Bundle Branch block is typically associated with a QRS duration greater than 120 milli seconds. Paial Blocks (Fascicular or hemiblocks) in the left bundle system (left anterior or posterior fascicular blocks) generally do not prolong the QRS duration substantially and QRS duration typically remains less than 120 milliseconds.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is D (Left Bundle Branch Block) Left Bundle Branch block is typically associated with a QRS duration greater than 120 milli seconds."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

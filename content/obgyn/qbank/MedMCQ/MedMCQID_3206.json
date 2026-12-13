@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OBGYN_3206",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "medical_illness_complicating_pregnancy",
+  "topicName": "Medical Illness Complicating Pregnancy",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient has a history of previous sudden full term IUFD (unknown cause), now presents with itching at 9th month of pregnancy, with bilirubin of 3 mg/dL, mildly raised AST. A diagnosis of IHCP was made. Management is ?",
+  "options": [
+    "Elective LSCS at 36 weeks",
+    "Ursodeoxycholic acid + Induction at 38 weeks with strict intrapaum fetal monitoring",
+    "Symptomatic management and terminate at 40+ weeks",
+    "FFP transfusion"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "IHCP is a recurrent condition. The previous IUFD could have been due to IHCP in previous pregnancy. This condition presents mostly in third trimester. IHCP patients must not be allowed to continue pregnancy much beyond 37-38 weeks.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medical Illness Complicating Pregnancy",
+    "keyPoints": [
+      "IHCP is a recurrent condition.",
+      "The previous IUFD could have been due to IHCP in previous pregnancy.",
+      "This condition presents mostly in third trimester."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

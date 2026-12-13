@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_0732",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with diarrhea has a fecal smear that is negative for leukocytes. The patient&;s diarrhea is most likely caused by",
+  "options": [
+    "Campylobacter enteritis",
+    "Shigellosis",
+    "Typhoid fever",
+    "Enterotoxigenic Escherichia coli"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The enterotoxigenic strain of Escherichia coli secretes a heat-labile toxin that stimulates adenylate cyclase, producing a cholera-like syndrome that is responsible for the majority of cases of traveler's diarrhea. Because the bowel mucosa is not invaded and there is no toxin-induced damage, the fecal smear is negative for leukocytes. Campylobacter enteritis, shigellosis, typhoid fever, and amebiasis are all invasive, and infected individuals have stools with inflammatory cells. Typhoid fever is unique because the inflammatory cells are not neutrophils, but mononuclear cells. Ref - Harrison's internal medicine 20e pg 1150t,1152-1153",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "Because the bowel mucosa is not invaded and there is no toxin-induced damage, the fecal smear is negative for leukocytes.",
+      "Campylobacter enteritis, shigellosis, typhoid fever, and amebiasis are all invasive, and infected individuals have stools with inflammatory cells.",
+      "Typhoid fever is unique because the inflammatory cells are not neutrophils, but mononuclear cells."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

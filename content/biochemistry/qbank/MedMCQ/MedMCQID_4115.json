@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4115",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 3-month-old infant was cranky and irritable, became quite lethargic between feedings, and began to develop a potbelly. A physical examination demonstrated an enlarged liver, while blood work taken between feedings demonstrated elevated lactate and uric acid levels, as well as hypoglycemia. This child most likely has a mutation in which one of the following enzymes?",
+  "options": [
+    "Liver glycogen phosphorylase",
+    "Glycogen synthase",
+    "Glucose-6-phosphatase",
+    "Muscle glycogen phosphorylase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The child has the symptoms of von Gierke disease, which is caused by a lack of glucose-6-phosphatase activity. In this disorder, neither liver glycogen nor gluconeogenic precursors (e.g., alanine and glycerol) can be used to maintain normal blood glucose levels. The last step (conversion of glucose-6-phosphate to glucose) is deficient for both glycogenolysis and gluconeogenesis. Muscle glycogen cannot be used to maintain blood glucose levels because muscle does not contain glucose-6-phosphatase. A defective liver glycogen phosphorylase (Her disease) will not affect the ability of the liver to raise blood glucose levels by gluconeogenesis. In addition, the lack of liver glycogen phosphorylase does not lead to lactic and uric acid accumulation, although mild fasting hypoglycemia can be observed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "The child has the symptoms of von Gierke disease, which is caused by a lack of glucose-6-phosphatase activity.",
+      "In this disorder, neither liver glycogen nor gluconeogenic precursors (e.g., alanine and glycerol) can be used to maintain normal blood glucose levels.",
+      "The last step (conversion of glucose-6-phosphate to glucose) is deficient for both glycogenolysis and gluconeogenesis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

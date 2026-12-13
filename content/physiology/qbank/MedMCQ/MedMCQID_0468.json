@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0468",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "smooth_muscle",
+  "topicName": "Smooth Muscle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Smooth muscle contraction due to release of calcium, occurs because of ?",
+  "options": [
+    "Increased cAMP",
+    "Calcium combining with troponin C",
+    "Increased cGMP",
+    "Calmodulin-dependant myosin light chain kinase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In Smooth muscles, rise in intracellular leads to binding of 4 Ca++ ions with calmodulin. Calcium-calmodulin complex then activates myosin light chain kinase (MLCK). MLCK phosphorylates the regulatory light chain of myosin; this phosphorylation then leads to interaction of myosin with actin. Calmodulin is structurally and functionally related to troponin. Troponin is present in skeletal muscles and initiates contraction by causing a conformational change in the tropomyosin molecule which then uncovers the active sites on the actin filament.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Smooth Muscle",
+    "keyPoints": [
+      "In Smooth muscles, rise in intracellular leads to binding of 4 Ca++ ions with calmodulin.",
+      "Calcium-calmodulin complex then activates myosin light chain kinase (MLCK).",
+      "MLCK phosphorylates the regulatory light chain of myosin; this phosphorylation then leads to interaction of myosin with actin."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

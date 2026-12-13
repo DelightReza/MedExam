@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4929",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Amount of Alcohol consumption amongst a group of Alcoholics, before and after intervention was recorded. The most appropriate statistical test to assess 'significant change' from the intervention programme would be -",
+  "options": [
+    "Paired t test",
+    "Unpaired t test",
+    "Chisquare Test",
+    "McNemar Test"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Paired t test The recommended test for 'within group' comparisons such as comparison between Pre-intervention and Post-intervention values of the same group (such that every paicipant is in both groups) is the paired 't' test (Dependent `I' test).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: Paired t test"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

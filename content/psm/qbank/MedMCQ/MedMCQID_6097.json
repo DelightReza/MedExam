@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6097",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An investigator wants to study the association between maternal intake of iron supplements (Yes or No) and incidence of low birth weight (< 2500 or > 2500) gms). He collects relevant data from 100 pregnant women as to the status of usage of iron supplements and the status of low birth weight in their newborns. The appropriate statistical test of hypothesis advised in this situation is",
+  "options": [
+    "Paired – t-test",
+    "Unpaired or independent t-test",
+    "Chi – Square test",
+    "Analysis of variance"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Here, an investigator wants to study the association between maternal intake of iron supplements (yes or No) and incidence of low birth weight (< 2500 or > 2500) gms), Thus, association is to be studied between 2 qualitative variables, i.e. status of usage of iron supplements and status of low birth weight in their newborns. So, most appropriate test would be Chi – square test.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "status of usage of iron supplements and status of low birth weight in their newborns.",
+      "So, most appropriate test would be Chi – square test."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

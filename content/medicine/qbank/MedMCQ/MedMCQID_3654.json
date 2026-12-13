@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3654",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In which condition can atrial fibrillation can degenerate into ventricular fibrillation?",
+  "options": [
+    "HOCM",
+    "Arrhythmogenic Right ventricular dysplasia",
+    "Pulmonary embolism",
+    "Wolf Parkinson white syndrome"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "In case of AF, the AV node exhibits decremental propey and controls the ventricular rate. WPW syndrome: Patient has a bypass tract (bundle of Kent) --> the impulses race down without any hindrance. Eg. if in AF ectopic foci are firing at 400 times per minute, the same impulses will pass down bundle of Kent and result in development of ventricular fibrillation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "In case of AF, the AV node exhibits decremental propey and controls the ventricular rate.",
+      "WPW syndrome: Patient has a bypass tract (bundle of Kent) --> the impulses race down without any hindrance.",
+      "if in AF ectopic foci are firing at 400 times per minute, the same impulses will pass down bundle of Kent and result in development of ventricular fibrillation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

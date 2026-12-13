@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4400",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old female patient with dysphagia to both liquids and solids and regurgitation for 3 months. The dysphagia was non-progressive. What is the most likely diagnosis?",
+  "options": [
+    "Carcinoma of the esophagus",
+    "Lower oesophageal mucosal ring",
+    "Achalasia cardia",
+    "Reflux esophageal with esophageal stricture"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is C (Achalasia Cardia) Carcinoma Esophagus, lower esophagus ring and esophageal stricture are all associated with dysphagia for solids alone. Presence of dysphagia for both solids and liquids suggests a diagnosis of Achalasia cardia. Although dysphagia in Achalasia is progressive absence of progression does not exclude the diagnosis. Also amongst the options provided Achalasia is the single best answer of exclusion.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Answer is C (Achalasia Cardia) Carcinoma Esophagus, lower esophagus ring and esophageal stricture are all associated with dysphagia for solids alone.",
+      "Presence of dysphagia for both solids and liquids suggests a diagnosis of Achalasia cardia.",
+      "Although dysphagia in Achalasia is progressive absence of progression does not exclude the diagnosis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

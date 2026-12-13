@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PHARMACOLOGY_0070",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which one of the following is a gender-specific side-effect of valproate?",
+  "stem": "All of the following are true about Ifosfamide except:",
   "options": [
-    "Polycystic ovarian syndrome",
-    "Alopecia",
-    "Weight loss",
-    "Tremor"
+    "It is nitrogen mustard",
+    "Metabolised by CYP3A4 to form active metabolite",
+    "Chloracetaldehyde is active form",
+    "Less neurotoxic than cyclophosphamide"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Polycystic ovarian syndrome Side-effects of Valproic AcidMC side effects are transient GI symptoms (anorexia, nausea & vomiting)Effects on the CNS: Sedation, ataxia & Rash, alopecia Stimulation of appetite & weight gain.Increase the chance of polycystic ovary syndrome (PCOS) in women with epilepsy or bipolar disorders Elevation of hepatic transaminases, microvesicular steatosisAcute pancreatitisHyperammonemiaNeural tube defects",
+  "explanationSummary": "Less neurotoxic than cyclophosphamideAt equivalent doses, the rate of chloroacetaldehyde generation with ifosfamide is 40 times greater than with cyclophosphamide. At equivalent doses, the rate of chloroacetaldehyde generation with ifosfamide is 40 times greater than with cyclophosphamide therefore it produces more platelet suppression, neurotoxicity and urothelial damage.IfosfamideIfosfamide is a synthetic analogue of cyclophosphamideIt is a nitrogen mustard alkylating agentMetabolism:Ifosfamide is a prodrug that requires metabolic activation by microsomal liver enzymes to produce biologically active compounds.Activation is mediated by cytochrome p450 --> CYP3A4 and deactivated by CYP3A-4 and CYP2B6The metabolic activation of Ifosfamide is an autoinducible process and besides producing active cytotoxic metabolites it also results in gene…",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Key answer: Polycystic ovarian syndrome"
+      "Less neurotoxic than cyclophosphamideAt equivalent doses, the rate of chloroacetaldehyde generation with ifosfamide is 40 times greater than with cyclophosphamide."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

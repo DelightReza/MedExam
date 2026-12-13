@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_2472",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "heart_pericardium",
+  "topicName": "Heart & Pericardium",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 45-year-old tall, thin, male has acute onset of chest pain radiating into the back. In the emergency room his right radial pulse is bounding but his femoral pluses are absent. The most likely diagnosis is? SELECT ONE.",
+  "options": [
+    "Aortic insufficiency",
+    "Aortic dissection",
+    "Ventricular fibrillation",
+    "Mitral insufficiency"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Aortic dissection. This describes a patient with Marfan syndrome, who are typically at risk for aortic dissection. With dissection you may preserve right radial pulse but lose femoral pulses.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Heart & Pericardium",
+    "keyPoints": [
+      "This describes a patient with Marfan syndrome, who are typically at risk for aortic dissection.",
+      "With dissection you may preserve right radial pulse but lose femoral pulses."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

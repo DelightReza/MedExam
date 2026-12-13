@@ -2,36 +2,36 @@
   "qid": "MedMCQID_PSM_0090",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "concept_of_health_and_disease",
-  "topicName": "Concept of Health and Disease",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "True statement regarding specific death rates",
+  "stem": "A study is to be conducted with regards to the fat content in the expressed breast milk of pre-term infants as compared to term infants. Which study design is best suited?",
   "options": [
-    "Specific for age and sex",
-    "Identify particular group or groups \"at risk\" for preventive action",
-    "Find out cause or disease specific",
-    "All of the above"
+    "Case control",
+    "Prospective coho",
+    "Longitudinal study",
+    "Ambispective"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(A1I of the above) (54- Park 20th)Specific death rates - may be (a) cause or disease specific e.g. TB, cancer, accidents (b) Related to specific groups e.g. age specific, sex specific, age and sex specific etc.* Rates can also be made specific for many others variables such as income, religion, race, housing etc.* Specific death rates can help us to identify particular groups or groups \"at risk\" for preventive action. They permit comparisons between different causes within the same populations* Specific death rates are obtained mainly in countries in which a satisfactory civil registration system operates and in which a high proportion of death is certified medically.",
+  "explanationSummary": "Since there is a comparison between fat content of EBM in preterm vs term infant the best study design will be, Case control. Prospective Coho study will be appropriate if we want to see the change in the fat content of EBM in preterm infants.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Concept of Health and Disease",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "(A1I of the above) (54- Park 20th)Specific death rates - may be (a) cause or disease specific e.g.",
-      "TB, cancer, accidents (b) Related to specific groups e.g."
+      "Since there is a comparison between fat content of EBM in preterm vs term infant the best study design will be, Case control.",
+      "Prospective Coho study will be appropriate if we want to see the change in the fat content of EBM in preterm infants."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

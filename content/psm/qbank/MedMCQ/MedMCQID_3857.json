@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3857",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Test of significance for comparing means of 2 group is",
+  "options": [
+    "Paired t - test",
+    "Unpaired t - test",
+    "Sign test",
+    "Chi - square test"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Paired student t - test ⇒ Comparision of means in paired data of 1 group. Un - Paired student t - test ⇒ Comparision of means between 2 group. ANOVA test ⇒ Comparision of means if ≥ 3 groups.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Paired student t - test ⇒ Comparision of means in paired data of 1 group.",
+      "Un - Paired student t - test ⇒ Comparision of means between 2 group.",
+      "ANOVA test ⇒ Comparision of means if ≥ 3 groups."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

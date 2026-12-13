@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7960",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following processes allows apolipoprotein B to be synthesized in the liver as a 100-kDa protein and a 48-kDa protein in the intestine?",
+  "options": [
+    "RNA splicing",
+    "DNA rearrangement",
+    "Proteolytic cleavage",
+    "RNA editing"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "RNA editing. The apo B gene, which encodes apolipoprotein B, is transcribed in the liver normally and the mRNA is translated into a 100-kDa protein (apoB100). In the intestine, however, the apo B mRNA is edited by the enzyme cysteine deaminase, which alters a CM codon (encoding a glutamine) to UM (a stop codon). This change results in synthesis of a 48-kDa form of apolipoprotein B (apoB48). The apoB100 and apoB48 proteins serve different functions in the liver and the intestine. Although RNA editing is not widespread, there are a growing number of other examples. Alternative RNA splicing is a much more common means of generating alternative forms of a protein. In splicing, intron sequences are removed and exon (protein coding) sequences are joined together.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "The apo B gene, which encodes apolipoprotein B, is transcribed in the liver normally and the mRNA is translated into a 100-kDa protein (apoB100).",
+      "In the intestine, however, the apo B mRNA is edited by the enzyme cysteine deaminase, which alters a CM codon (encoding a glutamine) to UM (a stop codon).",
+      "This change results in synthesis of a 48-kDa form of apolipoprotein B (apoB48)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

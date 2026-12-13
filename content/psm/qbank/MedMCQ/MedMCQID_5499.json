@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5499",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a population of 2000, 20 cases had disease, out of which 5 had died. Case fatality rate of disease is ?",
+  "options": [
+    "5%",
+    "10%",
+    "25%",
+    "50%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "25% Total no. of death due to disease 5 CFR -_____________________________ x100 x 100 = 25% Total no. of cases of disease 20 In this case survival rate will be : Survival rate =1 - CFR =1 - 0.25 = 0.75 (75%)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "of death due to disease 5 CFR -_____________________________ x100 x 100 = 25% Total no.",
+      "of cases of disease 20 In this case survival rate will be : Survival rate =1 - CFR =1 - 0.25 = 0.75 (75%)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

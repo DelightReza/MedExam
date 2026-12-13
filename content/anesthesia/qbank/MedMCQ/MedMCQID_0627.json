@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0627",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_machine",
+  "topicName": "Anesthesia Machine",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Dose of local anesthetics for peripheral nerve block is decreased in patients with hypovolemia shock because-",
+  "options": [
+    "Preferential perfusion of vital organs in shock predisposes more to local anesthetics toxicity",
+    "Drugs cannot be metabolized",
+    "Sensitivity of voltage gated channel increases in shock",
+    "Drug is not systemically absorbed to less require"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In hypovolemia shock there is preferential perfusion of vital organs so whatever drug is intravascularly absorbed goes to vital organs CNS and CVS end cause systemic toxicity. Decreasing systemic absorption of local anesthetics increase their safety margin in clinical uses. The rate and extent of systemic absorption depends on the site of injection, the dose, the drugs intrinsic Pharmacokinetic propeies and the addition and cytochrome P450 enzymes. Severe liver disease may slow the clearance of amino amide local anesthetics and significant drug levels may therefore accumulate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia Machine",
+    "keyPoints": [
+      "In hypovolemia shock there is preferential perfusion of vital organs so whatever drug is intravascularly absorbed goes to vital organs CNS and CVS end cause systemic toxicity.",
+      "Decreasing systemic absorption of local anesthetics increase their safety margin in clinical uses.",
+      "The rate and extent of systemic absorption depends on the site of injection, the dose, the drugs intrinsic Pharmacokinetic propeies and the addition and cytochrome P450 enzymes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

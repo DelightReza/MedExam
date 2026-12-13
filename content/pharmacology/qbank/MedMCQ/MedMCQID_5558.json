@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5558",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacodynamics",
+  "topicName": "Pharmacodynamics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Loading dose depends on the following factors except:",
+  "options": [
+    "Drug concentration to be achieved",
+    "Volume of distribution",
+    "Clearance of the drug",
+    "Bioavailability of drug"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "* Loading dose= volume of distribution x target plasma concentration/fractional bioavailability. * Maintenance dose= clearance x target plasma concentration/fractional bioavailability. * So the answer is clearance as it determines maintenance dose instead of loading dose.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacodynamics",
+    "keyPoints": [
+      "* Loading dose= volume of distribution x target plasma concentration/fractional bioavailability.",
+      "* Maintenance dose= clearance x target plasma concentration/fractional bioavailability.",
+      "* So the answer is clearance as it determines maintenance dose instead of loading dose."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

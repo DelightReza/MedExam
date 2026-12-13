@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1787",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anesthesia",
+  "topicName": "General Anesthesia",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Minimum alveolar concentration (MAC) denotes:",
+  "options": [
+    "Efficacy",
+    "Potency",
+    "Solubility",
+    "Diffusibility"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "PotencyExplanationMAC is an indicator of gas potency. The blood:gas partition coefficient is an indicator of solubility, which affects the rate of induction and emergence; it is NOT related to MAC.MAC: Alveolar concentration of a gas at which 50% of subjects do not respond to surgical incision.MAC of Inhaled Anesthetics GasBlood: Gas partition coefficient MAC*Halothane2.40.75% Enflurane1.91.7% Isoflurane1.41.2% Sevoflurane0.652.0% n2o0.47104% Desiflurane0.426.0% MAC values for adults 36--49 years old.Important points:Remarkably consistent across species.MAC is a population average; not a true predictor of an individual's response.MAC is an ED50 concentration. The ED95 is +- 25%, so at 1.3 MAC, 95% of patients will not respond to incision.MAC values are additive (e.g. 0.5 MAC isoflurane + 0.5 MAC N20 = 1 MAC)MAC-A wake (a.k.a.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Anesthesia",
+    "keyPoints": [
+      "PotencyExplanationMAC is an indicator of gas potency.",
+      "The ED95 is +- 25%, so at 1.3 MAC, 95% of patients will not respond to incision.MAC values are additive (e.g.",
+      "0.5 MAC isoflurane + 0.5 MAC N20 = 1 MAC)MAC-A wake (a.k.a."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

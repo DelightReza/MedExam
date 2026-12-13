@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1222",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Why is Gamma camera used in nuclear medicine?",
+  "options": [
+    "For Organ imaging",
+    "For detecting normal areas",
+    "For measuring the radioactivity",
+    "For monitoring the surface contamination"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A gamma camera is an instrument used to image radioactive emissions from a subject after injecting them with a radioactive drug which releases gamma rays. Planar imaging and SPECT uses gamma cameras. Function of gamma camera is to detect gamma radiation from the radionuclides introduced into the patient's body and to pinpoint the point of origin of radiation in the body. Gamma radiation is detected using scintillating crystal such as sodium iodide and photomultiplier tubes. To determine the direction of origin of radiation, lead collimeters are used. These collimeters ensure that only radiation coming from a narrow angular range will get through each gap in the lead, thus determining the direction to the source of the radiation. Ref: Nuclear Medicine Imaging: An Encyclopedic Dictionary By Joseph A. Thie, Page 53;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "A gamma camera is an instrument used to image radioactive emissions from a subject after injecting them with a radioactive drug which releases gamma rays.",
+      "Planar imaging and SPECT uses gamma cameras.",
+      "Function of gamma camera is to detect gamma radiation from the radionuclides introduced into the patient's body and to pinpoint the point of origin of radiation in the body."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

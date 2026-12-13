@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0678",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "body_fluid_compaments",
+  "topicName": "Body fluid compaments",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A woman runs a marathon in 90degF weather and replaces all volume lost in sweat by drinking distilled water. After the marathon, she will have",
+  "options": [
+    "Decreased total body water (TBW)",
+    "Decreased hematocrit",
+    "Decreased intracellular fluid (ICF) volume",
+    "Decreased plasma osmolarity"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "By sweating and then replacing all volume by drinking H2O, the woman has a net loss of NaCl without a net loss of H2O. Therefore, her extracellular and plasma osmolarity will be decreased, and as a result, water will flow from extracellular fluid (ECF) to intracellular fluid (ICF). The intracellular osmolarity will also be decreased after the shift of water. Total body water (TBW) will be unchanged because the woman replaced all volume lost in sweat by drinking water. Hematocrit will be increased because of the shift of water from ECF to ICF and the shift of water into the red blood cells (RBCs), which causes their volume to increase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Body fluid compaments",
+    "keyPoints": [
+      "By sweating and then replacing all volume by drinking H2O, the woman has a net loss of NaCl without a net loss of H2O.",
+      "Therefore, her extracellular and plasma osmolarity will be decreased, and as a result, water will flow from extracellular fluid (ECF) to intracellular fluid (ICF).",
+      "The intracellular osmolarity will also be decreased after the shift of water."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

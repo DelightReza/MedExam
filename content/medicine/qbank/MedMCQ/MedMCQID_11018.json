@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_11018",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient presents with symptoms of Hypoglycemia. Investigations reveal decreased blood glucose and increased Insulin levels. C-peptide assay is done which shows normal levels of C- peptide. The most likely diagnosis is:",
+  "options": [
+    "Insulinoma",
+    "Accidental sulfonylurea ingestion",
+    "Accidental exogenous Insulin administration",
+    "Accidental Metformin ingestion"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Answer is C (Accidental exogenous Insulin administration): Normal / Reduced levels of C- peptide in the presence of increased insulin suggest a diagnosis of exogenous insulin administration as the cause of hypoglycemia. Approach to a patient with Hypoglycemia and Increased Insulin levels: Role of C- peptide Assay Normally Endogemous Insulin is secreted from (3-cells of pancreas in the form of Pro-insulin This proinsulin is then broken down to Insulin and C- peptide such that for each molecule of endogenous insulin, one molecule of C-peptide is produced. C-peptide levels are thus increased whenever endogenous insulin is increased e.g. Insulinomas, Sulfonylureas, Autoimmune processes and in cases of Insulin resistance (type II DM).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "C-peptide levels are thus increased whenever endogenous insulin is increased e.g.",
+      "Insulinomas, Sulfonylureas, Autoimmune processes and in cases of Insulin resistance (type II DM)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

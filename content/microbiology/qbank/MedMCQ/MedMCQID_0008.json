@@ -2,32 +2,33 @@
   "qid": "MedMCQID_MICROBIOLOGY_0008",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "CLED is better medium than MacConkey medium for processing of urine samples",
+  "stem": "Biofilm forming bacteria causes antimicrobial resist-ance by all of the following except:",
   "options": [
-    "It differentiate LF from NLF Bacteria",
-    "Prevents swarming of proteus",
-    "Identifies pseudomonas",
-    "Allows staphylococcus,Streptococcus and candida to grow"
+    "Mechanical barrier",
+    "Increased excretion of antibiotics",
+    "Altered metabolism",
+    "Adherence"
   ],
   "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Allows staphylococcus,Streptococcus and candida to grow* CLED agar (cystine-lactose-electrolyte-deficient agar or medium) is a valuable non-inhibitorygrowth medium used in the isolation and differentiation ofurinary microbes* It suppos the growth of urinary pathogens and contaminants but prevents undue swarming of Proteus species due to its lack of electrolytes.",
+  "explanationSummary": "AdherenceBiofilm in the bacteria leads antimicrobial resistance by acting as mechanical barrier, increased excretion of antibiotics and altered metabolism inside the biofilms.Growth in biofilms leads to altered microbial metabolism, production of extra cellular virulence factors, and decreased susceptibility to biocides, antimicrobial agents, and host defense molecules and cells. P aeruginosa growing on the bronchial mucosa during chronic infection, staphylococci and other pathogens growing on implanted medical devices, and dental pathogens growing on tooth surfaces to form plaque are several examples of microbial biofilm growth associated with human disease.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Key answer: Allows staphylococcus,Streptococcus and candida to grow"
+      "Key answer: Adherence"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

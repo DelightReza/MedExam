@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_6571",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "proteins_fats_rich_sources",
+  "topicName": "Proteins, Fats, Rich Sources",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Best indicator of protein quality:-",
+  "options": [
+    "DIAAS",
+    "Amino acid score",
+    "PDCAAS",
+    "Protein efficiency ratio"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Best indicator of protein quality: DIAAS (Digestible indispensable amino acid scores) > PDCAAS (Protein digestibility-corrected amino acid score) >NPU (Net protein utilization). DIAAS =100 x . NPU = 100 x (Nitrogen retained by the body) / (Nitrogen intake) Other indicators: Amino acid score, Biological value, Protein efficiency ratio. Amino acid score = 100x (mg of amino acid per gm of test protein)/(mg of same amino acid per gm of reference protein) Also remember, protein quantity is measured by protein energy ratio = 100 x energy from protein / total energy in diet.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Proteins, Fats, Rich Sources",
+    "keyPoints": [
+      "Best indicator of protein quality: DIAAS (Digestible indispensable amino acid scores) > PDCAAS (Protein digestibility-corrected amino acid score) >NPU (Net protein utilization).",
+      "NPU = 100 x (Nitrogen retained by the body) / (Nitrogen intake) Other indicators: Amino acid score, Biological value, Protein efficiency ratio."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1662",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 71-year-old man returns from the operating room (OR) after undergoing a triple coronary bypass. His initial cardiac index is 2.8 L/ (min*m2 ). Hea rate is then noted to be 55 beats per minute, BP is 110/80 mm Hg, wedge pressure is 15, and his cardiac index has dropped to 1.6 L/(min*m2 ). He has a normal left ventricle. Which of the following maneuvers will increase his cardiac output?",
+  "options": [
+    "Increase his peripheral vascular resistance.",
+    "Increase his CVP.",
+    "Increase his hea rate to 90 by electrical pacing.",
+    "Increase his blood viscosity."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The cardiac index is computed by dividing the cardiac output by the body surface area; the cardiac output is the product of the stroke volume and the hea rate ; therefore, . An increased hea rate will directly increase the cardiac output and cardiac index. The remaining choices will either decrease or not affect the stroke volume and consequently will not increase the cardiac index.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "The cardiac index is computed by dividing the cardiac output by the body surface area; the cardiac output is the product of the stroke volume and the hea rate ; therefore, .",
+      "An increased hea rate will directly increase the cardiac output and cardiac index.",
+      "The remaining choices will either decrease or not affect the stroke volume and consequently will not increase the cardiac index."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_6989",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "hematology",
+  "topicName": "Hematology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Aspirin in very low doses inhibits the formation of:-",
+  "options": [
+    "Prostaglandin F2",
+    "Thromboxane A2",
+    "Prostaglandin I2",
+    "All of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Aspirin inhibits COX enzyme irreversibly and thus results in decreased synthesis of TXA2 as well as PGI2. TXA2 is produced by platelets and as platelets do not contain nuclei, TXA2 is not synthesized till there is production of fresh platelets, whereas vessel wall contains nucleus and thus can resume the synthesis of enzymes required for the formation of prostacyclins. The net effect is inhibition of TXA2 synthesis leading to anti-aggregatory effects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Hematology",
+    "keyPoints": [
+      "Aspirin inhibits COX enzyme irreversibly and thus results in decreased synthesis of TXA2 as well as PGI2.",
+      "The net effect is inhibition of TXA2 synthesis leading to anti-aggregatory effects."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

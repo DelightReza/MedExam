@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_8777",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "electrolyte_imbalance",
+  "topicName": "Electrolyte Imbalance",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which test can predict the return of renal function in a patient with the tumor lysis syndrome?",
+  "options": [
+    "Serum creatinine",
+    "Serum phosphate",
+    "Serum potassium",
+    "Serum Uric acid"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Tumor lysis syndrome Renal function recovers after the uric acid level is lowered to <10 mg/dL. Because increased urine flow rates help to inhibit crystal deposition in renal tubules, close monitoring of urine output is necessary to assess the adequacy of hydration.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Electrolyte Imbalance",
+    "keyPoints": [
+      "Tumor lysis syndrome Renal function recovers after the uric acid level is lowered to <10 mg/dL.",
+      "Because increased urine flow rates help to inhibit crystal deposition in renal tubules, close monitoring of urine output is necessary to assess the adequacy of hydration."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0182",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Strength of topical ophthalmic preparations of tobramycin is : September 2009",
+  "stem": "Mechanism of action of the sulfonylureas is",
   "options": [
-    "3 mg/ ml",
-    "8 mg/ ml",
-    "10 mg/ml",
-    "13 mg/ml"
+    "K+ ATP channel blocker",
+    "Na ATP channel blocker",
+    "Cl ATP channel blocker",
+    "Ca ATP channel blocker."
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "3 mg/ml Tobramycin works by binding to a site on the bacterial 30S and 50S ribosome, preventing formation of the 70S complex. As a result, mRNA cannot be translated into protein and cell death ensues. Sterile Tobramycin Ophtha Solution (eye-drops) contains tobramycin concentration of 0.3%. It is mixed with 0.01% benzalkonium chloride as a preservative. This concentrations result in 3 mg per ml.",
+  "explanationSummary": "K ATP channel blocker * Sulfonylurease provoke a brisk release of insulin from pancreas. They act on the so called \"Sulfonylurea receptors\" (SUR1) on pancreatic b-cell membrane - cause depolarization by reducing conductance of ATP sensitive K+ channels. This enhances influx of Ca+2 - degranulation. They do not cause hypoglycemia in pancreatectomized animals and type 1 diabetes (Presence of at least 30% of functional b-cells in essential for their action). A minor action reducing glucagon secretion by increasing insulin and somatostatin release has been demonstrated.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "Endocrinology",
     "keyPoints": [
-      "3 mg/ml Tobramycin works by binding to a site on the bacterial 30S and 50S ribosome, preventing formation of the 70S complex.",
-      "As a result, mRNA cannot be translated into protein and cell death ensues.",
-      "Sterile Tobramycin Ophtha Solution (eye-drops) contains tobramycin concentration of 0.3%."
+      "K ATP channel blocker * Sulfonylurease provoke a brisk release of insulin from pancreas.",
+      "They act on the so called \"Sulfonylurea receptors\" (SUR1) on pancreatic b-cell membrane - cause depolarization by reducing conductance of ATP sensitive K+ channels.",
+      "This enhances influx of Ca+2 - degranulation."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

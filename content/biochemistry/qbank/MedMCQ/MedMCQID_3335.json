@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3335",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "gluconeogenesis",
+  "topicName": "Gluconeogenesis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is most effective for gluconeogenesis:",
+  "options": [
+    "Fructose 2,6 bisphosphate inhibits fructose 1,6 Bisphosphatase",
+    "Acetyl CoA activates Pyruvate carboxylase",
+    "Acetyl CoA inhibits Pyruvate carboxylase",
+    "Citrate activates Acetyl CoA carboxylase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Acetyl CoA can never be conveed to glucose but acetyl CoA activates the first step of gluconeogenesis (pyruvate carboxylase). When OAA is used for gluconeogenesis in fasting state, then acetyl CoA is not used up in TCA. So acetyl CoA accumulates. acetyl CoA - allosteric activator of pyruvate carboxylase. This reaction is anaplerotic reaction (replenish TCA intermediate OAA). Option 4- Activation of Acetyl CoA carboxylase by Citrate leads to increased fatty acid synthesis and not gluconeogenesis. Option 1- Fructose 2,6 bisphosphate inhibits fructose 1,6 Bisphosphatase (an enzyme of gluconeogenesis) hence decrease gluconeogenesis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Gluconeogenesis",
+    "keyPoints": [
+      "Acetyl CoA can never be conveed to glucose but acetyl CoA activates the first step of gluconeogenesis (pyruvate carboxylase).",
+      "When OAA is used for gluconeogenesis in fasting state, then acetyl CoA is not used up in TCA.",
+      "So acetyl CoA accumulates."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

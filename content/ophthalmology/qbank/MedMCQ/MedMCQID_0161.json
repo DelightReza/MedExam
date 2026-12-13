@@ -2,36 +2,38 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0161",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "uveitis",
-  "topicName": "Uveitis",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#DrugOfChoice"
+    "#ExceptTrap"
   ],
-  "stem": "Drug of choice for treatment of intermediate uveitis is",
+  "stem": "All of the following may be used to differentiate Central Retinal Venous Occlusion (CRVO) from ocular Ischemic syndrome due to carotid artery stenosis, Except –",
   "options": [
-    "Cycloplegics",
-    "Analgesics",
-    "Steroids",
-    "Antibiotics"
+    "Dilated retinal vein",
+    "Tortuous retinal vein",
+    "Retinal artery pressure",
+    "Opthalmodynamometry"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Treatment for Intermediate uveitis : Intravitreal or Posterior Subtenon's Steroid injections : Triamcinolone acetonide Steroids may also be given by subconjuntival route or by Subtenon's route",
+  "explanationSummary": "Dilated retinal vein is seen both in CRVO and ocular ischemic syndrome; therefore, this feature cannot differentiate these two. However, in CRVO vein is tortuous while in ocular ischemic syndrome it is non-tortuous. Retinal artery perfusion pressure is decreased in ocular ischemic syndrome and is normal in CRVO. Ophthalmodynamometry shows low ophthalmic artery pressure in ocular ischemic syndrome and normal to high pressure in CRVO.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Uveitis",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Treatment for Intermediate uveitis : Intravitreal or Posterior Subtenon's Steroid injections : Triamcinolone acetonide Steroids may also be given by subconjuntival route or by Subtenon's route"
+      "Dilated retinal vein is seen both in CRVO and ocular ischemic syndrome; therefore, this feature cannot differentiate these two.",
+      "However, in CRVO vein is tortuous while in ocular ischemic syndrome it is non-tortuous.",
+      "Retinal artery perfusion pressure is decreased in ocular ischemic syndrome and is normal in CRVO."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

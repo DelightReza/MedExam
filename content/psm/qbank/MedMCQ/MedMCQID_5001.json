@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5001",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Degree of freedom of a chi square test in contingency table of 2 by 2 is?",
+  "options": [
+    "1",
+    "Zero",
+    "2",
+    "4"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "- for a 2*2 contingency table( two columns and two rows), the degree of freedom is 1. - d.f = (c-1) ( r-1) = (2-1) (2-1) = 1 Reference : Park's textbook of preventive and social medicine, 23rd edition, pg no:852",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "- for a 2*2 contingency table( two columns and two rows), the degree of freedom is 1.",
+      "- d.f = (c-1) ( r-1) = (2-1) (2-1) = 1 Reference : Park's textbook of preventive and social medicine, 23rd edition, pg no:852"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

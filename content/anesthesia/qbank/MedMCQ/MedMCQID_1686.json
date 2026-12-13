@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1686",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "modes_of_ventilation",
+  "topicName": "Modes of Ventilation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "This type of flow time graph is seen in which type of ventilator mode?",
+  "options": [
+    "VCV",
+    "PCV",
+    "PSV",
+    "CPAP"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "In Volume control Ventilation (VCV) there is constant inspiratory flow. The disadvantage is that inspiratory time relatively sho, and this can lead to uneven filling of alveoli. Volume control modes of ventilation By definition, in volume control modes the tidal volume is the defined variable which is used by the ventilator to give feedback to the solenoid valve circuits. As volume and flow are inextricably linked, the volume control modes are generally constant flow modes, i.e. the ventilator delivers flow which is constant, and stops this flow when the desired volume is achieved. Because pressure is not controlled or regulated in any way, the pressure waveform takes a parabolic sloping shape as the lungs distend during a breath.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Modes of Ventilation",
+    "keyPoints": [
+      "In Volume control Ventilation (VCV) there is constant inspiratory flow.",
+      "The disadvantage is that inspiratory time relatively sho, and this can lead to uneven filling of alveoli.",
+      "Volume control modes of ventilation By definition, in volume control modes the tidal volume is the defined variable which is used by the ventilator to give feedback to the solenoid valve circuits."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

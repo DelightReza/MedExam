@@ -2,35 +2,36 @@
   "qid": "MedMCQID_SURGERY_0014",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A patient underwent laparoscopic cholecystectomy and was discharged on the same day. On postoperative day 3, he presented to the hospital with fever. Ultra-sonography showed a 5 x 5 cm collection in the right sub diaphragmatic region. What will be the manage!ment?",
+  "stem": "All of the following complications are more common in ventouse assisted delivery than forceps except:",
   "options": [
-    "Observe with antibiotic cover",
-    "Re-explore the wound with T-tube inseion",
-    "Pigtail inseion and drainage",
-    "ERCP and proceed"
+    "Subgaleal hemorrhage",
+    "Cephalhematoma",
+    "Intracranial hemorrhage",
+    "Transient lateral rectus palsy"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- C. Pigtail inseion and drainageThis patienl is most likely having a biliary leak from the cystic duct stump, which has formed a large 5 x 5 cm collection.Such a patient needs to be managed with intravenous antibiotics as well as drainage of the collections (as it acts as source of injection). Ultrasound guided pigtail inseion is the easiest method to obtain adequate drainage of the bile leak.",
+  "explanationSummary": "Answer- D. Transient lateral rectus palsyTransient lateral rectus palsy is more common inforceps assisted delivery.Subgaleal hemonhage, cephalhematoma and intracranial hemonhage are more common in ventouse assisted delivery.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Ultrasound guided pigtail inseion is the easiest method to obtain adequate drainage of the bile leak."
+      "Key answer: Transient lateral rectus palsy"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

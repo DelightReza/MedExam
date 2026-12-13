@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_7095",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "infection",
+  "topicName": "Infection",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#DrugOfChoice"
+  ],
+  "stem": "Clindamycin is the drug of choice in -",
+  "options": [
+    "Methicillin resistance Staph. Aureus",
+    "Mycoplasma pneumoniae",
+    "Bacteroidis fragilis",
+    "Pseudomonus infection"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In general, B. fragilis is susceptible to metronidazole, carbapenems, tigecycline, beta-lactam/beta-lactamase inhibitor combinations (e.g., Unasyn, Zosyn), and ceain antimicrobials of the cephalosporin class, including cefoxitin. The bacteria have inherent high-level resistance to penicillin. Production of beta lactamase appears to be the main mechanism of antibiotic resistance in B. fragilis. Clindamycin is no longer recommended as the first-line agent for B. fragilis due to emerging high-level resistance (>30% in some repos) Ref Harrison20th edition pg 1079",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Infection",
+    "keyPoints": [
+      "The bacteria have inherent high-level resistance to penicillin.",
+      "Production of beta lactamase appears to be the main mechanism of antibiotic resistance in B.",
+      "Clindamycin is no longer recommended as the first-line agent for B."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

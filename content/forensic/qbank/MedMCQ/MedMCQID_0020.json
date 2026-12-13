@@ -2,35 +2,37 @@
   "qid": "MedMCQID_FORENSIC_0020",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
   "topicId": "forensic_high_yield",
   "topicName": "Forensic High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Poisoning by which of these elements causes blind staggers alkali disease in livestock?",
+  "stem": "In post moem body traumatic injury of face with one eye missing and some injury on mouth and nose ( right eye ball was missing , blood in socket area ) Cause of injury",
   "options": [
-    "Magnesium",
-    "Manganese",
-    "Selenium",
-    "Molybdenum"
+    "Blunt rupture to eyeball",
+    "Evisceration by sharp weapon",
+    "Post moem aefact",
+    "None of the Above"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "SeleniumBlind staggers are no longer believed to be caused by selenium but by sulfate toxicity due to the consumption of high-sulfate alkali water and/or high sulfur-containing forages.Since Sulfate is not mentioned in Question we will go for selenium.Excess sulfate (>1% of diet) leads to polioencephalomalacia and the classical signs of blind staggers.Blind StaggersThis syndrome may occur within a brief period (a few days to a few weeks) after the animal has begun to take in very high dietary levels of selenium. The symptoms of this condition are: impaired vision, a depressed appetite, and wandering in circlesProlonged oral exposure of cattle to elevated dietary selenium (Se) is associated historically with 2 clinical syndromes:Alkali disease.\"Blind staggers\".These two syndromes are not necessarily independent of one another.",
+  "explanationSummary": "Answer B. Evisceration by sharp weaponIn blunt rupture of eye the complete eye will not be missing. Also since the blood is present in the socket so post moem aifact is ruled out.Evisceration by Sharp object the eye ball will be completely missing. Some injury to mouth or nose can be due to trauma in those areas.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Forensic High-Yield",
     "keyPoints": [
-      "Key answer: Selenium"
+      "Evisceration by sharp weaponIn blunt rupture of eye the complete eye will not be missing.",
+      "Also since the blood is present in the socket so post moem aifact is ruled out.Evisceration by Sharp object the eye ball will be completely missing.",
+      "Some injury to mouth or nose can be due to trauma in those areas."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

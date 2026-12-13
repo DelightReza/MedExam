@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0078",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The strength of association between the risk factor and disease is measured by",
+  "stem": "Height of group of 20 boys aged 10 years was 140 ± 13 cm and 20 girls of same age was 135 cm ± 7 cm. To test the statistical significance of difference in height, test applicable is -",
   "options": [
-    "Attributable risk",
-    "Absolute risk of the variable",
-    "Odds ratio/Relative risk",
-    "P-value"
+    "X2",
+    "Z",
+    "t",
+    "F"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Odds ratio/Relative riskThe strength of association between the risk factor and disease is measured by the Odds ratio/Relative risk.The estimation of disease risk associated with exposure is obtained by an index known as relative risk (RR) or risk ratio, which is defined as the ratio between the incidence of disease among exposed persons and incidence among non-exposed.Odds ratio (Cross product ratio):From a case-control study, we can derive what is known as the odds ratio (OR) which is a measure of the strength of the association between risk factor and outcome.Odds ratio is closely related to relative risk.",
+  "explanationSummary": "Student’s t-test: – Paired Student’s t-test: Comparing means (± SD) in paired data (in same group of individuals before and after an intervention) – Unpaired Student’s t-test: Comparing means (± SD) in two different group of individuals – Z-test: Is a variant of student’s t-test which is used when sample size is > 30. In the given question, mean ± SD of 20 boys (140 ± 13 cm) and 20 girls (135 cm ± 7cm) of the same age are compared, Thus most appropriate statistical test of significance would be Unpaired Student’s t-test.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Odds ratio/Relative risk"
+      "Key answer: t"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

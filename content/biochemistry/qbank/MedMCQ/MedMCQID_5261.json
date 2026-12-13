@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5261",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 7 year old boy is referred to a specialty clinic because of digestive problems. He often experiences severe abdominal cramps after eating a high fat meal. He is worked up and diagnosed with a genetic defect resulting in a deficiency of lipoprotein lipase. Which of the following substances would most likely be elevated in this patient's plasma following a fatty meal?",
+  "options": [
+    "Albumin-bound free fatty acids",
+    "Chylomicrons",
+    "HDL",
+    "LDL"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "After eating a high fat meal, triglycerides are processed by the intestinal mucosal cells. They are assembled in chylomicrons and eventually sent into the circulation for delivery to adipocytes and other cells. Chylomicrons are too large to enter cells, but are degraded while in the circulation by lipoprotein lipase. A defect in this enzyme would result in the accumulation of chylomicrons in the plasma. Albumin-bound free fatty acids (choice A) is incorrect because fatty acids leave the intestine esterified as triglycerides in chylomicrons. HDL is not a carrier of dietary fat from the intestine. LDL would be not be elevated in this patient after a high fat meal. However, VLDL would be elevated if the patient ate a high carbohydrate meal.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "After eating a high fat meal, triglycerides are processed by the intestinal mucosal cells.",
+      "They are assembled in chylomicrons and eventually sent into the circulation for delivery to adipocytes and other cells.",
+      "Chylomicrons are too large to enter cells, but are degraded while in the circulation by lipoprotein lipase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

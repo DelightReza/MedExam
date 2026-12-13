@@ -2,7 +2,7 @@
   "qid": "MedMCQID_OBGYN_0003",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following statements is true regarding medical aboion?",
+  "stem": "A patient went into shock immediately after normal delivery, likely cause:",
   "options": [
-    "Ultrasound should be done in all cases",
-    "If the patient has an IUCD in-situ, it doesn't need to be removed",
-    "Can only be done up to 72 days",
-    "Only a person ceified under MTP act can perform medical termination of pregnancy"
+    "Amniotic fluid embolism",
+    "PPH",
+    "Uterine inversion",
+    "Eclampsia"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Only a person ceified under MTP act can perform medical termination of pregnancy(Ref Shaw 16/e 28(, 15/e p244-245, William) 24/e p568).MTP can be performed up to 20 weeks according to MTP act.Ultrasound is not needed in all cases.Only ceified person for MTP act can perform medical termination of pregnancy.",
+  "explanationSummary": "Friends this is one of those questions where we can derive the answer by excluding other options as very little information has been provided to us. Sudden post partum collapse – may be seen in all the four cases viz – amniotic fluid embolism, PPH, uterine inversion and eclampsia. But in case of PPH antecedent H/O excessive blood loss, in eclampsia – H/O antecedent convulsions and in amniotic fluid embolism – H/O abrupt onset of respiratory distress before collapse should be present, which is not given in the question so these options are being excluded. The clinical picture of acute inversion occurring in the third stage of labour is characterised by shock and haemorrhage, the shock being out of proportion to the bleeding.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Only a person ceified under MTP act can perform medical termination of pregnancy"
+      "Friends this is one of those questions where we can derive the answer by excluding other options as very little information has been provided to us.",
+      "Sudden post partum collapse – may be seen in all the four cases viz – amniotic fluid embolism, PPH, uterine inversion and eclampsia.",
+      "The clinical picture of acute inversion occurring in the third stage of labour is characterised by shock and haemorrhage, the shock being out of proportion to the bleeding."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

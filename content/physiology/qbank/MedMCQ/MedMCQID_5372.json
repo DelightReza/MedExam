@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5372",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excretory_system",
+  "topicName": "Excretory System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient's urine is collected for 2 hours, and the total volume is 600 milliliters during this time. Her urine osmolarity is 150 mOsm/L, and her plasma osmolarity is 300 mOsm/L. What is her \"free water clearance\"?",
+  "options": [
+    "+5.0 ml/min",
+    "+2.5 ml/min",
+    "0.0 ml/min",
+    "-2.5 ml/min"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Free water clearance is calculated as: urine flow rate (600 ml/2 h, or 5 ml/min) - osmolar clearance (urine osmolarity x urine flow rate/plasma osmolarity). Therefore, free water clearance is equal to +2.5 ml/min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excretory System",
+    "keyPoints": [
+      "Free water clearance is calculated as: urine flow rate (600 ml/2 h, or 5 ml/min) - osmolar clearance (urine osmolarity x urine flow rate/plasma osmolarity).",
+      "Therefore, free water clearance is equal to +2.5 ml/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

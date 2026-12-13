@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_1016",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "communicable_diseases",
+  "topicName": "Communicable diseases",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In 4 split skin smears of a patient, 2 samples had 10 bacilli out of 100hpf and 2 samples with > 1000 bacilli. Average bacteriological index would be",
+  "options": [
+    "3.5",
+    "4.5",
+    "5.5",
+    "6.5"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "RIDLEY'S LOGARITHMIC SCALE FOR BACTERIAL INDEX Bacterial/ Bacteriological Index (BI) : Density of bacilli in smears, including both living and dead bacilli. Ridley's logarithmic scale : Based on the number of bacilli seen in an average High power microscopic field, using an oil-immersion objective (1/12 in or 2 mm) When several smears are taken: Mean index is calculated. Score Description 6+ Many clumps of bacilli in an average field (over 1000) 5+ 100-1000 bacilli in an average field 4+ 10-100 bacilli in an average field 3+ 10-100 bacilli in 10 fields 2+ 1-10 bacilli in 10 fields 1+ 1-10 bacilli in 100 fields In the given question, Two samples have 10 bacilli in 100hpf (each1+score), and Tw samples with >1000 bacilli in Average filed (each 6+ score) BI = 1+1+6+6/ 4 = 3.5 Ref: Park 25th edition Pgno : 341-342",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Communicable diseases",
+    "keyPoints": [
+      "RIDLEY'S LOGARITHMIC SCALE FOR BACTERIAL INDEX Bacterial/ Bacteriological Index (BI) : Density of bacilli in smears, including both living and dead bacilli."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_1020",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Centrosome duplication takes place in -",
+  "options": [
+    "M phase",
+    "GO phase",
+    "S phase",
+    "G2 phase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Centrosome duplication is heavily regulated by cell cycle controls. This link between the cell cycle and the centrosome cycle is mediated by cyclin-dependent kinase 2 (Cdk2). There has been ample evidence that Cdk2 is necessary for both DNA replication and centrosome duplication, which are both key events in S phase. It has also been shown that Cdk2 complexes with both cyclin A and cyclin E and this complex is critical for centrosome duplication. Three Cdk2 substrates have been proposed to be responsible for regulation of centriole duplication. These include: nucleophosmin (NPM/B23), CP110, and MPS1. Nucleophosmin is only found in unreplicated centrosomes and it's phosphorylation by Cdk2/cyclin E removes NPM from the centrosomes, initiating procentriole formation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "Centrosome duplication is heavily regulated by cell cycle controls.",
+      "This link between the cell cycle and the centrosome cycle is mediated by cyclin-dependent kinase 2 (Cdk2).",
+      "There has been ample evidence that Cdk2 is necessary for both DNA replication and centrosome duplication, which are both key events in S phase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

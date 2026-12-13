@@ -2,35 +2,34 @@
   "qid": "MedMCQID_PATHOLOGY_0009",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
     "#ExceptTrap"
   ],
-  "stem": "Which of the following statements is false about apoptosis?",
+  "stem": "True about adult polycystic kidney disease is all, except:",
   "options": [
-    "No inflammation",
-    "Intact plasma membrane",
-    "Swelling of organelles",
-    "Affected by dedicated genes"
+    "Autosomal dominant inheritance",
+    "Hypertension is rare",
+    "Can be associated with cysts in liver, lungs and pancreas",
+    "Pyelonephritis is common"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Apoptosis is genetically regulated, hence apoptosis is sometimes referred to as programmed cell death. Plasma membrane remains intact in apoptosis hence there is no leakage of enzymes and inflammation. Apoptosis cause activation of caspase and proteases which cause cells to shrink. Hence organelle swelling is not a feature of apoptosis. Characteristic feature of apoptosis microscopically is chromatin condensation.",
+  "explanationSummary": "Hypertension is common in patients with autosomal dominant polycystic kidney disease. It is present in 75% of adult patients and 25% of children.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pathology High-Yield",
     "keyPoints": [
-      "Apoptosis is genetically regulated, hence apoptosis is sometimes referred to as programmed cell death.",
-      "Plasma membrane remains intact in apoptosis hence there is no leakage of enzymes and inflammation.",
-      "Apoptosis cause activation of caspase and proteases which cause cells to shrink."
+      "Hypertension is common in patients with autosomal dominant polycystic kidney disease.",
+      "It is present in 75% of adult patients and 25% of children."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

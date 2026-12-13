@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1177",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "preoperative_assessment_and_monitoring_in_anaest",
+  "topicName": "Preoperative assessment and monitoring in anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 65-year-old man undergoes a low anterior resection for rectal cancer. On the fifth day in hospital, his physical examination shows a temperature of 39degC (102degF), blood pressure of 150/90 mm Hg, pulse of 110 beats per minute and regular, and respiratory rate of 28 breaths per minute. A computed tomography (CT) scan of the abdomen reveals an abscess in the pelvis. Which of the following most accurately describes his present condition?",
+  "options": [
+    "Systemic inflammatory response syndrome (SIRS)",
+    "Sepsis",
+    "Severe sepsis",
+    "Septic shock"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The correct diagnosis is sepsis. Systemic inflammatory response syndrome (SIRS) involves 2 or more of the following: temperature >38degC (100degF) or 90 beats per minute, respiratory rate >20 or PaCO2 12,000 or 10% immature neutrophils. Sepsis = SIRS + documented infection. Severe sepsis = sepsis + organ dysfunction or hypoperfusion (lactic acidosis, oliguria, or altered mental status). Septic shock = sepsis + organ dysfunction + hypotension (systolic blood pressure 90 mm Hg with vasopressors).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Preoperative assessment and monitoring in anaesthesia",
+    "keyPoints": [
+      "The correct diagnosis is sepsis.",
+      "Sepsis = SIRS + documented infection.",
+      "Severe sepsis = sepsis + organ dysfunction or hypoperfusion (lactic acidosis, oliguria, or altered mental status)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

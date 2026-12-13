@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PATHOLOGY_0067",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2018",
+  "topicName": "AIIMS 2018",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following causes vasodilation?",
+  "stem": "Which of the following is not a provisional entity as per WHO 2016 classification of Acute leukemia?",
   "options": [
-    "Thromboxane A2",
-    "Prostaglandin E2",
-    "Histamine",
-    "Serotonin"
+    "AML with hyperploidy",
+    "ALL with BCR - ABL like mutatio",
+    "AML with BCR - ABL",
+    "Early T - cell precursor leukemia / Lymphoma"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Major vasoactive amine responsible for vasodilation is Histamine. It causes dilation of aerioles and increases the permeability of venules. Prostaglandins can also cause vasodilation but major chemical responsible is histamine. Serotonin (5hydroxytryptamine) is a preformed vasoactive mediator present in platelets and ceain neuroendocrine cells, such as in the gastrointestinal tract, and in mast cells in rodents but not humans.",
+  "explanationSummary": "In Myeloid/lymphoid neoplasms with eosinophilia nad rearrangement of PDGFRA, PDGFRB, OR FGFR1, or with PCM1-JAK2 Provisional entity: Myeloid/ lymphoid neoplasms with PCM1-JAK2 In MDS Provisional entity: Refractory cytopenia of childhood In AML and related neoplasms Provisional entity: AML with BCR-ABL1 Provisional entity: AML with mutated RUNX1 In B cell lymphoblastic leukemia Provision entity: B-lymphoblastic leukemia/ lymphoma, BCR-ABL1-like Provision entity: B-lymphoblastic leukemia/ lymphoma with iAMP21 In T cell lymphoblastic leukemia Provisional entity: Early T-cell precursor lymphoblatic leukemia Provisional entity: Natural killer (NK) cell lymphoblastic leukemia/ lymphoma",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2018",
     "keyPoints": [
-      "Major vasoactive amine responsible for vasodilation is Histamine.",
-      "It causes dilation of aerioles and increases the permeability of venules.",
-      "Prostaglandins can also cause vasodilation but major chemical responsible is histamine."
+      "Key answer: AML with hyperploidy"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -2,32 +2,35 @@
   "qid": "MedMCQID_ORTHOPEDICS_0027",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "osteochondritis_and_avascular_necrosis",
-  "topicName": "Osteochondritis and Avascular Necrosis",
+  "topicId": "bone_tumour",
+  "topicName": "Bone Tumour",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Bakers cyst is a type of:",
+  "stem": "Generally, radiotherapy should not be used for treating benign conditions. The only possible exception being:",
   "options": [
-    "Pulsion diveiculum of knee joint",
-    "Retention cyst",
-    "Bursitis",
-    "Benign tumor"
+    "Chondromyxoid fibroma",
+    "Extensive pigmented villonodular synovitis",
+    "Benign fibrous histiocytoma",
+    "Desmoplastic fibroma so extensive that it cannot be surgically excise"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Baker's cyst:- It is a pulsion diveiculum of knee joint.- It usually found in the posterior aspect of the knee joint.- It is associated with medial meniscal injury.",
+  "explanationSummary": "Extensive pigmented villonodular synovitisPVNS is commonly seen around knee. Synovial inflammation occurs due to cholesterol and pigment deposition. Radiotherapy may alleviate this disease. Else one has to go with synovectomy. Malignant transformation is reported but very rare.SYNOVIAL SARCOMA is a soft tissue tumor that does not have synovial origin despite its name. It is a rare but aggressive tumor that arises from tendon sheaths or joint capsules where there are multipotent stem cell rests that differentiate into mesenchymal as well as epithelial structures, hence a BIPHASIC TUMOR. It is characterized by Ctrl (X;18). Excision is the treatment of choice.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Osteochondritis and Avascular Necrosis",
+    "title": "Bone Tumour",
     "keyPoints": [
-      "Baker's cyst:- It is a pulsion diveiculum of knee joint.- It usually found in the posterior aspect of the knee joint.- It is associated with medial meniscal injury."
+      "Extensive pigmented villonodular synovitisPVNS is commonly seen around knee.",
+      "Synovial inflammation occurs due to cholesterol and pigment deposition.",
+      "Radiotherapy may alleviate this disease."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

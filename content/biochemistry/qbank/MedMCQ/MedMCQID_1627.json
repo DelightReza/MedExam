@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1627",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "mutations_codons",
+  "topicName": "Mutations & Codons",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following statement is wrong?",
+  "options": [
+    "Mutations within the exon can be detrimental and mutation in introns will not change the protein",
+    "Mutation of the TATA box markedly reduces the transcription",
+    "Change of purine by a pyrimidine is known as transition",
+    "Silent mutation does not lead to change in amino acid"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Single-base changes (point mutations) may be transitions transversions. Transition Transversions Given pyrimidine is changed to the other pyrimidine or Given purine is changed to the other purine Purine to either of the two pyrimidines or Pyrimidine into either of the two purines Introns Intervening sequences, present in between exons. Transcribed but not translated. Mutation in introns will not reach the protein. But mutation in exon will alter the protein. Silent mutation Non-sense mutation Mis-sense mutation Amino acid is not changed Amino acid codon is replaced by a stop codon. Amino acid is replaced by another amino acid.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Mutations & Codons",
+    "keyPoints": [
+      "Single-base changes (point mutations) may be transitions transversions.",
+      "Transcribed but not translated.",
+      "Mutation in introns will not reach the protein."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

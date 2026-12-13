@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3621",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "tca_cycle",
+  "topicName": "TCA Cycle",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following intermediates of TCA cycle is depleted in Type-I Diabetes mellitus to suppress TCA cycle?",
+  "options": [
+    "Succinate",
+    "Malate",
+    "Ketoglutarate",
+    "Oxaloacetate"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Remember diabetic condition is similar to fasting/starvation (catabolic state) as body tissues does not get enough glucose. Hence gluconeogenesis and lipolysis is upregulated. TCA suppression in diabetes occurs due to following reasons: Oxaloacetate is used up for gluconeogenesis, which is not available for TCA. Excess lipolysis leads to increased beta oxidation of fatty acids which lead to the formation of excess NADH , which fuher depletes NAD. This suppresses TCA. Acetyl CoA is diveed to ketone body synthesis.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "TCA Cycle",
+    "keyPoints": [
+      "Remember diabetic condition is similar to fasting/starvation (catabolic state) as body tissues does not get enough glucose.",
+      "Hence gluconeogenesis and lipolysis is upregulated.",
+      "TCA suppression in diabetes occurs due to following reasons: Oxaloacetate is used up for gluconeogenesis, which is not available for TCA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

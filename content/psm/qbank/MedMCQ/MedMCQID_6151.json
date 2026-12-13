@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6151",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A test was done to compare serum cholesterol levels in obese and non-obese women. The test for significance of difference is :",
+  "options": [
+    "Paired T test",
+    "Student T test for independent variables",
+    "Chi square",
+    "Fischer test"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Student t test for independent variables The variable measured is serum cholesterol which is normally distributed in the population .The two groups are independent of each other",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "Student t test for independent variables The variable measured is serum cholesterol which is normally distributed in the population .The two groups are independent of each other"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

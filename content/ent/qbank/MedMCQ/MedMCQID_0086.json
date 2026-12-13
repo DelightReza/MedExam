@@ -2,10 +2,10 @@
   "qid": "MedMCQID_ENT_0086",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "fmge_2018",
-  "topicName": "FMGE 2018",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
@@ -13,23 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Adam's apple seen in boys is because of:",
+  "stem": "At which level sound is painful -",
   "options": [
-    "Hyoid bone",
-    "Tracheal rings",
-    "Thyroid cailage",
-    "Cricoid cailage"
+    "100-120dB",
+    "80-85dB",
+    "60-65dB",
+    "20-25dB"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Prominance of Thyroid cailage (because of sharp angle) in males is called Adam's apple. Thyroid cailage with right and left lamina both meet at midline and form an angle of 90deg in males, 120deg in females. At rest it lies at level of C3",
+  "explanationSummary": "Intensity Whisper - 30 dB Normal conversation - 60 dB Shout - 90 dB Discomfort of ear - 120 dB Pain in ear -130 dB Ref. Dhingra, 6/e, p 19",
   "distractorExclusions": [],
   "pearl": {
-    "title": "FMGE 2018",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "Prominance of Thyroid cailage (because of sharp angle) in males is called Adam's apple.",
-      "Thyroid cailage with right and left lamina both meet at midline and form an angle of 90deg in males, 120deg in females.",
-      "At rest it lies at level of C3"
+      "Intensity Whisper - 30 dB Normal conversation - 60 dB Shout - 90 dB Discomfort of ear - 120 dB Pain in ear -130 dB Ref."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

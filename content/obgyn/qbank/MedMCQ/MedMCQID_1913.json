@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_OBGYN_1913",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "sexually_transmitted_disease_in_the_female",
+  "topicName": "Sexually Transmitted Disease in the Female",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "According to Naegele's rule, calculate EDD of a patient with LMP 9/1/2017:",
+  "options": [
+    "16/10/2017",
+    "16/09/2017",
+    "16/11/2017",
+    "9/10/2017"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "* Adding 7 days + 9 months to LMP gives EDD* Naegele's rule is based on 28 days regular cycle* If the cycle is shorter or longer than 28 days, EDD will be corrected and written as corrected EDD.For irregular cycles:1. If she is having 40 days cycle regularly, to get corrected EDD, add (40-28) with the EDD calculated from LMP.2. If she is having 21 days cycle regularly, to get corrected EDD, substract (28-21) 7 with the EDD calculated from LMP.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sexually Transmitted Disease in the Female",
+    "keyPoints": [
+      "If she is having 40 days cycle regularly, to get corrected EDD, add (40-28) with the EDD calculated from LMP.2.",
+      "If she is having 21 days cycle regularly, to get corrected EDD, substract (28-21) 7 with the EDD calculated from LMP."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

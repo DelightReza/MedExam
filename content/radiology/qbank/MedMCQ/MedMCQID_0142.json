@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0142",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "miscellaneous",
-  "topicName": "Miscellaneous",
+  "topicId": "radiotherapy_pa_1",
+  "topicName": "Radiotherapy Pa 1",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "True statement regarding this diagnosis is:",
+  "stem": "Intraoperative Radiotherapy for treating pancreatic carcinoma mainly uses",
   "options": [
-    "Recurrence is a common complication",
-    "Common in children and rare in adults",
-    "May be overlooked as clinically occult",
-    "Is not associated with other bony/cartilagionus injury"
+    "Alpha Rays",
+    "Gamma Rays",
+    "Electron Beam",
+    "Proton beam"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Recurrence is a common complicationThere is incongruency between Glenoid (red arrow) and Humeral head (yellow arrow) which is lying inferior to Coracoid process (blue) - suggests Sub-coracoid/Anterior shoulder dislocation. Anterior shoulder dislocation is very common, often seen in adults and is recurrent. Associated with Bankart's lesion Q and Hill-Sach's defect Q.",
+  "explanationSummary": "Electron Beam is preferred for intraoperative Radiotherapy. The Intraoperative radiotherapy (IO) appears to be an ideal therapeutic strategy for pancreatic cancer, Having the advantage of enabling the delivery of high doses of radiation to areas that are at risk for microscopic disease, saving critical organs and reducing the possibility of inducing radiotoxicity.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Miscellaneous",
+    "title": "Radiotherapy Pa 1",
     "keyPoints": [
-      "Anterior shoulder dislocation is very common, often seen in adults and is recurrent.",
-      "Associated with Bankart's lesion Q and Hill-Sach's defect Q."
+      "Electron Beam is preferred for intraoperative Radiotherapy."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_2254",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is a pre-requisite for the Chi square test to compare -",
+  "options": [
+    "Both sample should be mutually exclusive",
+    "Both sample need not be mutually exclusive",
+    "Normal distribution",
+    "All of the above"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Both sample should be mutually exclusive o Chisquare test and fisher's exact test has following assumptions:- i) Random Sampling of data ii) Data must from contingency table which contains the values that are numbers of subjects observed. iii) The categories defining the rows and columns of contigency table must be mutually exclusive. iv) Subjects are independent. v) The measurement are independent.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "iii) The categories defining the rows and columns of contigency table must be mutually exclusive.",
+      "iv) Subjects are independent.",
+      "v) The measurement are independent."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

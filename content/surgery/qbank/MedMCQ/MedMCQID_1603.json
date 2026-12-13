@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1603",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "cardio_thoracic_surgery",
+  "topicName": "Cardio thoracic surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Early and reliable indication of air embolisms during anaesthesia can be obtained by continous monitoring of:",
+  "options": [
+    "ECG",
+    "Blood Pressure",
+    "End-tidal CO2",
+    "Oxygen Saturation"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Capnography: It is the continuous measurement of end tidal CO2 and its waveforms. It works on the principle that infrared light is absorbed by CO2. Useful in diagnosing pulmonary embolism by air, Fat or thrombus (sudden fall in End-tidal CO2 occurs). It may become zero if the embolus is large enough to block pulmonary circulation. Ref:Sabiston 20th edition pgno: 296",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardio thoracic surgery",
+    "keyPoints": [
+      "Capnography: It is the continuous measurement of end tidal CO2 and its waveforms.",
+      "It works on the principle that infrared light is absorbed by CO2.",
+      "Useful in diagnosing pulmonary embolism by air, Fat or thrombus (sudden fall in End-tidal CO2 occurs)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0108",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "misc",
-  "topicName": "Misc.",
+  "topicId": "cardiovascular_system",
+  "topicName": "Cardiovascular system",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,22 +13,21 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Ascorbic acid is a potent enhancer of iron absorption because it:",
+  "stem": "Vitamin K dependent coagulation factors include",
   "options": [
-    "Enhances the absorption of heme iron",
-    "Enhances the activity of heme oxygenase",
-    "Is a reducing agent, thereby helping to keep iron in the ferrous state",
-    "Decreases the production of ferritin by enterocytes"
+    "II and III",
+    "IX and X",
+    "III and V",
+    "VIII and XII"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Is a reducing agent, thereby helping to keep iron in the ferrous stateAscorbic acid enhances iron absorption mostly by its reducing capacity, keeping iron in the ferrous state. Ascorbic acid does not enhance heme iron absorption, nor does it affect heme oxygenase activity or the production of ferritin or transferrin.",
+  "explanationSummary": "Vitamin K is an essential factor to a liver carboxylase that adds a carboxyl group to glutamic acid residues on five of the impoant clotting factors: prothrombin, Factor VII, Factor IX, Factor X, and protein C.Ref: Guyton and Hall textbook of medical physiology 13th edition. Page: 490",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Misc.",
+    "title": "Cardiovascular system",
     "keyPoints": [
-      "Is a reducing agent, thereby helping to keep iron in the ferrous stateAscorbic acid enhances iron absorption mostly by its reducing capacity, keeping iron in the ferrous state.",
-      "Ascorbic acid does not enhance heme iron absorption, nor does it affect heme oxygenase activity or the production of ferritin or transferrin."
+      "Key answer: IX and X"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

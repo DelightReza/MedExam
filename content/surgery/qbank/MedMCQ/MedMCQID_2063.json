@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_2063",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the preoperative imaging study of choice for gastrinoma ?",
+  "options": [
+    "Magnetic resonance imaging (MRI)",
+    "Endoscopic ultrasound (EUS)",
+    "Somatostatin receptor scintigraphy",
+    "CT scan"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CT will detect most lesions >1cm in size and magnetic resonance imaging (MRI) is comparable. Endoscopic ultrasound (EUS) is more sensitive than these other non-invasive imaging tests, but it still misses many of the smaller lesions, and may confuse normal lymph nodes or gastrinomas. Currently, the preoperative imaging study of choice for gastrinoma is somatostatin-receptor scintigraphy (the octreotide scan). When the pretest probability of gastrinoma is high, the sensitivity and specificity of this modality approach 100%. Gastrinoma cells contain type II somatostatin receptors that bind the indium-labeled somatostatin analogue (octreotide) with high affinity, making imaging with a gamma camera possible. Currently, angiographic localization studies are in frequently performed for gastrinoma.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "CT will detect most lesions >1cm in size and magnetic resonance imaging (MRI) is comparable.",
+      "Endoscopic ultrasound (EUS) is more sensitive than these other non-invasive imaging tests, but it still misses many of the smaller lesions, and may confuse normal lymph nodes or gastrinomas.",
+      "Currently, the preoperative imaging study of choice for gastrinoma is somatostatin-receptor scintigraphy (the octreotide scan)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

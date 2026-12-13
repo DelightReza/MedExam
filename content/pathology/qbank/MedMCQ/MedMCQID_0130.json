@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PATHOLOGY_0130",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "blood",
   "topicName": "Blood",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Ring sideroblasts, with iron laden occurs in",
+  "stem": "Effective red cell diameter",
   "options": [
-    "Endoplasmic reticulum",
-    "Nucleus",
-    "Mitochondria",
-    "Nuclear membrane"
+    "Different in males and females",
+    "Diameter of 500 microns",
+    "Thalassemia minor anemia may present with normal RBC diameter",
+    "Mixed iron and folic deficiency anemia produce microcytic"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "i.e. (Mitochondria) : (301-Harsh Mohan 6th ) (625-Robbins & Cotran-Pathologic basis of disease 8th)Ringed sideroblasts is characteristic of sideroblastic anemia /Myelodysplastic SyndromeRinged sideroblast in which haem synthesis is disturbed as occurs in sideroblastic anaemiasRinged sideroblasts containing numerous large granules, often forming a complete or partial ring around the nucleus. These ringed arrangement of these granules is due to presence of iron laden mitochondria around the nucleus",
+  "explanationSummary": "Answer: (C) Thalassemia minor anemia may present with normal RBC diameter (265-68-Hrshmohon 7th) (630= Rabbins- basis disease)Red blood cell distribution width (RDW or RCDW) is a measure of the variation of red blood cell (RBC) volume that is reported as part of a standard complete blood count. Usually red blood cells are a standard size of about 6-8 pm in diameter. Certain disorders, however, cause a significant variation in cell size. Higher RDW values indicate greater variation in size. Normal reference range in human red blood cells is 11.5-14.5%. If anemia is observed, RDW test results are often used together with mean corpuscular volume (MCV) results to determine the possible causes of the anemia. It is mainly used to differentiate an anemia of mixed causes from an anemia of a single cause.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Blood",
     "keyPoints": [
-      "These ringed arrangement of these granules is due to presence of iron laden mitochondria around the nucleus"
+      "Usually red blood cells are a standard size of about 6-8 pm in diameter.",
+      "Certain disorders, however, cause a significant variation in cell size.",
+      "Higher RDW values indicate greater variation in size."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0395",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "ultrasound",
+  "topicName": "ULTRASOUND",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Optimal Doppler angle should be",
+  "options": [
+    "90 degrees",
+    "45-60 degrees",
+    "60-80 degrees",
+    "80-110 degrees"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ideal Doppler Angle for color doppler is 0 degrees ,Most blood vessels course parallel to the skin and zero Doppler angle is seldom obtainable. In addition, no Doppler shift is obtained at 90 degrees since the cosine of 90 degrees is 0. Thus, the optimal Doppler angle lies between 45 and 60 degrees.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ULTRASOUND",
+    "keyPoints": [
+      "Ideal Doppler Angle for color doppler is 0 degrees ,Most blood vessels course parallel to the skin and zero Doppler angle is seldom obtainable.",
+      "In addition, no Doppler shift is obtained at 90 degrees since the cosine of 90 degrees is 0.",
+      "Thus, the optimal Doppler angle lies between 45 and 60 degrees."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

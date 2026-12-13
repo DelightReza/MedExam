@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1504",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacodynamics",
+  "topicName": "Pharmacodynamics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Dose response curves of salbutamol for bronchodilation and tachycardia are widely separated on the dose axis. This information suggests that salbutamol is:",
+  "options": [
+    "Highly potent cardiac stimulant",
+    "Highly efficacious bronchodilator",
+    "Highly toxic drug",
+    "Highly selective drug"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Dose response curve of any drug: The left sided curve is representing the bronchodilation and the right sided curve is representing the tachycardia effect of salbutamol. If the distance between the two curves increases, the drug will produce only the desired effect at low dose, side effects will appear only at very high dose. The drug will be more safer. More the distance between left and right curves, more selective the drug is. So the answer is'd'.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacodynamics",
+    "keyPoints": [
+      "Dose response curve of any drug: The left sided curve is representing the bronchodilation and the right sided curve is representing the tachycardia effect of salbutamol.",
+      "If the distance between the two curves increases, the drug will produce only the desired effect at low dose, side effects will appear only at very high dose.",
+      "The drug will be more safer."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

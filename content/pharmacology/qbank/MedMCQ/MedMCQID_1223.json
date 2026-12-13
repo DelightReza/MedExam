@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1223",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "mycobacterial_diseases_tb_leprosy_and_mac",
+  "topicName": "Mycobacterial Diseases (TB, Leprosy and MAC)",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "Mutation in which of the following genes is responsible for development of INH resistance in mycobacteria?",
+  "options": [
+    "KatG",
+    "embB",
+    "pncA",
+    "rpoB"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "KatG (catalase peroxidase) conves INH (prodrug) to its active form which fuher inhibits inhA and KasA gene which leads to inibition of synthesis of mycolic acid (present in bacterial cell wall) leading to cell death. The most common mechanism which confers high level INH resistance is by mutation of the catalase-peroxidase (KatG) gene so that the bacilli do not generate the reactive metabolite of INH. This type of resistance cannot be overcome therefore INH should be stopped. DRUG RESISTANCE MUTATION IN GENE Rifampicin rpoB Isoniazid katG and inhA Ethambutol embB Pyrazinamide pncA",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Mycobacterial Diseases (TB, Leprosy and MAC)",
+    "keyPoints": [
+      "The most common mechanism which confers high level INH resistance is by mutation of the catalase-peroxidase (KatG) gene so that the bacilli do not generate the reactive metabolite of INH.",
+      "This type of resistance cannot be overcome therefore INH should be stopped.",
+      "DRUG RESISTANCE MUTATION IN GENE Rifampicin rpoB Isoniazid katG and inhA Ethambutol embB Pyrazinamide pncA"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

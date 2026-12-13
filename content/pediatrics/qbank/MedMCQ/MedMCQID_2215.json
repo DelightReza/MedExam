@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_2215",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "pediatrics_high_yield",
+  "topicName": "Pediatrics High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following would be the plasma osmolatity of child with plasma Na+ 125 mEq/L, glucose of 108mg/d1, and blood urea nitrogen (BUN) of 140 mg/dl -",
+  "options": [
+    "360 mOsm/kg",
+    "306 mOsm/kg",
+    "312 mOsm/kg",
+    "318 mOsm/kg"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ans. is `b' i.e., 306 mOsm/kg Osmolality = 2 (Na+) + .055 + .36 (mOSM/L (meq/L) (mg/dl) (mg/dl). o Replacing values given in the question. Osmolaity = 2 (125 meq/1) + .055X108mg/dL+.36 X 140mg dL = 306 mOsm/L.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pediatrics High-Yield",
+    "keyPoints": [
+      "is `b' i.e., 306 mOsm/kg Osmolality = 2 (Na+) + .055 + .36 (mOSM/L (meq/L) (mg/dl) (mg/dl).",
+      "o Replacing values given in the question.",
+      "Osmolaity = 2 (125 meq/1) + .055X108mg/dL+.36 X 140mg dL = 306 mOsm/L."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

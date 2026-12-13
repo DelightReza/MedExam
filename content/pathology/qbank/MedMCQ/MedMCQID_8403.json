@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8403",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "dermatology_and_infectious_disease",
+  "topicName": "dermatology and infectious disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mutation seen in malignant melanoma is",
+  "options": [
+    "N-MYC",
+    "RB gene",
+    "CDKN2A",
+    "p53"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CDKN2A is a complex locus that encodes three different tumor sup- pressors, p15/INK4b, p16/INK4a, and p14/ARF. Of these, loss of p16/INK4a is clearly implicated in human melanoma, and experimental evidence also suppos a role for loss of p14/ARF. As already mentioned, p16/ INK4a inhibits cyclin-dependent kinase 4 (CDK4) and cyclin-dependent kinase 6 (CDK6), thus reinforcing the ability of the RB tumor suppressor to block cells in the G1 phase of the cell cycle. By contrast, p14/ARF enhances the activity of the p53 tumor suppressor by inhibiting MDM2, an oncoprotein that stimulates p53 degradation. CDKN2A is mutated in approximately 10% of sporadic melanomas, and these mutations uniformly abolish the production of p16/INK4a and more variably affect p14/ ARF.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "dermatology and infectious disease",
+    "keyPoints": [
+      "CDKN2A is a complex locus that encodes three different tumor sup- pressors, p15/INK4b, p16/INK4a, and p14/ARF.",
+      "Of these, loss of p16/INK4a is clearly implicated in human melanoma, and experimental evidence also suppos a role for loss of p14/ARF.",
+      "By contrast, p14/ARF enhances the activity of the p53 tumor suppressor by inhibiting MDM2, an oncoprotein that stimulates p53 degradation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

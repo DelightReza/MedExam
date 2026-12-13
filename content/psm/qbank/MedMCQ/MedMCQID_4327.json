@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4327",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "definitions_concepts",
+  "topicName": "Definitions & Concepts",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If 10 women use IUCD for 10 years and assuming the failure rate of IUCD at 2/HWY, the number of expected accidental pregnancies would be-",
+  "options": [
+    "1",
+    "2",
+    "5",
+    "20"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "- Given PI=2 ; Time =10 x 12 =120 months ; No. of women = 10 - Number of expected accidental pregnancies = Pearl Index X Time X No. of women / 1200 = 2 x 120 x 10 / 1200 = 2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Definitions & Concepts",
+    "keyPoints": [
+      "- Given PI=2 ; Time =10 x 12 =120 months ; No.",
+      "of women = 10 - Number of expected accidental pregnancies = Pearl Index X Time X No.",
+      "of women / 1200 = 2 x 120 x 10 / 1200 = 2"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

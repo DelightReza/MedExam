@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4206",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "obstetric_care_in_rch_visits_ifa_tt_mch_indicato",
+  "topicName": "Obstetric Care in RCH: Visits, IFA, TT, MCH Indicators",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If bih rate of a sub-centre of population 5000 is 25/1000 then expected no. of pregnancies in a year will be:",
+  "options": [
+    "69",
+    "125",
+    "138",
+    "150"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Expected no. of live bihs (Y)/year = Bih rate (per 1000 population) x population of the area /1000 As some pregnancies may not result in a live bih (i.e. aboions and stillbihs may occur), the expected number of live bihs would be an under-estimation of the total number of pregnancies. Hence, a correction factor of 10% is required, i.e. add 10% to the figure obtained above. So, the total number of expected pregnancies (Z) = Y + 10% of Y Given Bih rate is 25/1000 population Population under the sub-center 5000 Therefore, expected number of live bihs= {25 x 5000}/1000= 125 bihs Correction factor (pregnancy wastage) = 10% of 125 say 13 Therefore, total no. of expected 125 + 13 =138 pregnancies in a year",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obstetric Care in RCH: Visits, IFA, TT, MCH Indicators",
+    "keyPoints": [
+      "of live bihs (Y)/year = Bih rate (per 1000 population) x population of the area /1000 As some pregnancies may not result in a live bih (i.e.",
+      "aboions and stillbihs may occur), the expected number of live bihs would be an under-estimation of the total number of pregnancies.",
+      "Hence, a correction factor of 10% is required, i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

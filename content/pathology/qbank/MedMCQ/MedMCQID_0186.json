@@ -2,33 +2,34 @@
   "qid": "MedMCQID_PATHOLOGY_0186",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "lukemia",
-  "topicName": "Lukemia",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Which of the following does not predispose to leukemia?",
+  "stem": "Gaucher's disease is inherited as?",
   "options": [
-    "Genetic disorder",
-    "Alcohol",
-    "Smoking",
-    "Chemical exposure"
+    "Autosomal recessive",
+    "Autosomal dominant",
+    "X-linked recessive",
+    "X-linked dominant"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Alcohol Leukemia risk factors1) Generala) Gender: Men are more likely to develop CML, CLL and AML than women.b) Age: The risk of most leukemias, with the exception of ALL, typically increases with age.2) Geneticsa) Family history: First degree relatives of CLL patients, or having an identical twin who has or had AML or ALL, increases the risk for developing the disease.b) Genetic diseases: AML has been associated with Down syndrome, Klinefelter syndrome, Patau syndrome, Fanconi anemia, Bloom syndrome, Ataxia telangiectasia, and Kostman syndrome, may play a role in the development of leukemia.3) Smoking: Smoking cigarettes does increase the risk of developing AML.4) Exposuresa) Radiation: Exposure to high-energy radiation (e.g., atomic bomb explosions) and intense exposure to low- energy radiation from electromagnetic fields (e.g., power l…",
+  "explanationSummary": "Gaucher disease results from mutation in the gene that encodes glucocerebrosidase. There are three autosomal recessive variants of Gaucher disease resulting from distinct allelic mutations. Common to all is variably deficient activity of a glucocerebrosidase that normally cleaves the glucose residue from ceramide. This deficit leads to an accumulation of glucocerebroside, an intermediate in glycolipid metabolism, in the mononuclear phagocytic cells and their transformation into so-called Gaucher cells. (Robbins Basic Pathology,9th edition,pg no. 231)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Lukemia",
+    "title": "General pathology",
     "keyPoints": [
-      "Key answer: Alcohol"
+      "Gaucher disease results from mutation in the gene that encodes glucocerebrosidase.",
+      "There are three autosomal recessive variants of Gaucher disease resulting from distinct allelic mutations.",
+      "Common to all is variably deficient activity of a glucocerebrosidase that normally cleaves the glucose residue from ceramide."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

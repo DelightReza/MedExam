@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_FORENSIC_0305",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "forensic",
+  "topicId": "injuries",
+  "topicName": "Injuries",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Destructive power of bullet is determined by all except",
+  "options": [
+    "Velocity of bullet",
+    "Weight of bullet",
+    "Shape of bullet",
+    "Kinetic energy"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Shape of bullet * Tissue damage (or destructive power of bullet) is dependent on striking (kinetic) energy of bullet, which is proportional to its mass and square of velocity (KE = Vi mv2). So modern bullets are designed to have smaller mass allowing transportation of large amount of ammunition and high velocity, as velocity is more important determinant in destructive power of bullet.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Injuries",
+    "keyPoints": [
+      "Shape of bullet * Tissue damage (or destructive power of bullet) is dependent on striking (kinetic) energy of bullet, which is proportional to its mass and square of velocity (KE = Vi mv2).",
+      "So modern bullets are designed to have smaller mass allowing transportation of large amount of ammunition and high velocity, as velocity is more important determinant in destructive power of bullet."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

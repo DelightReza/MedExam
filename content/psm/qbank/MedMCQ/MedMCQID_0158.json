@@ -2,35 +2,33 @@
   "qid": "MedMCQID_PSM_0158",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
   "topicId": "psm_high_yield",
   "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "All is true regarding case fatality rate except ?",
+  "stem": "If the prevalene is very low as compared to the incidence for a disease, it implies -",
   "options": [
-    "Represents killing power of disease",
-    "Closely related to viruleance",
-    "Very useful for chronic diseases",
-    "May vary in different epidemic for same disease"
+    "Disease is very fatal and/or easily curable",
+    "Disease is nonfatal",
+    "Calculation of prevalence and incidence is wrong",
+    "Nothing can be said, as they are independent"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Very useful for chronic disease CFR is typically used in acute infectious disease e.g. food poisoning, cholera, measles. o Its usefulness in chronic disease is limited, because the period from onset to death is long and variable. CFR is closely related to virulence of agent. o Limitation of CFR is that time period is not specified. o The case fatality rate for the same disease may vary in different epidemics because of changes in host, agent and environment factors. o Case fatality rate is the complement of survival rate. CFR =1 - survival rate CRF will be more if survival rate is less more patients are dying due to disease (i.CFR) or in other words less patients are surviving survival rate).",
+  "explanationSummary": "Prevalence is less than incidence 1) Disease is very fatal Most of the cases die, so at the time of calculating prevalence the number is usually less than the incidence. 2) Disease is very well curable either by rapid recovery or by treatment Most of the cases recover, so at the time of calculating prevalence the number is usually less than incidence. Prevalence is more than incidence 1) Disease is not fatal but very chronic Due to increased duration, prevalence increases 2) Treatment prevent death but does not cure Due to increased duration, prevalence increases.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Psm High-Yield",
     "keyPoints": [
-      "Very useful for chronic disease CFR is typically used in acute infectious disease e.g.",
-      "food poisoning, cholera, measles.",
-      "o Its usefulness in chronic disease is limited, because the period from onset to death is long and variable."
+      "Prevalence is less than incidence 1) Disease is very fatal Most of the cases die, so at the time of calculating prevalence the number is usually less than the incidence.",
+      "2) Disease is very well curable either by rapid recovery or by treatment Most of the cases recover, so at the time of calculating prevalence the number is usually less than incidence."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

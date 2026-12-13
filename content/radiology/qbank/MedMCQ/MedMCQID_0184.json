@@ -2,33 +2,32 @@
   "qid": "MedMCQID_RADIOLOGY_0184",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "fundamentals_in_radiology",
-  "topicName": "Fundamentals in Radiology",
+  "topicId": "radiotherapy_pa_1",
+  "topicName": "Radiotherapy Pa 1",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Maximum scattering in X-ray plate occurs in",
+  "stem": "Radioisotope study preferred for detection of parathyroid adenoma is?",
   "options": [
-    "Carbon",
-    "Mercury",
-    "H+",
-    "Ca++"
+    "I-131",
+    "Sestamibi scan",
+    "Thallium-201 scan",
+    "Tc 99m-MDP"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Scattering is directly propoional to the number of electrons available in the outer shell of the atom. option A : Carbon has 4 outer shell electrons option B : mercury has 2 outer shell electrons option C : H+ has 0 outer shell electrons option D : Ca++ has 0 outer shell electrons",
+  "explanationSummary": "Sestamibi Scan Is preferred isotope study used for Parathyroid Adenoma I-131 is used for Systemic Radiotherapy of Thyroid Cancers Thallium-201 scan is used for Myocardial Perfusion Tc99m-MDP/Medronate is used for Bone scan",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Fundamentals in Radiology",
+    "title": "Radiotherapy Pa 1",
     "keyPoints": [
-      "Scattering is directly propoional to the number of electrons available in the outer shell of the atom.",
-      "option A : Carbon has 4 outer shell electrons option B : mercury has 2 outer shell electrons option C : H+ has 0 outer shell electrons option D : Ca++ has 0 outer shell electrons"
+      "Key answer: Sestamibi scan"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

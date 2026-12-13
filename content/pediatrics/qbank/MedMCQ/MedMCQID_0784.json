@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_0784",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "pediatrics_high_yield",
+  "topicName": "Pediatrics High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A girl of 8 years suffering from vomiting and diarrhoea for last 2 days when pinched on the abdomen, skin goes within seconds. she is most likely to be suffering from –a) No dehydrationb) Some dehydrationc) Severe dehydrationd) Skin turgor cannot be commented",
+  "options": [
+    "a",
+    "bc",
+    "ac",
+    "ad"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "No dehydration → Skin goes back immediately. Some dehydration → There is a slight delay, but the skin has to go back within 2 seconds. Severe dehydration → The skin goes back after 2 seconds. From this, we can rule out No dehydration but we cannot differentiate between some dehydration and severe dehydration as the specified time is not given in the question",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pediatrics High-Yield",
+    "keyPoints": [
+      "No dehydration → Skin goes back immediately.",
+      "Some dehydration → There is a slight delay, but the skin has to go back within 2 seconds.",
+      "Severe dehydration → The skin goes back after 2 seconds."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

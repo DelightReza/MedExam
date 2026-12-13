@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_3587",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Male patient present to the hospital with abdominal pain and is incidentally detected with an abdominal aoic aneurysm what is the appropriate management ?",
+  "options": [
+    "immediately surgery",
+    "Monitor till size reaches 40mm",
+    "USG monitoring till size of the aneurysm reaches 70mm",
+    "Monitor till size reaches 55mm"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "55mm is the critical diameter of our abdominal aoic aneurysm and surgery should be done even in asymptomatic patients at this level. ref : bailey and love 27th ed",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "55mm is the critical diameter of our abdominal aoic aneurysm and surgery should be done even in asymptomatic patients at this level.",
+      "ref : bailey and love 27th ed"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_OBGYN_0893",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "contraception",
+  "topicName": "Contraception",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "OCP's are contraindicated in women receiving which of the following drug ?",
+  "options": [
+    "Rifampicin",
+    "Ethambutol",
+    "Streptomycin",
+    "Pyrazinamide"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "OCPs are contraindicated in patient on enzyme-inducing drugs like rifampicin, and antiepileptic except sodium valproate. Rifampicin induces cytochrome 450 ,increasing the hepatic hydroxlation of estrogen by which there is a fourfold increase in its metabolism. This causes clearance and deceased effect of estrogen. Reference: Shaw's textbook of Gynaecology 17th edition,page 265.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Contraception",
+    "keyPoints": [
+      "OCPs are contraindicated in patient on enzyme-inducing drugs like rifampicin, and antiepileptic except sodium valproate.",
+      "Rifampicin induces cytochrome 450 ,increasing the hepatic hydroxlation of estrogen by which there is a fourfold increase in its metabolism.",
+      "This causes clearance and deceased effect of estrogen."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

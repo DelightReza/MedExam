@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PATHOLOGY_0082",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
   "topicId": "pathology_high_yield",
   "topicName": "Pathology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 22-year-old female gives the history of recurrent joint pains. She has now developed petechial hemorrhages. She is most likely to have:",
+  "stem": "Which of the following is a negative acute phase reactant?",
   "options": [
-    "Megakaryocytic thrombocytopenia",
-    "Amegakaryocytic thrombocytopenia",
-    "Platelet function defects",
-    "Acquired factor VIII inhibitors"
+    "Ferritin",
+    "Haptoglobin",
+    "Albumin",
+    "reactive protein"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer:. d. Acquired factor VIII inhibitors (Wintrobes p1442-144-.'74;Harrison19/ep734-735, 740, 18/e p982).The clinical presentation in a young female of recurrent joint pains with petechial hemorrhage is suggestive of an autoimmune disease.A female patient is unlike to have hemophilia, as it is an X-linked disorder. However, she can have autoantibodies against factor VIII.",
+  "explanationSummary": "Answer- C. AlbuminAlbumin is a negative acute phase reactant whereas ferritin, CRP and haptoglobin are positive phase reactants.\"The serum levels of most proteins either increase or decrease during the acute phase response. Serum proteins that decrease levels during inflammation are called negative acute phase reactants.C-reactive protein, fibrinogen, protein S, and fibronectin are examples of positive acute phase reactants.Positive Acute Phase ReactantsC-reactive protein (CRP)Serum amyloid AHaptoglobinCeruloplasminalpha 2-Macroglobulinalpha l-Acid glycoproteinFibrinogenComplement (C3, C4)",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pathology High-Yield",
     "keyPoints": [
-      "However, she can have autoantibodies against factor VIII."
+      "Key answer: Albumin"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1685",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If rapidly progressive cancers are missed by a screening test, which type of bias will occur?",
+  "options": [
+    "Lead-time bias",
+    "Length bias",
+    "Selection bias",
+    "Surveillance bias"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Length time bias is a form of selection bias Fast-growing tumours generally have a shoer asymptomatic phase than slower-growing tumours. Thus, there is a shoer period of time during which the cancer is present in the body. As a result, if the same number of slow-growing and fast-growing tumours appear in a year, the screening test detects more slow-growers than fast-growers. If the slow-growing tumours are less likely to be fatal than the fast growers, the people whose cancer is detected by screening do better Ref : Park 23rd edition Pgno : 74",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      "Length time bias is a form of selection bias Fast-growing tumours generally have a shoer asymptomatic phase than slower-growing tumours.",
+      "Thus, there is a shoer period of time during which the cancer is present in the body.",
+      "As a result, if the same number of slow-growing and fast-growing tumours appear in a year, the screening test detects more slow-growers than fast-growers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

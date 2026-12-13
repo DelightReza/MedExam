@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4120",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening",
+  "topicName": "Screening",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Two screening tests in series will increase",
+  "options": [
+    "Sensitivity alone",
+    "Specificity alone",
+    "Both Sensitivity and Negative predicative value",
+    "Both Specificity and Positive predicative value"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Condition 1 Condition 2 Test A,B,C,D,E (Screening Test in series ) Test A | B | C | D | E ** | Specificity & PPV | Sensitivity & NPV (Screening test in Parallel) (Together) * | A B C D E (Together) ** | Sensitivity & NPV | Specificity & PPV",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening",
+    "keyPoints": [
+      "Key answer: Both Specificity and Positive predicative value"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

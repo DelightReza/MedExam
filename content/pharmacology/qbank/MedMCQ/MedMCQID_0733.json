@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0733",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "c_n_s",
+  "topicName": "C.N.S",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Lorazepam can be safely used as a preanesthetic medication in a patient undergoing liver transplantation without fear of excessive CNS depression because the drug is",
+  "options": [
+    "excreted in unchanged form",
+    "actively secreted into the GI tract",
+    "conjugated extrahepatically",
+    "a selective anxiolytic devoid of CNS depressant actions"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Most benzodiazepines are metabolized by liver cytochromes P450. In a patient lacking liver function, benzodiazepines that are metabolized via extrahepatic conjugation (e.g., lorazepam, oxazepam) are safer in terms of the possibility of excessive CNS depression. Lorazepam is metabolized, probably in the lungs, via glucuronidation. Although benzodiazepine actions can be reversed, the drug that acts as an antagonist is flumazenil, not naloxone.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.N.S",
+    "keyPoints": [
+      "Most benzodiazepines are metabolized by liver cytochromes P450.",
+      "In a patient lacking liver function, benzodiazepines that are metabolized via extrahepatic conjugation (e.g., lorazepam, oxazepam) are safer in terms of the possibility of excessive CNS depression.",
+      "Lorazepam is metabolized, probably in the lungs, via glucuronidation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

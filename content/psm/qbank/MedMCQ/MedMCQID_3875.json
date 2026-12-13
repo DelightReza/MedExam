@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3875",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Test used to assess quantitative observations before and after an intervention ?",
+  "options": [
+    "Unpaired T-test",
+    "Paired T-test",
+    "Chi-square test",
+    "Fisher-T-test"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Paired T-test Student t-test Small samples do not follow normal distribution as large ones do. To overcome this problem 't' test was devised by W.S. Cassette whose pen name was 'student' and hence this test was called student T test. Application of test : It is applied to find the significance of difference between two means, when sample size is less than 30. It is applied on a standard population either as : 1. Unpaired `e test : Applied when data is unpaired, i.e. when separate observations are made on inidividuals of two separate groups, and these need to be compared : Null hypothesis is assumed Observed diference between means of two samples is found. Standard error or difference between two means is calculated. t value is estimated. This is the ratio between points 2 and 3.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Paired T-test Student t-test Small samples do not follow normal distribution as large ones do.",
+      "To overcome this problem 't' test was devised by W.S.",
+      "Cassette whose pen name was 'student' and hence this test was called student T test."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

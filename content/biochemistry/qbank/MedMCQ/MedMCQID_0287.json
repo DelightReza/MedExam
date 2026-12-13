@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0287",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Base substitution of GAC (Asp) to GAG (Glu) is an example ofa) Point mutationb) Silent mutationc) Non-sense mutationd) Conserved mutatione) Non-conserved mutation",
+  "options": [
+    "b",
+    "c",
+    "ad",
+    "ab"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "It is a point mutation because only single nucleotide is changed (C by G). It is a conserved mutation because altered AA has same properties as the original one (Both are acidic).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "It is a point mutation because only single nucleotide is changed (C by G).",
+      "It is a conserved mutation because altered AA has same properties as the original one (Both are acidic)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0271",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Denominator of positive predictive value",
+  "options": [
+    "Number of true negatives + number of false negatives",
+    "Number of true positives + number of true negatives",
+    "Number of true positives + number of false positives",
+    "Number of true positives + number of false negatives"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "(Number of true positives + number of false positives) (Ref. Park PSM 22nd/pg. 131).TopicEquation SensitivitySensitivity =a--a+cSpecificitySpecificity =d-b+dPositive predictive valuePPV =a--a + b Negative predictive valueNPV =d--c+d Relative riskRR =a--a + b c--c+d Attribute riskAR =a--a+bc--c+dHardy-Weinberg equilibriumP2 + 2pq + q2 =1p + q = lThe positive predictive value. or precision rate, is the proportion of patients with positive test results who are correctly diagnosed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "(Number of true positives + number of false positives) (Ref.",
+      "or precision rate, is the proportion of patients with positive test results who are correctly diagnosed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

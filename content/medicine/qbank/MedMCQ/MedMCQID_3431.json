@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_3431",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "toxicology",
+  "topicName": "Toxicology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 23-year-old homeless man is found to have consumed alcohol adulterated with methanol. He is started on treatment effective for minimizing the toxicity to methanol. Which of the following is the most likely explanation for the benefit of this treatment?",
+  "options": [
+    "enhances renal excretion of methanol",
+    "prevents biotransformation of methanol",
+    "combines to form a nontoxic polymer",
+    "changes the toxin's volume of distribution"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Ethanol is the standard antidote for methanol. It inhibits the conversion of methanol to its toxic metabolite, formic acid, by alcohol dehydrogenase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Toxicology",
+    "keyPoints": [
+      "Ethanol is the standard antidote for methanol.",
+      "It inhibits the conversion of methanol to its toxic metabolite, formic acid, by alcohol dehydrogenase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

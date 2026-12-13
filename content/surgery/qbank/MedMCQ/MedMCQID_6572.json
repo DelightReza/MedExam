@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_6572",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 42-year-old man is admitted with bleeding from esophageal varices. Investigation reveals that he has an occlusion of the portal vein. There is no evidence of liver cirrhosis. Which test will most likely reveal an underlying predisposing factor for this condition?",
+  "options": [
+    "Hepatitis screening",
+    "Iso-amylase",
+    "Intravenous pyelogram to exclude hydronephrosis",
+    "Coagulation tests to include antithrombin III"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Antithrombin III counteracts excess of thrombin formation. The excess of thrombin facilitates conversion of fibrinogen to fibrin. Portal vein thrombosis will lead to portal hypertension but not hepatic congestion, as seen in Budd-Chiari syndrome. Portal vein thrombosis may occur in cirrhosis, trauma, in patients on contraceptive tablets, and in those who have an increased propensity for thrombus formation. It is also a direct complication of periumbilical infection in the neonate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "Antithrombin III counteracts excess of thrombin formation.",
+      "The excess of thrombin facilitates conversion of fibrinogen to fibrin.",
+      "Portal vein thrombosis will lead to portal hypertension but not hepatic congestion, as seen in Budd-Chiari syndrome."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

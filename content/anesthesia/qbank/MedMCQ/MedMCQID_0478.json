@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0478",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 21-year-old lady with a history of hypersensitivity to neostigmine is posted for an elective caesarean section under general anesthesia. Which is the BEST muscle relaxant of choice in this patient ?",
+  "options": [
+    "Pancuronium",
+    "Atracurium",
+    "Rocuronium",
+    "Vecuronium"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Atracurium is a sho acting nondepolarizing muscle relaxant. Neostigmine is given for reversal of the action of non-depolarizing muscle relaxants. Since this patient has a history of hypersensitivity to neostigmine, atracurium can be used in this patient as it does not require reversal. Nondepolarizing muscle relaxants acts by blocking the postsynaptic receptors in a competitive manner so that acetylcholine cannot occupy the receptors to activate depolarization. Neostigmine acts by inhibiting the enzyme acetylcholinesterase in the cleft of neuromuscular junctions which inturn leads to building up of acetylcholine in the synaptic cleft thereby reversing the effects of non depolarizing muscle relaxants that are competitive agonists. Ref: Textbook Of Pharmacology By Seth page 54.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Atracurium is a sho acting nondepolarizing muscle relaxant.",
+      "Neostigmine is given for reversal of the action of non-depolarizing muscle relaxants.",
+      "Since this patient has a history of hypersensitivity to neostigmine, atracurium can be used in this patient as it does not require reversal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

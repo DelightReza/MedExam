@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1055",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following patients should have their surgery deferred for further cardiac evaluation",
+  "options": [
+    "60 year old chronic smoker and diabetic with uncontrolled blood sugar and hypertension (BP=159/100)",
+    "A 55 year old female patient with mobitz type 2 heart block rhythm",
+    "70 year old male patient with congestive heart failure who has history of dyspnea on exertion",
+    "45 year old female patient who has shortness of breath while climbing upstairs"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Mobitz type 2 heart block is an active cardiac condition that needs further evaluation before proceeding to surgery. Dyspnea at rest or with minimal exertion, decompensated cardiac failure, severe stenotic valvular lesions are other conditions.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "Mobitz type 2 heart block is an active cardiac condition that needs further evaluation before proceeding to surgery.",
+      "Dyspnea at rest or with minimal exertion, decompensated cardiac failure, severe stenotic valvular lesions are other conditions."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

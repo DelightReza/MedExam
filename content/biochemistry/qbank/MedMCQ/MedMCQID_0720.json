@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_0720",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Amino acid with dissociation constant closest to physiological pH is -",
+  "options": [
+    "Serine",
+    "Proline",
+    "Histidine",
+    "Threonine"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Each amino acid have two ionizable group: (r) c-carboxyl group (-COOH), and (ii) c-amino group (-NHr). Beside these two groups, some amino acids have special ionizable groups. e.g. -SH of cysteine, imidazole of histidine. Dissociation constant (pka) is the value of pH at which any ionizable group of amino acid is in 50% ionized form and 50% non-ionized form. Thus, each amino acid has two pka values :- i) pk1 - pH at which 50% of amino acid molecules have a-carboryl group in ionized form (COO-) and 50% molecules have it in unionized form (COOH). ii) pk2 - pH at which 50% of amino acid molecules have a-amino group in ionized form (NH3+) and 50% molecules have it in unionized form (NH2). iii) The value of pk-l and pk-2 is different for different amino acids. But it ranges between 3.5-4.0 for pk-l (i.e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Each amino acid have two ionizable group: (r) c-carboxyl group (-COOH), and (ii) c-amino group (-NHr).",
+      "Beside these two groups, some amino acids have special ionizable groups.",
+      "-SH of cysteine, imidazole of histidine."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

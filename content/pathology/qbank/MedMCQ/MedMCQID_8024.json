@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_8024",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A client is undergoing peritoneal dialysis. The dialysate dwell time is completed, and the dwell clamp is opened to allow the dialysate to drain. The nurse notes that the drainage has stopped and only 500 ml has drained; the amount the dialysate instilled was 1,500 ml. Which of the following interventions would be done first?",
+  "options": [
+    "Change the client’s position.",
+    "Call the physician",
+    "Check the catheter for kinks or obstruction.",
+    "Clamp the catheter and instill more dialysate at the next exchange time"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The first intervention should be to check for kinks and obstructions because that could be preventing drainage. After checking for kinks, have the client change position to promote drainage. Don’t give the next scheduled exchange until the dialysate is drained because abdominal distention will occur, unless the output is within parameters set by the physician. If unable to get more output despite checking for kinks and changing the client’s position, the nurse should then call the physician to determine the proper intervention.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The first intervention should be to check for kinks and obstructions because that could be preventing drainage.",
+      "After checking for kinks, have the client change position to promote drainage.",
+      "Don’t give the next scheduled exchange until the dialysate is drained because abdominal distention will occur, unless the output is within parameters set by the physician."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3724",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 46-year-old woman has had worsening malaise for the past 36 hours. Her urine output is markedly diminished, and it has a cloudy brown appearance. On examination, she has periorbital edema. Laboratory findings include serum creatinine of 2.8 mg/dL and urea nitrogen of 30 mg/dL. A renal biopsy is performed and on microscopic examination shows focal necrosis in glomeruli with glomerular basement membrane breaks and crescent formation. No immune deposits are identified with immunofluorescence. Which of the following autoantibodies is most likely detectable in her serum?",
+  "options": [
+    "Anti-DNA topoisomerase antibody",
+    "Anti-glomerular basement membrane antibody",
+    "Anti-neutrophil cytoplasmic autoantibody",
+    "Antinuclear antibody"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This is pauci-immune crescentic glomerulonephritis. The lack of immune deposits excludes anti-glomerular basement membrane disease (Goodpasture syndrome). Cases can be idiopathic, associated with ANCAs, and limited to the kidney. Rapidly progressive GN often has an abrupt onset with nephritis marked by oliguria. The Anti-DNA topoisomerase antibody is seen with scleroderma, which mainly affects the vasculature. The antinuclear antibody is present with many autoimmune diseases, such as SLE, with immune complex deposition in glomeruli. Anti-HBs may occur in some cases of secondary membranous nephropathy.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "This is pauci-immune crescentic glomerulonephritis.",
+      "The lack of immune deposits excludes anti-glomerular basement membrane disease (Goodpasture syndrome).",
+      "Cases can be idiopathic, associated with ANCAs, and limited to the kidney."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

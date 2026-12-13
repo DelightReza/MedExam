@@ -2,34 +2,33 @@
   "qid": "MedMCQID_MICROBIOLOGY_0100",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A person working in an abattoir presented with pustule on hand which turned into ulcer. Which of the following will best help in diagnosis?",
+  "stem": "All of the following are true about BCG vaccine except.",
   "options": [
-    "Polychrome methylene blue",
-    "Carbol fuchsin",
-    "Acid fast stain",
-    "Calcofluor white"
+    "WHO recommends Danish 1331 strain of M.bovis",
+    "Given intradermally",
+    "Normal saline is a diluent",
+    "Site of injection should be cleaned with spirit"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Cutaneous anthrax generally occurs on exposed surfaces of the arms or hands. A pruritic papule develops 1-7 days after entry of the organisms and rapidly changes into a necrotic ulcer. The lesion is called a malignant pustule. The anthrax bacillus is Gram positive and nonacid fast. The spores do not stain by ordinary methods. When blood films containing anthrax bacilli are stained with polychrome methylene blue for a few seconds and are examined under microscope, an amorphous purplish material is noticed around the bacilli. This represents the capsular material and is characteristic of the anthrax bacillus. This is called \"McFadyean's reaction\" and is employed for the presumptive diagnosis of anthrax. Ref: Ananthanarayan and Paniker's Textbook of Microbiology By Ananthanarayan And Paniker, 2006, Page 242.",
+  "explanationSummary": "Site of injection should be cleaned with soap but not with disinfectant or spirit.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Cutaneous anthrax generally occurs on exposed surfaces of the arms or hands.",
-      "A pruritic papule develops 1-7 days after entry of the organisms and rapidly changes into a necrotic ulcer.",
-      "The lesion is called a malignant pustule."
+      "Site of injection should be cleaned with soap but not with disinfectant or spirit."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

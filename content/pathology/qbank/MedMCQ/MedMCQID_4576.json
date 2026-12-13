@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_4576",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Female is affected, the male is not. The disease is autosomal dominant, what is the chance in children?",
+  "options": [
+    "50% affected",
+    "25% affected",
+    "75% affected",
+    "All affected"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Autosomal dominant disorders are manifested in the heterozygous state. So, at least one of the parent should be affected to transmit the disease to a child. The homozygous state does not exist as it is not compatible with life, i.e. homozygous fetus usually dies in utero. So, all the affected individuals will be heterozygous. If an affected person marries an unaffected one, ie., if one of the parents is affected then every child has 50% of chance of having the disease and 50% of chance not having the disease.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "Autosomal dominant disorders are manifested in the heterozygous state.",
+      "So, at least one of the parent should be affected to transmit the disease to a child.",
+      "The homozygous state does not exist as it is not compatible with life, i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

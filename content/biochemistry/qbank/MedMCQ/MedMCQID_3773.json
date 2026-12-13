@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3773",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "molecular_genetics",
+  "topicName": "Molecular Genetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which step in translation is inhibited by Tetracycline in prokaryotes?",
+  "options": [
+    "Initiation",
+    "Binding of aminoacyl-tRNA to the \"A\" site on the ribosome",
+    "Peptide-bond formation",
+    "Translocation"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Binding of aminoacyl-tRNA to the A sitea. The mRNA codon at the A site determines which aminoacyl-tRNA will bind.(1). The codon and the anticodon bind by base-pairing that is antiparallel (see Figure below).(2). Internal methionine residues in the polypeptide chain are added in response to AUG codons. They are carried by tRNAmMet , a second tRNA specific for methionine, which is not used for initiating protein synthesis.b. An elongation factor (EF-Tu in prokaryotes and eEF-1 in eukaryotes) and hydrolysis of GTP are required for binding.Tetracycline prevents aminoacyl-tRNA from binding to the \"A\" site on the ribosome. Streptomycin prevents the formation of the initiation complex, and erythromycin blocks translocation. Chloramphenicol will block peptide-bond formation in prokaryotic cells.Antiparallel binding of aminoacyl-tRNA to mRNA.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Molecular Genetics",
+    "keyPoints": [
+      "Binding of aminoacyl-tRNA to the A sitea.",
+      "The mRNA codon at the A site determines which aminoacyl-tRNA will bind.(1).",
+      "The codon and the anticodon bind by base-pairing that is antiparallel (see Figure below).(2)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

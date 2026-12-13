@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0037",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which hormone has permissive role in pubey?",
+  "stem": "Which of the following defines the pressure in the vascular system in the absence of blood flow?",
   "options": [
-    "Leptin",
-    "GnRH",
-    "Insulin",
-    "GH"
+    "Pulse pressure",
+    "Critical closing pressure",
+    "Mean circulatory filling pressure",
+    "Perfusion pressure"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Pubey means the onset of adult sexual life. Pubey is caused by a gradual increase in GnRH secretion by the pituitary, beginning around 8th year of life. In male and females, the infantile pituitary gland & ovaries are capable of full function if they are appropriately stimulated. However, for reasons not understood, the hypothalamus does not secrete significant quantities of GnRH during childhood. At pubey, the hypothalamus stas secreting pulsatile GnRH, which initiates the other cascading events leading to maturity of the sexual organs and pubey.",
+  "explanationSummary": "Answer- C. Mean circulatory filling pressureMean Circulatory Filling pressure (MCFP) is equilibrium pressure that is reached throughout the cardiovascular system when cardiac output is stopped completely. MCFP can be measured by stopping blood flow (e.g., by stopping hea pumping by giving shock to hea with electricity) and allowing the pressure throughout the circulatory system to reach equilibrium. MCFP is equilibrium pressure everywhere in circulation.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Physiology High-Yield",
     "keyPoints": [
-      "Pubey means the onset of adult sexual life.",
-      "Pubey is caused by a gradual increase in GnRH secretion by the pituitary, beginning around 8th year of life.",
-      "In male and females, the infantile pituitary gland & ovaries are capable of full function if they are appropriately stimulated."
+      "Mean circulatory filling pressureMean Circulatory Filling pressure (MCFP) is equilibrium pressure that is reached throughout the cardiovascular system when cardiac output is stopped completely.",
+      "MCFP can be measured by stopping blood flow (e.g., by stopping hea pumping by giving shock to hea with electricity) and allowing the pressure throughout the circulatory system to reach equilibrium.",
+      "MCFP is equilibrium pressure everywhere in circulation."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

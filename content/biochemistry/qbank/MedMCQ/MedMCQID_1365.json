@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1365",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "lipids",
+  "topicName": "Lipids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is produced by the complete oxidation one molecule of palmitic acid in mitochondrial beta oxidation?",
+  "options": [
+    "8 FADH2, 8 NADH and 8 acetyl CoA molecules",
+    "7 FADH2, 7 NADH and 7 acetyl CoA molecules",
+    "8 FADH2, 8 NADH and 7 acetyl CoA molecules",
+    "7 FADH2, 7 NADH and 8 acetyl CoA molecules"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Palmitic acid is a 16-carbon fatty acid. Acetyl-CoA is a 2-carbon molecule. So, oxidation of palmitate should produce 8 acetyl-CoA molecules. -> option b and c are directly excluded. One may think that there will be 8-rounds of beta oxidation. But there are only 7-rounds since the 7th round produces two acetyl-CoA molecules. So, 7 FADH2 and 7 NADH are produced. -> option a is excluded.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Lipids",
+    "keyPoints": [
+      "Palmitic acid is a 16-carbon fatty acid.",
+      "Acetyl-CoA is a 2-carbon molecule.",
+      "So, oxidation of palmitate should produce 8 acetyl-CoA molecules."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

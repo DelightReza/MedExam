@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5351",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Low insulin/glucagon levels to increase in the activity of",
+  "options": [
+    "Hexokinase",
+    "Glucokinase",
+    "Glucose-6-phosphatase",
+    "Pyruvate kinase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Insulin has several effects in liver which stimulate glycogen synthesis. First, it activates the enzyme hexokinase, which phosphorylates glucose, trapping it within the cell. Coincidently, insulin acts to inhibit the activity of glucose-6-phosphatase.When the insulin level is decreased, activity of enzyme glucose-6-phosphatase is increased, thereby increasing glycogenolysis and gluconeogenesis",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Insulin has several effects in liver which stimulate glycogen synthesis.",
+      "First, it activates the enzyme hexokinase, which phosphorylates glucose, trapping it within the cell."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1327",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "inhalational_anesthetic_agents",
+  "topicName": "Inhalational Anesthetic Agents",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "MAC is not affected by all of the following except?",
+  "options": [
+    "Species",
+    "Sex",
+    "Duration of anaesthesia",
+    "Age"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "MAC decreases with age. Excluding patients < 1 year of age every decade there is 6% decrease in value of MAC. Endocrine disorders, duration of anaesthesia, species ,sex does not affect MAC",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Inhalational Anesthetic Agents",
+    "keyPoints": [
+      "Excluding patients < 1 year of age every decade there is 6% decrease in value of MAC.",
+      "Endocrine disorders, duration of anaesthesia, species ,sex does not affect MAC"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

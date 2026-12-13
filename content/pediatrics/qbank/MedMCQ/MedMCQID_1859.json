@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_1859",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "pediatrics_high_yield",
+  "topicName": "Pediatrics High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "2 year old child with length 85cm and weight of 11kg was found to have serum urea of 49mg/dl, serum creatinine 2mg/dl What is the estimated GFR of this child, as per Schwartz formula?",
+  "options": [
+    "9",
+    "18",
+    "48",
+    "90"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "schwartz formula for creatinine clearance : = k X length / serum creatinine ( k = 0.42) GFR = 0.42 X 85/2 = 17.8 ≈ 18.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pediatrics High-Yield",
+    "keyPoints": [
+      "schwartz formula for creatinine clearance : = k X length / serum creatinine ( k = 0.42) GFR = 0.42 X 85/2 = 17.8 ≈ 18."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

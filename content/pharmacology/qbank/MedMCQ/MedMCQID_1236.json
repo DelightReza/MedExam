@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1236",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "anti_fungal_drugs",
+  "topicName": "Anti-Fungal Drugs",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following antifungal drugs inhibit ergosterol biosynthesis EXCEPT:",
+  "options": [
+    "Ketoconazole",
+    "Fluconazole",
+    "Amphotericin B",
+    "None of these"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Amphotericin B does not inhibit ergosterol synthesis, instead it binds with ergosterol to form pores in the fungal cell membrane. Fluconazole and Ketoconazole are azoles which act by inhibiting ergosterol biosynthesis. These inhibit the conversion of lanosterol to ergosterol by inhibiting L-14-demethylase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anti-Fungal Drugs",
+    "keyPoints": [
+      "Amphotericin B does not inhibit ergosterol synthesis, instead it binds with ergosterol to form pores in the fungal cell membrane.",
+      "Fluconazole and Ketoconazole are azoles which act by inhibiting ergosterol biosynthesis.",
+      "These inhibit the conversion of lanosterol to ergosterol by inhibiting L-14-demethylase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

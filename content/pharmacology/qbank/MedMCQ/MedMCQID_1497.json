@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_1497",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pancreas",
+  "topicName": "Pancreas",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with DKA is being treated with insulin. What abnormality is likely to develop in this patient?",
+  "options": [
+    "Hypocalcemia",
+    "Hypernatremia",
+    "Hyperkalemia",
+    "Hypokalemia"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Insulin causes shift of K+ into cells leading to decrease in serum potassium. In a patient of DKA, there is already a K+deficit in the patient. Giving insulin therapy alone will cause severe hypokalemia. So a supplement potassium must be given along with it and K+levels must be closely monitored.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pancreas",
+    "keyPoints": [
+      "Insulin causes shift of K+ into cells leading to decrease in serum potassium.",
+      "In a patient of DKA, there is already a K+deficit in the patient.",
+      "Giving insulin therapy alone will cause severe hypokalemia."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

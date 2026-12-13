@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3150",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "proteins_and_amino_acids",
+  "topicName": "Proteins and Amino Acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following occurs in the urea cycle?",
+  "options": [
+    "Carbamoyl phosphate is derived directly from glutamine and CO2.",
+    "Ornithine reacts with aspartate to generate argininosuccinate.",
+    "The a-amino group of arginine forms one of the nitrogens of urea.",
+    "Ornithine directly reacts with carbamoyl phosphate to form citrulline."
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Carbamoyl phosphate within the mitochondria is formed from NH4+ ,CO2 , and ATP. Carbamoyl phosphate synthetase II catalyzes carbamoyl phosphate synthesis from glutamine for pyrimidine synthesis in the cytoplasm. Carbamoyl phosphate reacts with ornithine to form citrulline, which reacts with aspartate to form argininosuccinate. Fumarate is released from argininosuccinate, and arginine is formed. Urea is produced from the guanidinium group on the side chain of arginine, not from the amino group on the a-carbon. Ornithine is regenerated. N-Acetylglutamate is an allosteric activator of carbamoyl phosphate synthetase I. Ornithine transcarbamylase is not a regulated enzyme in mammals, and in bacteria, N-acetylglutamate is not an allosteric effector of ornithine transcarbamylase.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Proteins and Amino Acids",
+    "keyPoints": [
+      "Carbamoyl phosphate within the mitochondria is formed from NH4+ ,CO2 , and ATP.",
+      "Carbamoyl phosphate synthetase II catalyzes carbamoyl phosphate synthesis from glutamine for pyrimidine synthesis in the cytoplasm.",
+      "Carbamoyl phosphate reacts with ornithine to form citrulline, which reacts with aspartate to form argininosuccinate."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

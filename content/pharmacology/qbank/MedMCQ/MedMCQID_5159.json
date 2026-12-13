@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_5159",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following factors is affected by the bioavailability of a drug?",
+  "options": [
+    "Half life of the drug",
+    "Volume of distribution",
+    "Dose of the drug",
+    "pKa value"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "* Bioavailability - Fraction of dose reaching the systemic circulation. - Determines the dose High bioavailability - low dose Low bioavailability - high dose Factors affecting bioavailability 1. Absorption More absorption , more bioavailability 2. First pass metabolism More first pass metabolism, less bioavailability Half Life Vd= amount of drug/ plasma concentration * Both factors (Half life and Vd) are not related to bioavailability * pKa is the pH of the medium at which 50% of the drug can cross the membrane and 50% cannot cross the membrane.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "* Bioavailability - Fraction of dose reaching the systemic circulation.",
+      "- Determines the dose High bioavailability - low dose Low bioavailability - high dose Factors affecting bioavailability 1.",
+      "Absorption More absorption , more bioavailability 2."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

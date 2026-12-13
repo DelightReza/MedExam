@@ -2,35 +2,38 @@
   "qid": "MedMCQID_ORTHOPEDICS_0175",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "orthopedics_high_yield",
-  "topicName": "Orthopedics High-Yield",
+  "topicId": "joint_disorders",
+  "topicName": "Joint disorders",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Sensory nerve action potential in NCV to calculate",
+  "stem": "Nodular masses have developed in the periaicular tissue of the proximal and distal interphalangeal joints of the right hand of a 58-year-old man with a 10-year-history of gout. Which of the following choices best describes the characteristics of these masses?",
   "options": [
-    "Sensory conduction",
-    "Motor conduction",
-    "Velocity conduction",
-    "Muscular contraction"
+    "Pathognomonic lesion of chronic gout",
+    "Histologically similar to a rheumatoid nodule",
+    "Contains weekly positives birefringent monosodium urate crystals",
+    "Associated with fibrinoid necrosis"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "(Sensory conduction) (24-Apley's 8th)Sensory nerve conduction - If a sensory nerve is stimulated distally, the sensory nerve action potential (SNAP) can be recorded at a proximal site, here again, by measuring the distance between stimulating and recording electrodes and the time lapse between stimulus and response, the sensory nerve conduction velocity can be calculated.Motor nerve conduction Electrical stimulation of a motor nerve normally produces contraction of the muscles supplied by that nerve.The time interval between stimulation of the nerve and the appearance of the motor action potention (MAP) is the latency (Normal values are about 50-60 m/s)Somatosensory evoked potentials (SEPs) - This test is useful in monitoring the integrity of the spinal cord during operative correction of severe spinal deformities and other potentially da…",
+  "explanationSummary": "A 58-year-old man with a 10-year history of gout and nodular masses in the periaicular tissue of the proximal and distal interphalangeal joints of his right hand has tophus formation, which is pathognomonic for chronic gout. Tophi are deposits of monosodium urate (MSU) crystals in tissue. Gouty ahritis is a heterogeneous group of disorders characterized by hyperuricemia, recurrent attacks of acute ahritis, the formation of deposits of MSU (tophi), and uric acid urolithiasis. It is the most common inflammatory ahritis in men older than 30 years. Gout is a multifactorial inheritance caused by a combination of genetic susceptibility and the effect of ceain environmental factors (e.g., alcohol, eating red meats). Hyperuricemia is associated, but not synonymous, with gout because some patients with gout have normal uric acid levels.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Orthopedics High-Yield",
+    "title": "Joint disorders",
     "keyPoints": [
-      "Key answer: Sensory conduction"
+      "Tophi are deposits of monosodium urate (MSU) crystals in tissue.",
+      "Gouty ahritis is a heterogeneous group of disorders characterized by hyperuricemia, recurrent attacks of acute ahritis, the formation of deposits of MSU (tophi), and uric acid urolithiasis.",
+      "It is the most common inflammatory ahritis in men older than 30 years."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

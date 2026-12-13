@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4997",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "replication",
+  "topicName": "Replication",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If one strand of DNA contains the sequence \"ATCGCGTAACATGGATTCGG\", what will be the sequence of the complementary strand using the standard convention?",
+  "options": [
+    "TAGCGCATTGTACCTAAGCC",
+    "CCGAATCCATGTTACGCGAT",
+    "ATCGCGTAACATGGATTCGG",
+    "None of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "If one strand of DNA contains the sequence \" 5' ATCGCGTAACATGGATTCGG 3' \" the sequence of the complementary strand will be 5' CCGAATCCATGTTACGCGAT 3' DNA and RNA are directional molecules. They are always written in the sequence of 5' to 3'. Phosphodiester bonds link the 3'- and 5'-carbons of adjacent monomers. Each end of a nucleotide polymer thus is distinct. We therefore refer to the \"5'-end\" or the \"3'-end\" of a polynucleotide, the 5'-end being that with a free or phosphorylated 5'-hydroxyl group. DNA sequences are complementary and antiparallel to each other. So, the complementary sequence of ATCGCGTAACATGGATTCGG will be CCGAATCCATGTTACGCGAT.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Replication",
+    "keyPoints": [
+      "If one strand of DNA contains the sequence \" 5' ATCGCGTAACATGGATTCGG 3' \" the sequence of the complementary strand will be 5' CCGAATCCATGTTACGCGAT 3' DNA and RNA are directional molecules.",
+      "They are always written in the sequence of 5' to 3'.",
+      "Phosphodiester bonds link the 3'- and 5'-carbons of adjacent monomers."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

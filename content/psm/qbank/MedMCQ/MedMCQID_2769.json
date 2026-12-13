@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_2769",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "If the prevalence of blindness in a population is 0.005, and prevalence of deafness is 0.001, the total prevalence of deafness and blindness together is:",
+  "options": [
+    "0.000005",
+    "0.00005",
+    "0.006",
+    "None of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "By the law of multiplication of probability, when two events are not mutually exclusive, the total probability is obtained by multiplying the individual probabilities. P(deafness and blindness)= P(deafness)x P(blindness)= 0.005x0.001=0.000005 Ref: Medical biostatistics, 1st edition pg: 191",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "By the law of multiplication of probability, when two events are not mutually exclusive, the total probability is obtained by multiplying the individual probabilities.",
+      "P(deafness and blindness)= P(deafness)x P(blindness)= 0.005x0.001=0.000005 Ref: Medical biostatistics, 1st edition pg: 191"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

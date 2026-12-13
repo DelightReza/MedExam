@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0553",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiotherapy",
+  "topicName": "Radiotherapy",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Surrogate markers for patients physical reserve to plan oncological treatment are all Except",
+  "options": [
+    "Karnofsky performance status",
+    "ECOG performance score",
+    "Child pugh score",
+    "MSKCC neutropenia risk score"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The physiologic reserve is a determinant of how a patient is likely to cope with the physiologic stresses imposed by cancer and its treatment. This factor is difficult to assess directly. Instead, surrogate markers for physiologic reserve are used. Older patients and those with a Karnofsky performance status <70 or ECOG performance status = 3 have a poor prognosis unless the poor performance is a reversible consequence of a tumour. Child Pugh score is considered before hepatotoxic treatments and liver cancer treatment decision making.MSKCC neutropenia score is used to decide outpatient versus inpatient care of febrile neutropenia.Reference: Harrison; 19th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiotherapy",
+    "keyPoints": [
+      "The physiologic reserve is a determinant of how a patient is likely to cope with the physiologic stresses imposed by cancer and its treatment.",
+      "This factor is difficult to assess directly.",
+      "Instead, surrogate markers for physiologic reserve are used."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

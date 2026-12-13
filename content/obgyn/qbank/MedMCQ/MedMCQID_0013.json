@@ -2,32 +2,33 @@
   "qid": "MedMCQID_OBGYN_0013",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
   "topicId": "obgyn_high_yield",
   "topicName": "Obgyn High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "A 32 years old female came for routine PAP smear testing. The repo came as carcinoma in situ. What is the next step?",
+  "stem": "Non-pulsatile dose of GnRH agonist is used in all the following conditions except-",
   "options": [
-    "HPV-DNA testing",
-    "Hysterectomy",
-    "Conization",
-    "Colposcopy and biopsy"
+    "Endometriosis",
+    "infeility",
+    "Precocious pubey",
+    "Prostate cancer"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- D. Colposcopy and biopsyRegressions typically occur within a 2-year follow-up with cytology & colposcopy.Observation - Biopsy diagnoses of CIN 1 with satisfactory colposcopy and who agree to the evaluation every 6 monthsAblative treatment - lf the lesions progress during follow-up or persist at 2 yearsTreatment options: LEEP & Cryosurgery",
+  "explanationSummary": "Male infeilityGnRH is used in all those conditions where there is increased estrogen as GnRH decrease estrogen secretion.Mnemonic :* A - F and HIP* A = Adenomyosis* B = Irritable Bowel Syndrome (under Trial)* C = Ca Breast (Tamoxifen + GnRH agonist give good result)* D = DUB* E = Endometriosis* F = Fibromyoma uterus.* H = Hirsutism* I = Infeility* P = Precocious Pubey.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Obgyn High-Yield",
     "keyPoints": [
-      "Key answer: Colposcopy and biopsy"
+      "Key answer: infeility"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3432",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Type 1 Sampling error is classified as-",
+  "options": [
+    "Alpha error",
+    "Beta error",
+    "Gamma error",
+    "Delta error"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "<p> Alpha error. In Type 1 error , Null hypothesis is true but rejected. Probability of Type 1 error is given by &;P&; value. Alpha is fixed in advance: P value calculated can be less than , equal to or greater than alpha. Reference: Simple Biostatistics by Indeayan & Indrayan,1st edition,pg no:155-57 and Methods in Biostatistics by Mahajan,7 th edition,pg no:111-113. <\\p>",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "In Type 1 error , Null hypothesis is true but rejected.",
+      "Probability of Type 1 error is given by &;P&; value.",
+      "Alpha is fixed in advance: P value calculated can be less than , equal to or greater than alpha."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

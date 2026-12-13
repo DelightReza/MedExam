@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_0745",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "trauma",
+  "topicName": "Trauma",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Rapid fluid resuscitation of the hypovolemic patient after abdominal trauma is significantly enhanced by which of the following?",
+  "options": [
+    "Placement of long 18-gauge subclavian vein catheters",
+    "Placement of percutaneous femoral vein catheters",
+    "Bilateral saphenous vein cutdowns",
+    "Placement of short, large-bore percutaneous peripheral intravenous catheters"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Rapid fluid administration is often the key to successful trauma resuscitation. Some of the important factors affecting the rate of fluid resuscitation include the diameter of the intravenous tubing, the size and length of the venous cannulae, the fluid viscosity, and the site of administration. According to Poiseuille's law, flow is proportional to the fourth power of the radius of a catheter and inversely proportional to its length. Therefore, the shorter a catheter and the larger its diameter, the faster one can infuse a solution through it. Central venous placement alone does not assure rapid flow.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Trauma",
+    "keyPoints": [
+      "Rapid fluid administration is often the key to successful trauma resuscitation.",
+      "According to Poiseuille's law, flow is proportional to the fourth power of the radius of a catheter and inversely proportional to its length.",
+      "Therefore, the shorter a catheter and the larger its diameter, the faster one can infuse a solution through it."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

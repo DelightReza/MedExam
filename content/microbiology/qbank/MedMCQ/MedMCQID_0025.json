@@ -2,37 +2,36 @@
   "qid": "MedMCQID_MICROBIOLOGY_0025",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "The incubation period of LGV is?",
+  "stem": "A young male complains of burning sensation upon urination and a purulent urethral discharge. Gram stain of the specimen shows pus cells with Gram negative diplococci. What is not true about the organism?",
   "options": [
-    "3-7 days",
-    "7-10 days",
-    "10-30 days",
-    "30-90 days"
+    "Pili is a virulence factor",
+    "Intracellular obligate",
+    "Show twitching motility",
+    "It is both catalase and oxidase positive"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "10-30 daysThe incubation period for LGV (the time interval between sexual contact and the appearance of symptoms) varies on average from 10 to 14 days. At times the incubation period may be as long as up to 6 weeks after sexual contact with an infected paner. Feature SyphilisHerpes ChancroidLGV Donovanosis Incubation period 9-90 days 2-7 days 1-14 days3 days-6weeks 1-4 weeks(up to 6 months)",
+  "explanationSummary": "The picture depicts Neisseria gonorrhea which have pili as a virulence factor and are both catalase and oxidase positive and show slow twitching (false kind of motility) But are not strict intracellular aerobes.it could be extracellular.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "10-30 daysThe incubation period for LGV (the time interval between sexual contact and the appearance of symptoms) varies on average from 10 to 14 days.",
-      "At times the incubation period may be as long as up to 6 weeks after sexual contact with an infected paner.",
-      "Feature SyphilisHerpes ChancroidLGV Donovanosis Incubation period 9-90 days 2-7 days 1-14 days3 days-6weeks 1-4 weeks(up to 6 months)"
+      "Key answer: Intracellular obligate"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

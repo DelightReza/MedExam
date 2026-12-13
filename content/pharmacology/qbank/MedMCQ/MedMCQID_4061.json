@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_4061",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The immunosuppressant action of cyclosporine appears to be due to :",
+  "options": [
+    "Activation of NK cells",
+    "Blockade of tissue responses to inflammatory mediators",
+    "Inhibition of gene transcription of interleukins",
+    "Interference with antigen recognition"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Cyclosporine and tacrolimus acts by inhibiting calcineurin, which is involved in the activation of NFAT. Final result of this process is increased transcription of IL-2 gene. Sirolimus does not inhibit the transcription of IL-2 but interferes with its action. It inhibits the enzyme tyrosine kinase, known as mTOR (which is activated by IL-2).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "Cyclosporine and tacrolimus acts by inhibiting calcineurin, which is involved in the activation of NFAT.",
+      "Final result of this process is increased transcription of IL-2 gene.",
+      "Sirolimus does not inhibit the transcription of IL-2 but interferes with its action."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

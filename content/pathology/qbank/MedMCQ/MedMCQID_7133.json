@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_7133",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "DNA integrity and replication ensured at which stage of the cell cycle?",
+  "options": [
+    "End of M",
+    "End of G1",
+    "End of S",
+    "End of G2"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Embedded in the cell cycle are surveillance mechanisms primed to sense DNA or chromosomal damage. These quality control checkpoints ensure that cells with genetic imperfections do not complete replication. Thus, the G1-S checkpoint monitors the integrity of DNA before irreversibly committing cellular resources to DNA replication.Later in the cell cycle, the G2-M restriction point ensures that there has been accurate genetic replication before the cell actually divides.In metaphase there is spindle checkpoint, at the transition from metaphase to anaphase.Robbins 9e pg: 26",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "Embedded in the cell cycle are surveillance mechanisms primed to sense DNA or chromosomal damage.",
+      "These quality control checkpoints ensure that cells with genetic imperfections do not complete replication."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

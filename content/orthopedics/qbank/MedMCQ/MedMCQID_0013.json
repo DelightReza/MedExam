@@ -2,38 +2,36 @@
   "qid": "MedMCQID_ORTHOPEDICS_0013",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "orthopedics",
-  "topicId": "aiims_2019",
-  "topicName": "AIIMS 2019",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "format": "ONE_LINER",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#ExceptTrap"
   ],
-  "stem": "A young marathon runner is paicipating in a marathon competition. After running for 100 m, he develops at the anteromedial aspect of tibia which was mild to sta with, but increased on fuher running. X ray was normal. The doctor ordered a bonescan. What is the likely diagnosis?",
+  "stem": "All are true about PCL except?",
   "options": [
-    "Lisfranc fracture",
-    "Jones fracture",
-    "Shin splint",
-    "Nutcracker fracture"
+    "It's a extra synol structure",
+    "Primary restrain for post dislocation of knee joint",
+    "Primary restrain for internal rotation around knee joint",
+    "Attached to medical femoral condyle"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Shin splints (stress fracture) are seen in runners, army recruits or any vigorous physical activity. STRESS/FATIGUE FRACTUREStress fracture is due to imbalance between load and resistance of bone. It is of 2 types:1. Fatigue Fracture: caused by application of abnormal stress on normal bone.2. Insufficiency Fracture: caused by normal activity on weak bone. Sites of Stress FracturesLower Extremity* March fracture is a stress fatigue fracture of second metatarsal neck > 3rd metatarsal neck.* The most common site is metatarsal neck followed by tibia (proximal third in children, middle third in athlete and lower third in elderly).* Tibia stress fracture = Shin splints* Femoral neck (inferomedial compression side in young and superior tension side in older patients).* Rarely fibula lower end (runners fracture).",
+  "explanationSummary": "* Both ACL and PCL are intra-capsular, extra synol structures.* PCL prevents posterior dislocation of knee joint* PCL is attached to medial femoral condyle * It is a restraint for external rotation of the leg hence, PCL is tested by external rotation on Dial test",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2019",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Shin splints (stress fracture) are seen in runners, army recruits or any vigorous physical activity.",
-      "STRESS/FATIGUE FRACTUREStress fracture is due to imbalance between load and resistance of bone.",
-      "Fatigue Fracture: caused by application of abnormal stress on normal bone.2."
+      "Key answer: Primary restrain for internal rotation around knee joint"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

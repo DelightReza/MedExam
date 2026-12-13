@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_6247",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A screening test has 90% sensitivity and 90% specificity. Diseased population is 10% What is PPV ?",
+  "options": [
+    "PPV 80%",
+    "PPV 85%",
+    "PPV 90%",
+    "PPV 95%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Sensitivity = 90% Specificity = 90% Prevalence = 10% (i) Formula for PPV according to Bayes Theorem,",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Sensitivity = 90% Specificity = 90% Prevalence = 10% (i) Formula for PPV according to Bayes Theorem,"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

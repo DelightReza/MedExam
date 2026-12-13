@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_SURGERY_5151",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#MostCommon"
+  ],
+  "stem": "A 36-year-old female nurse comes to the clinic due to a sensation of fast hea rate, slight dizziness, and vague chest fullness. Blood pressure is 110/70. The following rhythm strip is obtained, which shows",
+  "options": [
+    "Atrial fibrillation",
+    "Atrial flutter",
+    "Supraventricular tachycardia",
+    "Ventricular tachycardia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Paroxysmal supraventricular tachycardia due to AV nodal reentry typically displays a narrow QRS complex without clearly discernable P waves, with a rate in the 160 to 190 range. The atrial rate is faster in atrial flutter, typically with a classic sawtooth pattern of P waves, with AV conduction ratios most commonly 2:1 or 4:1, leading to ventricular rates of 150 or 75/min. Atrial fibrillation would show an irregularly irregular rhythm. Wide QRS complexes would be expected in ventricular tachycardia.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Paroxysmal supraventricular tachycardia due to AV nodal reentry typically displays a narrow QRS complex without clearly discernable P waves, with a rate in the 160 to 190 range.",
+      "The atrial rate is faster in atrial flutter, typically with a classic sawtooth pattern of P waves, with AV conduction ratios most commonly 2:1 or 4:1, leading to ventricular rates of 150 or 75/min.",
+      "Atrial fibrillation would show an irregularly irregular rhythm."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

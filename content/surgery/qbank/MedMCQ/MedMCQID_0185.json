@@ -2,38 +2,36 @@
   "qid": "MedMCQID_SURGERY_0185",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "g_i_t",
-  "topicName": "G.I.T",
+  "topicId": "cerebrovascular_diseases",
+  "topicName": "Cerebrovascular Diseases",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "H. pylori has been implicated in all, except",
+  "stem": "A 4-month-old infant has undergone surgical treatment for meningomyeloencephalocele. At bih, an operation was carried out in the posterior cranial fossa to paially replace brain cerebellar contents to an intracranial position. In investigations for progressive hydrocephalus, it is noted that there is herniation of the cerebellar tonsils through the foramen magnum, and a diagnosis of Arnold-Chiari syndrome is established. This syndrome may also include which of the following?",
   "options": [
-    "Gastric ulcer",
-    "Gastric carcinoma",
-    "Gastric lymphoma",
-    "GIST"
+    "Fusion of the frontal lobes",
+    "Fusion of the temporal, parietal, and occipital lobes",
+    "Abnormal elongation of the medulla and lower cranial nerves",
+    "Paial or complete absence of the pituitary gland"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "H pylori infection is almost always present in the setting of active chronic gastritis and is present in most patients with duodenal (80% to 95%) and gastric (60% to 90%)ulcers. Most patients with gastric cancer have current or past H. pylori infection.There is also a strong association between mucosa-associated lymphoid tissue (MALT)lymphoma and H. pylori infection.Sabiston 20e pg: 1223",
+  "explanationSummary": "Abnormal elongation of the medulla and lower cranial nerves may be evident in Arnold-Chiari syndrome. Additional features include fusion of the corpora quadrigemina, leading to a \"beaked\" tectum; paial or complete absence of the corpus callosum; and microgyria.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "G.I.T",
+    "title": "Cerebrovascular Diseases",
     "keyPoints": [
-      "H pylori infection is almost always present in the setting of active chronic gastritis and is present in most patients with duodenal (80% to 95%) and gastric (60% to 90%)ulcers.",
-      "Most patients with gastric cancer have current or past H.",
-      "pylori infection.There is also a strong association between mucosa-associated lymphoid tissue (MALT)lymphoma and H."
+      "Abnormal elongation of the medulla and lower cranial nerves may be evident in Arnold-Chiari syndrome.",
+      "Additional features include fusion of the corpora quadrigemina, leading to a \"beaked\" tectum; paial or complete absence of the corpus callosum; and microgyria."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

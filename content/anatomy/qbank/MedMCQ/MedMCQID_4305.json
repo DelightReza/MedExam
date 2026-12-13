@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_4305",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "bacteriology",
+  "topicName": "Bacteriology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following agent of meningitis can grow on chocolate agar but not on blood agar?",
+  "options": [
+    "Neisseria meningitides",
+    "Haemophilus influenzae",
+    "Moraxella catarrhalis",
+    "Escherichia coli"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "H influenzae growns in the presence of factor X and V avaliable in blood. Factor V is intracellular hence not available easily. Also sheep blood contain NAdase thatdestroys factor V. In chocolate agar, blood is poured in molten agar which inactivates NADase and lyses RBCs releasing factor V.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Bacteriology",
+    "keyPoints": [
+      "H influenzae growns in the presence of factor X and V avaliable in blood.",
+      "Factor V is intracellular hence not available easily.",
+      "Also sheep blood contain NAdase thatdestroys factor V."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

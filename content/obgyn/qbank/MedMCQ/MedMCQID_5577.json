@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_OBGYN_5577",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "obgyn",
+  "topicId": "obgyn_high_yield",
+  "topicName": "Obgyn High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Newborn has heart rate of 90bpm and gasping respiration. You start newborn on positive pressure ventilation with room air. Still the heart rate is 80bpm even after 60 seconds. What is your next step",
+  "options": [
+    "Continue positive pressure ventilation with room air.",
+    "Consider tracheal intubation.",
+    "Positive pressure ventilation with 50% oxygen.",
+    "CPAP."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "If heart rate remains < 100bpm persistently, then ventilation is considered inadequate. So tracheal intubation is considered.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Obgyn High-Yield",
+    "keyPoints": [
+      "If heart rate remains < 100bpm persistently, then ventilation is considered inadequate.",
+      "So tracheal intubation is considered."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

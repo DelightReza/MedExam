@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2895",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "kidney",
+  "topicName": "Kidney",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 19-year-old girl develops sudden-onset non-bloody diarrhea. She was previously well and is not taking any medications or traveled anywhere recently. Her abdomen is soft and non-tender on examination, and the anion gap is normal.For the above patient with new symptoms, select the most likely acid base disorder.",
+  "options": [
+    "metabolic acidosis",
+    "metabolic alkalosis",
+    "respiratory acidosis",
+    "respiratory alkalosis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "She has a non-anion gap metabolic acidosis because of bicarbonate loss from the diarrhea. The anion gap is calculated as the sodium concentration minus the chloride plus the bicarbonate concentration. Other causes of bicarbonate loss with normal anion gap include proximal RTA and primary hyperparathyroidism.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Kidney",
+    "keyPoints": [
+      "She has a non-anion gap metabolic acidosis because of bicarbonate loss from the diarrhea.",
+      "The anion gap is calculated as the sodium concentration minus the chloride plus the bicarbonate concentration.",
+      "Other causes of bicarbonate loss with normal anion gap include proximal RTA and primary hyperparathyroidism."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

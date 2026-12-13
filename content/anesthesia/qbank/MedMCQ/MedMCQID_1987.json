@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1987",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "general_anaesthesia",
+  "topicName": "General anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following drug is contraindicated in a patient with raised intracranial pressure?",
+  "options": [
+    "Thiopentone",
+    "Propofol",
+    "Midazolam",
+    "Ketamine"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "ketamine increases all the pressures - blood pressure intracranial pressure intragastric pressure intraocular pressure In patients with increased ICP who are breathing spontaneously, ketamine should be used with caution because it can increase ICP and has been repoed to cause apnea. It is contraindicated. Ref: Miller's anesthesia 8th edition.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General anaesthesia",
+    "keyPoints": [
+      "Ref: Miller's anesthesia 8th edition."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

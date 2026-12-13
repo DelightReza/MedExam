@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2177",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "blood",
+  "topicName": "Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 4-year-old boy develops severe bleeding into the knee joint. Laboratory studies show that serum levels of factor IX are reduced, but levels of factor VIII are normal. What is the appropriate diagnosis?",
+  "options": [
+    "Hemophilia A",
+    "Hemophilia B",
+    "Henoch-Schonlein purpura",
+    "Idiopathic thrombocytopenic purpura"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Hemophilia B is an X-linked recessive disease caused by mutations in the gene encoding factor IX. It accounts for only 10% of all cases of hemophilia. One third of all cases represent new mutations. It is clinically indistinguishable from hemophilia A (factor VIII deficiency) (choice A). In both forms of hemophilia, the partial thromboplastin time (PTT) is prolonged. Mixing of a patient's blood with that of a normal donor normalizes the PTT.Diagnosis: Hemophilia B",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Blood",
+    "keyPoints": [
+      "Hemophilia B is an X-linked recessive disease caused by mutations in the gene encoding factor IX.",
+      "It accounts for only 10% of all cases of hemophilia.",
+      "One third of all cases represent new mutations."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

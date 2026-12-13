@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHYSIOLOGY_0089",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
-  "topicId": "cardiovascular_system",
-  "topicName": "Cardiovascular system",
+  "topicId": "general_physiology",
+  "topicName": "General physiology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following statements about cutaneous shunt~vessels is true?",
+  "stem": "Decreased basal metabolic rate is seen in",
   "options": [
-    "Perform nutritive function",
-    "Have role in thermoregulation",
-    "Not under the control of autonomic nervous system",
-    "These vessels are evenly distributed throughout the skin"
+    "Obesity",
+    "Hypehyroidism",
+    "Feeding",
+    "Exercise"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "These are low resistance connection between the aerioles and veins bypassing the capillariesAbundantly innervated by sympathetic nerve fibresEspecially found in skin of fingers, toes and earlobes where they are involved in the thermoregulationRef: Medical Physiology Indu Khurana 2015 edition page No: 237",
+  "explanationSummary": "The remaining options utilise energy. Basal metabolic rate and obesity The basal metabolic rate accounts for about 60 to 75% of the daily calorie expenditure by individuals. It is influenced by several factors. BMR typically declines by 1-2% per decade after age 20, mostly due to loss of fat-free mass, although the variability between individuals is high. Ref guyton and hall textbook of medical physiology 12/e pg843",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Cardiovascular system",
+    "title": "General physiology",
     "keyPoints": [
-      "Key answer: Have role in thermoregulation"
+      "The remaining options utilise energy.",
+      "Basal metabolic rate and obesity The basal metabolic rate accounts for about 60 to 75% of the daily calorie expenditure by individuals.",
+      "It is influenced by several factors."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

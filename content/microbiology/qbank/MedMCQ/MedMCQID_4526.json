@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_4526",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The prevalence of Candida glabrata infection is found to be 80% in a population of 100. If the test is repeated for 95% confidence levels, then what will be the range of prevalence of the Candida glabrata infection?",
+  "options": [
+    "4 to 100",
+    "65 to 95",
+    "72 to 88",
+    "70 to 100"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The range obtained by repeating a test is given by the formula: p +- 2 [?]p (100-p) / nwhere,p = prevalence of the study as established from previous studies; n = sample size used for the present studyIn this paicular example, p = 80 and n = 100.Hence, the range estimated would be = 80 +- 2 [?]80 (100-80) / 10080 +- 2 x 480 +- 872 to 88",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "Key answer: 72 to 88"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,40 +1,39 @@
 {
   "qid": "MedMCQID_RADIOLOGY_0205",
   "sourceType": "QBANK",
-  "exam": "INI_CET",
-  "year": 2018,
+  "exam": "NEET_PG",
+  "year": 0,
   "subjectId": "radiology",
   "topicId": "miscellaneous",
   "topicName": "Miscellaneous",
-  "repeatTags": [
-    "AIIMS 2018"
-  ],
-  "format": "CLINICAL_VIGNETTE",
+  "repeatTags": [],
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
-    "#PYQ",
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Patient presented to the emergency department with severe abdominal pain - an erect radiograph was done. Based on the findings - the management should be:(AIIMS 2018)",
+  "stem": "Lumbosacral spine lateral view X-ray shows",
   "options": [
-    "Gastric lavage",
-    "ICD insertion",
-    "Laparotomy",
-    "USG FAST"
+    "Spondylisthesis",
+    "Pott's spine",
+    "Spondylosis",
+    "Ankylosing spondylitis"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "LaparotomyRadiograph shows free gas under diaphragm suggestive of Perforation - hence answer is Laparotomy. X-ray chest erect - is best radiographic projectionQ whereas CT scan is the most sensitiveQ/overall Best investigationQ to identify pneumoperitoneum.",
+  "explanationSummary": "(A) Spondylisthesis# Spondylolisthesis is the forward displacement of a vertebra, especially the fifth lumbar vertebra, most commonly occurring after a break or fracture. Backward displacement is referred to as retrolisthesis.> Variant \"listhesis,\" resulting from division of this compound word, is sometimes applied in conjunction with scoliosis. These \"slips\" occur most commonly in the lumbar spine. Spondylolysis (a defect or fracture of the pars interarticularis of the vertebral arch-appears as Scotty dog sign or Scottish terrier sign in oblique view X-Ray) is the most common cause of spondylolisthesis, which should not be confused with a slipped disc, in which one of the spinal discs in between the vertebrae has ruptured.> Hangman's fracture is a specific type of spondylolisthesis where the C2 vertebra is displaced anteriorly relative t…",
   "distractorExclusions": [],
   "pearl": {
     "title": "Miscellaneous",
     "keyPoints": [
-      "LaparotomyRadiograph shows free gas under diaphragm suggestive of Perforation - hence answer is Laparotomy.",
-      "X-ray chest erect - is best radiographic projectionQ whereas CT scan is the most sensitiveQ/overall Best investigationQ to identify pneumoperitoneum."
+      "(A) Spondylisthesis# Spondylolisthesis is the forward displacement of a vertebra, especially the fifth lumbar vertebra, most commonly occurring after a break or fracture.",
+      "Backward displacement is referred to as retrolisthesis.> Variant \"listhesis,\" resulting from division of this compound word, is sometimes applied in conjunction with scoliosis.",
+      "These \"slips\" occur most commonly in the lumbar spine."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

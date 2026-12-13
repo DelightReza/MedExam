@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_1564",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Ventricular tachycardia is represented by all, Except",
+  "options": [
+    "Wide QRS complex",
+    "AV dissociation",
+    "Capture Beasts",
+    "Typical RBBB QRS complex"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The criteria to diagnose a right bundle branch block on the electrocardiogram: The hea rhythm must originate above the ventricles (i.e., sinoatrial node, atria or atrioventricular node) to activate the conduction system at the correct point. The QRS duration must be more than 100 ms (incomplete block) or more than 120 ms (complete block). There should be a terminal R wave in lead V1 (often called \"R prime,\" and denoted by R, rR', rsR', rSR', or qR). There must be a prolonged S wave in leads I and V6 (sometimes referred to as a \"slurred\" S wave). The T wave should be deflected opposite the terminal deflection of the QRS complex. This is known as appropriate T wave discordance with bundle branch block. A concordant T wave may suggest ischemia or myocardial infarction. Ref Harrison 20th edition pg 1432",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S",
+    "keyPoints": [
+      "The QRS duration must be more than 100 ms (incomplete block) or more than 120 ms (complete block).",
+      "There should be a terminal R wave in lead V1 (often called \"R prime,\" and denoted by R, rR', rsR', rSR', or qR).",
+      "There must be a prolonged S wave in leads I and V6 (sometimes referred to as a \"slurred\" S wave)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_RADIOLOGY_0187",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "respiratory_system",
-  "topicName": "Respiratory System",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A 65 yr. old man developed severe acute onset breathlessness within few hours of an aortic valve replacement. X-Ray diagnosis is?",
+  "stem": "Multiple lytic lesions of skull with beveled edges are seen in –",
   "options": [
-    "Gross bilateral pleural effusion",
-    "Left tension pneumothorax",
-    "Pericardial tamponade",
-    "Entire left lung collapse"
+    "Eosinophilic granuloma",
+    "Metastases",
+    "Multiple myeloma",
+    "Neuroblastoma"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Pericardial tamponadeCardiac tamponadea. Gradual accumulation of pericardial fluid may fail to produce clinical signs or symptoms for an extended period of time.b. However, rapid accumulation of as little as 100-200ml of fluid can cause a hemodynamically significant compression of the heart, which severely impedes diastolic filling, the condition known as pericardial tamponade.c. Even in the face of preserved ejection fraction, diminished ventricular end-diastolic volume leads to reduced stroke volume.d. In addition to other clinical signs of pericardial effusion those of cardiac tamponade include pulsus paradoxus, which is exaggeration of the normal inspiratory drop in systolic blood pressure.",
+  "explanationSummary": "Punched out lesions of skull are seen both in Eosinophilic granuloma and multiple myeloma. However, beveled edges (double contour) is characteristic of eosinophilic granuloma due to uneven destruction of the inner and outer table of the skull. Punched out lesions of skull → Multiple myeloma Punched out lesions with beveled edges → Eosinophilic granuloma",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Respiratory System",
+    "title": "Radiology High-Yield",
     "keyPoints": [
-      "Pericardial tamponadeCardiac tamponadea.",
-      "Gradual accumulation of pericardial fluid may fail to produce clinical signs or symptoms for an extended period of time.b.",
-      "Even in the face of preserved ejection fraction, diminished ventricular end-diastolic volume leads to reduced stroke volume.d."
+      "Punched out lesions of skull are seen both in Eosinophilic granuloma and multiple myeloma.",
+      "However, beveled edges (double contour) is characteristic of eosinophilic granuloma due to uneven destruction of the inner and outer table of the skull.",
+      "Punched out lesions of skull → Multiple myeloma Punched out lesions with beveled edges → Eosinophilic granuloma"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

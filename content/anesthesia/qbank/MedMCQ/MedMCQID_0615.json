@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0615",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 53-year-old woman has been intubated for several days after sustaining a right pulmonary contusion after a motor vehicle collision as well as multiple rib fractures. Which of the following is a reasonable indication to attempt extubation?",
+  "options": [
+    "Negative inspiratory force (NIF) of -15 cm H2O",
+    "PO2 of 60 mm Hg while breathing 30% inspired FiO2 with a positive end-expiratory pressure (PEEP) of 10 cm H2O",
+    "Spontaneous respiratory rate of 35 breaths per minute",
+    "A rapid shallow breathing index of 80"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "There are multiple predictors that have been used to assess readiness for extubation. No single parameter is 100% predictive; attempted extubation should be based on correction of the underlying pathology, clinical status and hemodynamic stability, and a combination of the following parameters. The rapid shallow breathing index is the ratio of the respiratory rate to tidal volume. There is evidence to suggest that an index between 60 and 105 predicts successful extubation. The negative inspiratory force should be at least greater than -20 cm H2O. The patient should be weaned to 5 cm H2O PEEP before attempting extubation. The minute ventilation, which is the product of the tidal volume and respiratory rate, should be less than 10 L/min. The spontaneous respiratory rate should also be below 20 breaths per minute",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "There are multiple predictors that have been used to assess readiness for extubation.",
+      "The rapid shallow breathing index is the ratio of the respiratory rate to tidal volume.",
+      "There is evidence to suggest that an index between 60 and 105 predicts successful extubation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

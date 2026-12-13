@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PSM_0152",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "epidemiology",
-  "topicName": "Epidemiology",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,21 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Best method to remove confounding is",
+  "stem": "Which of the following means of contraception is the best method to achieve Net Reproductive Rate (NRR)=1?",
   "options": [
-    "Randomization",
-    "Restriction",
-    "Stratified randomization",
-    "Multivariate analysis"
+    "IUCD",
+    "Condoms",
+    "Vasectomy",
+    "Oral pills"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Method Utility to control confounding Randomization 2nd best method Restriction Limiting study to people who have paicular characteristics Matching Mostly useful in case control studies, MC used method Stratification Useful for larger studies Statistical modeling When many confounding variables exist simultaneously Stratified randomization Best method",
+  "explanationSummary": "NRR is the most significant indicator of feility. Sterilization accounts for 80% of effective couple protection and hence is the best method among the above choices.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Epidemiology",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Stratified randomization"
+      "NRR is the most significant indicator of feility.",
+      "Sterilization accounts for 80% of effective couple protection and hence is the best method among the above choices."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

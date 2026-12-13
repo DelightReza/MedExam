@@ -2,32 +2,33 @@
   "qid": "MedMCQID_SURGERY_0111",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which score is used for wound infection",
+  "stem": "All of the following are regarding osteoporosis except.",
   "options": [
-    "Glasgow coma scale",
-    "Southampton score",
-    "Apgar score",
-    "SIRS score"
+    "Calcitonin decreases pain",
+    "Bisphophonates are work horse for treatment",
+    "T-score <1.5 in osteoporosis",
+    "PTH is used in severe osteoporosis"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. Southampton scoreSouthampton score and ASEPSIS criteria are used for wound infection.There are scoring systems for the severity of wound infection, which are paicularly useful in surveillance and research.Examples are the Southampton and ASEPSIS systemsGradeAppearance0Normal healingINormal healing with mild bruising or erythemaIaSome bruisingIbConsiderable bruisingIcMild erythemaIIErythema plus other signs of inflammationIIaAt one pointIIbAround suturesIIcAlong woundIIdAround woundIIIClear or haemoserous dischargeIIIaAt one point only (IIIbAlong wound (>2 cm)IIIcLarge-volumeIIIdProlonged (>3 days) Major complicationsIVPusIVaAt one point only (IVbAlong wound (>2 cm)VDeep or severe wound infection with or without tissuebreakdown; hematoma requiring aspiration",
+  "explanationSummary": "Answer- C. T-score <1.5 in osteoporosisTLscore -2.5 or less is seen in osteoporosis.T-scoreInterpretation-1 or more-NormalBetween -l and -2.5Osteopenia-2.5 or less-Osteoporosis-2.5 or less with fragility fracture - Severe osteoporosis",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Southampton score"
+      "Key answer: T-score <1.5 in osteoporosis"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

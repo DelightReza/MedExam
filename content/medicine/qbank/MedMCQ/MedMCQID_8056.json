@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_MEDICINE_8056",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "jipmer_2019",
+  "topicName": "JIPMER 2019",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient with alcoholic cirrhosis has a MELD score of 20-29. What is the percentage of moality in next 3 months?",
+  "options": [
+    "3%",
+    "9%",
+    "25%",
+    "60%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Model for end stage liver disease MELD = 3.78 x log + 11.2xlog + 9.57 x log + 6.43 x etiology (0: cholestatic or alcoholic, 1- otherwise) In interpreting the MELD Score in hospitalized patients, the 3 month moality is: MELD Score 3 month moality >40 71.3% moality 30-39 52.6% moality 20-29 19.6% moality 10-19 6.0% moality <9 1.9% moality Therefore nearest options is 25%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "JIPMER 2019",
+    "keyPoints": [
+      "Key answer: 25%"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

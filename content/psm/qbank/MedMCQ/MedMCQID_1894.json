@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_1894",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "epidemiology",
+  "topicName": "Epidemiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A drug which reduces moality but does not cure a disease will gradually lead to",
+  "options": [
+    "Incidence and prevalence both increase",
+    "Incidence and prevalence both decrease",
+    "Incidence increases while prevalence decreases",
+    "Incidence same, prevalence increases"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Prevalence = Incidence * Duration of illnessIf the drug reduces moality but cannot cure the disease, duration of illness increases. So, prevalence increases.This drug has no influence on the cause, so incidence remains the same.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Epidemiology",
+    "keyPoints": [
+      "Prevalence = Incidence * Duration of illnessIf the drug reduces moality but cannot cure the disease, duration of illness increases.",
+      "So, prevalence increases.This drug has no influence on the cause, so incidence remains the same."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,37 +2,37 @@
   "qid": "MedMCQID_OBGYN_0057",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "obgyn_high_yield",
-  "topicName": "Obgyn High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#DrugOfChoice"
   ],
-  "stem": "Which is best method to assess fetal damage in a diabetes mother in 1st trimester is:",
+  "stem": "A 36 week primigravida was admitted in view of a single seizure episode. On examination her BP is 170/100, PR is 90/min, fetal hea rate is present. Immediate next step in management is?",
   "options": [
-    "Blood sugar estimation",
-    "Urine ketone assay",
-    "Amniocentesis to see level of sugar in amniotic fluid",
-    "Glycosylated Hb"
+    "Inj. mgso4",
+    "Inj. Calcium gluconate",
+    "Inj Phenetoin",
+    "MRI brain"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "In diabetic patients: Most sensitive test/best test to assess the risk of fetal malformation is maternal HbA1 c levels The best test to detect fetal malformations is USG. Now question says - which is the most sensitive screening test to detect congenital malformations. Undoubtedly ultrasound should be the first choice but it is not given in the options.",
+  "explanationSummary": "This patient appears to have Eclampsia as her BP is raised, immediate management of such seizure episode is inj MgSO4, which is the drug of choice for prevention and management of eclampsia. Management of eclampsia involves Inj MgSO4, IV labetalol (drug of choice for control of BP in pre eclampsia), definitive management is termination of pregnancy.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Obgyn High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "In diabetic patients: Most sensitive test/best test to assess the risk of fetal malformation is maternal HbA1 c levels The best test to detect fetal malformations is USG.",
-      "Now question says - which is the most sensitive screening test to detect congenital malformations.",
-      "Undoubtedly ultrasound should be the first choice but it is not given in the options."
+      "This patient appears to have Eclampsia as her BP is raised, immediate management of such seizure episode is inj MgSO4, which is the drug of choice for prevention and management of eclampsia.",
+      "Management of eclampsia involves Inj MgSO4, IV labetalol (drug of choice for control of BP in pre eclampsia), definitive management is termination of pregnancy."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

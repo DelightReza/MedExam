@@ -2,33 +2,32 @@
   "qid": "MedMCQID_ENT_0023",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "In Dysphonia plica ventricularis, sound is produced by -",
+  "stem": "Arrange the sequence of auditory pathway from peripheral to central: Inferior colliculus Cochlear nucleus Auditory coex Medial geniculate body",
   "options": [
-    "False vocal cords",
-    "True vocal cords",
-    "Ventricle of larynx",
-    "Tongue"
+    "B>A>D>C",
+    "B>D>C>A",
+    "A>D>B>C",
+    "C>A>B>D"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "In dysphonia plica ventricularis voice is produced by false vocal cords (ventricular folds).",
+  "explanationSummary": "Auditory neural pathway. From below upwards are ( Mnemonic - E. COLI-MA) E - Eighth nerve (vestibulocochlear nerve) C - Cochlear nucleus (spiral ganglion) O - Superior Olivary complex (opposite) L - Lateral lemniscus (largest) I - Inferior colliculus M - Medial geniculate body A - Auditory coex E - 8th nerve COLI - Brainstem MA - Cerebrum Crossing over phenomenon takes places at Superior Olivary complex",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "In dysphonia plica ventricularis voice is produced by false vocal cords (ventricular folds)."
+      "From below upwards are ( Mnemonic - E."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

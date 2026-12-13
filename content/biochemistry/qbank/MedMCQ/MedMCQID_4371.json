@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4371",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following is the rate limiting step in cholesterol synthesis?",
+  "options": [
+    "HMG CoA synthase",
+    "HMG CoA reductase",
+    "Thiokinase",
+    "Mevalonate kinase"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Initially in cholesterol synthesis, two molecules of acetyl-CoA condense to form acetoacetyl-CoA catalyzed by cytosolic thiolase. Acetoacetyl-CoA condenses with a fuher molecule of acetyl-CoA catalyzed by HMG-CoA synthase to form HMG-CoA, which is reduced to mevalonate by NADPH in a reaction catalyzed by HMG-CoA reductase. This last step is the principal regulatory step in the pathway of cholesterol synthesis and is the site of action of the most effective class of cholesterol-lowering drugs, the statins, which are HMG-CoA reductase inhibitors. Ref: Botham K.M., Mayes P.A. (2011). Chapter 26. Cholesterol Synthesis, Transpo, & Excretion. In D.A. Bender, K.M. Botham, P.A. Weil, P.J. Kennelly, R.K. Murray, V.W. Rodwell (Eds), Harper's Illustrated Biochemistry, 29e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "Initially in cholesterol synthesis, two molecules of acetyl-CoA condense to form acetoacetyl-CoA catalyzed by cytosolic thiolase.",
+      "Acetoacetyl-CoA condenses with a fuher molecule of acetyl-CoA catalyzed by HMG-CoA synthase to form HMG-CoA, which is reduced to mevalonate by NADPH in a reaction catalyzed by HMG-CoA reductase.",
+      "Ref: Botham K.M., Mayes P.A."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_3184",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "statistical_tests",
+  "topicName": "Statistical Tests",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Mean bone density amongst two groups of 50 people each is compared with each other. The test of significance used would be:",
+  "options": [
+    "Paired-t-test",
+    "Student t-test",
+    "Analysis of variance",
+    "Chi-Square test"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Student t-test Let's first revise the various statistical tests:Chi-Square test:Chi-square test is used for qualitative data; data in which there is no notion of magnitude or size of the attribute.The data are classified by counting the individuals having the same characteristic or attribute (i.e. persons with the same characteristic are counted to form two groups such as vaccinated or not vaccinated, cured or not cured, on drug or not on drug, taken iron supplements or not taken iron supplements)The data is in the form of proportions.Student t-testIs used for Quantitative data i.e. the data has a magnitude and is normally distributed in the population (i.e. continuous data) e.g.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Statistical Tests",
+    "keyPoints": [
+      "the data has a magnitude and is normally distributed in the population (i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

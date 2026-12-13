@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1804",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "neuromuscular_blocker",
+  "topicName": "Neuromuscular Blocker",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Relationship between myasthenia gravis and effect of neuromuscular blocker, all true except:-",
+  "options": [
+    "Patients with myasthenia gravis are resistant to succinylcholine",
+    "They are more sensitive to non-depolarizing neuromuscular blockers",
+    "If a neuromuscular blocker is used in myasthenic patient, they should be electricity ventilated till recovery",
+    "Neuromuscular blockers should be avoided in these patient and if used thrice the dose of reversal agent should be given to reverse it"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "avoid NMBAs in patients with MG unless absolutely necessary. If NMBAs are necessary, the use of rocuroniumorvecuronium, and then reversal withsugammadex. Myasthenic patients, including those with only ocular MG and those in remission, have a variable, unpredictable response to administration of NMBAs compared with normal patients, as well as a variable response to NMBA reversal, including the possibility of cholinergic crisis. They tend to be resistant to depolarizing NMBAs and very sensitive to nondepolarizing NMBAs. In addition, treatment with anticholinesterase medication affects the degree of relaxation and duration of action of NMBAs. If NMBAs are administered, the degree of neuromuscular blockade should be monitored using a quantitative train-of-four nerve stimulator.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Neuromuscular Blocker",
+    "keyPoints": [
+      "avoid NMBAs in patients with MG unless absolutely necessary.",
+      "If NMBAs are necessary, the use of rocuroniumorvecuronium, and then reversal withsugammadex.",
+      "They tend to be resistant to depolarizing NMBAs and very sensitive to nondepolarizing NMBAs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

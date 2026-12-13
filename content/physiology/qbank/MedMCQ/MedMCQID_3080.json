@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_3080",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "motor_system",
+  "topicName": "Motor System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The hyperkinetic features of the Huntington's disease are due to the loss of:",
+  "options": [
+    "Nigrostriatal dopaminergic system",
+    "Intrastriatal cholinergic system",
+    "Subthalamic neurons",
+    "Intrastriatal GABA-ergic and cholinergic system"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Corpus striatum sends inhibitory input to globus pallidus (external); globus pallidus is reciprocally connected with subthalamic nucleus. In Huntington's disease there is loss of (inhibitory) GABAergic and cholinergic neurons of the striatum. Loss of dopaminergic neurons in the nigrostriatal tract will lead to Parkinson's disease. Huntington's disease is a trinucleotide repeat disorder with multiple CAG repeats.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Motor System",
+    "keyPoints": [
+      "Corpus striatum sends inhibitory input to globus pallidus (external); globus pallidus is reciprocally connected with subthalamic nucleus.",
+      "In Huntington's disease there is loss of (inhibitory) GABAergic and cholinergic neurons of the striatum.",
+      "Loss of dopaminergic neurons in the nigrostriatal tract will lead to Parkinson's disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

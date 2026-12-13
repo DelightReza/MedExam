@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3988",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycogen",
+  "topicName": "Glycogen",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following metabolic disorders cause post-prandial hypoglycemia?",
+  "options": [
+    "Glycogen storage disease type I",
+    "Glycogen storage disease type III",
+    "Fanconi-Bickel syndrome",
+    "Hereditary fructose intolerance"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Post Prandial here means after ingestion of fruit juices (typically in child after weaning when fruit juices are staed in the diet). The fructose in fruit juice will sequester all Pi in the form of Fructose -1-phosphate but cannot conve it to energy by glycolysis. So body tries to switch to glycogen degradation for energy. But, Glycogenolysis gets inhibited also due to pi sequestration hence no glucose from glycogenolysis causing hypoglycemia (see fig) Hereditary fructose intolerance: Autosomal recessive Deficiency of Aldolase B Glycogen storage disorders are associated with fasting hypoglycemia. Fanconi-Bickel disease: Glycogen storage disease Type XI similar to Von-Gierke's disease. Mutation in GLUT2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycogen",
+    "keyPoints": [
+      "Post Prandial here means after ingestion of fruit juices (typically in child after weaning when fruit juices are staed in the diet).",
+      "The fructose in fruit juice will sequester all Pi in the form of Fructose -1-phosphate but cannot conve it to energy by glycolysis.",
+      "So body tries to switch to glycogen degradation for energy."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

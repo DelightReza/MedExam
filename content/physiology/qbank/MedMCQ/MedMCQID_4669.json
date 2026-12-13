@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_4669",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory system",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the physiological dead space when aerial PCO2 (PaCO2) is 48mmHg, expired PCO2 (PECO2) is 25mmHg and tidal volume of 500ml?",
+  "options": [
+    "260ml",
+    "240ml",
+    "220ml",
+    "200ml"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Bohr's equation PCO2 x VT = PCO2 x (VT - PDS)25 x 500 = 48 (500 - PDS)12500/48=500 - PDS260 =500-PDSPDS = 240ml",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory system",
+    "keyPoints": [
+      "Bohr's equation PCO2 x VT = PCO2 x (VT - PDS)25 x 500 = 48 (500 - PDS)12500/48=500 - PDS260 =500-PDSPDS = 240ml"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

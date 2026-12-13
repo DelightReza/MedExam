@@ -2,37 +2,35 @@
   "qid": "MedMCQID_OBGYN_0161",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "obgyn",
-  "topicId": "pregnancy_induced_hypeension",
-  "topicName": "Pregnancy induced Hypeension",
+  "topicId": "gynaecological_oncology",
+  "topicName": "Gynaecological oncology",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "After delivery, a 28 year old pre ecclamptic primigra has a soft uterus with moderate-to-heavy bleeding. There is no laceration and there is PPH diagnosed due to uterine atony. Which of the following is the best management option?",
+  "stem": "Patient diagnosed as squamous cell intraepithelial lesion which of the following has the highest risk for progression to carcinoma;",
   "options": [
-    "0.2-mg intramuscular (IM) ergonovine (Methergine)",
-    "20 units of IV oxytocin",
-    "10 units of oral oxytocin",
-    "250 mg prostaglandin F2-alpha orally"
+    "Low grade squamous intraepithelial neoplasia",
+    "High grade squamous intraepithelial neoplasia",
+    "Squamous intraepithelial associated with HPV 16",
+    "Squamous intraepithelial neoplasia associated with HIV"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Ergot derivatives should not be given in patients with hypeension since this is classically known to increase blood pressure. A high BP may provoke a post paum ecclampsia Oxytocin is not orally effective . Prostaglandin F2-alpha is given IM.",
+  "explanationSummary": "High grade squamous intraepithelial lesion have a propensity to progress and become invasive, therefore need investigations and treatment Ref: Shaw Gynecology 17 e pg 410.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pregnancy induced Hypeension",
+    "title": "Gynaecological oncology",
     "keyPoints": [
-      "Ergot derivatives should not be given in patients with hypeension since this is classically known to increase blood pressure.",
-      "A high BP may provoke a post paum ecclampsia Oxytocin is not orally effective .",
-      "Prostaglandin F2-alpha is given IM."
+      "High grade squamous intraepithelial lesion have a propensity to progress and become invasive, therefore need investigations and treatment Ref: Shaw Gynecology 17 e pg 410."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

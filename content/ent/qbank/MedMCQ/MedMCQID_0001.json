@@ -1,39 +1,39 @@
 {
   "qid": "MedMCQID_ENT_0001",
   "sourceType": "QBANK",
-  "exam": "NEET_PG",
-  "year": 2022,
+  "exam": "INI_CET",
+  "year": 2008,
   "subjectId": "ent",
-  "topicId": "ent_high_yield",
-  "topicName": "Ent High-Yield",
-  "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
+  "topicId": "ear",
+  "topicName": "Ear",
+  "repeatTags": [
+    "AIIMS Nov 2008"
+  ],
+  "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
+    "#PYQ",
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "A patient presents with carcinoma of the larynx involving the left false cords, left arytenoid and the left aryepiglottic folds with bilateral mobile true cords. Treatment of choice is -",
+  "stem": "Micro-Wick and Mierocatheter sustained release devices are used in:",
   "options": [
-    "Vertical hemilaryngectomy",
-    "Horizontal partial hemilaryngectomy",
-    "Total laryngectomy",
-    "Radiotherapy followed by chemotherapy"
+    "Drooling of saliva",
+    "Frey's syndrome",
+    "Control of epistaxis",
+    "Delivering drug to the round membrane"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "In the Patient Involvement of unilateral false cord, aryepiglottic folds and arytenoids with mobile cord suggest supraglottic cancer in T2 stage (morem than one subsites of supraglottis are involved). For T2 stage radiotherpy is best. But it is not given in options. Hence we will go for voice conserving surgery-vertical hemilaryngectomy. Vertical hemilaryngectomy means excision of one half of larynx, one half of supraglottis, glottis and subglottis.",
+  "explanationSummary": "Delivering drug to the round membrane Micro Wick and Micro catheter are methods of delivery of medications directly to the inner ear (AIIMS November 2008 Repeat).Intratympanrc Direct Therapy for Inner Ear DiseaseIntratympanic direct therapy for inner ear disease has several advanges over the conventional systemic and indirect therapy:* Increased therapeutic concentrations in the inner ear* Reduced side-effects* Can be used when systemic therapy is contraindicated* Can be used when systemic therapy fails.In direct therapy to the inner ear, the drug is delivered at the Round window membrane.Round window membrane separates the middle ear from the inner ear.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Ent High-Yield",
+    "title": "Ear",
     "keyPoints": [
-      "In the Patient Involvement of unilateral false cord, aryepiglottic folds and arytenoids with mobile cord suggest supraglottic cancer in T2 stage (morem than one subsites of supraglottis are involved).",
-      "For T2 stage radiotherpy is best.",
-      "But it is not given in options."
+      "Key answer: Delivering drug to the round membrane"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

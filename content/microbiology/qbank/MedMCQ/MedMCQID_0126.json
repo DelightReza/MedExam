@@ -2,10 +2,10 @@
   "qid": "MedMCQID_MICROBIOLOGY_0126",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "microbiology_high_yield",
-  "topicName": "Microbiology High-Yield",
+  "topicId": "bacteriology",
+  "topicName": "Bacteriology",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Blood spill disinfection by:",
+  "stem": "Which is the principal virulence factor in Clostridium tetani",
   "options": [
-    "Isopropyl alcohol",
-    "Hypochlorite",
-    "Formalin",
-    "Glutaraldehyde"
+    "Tetanolysin",
+    "Tetanospasmin",
+    "Tetanotactin",
+    "Immobility factor"
   ],
   "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "# Spaulding's classification for sterilization1. Critical, e.g. heart lung machine, scalpel (contact with blood)2. Semicritical, e.g. endoscopes3. Noncritical, e.g. stethoscope, BP cuff, plasters.Method of sterilization1. Critical: Autoclave/ethylene oxide2. Semicritical: 2% glutaraldehyde for 20 minutes3. For plastic tubes: Gamma rays",
+  "explanationSummary": "C.tetani produces two distinct toxins- a hemolysin(tetanolysin), and neurotoxin(tetanospasmin). Tetanospasmin: This is the toxin responsible for tetanus. This toxin acts pre-synaptically. The abolition of spinal inhibition causes an uncontrolled spread of impulses initiated anywhere in the central nervous system. This results in muscle rigidity and spasms. Tetanolysin: it is not relevant in the pathogenesis of tetanus. Ref: Textbook of microbiology; Ananthanarayan and paniker's; 10th Edition; Pg: 265",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Microbiology High-Yield",
+    "title": "Bacteriology",
     "keyPoints": [
-      "# Spaulding's classification for sterilization1.",
-      "heart lung machine, scalpel (contact with blood)2.",
-      "stethoscope, BP cuff, plasters.Method of sterilization1."
+      "C.tetani produces two distinct toxins- a hemolysin(tetanolysin), and neurotoxin(tetanospasmin).",
+      "Tetanospasmin: This is the toxin responsible for tetanus.",
+      "This toxin acts pre-synaptically."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

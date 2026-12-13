@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4663",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "structure_and_function_of_protein",
+  "topicName": "Structure and function of protein",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What constitutes the driving force for transpo of proteins into and out of the nucleus?",
+  "options": [
+    "ATP hydrolysis within the cytosol",
+    "ATP hydrolysis within the nucleus",
+    "GTP hydrolysis within the cytosol",
+    "GTP hydrolysis within the nucleus"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "No ATP is involved at any point in nuclear transpo. The driving force for the transpo comes indirectly from a gradient created by GTP hydrolysis. The key controlling factor is the allosteric GTPase, Ran. Ran is only able to hydrolyze GTP to GDP in the cytosol because this process must be activated by a GTPase-activating protein (GAP) that is only present in the cytosol. Reference: Harper; 30th edition",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Structure and function of protein",
+    "keyPoints": [
+      "No ATP is involved at any point in nuclear transpo.",
+      "The driving force for the transpo comes indirectly from a gradient created by GTP hydrolysis.",
+      "The key controlling factor is the allosteric GTPase, Ran."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5519",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "haematology",
+  "topicName": "Haematology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30 years old female, RBC Counts 4.5 million, MCV 55 fl, Tc 8000, no history of blood transfusion?",
+  "options": [
+    "Iron deficiency",
+    "Thalassemia major",
+    "Thalassemia minor",
+    "Megaloblastic anemia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "RBC count within normal limits 4.5(4.2-5.4 millions for female). Therefore rule out anemia MCV 55 => microcytic (80-96 fL ). Could be thalassemia minor or major Since it is a female aged 30 more probablity for thalassemia minor Ref : Robbins 9/e pg 414",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Haematology",
+    "keyPoints": [
+      "RBC count within normal limits 4.5(4.2-5.4 millions for female).",
+      "Therefore rule out anemia MCV 55 => microcytic (80-96 fL ).",
+      "Could be thalassemia minor or major Since it is a female aged 30 more probablity for thalassemia minor Ref : Robbins 9/e pg 414"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

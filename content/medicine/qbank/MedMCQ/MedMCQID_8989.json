@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_8989",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "acute_coronary_syndrome",
+  "topicName": "Acute coronary syndrome",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 45 year old man presents with central chest pain for 4 hours. Troponin I is 0.8ng/dl. Diagnosis is?",
+  "options": [
+    "Anterior wall, STEMI",
+    "Anterior wall, NSTEMI",
+    "Unstable Angina",
+    "Prinzmetal angina"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The hea rate is 60/min with normal axis. Normal sinus rhythm is present. QRS complex duration is normal. T wave inversion is seen in V2-V4. Since cardiac biomarkers are elevated and ischemic changes are present in ECG, the diagnosis is anterior wall ischemia, NSTEMI.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Acute coronary syndrome",
+    "keyPoints": [
+      "The hea rate is 60/min with normal axis.",
+      "Normal sinus rhythm is present.",
+      "QRS complex duration is normal."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

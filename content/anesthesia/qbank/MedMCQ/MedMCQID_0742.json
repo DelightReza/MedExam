@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0742",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "modes_of_ventilation",
+  "topicName": "Modes of Ventilation",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "This pressure time graph is seen which mode of ventilation:-",
+  "options": [
+    "VCV",
+    "PCV",
+    "PSV",
+    "CPAP"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In this graph constant Pressure is achieved which is seen in Pressure Control Ventilation. The major benefit of PCV is ability to control peak alveolar pressure which is a pressure most closely related to alveolar distention and injury, Thus PCV is protecting alveoli from overdistension. Pressure control modes of ventilation In a pressure controlled mode of ventilation, the inspiratory pressure is the control variable, and is maintained during the inspiratory phase. As a result of this, the pressure waveform is \"square\". This increases the mean airway pressure (i.e. the area under the pressure/time graph is greater). Volume - controlled ventilation, where the inflation volume is preselected, and the ventilator automatically adjusts the inflation pressure to deliver the desired volume.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Modes of Ventilation",
+    "keyPoints": [
+      "In this graph constant Pressure is achieved which is seen in Pressure Control Ventilation.",
+      "The major benefit of PCV is ability to control peak alveolar pressure which is a pressure most closely related to alveolar distention and injury, Thus PCV is protecting alveoli from overdistension.",
+      "Pressure control modes of ventilation In a pressure controlled mode of ventilation, the inspiratory pressure is the control variable, and is maintained during the inspiratory phase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1139",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 43-year-old trauma patient develops acute respiratory distress syndrome (ARDS) and has difficulty oxygenating despite increased concentrations of inspired O2 . After the positive endexpiratory pressure (PEEP) is increased, the patient's oxygenation improves. What is the mechanism by which this occurs?",
+  "options": [
+    "Decreasing dead-space ventilation",
+    "Decreasing the minute ventilation requirement",
+    "Increasing tidal volume",
+    "Increasing functional residual capacity"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "PEEP improves oxygenation by increasing functional residual capacity by keeping the alveoli open at the end of expiration. Extravascular lung water is shifted from the alveolar to the interstitial space. The overall result is to increase surface area for diffusive exchange of gases. Potential negative effects of increased PEEP include alveolar overdistention resulting in barotraumas (pneumothoraces), decreased venous return and decreased cardiac output, and increased minute ventilation requirements due to increased dead-space ventilation.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "PEEP improves oxygenation by increasing functional residual capacity by keeping the alveoli open at the end of expiration.",
+      "Extravascular lung water is shifted from the alveolar to the interstitial space.",
+      "The overall result is to increase surface area for diffusive exchange of gases."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

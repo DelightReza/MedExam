@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5084",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycine_metabolism_detail",
+  "topicName": "Glycine Metabolism Detail",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A person on total parenteral nutrition was given 62.5 g of protein. Calculate the amount of nitrogen present in this amount of protein.",
+  "options": [
+    "32 g",
+    "6.25 g",
+    "10 g",
+    "100 g"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Approximately, Nitrogen contributes to 16% of proteins 100 gm of protein contains 16 gm of nitrogen. So, 62.5 gm of protein will contain, 62.5 X 16/100 gm of nitrogen, i.e. 10 gm of nitrogen. Extra Edge: Formula for calculating the nitrogen balance of patients: Nitrogen balance = Nitrogen intake - Nitrogen loss = (Protein intake x 0.16) - (24-hour urinary urea nitrogen + 4) Why to add 4? 4 gm of nitrogen is lost through other sources.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycine Metabolism Detail",
+    "keyPoints": [
+      "Approximately, Nitrogen contributes to 16% of proteins 100 gm of protein contains 16 gm of nitrogen.",
+      "So, 62.5 gm of protein will contain, 62.5 X 16/100 gm of nitrogen, i.e.",
+      "Extra Edge: Formula for calculating the nitrogen balance of patients: Nitrogen balance = Nitrogen intake - Nitrogen loss = (Protein intake x 0.16) - (24-hour urinary urea nitrogen + 4) Why to add 4?"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

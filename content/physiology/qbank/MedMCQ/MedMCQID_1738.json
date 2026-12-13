@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1738",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "physiology_high_yield",
+  "topicName": "Physiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 56-year old woman has a mean systemic blood pressure of 100 mm Hg and a resting cardiac output of 4 L/min. What is the total peripheral resistance of this woman?",
+  "options": [
+    "0.025 mL/min/mm Hg",
+    "0.025 mm Hg/mL/min",
+    "40 mL/min/mm Hg",
+    "40 mm Hg/min/mL"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Total peripheral resistance (TPR) is equal to the pressure gradient across the circulation (mean aerial pressure - right atrial pressure) divided by the cardiac output. Right atrial pressure is assumed to equal 0 mm Hg. Thus, TPR = 100/4000 = 0.025 mm Hg/mL/min. The \"ABC rule\" is useful in remembering the relation between pressure (P), flow (Q), and resistance (R) because P=QR (P,Q and R in alphabetical order). Tip: Note that choices A, C, & D can be eliminated quickly because in each case the units are incorrect.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Physiology High-Yield",
+    "keyPoints": [
+      "Total peripheral resistance (TPR) is equal to the pressure gradient across the circulation (mean aerial pressure - right atrial pressure) divided by the cardiac output.",
+      "Right atrial pressure is assumed to equal 0 mm Hg.",
+      "Thus, TPR = 100/4000 = 0.025 mm Hg/mL/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

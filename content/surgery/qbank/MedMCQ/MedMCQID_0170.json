@@ -2,34 +2,32 @@
   "qid": "MedMCQID_SURGERY_0170",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "intestinal_obstruction",
+  "topicName": "Intestinal obstruction",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "A Poly A base sequence would be most likely found at the",
+  "stem": "The least common type of intussusceptions is:",
   "options": [
-    "5' end of a prokaryotic messenger RNA (mRNA)",
-    "3' end of a prokaryotic mRNA",
-    "5' end of a eukaryotic mRNA",
-    "3' end of a eukaryotic mRNA"
+    "Multiple",
+    "Colocolic",
+    "Ileoileal",
+    "Ileoileocolic"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "The addition of a poly A tail to the 3' end is one of the post-transcriptional modifications that occurs in the processing of eukaryotic messenger RNA (mRNA). A cap consisting of a guanosine derivative is attached to the 5' end. Intervening sequences (introns) are removed by splicing. All of these processing events occur in the nucleus of eukaryotes. Prokaryotic mRNA undergoes none of these modifications.",
+  "explanationSummary": "Types of Intussusceptions (in decreasing order) Ileocolic (77%) Ileo-ileo-colic (12%) Ilioileal (5%) Colocolic (2%): MC in adults Multiple (1%) Retrograde (0.2%)",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "Intestinal obstruction",
     "keyPoints": [
-      "The addition of a poly A tail to the 3' end is one of the post-transcriptional modifications that occurs in the processing of eukaryotic messenger RNA (mRNA).",
-      "A cap consisting of a guanosine derivative is attached to the 5' end.",
-      "Intervening sequences (introns) are removed by splicing."
+      "Types of Intussusceptions (in decreasing order) Ileocolic (77%) Ileo-ileo-colic (12%) Ilioileal (5%) Colocolic (2%): MC in adults Multiple (1%) Retrograde (0.2%)"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

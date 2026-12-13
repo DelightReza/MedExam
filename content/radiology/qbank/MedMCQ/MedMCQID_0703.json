@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0703",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "MRI magnetic field strength is measured in units of",
+  "options": [
+    "Tesla",
+    "Hounsfield",
+    "Rad",
+    "Megahertz"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "(A) Tesla # tesla (symbol T) is the SI derived unit of magnetic field B (which is also known as \"magnetic flux density\"). One tesla is equal to one weber per square meter. This SI unit is named after Nikola Tesla. 1 tesla is equivalent to: 10,000 (or 104) G (gauss), used in the CGS system. Thus, 10 G = 1 mT (millitesla), and 1 G = 10-4 T.> The Hounsfield unit (HU) scale is a linear transformation of the original linear attenuation coefficient measurement in one in which the radiodensity of distilled water at standard pressure and temperature (STP) is defined as zero Hounsfield units (HU), while the radiodensity of air at STP is defined as -1000 HU.> For a material X with linear attenuation coefficient ?X, the corresponding HU value is therefore given by where is the linear attenuation coefficient of water.> Thus, a change of one Hounsfiel…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "(A) Tesla # tesla (symbol T) is the SI derived unit of magnetic field B (which is also known as \"magnetic flux density\").",
+      "One tesla is equal to one weber per square meter.",
+      "This SI unit is named after Nikola Tesla."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

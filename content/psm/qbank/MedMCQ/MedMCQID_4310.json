@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4310",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "You have diagnosed a Patient clinically as having SLE and ordered 6 tests out of which 4 tests have come positive and 2 are negative. Which of the following values are required to determine the probability of SLE at this point?",
+  "options": [
+    "Incidence of SLE and the predictive value of each test",
+    "Prior probability of SLE, sensitivity and specificity of each test",
+    "Relative risk of SLE in the patient",
+    "Incidence and prevalence of SLE"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "In this point where the diagnosis of SLE has to be determined, the application of Baye's theorem will come to aid. According to this theorem, by assessing the post-test probability of each test that has been done on this patient, the probability of SLE can be known. In return, the post-test probability is calculated by the following three parameters: i. Prior probability of SLE ii. Sensitivity of each test done iii. Specificity of each test done Ref: Park's Texbook of Preventive and Social Medicine 19th Edition; Pages 705; 119 - 122; Biomedical Informatics: Computer Applications in Health Care And Biomedicine By Edward Hance Sholiffe; 3rd Edition; Pages 99 - 100; Harrisons Textbook of Internal Medicine 16th Edition; Pages 09; The Cleveland Clinic Cardiology Board Review By Brian P. Griffin, Cuis M. Rimmerman, Eric J. Topol; 2007 Edition;",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "In this point where the diagnosis of SLE has to be determined, the application of Baye's theorem will come to aid.",
+      "According to this theorem, by assessing the post-test probability of each test that has been done on this patient, the probability of SLE can be known.",
+      "In return, the post-test probability is calculated by the following three parameters: i."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

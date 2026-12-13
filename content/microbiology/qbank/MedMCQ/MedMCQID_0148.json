@@ -2,37 +2,35 @@
   "qid": "MedMCQID_MICROBIOLOGY_0148",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "virology",
-  "topicName": "Virology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The virus, which spreads by both hermatogenous and neural route is -",
+  "stem": "Which of the following statement is/are true of all paramyxoviruses -a) They contain a single standed RNA genome of negative polarityb) Envelope is derived from the host cells plasma membranec) They have a cytoplasmic site of replicationd) They enter the body by the respiratory route",
   "options": [
-    "Rabies virus",
-    "Varicella zoster virus",
-    "Poliovirus",
-    "E.B. Virus"
+    "acd",
+    "abcd",
+    "abc",
+    "ab"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "The virus multiplies initially in the epithelial cells of the alimentary canal and the lymohatic tissues from tonsil to peyer's patches. It then spreads to the rwgiinal lymoh node and enters blood stream. Direct neural transmission ti the CNS may also occur. REF:ANANTHANARAYAN AND PANIKER'S TEXTBOOK OF MICROBIOLOGY 9TH EDITION PAGE NO:486",
+  "explanationSummary": "Paramyxoviruses are negative sense single stranded Enveloped RNA viruses Site of riboncleoprotein synthesis is cytoplasm and envelop is derived from host cell plasma membrane They are important pathogens of infants and children and responsible for major part of acute respiratory infections and Infection is acquired by respiratory route",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Virology",
+    "title": "Microbiology High-Yield",
     "keyPoints": [
-      "The virus multiplies initially in the epithelial cells of the alimentary canal and the lymohatic tissues from tonsil to peyer's patches.",
-      "It then spreads to the rwgiinal lymoh node and enters blood stream.",
-      "Direct neural transmission ti the CNS may also occur."
+      "Key answer: abcd"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

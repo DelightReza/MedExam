@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10228",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "oncology",
+  "topicName": "Oncology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 70-year-old intensive care unit patient complains of fever and shaking chills. The patient develops hypotension, and blood cultures are positive for gram-negative bacilli. The patient begins bleeding from venipuncture sites and around his Foley catheter. Laboratory studies are as follows:Hct: 38%WBC: 15,000/mLPlatelet count: 40,000/mL (normal 150,000-400,000)Peripheral blood smear: fragmented RBCsPT: elevated PTT: elevatedPlasma fibrinogen: 70 mg/dL (normal 200-400)Which of the following is the best course of therapy in this patient?",
+  "options": [
+    "Begin heparin",
+    "Treat underlying disease",
+    "Begin plasmapheresis",
+    "Give vitamin K"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "This patient with gram-negative bacteremia has developed disseminated intravascular coagulation (DIC), as evidenced by multiple-site bleeding, thrombocytopenia, fragmented red blood cells on peripheral smear, prolonged PT and PTT, and reduced fibrinogen levels from depletion of coagulation proteins. Initial treatment is directed at correcting the underlying disorder-in this case, infection. Although heparin was formerly recommended for the treatment of DIC, it is now used rarely and only in unusual circumstances (such as acute promyelocytic leukemia). For the patient who continues to bleed, supplementation of platelets and clotting factors (with fresh frozen plasma or cryoprecipitate) may help control life-threatening bleeding.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oncology",
+    "keyPoints": [
+      "Initial treatment is directed at correcting the underlying disorder-in this case, infection.",
+      "Although heparin was formerly recommended for the treatment of DIC, it is now used rarely and only in unusual circumstances (such as acute promyelocytic leukemia).",
+      "For the patient who continues to bleed, supplementation of platelets and clotting factors (with fresh frozen plasma or cryoprecipitate) may help control life-threatening bleeding."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -2,36 +2,37 @@
   "qid": "MedMCQID_PHYSIOLOGY_0041",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "If the interstitial hydrostatic pressure is 2 mm Hg, interstitial oncotic pressure is 7 mm Hg and capillary hydrostatic pressure is 25 mm Hg. What should be the capillary oncotic pressure to allow a net filtration pressure of 3 mm Hg?",
+  "stem": "Golgi tendon organs detect:",
   "options": [
-    "20",
-    "21",
-    "23",
-    "27"
+    "Static muscle length",
+    "Dynamic muscle length",
+    "Muscle tension",
+    "Muscle action"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "27Formula - GFR = Kf l(PGC- PT) - (7r GC-)I* Kf- Glomerular ultrafiltration coefficient. - Product of glomerular capillary wall hydraulic conductivity (i.e. its permeability) & effective filtration surface area.* PGC - Mean hydrostatic pressure in glomerular capillaries = 25* PT - Mean hydrostatic pressure in tubule (Bowman's space) = 2* GC - Oncotic pressure of plasma in glomerular capillaries* T - Interstitial colloidal oncotic pressure = 7* In this question, - GFR, 3 = Kf Kf Kf . - GC = 27 mm/Hg.",
+  "explanationSummary": "STRUCTURE OF GOLGI TENDON ORGAN Golgi tendon organ is situated in the tendon of skeletal muscle near the attachment of extrafusal fibers. It is placed in series between the muscle fibers and the tendon. Golgi tendon organ is formed by a group of nerve endings covered by a connective tissue capsule. NERVE SUPPLY TO GOLGI TENDON ORGAN Sensory nerve fiber supplying the Golgi tendon organ belongs to Ib type. The nerve fiber supplying Golgi tendon organ ramifies into many branches. Each branch ends in the form of a knob. FUNCTIONS OF GOLGI TENDON ORGAN Golgi tendon organ gives response to the change in the force or tension developed in the skeletal muscle during contraction. It is also the receptor for inverse stretch reflex and lengthening reaction and thereby prevents damage of muscle due to overstretching.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "27Formula - GFR = Kf l(PGC- PT) - (7r GC-)I* Kf- Glomerular ultrafiltration coefficient.",
-      "- Product of glomerular capillary wall hydraulic conductivity (i.e."
+      "STRUCTURE OF GOLGI TENDON ORGAN Golgi tendon organ is situated in the tendon of skeletal muscle near the attachment of extrafusal fibers.",
+      "It is placed in series between the muscle fibers and the tendon.",
+      "Golgi tendon organ is formed by a group of nerve endings covered by a connective tissue capsule."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PHARMACOLOGY_0091",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "pharmacology_high_yield",
-  "topicName": "Pharmacology High-Yield",
+  "topicId": "aiims_2019",
+  "topicName": "AIIMS 2019",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The process by which the amount of a drug in the body decreases after administration, but before entering the systemic circulation is called:",
+  "stem": "A patient was given ampicillin 2 g intravenously. After that, the person developed rash on skin, hypotension and difficulty in breathing. The patient should be managed by",
   "options": [
-    "Excretion",
-    "First pass effect",
-    "First order elimination",
-    "Metabolism"
+    "0.5 ml of 1:1000 adrenaline by intramuscular route",
+    "0.5 ml of 1:1000 adrenaline by intravenous route",
+    "0.5 ml of 1:10000 adrenaline by intramuscular route",
+    "0.5 ml of 1:10000 adrenaline by intravenous route"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Reduction in the amount of drug before it enters the systemic circulation is called first pass metabolism (also known as first pass effect) whereas, if the amount of drug decreases after entry into the systemic circulation, it is called elimination. Latter includes excretion and metabolism.",
+  "explanationSummary": "Penicillins are prone to cause allergic reactions features like rash on skin, hypotension ,difficulty in breathing are suggestive of anaphylactic shock. Drugs Frequently causing allergic reactions Penicillins Aspirin Cephalosporins Indomethacin Sulfonamides Carbamazepine Tetracyclines Allopurinol Quinolones ACE inhibitors Metronidazole Methyldopa Abacavir Hydralazine Antitubercular drugs Local anaesthetics Phenothiazines In case of anaphylactic shock the resuscitation council of UK has recommended the following measure : * Put the patient in reclining position, administer oxygen at high flow rate and perform cardiopulmonary resuscitation if required.* Inject adrenaline 0.5 mg (0.5 ml of I in I 000 solution for adult, 0.3 ml for child 6-12 years and 0.15 ml for child upto 6 years) i.m.;",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharmacology High-Yield",
+    "title": "AIIMS 2019",
     "keyPoints": [
-      "Latter includes excretion and metabolism."
+      "Penicillins are prone to cause allergic reactions features like rash on skin, hypotension ,difficulty in breathing are suggestive of anaphylactic shock."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

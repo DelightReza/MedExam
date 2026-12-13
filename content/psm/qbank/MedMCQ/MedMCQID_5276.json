@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5276",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "ECG was performed on a total of 700 subjects with complaints of acute chest pain. Of these, 520 patients had myocardial infarction. Calculate the positive predictive value of ECG is:\\r\\n\\r\\n \\r\\n\\r\\n\\r\\n\\r\\nMYOCARDIAL INFARCTION\\r\\n\\r\\n \\r\\n \\r\\n \\r\\n\\r\\n\\r\\n\\r\\nECG\\r\\n\\r\\n\\r\\nPRESENT\\r\\n\\r\\n\\r\\nABSENT\\r\\n\\r\\n\\r\\nTOTAL\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nPOSITIVE\\r\\n\\r\\n\\r\\n416\\r\\n\\r\\n\\r\\n9\\r\\n\\r\\n\\r\\n425\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nNEGATIVE\\r\\n\\r\\n\\r\\n104\\r\\n\\r\\n\\r\\n171\\r\\n\\r\\n\\r\\n275\\r\\n\\r\\n\\r\\n\\r\\n\\r\\nTOTAL\\r\\n\\r\\n\\r\\n520\\r\\n\\r\\n\\r\\n180\\r\\n\\r\\n\\r\\n700\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n\\r\\n",
+  "options": [
+    "40%",
+    "55%",
+    "95%",
+    "98%"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Positive predictive value=true positive/(true positive+ false positive) 416/425 x 100= 98% Ref: Medical biostatistics, 1st edition pg: 201",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Positive predictive value=true positive/(true positive+ false positive) 416/425 x 100= 98% Ref: Medical biostatistics, 1st edition pg: 201"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

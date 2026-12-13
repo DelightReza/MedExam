@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_SURGERY_8135",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "general_surgery",
+  "topicName": "General surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are criteria for SIRS except",
+  "options": [
+    "Hypothermia (<36degC)",
+    "Tachycardia (>90/min)",
+    "Tachypnoea (>20/min)",
+    "White cell count >10 x 10^9/litre"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "SIRS is two of:hypehermia (>38degC) or hypothermia (<36degC)tachycardia (>90/min, no b-blockers) or tachypnoea (>20/min)white cell count >12 x 10^9/litre or <4 x 10^9/litreRef: Bailey and Love 27e pg: 51",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General surgery",
+    "keyPoints": [
+      "Key answer: White cell count >10 x 10^9/litre"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

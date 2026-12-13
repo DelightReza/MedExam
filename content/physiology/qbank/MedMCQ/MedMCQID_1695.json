@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1695",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "excitation_and_action_potiential",
+  "topicName": "Excitation and Action Potiential",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is the ionic basis for after depolarization in a record of an AP?",
+  "options": [
+    "Entry of Ca++ slow channels.",
+    "Late entry of Na+ channels that have been activated.",
+    "Altered gradient for K+ movement.",
+    "Prolonged open state of K+ channels."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "After the initial rapid fall in the graph, the rate of repolarization decreases. This slowdown is called after-depolarization. Initially, the large concentration gradient allows a rapid efflux of K+ and the rate of repolarization is rapid. However, as K+ leaves the cell carrying positive charges, these positive charges get lined up just outside the membrane. Thus, an electrical gradient gets created across the membrane, in the opposite direction (outside to inside). This, coupled with the fact that concentration gradient narrows with K+ exit, causes net K+ exit to slow down. Hence, the rate of repolarization slows.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Excitation and Action Potiential",
+    "keyPoints": [
+      "After the initial rapid fall in the graph, the rate of repolarization decreases.",
+      "This slowdown is called after-depolarization.",
+      "Initially, the large concentration gradient allows a rapid efflux of K+ and the rate of repolarization is rapid."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

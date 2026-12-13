@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5705",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Relative risk formula(2018)",
+  "options": [
+    "Incidence of disease among non-exposed divided By Incidence of disease among exposed",
+    "Incidence of disease among non-exposed minus Incidence of disease among exposed",
+    "Incidence of disease among exposed divided by Incidence of disease among non-exposed",
+    "Incidence of disease among exposed minus Incidence of disease among non-exposed"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Estimation of disease risk associated with exposure is obtained by an index known as \"Relative Risk\" (RR) or '\"risk ratio\" , which is defined as the ratio between the incidence of disease among exposed persons and incidence among non-exposed. It is given by the formula: Incidence among exposed/ incidence among non exposed. Ref:- park; pg num :- 81",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "All India exam",
+    "keyPoints": [
+      "It is given by the formula: Incidence among exposed/ incidence among non exposed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

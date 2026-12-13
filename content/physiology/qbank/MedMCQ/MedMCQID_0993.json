@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0993",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "renal_physiology",
+  "topicName": "Renal physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "What is implied if a drug has more clearance than the GFR?",
+  "options": [
+    "Drug is reabsorbed in the tubules",
+    "Drug is secreted in the tubules",
+    "Drug is excreted in bile",
+    "Drug is neither secreted nor reabsorbed"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The clearance of the substance equals the GFR if there is no net tubular secretion or reabsorption (Inulin), exceeds the GFR if there is net tubular secretion (PAH), and is less than the GFR if there is net tubular reabsorption (Glucose). Ref: Ganong 25th ed/page 679",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Renal physiology",
+    "keyPoints": [
+      "Ref: Ganong 25th ed/page 679"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

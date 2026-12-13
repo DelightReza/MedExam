@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_3003",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "cardio_thoracic_surgery",
+  "topicName": "Cardio thoracic surgery",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Patient can safely undergo major lung resection without increased risk of post operative complications if:",
+  "options": [
+    "FEV1 > 1L, Normal DLCO",
+    "FEV1 > 1L, Decreased DLCO",
+    "FEV1 > 2L, Normal DLCO",
+    "FEV1>2L, Decreased DLCO"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Pulmonary Function Test: Pulmonary function studies are routinely performed when any resection greater than a wedge resection will be performed. Of all the measurement available, the two most valuables are FEV1 and DLCO. For every 10% decline in patients DLCO, the risk of any pulmonary complication (as estimated by Odd ratio) increased by 42%. patients with FEV1>2.0L can tolerate pneumonectomy, and those with an FEV1 of >1.5 L can tolerate lobectomy. Ref: Bailey 27th edition Pgno: 916-917",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Cardio thoracic surgery",
+    "keyPoints": [
+      "Pulmonary Function Test: Pulmonary function studies are routinely performed when any resection greater than a wedge resection will be performed.",
+      "Of all the measurement available, the two most valuables are FEV1 and DLCO.",
+      "For every 10% decline in patients DLCO, the risk of any pulmonary complication (as estimated by Odd ratio) increased by 42%."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0382",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Through which of the following does glucose mediated insulin release occur?",
+  "options": [
+    "ATP sensitive K+ channels",
+    "cAMP",
+    "Carrier mediated",
+    "Receptor phosphorylation"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Glucose-mediated insulin release occurs through ATP sensitive K+ channels. Increased blood glucose concentration is the primary controller of insulin secretion. Inside the beta cells, glucose is conveed to glucose-6-phosphate and later ATP is generated. This ATP closes ATP sensitive potassium channels, leading to rise in K+ and depolarisation. This in turn causes opening of voltage gated Ca2+ channels and influx of Ca+. This ultimately leads to secretion of insulin exocytosis. Ref: Guyton and Hall 13th edition Pgno: 990",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Glucose-mediated insulin release occurs through ATP sensitive K+ channels.",
+      "Increased blood glucose concentration is the primary controller of insulin secretion.",
+      "Inside the beta cells, glucose is conveed to glucose-6-phosphate and later ATP is generated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

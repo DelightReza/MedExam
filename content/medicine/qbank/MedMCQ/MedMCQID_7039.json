@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7039",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmias_1",
+  "topicName": "ECG and Arrhythmias 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Increased AV nodal blockade leads to termination of tachycardia in all except?",
+  "options": [
+    "Atrial tachycardia",
+    "Atrial flutter",
+    "AVN",
+    "Ohodromic AV re-entry"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Tachycardia can not be terminated by increased AV nodal blockade in Atrial Flutter because it will be having separate reentry circuit which bypasses the AV node. CAVOTRICUSPID ISTHUMUS DEPENDENT ATRIAL FLUTTER",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmias 1",
+    "keyPoints": [
+      "Tachycardia can not be terminated by increased AV nodal blockade in Atrial Flutter because it will be having separate reentry circuit which bypasses the AV node.",
+      "CAVOTRICUSPID ISTHUMUS DEPENDENT ATRIAL FLUTTER"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

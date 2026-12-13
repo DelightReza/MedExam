@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0647",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_high_yield",
+  "topicName": "Anesthesia High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "At the end of a balanced anaesthesia technique with non-depolarizing muscle relaxant, a patient recovered spontaneously from the effect of muscle relaxant without any reversal. Which is the most probable relaxant the patient had received?",
+  "options": [
+    "Pancuronium",
+    "Gallamine",
+    "Atracurium",
+    "Vecuronium"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has received a non depolarizing muscle relaxant and has recovered spontaneously from its effect without any reversal, so he would have received atracurium. Atracurium is a sho acting muscle relaxant. It is inactivated spontaneously by nonenzymatic degradation (Hofmann elimination) in addition to that by cholinesterase. So reversal is mostly not required when it is used. Hofmann elimination is the spontaneous fragmentation of atracurium at the bond between the quaternary nitrogen and the central chain. Ref: Essentials of Medical Pharmacology By K D Tripathi, 5th Edition, Page 314 ; Fundamentals of Anaesthesia By Tim Smith, Colin Pinnock, Ted Lin, 3rd Edition, Pages 617-18",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia High-Yield",
+    "keyPoints": [
+      "This patient has received a non depolarizing muscle relaxant and has recovered spontaneously from its effect without any reversal, so he would have received atracurium.",
+      "Atracurium is a sho acting muscle relaxant.",
+      "It is inactivated spontaneously by nonenzymatic degradation (Hofmann elimination) in addition to that by cholinesterase."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

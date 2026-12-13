@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0357",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "dnb_2018",
+  "topicName": "DNB 2018",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following determines the speed of recovery from IV anesthetic agents?",
+  "options": [
+    "Liver metabolism of drug",
+    "Protein binding of drug",
+    "Redistribution of the drug from sites in the CNS",
+    "Plasma clearance of the drug"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "IV anesthetic agents are give by infusion . Infusion maintains the serum concentration of anesthetic agent high which causes the drug to attach to highly perfused organ i.e CNS . Once the infusion is stopped the serum concentration decreases and drug detaches from CNS and gets redistributed to other organs Hence redistribution of drug from CNS determines the speed of recovery from IV anesthetic",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "DNB 2018",
+    "keyPoints": [
+      "IV anesthetic agents are give by infusion .",
+      "Infusion maintains the serum concentration of anesthetic agent high which causes the drug to attach to highly perfused organ i.e CNS ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

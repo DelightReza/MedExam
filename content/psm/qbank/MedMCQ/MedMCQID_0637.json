@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0637",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A bacterium can divide every 20 minutes. Beginning with a single individual, how many bacteria will be there in the population if there is exponential growth for 3 hours?",
+  "options": [
+    "512",
+    "440",
+    "18",
+    "1024"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "A bacterium can divide every 20 minutes and exponential growth is for 3 hours, Thus, C = 1, And r = 1 (it doubles every time) n = 3 hours/20 minutes = 9 times Thus P = C (1 + r)n = 1 (1 + 1)9 = 29 = 512",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Key answer: 512"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

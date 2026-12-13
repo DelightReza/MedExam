@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5232",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "heart_circulation_and_blood",
+  "topicName": "Heart, Circulation, and Blood",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Stimulation of the sympathetic nerves to the normal heart:",
+  "options": [
+    "Increases duration of the TP interval",
+    "Increases the duration of the PR interval",
+    "Decreases the duration of the QT interval",
+    "Leads to fewer P waves than QRS complexes"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Decreases the duration of the QT intervalStimulation of the sympathetic nerves to the normal heart decreases the duration of the ventricular action potential and, therefore, decreases the QT interval. As heart rate increases, the duration of diastole and, therefore, the TP interval decreases. Increased conduction velocity in the AV node decreases the duration of the PR interval. Fewer P waves than QRS complexes are indicative of AV block. On the contrary, sympathetic stimulation may reverse AV block. The frequency of QRS complexes increases with the heart rate.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Heart, Circulation, and Blood",
+    "keyPoints": [
+      "Decreases the duration of the QT intervalStimulation of the sympathetic nerves to the normal heart decreases the duration of the ventricular action potential and, therefore, decreases the QT interval.",
+      "As heart rate increases, the duration of diastole and, therefore, the TP interval decreases.",
+      "Increased conduction velocity in the AV node decreases the duration of the PR interval."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

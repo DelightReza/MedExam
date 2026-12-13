@@ -2,35 +2,32 @@
   "qid": "MedMCQID_RADIOLOGY_0037",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "ct_scan",
-  "topicName": "CT SCAN",
+  "topicId": "abdominal_radiography",
+  "topicName": "Abdominal Radiography",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "For pericardial calcifications, which is the best investigation-",
+  "stem": "Neonate triangular cord sign on USG is seen in -",
   "options": [
-    "MRI",
-    "Transesophageal echocardiography",
-    "USG",
-    "CT scan"
+    "Galactosemia",
+    "Biliary atresia",
+    "Hepatitis",
+    "None"
   ],
-  "correctOptionIndex": 3,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Calcification anywhere in the body - IOC is CT scan Except for gall stones - IOC is USG So, for pericardial calcifications, the best investigation is CT scan. Figure: An incidental discovery of focal calcific plaque within the visceral pericardium. The patient was asymptomatic.",
+  "explanationSummary": "Biliary atresiao Triangular cord sign is seen in biliary ateria due to fibrosis.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "CT SCAN",
+    "title": "Abdominal Radiography",
     "keyPoints": [
-      "Calcification anywhere in the body - IOC is CT scan Except for gall stones - IOC is USG So, for pericardial calcifications, the best investigation is CT scan.",
-      "Figure: An incidental discovery of focal calcific plaque within the visceral pericardium.",
-      "The patient was asymptomatic."
+      "Biliary atresiao Triangular cord sign is seen in biliary ateria due to fibrosis."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

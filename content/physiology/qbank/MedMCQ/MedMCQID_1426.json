@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_1426",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General Physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Undamped oscillations are oured by:",
+  "options": [
+    "Negative feed back",
+    "Positive feed back",
+    "High gain",
+    "Feed Forward control"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Undamped oscillations are oured by a high gain and a long dead time. The high gain makes it likely that the response may overshoot the desired level. The long dead time allows the overshoot to reach a considerable value before the overshoot is corrected by the negative feedback mechanism. Thus, the oscillations continue. A good example of undamped oscillations is Cheyne - Stokes' breathing. SERVOMECHANISM: In some control systems, the set point is not a fixed entity. If the set point changes from time to time, the system is called a servomechanism. The stretch reflex which regulates muscle length is an example of a servo mechanism. The stretch reflex has a variable gain. The initial high gain increases the speed with which most of the response is completed. The low gain later reduces the oscillations in the response.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Physiology",
+    "keyPoints": [
+      "Undamped oscillations are oured by a high gain and a long dead time.",
+      "The high gain makes it likely that the response may overshoot the desired level.",
+      "The long dead time allows the overshoot to reach a considerable value before the overshoot is corrected by the negative feedback mechanism."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

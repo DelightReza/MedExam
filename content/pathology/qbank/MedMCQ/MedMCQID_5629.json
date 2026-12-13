@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5629",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient undergoes total thyroidectomy for a mass lesion of the thyroid. During the surgery, the surgeon notes that the parathyroid glands appeared enlarged. The thyroid lesion shows neuroendocrine-type cells and amyloid deposition. This patient's thyroid and parathyroid lesions may be related to which of the following oncogenes?",
+  "options": [
+    "bcl-2",
+    "myc",
+    "erb-B2",
+    "ret"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The thyroid lesion is medullary carcinoma of the thyroid. The coexistence of parathyroid hyperplasia suggests Sipple's syndrome (MEN II). These patients also tend to develop pheochromocytoma. Both MEN II and MEN III are associated with the ret oncogene.Associate bcl-2 with follicular and undifferentiated lymphomas.Associate C-myc with Burkitt's lymphoma.Associate erb-B2 with breast, ovarian, and gastric carcinomas. Ref: Busaidy N.L., Habra M.A., Vassilopoulou-Sellin R. (2011). Chapter 38. Endocrine Malignancies. In H.M. Kantarjian, R.A. Wolff, C.A. Koller (Eds), The MD Anderson Manual of Medical Oncology, 2e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "The thyroid lesion is medullary carcinoma of the thyroid.",
+      "The coexistence of parathyroid hyperplasia suggests Sipple's syndrome (MEN II).",
+      "These patients also tend to develop pheochromocytoma."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

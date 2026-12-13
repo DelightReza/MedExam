@@ -2,35 +2,37 @@
   "qid": "MedMCQID_MICROBIOLOGY_0090",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
-  "topicId": "parasitology",
-  "topicName": "Parasitology",
+  "topicId": "mycology",
+  "topicName": "Mycology",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "The following infection resembles malignancy -",
+  "stem": "Inhalation of fungal spores can cause primary lung infections. Of the following organisms, which one is most likely to be associated with this mode of transmission?",
   "options": [
-    "Echinococcus granulosus",
-    "E. multilocularis",
-    "E.vogeli",
-    "E. oligarthus"
+    "immitis",
+    "S. schenckii",
+    "albicans",
+    "T. tonsurans"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Ans. is 4b' i.e., E. multilocularis o The chief character of E. multilocularis cyst is its tendency to proliferate, thereby resembling a neoplasm.Hydatid disease of liver is caused byo Echinococcus granulosuso Echinococcus multiloculariso Echinococcus vogeli- Unilocular cystic lesions- Multi locular alveolar hydatid cyst- Polycystic hydatid disease.",
+  "explanationSummary": "C. albicans and Candida tropicalis are opportunistic fungi, and as part of the normal flora are not transmitted by inhalation. C. immitis is a dimorphic fungus and inhalation of the spores transmits the infection. Sprothrix is also a dimorphic fungus but its portal of entry is cutaneous. Trychophyton is a dermatophyte and one of the causes of athlete's foot.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Parasitology",
+    "title": "Mycology",
     "keyPoints": [
-      "multilocularis o The chief character of E."
+      "albicans and Candida tropicalis are opportunistic fungi, and as part of the normal flora are not transmitted by inhalation.",
+      "immitis is a dimorphic fungus and inhalation of the spores transmits the infection.",
+      "Sprothrix is also a dimorphic fungus but its portal of entry is cutaneous."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

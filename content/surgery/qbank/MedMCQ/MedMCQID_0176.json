@@ -2,33 +2,34 @@
   "qid": "MedMCQID_SURGERY_0176",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "thyroid",
-  "topicName": "Thyroid",
+  "topicId": "all_india_exam",
+  "topicName": "All India exam",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#MostCommon"
+    "#InvestigationOfChoice"
   ],
-  "stem": "In case of hypothyroidism which investigation is most informative and most commonly used:",
+  "stem": "Investigation of choice for esophageal rupture is",
   "options": [
-    "Serum TSH level",
-    "Serum T3 and T4 level",
-    "Serum calcitonin assay",
-    "Serum TRH assay"
+    "Dynamic MRI",
+    "Rigid esophagoscopy",
+    "Barium contrast swallow",
+    "Water soluble low molecular weight contrast swallow"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "TSH* Most informative among thyroid function test parameters because of ultra-sensitivity* Can detect subclinical hypothyroidism & subclinical hypehyroidism* Hypothyroidism - TSH |* Hypehyroidism - TSH |",
+  "explanationSummary": "Gastrografin (water soluble) is preferred to prevent extravasation of barium into the mediastinum or pleura. If no leak is seen, a barium study should follow",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Thyroid",
+    "title": "All India exam",
     "keyPoints": [
-      "Key answer: Serum TSH level"
+      "Gastrografin (water soluble) is preferred to prevent extravasation of barium into the mediastinum or pleura.",
+      "If no leak is seen, a barium study should follow"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

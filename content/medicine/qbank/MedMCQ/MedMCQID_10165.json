@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_10165",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A patient with Renal cell carcinoma is on treatment with Erythropoetin. Erythropoetin use may be associated with all of the following, except:",
+  "options": [
+    "Decreased reticulocytes",
+    "Increased hemtocrit",
+    "Increased hemoglobin",
+    "Eliminates need for transfusion"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Treatment with erythropoietin stimulates erythrocyte production and results in an increase in reticulocyte count. Reticulocyte count is not decreased. So 'Decreased reticulocytes is the single best answer of choice'. Ref: Harrison's Principles of Internal Medicine, 16th Edition, Page 667",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Treatment with erythropoietin stimulates erythrocyte production and results in an increase in reticulocyte count.",
+      "Reticulocyte count is not decreased.",
+      "So 'Decreased reticulocytes is the single best answer of choice'."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

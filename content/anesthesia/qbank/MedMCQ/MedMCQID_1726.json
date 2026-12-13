@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1726",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 68-year-old hypeensive man undergoes successful repair of a ruptured abdominal aoic aneurysm. He receives 9 L Ringer lactate solution and 4 units of whole blood during the operation. Two hours after transfer to the surgical intensive care unit, the following hemodynamic parameters are obtained: systemic blood pressure (BP) 90/60 mm Hg, pulse 110 beats per minute, central venous pressure (CVP) 7 mm Hg, pulmonary aery pressure 28/10 mm Hg, pulmonary capillary wedge pressure (PCWP) 8 mm Hg, cardiac output 1.9 L/min, systemic vascular resistance 1400 (dyne*s)/cm5 (normal is 900-1300), PaO2 140 mm Hg (FiO2 : 0.45), urine output 15 mL/h (specific gravity: 1.029), and hematocrit 35%. Given this data, which of the following is the most appropriate next step in management?",
+  "options": [
+    "Administration of a diuretic to increase urine output",
+    "Administration of a vasopressor agent to increase systemic blood pressure",
+    "Administration of a fluid challenge to increase urine output",
+    "Administration of a vasodilating agent to decrease elevated systemic vascular resistance"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "A ruptured abdominal aneurysm is a surgical emergency often accompanied by serious hypotension and vascular collapse before surgery and massive fluid shifts with renal failure after surgery. In this case, all the hemodynamic parameters indicate inadequate intravascular volume, and the patient is therefore suffering from hypovolemic shock. The low urine output indicates poor renal perfusion, while the high urine-specific gravity indicates adequate renal function with compensatory free-water conservation. The administration of a vasopressor agent would ceainly raise the blood pressure, but it would do so by increasing peripheral vascular resistance and thereby fuher decrease tissue perfusion. The deleterious effects of shock would be increased.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "A ruptured abdominal aneurysm is a surgical emergency often accompanied by serious hypotension and vascular collapse before surgery and massive fluid shifts with renal failure after surgery.",
+      "In this case, all the hemodynamic parameters indicate inadequate intravascular volume, and the patient is therefore suffering from hypovolemic shock.",
+      "The low urine output indicates poor renal perfusion, while the high urine-specific gravity indicates adequate renal function with compensatory free-water conservation."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

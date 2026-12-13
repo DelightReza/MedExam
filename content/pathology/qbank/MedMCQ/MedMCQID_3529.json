@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_3529",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetic_basics_of_carcinogenesis",
+  "topicName": "Genetic Basics Of Carcinogenesis",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All of the following statements are true about tumor suppressor gene TP53, except:",
+  "options": [
+    "Regulates genes involved in cell cycle regulation",
+    "Increased levels can induce apoptosis",
+    "Activity in the cells decreases following UV irradiation and stimulates cell cycle",
+    "Inherited TP53 mutations give rise to Li-Fraumeni syndrome"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "TP53 is a tumor suppressor gene, located on chromosome 17. It is also called as \"Guardian of the genome\". At the time of DNA injury following irradiation, its level increases and it acts to cause cell cycle arrest (G1/S) The cell cycle arrest is to allow time for DNA repair. If repair is unsuccessful, TP53 causes apoptosis of the cell by activating bax (apoptosis inducing gene). So, any exposure to UV irradiation would cause increased activity of TP53 gene resulting in apoptosis and cell death. Individuals with inherited TP53 mutations are said to have Li-Fraumeni syndrome, and have a 25-fold greater chance of developing a malignant tumor by age 50 than the general population.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetic Basics Of Carcinogenesis",
+    "keyPoints": [
+      "TP53 is a tumor suppressor gene, located on chromosome 17.",
+      "It is also called as \"Guardian of the genome\".",
+      "At the time of DNA injury following irradiation, its level increases and it acts to cause cell cycle arrest (G1/S) The cell cycle arrest is to allow time for DNA repair."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5593",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "respiratory_system_pa_1",
+  "topicName": "Respiratory System Pa 1",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "According to Poiseuille's law, reducing the radius of an airway to one-third will increase its resistance how many fold?",
+  "options": [
+    "3-Jan",
+    "3",
+    "9",
+    "81"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Poiseuille's law states that during laminar flow, airway resistance is inversely propoional to the 4th power of the radius, other things being equal. Therefore, a reduction in the radius by a factor of 3 increases the resistance by 34, that is, 81.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System Pa 1",
+    "keyPoints": [
+      "Poiseuille's law states that during laminar flow, airway resistance is inversely propoional to the 4th power of the radius, other things being equal.",
+      "Therefore, a reduction in the radius by a factor of 3 increases the resistance by 34, that is, 81."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_4574",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A group tested for a drug shows 60% improvement as against a standard group showing 40% improvement. The best test to test the significance of result is -",
+  "options": [
+    "Student T test",
+    "Chi square test",
+    "Paired T test",
+    "Test for variance"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Chi-square test Chi square test o Is used when the observation are in the form of propoions (for qualitative data) o The outcome are in clear cut answers; yes or no. As in the example the HBsAg is either present or not present. In contrast when the observation is normally distributed in the population e.g blood pressure, blood sugar ; student test is used. o In the example comparing the occurence of hepatitis B surface antigen in medical and dental students, use of chi square analysis is appropriate because the outcome variables are dichomatous. Students are classified by the presence or absence of HBsAg. Student t test o is used when the outcome variable is normally distributed in population (for quantitative data) e.g blood pressure, blood glucose.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Chi-square test Chi square test o Is used when the observation are in the form of propoions (for qualitative data) o The outcome are in clear cut answers; yes or no.",
+      "As in the example the HBsAg is either present or not present.",
+      "In contrast when the observation is normally distributed in the population e.g blood pressure, blood sugar ; student test is used."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

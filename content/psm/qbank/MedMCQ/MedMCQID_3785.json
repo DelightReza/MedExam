@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_3785",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An investigator wants to study the association between maternal intake of iron supplements (Yes or No) and incidence of low bih weight (< 2500 or 2500 gms). He collects relevant data form 100 pregnant women as to the status of usage of iron supplements and the status of low bih weight in their newborns. The appropriate statistical test of hypothesis advised in this situation is ?",
+  "options": [
+    "Paired-t-test",
+    "Unpaired or independent t-test",
+    "Analysis of variance",
+    "Chi-Square test"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Chi-square test Dont get confuse with previous question with this one. o Both are different . Read below. In previous question the attribute used was bih weights of newborn babies, which is a quantitative data (each newborn has a paicular bih weight from a continuous spectrum of weight) --> the answer in that question was student t-test (unpaired or independent). o In this question the attribute used is low bih weight. On the basis of low bih weight newborns can be divided into two groups : - i) Being a LBW ii) Not being a LBW So, It is a qualitative data and the test used should be Chi-square test.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "Chi-square test Dont get confuse with previous question with this one.",
+      "o In this question the attribute used is low bih weight.",
+      "On the basis of low bih weight newborns can be divided into two groups : - i) Being a LBW ii) Not being a LBW So, It is a qualitative data and the test used should be Chi-square test."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_5432",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "pathology_high_yield",
+  "topicName": "Pathology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Given below is the lab details of a patient suffering from Hepatitis B virus infection. What do the test indicate\n\nHBs Ag\nNegative\n\nAntiHBsAg\nNegative\n\nIgM antiHBC\nPositive\n\nIgG anti HBC\nNegative",
+  "options": [
+    "Chronic infection",
+    "Immunisation",
+    "Window period",
+    "Previous infection"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "IgG anti HBC is the only serological marker detectable during window period.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pathology High-Yield",
+    "keyPoints": [
+      "IgG anti HBC is the only serological marker detectable during window period."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

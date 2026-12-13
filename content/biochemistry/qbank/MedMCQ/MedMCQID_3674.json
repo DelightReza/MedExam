@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3674",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "metabolism_of_nucleic_acids",
+  "topicName": "Metabolism of nucleic acids",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Regarding cytosolic Eukaryotic gene expression false is",
+  "options": [
+    "Capping helps in attachment of mRNA to 40 S Ribosome",
+    "N formyl methionine tRNA will be the first t-RNA to come into action",
+    "EF2 shifts between GDP & GTP",
+    "Releasing factor releases the polypeptide chain from the P site"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "N-Formylmethionine (fMet) is a derivative of the amino acid methionine in which a formyl group has been added to the amino group. It is specifically used for initiation of protein synthesis from bacterial and organellar genes and may be removed post-translationally.fMet is delivered to the ribosome (30S) - mRNA complex by a specialized tRNA(tRNAfMet) which has a 3&;-UAC-5&; anticodon that is capable of binding with the 5&;-AUG-3&; sta codon located on the mRNA. fMet is thus coded by the same codon as methionine; however, AUG is also the translation initiation codon. When the codon is used for initiation, fMet is used instead of methionine, thereby forming the first amino acid as the peptide chain is synthesized.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Metabolism of nucleic acids",
+    "keyPoints": [
+      "N-Formylmethionine (fMet) is a derivative of the amino acid methionine in which a formyl group has been added to the amino group.",
+      "fMet is thus coded by the same codon as methionine; however, AUG is also the translation initiation codon.",
+      "When the codon is used for initiation, fMet is used instead of methionine, thereby forming the first amino acid as the peptide chain is synthesized."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,10 +2,10 @@
   "qid": "MedMCQID_PHARMACOLOGY_0006",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "aiims_2018",
-  "topicName": "AIIMS 2018",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
@@ -13,23 +13,22 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Major aim of phase 1 clinical trials is:",
+  "stem": "Which of the following drugs can be stopped abruptly without any withdrawal symptoms?",
   "options": [
-    "Safety",
-    "Efficacy",
-    "Dose",
-    "Pharmacokinetics"
+    "Esctilaopram",
+    "Fluoxetine",
+    "Fluvoxamine",
+    "Seraline"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Phase 1 clinical trial : It is first phase in humans. It is conducted mainly on healthy volunteers. In drugs with serious adverse effects and where alternative treatment is not available, phase 1 can be conducted on patients also. Major aim is to know the maximum tolerable dose (MTD). The aim of phase 1 trials should be marked as MTD > Dose > Pharmacokinetics > Safety",
+  "explanationSummary": "Answer- B. FluoxetineFluoxetine has the lowest incidence of discontinuation syndrome among several antidepressants including paroxetin and venlafaxine. The longer half life of fluoxetine will avoid any withdrawal symptoms because this medication effectively tapers itself from the patient's system over a few days.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "AIIMS 2018",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Phase 1 clinical trial : It is first phase in humans.",
-      "It is conducted mainly on healthy volunteers.",
-      "In drugs with serious adverse effects and where alternative treatment is not available, phase 1 can be conducted on patients also."
+      "FluoxetineFluoxetine has the lowest incidence of discontinuation syndrome among several antidepressants including paroxetin and venlafaxine.",
+      "The longer half life of fluoxetine will avoid any withdrawal symptoms because this medication effectively tapers itself from the patient's system over a few days."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

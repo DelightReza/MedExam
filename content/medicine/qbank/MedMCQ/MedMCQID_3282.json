@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_3282",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The strategy for therapy for dopamine deficiency in the substantia nigra of individuals with Parkinson's disease is indicated by which of the following?",
+  "options": [
+    "Feedback inhibition of dopamine oxidation",
+    "Competitive inhibition of biosynthesis from histidine",
+    "Provision of metabolites in the tyrosine pathway",
+    "Stimulation of monoamine oxidase"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Dopamine is produced from L-dopa, which in turn is made from tyrosine. Therapy with the L-dopa precursor increases dopamine concentrations and improves the rigidity and immobility that occur in Parkinsons disease. Dopamine is degraded in the synaptic cleft by monoamine oxidases A and B (MAO-A and MAO-B), producing 3,4- dihydroxyphenylacetaldehyde (DOPAC). DOPAC is in turn broken down to homovanilhic acid, which can be measured in spinal fluid to assess dopamine metabolism. Inhibitors of MAO-A and MAO-B have some use in treating Parkinson's disease. The metabolism of histidine or alanine is not related to that of dopamine. but phenylalanine is a precursor of tyrosine and L-dopa.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Dopamine is produced from L-dopa, which in turn is made from tyrosine.",
+      "Therapy with the L-dopa precursor increases dopamine concentrations and improves the rigidity and immobility that occur in Parkinsons disease.",
+      "Dopamine is degraded in the synaptic cleft by monoamine oxidases A and B (MAO-A and MAO-B), producing 3,4- dihydroxyphenylacetaldehyde (DOPAC)."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

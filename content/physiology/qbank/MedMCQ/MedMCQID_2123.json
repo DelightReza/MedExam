@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_2123",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "sensory_system",
+  "topicName": "Sensory System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 50-year-old woman undergoes a neurologic exam that indicates loss of pain and temperature sensitivity, vibratory sense, and proprioception in the left side of the body. These symptoms could be explained by:",
+  "options": [
+    "A tumour on the right medial lemniscal pathway in spinal cord",
+    "A tumour on the left medial lemniscal pathway in spinal cord",
+    "A tumour affecting the right postcentral gyrus",
+    "A large tumour in the right ventrolateral spinal cord"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Loss of pain and temperature indicate lesion in Spinothalamic pathway. Loss of touch, vibration, and proprioception points towards lesion of Dorsal column (Medial lemniscus) pathway. Since dorsal column crosses in medulla while spinothalamic tract crosses in spinal cord, destruction of right postcentral gyrus will result in loss of pain, temperature, vibration, touch, proprioception on left side of the leg. Option A: Right sided lesion in dorsal column will result in loss of touch, vibration, and proprioception on the right side only, below the level of lesion. Pain and temperature sense should remain intact. Option B: Left medial lemniscus pathway lesion will result in loss of touch, vibration, and proprioception on the left side only, below the level of lesion. Pain and temperature sense should remain intact.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Sensory System",
+    "keyPoints": [
+      "Loss of pain and temperature indicate lesion in Spinothalamic pathway.",
+      "Loss of touch, vibration, and proprioception points towards lesion of Dorsal column (Medial lemniscus) pathway.",
+      "Option A: Right sided lesion in dorsal column will result in loss of touch, vibration, and proprioception on the right side only, below the level of lesion."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

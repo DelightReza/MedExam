@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1600",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "x_rays",
+  "topicName": "X-RAYS",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which has the highest penetration power?",
+  "options": [
+    "Neutrons",
+    "Beta rays",
+    "Gamma rays",
+    "X-rays"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Neutrons have the highest penetration power. The penetration power in increasing order isAlpha< Beta<Xray<Gamma< Neutron",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "X-RAYS",
+    "keyPoints": [
+      "Neutrons have the highest penetration power.",
+      "The penetration power in increasing order isAlpha< Beta<Xray<Gamma< Neutron"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

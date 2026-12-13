@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_10976",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "endocrinology",
+  "topicName": "Endocrinology",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 80-year-old woman is admitted to the intensive care unit with sepsis due to a urinary tract infection. While in the ICU she develops atrial fibrillation with rapid ventricular response and is treated with a loading dose of amiodarone. She converts to sinus rhythm and is sent home on amiodarone to prevent recurrences of atrial fibrillation. In the following weeks she develops increasing fatigue, dry skin, and constipation and her internist finds her TSH to be 25. She is in sinus rhythm. What is the best approach in this situation?",
+  "options": [
+    "Stop the amiodarone and follow the TSH and the clinical response.",
+    "Start low dose levothyroxine and repeat TSH in 6 weeks.",
+    "Start a beta-blocker and begin weaning off the amiodarone.",
+    "Check for anti-TPO antibodies to help guide your decision."
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Amiodarone is a widely used antiarrhythmic drug. It is related structurally to thyroid hormone and is stored in adipose tissue. The drug has a high iodine content as well. Taking amiodarone on an ongoing basis can lead to hypothyroidism by inhibiting deiodinase activity and by acting as a direct antagonist to T4 . In some cases, amiodarone-induced hypothyroidism resolves within a few months; however, in many, especially when accompanying anti-TPO antibodies are present, treatment with levothyroxine is needed. This can be easily monitored and adjusted. While answer a is a consideration, the patient likely needs the amiodarone given her tendency toward paroxysms of atrial fibrillation and the attendant risk of stroke.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Endocrinology",
+    "keyPoints": [
+      "Amiodarone is a widely used antiarrhythmic drug.",
+      "It is related structurally to thyroid hormone and is stored in adipose tissue.",
+      "The drug has a high iodine content as well."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

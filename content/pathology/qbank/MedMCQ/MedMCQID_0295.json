@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0295",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "genetic_basics_of_carcinogenesis",
+  "topicName": "Genetic Basics Of Carcinogenesis",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "An 8-year-old child is evaluated by the pediatrician, who notes small cafe-au-lait spots on the child's torso. In addition, on close inspection of the eyes, the presence of Lisch nodules is noted. The patient is eventually diagnosed with neurofibromatosis type 1. The protein that is mutated in this disorder normally does which of the following functions?",
+  "options": [
+    "Activates the GTPase activity of Ras",
+    "Cleaves cellular proteins during apoptosis",
+    "Functions as a cell cycle checkpoint regulator",
+    "Promotes angiogenesis"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "The normal function of NF1 is to promote the intrinsic GTPase function of the RAS oncogene. Mechanism:- RAS has an intrinsic GTPase activity that is accelerated by GTPase-activating proteins (GAPs), which bind to active RAS and augment its GTPase activity by more than 1000-fold, thereby terminating signal transduction. Thus, GAPs prevent uncontrolled RAS activity. When the Ras protein is bound to GTP, the growth-promoting function of the molecule is \"ON\". On hydrolysis of the GTP to GDP, Ras is conveed to an inactive state. GAPs (GTPase Activating Proteins), such as NF-1, suppress cell growth by stimulating GTP hydrolysis. Disabling mutations of neurofibromin 1, a GAP (GTPase-activating protein) encoded by the NF1 gene, are associated with the inherited cancer syndrome familial neurofibromatosis type 1.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Genetic Basics Of Carcinogenesis",
+    "keyPoints": [
+      "The normal function of NF1 is to promote the intrinsic GTPase function of the RAS oncogene.",
+      "Thus, GAPs prevent uncontrolled RAS activity.",
+      "When the Ras protein is bound to GTP, the growth-promoting function of the molecule is \"ON\"."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

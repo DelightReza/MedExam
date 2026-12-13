@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_2500",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Foley's Catheter of size 16 F in French gauge system represents the measure:",
+  "options": [
+    "16 mm diameter at the tip",
+    "16 mm inner diameter",
+    "16 mm outer diameter",
+    "16 mm circumference"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "French scale or French gauge system is commonly used to measure the size (outside diameter) of a catheter. It is most often abbreted as Fr, but can often abbreted as FR or F. 1 Fr = 0.33 mm, and therefore the diameter of the catheter in millimeters can be determined by dividing the French size by 3. And since circumference is equal to the one third of diameter, catheter size of 16 F means 16 mm in diameter. Foley's catheter is sterilized by gamma radiation. Usually Foley's catheter is kept for 7 days. Size: Adults-- 16 F Children-- 8 F or 10 F",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "French scale or French gauge system is commonly used to measure the size (outside diameter) of a catheter.",
+      "It is most often abbreted as Fr, but can often abbreted as FR or F.",
+      "1 Fr = 0.33 mm, and therefore the diameter of the catheter in millimeters can be determined by dividing the French size by 3."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

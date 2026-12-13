@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0536",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Prothombin Time (PT) of a patient is 26, Control PT is 13 seconds and Sensitivity index is 1.41. What will be the INR of this patient?",
+  "options": [
+    "26/13",
+    "(26/13) x 1.41",
+    "(26/13)+1.41",
+    "(26/13)1.41"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The INR calculation has become a standard method for monitoring the PT values. It is calculated as = (patient prothrombin time/mean prothrombin time)ISI. Patient prothrombin time = 26 Mean prothrombin time = 13 ISI (International Sensitivity Index) = 1.41 INR = (26/13)1.41 Ref: Laboratory Hematology Practice By Kandice Kottke-Marchant, Bruce Davis, Page 424; Goodman and Gilman's The Pharmacological Basis of Therapeutics, 11th Edition, Page 1479; Physician Assistant's Clinical Companion By Springhouse, Pages 89-91",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "The INR calculation has become a standard method for monitoring the PT values.",
+      "It is calculated as = (patient prothrombin time/mean prothrombin time)ISI."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

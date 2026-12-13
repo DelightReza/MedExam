@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_0558",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "general_physiology",
+  "topicName": "General Physiology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Equilibrium potential for an ion is calculated by:",
+  "options": [
+    "Gibbs Donnan Equilibrium",
+    "Nernst Equation",
+    "Goldman Equation",
+    "None of the above"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Gibbs Donna Equilibrium explains unequal distribution of ions in ICF and ECF due to non- diffusible anions (proteins) present intracellularly Nernst Equation: Nernst equilibrium potential (at which there is no net transpo of the molecule across the membrane) Where, R = the gas constant T = temperature in degrees Kelvin ln = natural logarithm i = the concentration of X inside the cell o = the concentration of X outside the cell zx = the valence of charged molecules F = the Faraday constant Vm = the membrane potential The Nernst equation, at 37degC, can be written for univalent ion as follows: If movement of ion is producing negativity inside the cell membrane, Nernst potential will be with negative sign and vice-versa Goldman-Hodgkin-Katz (GHK) equation state that when a membrane is permeable to several different ions, the diffusion potent…",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General Physiology",
+    "keyPoints": [
+      "Key answer: Nernst Equation"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

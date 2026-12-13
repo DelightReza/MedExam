@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_4397",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A seven year old child with recurrent chest infections and exocrine pancreatic insufficiency is suspected of having cystic fibrosis. Sweat chloride levels have been observed to be between 40-60 mmol/l on two separate occasions. Which of the following test should be performed next to suppo the diagnosis of Cystic fibrosis?",
+  "options": [
+    "Repeat sweat chloride levels on a different day",
+    "Demonstrate an abnormal 72 hour fecal fat collection",
+    "Demonstrate an abnormal nasal potential difference",
+    "Demonstrate an abnormal F508 mutation by DNA analysis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Cystic Fibrosis is diagnosed based on the combination of clinical criteria and abnormal CFTR function indicated by sweat tests, nasal potential difference measurement and CFTR mutation analysis. Nasal Potential Difference is a sensitive test of electrolyte transpo and is used to document CFTR dysfunction when the sweat Cl- test is normal or borderline and two cystic fibrosis mutations are not identified. So in this patient with borderline sweat chloride level, nasal potential difference detection is the next most appropriate investigation. Elevated sweat Cl- values are nearly pathognomonic for CF. Its level varies with age, in adults a Cl- concentration of >70 meq/L indicate the diagnosis. 1-2% patients who have normal sweat Cl- level will have raised nasal transepithelial potential difference.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Cystic Fibrosis is diagnosed based on the combination of clinical criteria and abnormal CFTR function indicated by sweat tests, nasal potential difference measurement and CFTR mutation analysis.",
+      "So in this patient with borderline sweat chloride level, nasal potential difference detection is the next most appropriate investigation.",
+      "Elevated sweat Cl- values are nearly pathognomonic for CF."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

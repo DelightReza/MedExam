@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_3260",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A drug having 40% absorption and hepatic extraction ratio of 0.6. What is the bioavailability of that drug?",
+  "options": [
+    "16%",
+    "24%",
+    "20%",
+    "28%"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "16% Absoion of drug is 40% i. e. if 100 mg of drug is taken 40 mg will be absorbed. Hepatic extraction ratio is 0.6 i.e. out of the absorbed dose 60% will be removed by liver; so from the absorbed 40 mg 60% removed i. e. 24 mg removed. Thus finally the remaining 16 mg of the total dose taken reaches the systemic circulation. So bioavailability is 16% as 16mg of the total 100 mg finally reached the systemic circulation",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "16% Absoion of drug is 40% i.",
+      "if 100 mg of drug is taken 40 mg will be absorbed.",
+      "Hepatic extraction ratio is 0.6 i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

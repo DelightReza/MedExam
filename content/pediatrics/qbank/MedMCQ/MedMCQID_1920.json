@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PEDIATRICS_1920",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pediatrics",
+  "topicId": "c_v_s",
+  "topicName": "C.V.S.",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 4-year-old girl is brought to the pediatrician's office. Her father reports that she suddenly became pale and stopped running while he had been playfully chasing her and her pet Chihuahua. After 30 minutes, she was no longer pale and wanted to resume the game. She has never had a previous episode and has never been cyanotic. Her physical examination was normal, as were her chest x-ray and echocardiogram. An ECG showed the pattern seen on the next page, which indicates which of the following?",
+  "options": [
+    "Paroxysmal ventricular tachycardia",
+    "Paroxysmal supraventricular tachycardia",
+    "Wolff-Parkinson-White syndrome",
+    "Stokes-Adams pattern"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The child described in the question has no cyanosis or murmur, no cardiac or pulmonary vascular abnormalities by chest x-ray, and no evidence of structural anomalies by echocardiogram, and therefore is unlikely to have an underlying gross anatomic defect. The ECG pattern in the figure shows the configuration of preexcitation, the pattern seen in the WPW syndrome. These patients have an aberrant atrioventricular conduction pathway, which causes the early ventricular depolarization appearing on the ECG as a shortened PR interval. The initial slow ventricular depolarization wave is referred to as the delta wave. Seventy percent of patients with WPW syndrome have single or repeated episodes of paroxysmal supraventricular tachycardia, which can cause the symptoms described in the question.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "C.V.S.",
+    "keyPoints": [
+      "The ECG pattern in the figure shows the configuration of preexcitation, the pattern seen in the WPW syndrome.",
+      "These patients have an aberrant atrioventricular conduction pathway, which causes the early ventricular depolarization appearing on the ECG as a shortened PR interval.",
+      "The initial slow ventricular depolarization wave is referred to as the delta wave."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

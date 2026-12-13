@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4344",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "mutations_codons",
+  "topicName": "Mutations & Codons",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "Mitochondrial codons are an exception for the propey of 'universality' of codons. For eg: Initiation codon in mammals is AUG, which codes for methionine. But in mitochondria, methionine is coded by some other codon. Which among the following is that initiation codon:",
+  "options": [
+    "AGA",
+    "AAG",
+    "AUA",
+    "AUG"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Mitochondrial codons are an EXCEPTION for the propey of 'universality' of codons. For eg: In mitochondria AUA codes for methionine which usually codes for isoleucine in the cytoplasmic protein synthesis. UGA which is usually a stop codon in cytoplasm codes for tryptophan in mitochondria. AGA & AGG are stop codons in mitochondria (but usually they both code for arginine). Codon Universal Code Mitochondrial Code UGA Stop Tryptophan AGA & AGG Arginine Stop AUA Isoleucine Methionine",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Mutations & Codons",
+    "keyPoints": [
+      "Mitochondrial codons are an EXCEPTION for the propey of 'universality' of codons.",
+      "For eg: In mitochondria AUA codes for methionine which usually codes for isoleucine in the cytoplasmic protein synthesis.",
+      "UGA which is usually a stop codon in cytoplasm codes for tryptophan in mitochondria."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

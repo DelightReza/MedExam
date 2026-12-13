@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4065",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Rate limiting step of glycogenolysis is:",
+  "options": [
+    "Phosphorylase",
+    "Glucan transferase",
+    "Debranching enzyme",
+    "Glucose-6-phosphatase"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Harper -145,146, 147 Glycogen phosphorylase catalyzes the rate-limiting step in glycogenolysis by promoting the phosphorolytic cleavage by inorganic phosphate of the 1-4 linkages of glycogen to yield glucose-1-phosphate. The terminal glucosyl residues from the outermost chains of the glycogen molecule are removed sequentially until approximately four glucose residues remain on either side of the 1,6 branch. Another enzyme( glucan transferase) transfers a trisaccharide unit from one branch to the other, exposing the 1,6 linkages requires the debranching enzyme. Further phosphorylase action can then proceed. The combined action of phosphorylase and these other enzymes leads to the complete breakdown of glycogen.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The terminal glucosyl residues from the outermost chains of the glycogen molecule are removed sequentially until approximately four glucose residues remain on either side of the 1,6 branch.",
+      "Another enzyme( glucan transferase) transfers a trisaccharide unit from one branch to the other, exposing the 1,6 linkages requires the debranching enzyme.",
+      "Further phosphorylase action can then proceed."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_7005",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacokinetics",
+  "topicName": "Pharmacokinetics",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Arrange the following drugs according to increasing volume of distribution. 1. Haloperidol 2. Gentamicin 3. Heparin 4. Chloroquine",
+  "options": [
+    "3-2-4-1",
+    "3-2-1-4",
+    "2-3-4-1",
+    "2-1-3-4"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "* Chloroquine has highest volume of distribution. It is concentrated in liver and retina. * Heparin is high molecular weight compound and thus not able to cross most membranes. It has low Vd. * Gentamicin again cannot cross many membranes because of polar nature and thus has low Vd. * Haloperidol is a drug working in CNS. So, it must be able to cross other membranes also resulting in high Vd. Thus the sequence is Chloroquine > Haloperidol > Gentamicin > Heparin",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacokinetics",
+    "keyPoints": [
+      "* Chloroquine has highest volume of distribution.",
+      "It is concentrated in liver and retina.",
+      "* Heparin is high molecular weight compound and thus not able to cross most membranes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

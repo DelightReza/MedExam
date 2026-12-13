@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7823",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "medicine_high_yield",
+  "topicName": "Medicine High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient got admitted with status epilepticus .During initial treatment , an intern reports to a senior resident that the patient has just lost his bladder control and that the urine appears darker than normal. The senior resident should take what measure?",
+  "options": [
+    "Order placement of an indwelling urinary catheter",
+    "Order methacholine to regulate bladder emptying",
+    "Order condom catheter",
+    "Request urologist consultation to assess incontinence"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Urinary incontinence is an expected consequence of status epilepticus. Indwelling catheter is unnecessary and it introduces risk of urinary tract infection. So a condom catheter will suffice to keep the patient dry and allow urine to be collected.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Medicine High-Yield",
+    "keyPoints": [
+      "Urinary incontinence is an expected consequence of status epilepticus.",
+      "Indwelling catheter is unnecessary and it introduces risk of urinary tract infection.",
+      "So a condom catheter will suffice to keep the patient dry and allow urine to be collected."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

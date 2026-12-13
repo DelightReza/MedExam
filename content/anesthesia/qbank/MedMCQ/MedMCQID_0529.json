@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_0529",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "preoperative_assessment_and_monitoring_in_anaest",
+  "topicName": "Preoperative assessment and monitoring in anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#InvestigationOfChoice"
+  ],
+  "stem": "A 30-year-old woman in her last trimester of pregnancy suddenly develops massive swelling of the left lower extremity. Which of the following would be the most appropriate workup and treatment at this time",
+  "options": [
+    "Venography and heparin",
+    "Duplex ultrasonography and heparin",
+    "Duplex ultrasonography, heparin, and vena caval filter",
+    "Duplex ultrasonography, heparin, warfarin (Coumadin)"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Duplex ultrasound is the diagnostic modality of choice for detection of infrainguinal deep venous thrombosis (DVT). Although venography is the gold standard, it is no longer routinely used, given the risks of local (thrombosis, pain) and contrast-related (allergic reaction, renal failure) complications. Impedance plethysmography, which measures changes in volume in the lower extremity as related to blood flow, is also used infrequently due to the superiority of duplex scanning in detecting DVTs. In pregnant women, anticoagulation for treatment of DVT is achieved with heparin, which does not cross the placenta, rather than warfarin, which is associated with the risk of spontaneous aboion and bih defects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Preoperative assessment and monitoring in anaesthesia",
+    "keyPoints": [
+      "Duplex ultrasound is the diagnostic modality of choice for detection of infrainguinal deep venous thrombosis (DVT).",
+      "Although venography is the gold standard, it is no longer routinely used, given the risks of local (thrombosis, pain) and contrast-related (allergic reaction, renal failure) complications.",
+      "Impedance plethysmography, which measures changes in volume in the lower extremity as related to blood flow, is also used infrequently due to the superiority of duplex scanning in detecting DVTs."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

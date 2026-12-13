@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1746",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "diabetes",
+  "topicName": "Diabetes",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In diabetics, the factor which is limiting for the synthesis of triglycerides in adipose tissue is:",
+  "options": [
+    "NADPH",
+    "ATP",
+    "Acetyl CoA",
+    "Glycerol-3-P"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "For making TGs, glycerol-3-P is joined with fatty acids. But there is only one enzyme in Adipose tissues for the synthesis of Glycerol-3-P and that is Glycerol-3-P Dehydrogenase which synthesize Glycerol-3-P from DHAP. This DHAP is derived from Glucose. So Glucose entry is must in Adipose tissues for TG synthesis. This occurs with the help of glucose channel - GLUT-4. In liver, there are two enzymes for TG synthesis : 1. Glycerol-3-P Dehydrogenase 2. Glycerol Kinase",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Diabetes",
+    "keyPoints": [
+      "For making TGs, glycerol-3-P is joined with fatty acids.",
+      "But there is only one enzyme in Adipose tissues for the synthesis of Glycerol-3-P and that is Glycerol-3-P Dehydrogenase which synthesize Glycerol-3-P from DHAP.",
+      "This DHAP is derived from Glucose."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,34 +2,35 @@
   "qid": "MedMCQID_PSM_0162",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "other_key_definitions_concepts",
-  "topicName": "Other Key Definitions & Concepts",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Case fatality rate describes:",
+  "stem": "All is true regarding case fatality rate except ?",
   "options": [
-    "Communicability of infection",
-    "History of disease",
-    "Virulence of organism",
-    "Contribution of a disease among all deaths"
+    "Represents killing power of disease",
+    "Closely related to viruleance",
+    "Very useful for chronic diseases",
+    "May vary in different epidemic for same disease"
   ],
   "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Case fatality rate: Deaths/cases x 100 CFR represents \"Killing power of a disease\". It is closely related to \"Virulence of organism\". It is applicable only for acute diseases. Time interval is not specified.",
+  "explanationSummary": "Very useful for chronic disease CFR is typically used in acute infectious disease e.g. food poisoning, cholera, measles. o Its usefulness in chronic disease is limited, because the period from onset to death is long and variable. CFR is closely related to virulence of agent. o Limitation of CFR is that time period is not specified. o The case fatality rate for the same disease may vary in different epidemics because of changes in host, agent and environment factors. o Case fatality rate is the complement of survival rate. CFR =1 - survival rate CRF will be more if survival rate is less more patients are dying due to disease (i.CFR) or in other words less patients are surviving survival rate).",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Other Key Definitions & Concepts",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Case fatality rate: Deaths/cases x 100 CFR represents \"Killing power of a disease\".",
-      "It is closely related to \"Virulence of organism\".",
-      "It is applicable only for acute diseases."
+      "Very useful for chronic disease CFR is typically used in acute infectious disease e.g.",
+      "food poisoning, cholera, measles.",
+      "o Its usefulness in chronic disease is limited, because the period from onset to death is long and variable."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

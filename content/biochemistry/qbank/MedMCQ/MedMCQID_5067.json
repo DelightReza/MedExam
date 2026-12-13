@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_5067",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "techniques_in_molecular_biology",
+  "topicName": "Techniques in molecular biology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "CRISPR/Cas9 mediated gene editing involves which of the following DNA repair mechanisms?",
+  "options": [
+    "Base Excision Repair",
+    "Nucleotide Excision Repair",
+    "Non-Homologous End Joining",
+    "Mismatch Repair"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CRISPR The CRISPR system represents a form of acquired immunity to infection by bacteriophages, which complements the system of restriction endonucleases and methylases. CRISPR uses RNA-based targeting to bring the Cas9 nuclease to foreign (or any complementary)DNA. Within bacteria this CRISPR-RNA-Cas9 complex degrades and inactivates targeted DNA. Use- gene deletion,gene editing and even modulation of gene transcription. CRISPR mediated gene therapy works on the basis of both homologous and non-homologous end joining DNA repair mechanism",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Techniques in molecular biology",
+    "keyPoints": [
+      "CRISPR The CRISPR system represents a form of acquired immunity to infection by bacteriophages, which complements the system of restriction endonucleases and methylases.",
+      "CRISPR uses RNA-based targeting to bring the Cas9 nuclease to foreign (or any complementary)DNA.",
+      "Within bacteria this CRISPR-RNA-Cas9 complex degrades and inactivates targeted DNA."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

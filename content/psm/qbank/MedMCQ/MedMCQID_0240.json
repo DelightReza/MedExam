@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_0240",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Sensitivity means the ability to detect -",
+  "options": [
+    "True negative",
+    "True positive",
+    "False negative",
+    "False positive"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "For easy to remember : Sensitivity → \"I know my patient has the disease. What is the chance that the test will show that my patient has it\". Specificity → \"I know my patient doesn't have the disease. What is the chance that the test will show that my patient doesn't have it\".",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "For easy to remember : Sensitivity → \"I know my patient has the disease.",
+      "What is the chance that the test will show that my patient has it\".",
+      "Specificity → \"I know my patient doesn't have the disease."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PHARMACOLOGY_0258",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pharmacology",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 54-year-old man is brought to the emergency after experiencing several syncopal episodes. The patient states that he is currently taking erythromycin for treatment of bronchitis and another medication for treatment of gastroesophageal reflux disease (GERD). If an electrocardiogram reveals torsades de pointes, the patient is most likely taking which of the following medications for treatment of his reflux disease?",
+  "options": [
+    "Cisapride",
+    "Famotidine",
+    "Lansoprazole",
+    "Metoclopramide"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "This question is about an impoant drug interaction occurring between erythromycin and cisapride (used for gastroesophageal reflux disease- GERD). Serious cardiac arrhythmias, including torsades de pointes, QT interval prolongation, ventricular tachycardia, and ventricular fibrillation, have been repoed in patients taking cisapride with medications that inhibit cytochrome P450 3A4. Examples of medications other than cisapride that have a similar interaction with erythromycin include ketoconazole, fluconazole, clarithromycin, nefazodone, and indinavir. It is impoant to note that QT prolongation, torsades de pointes, cardiac arrest, and sudden death have occurred in patients taking only cisapride. None of the other agents listed interact with erythromycin to produce these proarrhythmic effects.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Pharmacology High-Yield",
+    "keyPoints": [
+      "This question is about an impoant drug interaction occurring between erythromycin and cisapride (used for gastroesophageal reflux disease- GERD).",
+      "Examples of medications other than cisapride that have a similar interaction with erythromycin include ketoconazole, fluconazole, clarithromycin, nefazodone, and indinavir.",
+      "It is impoant to note that QT prolongation, torsades de pointes, cardiac arrest, and sudden death have occurred in patients taking only cisapride."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

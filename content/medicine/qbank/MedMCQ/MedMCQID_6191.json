@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_6191",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "respiratory_system",
+  "topicName": "Respiratory System",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "CURB 65 criteria include all except?",
+  "options": [
+    "Age more than or equal to 65 years",
+    "Respiratory rate more than 30/min",
+    "Systolic blood pressure is more than 90 mm Hg",
+    "BUN level is more than >7 mmol/L"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "CURB 65- predict moality in the community-acquired Pneumonia. The CURB-65 criteria includes five variables :- C - Confusion U - B.U. N >7 mmol/L R - Respiratory rate > 30/min B - Blood pressure :- Systolic < 90 mmHg or Diastolic < 60 mmHg 65 - Age >65 years Each criterion has one point which predicts the moality in CAP:- Score 0: 30-day moality rate is 1.5%- can be treated outside the hospital. Score 2: 30-day moality rate is 9.2%, and patients should be admitted to the hospital. Score 3: moality rates are 22% overall; these patients may require admission to an ICU.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Respiratory System",
+    "keyPoints": [
+      "CURB 65- predict moality in the community-acquired Pneumonia.",
+      "The CURB-65 criteria includes five variables :- C - Confusion U - B.U.",
+      "Score 2: 30-day moality rate is 9.2%, and patients should be admitted to the hospital."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

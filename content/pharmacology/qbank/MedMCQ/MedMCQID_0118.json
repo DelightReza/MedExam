@@ -2,36 +2,36 @@
   "qid": "MedMCQID_PHARMACOLOGY_0118",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
   "topicId": "pharmacology_high_yield",
   "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA",
-    "#DrugOfChoice"
+    "#ExceptTrap"
   ],
-  "stem": "What drug is used for prophylaxis against Pneumocystis jirovecii in patients on chemotherapy?",
+  "stem": "Asseion: In a patient admitted to hospital for community acquired pneumonia, combination therapy of beta lactams and azithromycin is given.Reason : This combination covers gram positive organisms and anaerobes.",
   "options": [
-    "Cotrimoxazole",
-    "Amoxicillin",
-    "Dexamethasone",
-    "Cephalosporin"
+    "Both reason and asseion are true",
+    "Asseion is true but reason is false.",
+    "Asseion is true but reason is paially true for asseion",
+    "Both asseion & reason are not true."
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 1,
   "peerDistribution": [],
-  "explanationSummary": "Answer- A. CotrimoxazoleDrug of choice for prophylaxis and treatment of pneumocystis infection in both immunocompetent as well as immunocompromised is cotrimoxazole.Cyclospora, Isospora & Pneumocystis jiroveci - Cotrimoxazole",
+  "explanationSummary": "Asseion is true but reason is false.* Combination is given to cover atypical bacteria.* The CDC and others recommend outpatient oral empirical antibiotics with a macrolide, doxycycline, or an oral betalactam (amoxicillin, cefuroxime , or amoxicillin/clavulanate ) or inpatient treatment with an intravenous betalactam (cefuroxime, ceftriaxone , cefotaxime ) or a combination of ampicillin/sulbactam (Unasyn) with a macrolide",
   "distractorExclusions": [],
   "pearl": {
     "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Key answer: Cotrimoxazole"
+      "Key answer: Asseion is true but reason is false."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

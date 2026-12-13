@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1507",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "glycogen",
+  "topicName": "Glycogen",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Baby has hypoglycaemia, specially early morning hypoglycaemia. Glucagon given. It raises blood glucose if given after meals But does not raises blood glucose if given during fasting. Liver biopsy shows increased glycogen deposits. Enzyme defect is ?",
+  "options": [
+    "Muscle phosphorylase",
+    "Glucose-6-phosphatase",
+    "Branching enzyme",
+    "Debranching enzyme"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "This patient has Debranching enzyme deficiency, also known as limit dextrinosis or Cori's Disease. Normally this enzyme releases just 10% glucose. So the patient has only early morning hypoglycemia in its deficiency i.e. mild hypoglycemia. (No hypoglycemia during the daytime, when meals are taken). Limit dextrins (a branched oligosaccharide having lots of alpha 1--> 6 bonds) are accumulated in this patient's liver during fasting so if glucagon given during fasting, phosphorylase (rate-limiting enzyme of glycogenolysis, which is activated by Glucagon) will be activated which cannot break limit dextrins. Phosphorylase enzyme can only break alpha 1--> 4 bonds. So this will not raise blood glucose. In fed state glycogen is formed.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Glycogen",
+    "keyPoints": [
+      "This patient has Debranching enzyme deficiency, also known as limit dextrinosis or Cori's Disease.",
+      "Normally this enzyme releases just 10% glucose.",
+      "So the patient has only early morning hypoglycemia in its deficiency i.e."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

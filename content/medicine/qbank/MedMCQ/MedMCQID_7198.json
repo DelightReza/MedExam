@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_7198",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "ecg_and_arrhythmia_2",
+  "topicName": "ECG and Arrhythmia 2",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30-year-old man presents with recurrent attacks of feeling dizzy. ECG was done. What is the diagnosis?",
+  "options": [
+    "Atrial fibrillation",
+    "PSVT",
+    "Mobitz I hea block",
+    "Complete hea block"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "HR is regularly irregular due to change in rhythm. Axis is normal. Progressive lengthening of PR interval followed by dropped beat is seen. PR interval before the dropped beat is more than PR interval in subsequent beats. Dx: Mobitz I hea block.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "ECG and Arrhythmia 2",
+    "keyPoints": [
+      "HR is regularly irregular due to change in rhythm.",
+      "Progressive lengthening of PR interval followed by dropped beat is seen.",
+      "PR interval before the dropped beat is more than PR interval in subsequent beats."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

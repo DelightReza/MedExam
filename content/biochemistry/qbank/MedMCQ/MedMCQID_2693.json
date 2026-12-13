@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_2693",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A prokaryotic regulatory gene synthesizes a protein known as:",
+  "options": [
+    "The promoter",
+    "The operator",
+    "The repressor",
+    "The enhancer"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The repressor is the protein produced by the regulatory gene. The promoter is not a protein, but a region of the gene (or operon) where RNA polymerase binds to initiate transcription. The operator is not a protein, but a region of the promoter where the repressor binds, thus blocking the movement of RNA polymerase into the gene. The enhancer is found in eukaryotes only and is a region of DNA which binds regulatory proteins which then interact with promoter regions to affect the rate of transcription. The inducer is generally not a protein, but a metabolite that combines with the repressor to inactivate it, thus allowing RNA polymerase to bind to the promoter.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "The repressor is the protein produced by the regulatory gene.",
+      "The promoter is not a protein, but a region of the gene (or operon) where RNA polymerase binds to initiate transcription.",
+      "The operator is not a protein, but a region of the promoter where the repressor binds, thus blocking the movement of RNA polymerase into the gene."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

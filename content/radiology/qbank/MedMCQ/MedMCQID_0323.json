@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0323",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a radiograph, contrast is directly affected by altering:",
+  "options": [
+    "Tube angulation",
+    "Exposure time",
+    "Kilovoltage",
+    "Milliampere"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Radiographic contrast is a general term that describes the range of densities on a radiograph. It is defined as the difference in densities between light and dark regions on a radiograph. An image that shows both light areas and dark areas has high contrast; Alternatively, a radiographic image composed only of light gray and dark gray zones has low contrast. The energy of the x-ray beam, selected by the kVp, influences image contrast. As the kVp of the x-ray beam increases, subject contrast decreases. Similarly, when relatively low kVp energies are used, subject contrast increases.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "Radiographic contrast is a general term that describes the range of densities on a radiograph.",
+      "It is defined as the difference in densities between light and dark regions on a radiograph.",
+      "An image that shows both light areas and dark areas has high contrast; Alternatively, a radiographic image composed only of light gray and dark gray zones has low contrast."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

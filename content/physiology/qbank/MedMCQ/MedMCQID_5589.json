@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PHYSIOLOGY_5589",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "physiology",
+  "topicId": "heart_circulation_and_blood",
+  "topicName": "Heart, Circulation, and Blood",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "For an arterial blood content of 20 mL oxygen per 100 mL blood and venous blood content of 15 mL oxygen per 100 mL of blood, how much oxygen is transferred from blood to tissue if the blood flow is 200 mL/min?",
+  "options": [
+    "5 mL/min",
+    "10 mL/min",
+    "15 mL/min",
+    "20 mL/min"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "10 mL/minThe amount of oxygen exchanged is equal to the product of the blood flow and the arterial venous oxygen content difference: 200mL/minx(20mL/100mL-15mL/100mL)=10mL/min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Heart, Circulation, and Blood",
+    "keyPoints": [
+      "10 mL/minThe amount of oxygen exchanged is equal to the product of the blood flow and the arterial venous oxygen content difference: 200mL/minx(20mL/100mL-15mL/100mL)=10mL/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

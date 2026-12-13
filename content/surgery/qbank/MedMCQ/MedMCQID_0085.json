@@ -2,10 +2,10 @@
   "qid": "MedMCQID_SURGERY_0085",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
-  "topicId": "surgery_high_yield",
-  "topicName": "Surgery High-Yield",
+  "topicId": "aiims_2017",
+  "topicName": "AIIMS 2017",
   "repeatTags": [],
   "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Following a A, a young man was brought to ER. Due to massive blood loss, 2 units of PRBC and 4 platelets obtained from blood bank. Only one IV line was accessible. What will you do?",
+  "stem": "A 10 year old child came to the OPD with pain and mass in right lumbar region with no fever, with right hip flexed. The pain increased on extension and X ray showed spine changes. Most probable diagnosis is:",
   "options": [
-    "Sta PRBC 1st mid store platelet in room temperature",
-    "Sta platelet and store PRBC in room temperature",
-    "Only transfuse PRBC",
-    "Transfuse PRBC and store platelet at 2-6 degrees"
+    "Psoas abscess",
+    "Pyonephrosis",
+    "Appendicular lump in retrocecal position",
+    "Torsion of Right undescended testis"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Sta PRBC 1st and store platelet in room temperatureRefi ATLS 18th edn; 2018, Chapter 3 ShockFirst preference is PRBC followed by plateletsIn mean time, store platelets at room temperature.",
+  "explanationSummary": "From the given history: No fever Mass in right lumbar region Spine changes - Pyonephrosis, Appendicular lump in retrocecal position, Torsion of Right undescended testis can be ruled out as these conditions wont present with these clinical features Psoas abscess: Psoas Abscesses: The psoas muscle is another location in which abscesses are encountered. Psoas abscesses may arise from a hematogenous source, by contiguous spread from an intra- abdominal or pelvic process, or by contiguous spread from nearby bony structures (e.g., veebral bodies). Associated osteomyelitis due to spread from bone to muscle or from muscle to bone is common in psoas abscesses. When pott's disease was common, Mycobacterium tuberculosis was a frequent cause of psoas abscess. Currently, either S.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Surgery High-Yield",
+    "title": "AIIMS 2017",
     "keyPoints": [
-      "Sta PRBC 1st and store platelet in room temperatureRefi ATLS 18th edn; 2018, Chapter 3 ShockFirst preference is PRBC followed by plateletsIn mean time, store platelets at room temperature."
+      "Psoas abscesses may arise from a hematogenous source, by contiguous spread from an intra- abdominal or pelvic process, or by contiguous spread from nearby bony structures (e.g., veebral bodies).",
+      "Associated osteomyelitis due to spread from bone to muscle or from muscle to bone is common in psoas abscesses.",
+      "When pott's disease was common, Mycobacterium tuberculosis was a frequent cause of psoas abscess."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

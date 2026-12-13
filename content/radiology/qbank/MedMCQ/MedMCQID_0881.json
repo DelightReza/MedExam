@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_0881",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "radiology_high_yield",
+  "topicName": "Radiology High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "EASY",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "According to Heel effect:",
+  "options": [
+    "High intensity x-rays are found at cathode.",
+    "Low intensity x-rays are found at anode.",
+    "Both of the above.",
+    "None."
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "According to “Heel effect”, when cathode rays strike anode target, X-rays with high intensity are found towards cathode side of central ray and X-rays with low intensity are found towards anode. This is due to self absorption of photons in the anode target.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Radiology High-Yield",
+    "keyPoints": [
+      "According to “Heel effect”, when cathode rays strike anode target, X-rays with high intensity are found towards cathode side of central ray and X-rays with low intensity are found towards anode.",
+      "This is due to self absorption of photons in the anode target."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

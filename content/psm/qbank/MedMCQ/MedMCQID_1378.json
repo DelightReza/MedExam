@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_1378",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "screening_for_disease",
+  "topicName": "Screening for Disease",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A screaning test has 99% sensitivity and 99% specificity prevalence of target disease is 5 per 1000 population. The PPV of the test -",
+  "options": [
+    "10",
+    "70",
+    "33",
+    "99"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "33 o Positive predictive value is related to sensitivity specificity and prevalenceo This relationship is represented by Baye's theorem : -PPV =Sensitivity * Prevalence--------------------------------------------------(sensitivity x prevalence) + (100-spcificity) (100-prevalence)X 100o One thing should be remembered that prevalence is in percentage (per 100 population) not per 1000. o So, in this question, prevalence = 5 per 1000 = 0.5 per 100 or 0.5%PPV =99 x 0.5--------------------------(99x 0.5) + (100-99) (100-0.5)x 100 - 33.2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Screening for Disease",
+    "keyPoints": [
+      "o So, in this question, prevalence = 5 per 1000 = 0.5 per 100 or 0.5%PPV =99 x 0.5--------------------------(99x 0.5) + (100-99) (100-0.5)x 100 - 33.2"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

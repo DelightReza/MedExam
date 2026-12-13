@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_0327",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "thyroid_tumor",
+  "topicName": "Thyroid Tumor",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The expression of the following oncogene is associated with a high incidence of medullary carcinoma of thyroid:",
+  "options": [
+    "p 53",
+    "Her 2 neu",
+    "RET proto oncogene",
+    "Rb gene"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "- RET proto-oncogene is mutation is associated with medullary carcinoma of thyroid - RET proto-oncogene is mutated in MEN-2A & 2B syndromes, hence these are also associated with medullary carcinoma of thyroid. - Prophylactic thyroidectomy is indicated in pt with family history of RET mutation",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Thyroid Tumor",
+    "keyPoints": [
+      "- Prophylactic thyroidectomy is indicated in pt with family history of RET mutation"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

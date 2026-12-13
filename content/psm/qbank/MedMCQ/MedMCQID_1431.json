@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1431",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Contraceptive efficacy is generally assessed by measuring the number of unplanned pregnancies during use of a contraceptive method. Best index for measuring contraceptive efficacy is:",
+  "options": [
+    "Pearl index",
+    "Life-table analysis",
+    "Chandler's index",
+    "Quetlet index"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The two methods that are used to measure contraceptive efficacy are the Pearl index and Life-table analysis. The Pearl index is usually based on a lengthy exposure (usually 1 year) and, therefore, fails to accurately compare methods at various durations of exposure. This limitation is overcome by using the method of Life-table analysis. Life-table analysis calculates a failure rate for each month of use. A cumulative failure rate can then compare methods for any specific length of exposure. Ref: Park's Textbook of Preventive and Social medicine, 19th edition, Page 406.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "The two methods that are used to measure contraceptive efficacy are the Pearl index and Life-table analysis.",
+      "The Pearl index is usually based on a lengthy exposure (usually 1 year) and, therefore, fails to accurately compare methods at various durations of exposure.",
+      "This limitation is overcome by using the method of Life-table analysis."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

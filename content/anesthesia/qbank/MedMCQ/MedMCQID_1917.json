@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1917",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "preoperative_assessment_and_monitoring_in_anaest",
+  "topicName": "Preoperative assessment and monitoring in anaesthesia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "When using low-flow circle absorber techniques, the uptake of nitrous oxide must be considered. In a healthy 70 kg adult the expected uptake of nitrous oxide, with a 70% inspired concentration, after 1.5 hours would be about",
+  "options": [
+    "1000 ml.min-1",
+    "500 ml.min-1",
+    "250 ml.min-1",
+    "100 ml.min-1"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "uptake of N2O (in mls/min) is equal to 1000 divided by the square root of the time elapsed (in mins) * the time elapsed is 100 minutes. * the square root of this is 10 * 1000 divided by 10 is 100 so the N2O uptake at 100 mins into the case would be about 100mls/min.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Preoperative assessment and monitoring in anaesthesia",
+    "keyPoints": [
+      "uptake of N2O (in mls/min) is equal to 1000 divided by the square root of the time elapsed (in mins) * the time elapsed is 100 minutes.",
+      "* the square root of this is 10 * 1000 divided by 10 is 100 so the N2O uptake at 100 mins into the case would be about 100mls/min."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

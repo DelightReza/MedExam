@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MEDICINE_2254",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "thalassemia",
+  "topicName": "Thalassemia",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 30-year-old female, RBC count 4.5 million, MCV- 55 fl, TLC- 7000, no history of blood transfusion, Mentzer index - 12. Diagnosis is?",
+  "options": [
+    "Iron deficiency anemia",
+    "Thalassemia major",
+    "Thalassemia minor",
+    "Megaloblastic anemia"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "* Since MCV is reduced this indicates microcytic anemia, which rules out choice D. * No history of blood transfusion rules out thalassemia major. * Mentzer index = MCV/RBC count If mentzer index < 13 - Thalassemia minor > 13 - Iron deficiency The Mentzer index in the given question is - 12 thus it is most likely a case of thalassemia minor.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Thalassemia",
+    "keyPoints": [
+      "* Since MCV is reduced this indicates microcytic anemia, which rules out choice D.",
+      "* No history of blood transfusion rules out thalassemia major.",
+      "* Mentzer index = MCV/RBC count If mentzer index < 13 - Thalassemia minor > 13 - Iron deficiency The Mentzer index in the given question is - 12 thus it is most likely a case of thalassemia minor."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

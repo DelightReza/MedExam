@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_PSM_5056",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "disease_causation_measurements_milestones",
+  "topicName": "Disease Causation, Measurements, Milestones",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A couple has 4 children, all unvaccinated for Measles. A child got Measles on 5 August 2015. Two other children developed Measles by 15 August 2015. Secondary attack rate is:",
+  "options": [
+    "0%",
+    "33%",
+    "66%",
+    "75%"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "In the given question, One primary case given rise to two secondary cases Total susceptible = 3 (4 children minus primary case) SAR = No. of secondary cases/ Total susceptibles X 100 So, SAR = 2/3 X 100= 66.6%",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Disease Causation, Measurements, Milestones",
+    "keyPoints": [
+      "In the given question, One primary case given rise to two secondary cases Total susceptible = 3 (4 children minus primary case) SAR = No.",
+      "of secondary cases/ Total susceptibles X 100 So, SAR = 2/3 X 100= 66.6%"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

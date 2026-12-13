@@ -2,32 +2,35 @@
   "qid": "MedMCQID_OPHTHALMOLOGY_0129",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ophthalmology",
-  "topicId": "disorders_of_conjunctiva",
-  "topicName": "Disorders of Conjunctiva",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Which is the first country in south east Asia to have eliminated trachoma?",
+  "stem": "Integrity of the optic nerve is tested by except :",
   "options": [
-    "India",
-    "Nepal",
-    "Bangladesh",
-    "Pakistan"
+    "Tangent Screen examination",
+    "VER",
+    "Perimetry",
+    "ERG"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "21 May 2018 - The World Health Organization (WHO) has validated Nepal for having eliminated trachoma as a public health problem - a milestone, as the country becomes the first in WHO's South-East Asia Region to defeat the world's leading infectious cause of blindness. Several criteria are used to assess a country's claim for having eliminated trachoma as a public health problem. These include: Less than 5% of children aged 1-9 years have signs of active trachoma (trachomatous inflammation-follicular), which can be treated with antibiotics, in each previously-endemic district; Less than 0.2% of people aged 15 years and older have trachomatous trichiasis, which requires eyelid surgery, in each previously-endemic district; and A health system which can identify and manage new cases of trachomatous trichiasis.",
+  "explanationSummary": "Electroretinography (ERG) measures the electrical response of the retina to flashes of light, the flash electroretinogram, or to a reversing checkerboard stimulus, the pattern ERG (PERG).All other test in the option tests the integrity of optic nerve. Perimetry or Tangent Screen examination is used to examine the central and peripheral visual fields. Usually performed separately for each eye, it assesses the combined function of the retina, the optic nerve, and the intracranial visual pathway. The visual evoked response (VER) measures the electrical potential resulting from a visual stimulus. However, because it is measured by scalp electrodes placed over the occipital coex, the entire visual pathway from retina to coex must be intact in order to produce a normal electrical waveform reading. Ref : Chang D.F. (2011). Chapter 2.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Disorders of Conjunctiva",
+    "title": "Ophthalmology High-Yield",
     "keyPoints": [
-      "Several criteria are used to assess a country's claim for having eliminated trachoma as a public health problem."
+      "Perimetry or Tangent Screen examination is used to examine the central and peripheral visual fields.",
+      "Usually performed separately for each eye, it assesses the combined function of the retina, the optic nerve, and the intracranial visual pathway.",
+      "The visual evoked response (VER) measures the electrical potential resulting from a visual stimulus."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

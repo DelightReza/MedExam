@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_4326",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "biostatistics",
+  "topicName": "Biostatistics",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A chest physician observed that the distribution of forced expiratory volume (FEV) in 300 smokers had a median value of 2.5 litres with the first and third quailes being 1.5 and 4.5 litres respectively. Based on this data now many persons in the sample ra eexpectable have a FEV between 1.5 and 4.5 litres-",
+  "options": [
+    "75",
+    "150",
+    "225",
+    "300"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Here, it&;s given 1st and 3rd quaile, which includes 50% values . Here total is 300. So 50% means 150",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biostatistics",
+    "keyPoints": [
+      "Here, it&;s given 1st and 3rd quaile, which includes 50% values ."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

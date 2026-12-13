@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_4757",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following cell surface markers is required for lysis of IgG-coated target cells (antibody-dependent, cell-mediated cytotoxicity, or ADCC) by natural killer cells?",
+  "options": [
+    "CD3",
+    "CD16",
+    "CD19",
+    "CD21"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "CD16 is a cell surface marker used to identify natural killer (NK) cells (lymphocytes lacking most T- and B-cell markers). CD16 is an Fc receptor for IgG, allowing the NK cells to bind to the coated target cell during ADCC, facilitating lysis. Also know: CD3 is a five-polypeptide cluster that represents the non-variable pa of the T-cell receptor complex. The variable pa is able to rearrange itself to adapt to specific antigens. Natural killer cells are CD3-negative. CD19 is a B-cell marker. It is a signal-transducing molecule that is expressed in early B-cell differentiation. NK cells are negative for CD19. C21 is also a B-cell marker. It is a complement receptor, and is also the same receptor the Epstein-Barr virus uses to bind to cells during infection. Ref: Levinson W. (2012). Chapter 58. Cellular Basis of the Immune Response. In W.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "CD16 is a cell surface marker used to identify natural killer (NK) cells (lymphocytes lacking most T- and B-cell markers).",
+      "CD16 is an Fc receptor for IgG, allowing the NK cells to bind to the coated target cell during ADCC, facilitating lysis.",
+      "Also know: CD3 is a five-polypeptide cluster that represents the non-variable pa of the T-cell receptor complex."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

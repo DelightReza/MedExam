@@ -2,35 +2,35 @@
   "qid": "MedMCQID_SURGERY_0030",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is not removed in radical neck dissection",
+  "stem": "In a 5-year-old child with mandibular fracture, on a follow up recall after 2 months, what should be done to check the bone healing:",
   "options": [
-    "Sternocleidomastoid muscle",
-    "Digastric muscle",
-    "Spinal accessory nerve",
-    "Internal jugular vein"
+    "OPG at every 2 month till one year",
+    "NCCT",
+    "Single contrast CT",
+    "Clinical examination adequate"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Answer- B. Digastric muscle* The radical neck dissection consists of removal of all five lymph node groups of one side of the neck (levels I-V).* This includes removal of the sternocleidomastoid muscle, the internal jugular vein, and the spinal accessory nerve.",
+  "explanationSummary": "Clinically stable and symmetric bone, with a normal occlusion and a pain free chewing is indication enough for a completed bone healing in a child.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Key answer: Digastric muscle"
+      "Clinically stable and symmetric bone, with a normal occlusion and a pain free chewing is indication enough for a completed bone healing in a child."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

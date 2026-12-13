@@ -1,0 +1,37 @@
+{
+  "qid": "MedMCQID_MEDICINE_8403",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "oncology",
+  "topicName": "Oncology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A young man with leukemia is treated with methotrexate. Which of the following is the mechanism of action of this drug?",
+  "options": [
+    "preventing absorption of folic acid",
+    "inhibiting dihydrofolate reductase",
+    "preventing formation of messenger ribonucleic acid (mRNA)",
+    "forming a cytotoxic metabolite"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The most likely mode of action of methotrexate is by tightly binding dihydrofolate reductase (DHFR), which maintains the intracellular folate pool in its fully reduced form as tetrahydrofolates. These compounds are required in the de novo synthesis of pyrimidines and purines.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Oncology",
+    "keyPoints": [
+      "The most likely mode of action of methotrexate is by tightly binding dihydrofolate reductase (DHFR), which maintains the intracellular folate pool in its fully reduced form as tetrahydrofolates.",
+      "These compounds are required in the de novo synthesis of pyrimidines and purines."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

@@ -2,36 +2,37 @@
   "qid": "MedMCQID_ENT_0190",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "larynx",
-  "topicName": "Larynx",
+  "topicId": "pharynx",
+  "topicName": "Pharynx",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Pseudosulcus in larynx is",
+  "stem": "An 18-year-old boy presented with repeated epistaxis and there was a mass arising from the lateral wall of his nose extending into the nasopharynx. It was decided to operate him. All of the following are true regarding his management except",
   "options": [
-    "Laryngopharangeal reflux",
-    "Vocal abuse",
-    "Chronic steroid use",
-    "Tuberculosis"
+    "Requires adequate amount of blood to be transfused",
+    "A lateral rhinotomy approach may be used",
+    "Transmaxillary approach used",
+    "Transpalatal approach used"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Laryngeal pseudosulcus refers to edema of the ventral surface of the true vocal fold that extends from the anterior commissure to the posterior larynx. Patients with pseudosulcus are nearly 2.5 times more likely to have pH-documented Larynopharyngela reflux.",
+  "explanationSummary": "TREATMENT OF NASOPHARYNGEAL ANGIOFIBROMA Surgery:- Surgical excision is the treatment of choice though radiotherapy and chemotherapy singly or in combination have also been used. Ref:- Dhingra; pg num:-248,249",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Larynx",
+    "title": "Pharynx",
     "keyPoints": [
-      "Laryngeal pseudosulcus refers to edema of the ventral surface of the true vocal fold that extends from the anterior commissure to the posterior larynx.",
-      "Patients with pseudosulcus are nearly 2.5 times more likely to have pH-documented Larynopharyngela reflux."
+      "TREATMENT OF NASOPHARYNGEAL ANGIOFIBROMA Surgery:- Surgical excision is the treatment of choice though radiotherapy and chemotherapy singly or in combination have also been used.",
+      "Ref:- Dhingra; pg num:-248,249"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

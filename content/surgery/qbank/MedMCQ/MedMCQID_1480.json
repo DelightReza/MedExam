@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_1480",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "nervous_system",
+  "topicName": "Nervous System",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Controlled hyperventilation (induced hypocapnia) is frequently recommended following head trauma. The therapeutic consequences of this therapy include",
+  "options": [
+    "Reduction of endogenous catecholamines",
+    "Reduction of intracellular potassium levels",
+    "Increase in cerebrovascular resistance",
+    "Induction of compensatory metabolic alkalosis"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Controlled hyperventilation to a PaCO2 of 25 kPa raises tissue pH, increases cerebrovascular resistance, decreases cerebral blood flow, and consequently reduces intracerebral pressure (ICP). In the effort to avoid brain swelling by lowering cerebral blood flow and ICP, the clinician must be wary of causing ischemic brain damage through hypoperfusion. The metabolic compensation to induced hypocapnia leads to normalization of the pH by loss of bicarbonate (metabolic acidosis), and over 8-24 h the beneficial effects of the hypocapnia will have been lost. The partial pressures of carbon dioxide should be allowed to slowly return to normal and should be held in reserve in case unanticipated increases in ICP require another pulse of short-term reduction.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Nervous System",
+    "keyPoints": [
+      "Controlled hyperventilation to a PaCO2 of 25 kPa raises tissue pH, increases cerebrovascular resistance, decreases cerebral blood flow, and consequently reduces intracerebral pressure (ICP).",
+      "In the effort to avoid brain swelling by lowering cerebral blood flow and ICP, the clinician must be wary of causing ischemic brain damage through hypoperfusion.",
+      "The partial pressures of carbon dioxide should be allowed to slowly return to normal and should be held in reserve in case unanticipated increases in ICP require another pulse of short-term reduction."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_RADIOLOGY_1664",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "radiology",
+  "topicId": "magnetic_resonance_imaging",
+  "topicName": "Magnetic Resonance Imaging",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which MRI sequence suppresses fat signal?",
+  "options": [
+    "FLAIR",
+    "STIR",
+    "T1",
+    "T2WI"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "STIR (Sho Tau Inversion Recovery Sequence): It is a Fat suppressing sequence used to evaluate bone marrow edema by suppressing the fat signal from bone marrow FLAIR (FLUID ATTENUATION INVERSION RECOVERY SEQUENCE): Which suppresses the Fluid Signals and evaluates Brain Edema, used in evaluating Periventricular Hyperintensities in Multiple sclerosis by suppressing the CSF signal of the ventricles FAT is HyperIntense on both T1& T2",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Magnetic Resonance Imaging",
+    "keyPoints": [
+      "Key answer: STIR"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

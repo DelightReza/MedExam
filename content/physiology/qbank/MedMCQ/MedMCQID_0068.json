@@ -2,7 +2,7 @@
   "qid": "MedMCQID_PHYSIOLOGY_0068",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "physiology",
   "topicId": "physiology_high_yield",
   "topicName": "Physiology High-Yield",
@@ -13,21 +13,23 @@
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Which of the following is released from hypothalamus?",
+  "stem": "Which of the following hormonal activity is expected immediately prior to Ovulation?",
   "options": [
-    "Orexin",
-    "Cortisol releasing hormone",
-    "Neuropeptide",
-    "Ghrelin"
+    "LH surge",
+    "FSH surge",
+    "Progestrone surge",
+    "Estrogen surge"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "There are 6 established hypothalamic releasing and inhibiting hormones : Corticotropin-releasing hormone (CRH), Thyrotropin releasing hormone (TRH), Growth hormone releasing hormone (GRH), Growth hormone inhibiting hormone (GIH), Luteinizing hormone releasing hormone (LHRH) and Prolactin inhibiting hormone(PIH).",
+  "explanationSummary": "Ovulation occurs due to the effect of increased concentration of LH. In the pre-ovulatory phase of the menstrual cycle, the ovarian follicle will undergo a series of transformations called cumulus expansion, which is stimulated by FSH. This is followed by LH surge.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Physiology High-Yield",
     "keyPoints": [
-      "Key answer: Cortisol releasing hormone"
+      "Ovulation occurs due to the effect of increased concentration of LH.",
+      "In the pre-ovulatory phase of the menstrual cycle, the ovarian follicle will undergo a series of transformations called cumulus expansion, which is stimulated by FSH.",
+      "This is followed by LH surge."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

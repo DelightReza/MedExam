@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_6974",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A baby's blood group was determined as O negative. Which of the following blood group the baby's mother or father will not have?",
+  "options": [
+    "A Positive",
+    "B Positive",
+    "AB Negative",
+    "O positive"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Baby's mother or father will not have AB blood gp. Because if either of them will have AB then progeny can not have O blood group. AB * AO - AA, AO,AB,BO (no O gp possible) AB *AA -AA,AA,AB,AB (no O gp possible)",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "Baby's mother or father will not have AB blood gp.",
+      "Because if either of them will have AB then progeny can not have O blood group.",
+      "AB * AO - AA, AO,AB,BO (no O gp possible) AB *AA -AA,AA,AB,AB (no O gp possible)"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

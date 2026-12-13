@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7701",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 40 year old male who is being treated for UTI with Oflazacin presents to you with sudden onset of pain in the back of the ankle while running. It is still possible for him to walk but finds it difficult to stand on tiptoe. What is your diagnosis?",
+  "options": [
+    "Plantar fascitis",
+    "Achilles tendon rupture",
+    "Deep vein thrombosis",
+    "Fracture calcaneus"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Note that the person is on ofloxacin which can cause tenosynovitis and tendon rupture. Even if the Achilles tendon ruptures it's possible for a person to walk with a limp. On performing the squeeze test you will note that plantar flexion is lesser on the affected side and he will not be able to walk on tiptoes. The treatment is tendon repair. Ref: Oxford handbook of clinical specialities, 8th Edition, Page 712",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "Note that the person is on ofloxacin which can cause tenosynovitis and tendon rupture.",
+      "Even if the Achilles tendon ruptures it's possible for a person to walk with a limp.",
+      "On performing the squeeze test you will note that plantar flexion is lesser on the affected side and he will not be able to walk on tiptoes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

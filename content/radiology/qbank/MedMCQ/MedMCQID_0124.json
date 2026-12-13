@@ -2,36 +2,37 @@
   "qid": "MedMCQID_RADIOLOGY_0124",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "radiology",
-  "topicId": "radiology_high_yield",
-  "topicName": "Radiology High-Yield",
+  "topicId": "fundamentals_in_radiology",
+  "topicName": "Fundamentals in Radiology",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Right anterior oblique view of chest X–ray true is/are – a) Cassette near right shoulderb) Cassette near left shoulderc) Arch of Aorta best seend) Left atrial enlargement can be diagnosede) Mitral & tricuspid valves better seen",
+  "stem": "In which of the following form of imaging, Harmonic imaging is related-",
   "options": [
-    "ad",
-    "c",
-    "ac",
-    "ab"
+    "Sonography",
+    "Digital radiography",
+    "MRCP",
+    "Nuclear imaging"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "In RAO view of chest, the patient is rotated 45° to the left (right side is more forward) and the cassette is close to the right front (right shoulder) of the patient. The RAO view is generally used for the assessment of the pulmonary artery, right ventricle, and size of the left atrium.",
+  "explanationSummary": "Harmonic imaging is a newer technique in ultrasonography. Harmonic imaging exploits non-linear propagation of ultrasound through the body tissues. The high-pressure poion of the wave travels faster than low pressure resulting in distoion of the shape of the wave. This change in waveform leads to the generation of harmonics Advantages over conventional ultrasound * decreased aifacts * increased axial and lateral resolution * improved resolution in patients with large body habitus",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Radiology High-Yield",
+    "title": "Fundamentals in Radiology",
     "keyPoints": [
-      "In RAO view of chest, the patient is rotated 45° to the left (right side is more forward) and the cassette is close to the right front (right shoulder) of the patient.",
-      "The RAO view is generally used for the assessment of the pulmonary artery, right ventricle, and size of the left atrium."
+      "Harmonic imaging is a newer technique in ultrasonography.",
+      "Harmonic imaging exploits non-linear propagation of ultrasound through the body tissues.",
+      "The high-pressure poion of the wave travels faster than low pressure resulting in distoion of the shape of the wave."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_SURGERY_7454",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "surgery",
+  "topicId": "surgery_high_yield",
+  "topicName": "Surgery High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which one of the following binds to specific nucleotide sequences that are upstream of the sta site of transcription?",
+  "options": [
+    "Helicase",
+    "Histone protein",
+    "Primase",
+    "RNA polymerase"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "RNA polymerase In mammals, RNA polymerase binds to promoter sites upstream from the sta site. These include the TATA box (TATAAT), the CAAT box, and the GC box. DNA primase and helicase are involved in DNA replication and do not bind specifically to sequences upstream of genes. Restriction endonucleases recognize specific sequences in double- helical DNA and cleave both strands. Histones nonspecifically bind to chromosomal DNA and constitute about half the mass of mammalian chromosomes.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Surgery High-Yield",
+    "keyPoints": [
+      "RNA polymerase In mammals, RNA polymerase binds to promoter sites upstream from the sta site.",
+      "These include the TATA box (TATAAT), the CAAT box, and the GC box.",
+      "DNA primase and helicase are involved in DNA replication and do not bind specifically to sequences upstream of genes."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

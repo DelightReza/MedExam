@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_5607",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "definition_concepts",
+  "topicName": "Definition & Concepts",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A city with 800 deaths per year. In mouary body is stored for an average duration of 8 days with 80% occupancy in a year. What number of mouary beds are needed per day ?",
+  "options": [
+    "22",
+    "17",
+    "7",
+    "34"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "Total number of bed = No. of deaths X average duration of storage = 800 X 8 = 6400 beds per year Bed needed Per day = 6400/365 = 17.5 beds per day This is true for 100% occupancy For 80% occupancy = 17/80 X 100 = 22 beds per day",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Definition & Concepts",
+    "keyPoints": [
+      "Total number of bed = No."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

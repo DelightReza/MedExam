@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_0404",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "miscellaneous",
+  "topicName": "Miscellaneous",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "In a standard deviation of 2, confidence limit is",
+  "options": [
+    "68.30%",
+    "95.40%",
+    "99.70%",
+    "76.20%"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "(B) 95.4% # In a NORMAL CURVE, the area between one standard deviation on either side of the mean will include 68%, the area between two standard deviations 95.4% and the area between three standard deviations will include 99.7% of the values in the distribution.> In a Normal curve: Area between one standard deviation on either side of the mean (x +- la) will include approximately 68 per cent of the values in the distribution Area between two standard deviations on either side of the mean (~x +- 2a) will cover most of the values, i.e., approximately 95 per cent of the values Area between (x +- 3a) will include 99.7 per cent of the values. These limits on either side of the mean are called 'confidence limits'.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Miscellaneous",
+    "keyPoints": [
+      "These limits on either side of the mean are called 'confidence limits'."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

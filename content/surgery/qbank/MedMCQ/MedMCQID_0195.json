@@ -2,33 +2,36 @@
   "qid": "MedMCQID_SURGERY_0195",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "surgery",
   "topicId": "surgery_high_yield",
   "topicName": "Surgery High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon",
+    "#ExceptTrap"
   ],
-  "stem": "If GCS score is 8, head injury is classified as:",
+  "stem": "All of the following are true about OPSI (Overwhelming Postsplenectomy Infection), Except:",
   "options": [
-    "Mild",
-    "Moderate",
-    "Severe",
-    "Very severe"
+    "Maximum risk is within 1 year of splenectomy",
+    "Begins with mild appearing prodrome",
+    "May present with septic shock",
+    "Usually does not respond to antibiotic treatment"
   ],
-  "correctOptionIndex": 2,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Head injury can be classified as mild, moderate, or severe. For patients with a history of head trauma, classification is as follows: severe head injury if the GCS score is 3 to 8, moderate head injury if the GCS score is 9 to 12, and mild head injury if the GCS score is 13 to 15. Ref: Schwaz's principle of surgery 9th edition, chapter 42.",
+  "explanationSummary": "(Maximum risk is within 1 year of splenectomy) Overwhelming Postsplenectomy Infection (OPSI) Splenectomised patients are likely to suffer from severe infections. This syndrome is called overwhelming postsplenectomy infection (OPSI). OPSI is among the more devastating sequelae of asplenia and is the most common fatal late complication of splenectomy. The loss of the spleen's ability to filter and phagocytose bacteria and parasitized blood cells predisposes the patient to infection by encapsulated bacteria or parasites. Splenectomy also results in the loss of a significant source of antibody production. Infection may occur at any time after splenectomy;",
   "distractorExclusions": [],
   "pearl": {
     "title": "Surgery High-Yield",
     "keyPoints": [
-      "Head injury can be classified as mild, moderate, or severe.",
-      "Ref: Schwaz's principle of surgery 9th edition, chapter 42."
+      "(Maximum risk is within 1 year of splenectomy) Overwhelming Postsplenectomy Infection (OPSI) Splenectomised patients are likely to suffer from severe infections.",
+      "This syndrome is called overwhelming postsplenectomy infection (OPSI).",
+      "OPSI is among the more devastating sequelae of asplenia and is the most common fatal late complication of splenectomy."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

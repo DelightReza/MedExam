@@ -2,35 +2,36 @@
   "qid": "MedMCQID_FORENSIC_0061",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "forensic",
-  "topicId": "forensic_toxicology_concepts_statutes_evidence_a",
-  "topicName": "Forensic Toxicology - Concepts, Statutes, Evidence, and Techniques",
+  "topicId": "misc",
+  "topicName": "Misc.",
   "repeatTags": [],
-  "format": "CLINICAL_VIGNETTE",
-  "difficulty": "HARD",
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "5-year-old male brought to casualty by his mother because of episode of sudden vomiting. He has been behaving strangely according to mother. Laboratory findings showed microcytic hypochromic anemia with the above finding. The most probable poisoning is:",
+  "stem": "Monozygotic twins do not have same-",
   "options": [
-    "Chronic arsenic poisoning",
-    "Chronic lead poisoning",
-    "Chronic mercury poisoning",
-    "Chronic copper poisoning"
+    "Fingerprints",
+    "Genetic make up",
+    "Facial appearance",
+    "Stature"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": ". Chronic lead poisoningThe above blood picture shows basophilic stippling of RBCs.Basophilic stippling (dots in the red blood cells) is due to the inhibition of 5 pyrimidine nucleotidase enzyme resulting in aggregation of ribosomes.Other findings in blood: Microcytic hypochromic anemia, anisocytosis, poikilocytosisBasophilic stippling is also seen in megaloblastic anemia.",
+  "explanationSummary": "Fingerprints o Monozygotic twins are a result of the division of the single fertilized egg into two embryos. Thus, they have exactly identical DNA, except for the generally undetectable micromutations that begin as soon as the cell starts dividing.o Fingerprints of the identical twins start their development from the same DNA so they show considerable genetic similarity.o However identical twins are situated in different parts of the womb during development, so each fetus encounters slightly different intrauterine forces than their siblings.o As a result fingerprints of the identical twins have different microdetails which can be used for identification purposes.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Forensic Toxicology - Concepts, Statutes, Evidence, and Techniques",
+    "title": "Misc.",
     "keyPoints": [
-      "Key answer: Chronic lead poisoning"
+      "Fingerprints o Monozygotic twins are a result of the division of the single fertilized egg into two embryos."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 45
+  "avgTimeSec": 32
 }

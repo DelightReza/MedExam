@@ -2,35 +2,35 @@
   "qid": "MedMCQID_PSM_0179",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "psm",
-  "topicId": "environment_and_health",
-  "topicName": "Environment and health",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
-  "difficulty": "MEDIUM",
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "Lyme disease is transmitted by -",
+  "stem": "A child aged 24 months was brought to the Primary Health Centre with complaints of cough and fever for the past 2 days. On examination, the child weighed 11kg, respiratory rate was 38 per minute, chest indrawing was present. The most appropriate line of management for this patient is ?",
   "options": [
-    "Rat flea",
-    "Tick",
-    "Mite",
-    "None"
+    "Classify as pneumonia and refer urgently to secondary level hospital",
+    "Classify as pneumonia, sta antibiotics and advise to repo after 2 days",
+    "Classify as severe pneumonia, sta antibiotics and refer urgently",
+    "Classify as severe pneumonia and refer urgently"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Hard ticks transmit the following disease Tick typhus Viral encephalitis Viral fever Viral hemorrhagic fever Tularemia KFD Tick paralysis Human babesiosis Soft tick transmits Q fever Relapsing fever KFD(outside India) Park's Textbook of Preventive and Social Medicine, 25th edition, Page No. 840",
+  "explanationSummary": "Ans. is `c' i.e., Classify as severe pneumonia, sta antibiotics and refer urgently",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Environment and health",
+    "title": "Psm High-Yield",
     "keyPoints": [
-      "Key answer: Tick"
+      "is `c' i.e., Classify as severe pneumonia, sta antibiotics and refer urgently"
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

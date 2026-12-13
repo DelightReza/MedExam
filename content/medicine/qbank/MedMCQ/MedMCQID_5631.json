@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MEDICINE_5631",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "medicine",
+  "topicId": "acute_coronary_syndrome",
+  "topicName": "Acute coronary syndrome",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "A 65-year old man presents with crushing chest pain for 2 hours. On examination, BP = 80/60 mm Hg and JVP are elevated 4 cm above the sternal angle. All are true about the condition shown except:",
+  "options": [
+    "ST elevation in V4R",
+    "ST segment depression in lead II, III, aVF",
+    "Right ventricular infarction",
+    "Kussmaul sign +"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The ECG shows * Sinus rhythm is present with a normal QRS axis and tall T waves. * ST elevation >1 mm in V4R and leads II, III, aVF * ST depression (reciprocal) is present in anterior leads. * Hence the diagnosis is right ventricular MI. * Right ventricular infarction leads to hypotension with clear lung fields and presence of elevated JVP (Kussmaul sign +).",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Acute coronary syndrome",
+    "keyPoints": [
+      "The ECG shows * Sinus rhythm is present with a normal QRS axis and tall T waves.",
+      "* ST elevation >1 mm in V4R and leads II, III, aVF * ST depression (reciprocal) is present in anterior leads.",
+      "* Hence the diagnosis is right ventricular MI."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

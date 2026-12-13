@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_4492",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A patient is going skiing high in the Rockies and is given acetazolamide to protect against altitude sickness. Unfortunately, the patient is also a type 1 diabetic. He is admitted to the hospital in a worsening ketoacidosis. In which of the following cells has acetazolamide inhibited a reaction that has led to the severity of the metabolic acidosis?",
+  "options": [
+    "White blood cells",
+    "Red blood cells",
+    "Lens of the eye",
+    "Hepatocyte"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Acetazolamide is a carbonic anhydrase inhibitor, which is found primarily in red blood cells. The red blood cells contain carbonic anhydrase that catalyzes the reaction that forms carbonic acid from CO2 andH2 O. Under high- altitude conditions, the inhibition of carbonic anhydrase will lead to a decrease in blood pH, which stabilizes the deoxygenated form of Hb. This is due to an increased loss of bicarbonate in the urine by the inhibition of carbonic anhydrase within the kidney. The change in pH increases oxygen delivery to the tissues and can overcome, in part, the symptoms of altitude sickness.However, in the case of the person with type I diabetes who begins to produce ketone bodies, the body's main compensatory mechanism to overcome the acidosis is blocked.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "Acetazolamide is a carbonic anhydrase inhibitor, which is found primarily in red blood cells.",
+      "The red blood cells contain carbonic anhydrase that catalyzes the reaction that forms carbonic acid from CO2 andH2 O.",
+      "Under high- altitude conditions, the inhibition of carbonic anhydrase will lead to a decrease in blood pH, which stabilizes the deoxygenated form of Hb."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_3352",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "carbohydrates",
+  "topicName": "Carbohydrates",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which of the following do not generate ATP?",
+  "options": [
+    "Citric Acid cycle",
+    "Kreb's cycle",
+    "Glycolysis",
+    "HMP shunt"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "HMP shunt* Citric acid cycle or Kreb's cycle generates 10 ATPs for every acetyl Co A that enters into citric acid cycle.* Aerobic glycolysis generates 7 ATPS for every molecule of glucose* Anaerobic glycolysis generates 2 ATPs for every molecule of glucose utilised* HMP shunt is a pathway which neither generates ATP nor utilises ATP.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Carbohydrates",
+    "keyPoints": [
+      "Key answer: HMP shunt"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

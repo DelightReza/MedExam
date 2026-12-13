@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_BIOCHEMISTRY_1687",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "biochemistry",
+  "topicId": "biochemistry_high_yield",
+  "topicName": "Biochemistry High-Yield",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Ketone bodies are not used by ?",
+  "options": [
+    "Muscle",
+    "Brain",
+    "RBC",
+    "Renal coex"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "RBC Only glucose is the sole fuel for RBCs. As RBCs have no mitochondria, they oxidize glucose anaerobically to lactate. Liver also cannot use ketone bodies because of lack of succinyl-CoA-acetoacetate-CoA transferase, which is required for activation of ketone bodies.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Biochemistry High-Yield",
+    "keyPoints": [
+      "RBC Only glucose is the sole fuel for RBCs.",
+      "As RBCs have no mitochondria, they oxidize glucose anaerobically to lactate.",
+      "Liver also cannot use ketone bodies because of lack of succinyl-CoA-acetoacetate-CoA transferase, which is required for activation of ketone bodies."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

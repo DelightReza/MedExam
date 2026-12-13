@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_4846",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "During pre-operative investigations, a man found to have positive serological results for HIV. Which of the following is highly specific test for HIV antibodies in this patient?",
+  "options": [
+    "ELISA",
+    "Southern blot",
+    "Nohern blot",
+    "Western blot"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "The Western blot test is used as a measure of specific HIV-1 antibodies to confirm a positive ELISA result. The criterion for a positive test is any two bands corresponding to p24, gp41, and gp120/160. The absence of bands is a negative result, whereas the presence of bands that do not meet the criterion for a positive test is an indeterminate result. False-positive and false-negative results are relatively uncommon. HIV-2-infected patients may give an unusual pattern on an HIV-1 Western blot; therefore, if HIV-2 is suspected, a separate HIV-2 Western blot is required. Ref: Brooks G.F., Carroll K.C., Butel J.S., Morse S.A., Mietzner T.A. (2013). Chapter 47. Principles of Diagnostic Medical Microbiology. In G.F. Brooks, K.C. Carroll, J.S. Butel, S.A. Morse, T.A. Mietzner (Eds), Jawetz, Melnick, & Adelberg's Medical Microbiology, 26e.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The Western blot test is used as a measure of specific HIV-1 antibodies to confirm a positive ELISA result.",
+      "The criterion for a positive test is any two bands corresponding to p24, gp41, and gp120/160.",
+      "The absence of bands is a negative result, whereas the presence of bands that do not meet the criterion for a positive test is an indeterminate result."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

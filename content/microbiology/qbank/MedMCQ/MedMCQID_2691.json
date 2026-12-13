@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_MICROBIOLOGY_2691",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "microbiology",
+  "topicId": "microbiology_high_yield",
+  "topicName": "Microbiology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 35-year-old woman presents to her gynecologist with complaints of burning on urination for the past 2 days. Dipstick test of her urine demonstrates marked positivity for leukocyte esterase, but not reactivity for nitrite. Urine culture later grows out large numbers of organisms. Which of the following bacteria are most likely to be responsible for this patient's infection?",
+  "options": [
+    "Enterobacter sp",
+    "Enterococcus faecalis",
+    "Escherichia coli",
+    "Klebsiella pneumoniae"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "The positive leukocyte esterase test indicates the presence of neutrophils in the urine, suggesting a bacterial infection. The nitrite test exploits the fact that most Enterobacteria (gram-negative enteric rods) are able to form nitrite from nitrate; thus, the nitrite test is used to diagnose urinary tract infections. One limitation of this method is the fact that enterococci (gut streptococci) do not produce nitrite from nitrate, but can nonetheless cause urinary tract infections. Enterococcal urinary tract infections are often nosocomial and classically acquired in the intensive care unit, although they can occur in other settings. Enterobacter sp., Escherichia coli, Klebsiella pneumoniae, and Pseudomonas aeruginosa can cause urinary tract infections and would usually be picked up by the dipstick for nitrites.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Microbiology High-Yield",
+    "keyPoints": [
+      "The positive leukocyte esterase test indicates the presence of neutrophils in the urine, suggesting a bacterial infection.",
+      "The nitrite test exploits the fact that most Enterobacteria (gram-negative enteric rods) are able to form nitrite from nitrate; thus, the nitrite test is used to diagnose urinary tract infections.",
+      "One limitation of this method is the fact that enterococci (gut streptococci) do not produce nitrite from nitrate, but can nonetheless cause urinary tract infections."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

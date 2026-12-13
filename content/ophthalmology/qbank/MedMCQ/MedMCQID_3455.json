@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_OPHTHALMOLOGY_3455",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "ophthalmology",
+  "topicId": "ophthalmology_high_yield",
+  "topicName": "Ophthalmology High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A female presented with loss of vision in both eyes and on examination has normal pupillary responses and normal fundus, Her visually evoked response (VER) examination shows extinguished responses.The most likely diagnosis is -",
+  "options": [
+    "Hysteria",
+    "Cortical blindness",
+    "Optic neuritis",
+    "Retinal detachment"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "Lesions upto optic tract (i.e. retina, optic nerve, optic chiasma and optic tract) affect pupillary (light) reflex. In the question light reflex is normal, thus optic neuritis and retinal detachment can be ruled out. Now we are left with hysteria and cortical blindness. This can be differentiated by VER which is normal in hysteria and shows abnormality in cortical lesions. So, answer is cortical blindness. It is worth noting that VER will also be abnormal in retinal detachment and optic neuritis. However, they have been excluded on the basis of normal pupillary response. Here I am giving brief idea about VER. We know when light falls on retina, a series of nerve impulses are generated and passed on to the visual cortex via the visual pathway. The visual evoked response measures the electrical potential resulting from a visual stimulus.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Ophthalmology High-Yield",
+    "keyPoints": [
+      "Lesions upto optic tract (i.e.",
+      "retina, optic nerve, optic chiasma and optic tract) affect pupillary (light) reflex.",
+      "In the question light reflex is normal, thus optic neuritis and retinal detachment can be ruled out."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

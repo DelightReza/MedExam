@@ -2,32 +2,33 @@
   "qid": "MedMCQID_PATHOLOGY_0172",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pathology",
-  "topicId": "general_pathology",
-  "topicName": "General pathology",
+  "topicId": "female_genital_tract",
+  "topicName": "Female Genital Tract",
   "repeatTags": [],
   "format": "ONE_LINER",
   "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#MostCommon"
   ],
-  "stem": "Cells are most radio-resistant in",
+  "stem": "Which cancer is most commonly associated with increased estrogen levels?",
   "options": [
-    "S phase",
-    "M phase",
-    "G1 phase",
-    "G2 phase"
+    "Cervix",
+    "Ovarian",
+    "Breast",
+    "GTN"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "Cell cycle Correct sequence: G0-G1-S-G2-M Most impoant checkpoint: G1-S Cellular content doubled in: S phase Cyclins D,E,A,B appears sequentially Cyclin D - first to increase in cell cycle Cyclin D - controls G1-S transition P16 (CDKN2A), P53& RB - Induce cell cycle arrest at G1-S Cyclin B - controls G2-M transition Fixed time is required for: S & M phase Most radio-resistant phase: S Most radio-sensitive phase: M",
+  "explanationSummary": "Breast Important risk factors for breast cancer1) Increased age8) High fat diet2) Female sex9) High socioeconomic status3) Western countries10) Irradiation4) Early menarche11) Hormone replacement therapy5) Late menopause12) Family history positive6) Obesity13) Somatic mutation in p53 gene (in 40% cases)7) Nulliparity * Most of these factors are related to increased exposure of estrogen to breast.* Breast feeding is protective against breast cancer. Thus women who avoid breast cancer are at increased risk to develop breast cancer.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "General pathology",
+    "title": "Female Genital Tract",
     "keyPoints": [
-      "Key answer: S phase"
+      "Thus women who avoid breast cancer are at increased risk to develop breast cancer."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PATHOLOGY_2541",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "pathology",
+  "topicId": "general_pathology",
+  "topicName": "General pathology",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "Which feature is not shared between T cells & B cells?",
+  "options": [
+    "Antigen specific receptors",
+    "Class I MHC receptors",
+    "Positive selection during development",
+    "All of the above"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "Selection T cells Positive selection - T cells in thymic coex are allowed to survive only if TCR has affinity for MHC molecule. If not, they are programed to die Negative selection - T cell comes to thymic medulla after being positively selected in thymic coex. In the medulla, if they have affinity for self-antigens they are eliminated. Self-tolerance B cells Receptor editing/Negative selection - when B cells recognize self-antigens in bone marrow, BCR undergo gene rearrangement",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "General pathology",
+    "keyPoints": [
+      "Selection T cells Positive selection - T cells in thymic coex are allowed to survive only if TCR has affinity for MHC molecule.",
+      "If not, they are programed to die Negative selection - T cell comes to thymic medulla after being positively selected in thymic coex.",
+      "In the medulla, if they have affinity for self-antigens they are eliminated."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

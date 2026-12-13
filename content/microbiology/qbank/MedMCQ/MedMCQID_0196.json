@@ -2,32 +2,34 @@
   "qid": "MedMCQID_MICROBIOLOGY_0196",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "microbiology",
   "topicId": "microbiology_high_yield",
   "topicName": "Microbiology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "EASY",
+  "difficulty": "HARD",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA"
+    "#MedMCQA",
+    "#ExceptTrap"
   ],
-  "stem": "Condition required for autoclave is?",
+  "stem": "All are medically important streptococci except -",
   "options": [
-    "121°C temperature for 20 min",
-    "121°C temperature for 15 min",
-    "100°C temperature for 60 min",
-    "100°C temperature for 90 min"
+    "Strep. pyogenes",
+    "Strep. agalactiae",
+    "Strep. equisimilis",
+    "Strep. salivarius"
   ],
-  "correctOptionIndex": 1,
+  "correctOptionIndex": 3,
   "peerDistribution": [],
-  "explanationSummary": "Autoclave: Recommended condition- 121–124°C temperature for 15 min at 1.1 bar pressure Alternate: 134–138°C temperature for 3 min at 2.2 bar pressure Hot air oven: 160°C temperature for 120 min or 180°C temperature for 30 min",
+  "explanationSummary": "STREPTOCOCCI Streptococci are gram-positive, nonmotile, non-spore-forming, catalase & oxidase negative medically important bacteria. Many organisms of streptococcus genus cause human diseases.",
   "distractorExclusions": [],
   "pearl": {
     "title": "Microbiology High-Yield",
     "keyPoints": [
-      "Key answer: 121°C temperature for 15 min"
+      "STREPTOCOCCI Streptococci are gram-positive, nonmotile, non-spore-forming, catalase & oxidase negative medically important bacteria.",
+      "Many organisms of streptococcus genus cause human diseases."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,39 @@
+{
+  "qid": "MedMCQID_ANESTHESIA_1049",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anesthesia",
+  "topicId": "anesthesia_machine",
+  "topicName": "Anesthesia Machine",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA",
+    "#ExceptTrap"
+  ],
+  "stem": "All are pas of low pressure system except:-",
+  "options": [
+    "Flow meters",
+    "Hypoxia prevention safety device",
+    "Vaporiser",
+    "Pipeline system"
+  ],
+  "correctOptionIndex": 3,
+  "peerDistribution": [],
+  "explanationSummary": "Pipeline system comes under intermediate pressure system. Normal hospital pipeline supply pressure of all gases is at50-55 psig(USA). In India, it is 60 psig. Intermediate pressure system It includes the components of the machine which receive gases at reduced pressures usually 37-55 PSIG. This in older machines includes the O2 failure alarms and O2flush and in modern machines also include O2pressure fail safe systems, pipeline inlet connections, pipeline pressure gauges and ventilator power outlets. Low pressure system includes flowmeter assembly, vapouriser, hypoxia guard and common gas oulet.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Anesthesia Machine",
+    "keyPoints": [
+      "Pipeline system comes under intermediate pressure system.",
+      "Normal hospital pipeline supply pressure of all gases is at50-55 psig(USA).",
+      "Intermediate pressure system It includes the components of the machine which receive gases at reduced pressures usually 37-55 PSIG."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

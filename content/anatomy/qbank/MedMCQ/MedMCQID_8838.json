@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_ANATOMY_8838",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "anatomy",
+  "topicId": "thorax",
+  "topicName": "Thorax",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A 3-month-old infant is diagnosed with a membranous ventricular septal defect. A cardiac operation is performed, and the septal defect is patched inferior to the noncoronary cusp of the aorta. Two days postoperatively the infant develops severe arrhythmias affecting both ventricles. Which part of the conduction tissue was most likely injured during the procedure?",
+  "options": [
+    "Right bundle branch",
+    "Left bundle branch",
+    "Bundle of His",
+    "Posterior internodal pathway"
+  ],
+  "correctOptionIndex": 2,
+  "peerDistribution": [],
+  "explanationSummary": "The bundle of His is a collection of specialized cardiac muscle cells that carry electrical activity to the right and left bundle branches. Because both ventricles are affected, this is the logical site of injury, for this bundle leads to the bundle branches supplying both ventricles. An injury either to the right or left bundle branch would affect only one ventricle. Terminal Purkinje fibers transmit the electrical activity to the greater sections of the ventricles, yet dysfunction in the terminal part of the conduction system would affect only a small section of one ventricle, not both. The atrioventricular node is a group of specialized cardiac muscle cells that serve to decrease the rate of conduction to the ventricles and is located in the region deep to the septal wall of the right atrium.",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Thorax",
+    "keyPoints": [
+      "The bundle of His is a collection of specialized cardiac muscle cells that carry electrical activity to the right and left bundle branches.",
+      "Because both ventricles are affected, this is the logical site of injury, for this bundle leads to the bundle branches supplying both ventricles.",
+      "An injury either to the right or left bundle branch would affect only one ventricle."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}

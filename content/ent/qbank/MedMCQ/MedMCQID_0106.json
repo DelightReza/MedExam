@@ -2,37 +2,36 @@
   "qid": "MedMCQID_ENT_0106",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "ent",
-  "topicId": "pharynx",
-  "topicName": "Pharynx",
+  "topicId": "ent_high_yield",
+  "topicName": "Ent High-Yield",
   "repeatTags": [],
-  "format": "ONE_LINER",
+  "format": "CLINICAL_VIGNETTE",
   "difficulty": "EASY",
   "highYieldTags": [
     "#QBank",
     "#MedMCQA"
   ],
-  "stem": "In Adenoids hyperophy, treatment is",
+  "stem": "A patient of CSOM has choleastatoma and presents with vertigo. Treatment of choice would be -",
   "options": [
-    "Nasal decongestants",
-    "Antibiotics",
-    "blockers",
-    "B2-agonists"
+    "Antibiotics and labyrinthine sedative",
+    "Myringoplasty",
+    "Immediate mastoid exploration",
+    "Labyrinthectomy"
   ],
-  "correctOptionIndex": 0,
+  "correctOptionIndex": 2,
   "peerDistribution": [],
-  "explanationSummary": "When symptoms are not marked, breathing exercises, decongestant nasal drops, and antihistaminics. When symptoms are marked adenoidectomy is done. (Ref: Diseases of Ear, Nose and Throat, PL Dhingra; 7th edition, pg no. 276)",
+  "explanationSummary": "The patient is presenting with CSOM and vertigo which means cholesteatoma has led to fistula formation involving semicircular canals which in turn has caused vertigo. So the management is immediate mastoid exploration to remove the cholesteatoma.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Pharynx",
+    "title": "Ent High-Yield",
     "keyPoints": [
-      "When symptoms are not marked, breathing exercises, decongestant nasal drops, and antihistaminics.",
-      "When symptoms are marked adenoidectomy is done.",
-      "(Ref: Diseases of Ear, Nose and Throat, PL Dhingra; 7th edition, pg no."
+      "The patient is presenting with CSOM and vertigo which means cholesteatoma has led to fistula formation involving semicircular canals which in turn has caused vertigo.",
+      "So the management is immediate mastoid exploration to remove the cholesteatoma."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
   "license": "Apache-2.0",
-  "avgTimeSec": 32
+  "avgTimeSec": 45
 }

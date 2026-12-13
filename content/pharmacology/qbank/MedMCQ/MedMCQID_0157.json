@@ -2,33 +2,32 @@
   "qid": "MedMCQID_PHARMACOLOGY_0157",
   "sourceType": "QBANK",
   "exam": "NEET_PG",
-  "year": 2022,
+  "year": 0,
   "subjectId": "pharmacology",
-  "topicId": "chemotherapy",
-  "topicName": "Chemotherapy",
+  "topicId": "pharmacology_high_yield",
+  "topicName": "Pharmacology High-Yield",
   "repeatTags": [],
   "format": "ONE_LINER",
-  "difficulty": "HARD",
+  "difficulty": "MEDIUM",
   "highYieldTags": [
     "#QBank",
-    "#MedMCQA",
-    "#ExceptTrap"
+    "#MedMCQA"
   ],
-  "stem": "Elaboration of inactivating enzymes are the impoant mechanism of drug resistance among all of these antibiotics except",
+  "stem": "Which of the following about phenytoin is true ?",
   "options": [
-    "Quinolone",
-    "Pencillin",
-    "Chloramphenicol",
-    "Aminoglycoside"
+    "It follows zero order kinetics",
+    "Not an hepatic enzyme inducer",
+    "It is excreted unchanged in urine",
+    "It is not teratogenic"
   ],
   "correctOptionIndex": 0,
   "peerDistribution": [],
-  "explanationSummary": "Refer KDT 6/e p688 Resistance to fluoroquinolone is mediated by mutation in DNA gyrase",
+  "explanationSummary": "It follows zero order kinetics Phenytoin is metabolized in liver by hydroxylation and glucuranide conjugation (option 'c' is incorrect) o This drug follows saturation kinetics (kinetics changes from first order to zero order within therapeutic concentrations) Phenytoin is an enzyme inducer and induces the metabolism of many drugs. Phenytoin is a known teratogenic and produces fetal hydantoin syndrome.",
   "distractorExclusions": [],
   "pearl": {
-    "title": "Chemotherapy",
+    "title": "Pharmacology High-Yield",
     "keyPoints": [
-      "Refer KDT 6/e p688 Resistance to fluoroquinolone is mediated by mutation in DNA gyrase"
+      "Phenytoin is a known teratogenic and produces fetal hydantoin syndrome."
     ]
   },
   "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",

@@ -1,0 +1,36 @@
+{
+  "qid": "MedMCQID_PSM_2583",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "normal_distribution_skewed_distributions",
+  "topicName": "Normal Distribution, Skewed Distributions",
+  "repeatTags": [],
+  "format": "ONE_LINER",
+  "difficulty": "MEDIUM",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "The mean of the 25 plasma volumes is 12.5 litres. Standard detion is 0.25. Calculate Variance:-",
+  "options": [
+    "0.0625",
+    "0.625",
+    "6.25",
+    "625"
+  ],
+  "correctOptionIndex": 0,
+  "peerDistribution": [],
+  "explanationSummary": "- Standard detion = square root of variance Variance = (S.D X S.D) - Given SD = 0.25 - Thus, Variance = 0.25 x 0.25 = 0.0625",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Normal Distribution, Skewed Distributions",
+    "keyPoints": [
+      "- Standard detion = square root of variance Variance = (S.D X S.D) - Given SD = 0.25 - Thus, Variance = 0.25 x 0.25 = 0.0625"
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 32
+}

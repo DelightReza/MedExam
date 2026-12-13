@@ -1,0 +1,38 @@
+{
+  "qid": "MedMCQID_PSM_1886",
+  "sourceType": "QBANK",
+  "exam": "NEET_PG",
+  "year": 0,
+  "subjectId": "psm",
+  "topicId": "psm_high_yield",
+  "topicName": "Psm High-Yield",
+  "repeatTags": [],
+  "format": "CLINICAL_VIGNETTE",
+  "difficulty": "HARD",
+  "highYieldTags": [
+    "#QBank",
+    "#MedMCQA"
+  ],
+  "stem": "A chest physician observed that the distribution of forced expiratory volume (FEV) in 300 smokers had a median value of 2.5 litres with the first and third quailes being 1.5 and 4.5 litres respectively. Based on this data now many persons in the sample are expected to have a FEV between 1.5 and 4.5 litres?",
+  "options": [
+    "75",
+    "150",
+    "225",
+    "300"
+  ],
+  "correctOptionIndex": 1,
+  "peerDistribution": [],
+  "explanationSummary": "150 Quaile The quailes are the four ranges defined by the three value discussed. o A quaile is any of the three values which divide the soed data set into four equal pas, so that each pa represents one fouh of the sample. From above mentioned lines it is very difficult to understand that what the quaile is. I am trying to explain in very simple language : ? o A quaile divides the data into four equal pas. o That means the data will have four equal pas i.e., 25 percent each. o So, the number of intercepts required will be 3, i.e., Q1, Q2, Q3. Q 1 is first (lowest) quale Q2 is second quaile Q3 is third (highest quaile) From above figure it is clear that : - i) Zero - Q I will cover 25% value ii) Zero - Q2 will cover 50 % value iii) Zero - Q3 will cover 75% value .",
+  "distractorExclusions": [],
+  "pearl": {
+    "title": "Psm High-Yield",
+    "keyPoints": [
+      "150 Quaile The quailes are the four ranges defined by the three value discussed.",
+      "o A quaile is any of the three values which divide the soed data set into four equal pas, so that each pa represents one fouh of the sample.",
+      "From above mentioned lines it is very difficult to understand that what the quaile is."
+    ]
+  },
+  "referenceCitation": "MedMCQA Open Medical Dataset (Apache-2.0)",
+  "license": "Apache-2.0",
+  "avgTimeSec": 45
+}
