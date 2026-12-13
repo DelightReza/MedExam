@@ -4,6 +4,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -24,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import com.medexam.app.domain.ExamType
 import com.medexam.app.domain.MistakeReason
 import com.medexam.app.domain.QuestionFormat
+import com.medexam.app.domain.buildSubjectTopicStats
 import com.medexam.app.ui.components.formatScoreNumber
 import com.medexam.app.ui.theme.LocalMedExamColors
 import com.medexam.app.ui.viewmodel.MedExamUiState
@@ -559,30 +561,48 @@ fun AnalyticsScreen(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
-                stat.subject.topics.forEach { topic ->
-                    val topicQs = uiState.questions.filter { it.subjectId == stat.subject.id && it.topicId == topic.id }
-                    val topicAttempts = topicQs.mapNotNull { uiState.attemptsByQuestionId[it.id] }
-                    val topicCorrect = topicAttempts.count { it.isCorrect }
-                    val topicRatio = if (topicAttempts.isNotEmpty()) {
-                        (topicCorrect.toFloat() / topicAttempts.size).coerceIn(0f, 1f)
-                    } else 0f
-                    val topicSummary = if (topicAttempts.isEmpty()) {
-                        "Not attempted"
-                    } else {
-                        "${(topicRatio * 100).roundToInt()}% (${topicAttempts.size}/${topicQs.size})"
-                    }
-                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                            Text(topic.name, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
-                            Text(topicSummary, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                val dynamicTopics = remember(stat.subject.id, uiState.questions, uiState.attemptsByQuestionId) {
+                    buildSubjectTopicStats(
+                        subjectQuestions = uiState.questions.filter { it.subjectId == stat.subject.id },
+                        attemptsByQuestionId = uiState.attemptsByQuestionId
+                    )
+                }
+                LazyColumn(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(max = 360.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    items(dynamicTopics, key = { it.topicId }) { topic ->
+                        val topicRatio = if (topic.solvedCount > 0) {
+                            (topic.accuracyPercent / 100f).coerceIn(0f, 1f)
+                        } else 0f
+                        val topicSummary = if (topic.solvedCount == 0) {
+                            "0/${topic.totalQuestions} solved"
+                        } else {
+                            "${topic.accuracyPercent}% (${topic.solvedCount}/${topic.totalQuestions})"
                         }
-                        LinearProgressIndicator(
-                            progress = { topicRatio },
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(6.dp)
-                                .clip(CircleShape)
-                        )
+                        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                Text(
+                                    text = topic.name,
+                                    style = MaterialTheme.typography.titleSmall,
+                                    modifier = Modifier.weight(1f)
+                                )
+                                Text(
+                                    text = topicSummary,
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            LinearProgressIndicator(
+                                progress = { topicRatio },
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(6.dp)
+                                    .clip(CircleShape)
+                            )
+                        }
                     }
                 }
                 Spacer(Modifier.height(12.dp))

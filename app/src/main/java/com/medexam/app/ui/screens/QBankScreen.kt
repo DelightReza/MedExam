@@ -1,6 +1,6 @@
 package com.medexam.app.ui.screens
 
-import androidx.compose.animation.AnimatedVisibility
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -22,15 +22,21 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.medexam.app.data.local.QuestionAttemptEntity
 import com.medexam.app.data.seed.MedicalSubjectsData
 import com.medexam.app.domain.ExamType
 import com.medexam.app.domain.MedicalSubject
+import com.medexam.app.domain.Question
 import com.medexam.app.domain.SubjectCategory
-import com.medexam.app.domain.TopicInfo
+import com.medexam.app.domain.SubjectTopicStat
+import com.medexam.app.domain.buildSubjectTopicStats
+import com.medexam.app.domain.formatTopicDisplayName
+import com.medexam.app.domain.isMedMcqQuestion
 import com.medexam.app.ui.components.subjectIconFor
 import com.medexam.app.ui.theme.LocalMedExamColors
 import com.medexam.app.ui.viewmodel.MedExamUiState
 import com.medexam.app.ui.viewmodel.SubjectProgressStat
+import java.util.Locale
 import kotlin.math.roundToInt
 
 private enum class QBankQuickFilter(
@@ -39,11 +45,18 @@ private enum class QBankQuickFilter(
     val sourceTag: String? = null
 ) {
     ALL("All"),
+    MEDMCQ("MedMCQ", sourceTag = "#MedMCQA"),
     FMGE("FMGE", examFilter = ExamType.FMGE),
     INI_CET("INI-CET", examFilter = ExamType.INI_CET),
     NEET_PG("NEET PG", examFilter = ExamType.NEET_PG),
     PYQS("PYQs", sourceTag = "#PYQ"),
     QBANK("QBank", sourceTag = "#QBank")
+}
+
+private enum class TopicSourceFilter(val label: String) {
+    ALL("All Topics"),
+    MEDMCQ("MedMCQ"),
+    CURATED("Curated PYQs")
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -55,24 +68,48 @@ fun QBankScreen(
     onSelectSubject: (String) -> Unit,
     onClearSelectedSubject: () -> Unit,
     onOpenGlobalFilter: () -> Unit,
-    onSolveSubject: (MedicalSubject, String?, ExamType?, String?) -> Unit
+    onSolveSubject: (MedicalSubject, String?, String?, ExamType?, String?) -> Unit
 ) {
     var selectedCategory by remember { mutableStateOf(SubjectCategory.ALL) }
     var selectedQuickFilter by remember { mutableStateOf(QBankQuickFilter.ALL) }
     var searchQuery by remember { mutableStateOf("") }
 
-    val quickFilteredStats = remember(uiState.questions, uiState.attemptsByQuestionId, uiState.subjectStats, selectedQuickFilter) {
+    val quickFilteredQuestions = remember(uiState.questions, selectedQuickFilter) {
         if (selectedQuickFilter == QBankQuickFilter.ALL) {
-            uiState.subjectStats
+            uiState.questions
         } else {
-            val matchingQs = uiState.questions.filter { q ->
+            uiState.questions.filter { q ->
                 val examOk = selectedQuickFilter.examFilter == null || q.exam == selectedQuickFilter.examFilter
                 val tagOk = selectedQuickFilter.sourceTag == null ||
+                    (selectedQuickFilter == QBankQuickFilter.MEDMCQ && q.isMedMcqQuestion()) ||
                     q.highYieldTags.any { it.equals(selectedQuickFilter.sourceTag, ignoreCase = true) }
                 examOk && tagOk
             }
+        }
+    }
+
+    val questionsBySubjectId = remember(quickFilteredQuestions) {
+        quickFilteredQuestions.groupBy { it.subjectId }
+    }
+
+    val topicCountBySubjectId = remember(questionsBySubjectId) {
+        questionsBySubjectId.mapValues { (_, qs) ->
+            qs.map { it.topicId.trim().lowercase(Locale.US).ifBlank { "general" } }.distinct().size
+        }
+    }
+
+    val topicSearchIndexBySubjectId = remember(questionsBySubjectId) {
+        questionsBySubjectId.mapValues { (_, qs) ->
+            qs.map { formatTopicDisplayName(it.topicName, it.topicId) }.distinct()
+        }
+    }
+
+    val quickFilteredStats = remember(quickFilteredQuestions, questionsBySubjectId, uiState.attemptsByQuestionId, uiState.subjectStats, selectedQuickFilter) {
+        if (selectedQuickFilter == QBankQuickFilter.ALL) {
+            uiState.subjectStats
+        } else {
             MedicalSubjectsData.allSubjects.map { subject ->
-                val subjectQs = matchingQs.filter { it.subjectId == subject.id }
+                val subjectQs = questionsBySubjectId[subject.id].orEmpty()
                 val solved = subjectQs.count { uiState.attemptsByQuestionId.containsKey(it.id) }
                 val correct = subjectQs.count { uiState.attemptsByQuestionId[it.id]?.isCorrect == true }
                 val accuracy = if (solved > 0) ((correct * 100.0) / solved).roundToInt() else 0
@@ -87,12 +124,15 @@ fun QBankScreen(
         }
     }
 
-    val filteredStats = remember(quickFilteredStats, selectedCategory, searchQuery) {
+    val filteredStats = remember(quickFilteredStats, topicSearchIndexBySubjectId, selectedCategory, searchQuery) {
+        val trimmedQuery = searchQuery.trim()
         quickFilteredStats.filter { stat ->
             val catMatch = selectedCategory == SubjectCategory.ALL || stat.subject.category == selectedCategory
-            val queryMatch = searchQuery.isBlank() ||
-                stat.subject.name.contains(searchQuery.trim(), ignoreCase = true) ||
-                stat.subject.topics.any { it.name.contains(searchQuery.trim(), ignoreCase = true) }
+            val queryMatch = trimmedQuery.isBlank() ||
+                stat.subject.name.contains(trimmedQuery, ignoreCase = true) ||
+                topicSearchIndexBySubjectId[stat.subject.id].orEmpty().any {
+                    it.contains(trimmedQuery, ignoreCase = true)
+                }
             catMatch && queryMatch
         }
     }
@@ -108,6 +148,7 @@ fun QBankScreen(
             Box(modifier = Modifier.weight(0.46f)) {
                 QBankSubjectListPane(
                     stats = filteredStats,
+                    topicCountBySubjectId = topicCountBySubjectId,
                     selectedCategory = selectedCategory,
                     onSelectCategory = { selectedCategory = it },
                     selectedQuickFilter = selectedQuickFilter,
@@ -125,22 +166,26 @@ fun QBankScreen(
                 if (activeSubjectStat != null) {
                     SubjectDetailDrillDownScreen(
                         stat = activeSubjectStat,
+                        subjectQuestions = questionsBySubjectId[activeSubjectStat.subject.id].orEmpty(),
+                        attemptsByQuestionId = uiState.attemptsByQuestionId,
                         showBackButton = false,
                         onBack = onClearSelectedSubject,
-                        onSolveAll = {
+                        onSolveAll = { sourceOverride ->
                             onSolveSubject(
                                 activeSubjectStat.subject,
                                 null,
+                                null,
                                 selectedQuickFilter.examFilter,
-                                selectedQuickFilter.sourceTag
+                                sourceOverride ?: selectedQuickFilter.sourceTag
                             )
                         },
-                        onSolveTopic = { topicId ->
+                        onSolveTopic = { topicId, topicName, sourceOverride ->
                             onSolveSubject(
                                 activeSubjectStat.subject,
                                 topicId,
+                                topicName,
                                 selectedQuickFilter.examFilter,
-                                selectedQuickFilter.sourceTag
+                                sourceOverride ?: selectedQuickFilter.sourceTag
                             )
                         }
                     )
@@ -151,28 +196,33 @@ fun QBankScreen(
         if (selectedSubjectId != null && activeSubjectStat != null) {
             SubjectDetailDrillDownScreen(
                 stat = activeSubjectStat,
+                subjectQuestions = questionsBySubjectId[activeSubjectStat.subject.id].orEmpty(),
+                attemptsByQuestionId = uiState.attemptsByQuestionId,
                 showBackButton = true,
                 onBack = onClearSelectedSubject,
-                onSolveAll = {
+                onSolveAll = { sourceOverride ->
                     onSolveSubject(
                         activeSubjectStat.subject,
                         null,
+                        null,
                         selectedQuickFilter.examFilter,
-                        selectedQuickFilter.sourceTag
+                        sourceOverride ?: selectedQuickFilter.sourceTag
                     )
                 },
-                onSolveTopic = { topicId ->
+                onSolveTopic = { topicId, topicName, sourceOverride ->
                     onSolveSubject(
                         activeSubjectStat.subject,
                         topicId,
+                        topicName,
                         selectedQuickFilter.examFilter,
-                        selectedQuickFilter.sourceTag
+                        sourceOverride ?: selectedQuickFilter.sourceTag
                     )
                 }
             )
         } else {
             QBankSubjectListPane(
                 stats = filteredStats,
+                topicCountBySubjectId = topicCountBySubjectId,
                 selectedCategory = selectedCategory,
                 onSelectCategory = { selectedCategory = it },
                 selectedQuickFilter = selectedQuickFilter,
@@ -192,6 +242,7 @@ fun QBankScreen(
 @Composable
 private fun QBankSubjectListPane(
     stats: List<SubjectProgressStat>,
+    topicCountBySubjectId: Map<String, Int>,
     selectedCategory: SubjectCategory,
     onSelectCategory: (SubjectCategory) -> Unit,
     selectedQuickFilter: QBankQuickFilter,
@@ -292,7 +343,7 @@ private fun QBankSubjectListPane(
                 }
             }
 
-            // Quick Exam & Source Filter Chips: All | FMGE | INI-CET | NEET PG | PYQs | QBank
+            // Quick Exam & Source Filter Chips: All | MedMCQ | FMGE | INI-CET | NEET PG | PYQs | QBank
             item {
                 LazyRow(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -320,8 +371,10 @@ private fun QBankSubjectListPane(
 
             // 19 Subject Cards
             items(stats, key = { it.subject.id }) { stat ->
+                val liveTopicCount = topicCountBySubjectId[stat.subject.id] ?: 0
                 SubjectListCard(
                     stat = stat,
+                    topicCount = liveTopicCount,
                     isSelected = stat.subject.id == selectedSubjectId,
                     onClick = { onSubjectClick(stat.subject) }
                 )
@@ -333,6 +386,7 @@ private fun QBankSubjectListPane(
 @Composable
 private fun SubjectListCard(
     stat: SubjectProgressStat,
+    topicCount: Int,
     isSelected: Boolean,
     onClick: () -> Unit
 ) {
@@ -408,8 +462,9 @@ private fun SubjectListCard(
                         )
                     }
                 }
+                val topicLabel = if (topicCount == 1) "1 topic" else "$topicCount topics"
                 Text(
-                    text = "${stat.solvedCount} / ${stat.totalQuestions} solved · ${stat.subject.topics.size} topics",
+                    text = "${stat.solvedCount} / ${stat.totalQuestions} solved · $topicLabel",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
@@ -443,15 +498,53 @@ private fun SubjectListCard(
 @Composable
 fun SubjectDetailDrillDownScreen(
     stat: SubjectProgressStat,
+    subjectQuestions: List<Question>,
+    attemptsByQuestionId: Map<String, QuestionAttemptEntity>,
     showBackButton: Boolean,
     onBack: () -> Unit,
-    onSolveAll: () -> Unit,
-    onSolveTopic: (String) -> Unit
+    onSolveAll: (sourceOverride: String?) -> Unit,
+    onSolveTopic: (topicId: String, topicName: String, sourceOverride: String?) -> Unit
 ) {
-    val completion = (stat.solvedCount.toFloat() / stat.totalQuestions.coerceAtLeast(1)).coerceIn(0f, 1f)
-    var expandedTopicIds by remember(stat.subject.id) {
-        mutableStateOf(setOf(stat.subject.topics.firstOrNull()?.id.orEmpty()))
+    BackHandler(enabled = showBackButton) {
+        onBack()
     }
+
+    var topicSearchQuery by remember(stat.subject.id) { mutableStateOf("") }
+    var selectedSourceFilter by remember(stat.subject.id) { mutableStateOf(TopicSourceFilter.ALL) }
+
+    val allTopicStats = remember(subjectQuestions, attemptsByQuestionId) {
+        buildSubjectTopicStats(
+            subjectQuestions = subjectQuestions,
+            attemptsByQuestionId = attemptsByQuestionId
+        )
+    }
+
+    val medMcqQuestionCount = remember(subjectQuestions) {
+        subjectQuestions.count { it.isMedMcqQuestion() }
+    }
+    val hasCuratedTopics = remember(allTopicStats) { allTopicStats.any { it.isCurated } }
+    val hasMedMcqTopics = remember(allTopicStats) { allTopicStats.any { it.medMcqCount > 0 } }
+
+    val visibleTopics = remember(allTopicStats, selectedSourceFilter, topicSearchQuery) {
+        val q = topicSearchQuery.trim()
+        allTopicStats.filter { topic ->
+            val sourceOk = when (selectedSourceFilter) {
+                TopicSourceFilter.ALL -> true
+                TopicSourceFilter.MEDMCQ -> topic.medMcqCount > 0
+                TopicSourceFilter.CURATED -> topic.isCurated
+            }
+            val queryOk = q.isBlank() || topic.name.contains(q, ignoreCase = true)
+            sourceOk && queryOk
+        }
+    }
+
+    val activeSourceOverride = when (selectedSourceFilter) {
+        TopicSourceFilter.MEDMCQ -> "#MedMCQA"
+        TopicSourceFilter.CURATED -> "#CURATED"
+        TopicSourceFilter.ALL -> null
+    }
+
+    val completion = (stat.solvedCount.toFloat() / stat.totalQuestions.coerceAtLeast(1)).coerceIn(0f, 1f)
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.surface,
@@ -476,7 +569,7 @@ fun SubjectDetailDrillDownScreen(
                 },
                 actions = {
                     FilledTonalButton(
-                        onClick = onSolveAll,
+                        onClick = { onSolveAll(activeSourceOverride) },
                         modifier = Modifier
                             .padding(end = 12.dp)
                             .testTag("subject_solve_all_button")
@@ -494,10 +587,10 @@ fun SubjectDetailDrillDownScreen(
                 .fillMaxSize()
                 .padding(innerPadding),
             contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             // Overall completion ring summary card
-            item {
+            item(key = "subject_summary") {
                 Card(
                     shape = RoundedCornerShape(20.dp),
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh)
@@ -523,16 +616,17 @@ fun SubjectDetailDrillDownScreen(
                         }
                         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Text(
-                                text = "${stat.subject.category.label} Subject",
+                                text = "${stat.subject.category.label} Subject · ${allTopicStats.size} Topics",
                                 style = MaterialTheme.typography.labelMedium,
                                 color = MaterialTheme.colorScheme.primary
                             )
                             Text(
-                                text = "${stat.solvedCount} of ${stat.totalQuestions} PYQs solved",
+                                text = "${stat.solvedCount} of ${stat.totalQuestions} questions solved",
                                 style = MaterialTheme.typography.titleMedium
                             )
+                            val medMcqMeta = if (medMcqQuestionCount > 0) " · $medMcqQuestionCount MedMCQ" else ""
                             Text(
-                                text = "Current accuracy: ${stat.accuracyPercent}%",
+                                text = "Accuracy: ${stat.accuracyPercent}%$medMcqMeta",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
@@ -541,48 +635,177 @@ fun SubjectDetailDrillDownScreen(
                 }
             }
 
-            // Expandable Topic Accordion Cards
-            items(stat.subject.topics, key = { it.id }) { topic ->
-                val isExpanded = topic.id in expandedTopicIds
-                TopicAccordionCard(
-                    topic = topic,
-                    expanded = isExpanded,
-                    onToggleExpand = {
-                        expandedTopicIds = if (isExpanded) expandedTopicIds - topic.id else expandedTopicIds + topic.id
-                    },
-                    onPlayTopic = { onSolveTopic(topic.id) }
-                )
+            // Topic source filter chips when both MedMCQ and Curated topics are present
+            if (hasMedMcqTopics && hasCuratedTopics) {
+                item(key = "topic_source_filters") {
+                    LazyRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        items(TopicSourceFilter.entries, key = { it.name }) { filter ->
+                            val count = when (filter) {
+                                TopicSourceFilter.ALL -> allTopicStats.size
+                                TopicSourceFilter.MEDMCQ -> allTopicStats.count { it.medMcqCount > 0 }
+                                TopicSourceFilter.CURATED -> allTopicStats.count { it.isCurated }
+                            }
+                            FilterChip(
+                                selected = selectedSourceFilter == filter,
+                                onClick = { selectedSourceFilter = filter },
+                                label = { Text("${filter.label} ($count)") },
+                                leadingIcon = if (selectedSourceFilter == filter) {
+                                    {
+                                        Icon(
+                                            imageVector = Icons.Rounded.Check,
+                                            contentDescription = null,
+                                            modifier = Modifier.size(16.dp)
+                                        )
+                                    }
+                                } else null,
+                                modifier = Modifier.testTag("topic_source_${filter.name.lowercase()}")
+                            )
+                        }
+                    }
+                }
+            }
+
+            // Topic search bar for subjects with many topics
+            if (allTopicStats.size > 6) {
+                item(key = "topic_search") {
+                    OutlinedTextField(
+                        value = topicSearchQuery,
+                        onValueChange = { topicSearchQuery = it },
+                        placeholder = { Text("Search ${allTopicStats.size} topics in ${stat.subject.shortName}...") },
+                        leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
+                        trailingIcon = {
+                            if (topicSearchQuery.isNotEmpty()) {
+                                IconButton(onClick = { topicSearchQuery = "" }) {
+                                    Icon(Icons.Rounded.Close, contentDescription = "Clear topic search")
+                                }
+                            }
+                        },
+                        singleLine = true,
+                        shape = CircleShape,
+                        colors = OutlinedTextFieldDefaults.colors(
+                            focusedContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                            unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                            unfocusedBorderColor = MaterialTheme.colorScheme.surfaceContainerHigh
+                        ),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("subject_topic_search_input")
+                    )
+                }
+            }
+
+            if (visibleTopics.isEmpty()) {
+                item(key = "topics_empty") {
+                    Card(
+                        shape = RoundedCornerShape(16.dp),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(20.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            val isEmptyBank = allTopicStats.isEmpty()
+                            Icon(
+                                imageVector = if (isEmptyBank) Icons.Rounded.CloudDownload else Icons.Rounded.SearchOff,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.size(32.dp)
+                            )
+                            Text(
+                                text = if (isEmptyBank) "No topics loaded yet" else "No matching topics",
+                                style = MaterialTheme.typography.titleSmall
+                            )
+                            Text(
+                                text = if (isEmptyBank) {
+                                    "Topics appear automatically once the question bank finishes syncing."
+                                } else {
+                                    "Try another keyword or switch the topic filter."
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                }
+            } else {
+                // Dynamic Topic Cards derived directly from fetched question JSONs
+                items(visibleTopics, key = { it.topicId }) { topic ->
+                    TopicCard(
+                        topic = topic,
+                        onPlayTopic = { onSolveTopic(topic.topicId, topic.name, activeSourceOverride) }
+                    )
+                }
             }
         }
     }
 }
 
 @Composable
-private fun TopicAccordionCard(
-    topic: TopicInfo,
-    expanded: Boolean,
-    onToggleExpand: () -> Unit,
+private fun TopicCard(
+    topic: SubjectTopicStat,
     onPlayTopic: () -> Unit
 ) {
+    val semantic = LocalMedExamColors.current
+    val progress = (topic.solvedCount.toFloat() / topic.totalQuestions.coerceAtLeast(1)).coerceIn(0f, 1f)
+
     Card(
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("topic_card_${topic.topicId}")
     ) {
-        Column(modifier = Modifier.fillMaxWidth()) {
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable(onClick = onToggleExpand)
-                    .padding(horizontal = 16.dp, vertical = 14.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
-            ) {
-                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text(
-                        text = topic.name,
-                        style = MaterialTheme.typography.titleMedium
-                    )
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onPlayTopic)
+                .padding(horizontal = 16.dp, vertical = 14.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(
+                    text = topic.name,
+                    style = MaterialTheme.typography.titleMedium,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = MaterialTheme.colorScheme.primaryContainer
+                    ) {
+                        Text(
+                            text = "${topic.totalQuestions} Qs",
+                            style = MaterialTheme.typography.labelSmall,
+                            fontWeight = FontWeight.SemiBold,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer,
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                        )
+                    }
+                    if (topic.medMcqCount > 0) {
+                        Surface(
+                            shape = RoundedCornerShape(8.dp),
+                            color = MaterialTheme.colorScheme.tertiaryContainer
+                        ) {
+                            Text(
+                                text = "MedMCQ",
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.Medium,
+                                color = MaterialTheme.colorScheme.onTertiaryContainer,
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                            )
+                        }
+                    } else if (topic.repeatCount > 0) {
                         Surface(
                             shape = RoundedCornerShape(8.dp),
                             color = MaterialTheme.colorScheme.tertiaryContainer
@@ -594,69 +817,58 @@ private fun TopicAccordionCard(
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
                             )
                         }
-                        Text(
-                            text = "${topic.subtopics.size} subtopics",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
+                    }
+                    if (topic.solvedCount > 0) {
+                        val accBg = when {
+                            topic.accuracyPercent >= 70 -> semantic.heatmapHigh
+                            topic.accuracyPercent >= 40 -> semantic.heatmapMid
+                            else -> semantic.heatmapLow
+                        }
+                        val accFg = when {
+                            topic.accuracyPercent >= 70 -> semantic.onHeatmapHigh
+                            topic.accuracyPercent >= 40 -> semantic.onHeatmapMid
+                            else -> semantic.onHeatmapLow
+                        }
+                        Surface(shape = RoundedCornerShape(8.dp), color = accBg) {
+                            Text(
+                                text = "${topic.accuracyPercent}%",
+                                style = MaterialTheme.typography.labelSmall,
+                                fontWeight = FontWeight.SemiBold,
+                                color = accFg,
+                                modifier = Modifier.padding(horizontal = 7.dp, vertical = 3.dp)
+                            )
+                        }
                     }
                 }
 
-                FilledTonalIconButton(
-                    onClick = onPlayTopic,
-                    modifier = Modifier
-                        .size(44.dp)
-                        .testTag("play_topic_${topic.id}")
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    Icon(Icons.Rounded.PlayArrow, contentDescription = "Start solving ${topic.name}")
+                    LinearProgressIndicator(
+                        progress = { progress },
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(4.dp)
+                            .clip(CircleShape),
+                        trackColor = MaterialTheme.colorScheme.surfaceContainerHighest
+                    )
+                    Text(
+                        text = "${topic.solvedCount}/${topic.totalQuestions}",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
-
-                Icon(
-                    imageVector = if (expanded) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
-                    contentDescription = if (expanded) "Collapse subtopics" else "Expand subtopics"
-                )
             }
 
-            AnimatedVisibility(visible = expanded) {
-                Column(modifier = Modifier.fillMaxWidth()) {
-                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                    topic.subtopics.forEachIndexed { idx, sub ->
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable(onClick = onPlayTopic)
-                                .padding(horizontal = 16.dp, vertical = 12.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.SpaceBetween
-                        ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(10.dp),
-                                modifier = Modifier.weight(1f)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.SubdirectoryArrowRight,
-                                    contentDescription = null,
-                                    tint = MaterialTheme.colorScheme.primary,
-                                    modifier = Modifier.size(18.dp)
-                                )
-                                Text(sub, style = MaterialTheme.typography.bodyMedium)
-                            }
-                            Icon(
-                                imageVector = Icons.Rounded.PlayCircleOutline,
-                                contentDescription = "Solve $sub",
-                                tint = MaterialTheme.colorScheme.primary,
-                                modifier = Modifier.size(22.dp)
-                            )
-                        }
-                        if (idx < topic.subtopics.lastIndex) {
-                            HorizontalDivider(
-                                modifier = Modifier.padding(horizontal = 16.dp),
-                                color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f)
-                            )
-                        }
-                    }
-                }
+            FilledTonalIconButton(
+                onClick = onPlayTopic,
+                modifier = Modifier
+                    .size(48.dp)
+                    .testTag("play_topic_${topic.topicId}")
+            ) {
+                Icon(Icons.Rounded.PlayArrow, contentDescription = "Start solving ${topic.name}")
             }
         }
     }

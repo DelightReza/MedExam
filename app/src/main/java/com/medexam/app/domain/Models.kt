@@ -143,23 +143,13 @@ enum class SrsRating(val label: String) {
     EASY("Easy")
 }
 
-data class TopicInfo(
-    val id: String,
-    val subjectId: String,
-    val name: String,
-    val repeatCount: Int,
-    val subtopics: List<String>
-)
-
 data class MedicalSubject(
     val id: String,
     val name: String,
     val shortName: String,
     val category: SubjectCategory,
     val iconKey: String,
-    val isHighYield: Boolean,
-    val offlineSizeMb: Double,
-    val topics: List<TopicInfo>
+    val isHighYield: Boolean
 )
 
 data class MtfStatement(

@@ -249,11 +249,12 @@ fun MedExamApp(
                                     onSelectSubject = { selectedQBankSubjectId = it },
                                     onClearSelectedSubject = { selectedQBankSubjectId = null },
                                     onOpenGlobalFilter = { showGlobalFilterSheet = true },
-                                    onSolveSubject = { subject, topicId, examFilter, sourceTag ->
+                                    onSolveSubject = { subject, topicId, topicName, examFilter, sourceTag ->
                                         openSolverIfStarted(
                                             viewModel.startSubjectSession(
                                                 subject = subject,
                                                 topicId = topicId,
+                                                topicName = topicName,
                                                 examFilter = examFilter,
                                                 sourceTagFilter = sourceTag
                                             )

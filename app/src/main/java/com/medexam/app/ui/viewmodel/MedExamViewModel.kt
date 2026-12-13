@@ -598,6 +598,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     fun startSubjectSession(
         subject: MedicalSubject,
         topicId: String? = null,
+        topicName: String? = null,
         examFilter: ExamType? = null,
         sourceTagFilter: String? = null
     ): Boolean {
@@ -605,17 +606,24 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             val subjectMatch = q.subjectId == subject.id
             val examMatch = examFilter == null || q.exam == examFilter
             val sourceMatch = sourceTagFilter == null ||
+                (sourceTagFilter.equals("#MedMCQA", ignoreCase = true) && q.isMedMcqQuestion()) ||
+                (sourceTagFilter.equals("#CURATED", ignoreCase = true) && !q.isMedMcqQuestion()) ||
                 q.highYieldTags.any { it.equals(sourceTagFilter, ignoreCase = true) }
             subjectMatch && examMatch && sourceMatch
         }
         val exact = if (topicId != null) {
-            basePool.filter { it.topicId == topicId }
+            basePool.filter { it.topicId.equals(topicId, ignoreCase = true) }
         } else basePool
         val pool = exact.ifEmpty { basePool }
             .ifEmpty { uiState.value.questions.filter { it.subjectId == subject.id } }
-        val topicLabel = subject.topics.firstOrNull { it.id == topicId }?.name
+        val topicLabel = topicName?.takeIf { it.isNotBlank() }
+            ?: if (topicId != null) {
+                exact.firstOrNull()?.let { formatTopicDisplayName(it.topicName, it.topicId) }
+            } else null
         val filterSuffix = when {
             examFilter != null -> " · ${examFilter.displayName}"
+            sourceTagFilter.equals("#MedMCQA", ignoreCase = true) -> " · MedMCQ"
+            sourceTagFilter.equals("#CURATED", ignoreCase = true) -> " · Curated"
             sourceTagFilter != null -> " · ${sourceTagFilter.removePrefix("#")}"
             else -> ""
         }
