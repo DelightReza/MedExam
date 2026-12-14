@@ -10,6 +10,7 @@ import com.medexam.app.data.local.*
 import com.medexam.app.data.remote.AppReleaseInfo
 import com.medexam.app.data.remote.AppUpdateStatus
 import com.medexam.app.data.remote.AppUpdaterService
+import com.medexam.app.data.remote.RemoteQBankCatalog
 import com.medexam.app.data.seed.MedicalSubjectsData
 import com.medexam.app.domain.*
 import kotlinx.coroutines.CancellationException
@@ -67,10 +68,26 @@ data class MedExamUiState(
     val snackbarMessage: String? = null,
     val appUpdateStatus: AppUpdateStatus = AppUpdateStatus.Idle,
     val showUpdateDialog: Boolean = false,
+    val showQBankUpdateDialog: Boolean = false,
+    val remoteCatalogVersion: String = "",
+    val remoteCatalogTotal: Int = 0,
+    val subjectDownloadProgress: Map<String, SubjectDownloadProgress> = emptyMap(),
     val questionById: Map<String, Question> = emptyMap()
 ) {
     val bookmarkedQuestionIds: Set<String>
         get() = bookmarkEntries.map { it.questionId }.toSet()
+
+    val downloadedForCatalogCount: Int
+        get() = if (subjectDownloadProgress.isNotEmpty()) {
+            subjectDownloadProgress.values.sumOf { it.downloadedCount }
+        } else {
+            questions.size
+        }
+
+    val isQBankUpdateAvailable: Boolean
+        get() = syncStatus is SyncStatus.UpdateAvailable ||
+            syncStatus is SyncStatus.Paused ||
+            (remoteCatalogTotal > 0 && downloadedForCatalogCount < remoteCatalogTotal)
 
     val availableRelease: AppReleaseInfo?
         get() = when (val s = appUpdateStatus) {
@@ -98,6 +115,9 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     private val appUpdaterService = AppUpdaterService()
 
     private val _syncStatus = MutableStateFlow<SyncStatus>(SyncStatus.Idle)
+    private val _showQBankUpdateDialog = MutableStateFlow(false)
+    private val _remoteCatalogMeta = MutableStateFlow<Pair<String, Int>>("" to 0)
+    private val _subjectDownloadProgress = MutableStateFlow<Map<String, SubjectDownloadProgress>>(emptyMap())
     private val _globalFilter = MutableStateFlow(QuestionFilterState())
     private val _customConfig = MutableStateFlow(CustomModuleConfig())
     private val _activeSession = MutableStateFlow<ActiveSessionState?>(null)
@@ -109,12 +129,16 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     private var timerJob: Job? = null
     private var updateDownloadJob: Job? = null
     private var contentSyncJob: Job? = null
+    private var catalogCheckJob: Job? = null
+    private var cachedCatalog: RemoteQBankCatalog? = null
+    private var lastDownloadSubjectId: String? = null
 
     init {
         viewModelScope.launch {
             repository.ensureDefaultFoldersAndPresets()
-            // Always fetch question bank & papers from remote GitHub JSON on app start
-            syncFromGitHub(silentOnError = true)
+            // Fast metadata check on app start — pops up QBank Update / Resume dialog if needed
+            // without restarting downloads from 0!
+            checkForQBankUpdates(userInitiated = false, openPopupIfUpdate = true)
             // Silently check GitHub Releases for a newer app version and pop up if available
             checkForAppUpdate(userInitiated = false)
         }
@@ -125,14 +149,17 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val lastCompleted: ActiveSessionState?,
         val snackbarMessage: String?,
         val appUpdateStatus: AppUpdateStatus,
-        val showUpdateDialog: Boolean
+        val showUpdateDialog: Boolean,
+        val showQBankUpdateDialog: Boolean
     )
 
     private data class RemoteCacheSnapshot(
         val questions: List<Question>,
         val papers: List<PreviousYearPaper>,
         val images: List<ImageBankItem>,
-        val syncStatus: SyncStatus
+        val syncStatus: SyncStatus,
+        val remoteCatalogMeta: Pair<String, Int>,
+        val subjectDownloadProgress: Map<String, SubjectDownloadProgress>
     )
 
     private data class UserDbSnapshot(
@@ -150,9 +177,10 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         repository.cachedQuestionsFlow,
         repository.cachedPapersFlow,
         repository.cachedImageBankFlow,
-        _syncStatus
-    ) { qs, papers, imgs, status ->
-        RemoteCacheSnapshot(qs, papers, imgs, status)
+        _syncStatus,
+        combine(_remoteCatalogMeta, _subjectDownloadProgress) { meta, subjProg -> meta to subjProg }
+    ) { qs, papers, imgs, status, catalogPair ->
+        RemoteCacheSnapshot(qs, papers, imgs, status, catalogPair.first, catalogPair.second)
     }
 
     private val userDbFlow: Flow<UserDbSnapshot> = combine(
@@ -191,9 +219,11 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             _lastCompletedSession,
             _snackbarMessage,
             _appUpdateStatus,
-            _showUpdateDialog
-        ) { act, last, msg, updStatus, showUpd ->
-            UiOverlaySnapshot(act, last, msg, updStatus, showUpd)
+            combine(_showUpdateDialog, _showQBankUpdateDialog) { showAppUpd, showQBankUpd ->
+                showAppUpd to showQBankUpd
+            }
+        ) { act, last, msg, updStatus, dialogPair ->
+            UiOverlaySnapshot(act, last, msg, updStatus, dialogPair.first, dialogPair.second)
         }
     ) { cache, db, filter, customCfg, overlay ->
         val activeSession = overlay.activeSession
@@ -298,6 +328,10 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             snackbarMessage = snackMsg,
             appUpdateStatus = overlay.appUpdateStatus,
             showUpdateDialog = overlay.showUpdateDialog,
+            showQBankUpdateDialog = overlay.showQBankUpdateDialog,
+            remoteCatalogVersion = cache.remoteCatalogMeta.first,
+            remoteCatalogTotal = cache.remoteCatalogMeta.second,
+            subjectDownloadProgress = cache.subjectDownloadProgress,
             questionById = questionsById
         )
     }.stateIn(
@@ -306,51 +340,299 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         initialValue = MedExamUiState()
     )
 
-    // --- GitHub Sync & Local Cache Management ---
+    // --- Resumable GitHub QBank Catalog, Pause/Continue & Per-Subject Downloads ---
 
     fun syncFromGitHub(silentOnError: Boolean = false) {
+        checkForQBankUpdates(userInitiated = !silentOnError, openPopupIfUpdate = true)
+    }
+
+    fun openQBankUpdateDialog() {
+        _showQBankUpdateDialog.value = true
+        if (cachedCatalog == null && contentSyncJob?.isActive != true) {
+            checkForQBankUpdates(userInitiated = true, openPopupIfUpdate = true)
+        }
+    }
+
+    fun dismissQBankUpdateDialog() {
+        _showQBankUpdateDialog.value = false
+    }
+
+    fun checkForQBankUpdates(
+        userInitiated: Boolean = false,
+        openPopupIfUpdate: Boolean = true
+    ) {
         if (contentSyncJob?.isActive == true) {
-            if (!silentOnError) {
-                emitSnackbar("Already checking for question bank updates...")
+            if (userInitiated) {
+                _showQBankUpdateDialog.value = true
             }
             return
         }
-        contentSyncJob = viewModelScope.launch {
+        if (catalogCheckJob?.isActive == true) {
+            if (userInitiated) {
+                _showQBankUpdateDialog.value = true
+            }
+            return
+        }
+        catalogCheckJob = viewModelScope.launch {
             val previousStatus = _syncStatus.value
             val hasCachedQuestions = repository.cachedQuestionCount() > 0
-            if (!silentOnError || !hasCachedQuestions) {
-                _syncStatus.value = SyncStatus.Syncing(
-                    if (hasCachedQuestions) "Checking for question updates..."
-                    else "Downloading question bank from GitHub..."
-                )
+            if (userInitiated || !hasCachedQuestions) {
+                _syncStatus.value = SyncStatus.Checking("Checking for question bank updates...")
             }
-            val result = repository.syncFromGitHub { progressMessage ->
-                if (!silentOnError || !hasCachedQuestions || progressMessage.startsWith("Downloading")) {
-                    _syncStatus.value = SyncStatus.Syncing(progressMessage)
-                }
-            }
-            result.onSuccess { synced ->
-                _syncStatus.value = synced
-                if (!silentOnError) {
-                    emitSnackbar(
-                        if (synced.questionCount > 0)
-                            "Question bank ready (${synced.questionCount} questions)"
-                        else
-                            "Your question bank is up to date"
+
+            val checkResult = repository.inspectRemoteCatalog()
+            checkResult.onSuccess { check ->
+                cachedCatalog = check.catalog
+                applyCatalogSnapshot(check, activeDownloadingSubjectId = null)
+
+                if (check.isFullyUpToDate) {
+                    _syncStatus.value = SyncStatus.Synced(
+                        version = check.catalog.version,
+                        questionCount = check.downloadedTotalForVersion,
+                        label = "Up to date · v${check.catalog.version}"
                     )
+                    if (userInitiated) {
+                        emitSnackbar("Question bank is up to date (${check.downloadedTotalForVersion} questions)")
+                    }
+                } else {
+                    val localVer = uiState.value.preferences.displayLibraryVersion
+                    if (check.isPartialResume) {
+                        _syncStatus.value = SyncStatus.Paused(
+                            version = check.catalog.version,
+                            downloadedCount = check.downloadedTotalForVersion,
+                            totalCount = check.catalog.totalQuestions,
+                            activeSubjectId = null,
+                            message = "Resume download · ${check.downloadedTotalForVersion} / ${check.catalog.totalQuestions} ready"
+                        )
+                    } else {
+                        _syncStatus.value = SyncStatus.UpdateAvailable(
+                            remoteVersion = check.catalog.version,
+                            localVersion = localVer,
+                            downloadedCount = check.downloadedTotalForVersion,
+                            totalCount = check.catalog.totalQuestions
+                        )
+                    }
+                    if (openPopupIfUpdate || userInitiated) {
+                        _showQBankUpdateDialog.value = true
+                    }
                 }
             }.onFailure {
-                val message = "Unable to fetch questions right now. Check your internet connection."
-                if (silentOnError && (previousStatus is SyncStatus.Synced || hasCachedQuestions)) {
+                val message = "Unable to check question bank updates. Check your internet connection."
+                if (!userInitiated && (previousStatus is SyncStatus.Synced || hasCachedQuestions)) {
                     _syncStatus.value = previousStatus
                 } else {
                     _syncStatus.value = SyncStatus.Error(message)
                 }
-                if (!silentOnError) {
+                if (userInitiated) {
                     emitSnackbar(message)
                 }
             }
         }
+    }
+
+    fun startOrResumeQBankDownload(
+        subjectId: String? = null,
+        forceRefresh: Boolean = false
+    ) {
+        if (contentSyncJob?.isActive == true) {
+            if (lastDownloadSubjectId == subjectId && !forceRefresh) {
+                return
+            }
+            contentSyncJob?.cancel()
+        }
+        lastDownloadSubjectId = subjectId
+        contentSyncJob = viewModelScope.launch {
+            try {
+                val catalog = if (forceRefresh || cachedCatalog == null) {
+                    _syncStatus.value = SyncStatus.Checking(
+                        if (forceRefresh) "Fetching latest question index..." else "Loading question catalog..."
+                    )
+                    val fetched = repository.inspectRemoteCatalog().getOrElse {
+                        val msg = "Unable to fetch question catalog. Check your internet connection."
+                        _syncStatus.value = SyncStatus.Error(msg)
+                        emitSnackbar(msg)
+                        return@launch
+                    }
+                    cachedCatalog = fetched.catalog
+                    applyCatalogSnapshot(fetched, activeDownloadingSubjectId = subjectId)
+                    fetched.catalog
+                } else {
+                    cachedCatalog!!
+                }
+
+                val preCheck = repository.computeCatalogCheck(catalog)
+                applyCatalogSnapshot(preCheck, activeDownloadingSubjectId = subjectId)
+
+                val subjectLabel = subjectId?.let { MedicalSubjectsData.subjectById[it]?.name }
+                val initialDone = if (forceRefresh) {
+                    0
+                } else if (subjectId != null) {
+                    preCheck.downloadedBySubjectForVersion[subjectId] ?: 0
+                } else {
+                    preCheck.downloadedTotalForVersion
+                }
+                val initialTotal = if (subjectId != null) {
+                    catalog.subjectTotals[subjectId] ?: 0
+                } else {
+                    catalog.totalQuestions
+                }
+                val verb = if (forceRefresh) "Refreshing" else "Downloading"
+
+                _syncStatus.value = SyncStatus.Syncing(
+                    message = if (subjectLabel != null) {
+                        "$verb $subjectLabel ($initialDone / $initialTotal)..."
+                    } else {
+                        "$verb QBank ($initialDone / $initialTotal)..."
+                    },
+                    downloadedCount = initialDone,
+                    totalCount = initialTotal,
+                    activeSubjectId = subjectId
+                )
+
+                var lastSubjectRefreshCount = initialDone
+                val result = repository.downloadCatalogIncremental(
+                    catalog = catalog,
+                    subjectIdFilter = subjectId,
+                    forceRefresh = forceRefresh,
+                    onProgress = { done, total, currentSubj ->
+                        val activeName = (subjectId ?: currentSubj)?.let { MedicalSubjectsData.subjectById[it]?.shortName }
+                        val msg = when {
+                            subjectLabel != null -> "$verb $subjectLabel ($done / $total)..."
+                            activeName != null -> "$verb $activeName · $done / $total"
+                            else -> "$verb questions ($done / $total)..."
+                        }
+                        _syncStatus.value = SyncStatus.Syncing(
+                            message = msg,
+                            downloadedCount = done,
+                            totalCount = total,
+                            activeSubjectId = subjectId ?: currentSubj
+                        )
+                        // Refresh per-subject bars smoothly as batches flush into Room
+                        if (done - lastSubjectRefreshCount >= 30 || done >= total) {
+                            lastSubjectRefreshCount = done
+                            viewModelScope.launch {
+                                val liveCheck = repository.computeCatalogCheck(catalog)
+                                applyCatalogSnapshot(liveCheck, activeDownloadingSubjectId = subjectId ?: currentSubj)
+                            }
+                        }
+                    }
+                )
+
+                result.onSuccess { syncRes ->
+                    val postCheck = repository.computeCatalogCheck(catalog)
+                    applyCatalogSnapshot(postCheck, activeDownloadingSubjectId = null)
+
+                    if (syncRes.isFullyComplete) {
+                        lastDownloadSubjectId = null
+                        _syncStatus.value = SyncStatus.Synced(
+                            version = syncRes.version,
+                            questionCount = syncRes.downloadedTotalForVersion,
+                            label = syncRes.label
+                        )
+                        emitSnackbar(
+                            if (subjectLabel != null && forceRefresh) {
+                                "$subjectLabel refreshed with latest questions"
+                            } else {
+                                "Question bank updated (${syncRes.downloadedTotalForVersion} questions ready)"
+                            }
+                        )
+                    } else {
+                        lastDownloadSubjectId = null
+                        _syncStatus.value = SyncStatus.Paused(
+                            version = syncRes.version,
+                            downloadedCount = syncRes.downloadedTotalForVersion,
+                            totalCount = syncRes.totalCatalogCount,
+                            activeSubjectId = null,
+                            message = "${syncRes.downloadedTotalForVersion} / ${syncRes.totalCatalogCount} questions ready"
+                        )
+                        if (subjectLabel != null) {
+                            emitSnackbar(
+                                if (forceRefresh) "$subjectLabel refreshed & ready to practice"
+                                else "$subjectLabel downloaded & ready to practice"
+                            )
+                        } else {
+                            emitSnackbar("${syncRes.downloadedTotalForVersion} / ${syncRes.totalCatalogCount} questions downloaded")
+                        }
+                    }
+                }.onFailure {
+                    val postCheck = repository.computeCatalogCheck(catalog)
+                    applyCatalogSnapshot(postCheck, activeDownloadingSubjectId = null)
+                    val msg = "Download interrupted. Tap Continue to resume from ${postCheck.downloadedTotalForVersion} / ${catalog.totalQuestions}."
+                    if (postCheck.downloadedTotalForVersion > 0) {
+                        _syncStatus.value = SyncStatus.Paused(
+                            version = catalog.version,
+                            downloadedCount = postCheck.downloadedTotalForVersion,
+                            totalCount = catalog.totalQuestions,
+                            activeSubjectId = subjectId,
+                            message = "Paused · ${postCheck.downloadedTotalForVersion} / ${catalog.totalQuestions} ready"
+                        )
+                    } else {
+                        _syncStatus.value = SyncStatus.Error(msg)
+                    }
+                    emitSnackbar(msg)
+                }
+            } catch (ce: CancellationException) {
+                throw ce
+            }
+        }
+    }
+
+    fun pauseQBankDownload() {
+        val activeJob = contentSyncJob
+        contentSyncJob = null
+
+        viewModelScope.launch {
+            activeJob?.cancel()
+            activeJob?.join()
+            val catalog = cachedCatalog
+            if (catalog != null) {
+                val check = repository.computeCatalogCheck(catalog)
+                applyCatalogSnapshot(check, activeDownloadingSubjectId = null)
+                _syncStatus.value = SyncStatus.Paused(
+                    version = catalog.version,
+                    downloadedCount = check.downloadedTotalForVersion,
+                    totalCount = catalog.totalQuestions,
+                    activeSubjectId = lastDownloadSubjectId,
+                    message = "Paused · ${check.downloadedTotalForVersion} / ${catalog.totalQuestions} saved"
+                )
+                emitSnackbar("Download paused · ${check.downloadedTotalForVersion} questions ready to study")
+            } else {
+                val cached = repository.cachedQuestionCount()
+                _syncStatus.value = SyncStatus.Paused(
+                    version = uiState.value.remoteCatalogVersion.ifBlank {
+                        uiState.value.preferences.pendingSyncVersion.substringBefore('#')
+                    },
+                    downloadedCount = cached,
+                    totalCount = uiState.value.remoteCatalogTotal.coerceAtLeast(cached),
+                    activeSubjectId = lastDownloadSubjectId,
+                    message = "Download paused"
+                )
+                emitSnackbar("Download paused")
+            }
+        }
+    }
+
+    fun resumeQBankDownload() {
+        startOrResumeQBankDownload(subjectId = lastDownloadSubjectId)
+    }
+
+    private fun applyCatalogSnapshot(
+        check: MedExamRepository.CatalogSyncCheck,
+        activeDownloadingSubjectId: String?
+    ) {
+        _remoteCatalogMeta.value = check.catalog.version to check.catalog.totalQuestions
+        val map = LinkedHashMap<String, SubjectDownloadProgress>(MedicalSubjectsData.allSubjects.size)
+        for (subject in MedicalSubjectsData.allSubjects) {
+            val totalRemote = check.catalog.subjectTotals[subject.id] ?: 0
+            val done = (check.downloadedBySubjectForVersion[subject.id] ?: 0).coerceAtMost(totalRemote)
+            map[subject.id] = SubjectDownloadProgress(
+                subjectId = subject.id,
+                downloadedCount = done,
+                totalRemoteCount = totalRemote,
+                isDownloading = activeDownloadingSubjectId != null && activeDownloadingSubjectId == subject.id
+            )
+        }
+        _subjectDownloadProgress.value = map
     }
 
     // --- Filtering & Live Pool Computation ---

@@ -1,10 +1,16 @@
 package com.medexam.app.data.remote
 
+import android.util.JsonReader
+import android.util.JsonToken
 import com.medexam.app.data.local.*
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
@@ -13,23 +19,74 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.json.JSONArray
 import org.json.JSONObject
+import java.io.BufferedReader
 import java.io.IOException
+import java.io.InputStreamReader
+import java.util.Collections
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicInteger
 
-data class GitHubSyncBundle(
-    val version: String,
-    val updatedAt: String,
-    val questions: List<CachedQuestionEntity>,
-    val papers: List<CachedPaperEntity>,
-    val flashcards: List<FlashcardEntity>,
-    val images: List<CachedImageBankEntity>
-)
-
-private data class QuestionIndexPointer(
+data class QuestionIndexPointer(
+    val qid: String,
+    val subjectId: String,
     val jsonPath: String,
     val sourceType: String,
-    val packId: String
+    val packId: String,
+    val contentHash: String = ""
+)
+
+data class SubjectIndexSpec(
+    val subjectId: String,
+    val indexPath: String,
+    val totalQuestions: Int,
+    val subjectSha: String
+)
+
+data class ExamIndexSpec(
+    val exam: String,
+    val slug: String,
+    val indexPath: String,
+    val totalQuestions: Int,
+    val examSha: String
+)
+
+data class RemoteQBankCatalog(
+    val owner: String,
+    val repo: String,
+    val branch: String,
+    val rawBase: String,
+    val version: String,
+    val updatedAt: String,
+    val pointers: List<QuestionIndexPointer>,
+    val subjectSpecs: Map<String, SubjectIndexSpec> = emptyMap(),
+    val examSpecs: Map<String, ExamIndexSpec> = emptyMap(),
+    val subjectTotals: Map<String, Int>,
+    val totalQuestions: Int,
+    val packSpecs: List<Triple<String, String, String>>,
+    val paperFilePaths: List<String>,
+    val flashcardsIndexPath: String,
+    val legacyFlashcardsPath: String,
+    val imageBankPath: String
+) {
+    /**
+     * Combined catalog revision key that detects updates even when manifest.json's
+     * date-based `version` stays identical on the same day and only `updatedAt` changes.
+     */
+    val revisionKey: String
+        get() = if (updatedAt.isNotBlank()) "$version#$updatedAt" else version
+
+    /** True when the remote repo provides split per-subject index files under content/indexes/subjects/. */
+    val isSplitCatalog: Boolean
+        get() = subjectSpecs.isNotEmpty()
+
+    val hasPerQuestionHashes: Boolean
+        get() = isSplitCatalog || pointers.any { it.contentHash.isNotBlank() }
+}
+
+data class AuxiliaryContentBundle(
+    val papers: List<CachedPaperEntity>,
+    val flashcards: List<FlashcardEntity>,
+    val explicitImages: List<CachedImageBankEntity>
 )
 
 class GitHubContentService {
@@ -40,87 +97,147 @@ class GitHubContentService {
         .readTimeout(25, TimeUnit.SECONDS)
         .build()
 
-    suspend fun fetchRemoteManifestVersion(
+    /**
+     * Ultra-fast metadata check (~8 KB total for split_v2 catalogs: manifest.json + content/index.json
+     * + papers/index.json). Avoids downloading giant monolithic question index files on startup;
+     * individual per-subject or per-exam indexes are streamed on demand only when downloading.
+     * Falls back seamlessly to streaming legacy pyqs_index.json + qbank_index.json if needed.
+     */
+    suspend fun fetchRemoteCatalog(
         owner: String,
         repo: String,
         branch: String
-    ): Result<String> = withContext(Dispatchers.IO) {
-        runCatching {
-            val cleanOwner = owner.trim().ifBlank { "DelightReza" }
-            val cleanRepo = repo.trim().ifBlank { "MedExam" }
-            val cleanBranch = branch.trim().ifBlank { "main" }
-            val rawBase = "https://raw.githubusercontent.com/$cleanOwner/$cleanRepo/$cleanBranch"
-            val manifestText = fetchRawString("$rawBase/content/manifest.json")
-            JSONObject(manifestText).optString("version", "").trim()
-        }
-    }
-
-    suspend fun fetchRepositoryContent(
-        owner: String,
-        repo: String,
-        branch: String,
-        onProgress: (String) -> Unit = {}
-    ): Result<GitHubSyncBundle> = withContext(Dispatchers.IO) {
-        runCatching {
+    ): Result<RemoteQBankCatalog> = withContext(Dispatchers.IO) {
+        try {
             val cleanOwner = owner.trim().ifBlank { "DelightReza" }
             val cleanRepo = repo.trim().ifBlank { "MedExam" }
             val cleanBranch = branch.trim().ifBlank { "main" }
             val rawBase = "https://raw.githubusercontent.com/$cleanOwner/$cleanRepo/$cleanBranch"
 
-            onProgress("Fetching content manifest...")
             val manifestText = fetchRawString("$rawBase/content/manifest.json")
             val manifest = JSONObject(manifestText)
-            val version = manifest.optString("version", "1.0.0")
-            val updatedAt = manifest.optString("updatedAt", "")
+            val version = manifest.optString("version", "1.0.0").trim().ifBlank { "1.0.0" }
+            val updatedAt = manifest.optString("updatedAt", "").trim()
+            val revisionKey = if (updatedAt.isNotBlank()) "$version#$updatedAt" else version
 
-            val rawQuestions = mutableListOf<CachedQuestionEntity>()
+            val rootIndexPath = manifest.optString("rootIndexPath", "content/index.json").trimStart('/')
+            val papersIndexPath = manifest.optString("papersIndexPath").trimStart('/')
 
-            // 1. Fetch per-QID PYQ and QBank index files concurrently if present in manifest
-            onProgress("Loading question indexes...")
-            val pointers = mutableListOf<QuestionIndexPointer>()
-            val indexSpecs = listOf(
-                manifest.optString("pyqsIndexPath").trimStart('/') to "PYQ",
-                manifest.optString("qbankIndexPath").trimStart('/') to "QBANK"
-            )
-            for ((indexPath, defaultSource) in indexSpecs) {
-                if (indexPath.isBlank()) continue
-                val indexText = runCatching { fetchRawString("$rawBase/$indexPath", cacheKey = version) }.getOrNull() ?: continue
-                pointers += parseQuestionIndexPointers(indexText, defaultSource)
-            }
-
-            if (pointers.isNotEmpty()) {
-                val totalPointers = pointers.size
-                val completed = AtomicInteger(0)
-                onProgress("Downloading questions (0 / $totalPointers)...")
-                val semaphore = Semaphore(permits = 24)
-                val fetchedFromIndexes = coroutineScope {
-                    pointers.map { pointer ->
-                        async {
-                            semaphore.withPermit {
-                                val cleanPath = pointer.jsonPath.trimStart('/')
-                                val parsed = if (cleanPath.isBlank()) emptyList()
-                                else runCatching {
-                                    val qJson = fetchRawString("$rawBase/$cleanPath", cacheKey = version)
-                                    parseQuestionsJson(
-                                        rawJson = qJson,
-                                        rawBase = rawBase,
-                                        defaultPackId = pointer.packId,
-                                        defaultSourceType = pointer.sourceType
-                                    )
-                                }.getOrDefault(emptyList())
-                                val done = completed.incrementAndGet()
-                                if (done % 50 == 0 || done == totalPointers) {
-                                    onProgress("Downloading questions ($done / $totalPointers)...")
-                                }
-                                parsed
-                            }
-                        }
-                    }.awaitAll().flatten()
+            val (rootIndexObj, indexedPaperPaths) = coroutineScope {
+                val rootJob = async {
+                    if (rootIndexPath.isBlank()) null
+                    else runCatching {
+                        JSONObject(fetchRawString("$rawBase/$rootIndexPath", cacheKey = revisionKey))
+                    }.getOrNull()
                 }
-                rawQuestions += fetchedFromIndexes
+                val papersIdxJob = async {
+                    if (papersIndexPath.isBlank()) emptyList()
+                    else runCatching {
+                        parsePapersIndexPaths(fetchRawString("$rawBase/$papersIndexPath", cacheKey = revisionKey))
+                    }.getOrDefault(emptyList())
+                }
+                rootJob.await() to papersIdxJob.await()
             }
 
-            // 2. Fetch bulk subject questionPacks concurrently if any are listed in manifest.json
+            // Parse split per-subject and per-exam index specs from lightweight content/index.json (~6 KB)
+            val subjectSpecs = LinkedHashMap<String, SubjectIndexSpec>()
+            val examSpecs = LinkedHashMap<String, ExamIndexSpec>()
+            if (rootIndexObj != null) {
+                val subjectsArr = rootIndexObj.optJSONArray("subjects")
+                if (subjectsArr != null) {
+                    for (i in 0 until subjectsArr.length()) {
+                        val obj = subjectsArr.optJSONObject(i) ?: continue
+                        val subjId = normalizeSubjectId(obj.optString("subjectId"))
+                        val idxPath = obj.optString("indexPath").trimStart('/')
+                        val totalQs = obj.optInt("totalQuestions", 0)
+                        val sha = obj.optString("subjectSha").trim()
+                        if (subjId.isNotBlank() && idxPath.isNotBlank()) {
+                            subjectSpecs[subjId] = SubjectIndexSpec(
+                                subjectId = subjId,
+                                indexPath = idxPath,
+                                totalQuestions = totalQs,
+                                subjectSha = sha
+                            )
+                        }
+                    }
+                }
+                val examsArr = rootIndexObj.optJSONArray("exams")
+                if (examsArr != null) {
+                    for (i in 0 until examsArr.length()) {
+                        val obj = examsArr.optJSONObject(i) ?: continue
+                        val slug = obj.optString("slug").trim().lowercase()
+                        val examCode = obj.optString("exam").trim().uppercase()
+                        val idxPath = obj.optString("indexPath").trimStart('/')
+                        val totalQs = obj.optInt("totalQuestions", 0)
+                        val sha = obj.optString("examSha").trim()
+                        if (slug.isNotBlank() && idxPath.isNotBlank()) {
+                            examSpecs[slug] = ExamIndexSpec(
+                                exam = examCode,
+                                slug = slug,
+                                indexPath = idxPath,
+                                totalQuestions = totalQs,
+                                examSha = sha
+                            )
+                        }
+                    }
+                }
+            }
+
+            val pointers: List<QuestionIndexPointer>
+            val subjectTotals: Map<String, Int>
+            val totalQuestions: Int
+
+            if (subjectSpecs.isNotEmpty()) {
+                // Fast split-index path: ZERO monolithic index download!
+                pointers = emptyList()
+                subjectTotals = subjectSpecs.mapValues { it.value.totalQuestions }
+                totalQuestions = subjectSpecs.values.sumOf { it.totalQuestions }
+            } else {
+                // Legacy fallback: stream pyqs_index.json + qbank_index.json with JsonReader (low RAM)
+                val pyqsIndexPath = manifest.optString("pyqsIndexPath").trimStart('/')
+                val qbankIndexPath = manifest.optString("qbankIndexPath").trimStart('/')
+
+                val (pyqPointers, qbankPointers) = coroutineScope {
+                    val pyqJob = async {
+                        if (pyqsIndexPath.isBlank()) emptyList()
+                        else runCatching {
+                            fetchQuestionPointersStreaming(
+                                url = "$rawBase/$pyqsIndexPath",
+                                defaultSourceType = "PYQ",
+                                defaultSubjectId = "",
+                                cacheKey = revisionKey
+                            )
+                        }.getOrDefault(emptyList())
+                    }
+                    val qbankJob = async {
+                        if (qbankIndexPath.isBlank()) emptyList()
+                        else runCatching {
+                            fetchQuestionPointersStreaming(
+                                url = "$rawBase/$qbankIndexPath",
+                                defaultSourceType = "QBANK",
+                                defaultSubjectId = "",
+                                cacheKey = revisionKey
+                            )
+                        }.getOrDefault(emptyList())
+                    }
+                    pyqJob.await() to qbankJob.await()
+                }
+
+                val seenQids = HashSet<String>(pyqPointers.size + qbankPointers.size)
+                pointers = buildList(pyqPointers.size + qbankPointers.size) {
+                    for (p in pyqPointers) {
+                        val key = p.qid.trim().uppercase()
+                        if (key.isNotBlank() && seenQids.add(key)) add(p)
+                    }
+                    for (p in qbankPointers) {
+                        val key = p.qid.trim().uppercase()
+                        if (key.isNotBlank() && seenQids.add(key)) add(p)
+                    }
+                }
+                subjectTotals = pointers.groupingBy { it.subjectId }.eachCount()
+                totalQuestions = pointers.size
+            }
+
             val packs = manifest.optJSONArray("questionPacks") ?: JSONArray()
             val packSpecs = buildList {
                 for (i in 0 until packs.length()) {
@@ -133,97 +250,316 @@ class GitHubContentService {
                     }
                 }
             }
-            if (packSpecs.isNotEmpty()) {
-                onProgress("Downloading question packs...")
-                val semaphore = Semaphore(permits = 8)
-                val fetchedPacks = coroutineScope {
-                    packSpecs.map { (packId, packPath, packSourceType) ->
-                        async {
-                            semaphore.withPermit {
-                                runCatching {
-                                    val packText = fetchRawString("$rawBase/$packPath", cacheKey = version)
-                                    parseQuestionsJson(
-                                        rawJson = packText,
-                                        rawBase = rawBase,
-                                        defaultPackId = packId,
-                                        defaultSourceType = packSourceType
-                                    )
-                                }.getOrDefault(emptyList())
+
+            val paperFilePaths = LinkedHashSet<String>().apply {
+                addAll(indexedPaperPaths)
+                addAll(extractManifestPaths(manifest, "papersPaths", "papersPath"))
+            }.toList()
+
+            Result.success(
+                RemoteQBankCatalog(
+                    owner = cleanOwner,
+                    repo = cleanRepo,
+                    branch = cleanBranch,
+                    rawBase = rawBase,
+                    version = version,
+                    updatedAt = updatedAt,
+                    pointers = pointers,
+                    subjectSpecs = subjectSpecs,
+                    examSpecs = examSpecs,
+                    subjectTotals = subjectTotals,
+                    totalQuestions = totalQuestions,
+                    packSpecs = packSpecs,
+                    paperFilePaths = paperFilePaths,
+                    flashcardsIndexPath = manifest.optString("flashcardsIndexPath").trimStart('/'),
+                    legacyFlashcardsPath = manifest.optString("flashcardsPath").trimStart('/'),
+                    imageBankPath = manifest.optString("imageBankPath").trimStart('/')
+                )
+            )
+        } catch (ce: CancellationException) {
+            throw ce
+        } catch (t: Throwable) {
+            Result.failure(t)
+        }
+    }
+
+    /**
+     * Streams ONLY the requested subject's compact split index (`content/indexes/subjects/{subject}.json`)
+     * directly through [JsonReader], using minimal memory even for 10,000+ questions.
+     */
+    suspend fun fetchSubjectPointers(
+        catalog: RemoteQBankCatalog,
+        subjectId: String,
+        forceRefresh: Boolean = false
+    ): Result<List<QuestionIndexPointer>> = withContext(Dispatchers.IO) {
+        try {
+            val spec = catalog.subjectSpecs[subjectId]
+            if (spec == null) {
+                val fallback = catalog.pointers.filter { it.subjectId == subjectId }
+                return@withContext Result.success(fallback)
+            }
+            val cacheKey = if (forceRefresh) {
+                System.currentTimeMillis().toString()
+            } else {
+                spec.subjectSha.ifBlank { catalog.revisionKey }
+            }
+            val pointers = fetchQuestionPointersStreaming(
+                url = "${catalog.rawBase}/${spec.indexPath}",
+                defaultSourceType = "QBANK",
+                defaultSubjectId = subjectId,
+                cacheKey = cacheKey
+            )
+            Result.success(pointers)
+        } catch (ce: CancellationException) {
+            throw ce
+        } catch (t: Throwable) {
+            Result.failure(t)
+        }
+    }
+
+    /**
+     * Streams a single per-exam compact split index (`content/indexes/exams/{slug}.json`).
+     */
+    suspend fun fetchExamPointers(
+        catalog: RemoteQBankCatalog,
+        examSlug: String,
+        forceRefresh: Boolean = false
+    ): Result<List<QuestionIndexPointer>> = withContext(Dispatchers.IO) {
+        try {
+            val spec = catalog.examSpecs[examSlug.trim().lowercase()]
+                ?: return@withContext Result.success(emptyList())
+            val cacheKey = if (forceRefresh) {
+                System.currentTimeMillis().toString()
+            } else {
+                spec.examSha.ifBlank { catalog.revisionKey }
+            }
+            val pointers = fetchQuestionPointersStreaming(
+                url = "${catalog.rawBase}/${spec.indexPath}",
+                defaultSourceType = "PYQ",
+                defaultSubjectId = "",
+                cacheKey = cacheKey
+            )
+            Result.success(pointers)
+        } catch (ce: CancellationException) {
+            throw ce
+        } catch (t: Throwable) {
+            Result.failure(t)
+        }
+    }
+
+    /**
+     * Fetches lightweight papers, flashcards, and explicit image bank files (~24 small JSONs).
+     */
+    suspend fun fetchAuxiliaryContent(
+        catalog: RemoteQBankCatalog,
+        forceRefresh: Boolean = false
+    ): Result<AuxiliaryContentBundle> = withContext(Dispatchers.IO) {
+        try {
+            val rawBase = catalog.rawBase
+            val version = if (forceRefresh) System.currentTimeMillis().toString() else catalog.revisionKey
+
+            val (papers, flashcards, explicitImages) = coroutineScope {
+                val papersJob = async {
+                    val list = mutableListOf<CachedPaperEntity>()
+                    for (rawPaperPath in catalog.paperFilePaths) {
+                        currentCoroutineContext().ensureActive()
+                        val cleanPaperPath = rawPaperPath.trimStart('/')
+                        if (cleanPaperPath.isBlank()) continue
+                        val paperText = runCatching {
+                            fetchRawString("$rawBase/$cleanPaperPath", cacheKey = version)
+                        }.getOrNull() ?: continue
+                        list += parsePapersJson(paperText)
+                    }
+                    list.distinctBy { it.id }
+                }
+
+                val flashcardsJob = async {
+                    val list = mutableListOf<FlashcardEntity>()
+                    if (catalog.flashcardsIndexPath.isNotBlank()) {
+                        val fcIndexText = runCatching {
+                            fetchRawString("$rawBase/${catalog.flashcardsIndexPath}", cacheKey = version)
+                        }.getOrNull()
+                        if (fcIndexText != null) {
+                            val fcPaths = parseFlashcardIndexPaths(fcIndexText)
+                            if (fcPaths.isNotEmpty()) {
+                                val sem = Semaphore(permits = 12)
+                                val fetched = coroutineScope {
+                                    fcPaths.map { path ->
+                                        async {
+                                            sem.withPermit {
+                                                currentCoroutineContext().ensureActive()
+                                                val cleanFcPath = path.trimStart('/')
+                                                if (cleanFcPath.isBlank()) emptyList()
+                                                else runCatching {
+                                                    parseFlashcardsJson(fetchRawString("$rawBase/$cleanFcPath", cacheKey = version))
+                                                }.getOrDefault(emptyList())
+                                            }
+                                        }
+                                    }.awaitAll().flatten()
+                                }
+                                list += fetched
                             }
                         }
-                    }.awaitAll().flatten()
+                    }
+                    if (catalog.legacyFlashcardsPath.isNotBlank()) {
+                        runCatching {
+                            fetchRawString("$rawBase/${catalog.legacyFlashcardsPath}", cacheKey = version)
+                        }.getOrNull()?.let { list += parseFlashcardsJson(it) }
+                    }
+                    list.distinctBy { it.cardId }
                 }
-                rawQuestions += fetchedPacks
+
+                val imagesJob = async {
+                    if (catalog.imageBankPath.isNotBlank()) {
+                        runCatching {
+                            parseImageBankJson(
+                                fetchRawString("$rawBase/${catalog.imageBankPath}", cacheKey = version),
+                                rawBase
+                            )
+                        }.getOrDefault(emptyList())
+                    } else emptyList()
+                }
+
+                Triple(papersJob.await(), flashcardsJob.await(), imagesJob.await())
             }
 
-            val dedupedQuestions = deduplicateQuestions(rawQuestions)
+            Result.success(
+                AuxiliaryContentBundle(
+                    papers = papers,
+                    flashcards = flashcards,
+                    explicitImages = explicitImages
+                )
+            )
+        } catch (ce: CancellationException) {
+            throw ce
+        } catch (t: Throwable) {
+            Result.failure(t)
+        }
+    }
 
-            onProgress("Loading papers & flashcards...")
-            val paperFilePaths = LinkedHashSet<String>()
-            val papersIndexPath = manifest.optString("papersIndexPath").trimStart('/')
-            if (papersIndexPath.isNotBlank()) {
-                runCatching { fetchRawString("$rawBase/$papersIndexPath", cacheKey = version) }
-                    .getOrNull()
-                    ?.let { paperFilePaths += parsePapersIndexPaths(it) }
-            }
-            paperFilePaths += extractManifestPaths(manifest, "papersPaths", "papersPath")
+    /**
+     * Downloads a list of missing question pointers in resumable batches.
+     * Each batch of 36 pointers is immediately flushed via [onBatchReady] so questions become
+     * usable immediately and survive pause or app restart without restarting from 0.
+     */
+    suspend fun downloadPointersIncrementally(
+        catalog: RemoteQBankCatalog,
+        pointersToDownload: List<QuestionIndexPointer>,
+        alreadyDownloadedCount: Int,
+        totalTargetCount: Int,
+        forceRefresh: Boolean = false,
+        onBatchReady: suspend (List<CachedQuestionEntity>, List<CachedImageBankEntity>) -> Unit,
+        onProgress: (downloadedCount: Int, totalCount: Int, currentSubjectId: String?) -> Unit
+    ): Int = withContext(Dispatchers.IO) {
+        val revisionSuffix = "@v${catalog.revisionKey}"
+        val refreshNonce = if (forceRefresh) System.currentTimeMillis().toString() else null
+        val completed = AtomicInteger(alreadyDownloadedCount)
+        val semaphore = Semaphore(permits = 24)
+        var newlySavedCount = 0
 
-            val papers = mutableListOf<CachedPaperEntity>()
-            for (rawPaperPath in paperFilePaths) {
-                val cleanPaperPath = rawPaperPath.trimStart('/')
-                if (cleanPaperPath.isBlank()) continue
-                val paperText = runCatching { fetchRawString("$rawBase/$cleanPaperPath", cacheKey = version) }.getOrNull() ?: continue
-                papers += parsePapersJson(paperText)
-            }
+        onProgress(completed.get(), totalTargetCount, pointersToDownload.firstOrNull()?.subjectId)
 
-            val flashcards = mutableListOf<FlashcardEntity>()
-            val fcIndexPath = manifest.optString("flashcardsIndexPath").trimStart('/')
-            if (fcIndexPath.isNotBlank()) {
-                val fcIndexText = runCatching { fetchRawString("$rawBase/$fcIndexPath", cacheKey = version) }.getOrNull()
-                if (fcIndexText != null) {
-                    val fcPaths = parseFlashcardIndexPaths(fcIndexText)
-                    if (fcPaths.isNotEmpty()) {
-                        val semaphore = Semaphore(permits = 12)
-                        val fetchedCards = coroutineScope {
-                            fcPaths.map { path ->
-                                async {
-                                    semaphore.withPermit {
-                                        val cleanFcPath = path.trimStart('/')
-                                        if (cleanFcPath.isBlank()) emptyList()
-                                        else runCatching {
-                                            parseFlashcardsJson(fetchRawString("$rawBase/$cleanFcPath", cacheKey = version))
-                                        }.getOrDefault(emptyList())
+        val chunks = pointersToDownload.chunked(36)
+        for (chunk in chunks) {
+            currentCoroutineContext().ensureActive()
+            val chunkBuffer = Collections.synchronizedList(mutableListOf<CachedQuestionEntity>())
+            val chunkSubjectId = chunk.firstOrNull()?.subjectId
+
+            try {
+                coroutineScope {
+                    chunk.map { pointer ->
+                        async {
+                            semaphore.withPermit {
+                                currentCoroutineContext().ensureActive()
+                                val cleanPath = pointer.jsonPath.trimStart('/')
+                                val parsed = if (cleanPath.isBlank()) {
+                                    emptyList()
+                                } else {
+                                    try {
+                                        val requestCacheKey = refreshNonce
+                                            ?: pointer.contentHash.ifBlank { catalog.revisionKey }
+                                        val pointerStamp = if (pointer.contentHash.isNotBlank()) {
+                                            "@h${pointer.contentHash}"
+                                        } else {
+                                            revisionSuffix
+                                        }
+                                        val qJson = fetchRawString(
+                                            url = "${catalog.rawBase}/$cleanPath",
+                                            cacheKey = requestCacheKey
+                                        )
+                                        parseQuestionsJson(
+                                            rawJson = qJson,
+                                            rawBase = catalog.rawBase,
+                                            defaultPackId = "${pointer.packId}$pointerStamp",
+                                            defaultSourceType = pointer.sourceType
+                                        )
+                                    } catch (ce: CancellationException) {
+                                        throw ce
+                                    } catch (_: Throwable) {
+                                        emptyList()
                                     }
                                 }
-                            }.awaitAll().flatten()
+                                if (parsed.isNotEmpty()) {
+                                    chunkBuffer.addAll(parsed)
+                                }
+                                val done = completed.incrementAndGet()
+                                if (done % 12 == 0 || done == totalTargetCount) {
+                                    onProgress(done.coerceAtMost(totalTargetCount), totalTargetCount, pointer.subjectId)
+                                }
+                            }
                         }
-                        flashcards += fetchedCards
+                    }.awaitAll()
+                }
+            } finally {
+                val snapshot = synchronized(chunkBuffer) { chunkBuffer.toList() }
+                if (snapshot.isNotEmpty()) {
+                    val deduped = deduplicateQuestions(snapshot)
+                    val derivedImages = deriveImagesFromQuestions(deduped)
+                    withContext(NonCancellable) {
+                        onBatchReady(deduped, derivedImages)
                     }
+                    newlySavedCount += deduped.size
                 }
             }
-            val legacyFlashcardsPath = manifest.optString("flashcardsPath").trimStart('/')
-            if (legacyFlashcardsPath.isNotBlank()) {
-                runCatching { fetchRawString("$rawBase/$legacyFlashcardsPath", cacheKey = version) }
-                    .getOrNull()
-                    ?.let { flashcards += parseFlashcardsJson(it) }
-            }
 
-            val imageBankPath = manifest.optString("imageBankPath").trimStart('/')
-            val explicitImages = if (imageBankPath.isNotBlank()) {
-                runCatching { parseImageBankJson(fetchRawString("$rawBase/$imageBankPath", cacheKey = version), rawBase) }.getOrDefault(emptyList())
-            } else emptyList()
-
-            val mergedImages = mergeExplicitAndDerivedImages(explicitImages, dedupedQuestions)
-
-            GitHubSyncBundle(
-                version = version,
-                updatedAt = updatedAt,
-                questions = dedupedQuestions,
-                papers = papers.distinctBy { it.id },
-                flashcards = flashcards.distinctBy { it.cardId },
-                images = mergedImages
-            )
+            onProgress(completed.get().coerceAtMost(totalTargetCount), totalTargetCount, chunkSubjectId)
         }
+
+        // Also fetch any optional bulk questionPacks if declared in manifest.json
+        if (catalog.packSpecs.isNotEmpty()) {
+            currentCoroutineContext().ensureActive()
+            val packBuffer = mutableListOf<CachedQuestionEntity>()
+            for ((packId, packPath, packSourceType) in catalog.packSpecs) {
+                currentCoroutineContext().ensureActive()
+                val parsed = try {
+                    val packText = fetchRawString(
+                        "${catalog.rawBase}/$packPath",
+                        cacheKey = refreshNonce ?: catalog.revisionKey
+                    )
+                    parseQuestionsJson(
+                        rawJson = packText,
+                        rawBase = catalog.rawBase,
+                        defaultPackId = "$packId$revisionSuffix",
+                        defaultSourceType = packSourceType
+                    )
+                } catch (ce: CancellationException) {
+                    throw ce
+                } catch (_: Throwable) {
+                    emptyList()
+                }
+                packBuffer += parsed
+            }
+            if (packBuffer.isNotEmpty()) {
+                val deduped = deduplicateQuestions(packBuffer)
+                val derivedImages = deriveImagesFromQuestions(deduped)
+                withContext(NonCancellable) {
+                    onBatchReady(deduped, derivedImages)
+                }
+                newlySavedCount += deduped.size
+            }
+        }
+
+        newlySavedCount
     }
 
     private fun extractManifestPaths(
@@ -270,28 +606,159 @@ class GitHubContentService {
         }
     }
 
-    private fun parseQuestionIndexPointers(
-        rawIndexJson: String,
-        defaultSourceType: String
+    /**
+     * Streams question pointers directly from an OkHttp InputStream via [JsonReader].
+     * Prevents loading multi-megabyte JSON index files as Strings/JSONObjects on mobile devices.
+     */
+    private fun fetchQuestionPointersStreaming(
+        url: String,
+        defaultSourceType: String,
+        defaultSubjectId: String,
+        cacheKey: String?
     ): List<QuestionIndexPointer> {
-        val root = JSONObject(rawIndexJson.trim())
-        val indexSource = root.optString("sourceType").ifBlank { defaultSourceType }.uppercase()
-        val arr = root.optJSONArray("questions") ?: JSONArray()
-        return buildList {
-            for (i in 0 until arr.length()) {
-                val obj = arr.optJSONObject(i) ?: continue
-                val path = obj.optString("jsonPath").ifBlank { obj.optString("path") }.trim()
-                if (path.isBlank()) continue
-                val src = obj.optString("sourceType").ifBlank { indexSource }.uppercase()
-                val subject = obj.optString("subjectId").ifBlank { obj.optString("subject") }.lowercase()
-                add(
-                    QuestionIndexPointer(
-                        jsonPath = path,
-                        sourceType = src,
-                        packId = "${src.lowercase()}_${subject.ifBlank { "general" }}"
-                    )
-                )
+        val cacheBustedUrl = buildCacheBustedUrl(url, cacheKey)
+        val request = Request.Builder()
+            .url(cacheBustedUrl)
+            .header("Accept", "application/json")
+            .header("User-Agent", "MedExam-Android/1.3")
+            .build()
+
+        client.newCall(request).execute().use { response ->
+            if (!response.isSuccessful) {
+                throw IOException("GitHub HTTP ${response.code} for $url")
             }
+            val body = response.body ?: throw IOException("Empty response body from $url")
+            val result = ArrayList<QuestionIndexPointer>(512)
+            var indexSource = defaultSourceType.uppercase()
+            var indexSubject = defaultSubjectId
+
+            JsonReader(BufferedReader(InputStreamReader(body.byteStream(), Charsets.UTF_8), 16 * 1024)).use { reader ->
+                reader.isLenient = true
+                if (reader.peek() != JsonToken.BEGIN_OBJECT) return emptyList()
+                reader.beginObject()
+                while (reader.hasNext()) {
+                    when (reader.nextName()) {
+                        "sourceType" -> {
+                            val s = readNullableString(reader)
+                            if (s.isNotBlank()) indexSource = s.uppercase()
+                        }
+                        "subjectId" -> {
+                            val s = readNullableString(reader)
+                            if (s.isNotBlank()) indexSubject = normalizeSubjectId(s)
+                        }
+                        "questions" -> {
+                            if (reader.peek() == JsonToken.BEGIN_ARRAY) {
+                                reader.beginArray()
+                                while (reader.hasNext()) {
+                                    if (reader.peek() == JsonToken.BEGIN_OBJECT) {
+                                        readQuestionPointerObject(reader, indexSource, indexSubject)?.let { result.add(it) }
+                                    } else {
+                                        reader.skipValue()
+                                    }
+                                }
+                                reader.endArray()
+                            } else {
+                                reader.skipValue()
+                            }
+                        }
+                        else -> reader.skipValue()
+                    }
+                }
+                reader.endObject()
+            }
+            return result
+        }
+    }
+
+    private fun readQuestionPointerObject(
+        reader: JsonReader,
+        fallbackSource: String,
+        fallbackSubject: String
+    ): QuestionIndexPointer? {
+        var qid = ""
+        var path = ""
+        var src = ""
+        var rawSubject = ""
+        var contentHash = ""
+
+        reader.beginObject()
+        while (reader.hasNext()) {
+            when (reader.nextName()) {
+                "qid" -> {
+                    val v = readNullableString(reader)
+                    if (v.isNotBlank()) qid = v
+                }
+                "id" -> {
+                    val v = readNullableString(reader)
+                    if (qid.isBlank() && v.isNotBlank()) qid = v
+                }
+                "jsonPath" -> {
+                    val v = readNullableString(reader)
+                    if (v.isNotBlank()) path = v
+                }
+                "path" -> {
+                    val v = readNullableString(reader)
+                    if (path.isBlank() && v.isNotBlank()) path = v
+                }
+                "sourceType" -> {
+                    val v = readNullableString(reader)
+                    if (v.isNotBlank()) src = v.uppercase()
+                }
+                "subjectId" -> {
+                    val v = readNullableString(reader)
+                    if (v.isNotBlank()) rawSubject = v
+                }
+                "subject" -> {
+                    val v = readNullableString(reader)
+                    if (rawSubject.isBlank() && v.isNotBlank()) rawSubject = v
+                }
+                "sha", "hash", "contentHash", "rev" -> {
+                    val v = readNullableString(reader)
+                    if (contentHash.isBlank() && v.isNotBlank()) contentHash = v
+                }
+                else -> reader.skipValue()
+            }
+        }
+        reader.endObject()
+
+        val cleanPath = path.trim()
+        if (cleanPath.isBlank()) return null
+        val finalSource = src.ifBlank { fallbackSource }.uppercase()
+        val finalSubject = normalizeSubjectId(rawSubject.ifBlank { fallbackSubject })
+        val finalQid = qid.ifBlank { cleanPath.substringAfterLast('/').substringBeforeLast('.') }.trim()
+        if (finalQid.isBlank()) return null
+
+        return QuestionIndexPointer(
+            qid = finalQid,
+            subjectId = finalSubject,
+            jsonPath = cleanPath,
+            sourceType = finalSource,
+            packId = "${finalSource.lowercase()}_${finalSubject.ifBlank { "general" }}",
+            contentHash = contentHash.trim()
+        )
+    }
+
+    private fun readNullableString(reader: JsonReader): String {
+        return when (reader.peek()) {
+            JsonToken.NULL -> {
+                reader.nextNull()
+                ""
+            }
+            JsonToken.STRING, JsonToken.NUMBER -> reader.nextString().trim()
+            JsonToken.BOOLEAN -> reader.nextBoolean().toString()
+            else -> {
+                reader.skipValue()
+                ""
+            }
+        }
+    }
+
+    private fun buildCacheBustedUrl(url: String, cacheKey: String?): String {
+        return if (!cacheKey.isNullOrBlank()) {
+            val safeKey = cacheKey.replace(Regex("[^A-Za-z0-9._-]"), "_")
+            "$url?v=$safeKey"
+        } else {
+            "$url?ts=${System.currentTimeMillis() / 15_000L}"
         }
     }
 
@@ -325,11 +792,10 @@ class GitHubContentService {
         }
     }
 
-    private fun mergeExplicitAndDerivedImages(
-        explicitImages: List<CachedImageBankEntity>,
+    fun deriveImagesFromQuestions(
         questions: List<CachedQuestionEntity>
     ): List<CachedImageBankEntity> {
-        val derivedImages = questions
+        return questions
             .filter { !it.imageUrl.isNullOrBlank() }
             .map { q ->
                 CachedImageBankEntity(
@@ -345,7 +811,7 @@ class GitHubContentService {
                     linkedQuestionId = q.id
                 )
             }
-        return (explicitImages + derivedImages).distinctBy { it.linkedQuestionId.ifBlank { it.id } }
+            .distinctBy { it.linkedQuestionId.ifBlank { it.id } }
     }
 
     /**
@@ -368,15 +834,11 @@ class GitHubContentService {
     }
 
     private fun fetchRawString(url: String, cacheKey: String? = null): String {
-        val cacheBustedUrl = if (!cacheKey.isNullOrBlank()) {
-            "$url?v=$cacheKey"
-        } else {
-            "$url?ts=${System.currentTimeMillis() / 60_000L}"
-        }
+        val cacheBustedUrl = buildCacheBustedUrl(url, cacheKey)
         val request = Request.Builder()
             .url(cacheBustedUrl)
             .header("Accept", "application/json")
-            .header("User-Agent", "MedExam-Android/1.0")
+            .header("User-Agent", "MedExam-Android/1.3")
             .build()
 
         client.newCall(request).execute().use { response ->
@@ -388,13 +850,6 @@ class GitHubContentService {
         }
     }
 
-    /**
-     * Parses:
-     * 1. A single per-QID JSON object (`{ "qid": "...", "stem": "..." }`)
-     * 2. A wrapped pack JSON (`{ "questions": [ ... ] }`)
-     * 3. A raw JSON array (`[ ... ]`)
-     * Supports both MedExam flat option strings and PyqQuestion object options/media schemas.
-     */
     fun parseQuestionsJson(
         rawJson: String,
         rawBase: String? = "https://raw.githubusercontent.com/DelightReza/MedExam/main",
@@ -422,7 +877,6 @@ class GitHubContentService {
                 val stem = obj.optString("stem").trim()
                 if (stem.isBlank()) continue
 
-                // Media: support top-level imageUrl/imagePath/mediaUrl OR media[] array from PyqQuestion schema
                 val firstMediaObj = obj.optJSONArray("media")?.optJSONObject(0)
                 val rawImage = obj.optString("imageUrl")
                     .ifBlank { obj.optString("mediaUrl") }
@@ -436,7 +890,6 @@ class GitHubContentService {
                     .ifBlank { firstMediaObj?.optString("caption").orEmpty() }
                     .takeIf { it.isNotBlank() }
 
-                // Options: support both List<String> and List<{id, text, explanation, isCorrect}>
                 val rawOptionsArr = obj.optJSONArray("options") ?: JSONArray()
                 val optionTexts = mutableListOf<String>()
                 var inferredCorrectIndex = obj.optInt("correctOptionIndex", -1)

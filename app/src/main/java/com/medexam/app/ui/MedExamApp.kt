@@ -28,6 +28,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.medexam.app.ui.components.AppUpdateDialog
 import com.medexam.app.ui.components.GlobalFilterModalBottomSheet
+import com.medexam.app.ui.components.QBankUpdateDialog
 import com.medexam.app.ui.screens.*
 import com.medexam.app.ui.theme.MedExamTheme
 import com.medexam.app.ui.viewmodel.MedExamViewModel
@@ -213,8 +214,11 @@ fun MedExamApp(
                                         )
                                     },
                                     onSyncFromGitHub = {
-                                        viewModel.syncFromGitHub(silentOnError = false)
+                                        viewModel.checkForQBankUpdates(userInitiated = true, openPopupIfUpdate = true)
                                     },
+                                    onOpenQBankManager = viewModel::openQBankUpdateDialog,
+                                    onPauseQBankDownload = viewModel::pauseQBankDownload,
+                                    onResumeQBankDownload = viewModel::resumeQBankDownload,
                                     onStartSprint = { sprint ->
                                         openSolverIfStarted(viewModel.startDailySprint(sprint))
                                     },
@@ -249,6 +253,14 @@ fun MedExamApp(
                                     onSelectSubject = { selectedQBankSubjectId = it },
                                     onClearSelectedSubject = { selectedQBankSubjectId = null },
                                     onOpenGlobalFilter = { showGlobalFilterSheet = true },
+                                    onOpenQBankManager = viewModel::openQBankUpdateDialog,
+                                    onDownloadSubject = { subjectId ->
+                                        viewModel.startOrResumeQBankDownload(subjectId = subjectId)
+                                    },
+                                    onRefreshSubject = { subjectId ->
+                                        viewModel.startOrResumeQBankDownload(subjectId = subjectId, forceRefresh = true)
+                                    },
+                                    onPauseDownload = viewModel::pauseQBankDownload,
                                     onSolveSubject = { subject, topicId, topicName, examFilter, sourceTag ->
                                         openSolverIfStarted(
                                             viewModel.startSubjectSession(
@@ -455,8 +467,11 @@ fun MedExamApp(
                                     onToggleHaptics = viewModel::setHapticsEnabled,
                                     onToggleSound = viewModel::setSoundEnabled,
                                     onCheckUpdates = {
-                                        viewModel.syncFromGitHub(silentOnError = false)
+                                        viewModel.checkForQBankUpdates(userInitiated = true, openPopupIfUpdate = true)
                                     },
+                                    onOpenQBankManager = viewModel::openQBankUpdateDialog,
+                                    onPauseQBankDownload = viewModel::pauseQBankDownload,
+                                    onResumeQBankDownload = viewModel::resumeQBankDownload,
                                     onCheckOrOpenAppUpdate = {
                                         viewModel.openUpdateDialog()
                                     },
@@ -529,6 +544,30 @@ fun MedExamApp(
                         }
                     },
                     onDismiss = viewModel::dismissUpdateDialog
+                )
+            }
+
+            // Automatic / Manual QBank Update & Per-Subject Resumable Download Popup
+            if (uiState.showQBankUpdateDialog && !uiState.showUpdateDialog) {
+                QBankUpdateDialog(
+                    uiState = uiState,
+                    onDownloadAll = { viewModel.startOrResumeQBankDownload(subjectId = null) },
+                    onPause = viewModel::pauseQBankDownload,
+                    onContinue = viewModel::resumeQBankDownload,
+                    onDownloadSubject = { subjectId ->
+                        viewModel.startOrResumeQBankDownload(subjectId = subjectId)
+                    },
+                    onRefreshSubject = { subjectId ->
+                        viewModel.startOrResumeQBankDownload(subjectId = subjectId, forceRefresh = true)
+                    },
+                    onCheckAgain = {
+                        viewModel.checkForQBankUpdates(userInitiated = true, openPopupIfUpdate = true)
+                    },
+                    onOpenSubject = { subjectId ->
+                        selectedQBankSubjectId = subjectId
+                        navigateTopLevel(MedExamRoutes.QBANK)
+                    },
+                    onDismiss = viewModel::dismissQBankUpdateDialog
                 )
             }
         }

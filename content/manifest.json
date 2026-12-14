@@ -1,9 +1,7 @@
 {
   "version": "2026.12.13",
-  "updatedAt": "2026-12-13T09:27:42Z",
+  "updatedAt": "2026-12-13T17:03:47Z",
   "repository": "DelightReza/MedExam",
-  "pyqsIndexPath": "content/pyqs_index.json",
-  "qbankIndexPath": "content/qbank_index.json",
   "flashcardsIndexPath": "content/flashcards_index.json",
   "papersPaths": [
     "content/papers/fmge.json",
@@ -13,5 +11,8 @@
   "questionPacks": [],
   "imageBankPath": "content/image_bank.json",
   "rootIndexPath": "content/index.json",
-  "papersIndexPath": "content/papers/index.json"
+  "papersIndexPath": "content/papers/index.json",
+  "indexSchema": "split_v2",
+  "subjectIndexesDir": "content/indexes/subjects",
+  "examIndexesDir": "content/indexes/exams"
 }

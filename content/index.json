@@ -1,15 +1,17 @@
 {
   "version": "2026.12.13",
-  "updatedAt": "2026-12-13T09:27:42Z",
+  "updatedAt": "2026-12-13T17:03:47Z",
+  "indexSchema": "split_v2",
   "totalSubjects": 19,
+  "totalExams": 3,
   "totalPyqs": 62,
   "totalQbank": 100097,
   "totalQuestions": 100159,
   "totalFlashcards": 20,
   "totalPapers": 10,
   "totalPacks": 0,
-  "pyqsIndexPath": "content/pyqs_index.json",
-  "qbankIndexPath": "content/qbank_index.json",
+  "subjectIndexesDir": "content/indexes/subjects",
+  "examIndexesDir": "content/indexes/exams",
   "flashcardsIndexPath": "content/flashcards_index.json",
   "papersIndexPath": "content/papers/index.json",
   "imageBankPath": "content/image_bank.json",
@@ -20,6 +22,8 @@
       "totalQbank": 9155,
       "totalQuestions": 9159,
       "totalFlashcards": 2,
+      "indexPath": "content/indexes/subjects/anatomy.json",
+      "subjectSha": "3a9be0663089",
       "medMcqMetadataPath": "content/anatomy/qbank/MedMCQ/metadata.json"
     },
     {
@@ -28,6 +32,8 @@
       "totalQbank": 2029,
       "totalQuestions": 2031,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/anesthesia.json",
+      "subjectSha": "dece53bf3f01",
       "medMcqMetadataPath": "content/anesthesia/qbank/MedMCQ/metadata.json"
     },
     {
@@ -36,6 +42,8 @@
       "totalQbank": 5469,
       "totalQuestions": 5472,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/biochemistry.json",
+      "subjectSha": "e37437d38fde",
       "medMcqMetadataPath": "content/biochemistry/qbank/MedMCQ/metadata.json"
     },
     {
@@ -44,6 +52,8 @@
       "totalQbank": 905,
       "totalQuestions": 908,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/dermatology.json",
+      "subjectSha": "983a59f18b48",
       "medMcqMetadataPath": "content/dermatology/qbank/MedMCQ/metadata.json"
     },
     {
@@ -52,6 +62,8 @@
       "totalQbank": 2851,
       "totalQuestions": 2854,
       "totalFlashcards": 0,
+      "indexPath": "content/indexes/subjects/ent.json",
+      "subjectSha": "570e5d2dc67b",
       "medMcqMetadataPath": "content/ent/qbank/MedMCQ/metadata.json"
     },
     {
@@ -60,6 +72,8 @@
       "totalQbank": 2818,
       "totalQuestions": 2821,
       "totalFlashcards": 0,
+      "indexPath": "content/indexes/subjects/forensic.json",
+      "subjectSha": "568d3ece72cc",
       "medMcqMetadataPath": "content/forensic/qbank/MedMCQ/metadata.json"
     },
     {
@@ -68,6 +82,8 @@
       "totalQbank": 11153,
       "totalQuestions": 11158,
       "totalFlashcards": 3,
+      "indexPath": "content/indexes/subjects/medicine.json",
+      "subjectSha": "d5b7ddfe7751",
       "medMcqMetadataPath": "content/medicine/qbank/MedMCQ/metadata.json"
     },
     {
@@ -76,6 +92,8 @@
       "totalQbank": 6300,
       "totalQuestions": 6303,
       "totalFlashcards": 0,
+      "indexPath": "content/indexes/subjects/microbiology.json",
+      "subjectSha": "ea52b3eca880",
       "medMcqMetadataPath": "content/microbiology/qbank/MedMCQ/metadata.json"
     },
     {
@@ -84,6 +102,8 @@
       "totalQbank": 6133,
       "totalQuestions": 6137,
       "totalFlashcards": 2,
+      "indexPath": "content/indexes/subjects/obgyn.json",
+      "subjectSha": "56184825d019",
       "medMcqMetadataPath": "content/obgyn/qbank/MedMCQ/metadata.json"
     },
     {
@@ -92,6 +112,8 @@
       "totalQbank": 3627,
       "totalQuestions": 3630,
       "totalFlashcards": 0,
+      "indexPath": "content/indexes/subjects/ophthalmology.json",
+      "subjectSha": "d6d8d982b954",
       "medMcqMetadataPath": "content/ophthalmology/qbank/MedMCQ/metadata.json"
     },
     {
@@ -100,6 +122,8 @@
       "totalQbank": 1863,
       "totalQuestions": 1866,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/orthopedics.json",
+      "subjectSha": "12094eac4f4e",
       "medMcqMetadataPath": "content/orthopedics/qbank/MedMCQ/metadata.json"
     },
     {
@@ -108,6 +132,8 @@
       "totalQbank": 8475,
       "totalQuestions": 8478,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/pathology.json",
+      "subjectSha": "371d889e696c",
       "medMcqMetadataPath": "content/pathology/qbank/MedMCQ/metadata.json"
     },
     {
@@ -116,6 +142,8 @@
       "totalQbank": 5022,
       "totalQuestions": 5025,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/pediatrics.json",
+      "subjectSha": "c5bc8b80e4e3",
       "medMcqMetadataPath": "content/pediatrics/qbank/MedMCQ/metadata.json"
     },
     {
@@ -124,6 +152,8 @@
       "totalQbank": 7414,
       "totalQuestions": 7418,
       "totalFlashcards": 2,
+      "indexPath": "content/indexes/subjects/pharmacology.json",
+      "subjectSha": "7eb231c9e293",
       "medMcqMetadataPath": "content/pharmacology/qbank/MedMCQ/metadata.json"
     },
     {
@@ -132,6 +162,8 @@
       "totalQbank": 5597,
       "totalQuestions": 5601,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/physiology.json",
+      "subjectSha": "e804ea7b7506",
       "medMcqMetadataPath": "content/physiology/qbank/MedMCQ/metadata.json"
     },
     {
@@ -140,6 +172,8 @@
       "totalQbank": 6644,
       "totalQuestions": 6647,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/psm.json",
+      "subjectSha": "2a417b0ac457",
       "medMcqMetadataPath": "content/psm/qbank/MedMCQ/metadata.json"
     },
     {
@@ -148,6 +182,8 @@
       "totalQbank": 2803,
       "totalQuestions": 2806,
       "totalFlashcards": 0,
+      "indexPath": "content/indexes/subjects/psychiatry.json",
+      "subjectSha": "71434c937b64",
       "medMcqMetadataPath": "content/psychiatry/qbank/MedMCQ/metadata.json"
     },
     {
@@ -156,6 +192,8 @@
       "totalQbank": 2405,
       "totalQuestions": 2407,
       "totalFlashcards": 2,
+      "indexPath": "content/indexes/subjects/radiology.json",
+      "subjectSha": "a764bf6081ad",
       "medMcqMetadataPath": "content/radiology/qbank/MedMCQ/metadata.json"
     },
     {
@@ -164,7 +202,38 @@
       "totalQbank": 9434,
       "totalQuestions": 9438,
       "totalFlashcards": 1,
+      "indexPath": "content/indexes/subjects/surgery.json",
+      "subjectSha": "73e7f4356e97",
       "medMcqMetadataPath": "content/surgery/qbank/MedMCQ/metadata.json"
+    }
+  ],
+  "exams": [
+    {
+      "exam": "FMGE",
+      "slug": "fmge",
+      "totalPyqs": 22,
+      "totalQbank": 23,
+      "totalQuestions": 45,
+      "indexPath": "content/indexes/exams/fmge.json",
+      "examSha": "2b8428a4155f"
+    },
+    {
+      "exam": "INI_CET",
+      "slug": "inicet",
+      "totalPyqs": 20,
+      "totalQbank": 48,
+      "totalQuestions": 68,
+      "indexPath": "content/indexes/exams/inicet.json",
+      "examSha": "3a54b64102cb"
+    },
+    {
+      "exam": "NEET_PG",
+      "slug": "neetpg",
+      "totalPyqs": 20,
+      "totalQbank": 16,
+      "totalQuestions": 36,
+      "indexPath": "content/indexes/exams/neetpg.json",
+      "examSha": "5f7a2a639dd7"
     }
   ]
 }

@@ -11,6 +11,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -38,13 +39,19 @@ fun ProfileSettingsScreen(
     onToggleHaptics: (Boolean) -> Unit,
     onToggleSound: (Boolean) -> Unit,
     onCheckUpdates: () -> Unit,
+    onOpenQBankManager: () -> Unit,
+    onPauseQBankDownload: () -> Unit,
+    onResumeQBankDownload: () -> Unit,
     onCheckOrOpenAppUpdate: () -> Unit,
     onTogglePrereleaseUpdates: (Boolean) -> Unit,
     onShareAppLink: () -> Unit,
     onResetStatistics: () -> Unit
 ) {
     val prefs = uiState.preferences
-    val isCheckingUpdates = uiState.syncStatus is SyncStatus.Syncing
+    val syncStatus = uiState.syncStatus
+    val isCheckingUpdates = syncStatus is SyncStatus.Checking
+    val isSyncingUpdates = syncStatus is SyncStatus.Syncing
+    val isPausedUpdates = syncStatus is SyncStatus.Paused
     val appUpdateStatus = uiState.appUpdateStatus
     val isCheckingAppUpdate = appUpdateStatus is AppUpdateStatus.Checking ||
         appUpdateStatus is AppUpdateStatus.Downloading
@@ -372,21 +379,126 @@ fun ProfileSettingsScreen(
                         ListItem(
                             headlineContent = { Text("Question Bank Updates") },
                             supportingContent = {
-                                val contentStatusText = when (val status = uiState.syncStatus) {
-                                    is SyncStatus.Syncing -> status.message
-                                    is SyncStatus.Error -> status.message
-                                    else -> "${uiState.questions.size} questions · ${uiState.papers.size} papers · ${prefs.lastSyncedLabel}"
+                                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    val contentStatusText = when (syncStatus) {
+                                        is SyncStatus.Checking -> syncStatus.message
+                                        is SyncStatus.Syncing -> syncStatus.message
+                                        is SyncStatus.Paused -> "${syncStatus.downloadedCount} / ${syncStatus.totalCount} saved · Paused (tap Continue to resume)"
+                                        is SyncStatus.UpdateAvailable -> "Update v${syncStatus.remoteVersion} available (${syncStatus.remainingCount} Qs to download)"
+                                        is SyncStatus.Error -> syncStatus.message
+                                        else -> "${uiState.questions.size} questions · ${uiState.papers.size} papers · ${prefs.lastSyncedLabel}"
+                                    }
+                                    Text(
+                                        text = contentStatusText,
+                                        color = if (syncStatus is SyncStatus.UpdateAvailable || isSyncingUpdates || isPausedUpdates) {
+                                            MaterialTheme.colorScheme.primary
+                                        } else if (syncStatus is SyncStatus.Error) {
+                                            MaterialTheme.colorScheme.error
+                                        } else {
+                                            MaterialTheme.colorScheme.onSurfaceVariant
+                                        }
+                                    )
+                                    val barTotal = when (syncStatus) {
+                                        is SyncStatus.Syncing -> syncStatus.totalCount
+                                        is SyncStatus.Paused -> syncStatus.totalCount
+                                        else -> 0
+                                    }
+                                    val barDone = when (syncStatus) {
+                                        is SyncStatus.Syncing -> syncStatus.downloadedCount
+                                        is SyncStatus.Paused -> syncStatus.downloadedCount
+                                        else -> 0
+                                    }
+                                    if (barTotal > 0) {
+                                        LinearProgressIndicator(
+                                            progress = { (barDone.toFloat() / barTotal.toFloat()).coerceIn(0f, 1f) },
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .height(5.dp)
+                                                .clip(CircleShape),
+                                            trackColor = MaterialTheme.colorScheme.surfaceContainerHighest
+                                        )
+                                    }
+                                    Row(
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        when {
+                                            isSyncingUpdates -> {
+                                                FilledTonalButton(
+                                                    onClick = onPauseQBankDownload,
+                                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
+                                                    modifier = Modifier
+                                                        .heightIn(min = 36.dp)
+                                                        .testTag("settings_pause_qbank_button")
+                                                ) {
+                                                    Icon(Icons.Rounded.Pause, contentDescription = null, modifier = Modifier.size(16.dp))
+                                                    Spacer(Modifier.width(4.dp))
+                                                    Text("Pause", style = MaterialTheme.typography.labelMedium)
+                                                }
+                                            }
+                                            isPausedUpdates -> {
+                                                Button(
+                                                    onClick = onResumeQBankDownload,
+                                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
+                                                    modifier = Modifier
+                                                        .heightIn(min = 36.dp)
+                                                        .testTag("settings_continue_qbank_button")
+                                                ) {
+                                                    Icon(Icons.Rounded.PlayArrow, contentDescription = null, modifier = Modifier.size(16.dp))
+                                                    Spacer(Modifier.width(4.dp))
+                                                    Text("Continue", style = MaterialTheme.typography.labelMedium)
+                                                }
+                                            }
+                                            syncStatus is SyncStatus.UpdateAvailable -> {
+                                                FilledTonalButton(
+                                                    onClick = onOpenQBankManager,
+                                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
+                                                    modifier = Modifier
+                                                        .heightIn(min = 36.dp)
+                                                        .testTag("settings_update_qbank_button")
+                                                ) {
+                                                    Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(16.dp))
+                                                    Spacer(Modifier.width(4.dp))
+                                                    Text("Update", style = MaterialTheme.typography.labelMedium)
+                                                }
+                                            }
+                                        }
+                                        OutlinedButton(
+                                            onClick = onOpenQBankManager,
+                                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
+                                            modifier = Modifier
+                                                .heightIn(min = 36.dp)
+                                                .testTag("settings_manage_subjects_button")
+                                        ) {
+                                            Icon(Icons.Rounded.CloudDownload, contentDescription = null, modifier = Modifier.size(16.dp))
+                                            Spacer(Modifier.width(4.dp))
+                                            Text("Subjects", style = MaterialTheme.typography.labelMedium)
+                                        }
+                                    }
                                 }
-                                Text(contentStatusText)
                             },
-                            leadingContent = { Icon(Icons.Rounded.Refresh, contentDescription = null) },
+                            leadingContent = {
+                                Icon(
+                                    imageVector = when {
+                                        isPausedUpdates -> Icons.Rounded.PauseCircle
+                                        syncStatus is SyncStatus.UpdateAvailable -> Icons.Rounded.CloudDownload
+                                        else -> Icons.Rounded.Refresh
+                                    },
+                                    contentDescription = null,
+                                    tint = if (isSyncingUpdates || isPausedUpdates || syncStatus is SyncStatus.UpdateAvailable) {
+                                        MaterialTheme.colorScheme.primary
+                                    } else {
+                                        LocalContentColor.current
+                                    }
+                                )
+                            },
                             trailingContent = {
                                 if (isCheckingUpdates) {
                                     CircularProgressIndicator(
                                         modifier = Modifier.size(20.dp),
                                         strokeWidth = 2.dp
                                     )
-                                } else {
+                                } else if (!isSyncingUpdates && !isPausedUpdates) {
                                     TextButton(
                                         onClick = onCheckUpdates,
                                         modifier = Modifier.testTag("check_updates_button")

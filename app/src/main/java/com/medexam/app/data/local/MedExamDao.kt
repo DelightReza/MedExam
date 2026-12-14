@@ -7,6 +7,12 @@ import androidx.room.Query
 import androidx.room.Transaction
 import kotlinx.coroutines.flow.Flow
 
+data class CachedQuestionMeta(
+    val id: String,
+    val subjectId: String,
+    val packId: String
+)
+
 @Dao
 interface MedExamDao {
     // --- Remote GitHub Content Cache Tables ---
@@ -16,8 +22,14 @@ interface MedExamDao {
     @Query("SELECT COUNT(*) FROM questions_cache")
     suspend fun countCachedQuestions(): Int
 
+    @Query("SELECT id, subjectId, packId FROM questions_cache")
+    suspend fun getCachedQuestionMeta(): List<CachedQuestionMeta>
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertCachedQuestions(questions: List<CachedQuestionEntity>)
+
+    @Query("DELETE FROM questions_cache WHERE id IN (:ids)")
+    suspend fun deleteCachedQuestionsByIds(ids: List<String>)
 
     @Query("DELETE FROM questions_cache")
     suspend fun clearCachedQuestions()

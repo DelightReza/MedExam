@@ -32,6 +32,9 @@ class PreferencesRepository(private val context: Context) {
         val GITHUB_BRANCH = stringPreferencesKey("github_branch")
         val LIBRARY_VERSION = stringPreferencesKey("library_version")
         val LAST_SYNCED = stringPreferencesKey("last_synced_label")
+        val PENDING_SYNC_VERSION = stringPreferencesKey("pending_sync_version")
+        val AUX_SYNCED_VERSION = stringPreferencesKey("aux_synced_version")
+        val SUBJECT_SYNC_SHAS = stringPreferencesKey("subject_sync_shas")
         val ENABLE_PRERELEASE_UPDATES = booleanPreferencesKey("enable_prerelease_updates")
     }
 
@@ -54,6 +57,9 @@ class PreferencesRepository(private val context: Context) {
             githubBranch = prefs[Keys.GITHUB_BRANCH] ?: "main",
             libraryVersion = prefs[Keys.LIBRARY_VERSION] ?: "Not synced",
             lastSyncedLabel = prefs[Keys.LAST_SYNCED] ?: "Not synced yet",
+            pendingSyncVersion = prefs[Keys.PENDING_SYNC_VERSION] ?: "",
+            auxSyncedVersion = prefs[Keys.AUX_SYNCED_VERSION] ?: "",
+            subjectSyncShas = decodeSubjectShas(prefs[Keys.SUBJECT_SYNC_SHAS]),
             enablePrereleaseUpdates = prefs[Keys.ENABLE_PRERELEASE_UPDATES] ?: false
         )
     }
@@ -86,14 +92,59 @@ class PreferencesRepository(private val context: Context) {
         context.medExamDataStore.edit { it[Keys.SOUND] = enabled }
     }
 
-    suspend fun updateSyncMetadata(version: String, label: String) {
+    suspend fun updateSyncMetadata(version: String, label: String, pendingVersion: String = "") {
         context.medExamDataStore.edit {
             it[Keys.LIBRARY_VERSION] = version
             it[Keys.LAST_SYNCED] = label
+            it[Keys.PENDING_SYNC_VERSION] = pendingVersion
+        }
+    }
+
+    suspend fun updatePartialSyncState(pendingVersion: String, label: String) {
+        context.medExamDataStore.edit {
+            it[Keys.PENDING_SYNC_VERSION] = pendingVersion
+            it[Keys.LAST_SYNCED] = label
+        }
+    }
+
+    suspend fun setAuxSyncedVersion(version: String) {
+        context.medExamDataStore.edit {
+            it[Keys.AUX_SYNCED_VERSION] = version
+        }
+    }
+
+    suspend fun setSubjectSyncedSha(subjectId: String, sha: String) {
+        if (subjectId.isBlank() || sha.isBlank()) return
+        context.medExamDataStore.edit { prefs ->
+            val current = decodeSubjectShas(prefs[Keys.SUBJECT_SYNC_SHAS]).toMutableMap()
+            current[subjectId] = sha
+            prefs[Keys.SUBJECT_SYNC_SHAS] = encodeSubjectShas(current)
         }
     }
 
     suspend fun setEnablePrereleaseUpdates(enabled: Boolean) {
         context.medExamDataStore.edit { it[Keys.ENABLE_PRERELEASE_UPDATES] = enabled }
+    }
+
+    private fun decodeSubjectShas(raw: String?): Map<String, String> {
+        if (raw.isNullOrBlank()) return emptyMap()
+        return buildMap {
+            for (part in raw.split(';')) {
+                val idx = part.indexOf('=')
+                if (idx > 0 && idx < part.lastIndex) {
+                    val key = part.substring(0, idx).trim()
+                    val value = part.substring(idx + 1).trim()
+                    if (key.isNotBlank() && value.isNotBlank()) {
+                        put(key, value)
+                    }
+                }
+            }
+        }
+    }
+
+    private fun encodeSubjectShas(map: Map<String, String>): String {
+        return map.entries
+            .sortedBy { it.key }
+            .joinToString(";") { "${it.key}=${it.value}" }
     }
 }

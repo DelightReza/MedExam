@@ -328,9 +328,40 @@ data class ActiveSessionState(
 
 sealed interface SyncStatus {
     data object Idle : SyncStatus
-    data class Syncing(val message: String) : SyncStatus
+    data class Checking(val message: String = "Checking for question bank updates...") : SyncStatus
+    data class Syncing(
+        val message: String,
+        val downloadedCount: Int = 0,
+        val totalCount: Int = 0,
+        val activeSubjectId: String? = null
+    ) : SyncStatus
+    data class Paused(
+        val version: String,
+        val downloadedCount: Int,
+        val totalCount: Int,
+        val activeSubjectId: String? = null,
+        val message: String = "Download paused"
+    ) : SyncStatus
+    data class UpdateAvailable(
+        val remoteVersion: String,
+        val localVersion: String,
+        val downloadedCount: Int,
+        val totalCount: Int
+    ) : SyncStatus {
+        val remainingCount: Int get() = (totalCount - downloadedCount).coerceAtLeast(0)
+    }
     data class Synced(val version: String, val questionCount: Int, val label: String) : SyncStatus
     data class Error(val message: String) : SyncStatus
+}
+
+data class SubjectDownloadProgress(
+    val subjectId: String,
+    val downloadedCount: Int,
+    val totalRemoteCount: Int,
+    val isDownloading: Boolean = false
+) {
+    val remainingCount: Int get() = (totalRemoteCount - downloadedCount).coerceAtLeast(0)
+    val isComplete: Boolean get() = totalRemoteCount > 0 && downloadedCount >= totalRemoteCount
 }
 
 data class UserPreferences(
@@ -348,8 +379,14 @@ data class UserPreferences(
     val githubBranch: String = "main",
     val libraryVersion: String = "Not synced",
     val lastSyncedLabel: String = "Not synced yet",
+    val pendingSyncVersion: String = "",
+    val auxSyncedVersion: String = "",
+    val subjectSyncShas: Map<String, String> = emptyMap(),
     val enablePrereleaseUpdates: Boolean = false
 ) {
     val rawBaseUrl: String
         get() = "https://raw.githubusercontent.com/$githubOwner/$githubRepo/$githubBranch"
+
+    val displayLibraryVersion: String
+        get() = libraryVersion.substringBefore('#').ifBlank { "Not synced" }
 }

@@ -50,6 +50,9 @@ fun HomeScreen(
     onSelectExam: (ExamType) -> Unit,
     onResumeLearning: () -> Unit,
     onSyncFromGitHub: () -> Unit,
+    onOpenQBankManager: () -> Unit,
+    onPauseQBankDownload: () -> Unit,
+    onResumeQBankDownload: () -> Unit,
     onStartSprint: (DailySprint) -> Unit,
     onOpenMistakeNotebook: () -> Unit,
     onOpenImageBank: () -> Unit,
@@ -222,7 +225,28 @@ fun HomeScreen(
                     StudyLibraryHeroCard(
                         syncStatus = uiState.syncStatus,
                         examLabel = uiState.preferences.targetExam.displayName,
+                        onOpenManager = onOpenQBankManager,
+                        onPause = onPauseQBankDownload,
+                        onContinue = onResumeQBankDownload,
                         onRefresh = onSyncFromGitHub
+                    )
+                }
+            }
+
+            // 1b. Non-intrusive Live Download / Paused / Update Banner when user already has playable questions
+            if (uiState.continueLearning != null && (
+                    uiState.syncStatus is SyncStatus.Syncing ||
+                    uiState.syncStatus is SyncStatus.Paused ||
+                    uiState.syncStatus is SyncStatus.UpdateAvailable
+                )
+            ) {
+                item(key = "home_qbank_download_banner") {
+                    QBankDownloadBannerCard(
+                        syncStatus = uiState.syncStatus,
+                        downloadedUsableCount = uiState.questions.size,
+                        onPause = onPauseQBankDownload,
+                        onContinue = onResumeQBankDownload,
+                        onOpenManager = onOpenQBankManager
                     )
                 }
             }
@@ -576,12 +600,153 @@ private fun ContinueLearningHeroCard(
 }
 
 @Composable
+private fun QBankDownloadBannerCard(
+    syncStatus: SyncStatus,
+    downloadedUsableCount: Int,
+    onPause: () -> Unit,
+    onContinue: () -> Unit,
+    onOpenManager: () -> Unit
+) {
+    val isSyncing = syncStatus is SyncStatus.Syncing
+    val isPaused = syncStatus is SyncStatus.Paused
+    val (done, total) = when (syncStatus) {
+        is SyncStatus.Syncing -> syncStatus.downloadedCount to syncStatus.totalCount
+        is SyncStatus.Paused -> syncStatus.downloadedCount to syncStatus.totalCount
+        is SyncStatus.UpdateAvailable -> syncStatus.downloadedCount to syncStatus.totalCount
+        else -> 0 to 0
+    }
+    val progress = if (total > 0) (done.toFloat() / total.toFloat()).coerceIn(0f, 1f) else 0f
+
+    Card(
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("home_qbank_download_banner")
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                Icon(
+                    imageVector = when {
+                        isSyncing -> Icons.Rounded.Downloading
+                        isPaused -> Icons.Rounded.PauseCircle
+                        else -> Icons.Rounded.CloudDownload
+                    },
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = when (syncStatus) {
+                            is SyncStatus.Syncing -> syncStatus.message
+                            is SyncStatus.Paused -> "QBank Download Paused ($done / $total)"
+                            is SyncStatus.UpdateAvailable -> "QBank Update v${syncStatus.remoteVersion} Available"
+                            else -> "Question Bank Updates"
+                        },
+                        style = MaterialTheme.typography.titleSmall,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = "$downloadedUsableCount questions ready to practice now",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+
+            if (total > 0) {
+                LinearProgressIndicator(
+                    progress = { progress },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(5.dp)
+                        .clip(CircleShape),
+                    trackColor = MaterialTheme.colorScheme.surfaceContainerHighest
+                )
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                when {
+                    isSyncing -> {
+                        FilledTonalButton(
+                            onClick = onPause,
+                            modifier = Modifier
+                                .heightIn(min = 42.dp)
+                                .testTag("home_pause_download_button")
+                        ) {
+                            Icon(Icons.Rounded.Pause, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(4.dp))
+                            Text("Pause")
+                        }
+                    }
+                    isPaused -> {
+                        Button(
+                            onClick = onContinue,
+                            modifier = Modifier
+                                .heightIn(min = 42.dp)
+                                .testTag("home_continue_download_button")
+                        ) {
+                            Icon(Icons.Rounded.PlayArrow, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(4.dp))
+                            Text("Continue")
+                        }
+                    }
+                    else -> {
+                        Button(
+                            onClick = onOpenManager,
+                            modifier = Modifier
+                                .heightIn(min = 42.dp)
+                                .testTag("home_update_qbank_button")
+                        ) {
+                            Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(4.dp))
+                            Text("Update")
+                        }
+                    }
+                }
+                OutlinedButton(
+                    onClick = onOpenManager,
+                    modifier = Modifier
+                        .heightIn(min = 42.dp)
+                        .testTag("home_manage_subjects_button")
+                ) {
+                    Text("Subjects")
+                }
+            }
+        }
+    }
+}
+
+@Composable
 private fun StudyLibraryHeroCard(
     syncStatus: SyncStatus,
     examLabel: String,
+    onOpenManager: () -> Unit,
+    onPause: () -> Unit,
+    onContinue: () -> Unit,
     onRefresh: () -> Unit
 ) {
-    val isLoading = syncStatus is SyncStatus.Syncing
+    val isChecking = syncStatus is SyncStatus.Checking
+    val isSyncing = syncStatus is SyncStatus.Syncing
+    val isPaused = syncStatus is SyncStatus.Paused
+    val progress = when (syncStatus) {
+        is SyncStatus.Syncing -> if (syncStatus.totalCount > 0) (syncStatus.downloadedCount.toFloat() / syncStatus.totalCount).coerceIn(0f, 1f) else null
+        is SyncStatus.Paused -> if (syncStatus.totalCount > 0) (syncStatus.downloadedCount.toFloat() / syncStatus.totalCount).coerceIn(0f, 1f) else null
+        else -> null
+    }
     Card(
         shape = RoundedCornerShape(28.dp),
         colors = CardDefaults.cardColors(
@@ -627,9 +792,12 @@ private fun StudyLibraryHeroCard(
                     color = MaterialTheme.colorScheme.onPrimaryContainer
                 )
                 val statusDescription = when (syncStatus) {
+                    is SyncStatus.Checking -> syncStatus.message
                     is SyncStatus.Syncing -> syncStatus.message
+                    is SyncStatus.Paused -> "Download paused (${syncStatus.downloadedCount}/${syncStatus.totalCount}). Tap Continue or pick individual subjects."
+                    is SyncStatus.UpdateAvailable -> "${syncStatus.totalCount} PYQs & MedMCQ questions ready to download all at once or per subject."
                     is SyncStatus.Error -> syncStatus.message
-                    else -> "Download the latest PYQs and QBank questions directly from GitHub to start practicing."
+                    else -> "Download the full QBank or pick individual subjects to start practicing right away."
                 }
                 Text(
                     text = statusDescription,
@@ -638,8 +806,18 @@ private fun StudyLibraryHeroCard(
                 )
             }
 
-            if (isLoading) {
+            if (isChecking || (isSyncing && progress == null)) {
                 LinearProgressIndicator(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(6.dp)
+                        .clip(CircleShape),
+                    color = MaterialTheme.colorScheme.primary,
+                    trackColor = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.14f)
+                )
+            } else if (progress != null) {
+                LinearProgressIndicator(
+                    progress = { progress },
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(6.dp)
@@ -651,29 +829,74 @@ private fun StudyLibraryHeroCard(
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.End,
+                horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.End),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Button(
-                    onClick = onRefresh,
-                    enabled = !isLoading,
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = MaterialTheme.colorScheme.primary,
-                        contentColor = MaterialTheme.colorScheme.onPrimary
-                    ),
+                OutlinedButton(
+                    onClick = onOpenManager,
                     modifier = Modifier
                         .heightIn(min = 48.dp)
-                        .testTag("home_load_questions_button")
+                        .testTag("home_choose_subjects_button")
                 ) {
-                    Icon(Icons.Rounded.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        when {
-                            isLoading -> "Syncing..."
-                            syncStatus is SyncStatus.Error -> "Retry Sync"
-                            else -> "Check for Questions"
+                    Text("Subjects")
+                }
+
+                when {
+                    isSyncing -> {
+                        Button(
+                            onClick = onPause,
+                            colors = ButtonDefaults.buttonColors(
+                                containerColor = MaterialTheme.colorScheme.primary,
+                                contentColor = MaterialTheme.colorScheme.onPrimary
+                            ),
+                            modifier = Modifier
+                                .heightIn(min = 48.dp)
+                                .testTag("home_hero_pause_button")
+                        ) {
+                            Icon(Icons.Rounded.Pause, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(Modifier.width(6.dp))
+                            Text("Pause")
                         }
-                    )
+                    }
+                    isPaused -> {
+                        Button(
+                            onClick = onContinue,
+                            colors = ButtonDefaults.buttonColors(
+                                containerColor = MaterialTheme.colorScheme.primary,
+                                contentColor = MaterialTheme.colorScheme.onPrimary
+                            ),
+                            modifier = Modifier
+                                .heightIn(min = 48.dp)
+                                .testTag("home_hero_continue_button")
+                        ) {
+                            Icon(Icons.Rounded.PlayArrow, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(Modifier.width(6.dp))
+                            Text("Continue")
+                        }
+                    }
+                    else -> {
+                        Button(
+                            onClick = if (syncStatus is SyncStatus.UpdateAvailable) onOpenManager else onRefresh,
+                            enabled = !isChecking,
+                            colors = ButtonDefaults.buttonColors(
+                                containerColor = MaterialTheme.colorScheme.primary,
+                                contentColor = MaterialTheme.colorScheme.onPrimary
+                            ),
+                            modifier = Modifier
+                                .heightIn(min = 48.dp)
+                                .testTag("home_load_questions_button")
+                        ) {
+                            Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(Modifier.width(6.dp))
+                            Text(
+                                when {
+                                    isChecking -> "Checking..."
+                                    syncStatus is SyncStatus.Error -> "Retry"
+                                    else -> "Download QBank"
+                                }
+                            )
+                        }
+                    }
                 }
             }
         }

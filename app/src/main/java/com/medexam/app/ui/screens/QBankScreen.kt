@@ -28,6 +28,7 @@ import com.medexam.app.domain.ExamType
 import com.medexam.app.domain.MedicalSubject
 import com.medexam.app.domain.Question
 import com.medexam.app.domain.SubjectCategory
+import com.medexam.app.domain.SubjectDownloadProgress
 import com.medexam.app.domain.SubjectTopicStat
 import com.medexam.app.domain.buildSubjectTopicStats
 import com.medexam.app.domain.formatTopicDisplayName
@@ -68,6 +69,10 @@ fun QBankScreen(
     onSelectSubject: (String) -> Unit,
     onClearSelectedSubject: () -> Unit,
     onOpenGlobalFilter: () -> Unit,
+    onOpenQBankManager: () -> Unit,
+    onDownloadSubject: (String) -> Unit,
+    onRefreshSubject: (String) -> Unit,
+    onPauseDownload: () -> Unit,
     onSolveSubject: (MedicalSubject, String?, String?, ExamType?, String?) -> Unit
 ) {
     var selectedCategory by remember { mutableStateOf(SubjectCategory.ALL) }
@@ -149,6 +154,8 @@ fun QBankScreen(
                 QBankSubjectListPane(
                     stats = filteredStats,
                     topicCountBySubjectId = topicCountBySubjectId,
+                    subjectDownloadProgress = uiState.subjectDownloadProgress,
+                    hasPendingDownloads = uiState.isQBankUpdateAvailable,
                     selectedCategory = selectedCategory,
                     onSelectCategory = { selectedCategory = it },
                     selectedQuickFilter = selectedQuickFilter,
@@ -157,6 +164,9 @@ fun QBankScreen(
                     onSearchQueryChange = { searchQuery = it },
                     activeFilterCount = uiState.globalFilter.activeFilterCount,
                     onOpenGlobalFilter = onOpenGlobalFilter,
+                    onOpenQBankManager = onOpenQBankManager,
+                    onDownloadSubject = onDownloadSubject,
+                    onPauseDownload = onPauseDownload,
                     selectedSubjectId = activeSubjectStat?.subject?.id,
                     onSubjectClick = { onSelectSubject(it.id) }
                 )
@@ -167,9 +177,13 @@ fun QBankScreen(
                     SubjectDetailDrillDownScreen(
                         stat = activeSubjectStat,
                         subjectQuestions = questionsBySubjectId[activeSubjectStat.subject.id].orEmpty(),
+                        downloadProgress = uiState.subjectDownloadProgress[activeSubjectStat.subject.id],
                         attemptsByQuestionId = uiState.attemptsByQuestionId,
                         showBackButton = false,
                         onBack = onClearSelectedSubject,
+                        onDownloadSubject = { onDownloadSubject(activeSubjectStat.subject.id) },
+                        onRefreshSubject = { onRefreshSubject(activeSubjectStat.subject.id) },
+                        onPauseDownload = onPauseDownload,
                         onSolveAll = { sourceOverride ->
                             onSolveSubject(
                                 activeSubjectStat.subject,
@@ -197,9 +211,13 @@ fun QBankScreen(
             SubjectDetailDrillDownScreen(
                 stat = activeSubjectStat,
                 subjectQuestions = questionsBySubjectId[activeSubjectStat.subject.id].orEmpty(),
+                downloadProgress = uiState.subjectDownloadProgress[activeSubjectStat.subject.id],
                 attemptsByQuestionId = uiState.attemptsByQuestionId,
                 showBackButton = true,
                 onBack = onClearSelectedSubject,
+                onDownloadSubject = { onDownloadSubject(activeSubjectStat.subject.id) },
+                onRefreshSubject = { onRefreshSubject(activeSubjectStat.subject.id) },
+                onPauseDownload = onPauseDownload,
                 onSolveAll = { sourceOverride ->
                     onSolveSubject(
                         activeSubjectStat.subject,
@@ -223,6 +241,8 @@ fun QBankScreen(
             QBankSubjectListPane(
                 stats = filteredStats,
                 topicCountBySubjectId = topicCountBySubjectId,
+                subjectDownloadProgress = uiState.subjectDownloadProgress,
+                hasPendingDownloads = uiState.isQBankUpdateAvailable,
                 selectedCategory = selectedCategory,
                 onSelectCategory = { selectedCategory = it },
                 selectedQuickFilter = selectedQuickFilter,
@@ -231,6 +251,9 @@ fun QBankScreen(
                 onSearchQueryChange = { searchQuery = it },
                 activeFilterCount = uiState.globalFilter.activeFilterCount,
                 onOpenGlobalFilter = onOpenGlobalFilter,
+                onOpenQBankManager = onOpenQBankManager,
+                onDownloadSubject = onDownloadSubject,
+                onPauseDownload = onPauseDownload,
                 selectedSubjectId = null,
                 onSubjectClick = { onSelectSubject(it.id) }
             )
@@ -243,6 +266,8 @@ fun QBankScreen(
 private fun QBankSubjectListPane(
     stats: List<SubjectProgressStat>,
     topicCountBySubjectId: Map<String, Int>,
+    subjectDownloadProgress: Map<String, SubjectDownloadProgress>,
+    hasPendingDownloads: Boolean,
     selectedCategory: SubjectCategory,
     onSelectCategory: (SubjectCategory) -> Unit,
     selectedQuickFilter: QBankQuickFilter,
@@ -251,6 +276,9 @@ private fun QBankSubjectListPane(
     onSearchQueryChange: (String) -> Unit,
     activeFilterCount: Int,
     onOpenGlobalFilter: () -> Unit,
+    onOpenQBankManager: () -> Unit,
+    onDownloadSubject: (String) -> Unit,
+    onPauseDownload: () -> Unit,
     selectedSubjectId: String?,
     onSubjectClick: (MedicalSubject) -> Unit
 ) {
@@ -270,6 +298,20 @@ private fun QBankSubjectListPane(
                     scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer
                 ),
                 actions = {
+                    IconButton(
+                        onClick = onOpenQBankManager,
+                        modifier = Modifier.testTag("qbank_download_manager_button")
+                    ) {
+                        BadgedBox(
+                            badge = {
+                                if (hasPendingDownloads) {
+                                    Badge()
+                                }
+                            }
+                        ) {
+                            Icon(Icons.Rounded.CloudDownload, contentDescription = "Manage QBank downloads")
+                        }
+                    }
                     IconButton(
                         onClick = onOpenGlobalFilter,
                         modifier = Modifier.testTag("qbank_filter_button")
@@ -372,10 +414,14 @@ private fun QBankSubjectListPane(
             // 19 Subject Cards
             items(stats, key = { it.subject.id }) { stat ->
                 val liveTopicCount = topicCountBySubjectId[stat.subject.id] ?: 0
+                val dlProgress = subjectDownloadProgress[stat.subject.id]
                 SubjectListCard(
                     stat = stat,
                     topicCount = liveTopicCount,
+                    downloadProgress = dlProgress,
                     isSelected = stat.subject.id == selectedSubjectId,
+                    onDownloadClick = { onDownloadSubject(stat.subject.id) },
+                    onPauseClick = onPauseDownload,
                     onClick = { onSubjectClick(stat.subject) }
                 )
             }
@@ -387,11 +433,19 @@ private fun QBankSubjectListPane(
 private fun SubjectListCard(
     stat: SubjectProgressStat,
     topicCount: Int,
+    downloadProgress: SubjectDownloadProgress?,
     isSelected: Boolean,
+    onDownloadClick: () -> Unit,
+    onPauseClick: () -> Unit,
     onClick: () -> Unit
 ) {
     val semantic = LocalMedExamColors.current
-    val progress = (stat.solvedCount.toFloat() / stat.totalQuestions.coerceAtLeast(1)).coerceIn(0f, 1f)
+    val hasPendingRemote = downloadProgress != null && downloadProgress.totalRemoteCount > 0 && !downloadProgress.isComplete
+    val progress = if (stat.totalQuestions > 0) {
+        (stat.solvedCount.toFloat() / stat.totalQuestions.coerceAtLeast(1)).coerceIn(0f, 1f)
+    } else if (downloadProgress != null && downloadProgress.totalRemoteCount > 0) {
+        (downloadProgress.downloadedCount.toFloat() / downloadProgress.totalRemoteCount.toFloat()).coerceIn(0f, 1f)
+    } else 0f
     val chipBg = when {
         stat.solvedCount == 0 -> MaterialTheme.colorScheme.surfaceVariant
         stat.accuracyPercent >= 70 -> semantic.heatmapHigh
@@ -421,7 +475,7 @@ private fun SubjectListCard(
                 .fillMaxWidth()
                 .padding(14.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(14.dp)
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             Box(
                 modifier = Modifier
@@ -463,10 +517,23 @@ private fun SubjectListCard(
                     }
                 }
                 val topicLabel = if (topicCount == 1) "1 topic" else "$topicCount topics"
+                val subtitleText = when {
+                    downloadProgress?.isDownloading == true ->
+                        "Downloading ${downloadProgress.downloadedCount}/${downloadProgress.totalRemoteCount} Qs..."
+                    stat.totalQuestions == 0 && hasPendingRemote ->
+                        "0 / ${downloadProgress.totalRemoteCount} downloaded · Tap icon to download"
+                    hasPendingRemote ->
+                        "${stat.solvedCount}/${stat.totalQuestions} solved · $topicLabel · ${downloadProgress.remainingCount} more online"
+                    else ->
+                        "${stat.solvedCount} / ${stat.totalQuestions} solved · $topicLabel"
+                }
                 Text(
-                    text = "${stat.solvedCount} / ${stat.totalQuestions} solved · $topicLabel",
+                    text = subtitleText,
                     style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                    color = if (downloadProgress?.isDownloading == true) MaterialTheme.colorScheme.primary
+                    else MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
                 )
                 LinearProgressIndicator(
                     progress = { progress },
@@ -478,17 +545,51 @@ private fun SubjectListCard(
                 )
             }
 
-            Surface(
-                shape = RoundedCornerShape(8.dp),
-                color = chipBg
-            ) {
-                Text(
-                    text = if (stat.solvedCount == 0) "New" else "${stat.accuracyPercent}%",
-                    style = MaterialTheme.typography.labelMedium,
-                    fontWeight = FontWeight.SemiBold,
-                    color = chipText,
-                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
-                )
+            if (downloadProgress?.isDownloading == true) {
+                FilledTonalIconButton(
+                    onClick = onPauseClick,
+                    modifier = Modifier
+                        .size(48.dp)
+                        .testTag("qbank_pause_subject_${stat.subject.id}")
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        CircularProgressIndicator(modifier = Modifier.size(30.dp), strokeWidth = 2.dp)
+                        Icon(
+                            imageVector = Icons.Rounded.Pause,
+                            contentDescription = "Pause downloading ${stat.subject.name}",
+                            modifier = Modifier.size(16.dp)
+                        )
+                    }
+                }
+            } else if (hasPendingRemote) {
+                FilledTonalIconButton(
+                    onClick = onDownloadClick,
+                    modifier = Modifier
+                        .size(48.dp)
+                        .testTag("qbank_download_subject_${stat.subject.id}")
+                ) {
+                    Icon(
+                        imageVector = if (downloadProgress.downloadedCount > 0) Icons.Rounded.PlayArrow else Icons.Rounded.Download,
+                        contentDescription = if (downloadProgress.downloadedCount > 0) {
+                            "Continue downloading ${stat.subject.name}"
+                        } else {
+                            "Download ${stat.subject.name}"
+                        }
+                    )
+                }
+            } else {
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = chipBg
+                ) {
+                    Text(
+                        text = if (stat.solvedCount == 0) "New" else "${stat.accuracyPercent}%",
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.SemiBold,
+                        color = chipText,
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                    )
+                }
             }
         }
     }
@@ -499,9 +600,13 @@ private fun SubjectListCard(
 fun SubjectDetailDrillDownScreen(
     stat: SubjectProgressStat,
     subjectQuestions: List<Question>,
+    downloadProgress: SubjectDownloadProgress?,
     attemptsByQuestionId: Map<String, QuestionAttemptEntity>,
     showBackButton: Boolean,
     onBack: () -> Unit,
+    onDownloadSubject: () -> Unit,
+    onRefreshSubject: () -> Unit,
+    onPauseDownload: () -> Unit,
     onSolveAll: (sourceOverride: String?) -> Unit,
     onSolveTopic: (topicId: String, topicName: String, sourceOverride: String?) -> Unit
 ) {
@@ -568,6 +673,41 @@ fun SubjectDetailDrillDownScreen(
                     }
                 },
                 actions = {
+                    if (downloadProgress?.isDownloading == true) {
+                        IconButton(
+                            onClick = onPauseDownload,
+                            modifier = Modifier.testTag("subject_detail_pause_button")
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                CircularProgressIndicator(modifier = Modifier.size(28.dp), strokeWidth = 2.dp)
+                                Icon(
+                                    imageVector = Icons.Rounded.Pause,
+                                    contentDescription = "Pause downloading ${stat.subject.name}",
+                                    modifier = Modifier.size(16.dp)
+                                )
+                            }
+                        }
+                    } else if (downloadProgress != null && downloadProgress.remainingCount > 0) {
+                        IconButton(
+                            onClick = onDownloadSubject,
+                            modifier = Modifier.testTag("subject_detail_download_button")
+                        ) {
+                            Icon(
+                                imageVector = if (downloadProgress.downloadedCount > 0) Icons.Rounded.PlayArrow else Icons.Rounded.Download,
+                                contentDescription = "Download remaining ${stat.subject.name} questions"
+                            )
+                        }
+                    } else {
+                        IconButton(
+                            onClick = onRefreshSubject,
+                            modifier = Modifier.testTag("subject_detail_refresh_button")
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Refresh,
+                                contentDescription = "Refresh ${stat.subject.name} questions"
+                            )
+                        }
+                    }
                     FilledTonalButton(
                         onClick = { onSolveAll(activeSourceOverride) },
                         modifier = Modifier
@@ -718,18 +858,41 @@ fun SubjectDetailDrillDownScreen(
                                 modifier = Modifier.size(32.dp)
                             )
                             Text(
-                                text = if (isEmptyBank) "No topics loaded yet" else "No matching topics",
+                                text = if (isEmptyBank) "${stat.subject.name} not downloaded yet" else "No matching topics",
                                 style = MaterialTheme.typography.titleSmall
                             )
                             Text(
                                 text = if (isEmptyBank) {
-                                    "Topics appear automatically once the question bank finishes syncing."
+                                    "Download ${stat.subject.shortName} on its own to unlock all its topics immediately."
                                 } else {
                                     "Try another keyword or switch the topic filter."
                                 },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
                             )
+                            if (isEmptyBank) {
+                                if (downloadProgress?.isDownloading == true) {
+                                    FilledTonalButton(
+                                        onClick = onPauseDownload,
+                                        modifier = Modifier.heightIn(min = 48.dp)
+                                    ) {
+                                        Icon(Icons.Rounded.Pause, contentDescription = null, modifier = Modifier.size(18.dp))
+                                        Spacer(Modifier.width(6.dp))
+                                        Text("Pause (${downloadProgress.downloadedCount}/${downloadProgress.totalRemoteCount})")
+                                    }
+                                } else {
+                                    Button(
+                                        onClick = onDownloadSubject,
+                                        modifier = Modifier
+                                            .heightIn(min = 48.dp)
+                                            .testTag("download_empty_subject_${stat.subject.id}")
+                                    ) {
+                                        Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(18.dp))
+                                        Spacer(Modifier.width(6.dp))
+                                        Text("Download ${stat.subject.shortName}")
+                                    }
+                                }
+                            }
                         }
                     }
                 }

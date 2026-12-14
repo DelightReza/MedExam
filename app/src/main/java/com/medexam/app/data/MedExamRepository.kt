@@ -91,106 +91,457 @@ class MedExamRepository(
         }
     }
 
+    data class CatalogSyncCheck(
+        val catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
+        val downloadedTotalForVersion: Int,
+        val downloadedBySubjectForVersion: Map<String, Int>,
+        val totalCachedInRoom: Int,
+        val isFullyUpToDate: Boolean,
+        val isPartialResume: Boolean
+    )
+
+    data class IncrementalSyncResult(
+        val version: String,
+        val downloadedTotalForVersion: Int,
+        val totalCatalogCount: Int,
+        val downloadedBySubjectForVersion: Map<String, Int>,
+        val isFullyComplete: Boolean,
+        val label: String
+    )
+
     suspend fun cachedQuestionCount(): Int = dao.countCachedQuestions()
 
     /**
-     * Fetches manifest.json + question indexes/files + papers + flashcards + IBQs from GitHub
-     * and caches them locally in Room SQLite for offline study after sync.
+     * Fast metadata-only check against GitHub manifest + indexes.
+     * Computes exact downloaded vs total counts overall and per subject without downloading questions.
      */
-    suspend fun syncFromGitHub(
-        onProgress: (String) -> Unit = {}
-    ): Result<SyncStatus.Synced> {
+    suspend fun inspectRemoteCatalog(): Result<CatalogSyncCheck> {
         val prefs = prefsRepo.preferencesFlow.first()
-        val existingCount = dao.countCachedQuestions()
-        if (existingCount > 0 && prefs.libraryVersion.isNotBlank() && prefs.libraryVersion != "Not synced") {
-            onProgress("Checking for content updates...")
-            val remoteVersion = gitHubService.fetchRemoteManifestVersion(
-                owner = prefs.githubOwner,
-                repo = prefs.githubRepo,
-                branch = prefs.githubBranch
-            ).getOrNull()
-            if (!remoteVersion.isNullOrBlank() && remoteVersion == prefs.libraryVersion) {
-                val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
-                val label = "Up to date · ${sdf.format(Date())}"
-                prefsRepo.updateSyncMetadata(remoteVersion, label)
-                return Result.success(
-                    SyncStatus.Synced(
-                        version = remoteVersion,
-                        questionCount = existingCount,
-                        label = label
-                    )
-                )
-            }
-        }
-        val result = gitHubService.fetchRepositoryContent(
+        return gitHubService.fetchRemoteCatalog(
             owner = prefs.githubOwner,
             repo = prefs.githubRepo,
-            branch = prefs.githubBranch,
-            onProgress = onProgress
-        )
-        return result.map { bundle ->
-            val currentCount = dao.countCachedQuestions()
-            val hasRemoteQuestions = bundle.questions.isNotEmpty()
-
-            onProgress("Saving ${bundle.questions.size} questions to device cache...")
-            // Replace cached question/paper/image libraries only when remote has content or cache is empty
-            if (hasRemoteQuestions || currentCount == 0) {
-                dao.replaceCachedQuestions(bundle.questions)
-            }
-            if (bundle.papers.isNotEmpty()) {
-                dao.replaceCachedPapers(bundle.papers)
-            } else if (hasRemoteQuestions) {
-                // Auto-synthesize PYP papers grouped by Exam + Year if papers.json is empty
-                val autoPapers = synthesizePapersFromQuestions(bundle.questions)
-                if (autoPapers.isNotEmpty()) {
-                    dao.replaceCachedPapers(autoPapers)
-                }
-            }
-            if (bundle.images.isNotEmpty()) {
-                dao.replaceCachedImages(bundle.images)
-            }
-            if (bundle.flashcards.isNotEmpty()) {
-                // IGNORE keeps existing SM-2 intervals/easeFactor intact while adding new GitHub cards!
-                dao.insertNewFlashcardsIgnoreExisting(bundle.flashcards)
-            }
-
-            val effectiveCount = if (hasRemoteQuestions) bundle.questions.size else existingCount
-            val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
-            val label = "Synced · ${sdf.format(Date())}"
-            if (hasRemoteQuestions || existingCount == 0) {
-                prefsRepo.updateSyncMetadata(bundle.version, label)
-            }
-
-            SyncStatus.Synced(
-                version = if (hasRemoteQuestions) bundle.version else prefs.libraryVersion,
-                questionCount = effectiveCount,
-                label = label
-            )
+            branch = prefs.githubBranch
+        ).map { catalog ->
+            computeCatalogCheck(catalog, prefs)
         }
     }
 
-    private fun synthesizePapersFromQuestions(questions: List<CachedQuestionEntity>): List<CachedPaperEntity> {
-        return questions
-            .filter { it.year > 0 }
-            .groupBy { it.examName to it.year }
-            .map { (key, qs) ->
-                val (examName, year) = key
-                val examDisplay = ExamType.entries.firstOrNull { it.name == examName }?.displayName ?: examName
-                CachedPaperEntity(
-                    id = "pyp_${examName.lowercase()}_$year",
-                    examName = examName,
-                    title = "$examDisplay $year",
-                    year = year,
-                    sessionLabel = "${qs.size} Extracted PYQs · GitHub Synced",
-                    questionIdsJson = CachedContentMapper.encodeStringList(qs.map { it.id }),
-                    sectionMinutes = when (examName) {
-                        "INI_CET" -> 45
-                        "FMGE" -> 50
-                        else -> 42
+    suspend fun computeCatalogCheck(
+        catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
+        prefsOverride: UserPreferences? = null
+    ): CatalogSyncCheck {
+        val prefs = prefsOverride ?: prefsRepo.preferencesFlow.first()
+        val meta = dao.getCachedQuestionMeta()
+
+        if (catalog.isSplitCatalog) {
+            val roomCountsBySubject = meta.groupingBy { it.subjectId.trim().lowercase() }.eachCount()
+            val downloadedBySubject = LinkedHashMap<String, Int>(catalog.subjectSpecs.size)
+            var downloadedTotal = 0
+            var allSubjectsSynced = catalog.subjectSpecs.isNotEmpty()
+
+            for ((subjectId, spec) in catalog.subjectSpecs) {
+                val remoteTotal = spec.totalQuestions.coerceAtLeast(0)
+                val roomCount = roomCountsBySubject[subjectId] ?: 0
+                val savedSha = prefs.subjectSyncShas[subjectId].orEmpty()
+                val shaMatches = spec.subjectSha.isNotBlank() && savedSha == spec.subjectSha
+                val subjectSynced = remoteTotal == 0 || (shaMatches && roomCount >= remoteTotal)
+
+                val effectiveDone = when {
+                    subjectSynced -> remoteTotal
+                    roomCount >= remoteTotal && remoteTotal > 0 -> (remoteTotal - 1).coerceAtLeast(0)
+                    else -> roomCount.coerceAtMost(remoteTotal)
+                }
+
+                downloadedBySubject[subjectId] = effectiveDone
+                downloadedTotal += effectiveDone
+                if (!subjectSynced) {
+                    allSubjectsSynced = false
+                }
+            }
+
+            val isFullyUpToDate = catalog.totalQuestions > 0 && allSubjectsSynced
+            val isPartialResume = !isFullyUpToDate && downloadedTotal > 0
+
+            if (isFullyUpToDate && prefs.libraryVersion != catalog.revisionKey) {
+                val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
+                prefsRepo.updateSyncMetadata(catalog.revisionKey, "Synced · ${sdf.format(Date())}", pendingVersion = "")
+            }
+
+            return CatalogSyncCheck(
+                catalog = catalog,
+                downloadedTotalForVersion = downloadedTotal,
+                downloadedBySubjectForVersion = downloadedBySubject,
+                totalCachedInRoom = meta.size,
+                isFullyUpToDate = isFullyUpToDate,
+                isPartialResume = isPartialResume
+            )
+        }
+
+        // Legacy monolithic catalog path
+        val upToDateIds = upToDateIdsForPointers(meta, catalog.pointers, catalog, prefs.libraryVersion)
+
+        val downloadedBySubject = mutableMapOf<String, Int>()
+        var downloadedTotal = 0
+        for (pointer in catalog.pointers) {
+            if (pointer.qid.trim().uppercase() in upToDateIds) {
+                downloadedTotal++
+                downloadedBySubject[pointer.subjectId] = (downloadedBySubject[pointer.subjectId] ?: 0) + 1
+            }
+        }
+
+        val revisionMatches = prefs.libraryVersion == catalog.revisionKey ||
+            prefs.pendingSyncVersion == catalog.revisionKey ||
+            (catalog.hasPerQuestionHashes && downloadedTotal >= catalog.totalQuestions)
+
+        val isFullyUpToDate = catalog.totalQuestions > 0 &&
+            downloadedTotal >= catalog.totalQuestions &&
+            revisionMatches
+
+        val isPartialResume = !isFullyUpToDate && downloadedTotal > 0
+
+        if (isFullyUpToDate && prefs.libraryVersion != catalog.revisionKey) {
+            val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
+            prefsRepo.updateSyncMetadata(catalog.revisionKey, "Synced · ${sdf.format(Date())}", pendingVersion = "")
+        }
+
+        return CatalogSyncCheck(
+            catalog = catalog,
+            downloadedTotalForVersion = downloadedTotal,
+            downloadedBySubjectForVersion = downloadedBySubject,
+            totalCachedInRoom = meta.size,
+            isFullyUpToDate = isFullyUpToDate,
+            isPartialResume = isPartialResume
+        )
+    }
+
+    /**
+     * Resumable incremental download for the full QBank OR a single [subjectIdFilter].
+     * - For split per-subject catalogs (`content/indexes/subjects/{subject}.json`), streams ONLY
+     *   one lightweight subject index at a time via JsonReader, keeping RAM constant even for 100k+ Qs.
+     * - Compares per-question `sha` hashes so ONLY newly added or modified question JSONs are
+     *   downloaded, overwriting outdated rows in place without losing study progress.
+     * - Flushes every batch of ~36 questions directly into Room so already-downloaded questions
+     *   are immediately usable and survive Pause or app restart.
+     */
+    suspend fun downloadCatalogIncremental(
+        catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
+        subjectIdFilter: String? = null,
+        forceRefresh: Boolean = false,
+        onProgress: (downloadedCount: Int, totalCount: Int, currentSubjectId: String?) -> Unit
+    ): Result<IncrementalSyncResult> {
+        val prefs = prefsRepo.preferencesFlow.first()
+
+        return try {
+            // 1. Sync lightweight papers, flashcards & explicit image bank once per catalog revision (or on forceRefresh)
+            if (prefs.auxSyncedVersion != catalog.revisionKey || (forceRefresh && subjectIdFilter == null)) {
+                gitHubService.fetchAuxiliaryContent(catalog, forceRefresh = forceRefresh).onSuccess { aux ->
+                    if (aux.papers.isNotEmpty()) {
+                        dao.replaceCachedPapers(aux.papers)
                     }
+                    if (aux.explicitImages.isNotEmpty()) {
+                        dao.upsertCachedImages(aux.explicitImages)
+                    }
+                    if (aux.flashcards.isNotEmpty()) {
+                        dao.insertNewFlashcardsIgnoreExisting(aux.flashcards)
+                    }
+                    prefsRepo.setAuxSyncedVersion(catalog.revisionKey)
+                }
+            }
+
+            if (catalog.isSplitCatalog) {
+                downloadSplitCatalogIncremental(
+                    catalog = catalog,
+                    initialPrefs = prefs,
+                    subjectIdFilter = subjectIdFilter,
+                    forceRefresh = forceRefresh,
+                    onProgress = onProgress
+                )
+            } else {
+                downloadLegacyCatalogIncremental(
+                    catalog = catalog,
+                    prefs = prefs,
+                    subjectIdFilter = subjectIdFilter,
+                    forceRefresh = forceRefresh,
+                    onProgress = onProgress
                 )
             }
-            .sortedByDescending { it.year }
+        } catch (ce: kotlinx.coroutines.CancellationException) {
+            // Preserve partial progress label cleanly when paused
+            kotlinx.coroutines.withContext(kotlinx.coroutines.NonCancellable) {
+                val check = computeCatalogCheck(catalog)
+                prefsRepo.updatePartialSyncState(
+                    pendingVersion = catalog.revisionKey,
+                    label = "Paused · ${check.downloadedTotalForVersion}/${catalog.totalQuestions} Qs"
+                )
+            }
+            throw ce
+        } catch (t: Throwable) {
+            Result.failure(t)
+        }
+    }
+
+    private suspend fun downloadSplitCatalogIncremental(
+        catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
+        initialPrefs: UserPreferences,
+        subjectIdFilter: String?,
+        forceRefresh: Boolean,
+        onProgress: (downloadedCount: Int, totalCount: Int, currentSubjectId: String?) -> Unit
+    ): Result<IncrementalSyncResult> {
+        val preCheck = computeCatalogCheck(catalog, initialPrefs)
+        val subjectsToProcess = if (subjectIdFilter != null) {
+            listOfNotNull(catalog.subjectSpecs[subjectIdFilter])
+        } else if (forceRefresh) {
+            catalog.subjectSpecs.values.toList()
+        } else {
+            catalog.subjectSpecs.values.filter { spec ->
+                val savedSha = initialPrefs.subjectSyncShas[spec.subjectId].orEmpty()
+                val done = preCheck.downloadedBySubjectForVersion[spec.subjectId] ?: 0
+                !(spec.subjectSha.isNotBlank() && savedSha == spec.subjectSha && done >= spec.totalQuestions)
+            }
+        }
+
+        val scopeTotal = if (subjectIdFilter != null) {
+            catalog.subjectTotals[subjectIdFilter] ?: 0
+        } else {
+            catalog.totalQuestions
+        }
+
+        var completedOutsideCurrent = if (subjectIdFilter != null) {
+            0
+        } else {
+            catalog.subjectSpecs.values
+                .filter { spec -> subjectsToProcess.none { it.subjectId == spec.subjectId } }
+                .sumOf { it.totalQuestions }
+        }
+
+        for (spec in subjectsToProcess) {
+            val subjectPointers = gitHubService.fetchSubjectPointers(
+                catalog = catalog,
+                subjectId = spec.subjectId,
+                forceRefresh = forceRefresh
+            ).getOrElse { return Result.failure(it) }
+
+            val existingSubjectMeta = dao.getCachedQuestionMeta()
+                .filter { it.subjectId.equals(spec.subjectId, ignoreCase = true) }
+
+            val alreadyUpToDateIds = if (forceRefresh) {
+                emptySet()
+            } else {
+                upToDateIdsForPointers(existingSubjectMeta, subjectPointers, catalog, initialPrefs.libraryVersion)
+            }
+
+            val pointersToFetch = if (forceRefresh) {
+                subjectPointers
+            } else {
+                subjectPointers.filter { it.qid.trim().uppercase() !in alreadyUpToDateIds }
+            }
+            val alreadyDoneInSubject = subjectPointers.size - pointersToFetch.size
+
+            if (pointersToFetch.isNotEmpty()) {
+                val baseDone = completedOutsideCurrent + alreadyDoneInSubject
+                prefsRepo.updatePartialSyncState(
+                    pendingVersion = catalog.revisionKey,
+                    label = "Downloading · $baseDone/$scopeTotal Qs"
+                )
+
+                gitHubService.downloadPointersIncrementally(
+                    catalog = catalog,
+                    pointersToDownload = pointersToFetch,
+                    alreadyDownloadedCount = baseDone,
+                    totalTargetCount = scopeTotal.coerceAtLeast(baseDone + pointersToFetch.size),
+                    forceRefresh = forceRefresh,
+                    onBatchReady = { batchQuestions, derivedImages ->
+                        if (batchQuestions.isNotEmpty()) {
+                            dao.upsertCachedQuestions(batchQuestions)
+                        }
+                        if (derivedImages.isNotEmpty()) {
+                            dao.upsertCachedImages(derivedImages)
+                        }
+                    },
+                    onProgress = onProgress
+                )
+            } else {
+                onProgress(
+                    (completedOutsideCurrent + subjectPointers.size).coerceAtMost(scopeTotal),
+                    scopeTotal,
+                    spec.subjectId
+                )
+            }
+
+            // Verify this subject reached 100% and prune any orphan QIDs removed from this subject
+            val refreshedSubjectMeta = dao.getCachedQuestionMeta()
+                .filter { it.subjectId.equals(spec.subjectId, ignoreCase = true) }
+            val refreshedUpToDate = upToDateIdsForPointers(refreshedSubjectMeta, subjectPointers, catalog, initialPrefs.libraryVersion)
+            val subjectDoneCount = subjectPointers.count { it.qid.trim().uppercase() in refreshedUpToDate }
+
+            if (subjectPointers.isEmpty() || subjectDoneCount >= subjectPointers.size) {
+                val validIds = subjectPointers.map { it.qid.trim().uppercase() }.toSet()
+                val staleIds = refreshedSubjectMeta
+                    .filter { it.id.trim().uppercase() !in validIds }
+                    .map { it.id }
+                if (staleIds.isNotEmpty()) {
+                    staleIds.chunked(400).forEach { dao.deleteCachedQuestionsByIds(it) }
+                }
+                if (spec.subjectSha.isNotBlank()) {
+                    prefsRepo.setSubjectSyncedSha(spec.subjectId, spec.subjectSha)
+                }
+            }
+
+            completedOutsideCurrent += spec.totalQuestions
+        }
+
+        val postCheck = computeCatalogCheck(catalog)
+        val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
+        val label = if (postCheck.isFullyUpToDate) {
+            val l = "Synced · ${sdf.format(Date())}"
+            prefsRepo.updateSyncMetadata(catalog.revisionKey, l, pendingVersion = "")
+            l
+        } else {
+            val l = "${postCheck.downloadedTotalForVersion} / ${catalog.totalQuestions} downloaded"
+            prefsRepo.updatePartialSyncState(pendingVersion = catalog.revisionKey, label = l)
+            l
+        }
+
+        return Result.success(
+            IncrementalSyncResult(
+                version = catalog.version,
+                downloadedTotalForVersion = postCheck.downloadedTotalForVersion,
+                totalCatalogCount = catalog.totalQuestions,
+                downloadedBySubjectForVersion = postCheck.downloadedBySubjectForVersion,
+                isFullyComplete = postCheck.isFullyUpToDate,
+                label = label
+            )
+        )
+    }
+
+    private suspend fun downloadLegacyCatalogIncremental(
+        catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
+        prefs: UserPreferences,
+        subjectIdFilter: String?,
+        forceRefresh: Boolean,
+        onProgress: (downloadedCount: Int, totalCount: Int, currentSubjectId: String?) -> Unit
+    ): Result<IncrementalSyncResult> {
+        val existingMeta = dao.getCachedQuestionMeta()
+        val alreadyUpToDateIds = if (forceRefresh) {
+            emptySet()
+        } else {
+            upToDateIdsForPointers(existingMeta, catalog.pointers, catalog, prefs.libraryVersion)
+        }
+
+        val scopedPointers = if (subjectIdFilter != null) {
+            catalog.pointers.filter { it.subjectId == subjectIdFilter }
+        } else {
+            catalog.pointers
+        }
+        val pointersToFetch = if (forceRefresh) {
+            scopedPointers
+        } else {
+            scopedPointers.filter { it.qid.trim().uppercase() !in alreadyUpToDateIds }
+        }
+        val alreadyDoneInScope = scopedPointers.size - pointersToFetch.size
+
+        if (pointersToFetch.isNotEmpty()) {
+            prefsRepo.updatePartialSyncState(
+                pendingVersion = catalog.revisionKey,
+                label = "Downloading · $alreadyDoneInScope/${scopedPointers.size} Qs"
+            )
+
+            gitHubService.downloadPointersIncrementally(
+                catalog = catalog,
+                pointersToDownload = pointersToFetch,
+                alreadyDownloadedCount = alreadyDoneInScope,
+                totalTargetCount = scopedPointers.size,
+                forceRefresh = forceRefresh,
+                onBatchReady = { batchQuestions, derivedImages ->
+                    if (batchQuestions.isNotEmpty()) {
+                        dao.upsertCachedQuestions(batchQuestions)
+                    }
+                    if (derivedImages.isNotEmpty()) {
+                        dao.upsertCachedImages(derivedImages)
+                    }
+                },
+                onProgress = onProgress
+            )
+        }
+
+        val refreshedMeta = dao.getCachedQuestionMeta()
+        val refreshedUpToDateIds = upToDateIdsForPointers(refreshedMeta, catalog.pointers, catalog, prefs.libraryVersion)
+        val downloadedBySubject = mutableMapOf<String, Int>()
+        var totalDownloadedForVersion = 0
+        for (pointer in catalog.pointers) {
+            if (pointer.qid.trim().uppercase() in refreshedUpToDateIds) {
+                totalDownloadedForVersion++
+                downloadedBySubject[pointer.subjectId] = (downloadedBySubject[pointer.subjectId] ?: 0) + 1
+            }
+        }
+
+        val isFullyComplete = catalog.totalQuestions > 0 && totalDownloadedForVersion >= catalog.totalQuestions
+        val sdf = SimpleDateFormat("MMM d, HH:mm", Locale.getDefault())
+        val label: String
+
+        if (isFullyComplete) {
+            val validCatalogIds = catalog.pointers.map { it.qid.trim().uppercase() }.toSet()
+            val staleIds = refreshedMeta
+                .filter { it.id.trim().uppercase() !in validCatalogIds }
+                .map { it.id }
+            if (staleIds.isNotEmpty()) {
+                staleIds.chunked(400).forEach { dao.deleteCachedQuestionsByIds(it) }
+            }
+            label = "Synced · ${sdf.format(Date())}"
+            prefsRepo.updateSyncMetadata(catalog.revisionKey, label, pendingVersion = "")
+        } else {
+            label = "$totalDownloadedForVersion / ${catalog.totalQuestions} downloaded"
+            prefsRepo.updatePartialSyncState(pendingVersion = catalog.revisionKey, label = label)
+        }
+
+        return Result.success(
+            IncrementalSyncResult(
+                version = catalog.version,
+                downloadedTotalForVersion = totalDownloadedForVersion,
+                totalCatalogCount = catalog.totalQuestions,
+                downloadedBySubjectForVersion = downloadedBySubject,
+                isFullyComplete = isFullyComplete,
+                label = label
+            )
+        )
+    }
+
+    /**
+     * Determines which pointers are already up-to-date in Room:
+     * - If a pointer has a per-question content hash (`sha`), it is up-to-date ONLY when the
+     *   cached row's stamp matches `@h<sha>` — so unchanged questions are skipped across
+     *   catalog updates while edited old JSONs are automatically re-downloaded.
+     * - Otherwise (legacy index without `sha`), falls back to catalog revisionKey matching
+     *   (`version#updatedAt`), detecting both version bumps and same-day `updatedAt` updates.
+     */
+    private fun upToDateIdsForPointers(
+        meta: List<CachedQuestionMeta>,
+        pointers: List<com.medexam.app.data.remote.QuestionIndexPointer>,
+        catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
+        completedLibraryRevision: String
+    ): Set<String> {
+        val metaById = HashMap<String, CachedQuestionMeta>(meta.size)
+        for (row in meta) {
+            metaById[row.id.trim().uppercase()] = row
+        }
+        val revisionSuffix = "@v${catalog.revisionKey}"
+        val isLegacyCompleteMatch = completedLibraryRevision == catalog.revisionKey &&
+            catalog.revisionKey.isNotBlank()
+
+        return buildSet(pointers.size) {
+            for (pointer in pointers) {
+                val normId = pointer.qid.trim().uppercase()
+                val cached = metaById[normId] ?: continue
+                val upToDate = if (pointer.contentHash.isNotBlank()) {
+                    cached.packId.endsWith("@h${pointer.contentHash}")
+                } else {
+                    isLegacyCompleteMatch || cached.packId.endsWith(revisionSuffix)
+                }
+                if (upToDate) {
+                    add(normId)
+                }
+            }
+        }
     }
 
     suspend fun recordAnswer(

@@ -494,7 +494,7 @@ def main() -> None:
             "mediaCount": len(media_files),
             "filePattern": "MedMCQID_XXXX.json",
             "mediaPattern": "media/MedMCQIDMedia_XXXX.jpg",
-            "indexPath": "content/qbank_index.json",
+            "indexPath": f"content/indexes/subjects/{subj}.json",
             "updatedAt": updated_at,
         }
         write_tasks.append((os.path.join(medmcq_dir, "metadata.json"), metadata_payload))
