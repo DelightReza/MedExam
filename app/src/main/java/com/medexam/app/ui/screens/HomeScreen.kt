@@ -244,7 +244,7 @@ fun HomeScreen(
                 item(key = "home_qbank_download_banner") {
                     QBankDownloadBannerCard(
                         syncStatus = uiState.syncStatus,
-                        downloadedUsableCount = uiState.questions.size,
+                        downloadedUsableCount = uiState.totalDownloadedQuestions,
                         onPause = onPauseQBankDownload,
                         onContinue = onResumeQBankDownload,
                         onOpenManager = onOpenQBankManager
@@ -467,7 +467,7 @@ fun HomeScreen(
 
     if (showFullScreenSearch) {
         HomeFullScreenSearchDialog(
-            hasDownloadedQuestions = uiState.questions.isNotEmpty(),
+            hasDownloadedQuestions = uiState.totalDownloadedQuestions > 0,
             searchResults = uiState.searchResults,
             onSearchQueryChange = onSearchQueryChange,
             onDismiss = { showFullScreenSearch = false },

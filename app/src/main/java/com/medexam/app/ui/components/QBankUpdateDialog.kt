@@ -53,7 +53,7 @@ fun QBankUpdateDialog(
         }
         is SyncStatus.Paused -> syncStatus.totalCount.coerceAtLeast(uiState.remoteCatalogTotal)
         is SyncStatus.UpdateAvailable -> syncStatus.totalCount.coerceAtLeast(uiState.remoteCatalogTotal)
-        else -> uiState.remoteCatalogTotal.coerceAtLeast(uiState.questions.size)
+        else -> uiState.remoteCatalogTotal.coerceAtLeast(uiState.totalDownloadedQuestions)
     }
 
     val downloadedQuestions = when (syncStatus) {
@@ -87,7 +87,7 @@ fun QBankUpdateDialog(
         isChecking -> "Checking Question Bank..."
         isSyncing -> "Downloading Question Bank"
         isPaused -> "Resume Question Bank"
-        syncStatus is SyncStatus.UpdateAvailable -> if (uiState.questions.isEmpty()) {
+        syncStatus is SyncStatus.UpdateAvailable -> if (uiState.totalDownloadedQuestions == 0) {
             "Download Question Bank"
         } else {
             "QBank Update Available"
@@ -238,9 +238,9 @@ fun QBankUpdateDialog(
                             )
                         }
 
-                        if (uiState.questions.isNotEmpty() && !isSynced) {
+                        if (uiState.totalDownloadedQuestions > 0 && !isSynced) {
                             Text(
-                                text = "${uiState.questions.size} downloaded questions are ready to study right now — even while paused or downloading.",
+                                text = "${uiState.totalDownloadedQuestions} downloaded questions are ready to study right now — even while paused or downloading.",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.primary
                             )
@@ -271,7 +271,7 @@ fun QBankUpdateDialog(
                                             .heightIn(min = 48.dp)
                                             .testTag("qbank_dialog_study_now_button")
                                     ) {
-                                        Text(if (uiState.questions.isNotEmpty()) "Study Now" else "Hide")
+                                        Text(if (uiState.totalDownloadedQuestions > 0) "Study Now" else "Hide")
                                     }
                                 }
                                 isPaused -> {
@@ -286,7 +286,7 @@ fun QBankUpdateDialog(
                                         Spacer(Modifier.width(6.dp))
                                         Text("Continue")
                                     }
-                                    if (uiState.questions.isNotEmpty()) {
+                                    if (uiState.totalDownloadedQuestions > 0) {
                                         OutlinedButton(
                                             onClick = onDismiss,
                                             modifier = Modifier
@@ -337,7 +337,7 @@ fun QBankUpdateDialog(
                                         modifier = Modifier
                                             .heightIn(min = 48.dp)
                                     ) {
-                                        Text(if (uiState.questions.isNotEmpty()) "Study Saved" else "Later")
+                                        Text(if (uiState.totalDownloadedQuestions > 0) "Study Saved" else "Later")
                                     }
                                 }
                             }

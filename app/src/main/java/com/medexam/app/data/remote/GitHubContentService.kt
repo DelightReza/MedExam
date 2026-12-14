@@ -853,22 +853,11 @@ class GitHubContentService {
                 continue
             }
 
-            val parsedEntities = try {
-                val cacheKey = refreshNonce ?: bundle.sha.ifBlank { catalog.revisionKey }
-                val rawJson = fetchRawString("${catalog.rawBase}/${bundle.path}", cacheKey = cacheKey)
-                val basePackId = "bundle_${bundle.id}@v${catalog.revisionKey}"
-                val defaultSource = if (bundle.exam.isNotBlank()) "PYQ" else "QBANK"
-                parseQuestionsJson(
-                    rawJson = rawJson,
-                    rawBase = catalog.rawBase,
-                    defaultPackId = basePackId,
-                    defaultSourceType = defaultSource
-                )
-            } catch (ce: CancellationException) {
-                throw ce
-            } catch (_: Throwable) {
-                emptyList()
-            }
+            val parsedEntities = fetchAndParseBundle(
+                catalog = catalog,
+                bundle = bundle,
+                refreshNonce = refreshNonce
+            )
 
             if (parsedEntities.isNotEmpty()) {
                 withContext(NonCancellable) {
@@ -909,6 +898,33 @@ class GitHubContentService {
         }
 
         totalSaved
+    }
+
+    /**
+     * Fetches and parses a single 500-question chunk bundle in its own stack frame so the raw
+     * JSON string and temporary JSONObject/JSONArray trees become eligible for GC immediately
+     * once the compact [CachedQuestionEntity] list is returned.
+     */
+    private fun fetchAndParseBundle(
+        catalog: RemoteQBankCatalog,
+        bundle: QuestionBundleSpec,
+        refreshNonce: String?
+    ): List<CachedQuestionEntity> {
+        val bundleUrl = "${catalog.rawBase}/${bundle.path.trimStart('/')}"
+        val cacheKey = refreshNonce ?: bundle.sha.ifBlank { catalog.revisionKey }
+        return try {
+            val rawJson = fetchRawString(bundleUrl, cacheKey = cacheKey)
+            parseQuestionsJson(
+                rawJson = rawJson,
+                rawBase = catalog.rawBase,
+                defaultPackId = "bundle_${bundle.id}@v${catalog.revisionKey}"
+            )
+        } catch (_: OutOfMemoryError) {
+            System.gc()
+            emptyList()
+        } catch (_: Throwable) {
+            emptyList()
+        }
     }
 
     private fun readQuestionPointerObject(

@@ -1,8 +1,31 @@
 package com.medexam.app.domain
 
+import com.medexam.app.data.local.ExamYearAggregateRow
 import com.medexam.app.data.local.QuestionAttemptEntity
+import com.medexam.app.data.local.TopicAggregateRow
 import java.util.Locale
 import kotlin.math.roundToInt
+
+fun TopicAggregateRow.toSubjectTopicStat(): SubjectTopicStat {
+    val canonicalTopicId = topicId.trim().ifBlank { "general" }
+    val displayName = formatTopicDisplayName(
+        rawName = topicName,
+        fallbackTopicId = canonicalTopicId
+    )
+    val accuracy = if (solvedCount > 0) ((correctCount * 100.0) / solvedCount).roundToInt() else 0
+    return SubjectTopicStat(
+        topicId = canonicalTopicId,
+        name = displayName,
+        totalQuestions = totalCount,
+        solvedCount = solvedCount,
+        correctCount = correctCount,
+        accuracyPercent = accuracy,
+        medMcqCount = medMcqCount,
+        pyqCount = pyqCount,
+        repeatCount = 0,
+        isCurated = medMcqCount < totalCount
+    )
+}
 
 data class SubjectTopicStat(
     val topicId: String,
@@ -224,4 +247,96 @@ fun buildAllDynamicPreviousYearPapers(questions: List<Question>): List<PreviousY
         )
     }
 }
+
+fun buildDynamicPreviousYearPapersFromAggregates(
+    aggregates: List<ExamYearAggregateRow>,
+    exam: ExamType,
+    sourceFilter: PyqSourceFilter = PyqSourceFilter.ALL,
+    sortDescending: Boolean = true
+): List<PreviousYearPaper> {
+    val rows = aggregates.filter { it.examName == exam.name && it.year in 2000..2030 }
+    if (rows.isEmpty()) return emptyList()
+
+    val sorted = if (sortDescending) rows.sortedByDescending { it.year } else rows.sortedBy { it.year }
+    val suffix = when (sourceFilter) {
+        PyqSourceFilter.ALL -> ""
+        PyqSourceFilter.CURATED -> "_curated"
+        PyqSourceFilter.MEDMCQ -> "_medmcq"
+    }
+
+    return sorted.mapNotNull { row ->
+        val curatedCount = (row.totalCount - row.medMcqCount).coerceAtLeast(0)
+        val medMcqCount = row.medMcqCount.coerceAtLeast(0)
+        val count = when (sourceFilter) {
+            PyqSourceFilter.ALL -> row.totalCount
+            PyqSourceFilter.CURATED -> curatedCount
+            PyqSourceFilter.MEDMCQ -> medMcqCount
+        }
+        if (count <= 0) return@mapNotNull null
+
+        val hasAiimsTag = exam == ExamType.INI_CET && row.aiimsCount > 0
+        val titlePrefix = if (hasAiimsTag) "INI-CET / AIIMS" else exam.displayName
+        val sessionLabel = when {
+            sourceFilter == PyqSourceFilter.CURATED -> "$count PYQs · Curated Recall"
+            sourceFilter == PyqSourceFilter.MEDMCQ -> "$count PYQs · MedMCQ Recall"
+            curatedCount > 0 && medMcqCount > 0 -> "$count PYQs · $curatedCount Curated + $medMcqCount MedMCQ"
+            curatedCount > 0 -> "$count PYQs · Curated Recall"
+            else -> "$count PYQs · MedMCQ Recall"
+        }
+        PreviousYearPaper(
+            id = "pyq_${exam.name.lowercase(Locale.US)}_${row.year}$suffix",
+            exam = exam,
+            title = "$titlePrefix ${row.year}",
+            year = row.year,
+            sessionLabel = sessionLabel,
+            questionIds = emptyList(),
+            sectionMinutes = count.coerceIn(10, 45),
+            totalQuestionCount = count,
+            sourceFilterName = sourceFilter.name,
+            isAllYearsCombined = false
+        )
+    }
+}
+
+fun buildCombinedExamPyqPaperFromAggregates(
+    exam: ExamType,
+    yearPapers: List<PreviousYearPaper>,
+    sourceFilter: PyqSourceFilter = PyqSourceFilter.ALL
+): PreviousYearPaper? {
+    if (yearPapers.size <= 1) return null
+    val totalCount = yearPapers.sumOf { it.totalQuestionCount }
+    if (totalCount <= 0) return null
+    val suffix = when (sourceFilter) {
+        PyqSourceFilter.ALL -> ""
+        PyqSourceFilter.CURATED -> "_curated"
+        PyqSourceFilter.MEDMCQ -> "_medmcq"
+    }
+    val label = if (sourceFilter == PyqSourceFilter.ALL) "PYQs" else sourceFilter.label
+    return PreviousYearPaper(
+        id = "pyq_${exam.name.lowercase(Locale.US)}_all$suffix",
+        exam = exam,
+        title = "All ${exam.displayName} $label",
+        year = yearPapers.maxOfOrNull { it.year } ?: 0,
+        sessionLabel = "$totalCount PYQs across ${yearPapers.size} years",
+        questionIds = emptyList(),
+        sectionMinutes = totalCount.coerceIn(15, 60),
+        totalQuestionCount = totalCount,
+        sourceFilterName = sourceFilter.name,
+        isAllYearsCombined = true
+    )
+}
+
+fun buildAllDynamicPreviousYearPapersFromAggregates(
+    aggregates: List<ExamYearAggregateRow>
+): List<PreviousYearPaper> {
+    return ExamType.entries.flatMap { exam ->
+        buildDynamicPreviousYearPapersFromAggregates(
+            aggregates = aggregates,
+            exam = exam,
+            sourceFilter = PyqSourceFilter.ALL,
+            sortDescending = true
+        )
+    }
+}
+
 

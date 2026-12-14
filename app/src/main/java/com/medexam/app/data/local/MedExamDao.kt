@@ -4,7 +4,9 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import androidx.room.RawQuery
 import androidx.room.Transaction
+import androidx.sqlite.db.SupportSQLiteQuery
 import kotlinx.coroutines.flow.Flow
 
 data class CachedQuestionMeta(
@@ -13,41 +15,102 @@ data class CachedQuestionMeta(
     val packId: String
 )
 
-/**
- * Lightweight metadata-only projection for hub screens (Home, QBank, PYPs, Analytics, Custom Module).
- * Omits large text blobs (stem, options, explanations, pearls) to cut heap usage by >85% at 100k+ Qs.
- */
-data class CachedQuestionSummaryRow(
-    val id: String,
+data class SubjectCountRow(
     val subjectId: String,
+    val count: Int
+)
+
+data class SubjectAggregateRow(
+    val subjectId: String,
+    val totalCount: Int,
+    val topicCount: Int,
+    val solvedCount: Int,
+    val correctCount: Int,
+    val medMcqCount: Int,
+    val pyqCount: Int
+)
+
+data class TopicAggregateRow(
     val topicId: String,
     val topicName: String,
+    val totalCount: Int,
+    val solvedCount: Int,
+    val correctCount: Int,
+    val medMcqCount: Int,
+    val pyqCount: Int
+)
+
+data class ExamYearAggregateRow(
     val examName: String,
     val year: Int,
-    val repeatTagsJson: String,
-    val formatName: String,
-    val difficultyName: String,
-    val highYieldTagsJson: String,
-    val imageUrl: String?,
-    val imageModalityName: String?,
-    val avgTimeSec: Int
+    val totalCount: Int,
+    val medMcqCount: Int,
+    val aiimsCount: Int
 )
 
 @Dao
 interface MedExamDao {
-    // --- Remote GitHub Content Cache Tables ---
+    // --- Lightweight SQLite Aggregate Queries (O(1) memory even at 100k+ questions) ---
+    @Query("SELECT COUNT(*) FROM questions_cache")
+    fun observeTotalQuestionCount(): Flow<Int>
+
     @Query(
         """
-        SELECT id, subjectId, topicId, topicName, examName, year, repeatTagsJson,
-               formatName, difficultyName, highYieldTagsJson, imageUrl, imageModalityName, avgTimeSec
-        FROM questions_cache
-        ORDER BY year DESC, id ASC
+        SELECT q.subjectId AS subjectId,
+               COUNT(*) AS totalCount,
+               COUNT(DISTINCT LOWER(TRIM(CASE WHEN q.topicId = '' THEN 'general' ELSE q.topicId END))) AS topicCount,
+               SUM(CASE WHEN a.questionId IS NOT NULL THEN 1 ELSE 0 END) AS solvedCount,
+               SUM(CASE WHEN a.isCorrect = 1 THEN 1 ELSE 0 END) AS correctCount,
+               SUM(CASE WHEN q.id LIKE 'MedMCQID_%' OR q.highYieldTagsJson LIKE '%#MedMCQA%' THEN 1 ELSE 0 END) AS medMcqCount,
+               SUM(CASE WHEN q.highYieldTagsJson LIKE '%#PYQ%' OR (q.year BETWEEN 2000 AND 2030) THEN 1 ELSE 0 END) AS pyqCount
+        FROM questions_cache q
+        LEFT JOIN question_attempts a ON q.id = a.questionId
+        GROUP BY q.subjectId
         """
     )
-    fun observeCachedQuestionSummaries(): Flow<List<CachedQuestionSummaryRow>>
+    fun observeSubjectAggregates(): Flow<List<SubjectAggregateRow>>
 
-    @Query("SELECT * FROM questions_cache ORDER BY year DESC, id ASC")
-    fun observeCachedQuestions(): Flow<List<CachedQuestionEntity>>
+    @Query(
+        """
+        SELECT examName AS examName,
+               year AS year,
+               COUNT(*) AS totalCount,
+               SUM(CASE WHEN id LIKE 'MedMCQID_%' OR highYieldTagsJson LIKE '%#MedMCQA%' THEN 1 ELSE 0 END) AS medMcqCount,
+               SUM(CASE WHEN repeatTagsJson LIKE '%AIIMS%' THEN 1 ELSE 0 END) AS aiimsCount
+        FROM questions_cache
+        WHERE year BETWEEN 2000 AND 2030
+        GROUP BY examName, year
+        ORDER BY year DESC, examName ASC
+        """
+    )
+    fun observeExamYearAggregates(): Flow<List<ExamYearAggregateRow>>
+
+    @Query(
+        """
+        SELECT q.id FROM questions_cache q
+        INNER JOIN question_attempts a ON q.id = a.questionId
+        WHERE q.formatName = 'MULTIPLE_TRUE_FALSE'
+        """
+    )
+    fun observeAttemptedMtfQuestionIds(): Flow<List<String>>
+
+    @Query("SELECT subjectId, COUNT(*) AS count FROM questions_cache GROUP BY subjectId")
+    suspend fun getCachedCountsBySubject(): List<SubjectCountRow>
+
+    @Query("SELECT COUNT(*) FROM questions_cache WHERE topicId = :topicId")
+    suspend fun countByTopicId(topicId: String): Int
+
+    @RawQuery
+    suspend fun querySubjectAggregatesRaw(query: SupportSQLiteQuery): List<SubjectAggregateRow>
+
+    @RawQuery
+    suspend fun queryTopicAggregatesRaw(query: SupportSQLiteQuery): List<TopicAggregateRow>
+
+    @RawQuery
+    suspend fun countQuestionsRaw(query: SupportSQLiteQuery): Int
+
+    @RawQuery
+    suspend fun queryQuestionsRaw(query: SupportSQLiteQuery): List<CachedQuestionEntity>
 
     @Query("SELECT * FROM questions_cache WHERE id IN (:ids)")
     suspend fun getCachedQuestionsByIds(ids: List<String>): List<CachedQuestionEntity>
@@ -87,6 +150,9 @@ interface MedExamDao {
 
     @Query("SELECT id, subjectId, packId FROM questions_cache WHERE subjectId = :subjectId")
     suspend fun getCachedQuestionMetaBySubject(subjectId: String): List<CachedQuestionMeta>
+
+    @Query("SELECT id, subjectId, packId FROM questions_cache WHERE id IN (:ids)")
+    suspend fun getCachedQuestionMetaByIds(ids: List<String>): List<CachedQuestionMeta>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertCachedQuestions(questions: List<CachedQuestionEntity>)

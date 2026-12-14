@@ -19,12 +19,15 @@ import com.medexam.app.domain.*
 @Composable
 fun GlobalFilterModalBottomSheet(
     currentFilter: QuestionFilterState,
-    matchingCountProvider: (QuestionFilterState) -> Int,
+    matchingCount: Int,
+    onDraftFilterChange: (QuestionFilterState) -> Unit,
     onApply: (QuestionFilterState) -> Unit,
     onDismiss: () -> Unit
 ) {
     var draft by remember(currentFilter) { mutableStateOf(currentFilter) }
-    val matchingCount = remember(draft) { matchingCountProvider(draft) }
+    LaunchedEffect(draft) {
+        onDraftFilterChange(draft)
+    }
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     ModalBottomSheet(

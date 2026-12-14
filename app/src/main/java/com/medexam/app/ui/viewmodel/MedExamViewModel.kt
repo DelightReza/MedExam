@@ -6,6 +6,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.medexam.app.BuildConfig
 import com.medexam.app.data.MedExamRepository
+import com.medexam.app.data.SessionQuestionBatch
 import com.medexam.app.data.local.*
 import com.medexam.app.data.remote.AppReleaseInfo
 import com.medexam.app.data.remote.AppUpdateStatus
@@ -39,14 +40,19 @@ data class ContinueLearningInfo(
     val currentQ: Int,
     val totalQ: Int,
     val exam: ExamType,
-    val questionIds: List<String>,
-    val mode: SessionMode
+    val questionIds: List<String> = emptyList(),
+    val mode: SessionMode,
+    val paperId: String? = null
 )
 
 data class MedExamUiState(
     val preferences: UserPreferences = UserPreferences(),
     val syncStatus: SyncStatus = SyncStatus.Idle,
-    val questions: List<Question> = emptyList(),
+    val totalDownloadedQuestions: Int = 0,
+    val subjectTopicCountById: Map<String, Int> = emptyMap(),
+    val subjectMedMcqCountById: Map<String, Int> = emptyMap(),
+    val examYearAggregates: List<ExamYearAggregateRow> = emptyList(),
+    val attemptedMtfQuestionIds: Set<String> = emptySet(),
     val papers: List<PreviousYearPaper> = emptyList(),
     val imageBankItems: List<ImageBankItem> = emptyList(),
     val attemptsByQuestionId: Map<String, QuestionAttemptEntity> = emptyMap(),
@@ -59,6 +65,14 @@ data class MedExamUiState(
     val testHistory: List<TestHistoryEntity> = emptyList(),
     val subjectStats: List<SubjectProgressStat> = emptyList(),
     val weakestSubjects: List<SubjectProgressStat> = emptyList(),
+    val qbankQuickFilterActive: Boolean = false,
+    val qbankFilteredStats: List<SubjectProgressStat> = emptyList(),
+    val qbankFilteredTopicCounts: Map<String, Int> = emptyMap(),
+    val selectedSubjectTopics: List<SubjectTopicStat> = emptyList(),
+    val selectedSubjectTopicsSubjectId: String? = null,
+    val customModuleMatchCount: Int = 0,
+    val globalFilterMatchCount: Int = 0,
+    val currentQuestionRelatedPytCount: Int = 0,
     val activeMistakeCount: Int = 0,
     val clearedMistakeCount: Int = 0,
     val totalBookmarkedCount: Int = 0,
@@ -66,6 +80,7 @@ data class MedExamUiState(
     val globalFilter: QuestionFilterState = QuestionFilterState(),
     val customConfig: CustomModuleConfig = CustomModuleConfig(),
     val activeSession: ActiveSessionState? = null,
+    val isSessionLoading: Boolean = false,
     val lastCompletedSession: ActiveSessionState? = null,
     val snackbarMessage: String? = null,
     val appUpdateStatus: AppUpdateStatus = AppUpdateStatus.Idle,
@@ -75,7 +90,6 @@ data class MedExamUiState(
     val remoteCatalogTotal: Int = 0,
     val examRemotePyqTotals: Map<ExamType, Int> = emptyMap(),
     val subjectDownloadProgress: Map<String, SubjectDownloadProgress> = emptyMap(),
-    val questionById: Map<String, Question> = emptyMap(),
     val activeMistakeQuestions: List<Question> = emptyList(),
     val searchResults: List<Question> = emptyList()
 ) {
@@ -86,7 +100,7 @@ data class MedExamUiState(
         get() = if (subjectDownloadProgress.isNotEmpty()) {
             subjectDownloadProgress.values.sumOf { it.downloadedCount }
         } else {
-            questions.size
+            totalDownloadedQuestions
         }
 
     val isQBankUpdateAvailable: Boolean
@@ -125,6 +139,26 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val examPyqTotals: Map<ExamType, Int> = emptyMap()
     )
 
+    private data class QBankFilterSnapshot(
+        val active: Boolean = false,
+        val stats: List<SubjectProgressStat> = emptyList(),
+        val topicCounts: Map<String, Int> = emptyMap()
+    )
+
+    private data class SubjectTopicsSnapshot(
+        val subjectId: String? = null,
+        val topics: List<SubjectTopicStat> = emptyList()
+    )
+
+    private data class DynamicQueriesSnapshot(
+        val qbankFilter: QBankFilterSnapshot = QBankFilterSnapshot(),
+        val subjectTopics: SubjectTopicsSnapshot = SubjectTopicsSnapshot(),
+        val customModuleMatchCount: Int = 0,
+        val globalFilterMatchCount: Int = 0,
+        val relatedPytCount: Int = 0,
+        val isSessionLoading: Boolean = false
+    )
+
     private val _syncStatus = MutableStateFlow<SyncStatus>(SyncStatus.Idle)
     private val _showQBankUpdateDialog = MutableStateFlow(false)
     private val _remoteCatalogMeta = MutableStateFlow(RemoteCatalogMeta())
@@ -132,15 +166,28 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     private val _globalFilter = MutableStateFlow(QuestionFilterState())
     private val _customConfig = MutableStateFlow(CustomModuleConfig())
     private val _activeSession = MutableStateFlow<ActiveSessionState?>(null)
+    private val _isSessionLoading = MutableStateFlow(false)
+    val activeSessionState: StateFlow<ActiveSessionState?> = _activeSession.asStateFlow()
+    val isSessionLoadingState: StateFlow<Boolean> = _isSessionLoading.asStateFlow()
     private val _lastCompletedSession = MutableStateFlow<ActiveSessionState?>(null)
     private val _snackbarMessage = MutableStateFlow<String?>(null)
     private val _appUpdateStatus = MutableStateFlow<AppUpdateStatus>(AppUpdateStatus.Idle)
     private val _showUpdateDialog = MutableStateFlow(false)
     private val _searchResults = MutableStateFlow<List<Question>>(emptyList())
 
+    private val _qbankFilterSnapshot = MutableStateFlow(QBankFilterSnapshot())
+    private val _subjectTopicsSnapshot = MutableStateFlow(SubjectTopicsSnapshot())
+    private val _customModuleMatchCount = MutableStateFlow(0)
+    private val _globalFilterMatchCount = MutableStateFlow(0)
+    private val _relatedPytCount = MutableStateFlow(0)
+
     private var timerJob: Job? = null
     private var sessionLoadJob: Job? = null
     private var searchJob: Job? = null
+    private var qbankFilterJob: Job? = null
+    private var subjectTopicsJob: Job? = null
+    private var globalFilterCountJob: Job? = null
+    private var relatedPytJob: Job? = null
     private var updateDownloadJob: Job? = null
     private var contentSyncJob: Job? = null
     private var catalogCheckJob: Job? = null
@@ -156,6 +203,19 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             // Silently check GitHub Releases for a newer app version and pop up if available
             checkForAppUpdate(userInitiated = false)
         }
+        // Keep Custom Module live pool count synced cleanly in SQLite without holding 100k rows in RAM
+        viewModelScope.launch {
+            combine(
+                _customConfig,
+                repository.totalQuestionCountFlow,
+                repository.attemptsFlow.map { it.size }.distinctUntilChanged(),
+                repository.bookmarkEntriesFlow.map { it.size }.distinctUntilChanged()
+            ) { cfg, _, _, _ -> cfg }
+                .collectLatest { cfg ->
+                    delay(60)
+                    _customModuleMatchCount.value = repository.countCustomModuleMatches(cfg)
+                }
+        }
     }
 
     private data class UiOverlaySnapshot(
@@ -165,11 +225,19 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val appUpdateStatus: AppUpdateStatus,
         val showUpdateDialog: Boolean,
         val showQBankUpdateDialog: Boolean,
-        val searchResults: List<Question>
+        val searchResults: List<Question>,
+        val dynamicQueries: DynamicQueriesSnapshot
+    )
+
+    private data class QuestionAggregateSnapshot(
+        val totalCount: Int,
+        val subjectAggregates: List<SubjectAggregateRow>,
+        val examYearAggregates: List<ExamYearAggregateRow>,
+        val attemptedMtfIds: Set<String>
     )
 
     private data class RemoteCacheSnapshot(
-        val questions: List<Question>,
+        val aggregates: QuestionAggregateSnapshot,
         val activeMistakeQuestions: List<Question>,
         val papers: List<PreviousYearPaper>,
         val images: List<ImageBankItem>,
@@ -189,14 +257,40 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val history: List<TestHistoryEntity>
     )
 
+    private val aggregateFlow: Flow<QuestionAggregateSnapshot> = combine(
+        repository.totalQuestionCountFlow,
+        repository.subjectAggregatesFlow,
+        repository.examYearAggregatesFlow,
+        repository.attemptedMtfIdsFlow
+    ) { total, subjAggs, examYearAggs, mtfIds ->
+        QuestionAggregateSnapshot(total, subjAggs, examYearAggs, mtfIds)
+    }
+
     private val remoteCacheFlow: Flow<RemoteCacheSnapshot> = combine(
-        combine(repository.cachedQuestionsFlow, repository.activeMistakeQuestionsFlow) { qs, mistakes -> qs to mistakes },
+        combine(aggregateFlow, repository.activeMistakeQuestionsFlow) { aggs, mistakes -> aggs to mistakes },
         repository.cachedPapersFlow,
         repository.cachedImageBankFlow,
         _syncStatus,
         combine(_remoteCatalogMeta, _subjectDownloadProgress) { meta, subjProg -> meta to subjProg }
     ) { qPair, papers, imgs, status, catalogPair ->
         RemoteCacheSnapshot(qPair.first, qPair.second, papers, imgs, status, catalogPair.first, catalogPair.second)
+    }
+
+    private val dynamicQueriesFlow: Flow<DynamicQueriesSnapshot> = combine(
+        combine(_qbankFilterSnapshot, _subjectTopicsSnapshot) { qf, st -> qf to st },
+        _customModuleMatchCount,
+        _globalFilterMatchCount,
+        _relatedPytCount,
+        _isSessionLoading
+    ) { pair, customCount, globalCount, pytCount, loading ->
+        DynamicQueriesSnapshot(
+            qbankFilter = pair.first,
+            subjectTopics = pair.second,
+            customModuleMatchCount = customCount,
+            globalFilterMatchCount = globalCount,
+            relatedPytCount = pytCount,
+            isSessionLoading = loading
+        )
     }
 
     private val userDbFlow: Flow<UserDbSnapshot> = combine(
@@ -235,31 +329,36 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             _lastCompletedSession,
             _snackbarMessage,
             _appUpdateStatus,
-            combine(_showUpdateDialog, _showQBankUpdateDialog, _searchResults) { showAppUpd, showQBankUpd, searchRes ->
-                Triple(showAppUpd, showQBankUpd, searchRes)
+            combine(_showUpdateDialog, _showQBankUpdateDialog, _searchResults, dynamicQueriesFlow) { showAppUpd, showQBankUpd, searchRes, dyn ->
+                Quad(showAppUpd, showQBankUpd, searchRes, dyn)
             }
-        ) { act, last, msg, updStatus, dialogTriple ->
-            UiOverlaySnapshot(act, last, msg, updStatus, dialogTriple.first, dialogTriple.second, dialogTriple.third)
+        ) { act, last, msg, updStatus, dialogQuad ->
+            UiOverlaySnapshot(act, last, msg, updStatus, dialogQuad.a, dialogQuad.b, dialogQuad.c, dialogQuad.d)
         }
     ) { cache, db, filter, customCfg, overlay ->
         val activeSession = overlay.activeSession
         val lastCompleted = overlay.lastCompleted
         val snackMsg = overlay.snackbarMessage
-        val questions = cache.questions
+        val totalQuestions = cache.aggregates.totalCount
         val attemptsMap = db.attempts.associateBy { it.questionId }
         val now = System.currentTimeMillis()
         val dueCards = db.flashcards.filter { it.dueAtMillis <= now }
 
-        val questionsById = questions.associateBy { it.id }
-        val questionsBySubject = questions.groupBy { it.subjectId }
+        val aggBySubject = cache.aggregates.subjectAggregates.associateBy { it.subjectId.trim().lowercase(Locale.US) }
+        val topicCounts = LinkedHashMap<String, Int>(MedicalSubjectsData.allSubjects.size)
+        val medMcqCounts = LinkedHashMap<String, Int>(MedicalSubjectsData.allSubjects.size)
+
         val stats = MedicalSubjectsData.allSubjects.map { subject ->
-            val subjectQs = questionsBySubject[subject.id].orEmpty()
-            val solved = subjectQs.count { attemptsMap.containsKey(it.id) }
-            val correct = subjectQs.count { attemptsMap[it.id]?.isCorrect == true }
+            val agg = aggBySubject[subject.id]
+            val total = agg?.totalCount ?: 0
+            val solved = agg?.solvedCount ?: 0
+            val correct = agg?.correctCount ?: 0
             val accuracy = if (solved > 0) ((correct * 100.0) / solved).roundToInt() else 0
+            topicCounts[subject.id] = agg?.topicCount ?: 0
+            medMcqCounts[subject.id] = agg?.medMcqCount ?: 0
             SubjectProgressStat(
                 subject = subject,
-                totalQuestions = subjectQs.size,
+                totalQuestions = total,
                 solvedCount = solved,
                 correctCount = correct,
                 accuracyPercent = accuracy
@@ -276,7 +375,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val clearedMistakes = db.attempts.count { it.isMistakeCleared }
         val uniqueBookmarks = db.bookmarks.map { it.questionId }.distinct().size
 
-        val dynamicPapers = buildAllDynamicPreviousYearPapers(questions)
+        val dynamicPapers = buildAllDynamicPreviousYearPapersFromAggregates(cache.aggregates.examYearAggregates)
         val pausedPaper = db.paperProgress.firstOrNull { it.status == "PAUSED" }
         val continueInfo: ContinueLearningInfo? = when {
             activeSession != null && !activeSession.isSubmitted -> ContinueLearningInfo(
@@ -286,7 +385,8 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
                 totalQ = activeSession.questions.size,
                 exam = activeSession.exam,
                 questionIds = activeSession.questions.map { it.question.id },
-                mode = activeSession.mode
+                mode = activeSession.mode,
+                paperId = activeSession.paperId
             )
             pausedPaper != null -> {
                 val paper = dynamicPapers.firstOrNull { it.id == pausedPaper.paperId }
@@ -296,33 +396,38 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
                         title = paper.title,
                         subtitle = "${pausedPaper.scoreDisplay} · Resume right where you paused",
                         currentQ = (pausedPaper.currentQuestionIndex + 1).coerceAtLeast(1),
-                        totalQ = paper.questionIds.size.coerceAtLeast(1),
+                        totalQ = paper.totalQuestionCount.coerceAtLeast(1),
                         exam = paper.exam,
                         questionIds = paper.questionIds,
-                        mode = SessionMode.CBT_TIMED
+                        mode = SessionMode.CBT_TIMED,
+                        paperId = paper.id
                     )
                 } else null
             }
-            questions.isNotEmpty() -> {
-                val defaultQs = questions.take(20)
-                val solvedCount = defaultQs.count { attemptsMap.containsKey(it.id) }.coerceIn(0, defaultQs.size)
+            totalQuestions > 0 -> {
+                val blockSize = minOf(20, totalQuestions)
                 ContinueLearningInfo(
                     title = "${db.preferences.targetExam.displayName} PYQ & QBank Block",
-                    subtitle = "${questions.size} PYQs & QBank questions ready",
-                    currentQ = solvedCount.coerceAtLeast(1),
-                    totalQ = defaultQs.size,
+                    subtitle = "$totalQuestions PYQs & QBank questions ready · Fresh random set",
+                    currentQ = 1,
+                    totalQ = blockSize,
                     exam = db.preferences.targetExam,
-                    questionIds = defaultQs.map { it.id },
+                    questionIds = emptyList(),
                     mode = SessionMode.PRACTICE
                 )
             }
             else -> null
         }
 
+        val dyn = overlay.dynamicQueries
         MedExamUiState(
             preferences = db.preferences,
             syncStatus = cache.syncStatus,
-            questions = questions,
+            totalDownloadedQuestions = totalQuestions,
+            subjectTopicCountById = topicCounts,
+            subjectMedMcqCountById = medMcqCounts,
+            examYearAggregates = cache.aggregates.examYearAggregates,
+            attemptedMtfQuestionIds = cache.aggregates.attemptedMtfIds,
             papers = dynamicPapers,
             imageBankItems = cache.images,
             attemptsByQuestionId = attemptsMap,
@@ -335,6 +440,14 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             testHistory = db.history,
             subjectStats = stats,
             weakestSubjects = weakest,
+            qbankQuickFilterActive = dyn.qbankFilter.active,
+            qbankFilteredStats = dyn.qbankFilter.stats,
+            qbankFilteredTopicCounts = dyn.qbankFilter.topicCounts,
+            selectedSubjectTopics = dyn.subjectTopics.topics,
+            selectedSubjectTopicsSubjectId = dyn.subjectTopics.subjectId,
+            customModuleMatchCount = dyn.customModuleMatchCount,
+            globalFilterMatchCount = dyn.globalFilterMatchCount,
+            currentQuestionRelatedPytCount = dyn.relatedPytCount,
             activeMistakeCount = activeMistakes,
             clearedMistakeCount = clearedMistakes,
             totalBookmarkedCount = uniqueBookmarks,
@@ -342,6 +455,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             globalFilter = filter,
             customConfig = customCfg,
             activeSession = activeSession,
+            isSessionLoading = dyn.isSessionLoading,
             lastCompletedSession = lastCompleted,
             snackbarMessage = snackMsg,
             appUpdateStatus = overlay.appUpdateStatus,
@@ -351,7 +465,6 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             remoteCatalogTotal = cache.remoteCatalogMeta.total,
             examRemotePyqTotals = cache.remoteCatalogMeta.examPyqTotals,
             subjectDownloadProgress = cache.subjectDownloadProgress,
-            questionById = questionsById,
             activeMistakeQuestions = cache.activeMistakeQuestions,
             searchResults = overlay.searchResults
         )
@@ -369,10 +482,80 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    fun loadQBankQuickFilter(examFilter: ExamType?, sourceTag: String?) {
+        qbankFilterJob?.cancel()
+        if (examFilter == null && sourceTag == null) {
+            _qbankFilterSnapshot.value = QBankFilterSnapshot(active = false)
+            return
+        }
+        qbankFilterJob = viewModelScope.launch {
+            val rows = repository.getFilteredSubjectAggregates(examFilter, sourceTag)
+            val byId = rows.associateBy { it.subjectId.trim().lowercase(Locale.US) }
+            val topicCounts = HashMap<String, Int>(rows.size)
+            val filteredStats = MedicalSubjectsData.allSubjects.mapNotNull { subject ->
+                val agg = byId[subject.id] ?: return@mapNotNull null
+                if (agg.totalCount <= 0) return@mapNotNull null
+                topicCounts[subject.id] = agg.topicCount
+                val accuracy = if (agg.solvedCount > 0) ((agg.correctCount * 100.0) / agg.solvedCount).roundToInt() else 0
+                SubjectProgressStat(
+                    subject = subject,
+                    totalQuestions = agg.totalCount,
+                    solvedCount = agg.solvedCount,
+                    correctCount = agg.correctCount,
+                    accuracyPercent = accuracy
+                )
+            }
+            _qbankFilterSnapshot.value = QBankFilterSnapshot(
+                active = true,
+                stats = filteredStats,
+                topicCounts = topicCounts
+            )
+        }
+    }
+
+    fun loadSubjectTopics(
+        subjectId: String,
+        examFilter: ExamType? = null,
+        sourceTag: String? = null
+    ) {
+        subjectTopicsJob?.cancel()
+        subjectTopicsJob = viewModelScope.launch {
+            val topics = repository.getSubjectTopicStats(
+                subjectId = subjectId,
+                examFilter = examFilter,
+                sourceTag = sourceTag
+            )
+            _subjectTopicsSnapshot.value = SubjectTopicsSnapshot(
+                subjectId = subjectId,
+                topics = topics
+            )
+        }
+    }
+
+    fun loadRelatedPytCount(topicId: String) {
+        relatedPytJob?.cancel()
+        if (topicId.isBlank()) {
+            _relatedPytCount.value = 0
+            return
+        }
+        relatedPytJob = viewModelScope.launch {
+            _relatedPytCount.value = repository.countRelatedTopicQuestions(topicId)
+        }
+    }
+
+    fun refreshGlobalFilterCount(filter: QuestionFilterState) {
+        globalFilterCountJob?.cancel()
+        globalFilterCountJob = viewModelScope.launch {
+            delay(40)
+            _globalFilterMatchCount.value = repository.countMatchingQuestions(filter)
+        }
+    }
+
     fun buildErrorReportIssueUrl(questionId: String): String {
         val state = uiState.value
         val q = state.activeSession?.questions?.firstOrNull { it.question.id == questionId }?.question
-            ?: state.questionById[questionId]
+            ?: state.activeMistakeQuestions.firstOrNull { it.id == questionId }
+            ?: state.searchResults.firstOrNull { it.id == questionId }
         val prefs = state.preferences
         val owner = prefs.githubOwner.trim().ifBlank { "DelightReza" }
         val repo = prefs.githubRepo.trim().ifBlank { "MedExam" }
@@ -545,6 +728,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
                 )
 
                 var lastSubjectRefreshCount = initialDone
+                var liveRefreshJob: Job? = null
                 val result = repository.downloadCatalogIncremental(
                     catalog = catalog,
                     subjectIdFilter = subjectId,
@@ -562,16 +746,17 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
                             totalCount = total,
                             activeSubjectId = subjectId ?: currentSubj
                         )
-                        // Refresh per-subject bars smoothly as batches flush into Room
-                        if (done - lastSubjectRefreshCount >= 30 || done >= total) {
+                        // Throttle O(1) per-subject progress bar refresh to once per 500-Q bundle with no overlapping jobs
+                        if ((done - lastSubjectRefreshCount >= 500 || done >= total) && liveRefreshJob?.isActive != true) {
                             lastSubjectRefreshCount = done
-                            viewModelScope.launch {
+                            liveRefreshJob = viewModelScope.launch {
                                 val liveCheck = repository.computeCatalogCheck(catalog)
                                 applyCatalogSnapshot(liveCheck, activeDownloadingSubjectId = subjectId ?: currentSubj)
                             }
                         }
                     }
                 )
+                liveRefreshJob?.cancel()
 
                 result.onSuccess { syncRes ->
                     val postCheck = repository.computeCatalogCheck(catalog)
@@ -783,61 +968,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         _subjectDownloadProgress.value = map
     }
 
-    // --- Filtering & Live Pool Computation ---
-
-    fun filterQuestions(
-        filter: QuestionFilterState,
-        state: MedExamUiState = uiState.value
-    ): List<Question> {
-        val bookmarkedIds = state.bookmarkedQuestionIds
-        val filtered = state.questions.filter { q ->
-            val attempt = state.attemptsByQuestionId[q.id]
-            val matchesExam = filter.exams.isEmpty() || q.exam in filter.exams
-            val matchesYear = q.year <= 0 || q.year in filter.minYear..filter.maxYear
-            val matchesSubject = filter.subjectIds.isEmpty() || q.subjectId in filter.subjectIds
-            val matchesTopic = filter.topicIds.isEmpty() || q.topicId in filter.topicIds
-            val matchesFormat = filter.formats.isEmpty() || q.format in filter.formats
-            val matchesDiff = filter.difficulties.isEmpty() || q.difficulty in filter.difficulties
-            val matchesTags = filter.highYieldTags.isEmpty() || q.highYieldTags.any { it in filter.highYieldTags }
-            val matchesStatus = filter.statuses.isEmpty() || filter.statuses.any { status ->
-                when (status) {
-                    AttemptStatusFilter.UNATTEMPTED -> attempt == null
-                    AttemptStatusFilter.INCORRECT -> attempt != null && !attempt.isCorrect
-                    AttemptStatusFilter.CORRECT -> attempt != null && attempt.isCorrect
-                    AttemptStatusFilter.BOOKMARKED -> q.id in bookmarkedIds
-                    AttemptStatusFilter.GUESSED -> attempt?.isGuessed == true
-                }
-            }
-            matchesExam && matchesYear && matchesSubject && matchesTopic &&
-                matchesFormat && matchesDiff && matchesTags && matchesStatus
-        }
-
-        return when (filter.sortBy) {
-            QuestionSortOption.NEWEST -> filtered.sortedByDescending { it.year }
-            QuestionSortOption.MOST_REPEATED -> filtered.sortedByDescending { it.repeatTags.size }
-            QuestionSortOption.DIFFICULTY -> filtered.sortedByDescending { it.difficulty.ordinal }
-            QuestionSortOption.SHUFFLE -> filtered.shuffled()
-        }
-    }
-
-    fun matchingCustomPool(
-        config: CustomModuleConfig = uiState.value.customConfig,
-        state: MedExamUiState = uiState.value
-    ): List<Question> {
-        val filter = QuestionFilterState(
-            exams = config.exams,
-            minYear = config.minYear,
-            maxYear = config.maxYear,
-            subjectIds = config.subjectIds,
-            topicIds = config.topicIds,
-            statuses = config.statuses,
-            formats = config.formats,
-            highYieldTags = config.highYieldTags,
-            difficulties = config.difficulties,
-            sortBy = QuestionSortOption.MOST_REPEATED
-        )
-        return filterQuestions(filter, state)
-    }
+    // --- Filter & Custom Module Config State ---
 
     fun updateGlobalFilter(newFilter: QuestionFilterState) {
         _globalFilter.value = newFilter
@@ -932,6 +1063,103 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         )
     }
 
+    private fun publishSession(
+        title: String,
+        hydrated: List<Question>,
+        exam: ExamType,
+        mode: SessionMode,
+        paperId: String? = null,
+        sectionCount: Int = if (mode == SessionMode.CBT_TIMED) 2 else 1,
+        minutesPerSection: Int = if (mode == SessionMode.CBT_TIMED) 15 else 0
+    ) {
+        if (hydrated.isEmpty()) {
+            _isSessionLoading.value = false
+            emitSnackbar("Could not load selected questions.")
+            return
+        }
+        val effectiveSections = if (mode == SessionMode.CBT_TIMED) {
+            sectionCount.coerceIn(1, max(1, hydrated.size / 3))
+        } else 1
+        val perSection = max(1, (hydrated.size + effectiveSections - 1) / effectiveSections)
+
+        val sessionQuestions = hydrated.mapIndexed { idx, q ->
+            SessionQuestionState(
+                question = randomizeSbaOptions(q),
+                sectionIndex = (idx / perSection).coerceAtMost(effectiveSections - 1),
+                visited = idx == 0
+            )
+        }
+
+        val locked = if (mode == SessionMode.CBT_TIMED && effectiveSections > 1) {
+            (1 until effectiveSections).toSet()
+        } else emptySet()
+
+        _activeSession.value = ActiveSessionState(
+            sessionId = "sess_${System.currentTimeMillis()}",
+            title = title,
+            exam = exam,
+            mode = mode,
+            paperId = paperId,
+            questions = sessionQuestions,
+            currentIndex = 0,
+            sectionCount = effectiveSections,
+            currentSectionIndex = 0,
+            lockedSections = locked,
+            sectionSecondsRemaining = if (mode == SessionMode.CBT_TIMED) minutesPerSection * 60 else 0,
+            isSubmitted = false,
+            isReviewMode = false
+        )
+        _isSessionLoading.value = false
+        startSessionTimer()
+    }
+
+    private fun launchAsyncQuestionSession(
+        title: String,
+        exam: ExamType = uiState.value.preferences.targetExam,
+        mode: SessionMode = SessionMode.PRACTICE,
+        paperId: String? = null,
+        sectionCount: Int = if (mode == SessionMode.CBT_TIMED) 2 else 1,
+        minutesPerSection: Int = if (mode == SessionMode.CBT_TIMED) 15 else 0,
+        loader: suspend () -> SessionQuestionBatch
+    ): Boolean {
+        if (uiState.value.totalDownloadedQuestions <= 0) {
+            emitSnackbar("No questions downloaded yet. Download a subject or QBank first.")
+            return false
+        }
+        sessionLoadJob?.cancel()
+        _activeSession.value = null
+        _isSessionLoading.value = true
+        sessionLoadJob = viewModelScope.launch {
+            val batch = loader()
+            if (batch.questions.isEmpty()) {
+                _isSessionLoading.value = false
+                emitSnackbar("No questions available for this selection yet.")
+                return@launch
+            }
+            if (batch.totalMatchingCount > batch.questions.size) {
+                val freshLabel = if (batch.unattemptedCount > 0) {
+                    " (${batch.unattemptedCount} unattempted)"
+                } else ""
+                emitSnackbar("Loaded ${batch.questions.size} random questions$freshLabel out of ${batch.totalMatchingCount}")
+            }
+            val effectiveMinutes = if (mode == SessionMode.CBT_TIMED && minutesPerSection <= 0) {
+                max(10, batch.questions.size)
+            } else {
+                minutesPerSection
+            }
+            publishSession(
+                title = title,
+                hydrated = batch.questions,
+                exam = exam,
+                mode = mode,
+                paperId = paperId,
+                sectionCount = sectionCount,
+                minutesPerSection = effectiveMinutes
+            )
+        }
+        return true
+    }
+
     fun startQuestionSession(
         title: String,
         questions: List<Question>,
@@ -946,116 +1174,111 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             return false
         }
 
-        // Keep solver snappy even when tapping a 6,000+ question subject: prioritize unsolved questions up to 200 per session
+        // Randomly pick up to 200 questions, strictly preferring non-attempted questions first
         val maxPerSession = 200
         val cappedQuestions = if (questions.size > maxPerSession) {
             val attempts = uiState.value.attemptsByQuestionId
-            val prioritized = questions.sortedBy { if (attempts.containsKey(it.id)) 1 else 0 }
-            emitSnackbar("Loaded $maxPerSession priority questions (out of ${questions.size}) for smooth practice.")
-            prioritized.take(maxPerSession)
+            val unattempted = questions.filter { !attempts.containsKey(it.id) }.shuffled()
+            val mistakes = questions.filter { attempts[it.id]?.isMistakeActive == true }.shuffled()
+            val solved = questions.filter { attempts[it.id]?.isMistakeActive == false }.shuffled()
+            val picked = (unattempted + mistakes + solved).take(maxPerSession)
+            val freshCount = minOf(unattempted.size, picked.size)
+            val freshNote = if (freshCount > 0) " ($freshCount unattempted)" else ""
+            emitSnackbar("Loaded $maxPerSession random questions$freshNote out of ${questions.size}")
+            picked
         } else {
             questions
-        }
-
-        fun publishSession(hydrated: List<Question>) {
-            if (hydrated.isEmpty()) {
-                emitSnackbar("Could not load selected questions.")
-                return
-            }
-            val effectiveSections = if (mode == SessionMode.CBT_TIMED) {
-                sectionCount.coerceIn(1, max(1, hydrated.size / 3))
-            } else 1
-            val perSection = max(1, (hydrated.size + effectiveSections - 1) / effectiveSections)
-
-            val sessionQuestions = hydrated.mapIndexed { idx, q ->
-                SessionQuestionState(
-                    question = randomizeSbaOptions(q),
-                    sectionIndex = (idx / perSection).coerceAtMost(effectiveSections - 1),
-                    visited = idx == 0
-                )
-            }
-
-            val locked = if (mode == SessionMode.CBT_TIMED && effectiveSections > 1) {
-                (1 until effectiveSections).toSet()
-            } else emptySet()
-
-            _activeSession.value = ActiveSessionState(
-                sessionId = "sess_${System.currentTimeMillis()}",
-                title = title,
-                exam = exam,
-                mode = mode,
-                paperId = paperId,
-                questions = sessionQuestions,
-                currentIndex = 0,
-                sectionCount = effectiveSections,
-                currentSectionIndex = 0,
-                lockedSections = locked,
-                sectionSecondsRemaining = if (mode == SessionMode.CBT_TIMED) minutesPerSection * 60 else 0,
-                isSubmitted = false,
-                isReviewMode = false
-            )
-            startSessionTimer()
         }
 
         sessionLoadJob?.cancel()
         val needsHydration = cappedQuestions.any { it.stem.isBlank() }
         if (!needsHydration) {
-            publishSession(cappedQuestions)
+            publishSession(title, cappedQuestions, exam, mode, paperId, sectionCount, minutesPerSection)
             return true
         }
 
-        // Hydrate full stems/options/explanations from SQLite off the main thread (~10ms for up to 200 primary-key rows)
         _activeSession.value = null
+        _isSessionLoading.value = true
         val targetIds = cappedQuestions.map { it.id }
         sessionLoadJob = viewModelScope.launch {
             val fullQuestions = repository.getQuestionsByIds(targetIds)
-            publishSession(fullQuestions)
+            publishSession(title, fullQuestions, exam, mode, paperId, sectionCount, minutesPerSection)
         }
         return true
     }
 
+    fun resumeContinueLearning(): Boolean {
+        val current = _activeSession.value
+        if (current != null && !current.isSubmitted && current.questions.isNotEmpty()) {
+            return true
+        }
+        val info = uiState.value.continueLearning ?: return startQuickPractice()
+        if (info.paperId != null) {
+            val paper = uiState.value.papers.firstOrNull { it.id == info.paperId }
+            if (paper != null) {
+                return startPaper(paper, info.mode)
+            }
+        }
+        if (info.questionIds.isNotEmpty()) {
+            return launchAsyncQuestionSession(
+                title = info.title,
+                exam = info.exam,
+                mode = info.mode,
+                paperId = info.paperId
+            ) {
+                repository.loadRandomQuestionsByIds(info.questionIds, limit = 200)
+            }
+        }
+        return startQuickPractice()
+    }
+
     fun startQuickPractice(): Boolean {
-        val state = uiState.value
-        val target = state.preferences.targetExam
-        val prioritized = state.questions
-            .sortedByDescending { if (it.exam == target) 1 else 0 }
-            .take(20)
-        return startQuestionSession(
+        val target = uiState.value.preferences.targetExam
+        return launchAsyncQuestionSession(
             title = "Quick Practice · Mixed PYQs",
-            questions = prioritized,
             exam = target,
             mode = SessionMode.PRACTICE
-        )
+        ) {
+            repository.loadRandomQuickPracticeQuestions(targetExam = target, limit = 20)
+        }
     }
 
     fun startDailySprint(sprint: DailySprint): Boolean {
-        val all = uiState.value.questions
-        val pool = if (sprint.tagFilter != null) {
-            val tagged = all.filter { sprint.tagFilter in it.highYieldTags }
-            (tagged + all).distinctBy { it.id }.take(sprint.questionCount)
-        } else {
-            all.take(sprint.questionCount)
-        }
-        return startQuestionSession(
+        return launchAsyncQuestionSession(
             title = sprint.title,
-            questions = pool,
             exam = uiState.value.preferences.targetExam,
             mode = SessionMode.PRACTICE
-        )
+        ) {
+            repository.loadRandomDailySprintQuestions(
+                tagFilter = sprint.tagFilter,
+                limit = sprint.questionCount.coerceIn(1, 200)
+            )
+        }
     }
 
     fun startPaper(paper: PreviousYearPaper, mode: SessionMode): Boolean {
-        val byId = uiState.value.questionById
-        val qs = paper.questionIds.mapNotNull { byId[it] }
-        return startQuestionSession(
+        val sourceFilter = PyqSourceFilter.entries.firstOrNull { it.name == paper.sourceFilterName }
+            ?: PyqSourceFilter.ALL
+        return launchAsyncQuestionSession(
             title = paper.title,
-            questions = qs,
             exam = paper.exam,
             mode = mode,
             paperId = paper.id,
             sectionCount = if (mode == SessionMode.CBT_TIMED) 2 else 1,
             minutesPerSection = if (mode == SessionMode.CBT_TIMED) 20 else 0
-        )
+        ) {
+            if (paper.questionIds.isNotEmpty()) {
+                repository.loadRandomQuestionsByIds(paper.questionIds, limit = 200)
+            } else {
+                repository.loadExamYearPaperQuestions(
+                    exam = paper.exam,
+                    year = paper.year,
+                    isAllYearsCombined = paper.isAllYearsCombined,
+                    sourceFilter = sourceFilter,
+                    limit = 200
+                )
+            }
+        }
     }
 
     fun startSubjectSession(
@@ -1065,24 +1288,8 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         examFilter: ExamType? = null,
         sourceTagFilter: String? = null
     ): Boolean {
-        val basePool = uiState.value.questions.filter { q ->
-            val subjectMatch = q.subjectId == subject.id
-            val examMatch = examFilter == null || q.exam == examFilter
-            val sourceMatch = sourceTagFilter == null ||
-                (sourceTagFilter.equals("#MedMCQA", ignoreCase = true) && q.isMedMcqQuestion()) ||
-                (sourceTagFilter.equals("#CURATED", ignoreCase = true) && !q.isMedMcqQuestion()) ||
-                q.highYieldTags.any { it.equals(sourceTagFilter, ignoreCase = true) }
-            subjectMatch && examMatch && sourceMatch
-        }
-        val exact = if (topicId != null) {
-            basePool.filter { it.topicId.equals(topicId, ignoreCase = true) }
-        } else basePool
-        val pool = exact.ifEmpty { basePool }
-            .ifEmpty { uiState.value.questions.filter { it.subjectId == subject.id } }
         val topicLabel = topicName?.takeIf { it.isNotBlank() }
-            ?: if (topicId != null) {
-                exact.firstOrNull()?.let { formatTopicDisplayName(it.topicName, it.topicId) }
-            } else null
+            ?: topicId?.let { formatTopicDisplayName(it, it) }
         val filterSuffix = when {
             examFilter != null -> " · ${examFilter.displayName}"
             sourceTagFilter.equals("#MedMCQA", ignoreCase = true) -> " · MedMCQ"
@@ -1090,82 +1297,96 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             sourceTagFilter != null -> " · ${sourceTagFilter.removePrefix("#")}"
             else -> ""
         }
-        return startQuestionSession(
+        return launchAsyncQuestionSession(
             title = (topicLabel ?: "${subject.name} QBank") + filterSuffix,
-            questions = pool,
             exam = examFilter ?: uiState.value.preferences.targetExam,
             mode = SessionMode.PRACTICE
-        )
+        ) {
+            repository.loadRandomSubjectQuestions(
+                subjectId = subject.id,
+                topicId = topicId,
+                examFilter = examFilter,
+                sourceTag = sourceTagFilter,
+                limit = 200
+            )
+        }
     }
 
     fun startPytTopicDrill(topicId: String, topicName: String): Boolean {
-        val all = uiState.value.questions
-        val related = all.filter { it.topicId == topicId || it.topicName.equals(topicName, ignoreCase = true) }
-        return startQuestionSession(
+        return launchAsyncQuestionSession(
             title = "PYT Repeats · $topicName",
-            questions = related,
             exam = uiState.value.preferences.targetExam,
             mode = SessionMode.PRACTICE
-        )
+        ) {
+            repository.loadRandomPytTopicQuestions(
+                topicId = topicId,
+                topicName = topicName,
+                limit = 200
+            )
+        }
     }
 
     fun startMistakeClearSession(): Boolean {
-        val state = uiState.value
-        val activeIds = state.attemptsByQuestionId.values
-            .filter { it.isMistakeActive }
-            .map { it.questionId }
-            .toSet()
-        val qs = state.questions.filter { it.id in activeIds }
-        return startQuestionSession(
+        return launchAsyncQuestionSession(
             title = "Mistake Notebook Clearance",
-            questions = qs,
-            exam = state.preferences.targetExam,
+            exam = uiState.value.preferences.targetExam,
             mode = SessionMode.PRACTICE
-        )
+        ) {
+            repository.loadActiveMistakeQuestions(limit = 200)
+        }
     }
 
     fun startBookmarkFolderSession(folder: BookmarkFolderEntity): Boolean {
-        val state = uiState.value
-        val qIds = state.bookmarkEntries
-            .filter { it.folderId == folder.folderId }
-            .map { it.questionId }
-            .toSet()
-        val qs = state.questions.filter { it.id in qIds }
-        return startQuestionSession(
+        return launchAsyncQuestionSession(
             title = "Bookmarks · ${folder.name}",
-            questions = qs,
-            exam = state.preferences.targetExam,
+            exam = uiState.value.preferences.targetExam,
             mode = SessionMode.PRACTICE
-        )
+        ) {
+            repository.loadBookmarkFolderQuestions(folderId = folder.folderId, limit = 200)
+        }
     }
 
     fun startFilteredImageQuiz(modality: ImageModality?): Boolean {
-        val state = uiState.value
-        val byId = state.questionById
-        val qs = state.imageBankItems
+        val linkedIds = uiState.value.imageBankItems
             .filter { modality == null || it.modality == modality }
-            .mapNotNull { byId[it.linkedQuestionId] }
-            .distinctBy { it.id }
-        return startQuestionSession(
+            .map { it.linkedQuestionId }
+            .filter { it.isNotBlank() }
+            .distinct()
+        if (linkedIds.isEmpty()) {
+            emitSnackbar("No image-based questions available for this modality yet.")
+            return false
+        }
+        return launchAsyncQuestionSession(
             title = "Image Bank Quiz${modality?.let { " · ${it.label}" } ?: ""}",
-            questions = qs,
-            exam = state.preferences.targetExam,
+            exam = uiState.value.preferences.targetExam,
             mode = SessionMode.PRACTICE
-        )
+        ) {
+            repository.loadRandomQuestionsByIds(linkedIds, limit = 200)
+        }
+    }
+
+    fun startGlobalFilteredSession(filter: QuestionFilterState): Boolean {
+        return launchAsyncQuestionSession(
+            title = "Filtered QBank",
+            exam = filter.exams.firstOrNull() ?: uiState.value.preferences.targetExam,
+            mode = SessionMode.PRACTICE
+        ) {
+            repository.loadRandomGlobalFilteredQuestions(filter = filter, limit = 200)
+        }
     }
 
     fun startCustomModuleSession(): Boolean {
         val cfg = _customConfig.value
-        val pool = matchingCustomPool(cfg).take(cfg.questionCount)
-        val title = cfg.name.trim().ifBlank { "Custom ${pool.size}-Q Module" }
-        return startQuestionSession(
+        val title = cfg.name.trim().ifBlank { "Custom ${cfg.questionCount}-Q Module" }
+        return launchAsyncQuestionSession(
             title = title,
-            questions = pool,
             exam = cfg.exams.firstOrNull() ?: uiState.value.preferences.targetExam,
             mode = cfg.mode,
             sectionCount = if (cfg.mode == SessionMode.CBT_TIMED) 2 else 1,
-            minutesPerSection = if (cfg.mode == SessionMode.CBT_TIMED) max(10, pool.size) else 0
-        )
+            minutesPerSection = if (cfg.mode == SessionMode.CBT_TIMED) max(10, cfg.questionCount) else 0
+        ) {
+            repository.loadRandomCustomModuleQuestions(cfg)
+        }
     }
 
     fun reviewLastSession(onlyWrong: Boolean = false, onlyTimeTraps: Boolean = false): Boolean {

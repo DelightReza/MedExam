@@ -1,13 +1,14 @@
 package com.medexam.app.data
 
+import androidx.sqlite.db.SimpleSQLiteQuery
 import com.medexam.app.data.local.*
 import com.medexam.app.data.local.CachedContentMapper.toDomain
-import com.medexam.app.data.local.CachedContentMapper.toSummaryDomain
 import com.medexam.app.data.remote.GitHubContentService
 import com.medexam.app.domain.*
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.conflate
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
@@ -16,18 +17,37 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
+data class SessionQuestionBatch(
+    val questions: List<Question>,
+    val totalMatchingCount: Int,
+    val unattemptedCount: Int
+)
+
 class MedExamRepository(
     private val dao: MedExamDao,
     private val prefsRepo: PreferencesRepository,
     private val gitHubService: GitHubContentService = GitHubContentService()
 ) {
     /**
-     * Lightweight metadata-only question flow (omits large stem/options/explanation/pearl blobs)
-     * so 100k+ downloaded questions stay ~10x smaller in memory and never stall the UI thread.
+     * O(1) reactive SQLite aggregate flows — never load 100k+ question rows into RAM,
+     * eliminating OOM crashes during multi-subject bulk downloads.
      */
-    val cachedQuestionsFlow: Flow<List<Question>> = dao.observeCachedQuestionSummaries()
+    val totalQuestionCountFlow: Flow<Int> = dao.observeTotalQuestionCount()
         .conflate()
-        .map { list -> list.map { it.toSummaryDomain() } }
+        .distinctUntilChanged()
+
+    val subjectAggregatesFlow: Flow<List<SubjectAggregateRow>> = dao.observeSubjectAggregates()
+        .conflate()
+        .distinctUntilChanged()
+
+    val examYearAggregatesFlow: Flow<List<ExamYearAggregateRow>> = dao.observeExamYearAggregates()
+        .conflate()
+        .distinctUntilChanged()
+
+    val attemptedMtfIdsFlow: Flow<Set<String>> = dao.observeAttemptedMtfQuestionIds()
+        .conflate()
+        .map { it.toSet() }
+        .distinctUntilChanged()
         .flowOn(Dispatchers.Default)
 
     /** Full hydrated entities ONLY for active mistakes (capped at 250) so Mistake Notebook shows stems instantly. */
@@ -82,6 +102,471 @@ class MedExamRepository(
             dao.searchCachedQuestions(query = trimmed, limit = limit)
         }
         rows.map { it.toDomain() }
+    }
+
+    // --- O(1) SQLite Aggregate & Filter Queries ---
+
+    private fun appendSourceTagClause(
+        clauses: MutableList<String>,
+        args: MutableList<Any>,
+        sourceTag: String?
+    ) {
+        if (sourceTag.isNullOrBlank()) return
+        when {
+            sourceTag.equals("#MedMCQA", ignoreCase = true) -> {
+                clauses.add("(q.id LIKE 'MedMCQID_%' OR q.highYieldTagsJson LIKE '%#MedMCQA%')")
+            }
+            sourceTag.equals("#CURATED", ignoreCase = true) -> {
+                clauses.add("NOT (q.id LIKE 'MedMCQID_%' OR q.highYieldTagsJson LIKE '%#MedMCQA%')")
+            }
+            sourceTag.equals("#PYQ", ignoreCase = true) -> {
+                clauses.add("(q.highYieldTagsJson LIKE '%#PYQ%' OR (q.year BETWEEN 2000 AND 2030))")
+            }
+            else -> {
+                clauses.add("LOWER(q.highYieldTagsJson) LIKE LOWER(?)")
+                args.add("%$sourceTag%")
+            }
+        }
+    }
+
+    private fun buildFilterWhereClause(
+        filter: QuestionFilterState,
+        args: MutableList<Any>
+    ): String {
+        val clauses = mutableListOf<String>()
+
+        if (filter.exams.isNotEmpty()) {
+            val placeholders = filter.exams.joinToString(",") { "?" }
+            clauses.add("q.examName IN ($placeholders)")
+            filter.exams.forEach { args.add(it.name) }
+        }
+
+        if (filter.minYear > 2000 || filter.maxYear < 2030) {
+            clauses.add("(q.year <= 0 OR q.year BETWEEN ? AND ?)")
+            args.add(filter.minYear)
+            args.add(filter.maxYear)
+        }
+
+        if (filter.subjectIds.isNotEmpty()) {
+            val placeholders = filter.subjectIds.joinToString(",") { "?" }
+            clauses.add("q.subjectId IN ($placeholders)")
+            filter.subjectIds.forEach { args.add(it) }
+        }
+
+        if (filter.topicIds.isNotEmpty()) {
+            val placeholders = filter.topicIds.joinToString(",") { "?" }
+            clauses.add("LOWER(TRIM(CASE WHEN q.topicId = '' THEN 'general' ELSE q.topicId END)) IN ($placeholders)")
+            filter.topicIds.forEach { args.add(it.trim().lowercase(Locale.US)) }
+        }
+
+        if (filter.formats.isNotEmpty()) {
+            val placeholders = filter.formats.joinToString(",") { "?" }
+            clauses.add("q.formatName IN ($placeholders)")
+            filter.formats.forEach { args.add(it.name) }
+        }
+
+        if (filter.difficulties.isNotEmpty()) {
+            val placeholders = filter.difficulties.joinToString(",") { "?" }
+            clauses.add("q.difficultyName IN ($placeholders)")
+            filter.difficulties.forEach { args.add(it.name) }
+        }
+
+        if (filter.highYieldTags.isNotEmpty()) {
+            val tagParts = mutableListOf<String>()
+            filter.highYieldTags.forEach { tag ->
+                tagParts.add("LOWER(q.highYieldTagsJson) LIKE LOWER(?)")
+                args.add("%$tag%")
+            }
+            clauses.add("(${tagParts.joinToString(" OR ")})")
+        }
+
+        if (filter.statuses.isNotEmpty()) {
+            val statusParts = mutableListOf<String>()
+            filter.statuses.forEach { status ->
+                when (status) {
+                    AttemptStatusFilter.UNATTEMPTED -> statusParts.add("a.questionId IS NULL")
+                    AttemptStatusFilter.INCORRECT -> statusParts.add("(a.questionId IS NOT NULL AND a.isCorrect = 0)")
+                    AttemptStatusFilter.CORRECT -> statusParts.add("(a.questionId IS NOT NULL AND a.isCorrect = 1)")
+                    AttemptStatusFilter.BOOKMARKED -> statusParts.add("EXISTS (SELECT 1 FROM bookmark_entries b WHERE b.questionId = q.id)")
+                    AttemptStatusFilter.GUESSED -> statusParts.add("(a.isGuessed = 1)")
+                }
+            }
+            clauses.add("(${statusParts.joinToString(" OR ")})")
+        }
+
+        return if (clauses.isEmpty()) "1=1" else clauses.joinToString(" AND ")
+    }
+
+    suspend fun getFilteredSubjectAggregates(
+        examFilter: ExamType?,
+        sourceTag: String?
+    ): List<SubjectAggregateRow> = withContext(Dispatchers.IO) {
+        val clauses = mutableListOf<String>()
+        val args = mutableListOf<Any>()
+        if (examFilter != null) {
+            clauses.add("q.examName = ?")
+            args.add(examFilter.name)
+        }
+        appendSourceTagClause(clauses, args, sourceTag)
+        val where = if (clauses.isEmpty()) "1=1" else clauses.joinToString(" AND ")
+        val sql = """
+            SELECT q.subjectId AS subjectId,
+                   COUNT(*) AS totalCount,
+                   COUNT(DISTINCT LOWER(TRIM(CASE WHEN q.topicId = '' THEN 'general' ELSE q.topicId END))) AS topicCount,
+                   SUM(CASE WHEN a.questionId IS NOT NULL THEN 1 ELSE 0 END) AS solvedCount,
+                   SUM(CASE WHEN a.isCorrect = 1 THEN 1 ELSE 0 END) AS correctCount,
+                   SUM(CASE WHEN q.id LIKE 'MedMCQID_%' OR q.highYieldTagsJson LIKE '%#MedMCQA%' THEN 1 ELSE 0 END) AS medMcqCount,
+                   SUM(CASE WHEN q.highYieldTagsJson LIKE '%#PYQ%' OR (q.year BETWEEN 2000 AND 2030) THEN 1 ELSE 0 END) AS pyqCount
+            FROM questions_cache q
+            LEFT JOIN question_attempts a ON q.id = a.questionId
+            WHERE $where
+            GROUP BY q.subjectId
+        """.trimIndent()
+        dao.querySubjectAggregatesRaw(SimpleSQLiteQuery(sql, args.toTypedArray()))
+    }
+
+    suspend fun getSubjectTopicStats(
+        subjectId: String,
+        examFilter: ExamType? = null,
+        sourceTag: String? = null
+    ): List<SubjectTopicStat> = withContext(Dispatchers.IO) {
+        val clauses = mutableListOf("q.subjectId = ?")
+        val args = mutableListOf<Any>(subjectId)
+        if (examFilter != null) {
+            clauses.add("q.examName = ?")
+            args.add(examFilter.name)
+        }
+        appendSourceTagClause(clauses, args, sourceTag)
+        val sql = """
+            SELECT LOWER(TRIM(CASE WHEN q.topicId = '' THEN 'general' ELSE q.topicId END)) AS topicId,
+                   MAX(q.topicName) AS topicName,
+                   COUNT(*) AS totalCount,
+                   SUM(CASE WHEN a.questionId IS NOT NULL THEN 1 ELSE 0 END) AS solvedCount,
+                   SUM(CASE WHEN a.isCorrect = 1 THEN 1 ELSE 0 END) AS correctCount,
+                   SUM(CASE WHEN q.id LIKE 'MedMCQID_%' OR q.highYieldTagsJson LIKE '%#MedMCQA%' THEN 1 ELSE 0 END) AS medMcqCount,
+                   SUM(CASE WHEN q.highYieldTagsJson LIKE '%#PYQ%' OR (q.year BETWEEN 2000 AND 2030) THEN 1 ELSE 0 END) AS pyqCount
+            FROM questions_cache q
+            LEFT JOIN question_attempts a ON q.id = a.questionId
+            WHERE ${clauses.joinToString(" AND ")}
+            GROUP BY LOWER(TRIM(CASE WHEN q.topicId = '' THEN 'general' ELSE q.topicId END))
+        """.trimIndent()
+        dao.queryTopicAggregatesRaw(SimpleSQLiteQuery(sql, args.toTypedArray()))
+            .map { it.toSubjectTopicStat() }
+            .sortedWith(
+                compareByDescending<SubjectTopicStat> { it.totalQuestions }
+                    .thenByDescending { it.isCurated }
+                    .thenBy { it.name.lowercase(Locale.US) }
+            )
+    }
+
+    suspend fun countRelatedTopicQuestions(topicId: String): Int = withContext(Dispatchers.IO) {
+        if (topicId.isBlank()) return@withContext 0
+        (dao.countByTopicId(topicId) - 1).coerceAtLeast(0)
+    }
+
+    suspend fun countMatchingQuestions(filter: QuestionFilterState): Int = withContext(Dispatchers.IO) {
+        val args = mutableListOf<Any>()
+        val where = buildFilterWhereClause(filter, args)
+        val sql = """
+            SELECT COUNT(*) FROM questions_cache q
+            LEFT JOIN question_attempts a ON q.id = a.questionId
+            WHERE $where
+        """.trimIndent()
+        dao.countQuestionsRaw(SimpleSQLiteQuery(sql, args.toTypedArray()))
+    }
+
+    suspend fun countCustomModuleMatches(config: CustomModuleConfig): Int {
+        val filter = QuestionFilterState(
+            exams = config.exams,
+            minYear = config.minYear,
+            maxYear = config.maxYear,
+            subjectIds = config.subjectIds,
+            topicIds = config.topicIds,
+            statuses = config.statuses,
+            formats = config.formats,
+            highYieldTags = config.highYieldTags,
+            difficulties = config.difficulties,
+            sortBy = QuestionSortOption.SHUFFLE
+        )
+        return countMatchingQuestions(filter)
+    }
+
+    // --- Randomized, Non-Attempted-First Session Loaders (Up to 200 Qs directly from SQLite) ---
+
+    private suspend fun executeRandomizedPriorityQuery(
+        whereClause: String,
+        whereArgs: List<Any>,
+        orderByClause: String = """
+            CASE
+                WHEN a.questionId IS NULL THEN 0
+                WHEN a.isMistakeActive = 1 THEN 1
+                ELSE 2
+            END ASC, RANDOM()
+        """.trimIndent(),
+        limit: Int
+    ): SessionQuestionBatch = withContext(Dispatchers.IO) {
+        val totalSql = """
+            SELECT COUNT(*) FROM questions_cache q
+            LEFT JOIN question_attempts a ON q.id = a.questionId
+            WHERE $whereClause
+        """.trimIndent()
+        val total = dao.countQuestionsRaw(SimpleSQLiteQuery(totalSql, whereArgs.toTypedArray()))
+        if (total <= 0) {
+            return@withContext SessionQuestionBatch(emptyList(), 0, 0)
+        }
+
+        val unattemptedSql = """
+            SELECT COUNT(*) FROM questions_cache q
+            LEFT JOIN question_attempts a ON q.id = a.questionId
+            WHERE ($whereClause) AND a.questionId IS NULL
+        """.trimIndent()
+        val totalUnattempted = dao.countQuestionsRaw(SimpleSQLiteQuery(unattemptedSql, whereArgs.toTypedArray()))
+
+        val selectArgs = ArrayList<Any>(whereArgs.size + 1)
+        selectArgs.addAll(whereArgs)
+        selectArgs.add(limit.coerceAtLeast(1))
+        val selectSql = """
+            SELECT q.* FROM questions_cache q
+            LEFT JOIN question_attempts a ON q.id = a.questionId
+            WHERE $whereClause
+            ORDER BY $orderByClause
+            LIMIT ?
+        """.trimIndent()
+        val entities = dao.queryQuestionsRaw(SimpleSQLiteQuery(selectSql, selectArgs.toTypedArray()))
+        SessionQuestionBatch(
+            questions = entities.map { it.toDomain() },
+            totalMatchingCount = total,
+            unattemptedCount = minOf(totalUnattempted, entities.size)
+        )
+    }
+
+    suspend fun loadRandomSubjectQuestions(
+        subjectId: String,
+        topicId: String? = null,
+        examFilter: ExamType? = null,
+        sourceTag: String? = null,
+        limit: Int = 200
+    ): SessionQuestionBatch {
+        // 1. Exact subject + optional topic + optional exam + optional source tag
+        val exactClauses = mutableListOf("q.subjectId = ?")
+        val exactArgs = mutableListOf<Any>(subjectId)
+        if (!topicId.isNullOrBlank()) {
+            exactClauses.add("LOWER(TRIM(CASE WHEN q.topicId = '' THEN 'general' ELSE q.topicId END)) = LOWER(?)")
+            exactArgs.add(topicId.trim())
+        }
+        if (examFilter != null) {
+            exactClauses.add("q.examName = ?")
+            exactArgs.add(examFilter.name)
+        }
+        appendSourceTagClause(exactClauses, exactArgs, sourceTag)
+
+        val exactBatch = executeRandomizedPriorityQuery(
+            whereClause = exactClauses.joinToString(" AND "),
+            whereArgs = exactArgs,
+            limit = limit
+        )
+        if (exactBatch.questions.isNotEmpty()) return exactBatch
+
+        // 2. Fallback: drop topic filter, keep subject + exam + source tag
+        if (!topicId.isNullOrBlank()) {
+            val subjectFilteredClauses = mutableListOf("q.subjectId = ?")
+            val subjectFilteredArgs = mutableListOf<Any>(subjectId)
+            if (examFilter != null) {
+                subjectFilteredClauses.add("q.examName = ?")
+                subjectFilteredArgs.add(examFilter.name)
+            }
+            appendSourceTagClause(subjectFilteredClauses, subjectFilteredArgs, sourceTag)
+            val fallback1 = executeRandomizedPriorityQuery(
+                whereClause = subjectFilteredClauses.joinToString(" AND "),
+                whereArgs = subjectFilteredArgs,
+                limit = limit
+            )
+            if (fallback1.questions.isNotEmpty()) return fallback1
+        }
+
+        // 3. Final fallback: any questions in this subject
+        return executeRandomizedPriorityQuery(
+            whereClause = "q.subjectId = ?",
+            whereArgs = listOf(subjectId),
+            limit = limit
+        )
+    }
+
+    suspend fun loadRandomQuickPracticeQuestions(
+        targetExam: ExamType,
+        limit: Int = 20
+    ): SessionQuestionBatch {
+        val orderBy = """
+            CASE
+                WHEN a.questionId IS NULL AND q.examName = ? THEN 0
+                WHEN a.questionId IS NULL THEN 1
+                WHEN a.isMistakeActive = 1 THEN 2
+                ELSE 3
+            END ASC, RANDOM()
+        """.trimIndent()
+        return withContext(Dispatchers.IO) {
+            val total = dao.countCachedQuestions()
+            if (total <= 0) return@withContext SessionQuestionBatch(emptyList(), 0, 0)
+            val selectSql = """
+                SELECT q.* FROM questions_cache q
+                LEFT JOIN question_attempts a ON q.id = a.questionId
+                ORDER BY $orderBy
+                LIMIT ?
+            """.trimIndent()
+            val entities = dao.queryQuestionsRaw(SimpleSQLiteQuery(selectSql, arrayOf<Any>(targetExam.name, limit)))
+            val unattemptedSql = "SELECT COUNT(*) FROM questions_cache q LEFT JOIN question_attempts a ON q.id = a.questionId WHERE a.questionId IS NULL"
+            val totalUnattempted = dao.countQuestionsRaw(SimpleSQLiteQuery(unattemptedSql))
+            SessionQuestionBatch(
+                questions = entities.map { it.toDomain() },
+                totalMatchingCount = total,
+                unattemptedCount = minOf(totalUnattempted, entities.size)
+            )
+        }
+    }
+
+    suspend fun loadRandomDailySprintQuestions(
+        tagFilter: String?,
+        limit: Int
+    ): SessionQuestionBatch {
+        if (!tagFilter.isNullOrBlank()) {
+            val tagged = executeRandomizedPriorityQuery(
+                whereClause = "LOWER(q.highYieldTagsJson) LIKE LOWER(?)",
+                whereArgs = listOf("%$tagFilter%"),
+                limit = limit
+            )
+            if (tagged.questions.size >= limit) return tagged
+            // Fill remaining slots with fresh random unattempted questions if fewer tagged Qs exist
+            val remaining = limit - tagged.questions.size
+            val existingIds = tagged.questions.map { it.id }.toSet()
+            val filler = executeRandomizedPriorityQuery(
+                whereClause = "1=1",
+                whereArgs = emptyList(),
+                limit = limit + existingIds.size
+            )
+            val combined = (tagged.questions + filler.questions.filter { it.id !in existingIds }).take(limit)
+            return SessionQuestionBatch(
+                questions = combined,
+                totalMatchingCount = maxOf(tagged.totalMatchingCount, combined.size),
+                unattemptedCount = minOf(combined.size, tagged.unattemptedCount + remaining)
+            )
+        }
+        return executeRandomizedPriorityQuery(
+            whereClause = "1=1",
+            whereArgs = emptyList(),
+            limit = limit
+        )
+    }
+
+    suspend fun loadExamYearPaperQuestions(
+        exam: ExamType,
+        year: Int,
+        isAllYearsCombined: Boolean,
+        sourceFilter: PyqSourceFilter,
+        limit: Int = 200
+    ): SessionQuestionBatch {
+        val clauses = mutableListOf("q.examName = ?")
+        val args = mutableListOf<Any>(exam.name)
+        if (isAllYearsCombined || year !in 2000..2030) {
+            clauses.add("q.year BETWEEN 2000 AND 2030")
+        } else {
+            clauses.add("q.year = ?")
+            args.add(year)
+        }
+        when (sourceFilter) {
+            PyqSourceFilter.ALL -> Unit
+            PyqSourceFilter.CURATED -> clauses.add("NOT (q.id LIKE 'MedMCQID_%' OR q.highYieldTagsJson LIKE '%#MedMCQA%')")
+            PyqSourceFilter.MEDMCQ -> clauses.add("(q.id LIKE 'MedMCQID_%' OR q.highYieldTagsJson LIKE '%#MedMCQA%')")
+        }
+        return executeRandomizedPriorityQuery(
+            whereClause = clauses.joinToString(" AND "),
+            whereArgs = args,
+            limit = limit
+        )
+    }
+
+    suspend fun loadRandomPytTopicQuestions(
+        topicId: String,
+        topicName: String,
+        limit: Int = 200
+    ): SessionQuestionBatch {
+        return executeRandomizedPriorityQuery(
+            whereClause = "LOWER(TRIM(q.topicId)) = LOWER(?) OR LOWER(TRIM(q.topicName)) = LOWER(?)",
+            whereArgs = listOf(topicId.trim(), topicName.trim()),
+            limit = limit
+        )
+    }
+
+    suspend fun loadRandomGlobalFilteredQuestions(
+        filter: QuestionFilterState,
+        limit: Int = 200
+    ): SessionQuestionBatch {
+        val args = mutableListOf<Any>()
+        val where = buildFilterWhereClause(filter, args)
+        val orderBy = when (filter.sortBy) {
+            QuestionSortOption.NEWEST -> "CASE WHEN a.questionId IS NULL THEN 0 ELSE 1 END ASC, q.year DESC, RANDOM()"
+            QuestionSortOption.MOST_REPEATED -> "CASE WHEN a.questionId IS NULL THEN 0 ELSE 1 END ASC, LENGTH(q.repeatTagsJson) DESC, RANDOM()"
+            QuestionSortOption.DIFFICULTY -> "CASE WHEN a.questionId IS NULL THEN 0 ELSE 1 END ASC, CASE q.difficultyName WHEN 'HARD' THEN 3 WHEN 'MEDIUM' THEN 2 ELSE 1 END DESC, RANDOM()"
+            QuestionSortOption.SHUFFLE -> "CASE WHEN a.questionId IS NULL THEN 0 WHEN a.isMistakeActive = 1 THEN 1 ELSE 2 END ASC, RANDOM()"
+        }
+        return executeRandomizedPriorityQuery(
+            whereClause = where,
+            whereArgs = args,
+            orderByClause = orderBy,
+            limit = limit
+        )
+    }
+
+    suspend fun loadRandomCustomModuleQuestions(config: CustomModuleConfig): SessionQuestionBatch {
+        val filter = QuestionFilterState(
+            exams = config.exams,
+            minYear = config.minYear,
+            maxYear = config.maxYear,
+            subjectIds = config.subjectIds,
+            topicIds = config.topicIds,
+            statuses = config.statuses,
+            formats = config.formats,
+            highYieldTags = config.highYieldTags,
+            difficulties = config.difficulties,
+            sortBy = QuestionSortOption.SHUFFLE
+        )
+        return loadRandomGlobalFilteredQuestions(filter, limit = config.questionCount.coerceIn(1, 200))
+    }
+
+    suspend fun loadActiveMistakeQuestions(limit: Int = 200): SessionQuestionBatch {
+        return executeRandomizedPriorityQuery(
+            whereClause = "a.isMistakeActive = 1",
+            whereArgs = emptyList(),
+            orderByClause = "RANDOM()",
+            limit = limit
+        )
+    }
+
+    suspend fun loadBookmarkFolderQuestions(folderId: String, limit: Int = 200): SessionQuestionBatch {
+        return executeRandomizedPriorityQuery(
+            whereClause = "EXISTS (SELECT 1 FROM bookmark_entries b WHERE b.questionId = q.id AND b.folderId = ?)",
+            whereArgs = listOf(folderId),
+            limit = limit
+        )
+    }
+
+    suspend fun loadRandomQuestionsByIds(
+        ids: List<String>,
+        limit: Int = 200
+    ): SessionQuestionBatch = withContext(Dispatchers.IO) {
+        val uniqueIds = ids.distinct()
+        if (uniqueIds.isEmpty()) return@withContext SessionQuestionBatch(emptyList(), 0, 0)
+        // Shuffle in chunks and prefer unattempted first via existing attempts lookup
+        val allLoaded = getQuestionsByIds(uniqueIds.shuffled().take(limit * 3))
+        if (allLoaded.isEmpty()) return@withContext SessionQuestionBatch(emptyList(), 0, 0)
+        val attemptedIds = dao.observeAllAttempts().first().map { it.questionId }.toSet()
+        val unattempted = allLoaded.filter { it.id !in attemptedIds }.shuffled()
+        val attempted = allLoaded.filter { it.id in attemptedIds }.shuffled()
+        val selected = (unattempted + attempted).take(limit)
+        SessionQuestionBatch(
+            questions = selected,
+            totalMatchingCount = uniqueIds.size,
+            unattemptedCount = minOf(unattempted.size, selected.size)
+        )
     }
 
     /**
@@ -179,10 +664,18 @@ class MedExamRepository(
         prefsOverride: UserPreferences? = null
     ): CatalogSyncCheck {
         val prefs = prefsOverride ?: prefsRepo.preferencesFlow.first()
-        val meta = dao.getCachedQuestionMeta()
 
         if (catalog.isSplitCatalog) {
-            val roomCountsBySubject = meta.groupingBy { it.subjectId.trim().lowercase() }.eachCount()
+            // O(1) SQLite GROUP BY query (only ~19 rows) instead of loading 100k rows into RAM
+            val subjectCountRows = dao.getCachedCountsBySubject()
+            val roomCountsBySubject = HashMap<String, Int>(subjectCountRows.size)
+            var totalRoomCount = 0
+            for (row in subjectCountRows) {
+                val key = row.subjectId.trim().lowercase()
+                roomCountsBySubject[key] = (roomCountsBySubject[key] ?: 0) + row.count
+                totalRoomCount += row.count
+            }
+
             val downloadedBySubject = LinkedHashMap<String, Int>(catalog.subjectSpecs.size)
             var downloadedTotal = 0
             var allSubjectsSynced = catalog.subjectSpecs.isNotEmpty()
@@ -219,13 +712,14 @@ class MedExamRepository(
                 catalog = catalog,
                 downloadedTotalForVersion = downloadedTotal,
                 downloadedBySubjectForVersion = downloadedBySubject,
-                totalCachedInRoom = meta.size,
+                totalCachedInRoom = totalRoomCount,
                 isFullyUpToDate = isFullyUpToDate,
                 isPartialResume = isPartialResume
             )
         }
 
         // Legacy monolithic catalog path
+        val meta = dao.getCachedQuestionMeta()
         val upToDateIds = upToDateIdsForPointers(meta, catalog.pointers, catalog, prefs.libraryVersion)
 
         val downloadedBySubject = mutableMapOf<String, Int>()
@@ -348,7 +842,15 @@ class MedExamRepository(
             ).getOrElse { return Result.failure(it) }
             val examPointers = examPayload.pointers
 
-            val existingMeta = dao.getCachedQuestionMeta()
+            val existingMeta = if (forceRefresh) {
+                emptyList()
+            } else {
+                buildList {
+                    examPointers.map { it.qid }.distinct().chunked(500).forEach { idChunk ->
+                        addAll(dao.getCachedQuestionMetaByIds(idChunk))
+                    }
+                }
+            }
             val alreadyUpToDateIds = if (forceRefresh) {
                 emptySet()
             } else {

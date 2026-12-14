@@ -67,6 +67,8 @@ fun MedExamApp(
     viewModel: MedExamViewModel = viewModel()
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+    val activeSession by viewModel.activeSessionState.collectAsStateWithLifecycle()
+    val isSessionLoading by viewModel.isSessionLoadingState.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val navController = rememberNavController()
     val snackbarHostState = remember { SnackbarHostState() }
@@ -201,17 +203,7 @@ fun MedExamApp(
                                     uiState = uiState,
                                     onSelectExam = viewModel::setTargetExam,
                                     onResumeLearning = {
-                                        val info = uiState.continueLearning ?: return@HomeScreen
-                                        val byId = uiState.questionById
-                                        val qs = info.questionIds.mapNotNull { byId[it] }
-                                        openSolverIfStarted(
-                                            viewModel.startQuestionSession(
-                                                title = info.title,
-                                                questions = qs,
-                                                exam = info.exam,
-                                                mode = info.mode
-                                            )
-                                        )
+                                        openSolverIfStarted(viewModel.resumeContinueLearning())
                                     },
                                     onSyncFromGitHub = {
                                         viewModel.checkForQBankUpdates(userInitiated = true, openPopupIfUpdate = true)
@@ -262,6 +254,8 @@ fun MedExamApp(
                                         viewModel.startOrResumeQBankDownload(subjectId = subjectId, forceRefresh = true)
                                     },
                                     onPauseDownload = viewModel::pauseQBankDownload,
+                                    onQuickFilterChange = viewModel::loadQBankQuickFilter,
+                                    onLoadSubjectTopics = viewModel::loadSubjectTopics,
                                     onSolveSubject = { subject, topicId, topicName, examFilter, sourceTag ->
                                         openSolverIfStarted(
                                             viewModel.startSubjectSession(
@@ -295,17 +289,9 @@ fun MedExamApp(
 
                             // Screen D: Custom Module Builder
                             composable(MedExamRoutes.CUSTOM) {
-                                val matchingCount = remember(
-                                    uiState.customConfig,
-                                    uiState.questions,
-                                    uiState.attemptsByQuestionId,
-                                    uiState.bookmarkEntries
-                                ) {
-                                    viewModel.matchingCustomPool(uiState.customConfig, uiState).size
-                                }
                                 CustomModuleScreen(
                                     uiState = uiState,
-                                    matchingPoolCount = matchingCount,
+                                    matchingPoolCount = uiState.customModuleMatchCount,
                                     onUpdateConfig = viewModel::updateCustomConfig,
                                     onSavePreset = viewModel::saveCurrentCustomPreset,
                                     onApplyPreset = viewModel::applyPreset,
@@ -320,6 +306,9 @@ fun MedExamApp(
                             composable(MedExamRoutes.STATS) {
                                 AnalyticsScreen(
                                     uiState = uiState,
+                                    onLoadSubjectTopics = { subjId ->
+                                        viewModel.loadSubjectTopics(subjectId = subjId)
+                                    },
                                     onReviewSolutions = {
                                         if (!viewModel.reviewLastSession(onlyWrong = false)) {
                                             openSolverIfStarted(viewModel.startQuickPractice())
@@ -344,9 +333,9 @@ fun MedExamApp(
 
                             // Screen F & G: Core Question Solving Interface + Explanation/Pearls
                             composable(MedExamRoutes.SOLVER) {
-                                val activeSession = uiState.activeSession
-                                if (activeSession != null) {
-                                    val currentQ = activeSession.questions.getOrNull(activeSession.currentIndex)?.question
+                                val currentSession = activeSession
+                                if (currentSession != null) {
+                                    val currentQ = currentSession.questions.getOrNull(currentSession.currentIndex)?.question
                                     val isBookmarked = currentQ != null && currentQ.id in uiState.bookmarkedQuestionIds
                                     val folderIds = remember(currentQ?.id, uiState.bookmarkEntries) {
                                         if (currentQ == null) emptySet()
@@ -355,18 +344,17 @@ fun MedExamApp(
                                             .map { it.folderId }
                                             .toSet()
                                     }
-                                    val relatedPytCount = remember(currentQ?.id, uiState.questions) {
-                                        if (currentQ == null) 0
-                                        else (uiState.questions.count { it.topicId == currentQ.topicId } - 1).coerceAtLeast(0)
+                                    LaunchedEffect(currentQ?.topicId) {
+                                        viewModel.loadRelatedPytCount(currentQ?.topicId.orEmpty())
                                     }
                                     QuestionSolverScreen(
-                                        session = activeSession,
+                                        session = currentSession,
                                         fontSizeScale = uiState.preferences.fontSizeScale,
                                         isExpandedScreen = isExpandedScreen,
                                         isBookmarked = isBookmarked,
                                         bookmarkFolders = uiState.bookmarkFolders,
                                         questionFolderIds = folderIds,
-                                        relatedPytCount = relatedPytCount,
+                                        relatedPytCount = uiState.currentQuestionRelatedPytCount,
                                         onCloseOrPause = {
                                             viewModel.pauseActiveSession()
                                             navController.popBackStack()
@@ -411,6 +399,11 @@ fun MedExamApp(
                                         }
                                     )
                                 } else {
+                                    LaunchedEffect(isSessionLoading) {
+                                        if (!isSessionLoading) {
+                                            navController.popBackStack()
+                                        }
+                                    }
                                     Box(
                                         modifier = Modifier.fillMaxSize(),
                                         contentAlignment = androidx.compose.ui.Alignment.Center
@@ -516,17 +509,12 @@ fun MedExamApp(
             if (showGlobalFilterSheet) {
                 GlobalFilterModalBottomSheet(
                     currentFilter = uiState.globalFilter,
-                    matchingCountProvider = { f -> viewModel.filterQuestions(f, uiState).size },
+                    matchingCount = uiState.globalFilterMatchCount,
+                    onDraftFilterChange = viewModel::refreshGlobalFilterCount,
                     onApply = { applied ->
                         viewModel.updateGlobalFilter(applied)
                         showGlobalFilterSheet = false
-                        val qs = viewModel.filterQuestions(applied, uiState)
-                        openSolverIfStarted(
-                            viewModel.startQuestionSession(
-                                title = "Filtered QBank (${qs.size} Qs)",
-                                questions = qs
-                            )
-                        )
+                        openSolverIfStarted(viewModel.startGlobalFilteredSession(applied))
                     },
                     onDismiss = { showGlobalFilterSheet = false }
                 )

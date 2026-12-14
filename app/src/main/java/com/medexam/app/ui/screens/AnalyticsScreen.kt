@@ -24,8 +24,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.medexam.app.domain.ExamType
 import com.medexam.app.domain.MistakeReason
-import com.medexam.app.domain.QuestionFormat
-import com.medexam.app.domain.buildSubjectTopicStats
 import com.medexam.app.ui.components.formatScoreNumber
 import com.medexam.app.ui.theme.LocalMedExamColors
 import com.medexam.app.ui.viewmodel.MedExamUiState
@@ -36,6 +34,7 @@ import kotlin.math.roundToInt
 @Composable
 fun AnalyticsScreen(
     uiState: MedExamUiState,
+    onLoadSubjectTopics: (String) -> Unit,
     onReviewSolutions: () -> Unit,
     onReAttemptWrong: () -> Unit,
     onOpenMistakeNotebook: () -> Unit,
@@ -45,11 +44,15 @@ fun AnalyticsScreen(
     val semantic = LocalMedExamColors.current
     var selectedHeatmapSubject by remember { mutableStateOf<SubjectProgressStat?>(null) }
 
+    LaunchedEffect(selectedHeatmapSubject?.subject?.id) {
+        selectedHeatmapSubject?.let { onLoadSubjectTopics(it.subject.id) }
+    }
+
     val targetExam = uiState.preferences.targetExam
     val allAttempts = remember(uiState.attemptsByQuestionId) {
         uiState.attemptsByQuestionId.values.toList()
     }
-    val totalLibraryQuestions = uiState.questions.size
+    val totalLibraryQuestions = uiState.totalDownloadedQuestions
     val totalSolved = allAttempts.size
     val totalCorrect = remember(allAttempts) { allAttempts.count { it.isCorrect } }
     val totalWrong = totalSolved - totalCorrect
@@ -62,12 +65,11 @@ fun AnalyticsScreen(
     } else 0
 
     // Cumulative scoring across ALL solved questions using the selected Target Exam marking scheme
-    val (totalPositive, totalNegative) = remember(allAttempts, uiState.questionById, targetExam) {
+    val (totalPositive, totalNegative) = remember(allAttempts, uiState.attemptedMtfQuestionIds, targetExam) {
         var pos = 0.0
         var neg = 0.0
         allAttempts.forEach { attempt ->
-            val q = uiState.questionById[attempt.questionId]
-            val isMtf = q?.format == QuestionFormat.MULTIPLE_TRUE_FALSE
+            val isMtf = attempt.questionId in uiState.attemptedMtfQuestionIds
             if (attempt.isCorrect) {
                 pos += targetExam.positiveMark
             } else {
@@ -561,47 +563,60 @@ fun AnalyticsScreen(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
-                val dynamicTopics = remember(stat.subject.id, uiState.questions, uiState.attemptsByQuestionId) {
-                    buildSubjectTopicStats(
-                        subjectQuestions = uiState.questions.filter { it.subjectId == stat.subject.id },
-                        attemptsByQuestionId = uiState.attemptsByQuestionId
-                    )
+                val isLoadingTopics = stat.totalQuestions > 0 && uiState.selectedSubjectTopicsSubjectId != stat.subject.id
+                val dynamicTopics = remember(stat.subject.id, uiState.selectedSubjectTopics, uiState.selectedSubjectTopicsSubjectId) {
+                    if (uiState.selectedSubjectTopicsSubjectId == stat.subject.id) {
+                        uiState.selectedSubjectTopics
+                    } else {
+                        emptyList()
+                    }
                 }
-                LazyColumn(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(max = 360.dp),
-                    verticalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    items(dynamicTopics, key = { it.topicId }) { topic ->
-                        val topicRatio = if (topic.solvedCount > 0) {
-                            (topic.accuracyPercent / 100f).coerceIn(0f, 1f)
-                        } else 0f
-                        val topicSummary = if (topic.solvedCount == 0) {
-                            "0/${topic.totalQuestions} solved"
-                        } else {
-                            "${topic.accuracyPercent}% (${topic.solvedCount}/${topic.totalQuestions})"
-                        }
-                        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                                Text(
-                                    text = topic.name,
-                                    style = MaterialTheme.typography.titleSmall,
-                                    modifier = Modifier.weight(1f)
-                                )
-                                Text(
-                                    text = topicSummary,
-                                    style = MaterialTheme.typography.labelMedium,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                if (isLoadingTopics) {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(120.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        CircularProgressIndicator(modifier = Modifier.size(28.dp), strokeWidth = 2.5.dp)
+                    }
+                } else {
+                    LazyColumn(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(max = 360.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        items(dynamicTopics, key = { it.topicId }) { topic ->
+                            val topicRatio = if (topic.solvedCount > 0) {
+                                (topic.accuracyPercent / 100f).coerceIn(0f, 1f)
+                            } else 0f
+                            val topicSummary = if (topic.solvedCount == 0) {
+                                "0/${topic.totalQuestions} solved"
+                            } else {
+                                "${topic.accuracyPercent}% (${topic.solvedCount}/${topic.totalQuestions})"
+                            }
+                            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                    Text(
+                                        text = topic.name,
+                                        style = MaterialTheme.typography.titleSmall,
+                                        modifier = Modifier.weight(1f)
+                                    )
+                                    Text(
+                                        text = topicSummary,
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                                LinearProgressIndicator(
+                                    progress = { topicRatio },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(6.dp)
+                                        .clip(CircleShape)
                                 )
                             }
-                            LinearProgressIndicator(
-                                progress = { topicRatio },
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .height(6.dp)
-                                    .clip(CircleShape)
-                            )
                         }
                     }
                 }

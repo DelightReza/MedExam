@@ -24,10 +24,8 @@ import com.medexam.app.domain.PreviousYearPaper
 import com.medexam.app.domain.PyqSourceFilter
 import com.medexam.app.domain.SessionMode
 import com.medexam.app.domain.SyncStatus
-import com.medexam.app.domain.buildCombinedExamPyqPaper
-import com.medexam.app.domain.buildDynamicPreviousYearPapers
-import com.medexam.app.domain.isMedMcqQuestion
-import com.medexam.app.domain.isPreviousYearQuestion
+import com.medexam.app.domain.buildCombinedExamPyqPaperFromAggregates
+import com.medexam.app.domain.buildDynamicPreviousYearPapersFromAggregates
 import com.medexam.app.ui.theme.LocalMedExamColors
 import com.medexam.app.ui.viewmodel.MedExamUiState
 
@@ -47,26 +45,29 @@ fun PypHubScreen(
     var sortDescending by remember { mutableStateOf(true) }
     var paperForSheet by remember { mutableStateOf<PreviousYearPaper?>(null) }
 
-    val examAllPyqs = remember(selectedExam, uiState.questions) {
-        uiState.questions.filter { it.exam == selectedExam && it.isPreviousYearQuestion() }
+    val examAggregates = remember(selectedExam, uiState.examYearAggregates) {
+        uiState.examYearAggregates.filter { it.examName == selectedExam.name && it.year in 2000..2030 }
     }
-    val curatedExamPyqCount = remember(examAllPyqs) {
-        examAllPyqs.count { !it.isMedMcqQuestion() }
+    val downloadedExamPyqCount = remember(examAggregates) {
+        examAggregates.sumOf { it.totalCount }
     }
-    val medMcqExamPyqCount = remember(examAllPyqs, curatedExamPyqCount) {
-        examAllPyqs.size - curatedExamPyqCount
+    val medMcqExamPyqCount = remember(examAggregates) {
+        examAggregates.sumOf { it.medMcqCount }
+    }
+    val curatedExamPyqCount = remember(downloadedExamPyqCount, medMcqExamPyqCount) {
+        (downloadedExamPyqCount - medMcqExamPyqCount).coerceAtLeast(0)
     }
 
-    val yearPapers = remember(selectedExam, sourceFilter, sortDescending, uiState.questions) {
-        buildDynamicPreviousYearPapers(
-            questions = uiState.questions,
+    val yearPapers = remember(selectedExam, sourceFilter, sortDescending, uiState.examYearAggregates) {
+        buildDynamicPreviousYearPapersFromAggregates(
+            aggregates = uiState.examYearAggregates,
             exam = selectedExam,
             sourceFilter = sourceFilter,
             sortDescending = sortDescending
         )
     }
     val combinedPaper = remember(selectedExam, sourceFilter, yearPapers) {
-        buildCombinedExamPyqPaper(
+        buildCombinedExamPyqPaperFromAggregates(
             exam = selectedExam,
             yearPapers = yearPapers,
             sourceFilter = sourceFilter
@@ -74,7 +75,6 @@ fun PypHubScreen(
     }
 
     val remoteExamTotal = uiState.examRemotePyqTotals[selectedExam] ?: 0
-    val downloadedExamPyqCount = examAllPyqs.size
     val remainingExamPyqs = (remoteExamTotal - downloadedExamPyqCount).coerceAtLeast(0)
     val isSyncing = uiState.syncStatus is SyncStatus.Syncing
     val syncingStatus = uiState.syncStatus as? SyncStatus.Syncing
@@ -171,7 +171,7 @@ fun PypHubScreen(
             }
 
             // Source Filter Chips: All PYQs | Curated Recall | MedMCQ PYQs
-            if (examAllPyqs.isNotEmpty()) {
+            if (downloadedExamPyqCount > 0) {
                 item(key = "pyq_source_filters") {
                     Row(
                         modifier = Modifier
@@ -182,7 +182,7 @@ fun PypHubScreen(
                     ) {
                         PyqSourceFilter.entries.forEach { filter ->
                             val count = when (filter) {
-                                PyqSourceFilter.ALL -> examAllPyqs.size
+                                PyqSourceFilter.ALL -> downloadedExamPyqCount
                                 PyqSourceFilter.CURATED -> curatedExamPyqCount
                                 PyqSourceFilter.MEDMCQ -> medMcqExamPyqCount
                             }
@@ -233,13 +233,13 @@ fun PypHubScreen(
                                 tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.size(44.dp)
                             )
-                            val titleText = if (examAllPyqs.isNotEmpty() && sourceFilter != PyqSourceFilter.ALL) {
+                            val titleText = if (downloadedExamPyqCount > 0 && sourceFilter != PyqSourceFilter.ALL) {
                                 "No ${sourceFilter.label} for ${selectedExam.displayName}"
                             } else {
                                 "No ${selectedExam.displayName} PYQs Downloaded Yet"
                             }
                             val bodyText = when {
-                                examAllPyqs.isNotEmpty() && sourceFilter != PyqSourceFilter.ALL ->
+                                downloadedExamPyqCount > 0 && sourceFilter != PyqSourceFilter.ALL ->
                                     "Switch to All PYQs or download more ${selectedExam.displayName} questions."
                                 remoteExamTotal > 0 ->
                                     "$remoteExamTotal ${selectedExam.displayName} previous year questions (curated + MedMCQ) are ready to download."
@@ -257,7 +257,7 @@ fun PypHubScreen(
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 textAlign = TextAlign.Center
                             )
-                            if (examAllPyqs.isNotEmpty() && sourceFilter != PyqSourceFilter.ALL) {
+                            if (downloadedExamPyqCount > 0 && sourceFilter != PyqSourceFilter.ALL) {
                                 OutlinedButton(
                                     onClick = { sourceFilter = PyqSourceFilter.ALL },
                                     modifier = Modifier
@@ -515,7 +515,7 @@ private fun PypPaperCard(
             ) {
                 LabelIconPair(
                     Icons.Rounded.Quiz,
-                    "${paper.questionIds.size} PYQs"
+                    "${paper.totalQuestionCount} PYQs"
                 )
                 LabelIconPair(Icons.Rounded.Timer, "${paper.sectionMinutes}m / Sec")
                 LabelIconPair(

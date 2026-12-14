@@ -209,8 +209,11 @@ data class PreviousYearPaper(
     val title: String,
     val year: Int,
     val sessionLabel: String,
-    val questionIds: List<String>,
-    val sectionMinutes: Int
+    val questionIds: List<String> = emptyList(),
+    val sectionMinutes: Int,
+    val totalQuestionCount: Int = questionIds.size,
+    val sourceFilterName: String = "ALL",
+    val isAllYearsCombined: Boolean = false
 )
 
 data class DailySprint(

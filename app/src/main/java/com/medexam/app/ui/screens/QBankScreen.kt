@@ -22,23 +22,15 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.medexam.app.data.local.QuestionAttemptEntity
-import com.medexam.app.data.seed.MedicalSubjectsData
 import com.medexam.app.domain.ExamType
 import com.medexam.app.domain.MedicalSubject
-import com.medexam.app.domain.Question
 import com.medexam.app.domain.SubjectCategory
 import com.medexam.app.domain.SubjectDownloadProgress
 import com.medexam.app.domain.SubjectTopicStat
-import com.medexam.app.domain.buildSubjectTopicStats
-import com.medexam.app.domain.formatTopicDisplayName
-import com.medexam.app.domain.isMedMcqQuestion
 import com.medexam.app.ui.components.subjectIconFor
 import com.medexam.app.ui.theme.LocalMedExamColors
 import com.medexam.app.ui.viewmodel.MedExamUiState
 import com.medexam.app.ui.viewmodel.SubjectProgressStat
-import java.util.Locale
-import kotlin.math.roundToInt
 
 private enum class QBankQuickFilter(
     val label: String,
@@ -73,71 +65,51 @@ fun QBankScreen(
     onDownloadSubject: (String) -> Unit,
     onRefreshSubject: (String) -> Unit,
     onPauseDownload: () -> Unit,
+    onQuickFilterChange: (ExamType?, String?) -> Unit,
+    onLoadSubjectTopics: (String, ExamType?, String?) -> Unit,
     onSolveSubject: (MedicalSubject, String?, String?, ExamType?, String?) -> Unit
 ) {
     var selectedCategory by remember { mutableStateOf(SubjectCategory.ALL) }
     var selectedQuickFilter by remember { mutableStateOf(QBankQuickFilter.ALL) }
     var searchQuery by remember { mutableStateOf("") }
 
-    val quickFilteredQuestions = remember(uiState.questions, selectedQuickFilter) {
-        if (selectedQuickFilter == QBankQuickFilter.ALL) {
-            uiState.questions
-        } else {
-            uiState.questions.filter { q ->
-                val examOk = selectedQuickFilter.examFilter == null || q.exam == selectedQuickFilter.examFilter
-                val tagOk = selectedQuickFilter.sourceTag == null ||
-                    (selectedQuickFilter == QBankQuickFilter.MEDMCQ && q.isMedMcqQuestion()) ||
-                    q.highYieldTags.any { it.equals(selectedQuickFilter.sourceTag, ignoreCase = true) }
-                examOk && tagOk
-            }
-        }
+    LaunchedEffect(selectedQuickFilter, uiState.totalDownloadedQuestions) {
+        onQuickFilterChange(selectedQuickFilter.examFilter, selectedQuickFilter.sourceTag)
     }
 
-    val questionsBySubjectId = remember(quickFilteredQuestions) {
-        quickFilteredQuestions.groupBy { it.subjectId }
-    }
-
-    val topicCountBySubjectId = remember(questionsBySubjectId) {
-        questionsBySubjectId.mapValues { (_, qs) ->
-            qs.map { it.topicId.trim().lowercase(Locale.US).ifBlank { "general" } }.distinct().size
-        }
-    }
-
-    val topicSearchIndexBySubjectId = remember(questionsBySubjectId) {
-        questionsBySubjectId.mapValues { (_, qs) ->
-            qs.map { formatTopicDisplayName(it.topicName, it.topicId) }.distinct()
-        }
-    }
-
-    val quickFilteredStats = remember(quickFilteredQuestions, questionsBySubjectId, uiState.attemptsByQuestionId, uiState.subjectStats, selectedQuickFilter) {
-        if (selectedQuickFilter == QBankQuickFilter.ALL) {
+    val quickFilteredStats = remember(
+        selectedQuickFilter,
+        uiState.qbankQuickFilterActive,
+        uiState.qbankFilteredStats,
+        uiState.subjectStats
+    ) {
+        if (selectedQuickFilter == QBankQuickFilter.ALL || !uiState.qbankQuickFilterActive) {
             uiState.subjectStats
         } else {
-            MedicalSubjectsData.allSubjects.map { subject ->
-                val subjectQs = questionsBySubjectId[subject.id].orEmpty()
-                val solved = subjectQs.count { uiState.attemptsByQuestionId.containsKey(it.id) }
-                val correct = subjectQs.count { uiState.attemptsByQuestionId[it.id]?.isCorrect == true }
-                val accuracy = if (solved > 0) ((correct * 100.0) / solved).roundToInt() else 0
-                SubjectProgressStat(
-                    subject = subject,
-                    totalQuestions = subjectQs.size,
-                    solvedCount = solved,
-                    correctCount = correct,
-                    accuracyPercent = accuracy
-                )
-            }.filter { it.totalQuestions > 0 }
+            uiState.qbankFilteredStats
         }
     }
 
-    val filteredStats = remember(quickFilteredStats, topicSearchIndexBySubjectId, selectedCategory, searchQuery) {
+    val topicCountBySubjectId = remember(
+        selectedQuickFilter,
+        uiState.qbankQuickFilterActive,
+        uiState.qbankFilteredTopicCounts,
+        uiState.subjectTopicCountById
+    ) {
+        if (selectedQuickFilter == QBankQuickFilter.ALL || !uiState.qbankQuickFilterActive) {
+            uiState.subjectTopicCountById
+        } else {
+            uiState.qbankFilteredTopicCounts
+        }
+    }
+
+    val filteredStats = remember(quickFilteredStats, selectedCategory, searchQuery) {
         val trimmedQuery = searchQuery.trim()
         quickFilteredStats.filter { stat ->
             val catMatch = selectedCategory == SubjectCategory.ALL || stat.subject.category == selectedCategory
             val queryMatch = trimmedQuery.isBlank() ||
                 stat.subject.name.contains(trimmedQuery, ignoreCase = true) ||
-                topicSearchIndexBySubjectId[stat.subject.id].orEmpty().any {
-                    it.contains(trimmedQuery, ignoreCase = true)
-                }
+                stat.subject.shortName.contains(trimmedQuery, ignoreCase = true)
             catMatch && queryMatch
         }
     }
@@ -146,6 +118,28 @@ fun QBankScreen(
         quickFilteredStats.firstOrNull { it.subject.id == selectedSubjectId }
             ?: if (isExpandedScreen) quickFilteredStats.firstOrNull() else null
     }
+
+    LaunchedEffect(activeSubjectStat?.subject?.id, selectedQuickFilter, uiState.totalDownloadedQuestions) {
+        val subjId = activeSubjectStat?.subject?.id ?: return@LaunchedEffect
+        onLoadSubjectTopics(subjId, selectedQuickFilter.examFilter, selectedQuickFilter.sourceTag)
+    }
+
+    val activeSubjectTopics = remember(
+        activeSubjectStat?.subject?.id,
+        uiState.selectedSubjectTopicsSubjectId,
+        uiState.selectedSubjectTopics
+    ) {
+        val subjId = activeSubjectStat?.subject?.id
+        if (subjId != null && uiState.selectedSubjectTopicsSubjectId == subjId) {
+            uiState.selectedSubjectTopics
+        } else {
+            emptyList()
+        }
+    }
+
+    val isLoadingTopics = activeSubjectStat != null &&
+        activeSubjectStat.totalQuestions > 0 &&
+        uiState.selectedSubjectTopicsSubjectId != activeSubjectStat.subject.id
 
     if (isExpandedScreen) {
         // Canonical List-Detail Layout for Medium/Expanded tablets
@@ -176,9 +170,10 @@ fun QBankScreen(
                 if (activeSubjectStat != null) {
                     SubjectDetailDrillDownScreen(
                         stat = activeSubjectStat,
-                        subjectQuestions = questionsBySubjectId[activeSubjectStat.subject.id].orEmpty(),
+                        allTopicStats = activeSubjectTopics,
+                        isLoadingTopics = isLoadingTopics,
+                        medMcqQuestionCount = activeSubjectTopics.sumOf { it.medMcqCount },
                         downloadProgress = uiState.subjectDownloadProgress[activeSubjectStat.subject.id],
-                        attemptsByQuestionId = uiState.attemptsByQuestionId,
                         showBackButton = false,
                         onBack = onClearSelectedSubject,
                         onDownloadSubject = { onDownloadSubject(activeSubjectStat.subject.id) },
@@ -210,9 +205,10 @@ fun QBankScreen(
         if (selectedSubjectId != null && activeSubjectStat != null) {
             SubjectDetailDrillDownScreen(
                 stat = activeSubjectStat,
-                subjectQuestions = questionsBySubjectId[activeSubjectStat.subject.id].orEmpty(),
+                allTopicStats = activeSubjectTopics,
+                isLoadingTopics = isLoadingTopics,
+                medMcqQuestionCount = activeSubjectTopics.sumOf { it.medMcqCount },
                 downloadProgress = uiState.subjectDownloadProgress[activeSubjectStat.subject.id],
-                attemptsByQuestionId = uiState.attemptsByQuestionId,
                 showBackButton = true,
                 onBack = onClearSelectedSubject,
                 onDownloadSubject = { onDownloadSubject(activeSubjectStat.subject.id) },
@@ -599,9 +595,10 @@ private fun SubjectListCard(
 @Composable
 fun SubjectDetailDrillDownScreen(
     stat: SubjectProgressStat,
-    subjectQuestions: List<Question>,
+    allTopicStats: List<SubjectTopicStat>,
+    isLoadingTopics: Boolean = false,
+    medMcqQuestionCount: Int,
     downloadProgress: SubjectDownloadProgress?,
-    attemptsByQuestionId: Map<String, QuestionAttemptEntity>,
     showBackButton: Boolean,
     onBack: () -> Unit,
     onDownloadSubject: () -> Unit,
@@ -617,16 +614,6 @@ fun SubjectDetailDrillDownScreen(
     var topicSearchQuery by remember(stat.subject.id) { mutableStateOf("") }
     var selectedSourceFilter by remember(stat.subject.id) { mutableStateOf(TopicSourceFilter.ALL) }
 
-    val allTopicStats = remember(subjectQuestions, attemptsByQuestionId) {
-        buildSubjectTopicStats(
-            subjectQuestions = subjectQuestions,
-            attemptsByQuestionId = attemptsByQuestionId
-        )
-    }
-
-    val medMcqQuestionCount = remember(subjectQuestions) {
-        subjectQuestions.count { it.isMedMcqQuestion() }
-    }
     val hasCuratedTopics = remember(allTopicStats) { allTopicStats.any { it.isCurated } }
     val hasMedMcqTopics = remember(allTopicStats) { allTopicStats.any { it.medMcqCount > 0 } }
 
@@ -837,7 +824,18 @@ fun SubjectDetailDrillDownScreen(
                 }
             }
 
-            if (visibleTopics.isEmpty()) {
+            if (visibleTopics.isEmpty() && isLoadingTopics) {
+                item(key = "topics_loading") {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 32.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        CircularProgressIndicator(modifier = Modifier.size(28.dp), strokeWidth = 2.5.dp)
+                    }
+                }
+            } else if (visibleTopics.isEmpty()) {
                 item(key = "topics_empty") {
                     Card(
                         shape = RoundedCornerShape(16.dp),

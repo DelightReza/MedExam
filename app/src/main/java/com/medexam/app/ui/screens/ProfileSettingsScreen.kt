@@ -386,7 +386,7 @@ fun ProfileSettingsScreen(
                                         is SyncStatus.Paused -> "${syncStatus.downloadedCount} / ${syncStatus.totalCount} saved · Paused (tap Continue to resume)"
                                         is SyncStatus.UpdateAvailable -> "Update v${syncStatus.remoteVersion} available (${syncStatus.remainingCount} Qs to download)"
                                         is SyncStatus.Error -> syncStatus.message
-                                        else -> "${uiState.questions.size} questions · ${uiState.papers.size} papers · ${prefs.lastSyncedLabel}"
+                                        else -> "${uiState.totalDownloadedQuestions} questions · ${uiState.papers.size} papers · ${prefs.lastSyncedLabel}"
                                     }
                                     Text(
                                         text = contentStatusText,
