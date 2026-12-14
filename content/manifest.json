@@ -1,18 +1,14 @@
 {
-  "version": "2026.12.13",
-  "updatedAt": "2026-12-13T17:03:47Z",
+  "version": "2026.12.14",
+  "updatedAt": "2026-12-14T10:18:03Z",
   "repository": "DelightReza/MedExam",
   "flashcardsIndexPath": "content/flashcards_index.json",
-  "papersPaths": [
-    "content/papers/fmge.json",
-    "content/papers/inicet.json",
-    "content/papers/neetpg.json"
-  ],
   "questionPacks": [],
   "imageBankPath": "content/image_bank.json",
   "rootIndexPath": "content/index.json",
-  "papersIndexPath": "content/papers/index.json",
   "indexSchema": "split_v2",
   "subjectIndexesDir": "content/indexes/subjects",
-  "examIndexesDir": "content/indexes/exams"
+  "examIndexesDir": "content/indexes/exams",
+  "bundleChunkSize": 500,
+  "bundlesDir": "content/bundles"
 }
