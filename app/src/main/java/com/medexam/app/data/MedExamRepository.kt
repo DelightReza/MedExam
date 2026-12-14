@@ -2,11 +2,16 @@ package com.medexam.app.data
 
 import com.medexam.app.data.local.*
 import com.medexam.app.data.local.CachedContentMapper.toDomain
+import com.medexam.app.data.local.CachedContentMapper.toSummaryDomain
 import com.medexam.app.data.remote.GitHubContentService
 import com.medexam.app.domain.*
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.conflate
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -16,16 +21,30 @@ class MedExamRepository(
     private val prefsRepo: PreferencesRepository,
     private val gitHubService: GitHubContentService = GitHubContentService()
 ) {
-    // Live Room-cached content flows (ZERO hardcoded questions!)
-    val cachedQuestionsFlow: Flow<List<Question>> = dao.observeCachedQuestions().map { list ->
-        list.map { it.toDomain() }
-    }
-    val cachedPapersFlow: Flow<List<PreviousYearPaper>> = dao.observeCachedPapers().map { list ->
-        list.map { it.toDomain() }
-    }
-    val cachedImageBankFlow: Flow<List<ImageBankItem>> = dao.observeCachedImages().map { list ->
-        list.map { it.toDomain() }
-    }
+    /**
+     * Lightweight metadata-only question flow (omits large stem/options/explanation/pearl blobs)
+     * so 100k+ downloaded questions stay ~10x smaller in memory and never stall the UI thread.
+     */
+    val cachedQuestionsFlow: Flow<List<Question>> = dao.observeCachedQuestionSummaries()
+        .conflate()
+        .map { list -> list.map { it.toSummaryDomain() } }
+        .flowOn(Dispatchers.Default)
+
+    /** Full hydrated entities ONLY for active mistakes (capped at 250) so Mistake Notebook shows stems instantly. */
+    val activeMistakeQuestionsFlow: Flow<List<Question>> = dao.observeActiveMistakeQuestions()
+        .conflate()
+        .map { list -> list.map { it.toDomain() } }
+        .flowOn(Dispatchers.Default)
+
+    val cachedPapersFlow: Flow<List<PreviousYearPaper>> = dao.observeCachedPapers()
+        .conflate()
+        .map { list -> list.map { it.toDomain() } }
+        .flowOn(Dispatchers.Default)
+
+    val cachedImageBankFlow: Flow<List<ImageBankItem>> = dao.observeCachedImages()
+        .conflate()
+        .map { list -> list.map { it.toDomain() } }
+        .flowOn(Dispatchers.Default)
 
     val attemptsFlow: Flow<List<QuestionAttemptEntity>> = dao.observeAllAttempts()
     val flashcardsFlow: Flow<List<FlashcardEntity>> = dao.observeAllFlashcards()
@@ -35,6 +54,35 @@ class MedExamRepository(
     val customPresetsFlow: Flow<List<CustomPresetEntity>> = dao.observeCustomPresets()
     val testHistoryFlow: Flow<List<TestHistoryEntity>> = dao.observeTestHistory()
     val preferencesFlow: Flow<UserPreferences> = prefsRepo.preferencesFlow
+
+    /**
+     * Hydrates full [Question] records (stem, options, explanations, pearls) on demand from SQLite
+     * in chunks of 500 to stay safely below SQLite's bind-parameter limit while preserving input order.
+     */
+    suspend fun getQuestionsByIds(ids: List<String>): List<Question> = withContext(Dispatchers.IO) {
+        if (ids.isEmpty()) return@withContext emptyList()
+        val fetched = HashMap<String, Question>(ids.size)
+        ids.distinct().chunked(500).forEach { chunk ->
+            dao.getCachedQuestionsByIds(chunk).forEach { entity ->
+                fetched[entity.id] = entity.toDomain()
+            }
+        }
+        ids.mapNotNull { fetched[it] }
+    }
+
+    /**
+     * Fast SQLite-backed search across 100k+ questions (searches full stems, topics, subjects, and tags)
+     * returning up to [limit] fully hydrated questions without holding all stems in RAM.
+     */
+    suspend fun searchQuestions(query: String, limit: Int = 60): List<Question> = withContext(Dispatchers.IO) {
+        val trimmed = query.trim()
+        val rows = if (trimmed.isBlank()) {
+            dao.getRecentCachedQuestions(limit = 16)
+        } else {
+            dao.searchCachedQuestions(query = trimmed, limit = limit)
+        }
+        rows.map { it.toDomain() }
+    }
 
     /**
      * Initializes default empty folders & preset templates only — never hardcodes questions.
@@ -280,6 +328,82 @@ class MedExamRepository(
         }
     }
 
+    /**
+     * Fast per-exam PYQ downloader backed by `content/indexes/exams/{neetpg,inicet,fmge}.json`.
+     * Downloads all curated + MedMCQ PYQs (questions with `exam` + `year > 0`) for one exam
+     * without downloading all 100k QBank questions, with full SHA delta skipping & Pause support.
+     */
+    suspend fun downloadExamPyqsIncremental(
+        catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
+        examSlug: String,
+        forceRefresh: Boolean = false,
+        onProgress: (downloadedCount: Int, totalCount: Int, currentSubjectId: String?) -> Unit
+    ): Result<IncrementalSyncResult> {
+        val prefs = prefsRepo.preferencesFlow.first()
+        return try {
+            val examPayload = gitHubService.fetchExamIndex(
+                catalog = catalog,
+                examSlug = examSlug,
+                forceRefresh = forceRefresh
+            ).getOrElse { return Result.failure(it) }
+            val examPointers = examPayload.pointers
+
+            val existingMeta = dao.getCachedQuestionMeta()
+            val alreadyUpToDateIds = if (forceRefresh) {
+                emptySet()
+            } else {
+                upToDateIdsForPointers(existingMeta, examPointers, catalog, prefs.libraryVersion)
+            }
+            val neededIdsUpper = if (forceRefresh) {
+                examPointers.map { it.qid.trim().uppercase() }.toSet()
+            } else {
+                examPointers.mapNotNull { p ->
+                    val key = p.qid.trim().uppercase()
+                    if (key !in alreadyUpToDateIds) key else null
+                }.toSet()
+            }
+            val alreadyDone = examPointers.size - neededIdsUpper.size
+
+            if (neededIdsUpper.isNotEmpty()) {
+                gitHubService.downloadSplitPayloadIncrementally(
+                    catalog = catalog,
+                    payload = examPayload,
+                    neededQidsUpper = neededIdsUpper,
+                    alreadyDownloadedCount = alreadyDone,
+                    totalTargetCount = examPointers.size,
+                    forceRefresh = forceRefresh,
+                    onBatchReady = { batchQuestions, derivedImages ->
+                        if (batchQuestions.isNotEmpty()) {
+                            batchQuestions.chunked(500).forEach { dao.upsertCachedQuestions(it) }
+                        }
+                        if (derivedImages.isNotEmpty()) {
+                            dao.upsertCachedImages(derivedImages)
+                        }
+                    },
+                    onProgress = onProgress
+                )
+            } else {
+                onProgress(examPointers.size, examPointers.size, null)
+            }
+
+            val postCheck = computeCatalogCheck(catalog)
+            Result.success(
+                IncrementalSyncResult(
+                    version = catalog.version,
+                    downloadedTotalForVersion = examPointers.size,
+                    totalCatalogCount = examPointers.size,
+                    downloadedBySubjectForVersion = postCheck.downloadedBySubjectForVersion,
+                    isFullyComplete = postCheck.isFullyUpToDate,
+                    label = "${examPointers.size} PYQs ready"
+                )
+            )
+        } catch (ce: kotlinx.coroutines.CancellationException) {
+            throw ce
+        } catch (t: Throwable) {
+            Result.failure(t)
+        }
+    }
+
     private suspend fun downloadSplitCatalogIncremental(
         catalog: com.medexam.app.data.remote.RemoteQBankCatalog,
         initialPrefs: UserPreferences,
@@ -315,14 +439,14 @@ class MedExamRepository(
         }
 
         for (spec in subjectsToProcess) {
-            val subjectPointers = gitHubService.fetchSubjectPointers(
+            val subjectPayload = gitHubService.fetchSubjectIndex(
                 catalog = catalog,
                 subjectId = spec.subjectId,
                 forceRefresh = forceRefresh
             ).getOrElse { return Result.failure(it) }
+            val subjectPointers = subjectPayload.pointers
 
-            val existingSubjectMeta = dao.getCachedQuestionMeta()
-                .filter { it.subjectId.equals(spec.subjectId, ignoreCase = true) }
+            val existingSubjectMeta = dao.getCachedQuestionMetaBySubject(spec.subjectId)
 
             val alreadyUpToDateIds = if (forceRefresh) {
                 emptySet()
@@ -330,29 +454,33 @@ class MedExamRepository(
                 upToDateIdsForPointers(existingSubjectMeta, subjectPointers, catalog, initialPrefs.libraryVersion)
             }
 
-            val pointersToFetch = if (forceRefresh) {
-                subjectPointers
+            val neededIdsUpper = if (forceRefresh) {
+                subjectPointers.map { it.qid.trim().uppercase() }.toSet()
             } else {
-                subjectPointers.filter { it.qid.trim().uppercase() !in alreadyUpToDateIds }
+                subjectPointers.mapNotNull { p ->
+                    val key = p.qid.trim().uppercase()
+                    if (key !in alreadyUpToDateIds) key else null
+                }.toSet()
             }
-            val alreadyDoneInSubject = subjectPointers.size - pointersToFetch.size
+            val alreadyDoneInSubject = subjectPointers.size - neededIdsUpper.size
 
-            if (pointersToFetch.isNotEmpty()) {
+            if (neededIdsUpper.isNotEmpty()) {
                 val baseDone = completedOutsideCurrent + alreadyDoneInSubject
                 prefsRepo.updatePartialSyncState(
                     pendingVersion = catalog.revisionKey,
                     label = "Downloading · $baseDone/$scopeTotal Qs"
                 )
 
-                gitHubService.downloadPointersIncrementally(
+                gitHubService.downloadSplitPayloadIncrementally(
                     catalog = catalog,
-                    pointersToDownload = pointersToFetch,
+                    payload = subjectPayload,
+                    neededQidsUpper = neededIdsUpper,
                     alreadyDownloadedCount = baseDone,
-                    totalTargetCount = scopeTotal.coerceAtLeast(baseDone + pointersToFetch.size),
+                    totalTargetCount = scopeTotal.coerceAtLeast(baseDone + neededIdsUpper.size),
                     forceRefresh = forceRefresh,
                     onBatchReady = { batchQuestions, derivedImages ->
                         if (batchQuestions.isNotEmpty()) {
-                            dao.upsertCachedQuestions(batchQuestions)
+                            batchQuestions.chunked(500).forEach { dao.upsertCachedQuestions(it) }
                         }
                         if (derivedImages.isNotEmpty()) {
                             dao.upsertCachedImages(derivedImages)
@@ -369,8 +497,7 @@ class MedExamRepository(
             }
 
             // Verify this subject reached 100% and prune any orphan QIDs removed from this subject
-            val refreshedSubjectMeta = dao.getCachedQuestionMeta()
-                .filter { it.subjectId.equals(spec.subjectId, ignoreCase = true) }
+            val refreshedSubjectMeta = dao.getCachedQuestionMetaBySubject(spec.subjectId)
             val refreshedUpToDate = upToDateIdsForPointers(refreshedSubjectMeta, subjectPointers, catalog, initialPrefs.libraryVersion)
             val subjectDoneCount = subjectPointers.count { it.qid.trim().uppercase() in refreshedUpToDate }
 

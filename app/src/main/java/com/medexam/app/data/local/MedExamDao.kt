@@ -13,17 +13,80 @@ data class CachedQuestionMeta(
     val packId: String
 )
 
+/**
+ * Lightweight metadata-only projection for hub screens (Home, QBank, PYPs, Analytics, Custom Module).
+ * Omits large text blobs (stem, options, explanations, pearls) to cut heap usage by >85% at 100k+ Qs.
+ */
+data class CachedQuestionSummaryRow(
+    val id: String,
+    val subjectId: String,
+    val topicId: String,
+    val topicName: String,
+    val examName: String,
+    val year: Int,
+    val repeatTagsJson: String,
+    val formatName: String,
+    val difficultyName: String,
+    val highYieldTagsJson: String,
+    val imageUrl: String?,
+    val imageModalityName: String?,
+    val avgTimeSec: Int
+)
+
 @Dao
 interface MedExamDao {
     // --- Remote GitHub Content Cache Tables ---
+    @Query(
+        """
+        SELECT id, subjectId, topicId, topicName, examName, year, repeatTagsJson,
+               formatName, difficultyName, highYieldTagsJson, imageUrl, imageModalityName, avgTimeSec
+        FROM questions_cache
+        ORDER BY year DESC, id ASC
+        """
+    )
+    fun observeCachedQuestionSummaries(): Flow<List<CachedQuestionSummaryRow>>
+
     @Query("SELECT * FROM questions_cache ORDER BY year DESC, id ASC")
     fun observeCachedQuestions(): Flow<List<CachedQuestionEntity>>
+
+    @Query("SELECT * FROM questions_cache WHERE id IN (:ids)")
+    suspend fun getCachedQuestionsByIds(ids: List<String>): List<CachedQuestionEntity>
+
+    @Query(
+        """
+        SELECT * FROM questions_cache
+        WHERE stem LIKE '%' || :query || '%'
+           OR topicName LIKE '%' || :query || '%'
+           OR subjectId LIKE '%' || :query || '%'
+           OR highYieldTagsJson LIKE '%' || :query || '%'
+        ORDER BY year DESC, id ASC
+        LIMIT :limit
+        """
+    )
+    suspend fun searchCachedQuestions(query: String, limit: Int = 60): List<CachedQuestionEntity>
+
+    @Query("SELECT * FROM questions_cache ORDER BY year DESC, id ASC LIMIT :limit")
+    suspend fun getRecentCachedQuestions(limit: Int = 20): List<CachedQuestionEntity>
+
+    @Query(
+        """
+        SELECT q.* FROM questions_cache q
+        INNER JOIN question_attempts a ON q.id = a.questionId
+        WHERE a.isMistakeActive = 1
+        ORDER BY a.updatedAtMillis DESC
+        LIMIT 250
+        """
+    )
+    fun observeActiveMistakeQuestions(): Flow<List<CachedQuestionEntity>>
 
     @Query("SELECT COUNT(*) FROM questions_cache")
     suspend fun countCachedQuestions(): Int
 
     @Query("SELECT id, subjectId, packId FROM questions_cache")
     suspend fun getCachedQuestionMeta(): List<CachedQuestionMeta>
+
+    @Query("SELECT id, subjectId, packId FROM questions_cache WHERE subjectId = :subjectId")
+    suspend fun getCachedQuestionMetaBySubject(subjectId: String): List<CachedQuestionMeta>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertCachedQuestions(questions: List<CachedQuestionEntity>)

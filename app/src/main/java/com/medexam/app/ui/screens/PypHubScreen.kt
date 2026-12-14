@@ -1,9 +1,11 @@
 package com.medexam.app.ui.screens
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.Assignment
@@ -19,7 +21,13 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.medexam.app.domain.ExamType
 import com.medexam.app.domain.PreviousYearPaper
+import com.medexam.app.domain.PyqSourceFilter
 import com.medexam.app.domain.SessionMode
+import com.medexam.app.domain.SyncStatus
+import com.medexam.app.domain.buildCombinedExamPyqPaper
+import com.medexam.app.domain.buildDynamicPreviousYearPapers
+import com.medexam.app.domain.isMedMcqQuestion
+import com.medexam.app.domain.isPreviousYearQuestion
 import com.medexam.app.ui.theme.LocalMedExamColors
 import com.medexam.app.ui.viewmodel.MedExamUiState
 
@@ -28,74 +36,48 @@ import com.medexam.app.ui.viewmodel.MedExamUiState
 fun PypHubScreen(
     uiState: MedExamUiState,
     onStartPaper: (PreviousYearPaper, SessionMode) -> Unit,
+    onDownloadExamPyqs: (ExamType) -> Unit,
+    onPauseDownload: () -> Unit,
     onSyncFromGitHub: () -> Unit
 ) {
     var selectedExam by remember(uiState.preferences.targetExam) {
         mutableStateOf(uiState.preferences.targetExam)
     }
+    var sourceFilter by remember { mutableStateOf(PyqSourceFilter.ALL) }
     var sortDescending by remember { mutableStateOf(true) }
     var paperForSheet by remember { mutableStateOf<PreviousYearPaper?>(null) }
 
-    val papers = remember(selectedExam, sortDescending, uiState.papers) {
-        val list = uiState.papers.filter { it.exam == selectedExam }
-        if (sortDescending) list.sortedByDescending { it.year } else list.sortedBy { it.year }
+    val examAllPyqs = remember(selectedExam, uiState.questions) {
+        uiState.questions.filter { it.exam == selectedExam && it.isPreviousYearQuestion() }
+    }
+    val curatedExamPyqCount = remember(examAllPyqs) {
+        examAllPyqs.count { !it.isMedMcqQuestion() }
+    }
+    val medMcqExamPyqCount = remember(examAllPyqs, curatedExamPyqCount) {
+        examAllPyqs.size - curatedExamPyqCount
     }
 
-    val taggedMedMcqQuestions = remember(selectedExam, uiState.questions) {
-        val yearRegex = Regex("(19|20)\\d{2}")
-        uiState.questions.filter { q ->
-            val isMedMcq = q.id.startsWith("MedMCQID_", ignoreCase = true) ||
-                q.highYieldTags.any { it.equals("#MedMCQA", ignoreCase = true) }
-            val hasExplicitTagAndYear = q.year in 2000..2030 && (
-                q.highYieldTags.any { it.equals("#PYQ", ignoreCase = true) } ||
-                    q.repeatTags.any { tag -> yearRegex.containsMatchIn(tag) }
-                )
-            isMedMcq && hasExplicitTagAndYear && q.exam == selectedExam
-        }
+    val yearPapers = remember(selectedExam, sourceFilter, sortDescending, uiState.questions) {
+        buildDynamicPreviousYearPapers(
+            questions = uiState.questions,
+            exam = selectedExam,
+            sourceFilter = sourceFilter,
+            sortDescending = sortDescending
+        )
+    }
+    val combinedPaper = remember(selectedExam, sourceFilter, yearPapers) {
+        buildCombinedExamPyqPaper(
+            exam = selectedExam,
+            yearPapers = yearPapers,
+            sourceFilter = sourceFilter
+        )
     }
 
-    val taggedMedMcqPapers = remember(selectedExam, sortDescending, taggedMedMcqQuestions) {
-        val grouped = taggedMedMcqQuestions.groupBy { it.year }
-        val sortedYears = if (sortDescending) {
-            grouped.keys.sortedDescending()
-        } else {
-            grouped.keys.sorted()
-        }
-        sortedYears.map { year ->
-            val qs = grouped[year].orEmpty()
-            val sampleTag = qs.firstNotNullOfOrNull { q -> q.repeatTags.firstOrNull() }
-            val titlePrefix = if (selectedExam == ExamType.INI_CET && sampleTag?.startsWith("AIIMS", ignoreCase = true) == true) {
-                "INI-CET / AIIMS"
-            } else {
-                selectedExam.displayName
-            }
-            PreviousYearPaper(
-                id = "medmcq_pyq_${selectedExam.name.lowercase()}_$year",
-                exam = selectedExam,
-                title = "$titlePrefix $year · MedMCQ",
-                year = year,
-                sessionLabel = "Exam-tagged MedMCQA recall · ${qs.size} Qs",
-                questionIds = qs.map { it.id },
-                sectionMinutes = (qs.size.coerceAtLeast(5) * 1).coerceIn(10, 45)
-            )
-        }
-    }
-
-    val combinedTaggedMedMcqPaper = remember(selectedExam, taggedMedMcqQuestions, taggedMedMcqPapers) {
-        if (taggedMedMcqPapers.size > 1) {
-            PreviousYearPaper(
-                id = "medmcq_pyq_${selectedExam.name.lowercase()}_all",
-                exam = selectedExam,
-                title = "All ${selectedExam.displayName} Tagged MedMCQs",
-                year = taggedMedMcqQuestions.maxOfOrNull { it.year } ?: 0,
-                sessionLabel = "${taggedMedMcqQuestions.size} exam-tagged questions across ${taggedMedMcqPapers.size} years",
-                questionIds = taggedMedMcqQuestions
-                    .sortedByDescending { it.year }
-                    .map { it.id },
-                sectionMinutes = (taggedMedMcqQuestions.size.coerceAtLeast(10)).coerceIn(15, 60)
-            )
-        } else null
-    }
+    val remoteExamTotal = uiState.examRemotePyqTotals[selectedExam] ?: 0
+    val downloadedExamPyqCount = examAllPyqs.size
+    val remainingExamPyqs = (remoteExamTotal - downloadedExamPyqCount).coerceAtLeast(0)
+    val isSyncing = uiState.syncStatus is SyncStatus.Syncing
+    val syncingStatus = uiState.syncStatus as? SyncStatus.Syncing
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.surface,
@@ -124,7 +106,7 @@ fun PypHubScreen(
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
             // Full-width Segmented Button: NEET PG | INI-CET | FMGE
-            item {
+            item(key = "exam_selector") {
                 SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
                     ExamType.entries.forEachIndexed { index, exam ->
                         SegmentedButton(
@@ -139,8 +121,8 @@ fun PypHubScreen(
                 }
             }
 
-            // Dynamic Exam Pattern Callout Card (Secondary Container)
-            item {
+            // Dynamic Exam Pattern Callout Card
+            item(key = "exam_pattern_card") {
                 Card(
                     shape = RoundedCornerShape(16.dp),
                     colors = CardDefaults.cardColors(
@@ -173,9 +155,64 @@ fun PypHubScreen(
                 }
             }
 
+            // Per-Exam PYQ Download / Live Progress Card
+            if (isSyncing || remainingExamPyqs > 0) {
+                item(key = "exam_pyq_download_banner") {
+                    ExamPyqDownloadBanner(
+                        exam = selectedExam,
+                        downloadedCount = downloadedExamPyqCount,
+                        remoteTotal = remoteExamTotal,
+                        remainingCount = remainingExamPyqs,
+                        syncingStatus = syncingStatus,
+                        onDownloadExamPyqs = { onDownloadExamPyqs(selectedExam) },
+                        onPauseDownload = onPauseDownload
+                    )
+                }
+            }
+
+            // Source Filter Chips: All PYQs | Curated Recall | MedMCQ PYQs
+            if (examAllPyqs.isNotEmpty()) {
+                item(key = "pyq_source_filters") {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        PyqSourceFilter.entries.forEach { filter ->
+                            val count = when (filter) {
+                                PyqSourceFilter.ALL -> examAllPyqs.size
+                                PyqSourceFilter.CURATED -> curatedExamPyqCount
+                                PyqSourceFilter.MEDMCQ -> medMcqExamPyqCount
+                            }
+                            FilterChip(
+                                selected = sourceFilter == filter,
+                                onClick = { sourceFilter = filter },
+                                label = {
+                                    Text("${filter.label} ($count)")
+                                },
+                                leadingIcon = if (sourceFilter == filter) {
+                                    {
+                                        Icon(
+                                            imageVector = Icons.Rounded.Check,
+                                            contentDescription = null,
+                                            modifier = Modifier.size(16.dp)
+                                        )
+                                    }
+                                } else null,
+                                modifier = Modifier
+                                    .heightIn(min = 48.dp)
+                                    .testTag("pyp_source_filter_${filter.name.lowercase()}")
+                            )
+                        }
+                    }
+                }
+            }
+
             // Paper Cards or Empty State
-            if (papers.isEmpty() && taggedMedMcqPapers.isEmpty()) {
-                item {
+            if (yearPapers.isEmpty()) {
+                item(key = "pyp_empty_state") {
                     Card(
                         shape = RoundedCornerShape(24.dp),
                         colors = CardDefaults.cardColors(
@@ -196,32 +233,89 @@ fun PypHubScreen(
                                 tint = MaterialTheme.colorScheme.primary,
                                 modifier = Modifier.size(44.dp)
                             )
+                            val titleText = if (examAllPyqs.isNotEmpty() && sourceFilter != PyqSourceFilter.ALL) {
+                                "No ${sourceFilter.label} for ${selectedExam.displayName}"
+                            } else {
+                                "No ${selectedExam.displayName} PYQs Downloaded Yet"
+                            }
+                            val bodyText = when {
+                                examAllPyqs.isNotEmpty() && sourceFilter != PyqSourceFilter.ALL ->
+                                    "Switch to All PYQs or download more ${selectedExam.displayName} questions."
+                                remoteExamTotal > 0 ->
+                                    "$remoteExamTotal ${selectedExam.displayName} previous year questions (curated + MedMCQ) are ready to download."
+                                else ->
+                                    "Papers are built automatically by exam and year from downloaded PYQs."
+                            }
                             Text(
-                                text = "No ${selectedExam.displayName} Papers Available Yet",
+                                text = titleText,
                                 style = MaterialTheme.typography.titleMedium,
                                 textAlign = TextAlign.Center
                             )
                             Text(
-                                text = "Previous year papers for ${selectedExam.displayName} will appear here as soon as they are available.",
+                                text = bodyText,
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 textAlign = TextAlign.Center
                             )
-                            Button(
-                                onClick = onSyncFromGitHub,
-                                modifier = Modifier
-                                    .heightIn(min = 48.dp)
-                                    .testTag("pyp_refresh_button")
-                            ) {
-                                Icon(Icons.Rounded.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
-                                Spacer(Modifier.width(8.dp))
-                                Text("Check for Updates")
+                            if (examAllPyqs.isNotEmpty() && sourceFilter != PyqSourceFilter.ALL) {
+                                OutlinedButton(
+                                    onClick = { sourceFilter = PyqSourceFilter.ALL },
+                                    modifier = Modifier
+                                        .heightIn(min = 48.dp)
+                                        .testTag("pyp_reset_source_filter_button")
+                                ) {
+                                    Text("Show All PYQs")
+                                }
+                            } else if (remoteExamTotal > 0 && !isSyncing) {
+                                Button(
+                                    onClick = { onDownloadExamPyqs(selectedExam) },
+                                    modifier = Modifier
+                                        .heightIn(min = 48.dp)
+                                        .testTag("pyp_download_exam_empty_button")
+                                ) {
+                                    Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(Modifier.width(8.dp))
+                                    Text("Download ${selectedExam.displayName} PYQs ($remoteExamTotal)")
+                                }
+                            } else {
+                                Button(
+                                    onClick = onSyncFromGitHub,
+                                    enabled = !isSyncing,
+                                    modifier = Modifier
+                                        .heightIn(min = 48.dp)
+                                        .testTag("pyp_refresh_button")
+                                ) {
+                                    Icon(Icons.Rounded.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(Modifier.width(8.dp))
+                                    Text(if (isSyncing) "Syncing..." else "Check for Updates")
+                                }
                             }
                         }
                     }
                 }
             } else {
-                items(papers, key = { it.id }) { paper ->
+                combinedPaper?.let { allPaper ->
+                    item(key = allPaper.id) {
+                        val progress = uiState.paperProgressById[allPaper.id]
+                        PypPaperCard(
+                            paper = allPaper,
+                            statusLabel = when (progress?.status) {
+                                "COMPLETED" -> progress.scoreDisplay.ifBlank { "Completed" }
+                                "PAUSED" -> progress.scoreDisplay.ifBlank { "Paused" }
+                                else -> "All Years"
+                            },
+                            statusType = progress?.status ?: "NOT_STARTED",
+                            badgeLabel = when (sourceFilter) {
+                                PyqSourceFilter.ALL -> "Combined PYQs"
+                                PyqSourceFilter.CURATED -> "Curated Recall"
+                                PyqSourceFilter.MEDMCQ -> "MedMCQ PYQ"
+                            },
+                            onClick = { paperForSheet = allPaper }
+                        )
+                    }
+                }
+
+                items(yearPapers, key = { it.id }) { paper ->
                     val progress = uiState.paperProgressById[paper.id]
                     PypPaperCard(
                         paper = paper,
@@ -231,77 +325,13 @@ fun PypHubScreen(
                             else -> "Not Started"
                         },
                         statusType = progress?.status ?: "NOT_STARTED",
+                        badgeLabel = when (sourceFilter) {
+                            PyqSourceFilter.ALL -> "CBT Ready"
+                            PyqSourceFilter.CURATED -> "Curated Recall"
+                            PyqSourceFilter.MEDMCQ -> "MedMCQ PYQ"
+                        },
                         onClick = { paperForSheet = paper }
                     )
-                }
-
-                if (taggedMedMcqPapers.isNotEmpty()) {
-                    item(key = "medmcq_pyq_section_header") {
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(top = if (papers.isNotEmpty()) 6.dp else 0.dp),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                                Text(
-                                    text = "Exam-Tagged MedMCQ PYQs",
-                                    style = MaterialTheme.typography.titleMedium,
-                                    fontWeight = FontWeight.SemiBold
-                                )
-                                Text(
-                                    text = "${taggedMedMcqQuestions.size} questions with verified ${selectedExam.displayName} & year tags",
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                                )
-                            }
-                            Surface(
-                                shape = RoundedCornerShape(8.dp),
-                                color = MaterialTheme.colorScheme.tertiaryContainer
-                            ) {
-                                Text(
-                                    text = "MedMCQA",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    fontWeight = FontWeight.SemiBold,
-                                    color = MaterialTheme.colorScheme.onTertiaryContainer,
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                                )
-                            }
-                        }
-                    }
-
-                    combinedTaggedMedMcqPaper?.let { allPaper ->
-                        item(key = allPaper.id) {
-                            val progress = uiState.paperProgressById[allPaper.id]
-                            PypPaperCard(
-                                paper = allPaper,
-                                statusLabel = when (progress?.status) {
-                                    "COMPLETED" -> progress.scoreDisplay.ifBlank { "Completed" }
-                                    "PAUSED" -> progress.scoreDisplay.ifBlank { "Paused" }
-                                    else -> "All Years"
-                                },
-                                statusType = progress?.status ?: "NOT_STARTED",
-                                sourceBadgeLabel = "MedMCQ PYQ",
-                                onClick = { paperForSheet = allPaper }
-                            )
-                        }
-                    }
-
-                    items(taggedMedMcqPapers, key = { it.id }) { paper ->
-                        val progress = uiState.paperProgressById[paper.id]
-                        PypPaperCard(
-                            paper = paper,
-                            statusLabel = when (progress?.status) {
-                                "COMPLETED" -> progress.scoreDisplay.ifBlank { "Completed" }
-                                "PAUSED" -> progress.scoreDisplay.ifBlank { "Paused" }
-                                else -> "Not Started"
-                            },
-                            statusType = progress?.status ?: "NOT_STARTED",
-                            sourceBadgeLabel = "MedMCQ PYQ",
-                            onClick = { paperForSheet = paper }
-                        )
-                    }
                 }
             }
         }
@@ -320,11 +350,109 @@ fun PypHubScreen(
 }
 
 @Composable
+private fun ExamPyqDownloadBanner(
+    exam: ExamType,
+    downloadedCount: Int,
+    remoteTotal: Int,
+    remainingCount: Int,
+    syncingStatus: SyncStatus.Syncing?,
+    onDownloadExamPyqs: () -> Unit,
+    onPauseDownload: () -> Unit
+) {
+    val isSyncing = syncingStatus != null
+    OutlinedCard(
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.outlinedCardColors(
+            containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.45f)
+        ),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Text(
+                        text = if (isSyncing) {
+                            syncingStatus.message
+                        } else {
+                            "${exam.displayName} PYQ Pack Ready"
+                        },
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                    Text(
+                        text = if (isSyncing && syncingStatus.totalCount > 0) {
+                            "${syncingStatus.downloadedCount} / ${syncingStatus.totalCount} questions downloaded"
+                        } else if (downloadedCount > 0) {
+                            "$downloadedCount of $remoteTotal downloaded · $remainingCount more available"
+                        } else {
+                            "$remoteTotal verified PYQs (Curated + MedMCQ) available"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+                Spacer(Modifier.width(10.dp))
+                if (isSyncing) {
+                    FilledTonalButton(
+                        onClick = onPauseDownload,
+                        modifier = Modifier
+                            .heightIn(min = 48.dp)
+                            .testTag("pyp_pause_download_button")
+                    ) {
+                        Icon(Icons.Rounded.Pause, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(4.dp))
+                        Text("Pause")
+                    }
+                } else {
+                    Button(
+                        onClick = onDownloadExamPyqs,
+                        modifier = Modifier
+                            .heightIn(min = 48.dp)
+                            .testTag("pyp_download_exam_button_${exam.name.lowercase()}")
+                    ) {
+                        Icon(Icons.Rounded.Download, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(6.dp))
+                        Text(if (downloadedCount > 0) "Get $remainingCount" else "Download")
+                    }
+                }
+            }
+
+            if (isSyncing) {
+                if (syncingStatus.totalCount > 0) {
+                    LinearProgressIndicator(
+                        progress = {
+                            (syncingStatus.downloadedCount.toFloat() / syncingStatus.totalCount.toFloat())
+                                .coerceIn(0f, 1f)
+                        },
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                } else {
+                    LinearProgressIndicator(modifier = Modifier.fillMaxWidth())
+                }
+            }
+        }
+    }
+}
+
+@Composable
 private fun PypPaperCard(
     paper: PreviousYearPaper,
     statusLabel: String,
     statusType: String,
-    sourceBadgeLabel: String? = null,
+    badgeLabel: String,
     onClick: () -> Unit
 ) {
     val semantic = LocalMedExamColors.current
@@ -367,6 +495,7 @@ private fun PypPaperCard(
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
+                Spacer(Modifier.width(8.dp))
                 Surface(
                     shape = RoundedCornerShape(8.dp),
                     color = pillBg
@@ -386,12 +515,12 @@ private fun PypPaperCard(
             ) {
                 LabelIconPair(
                     Icons.Rounded.Quiz,
-                    if (sourceBadgeLabel != null) "${paper.questionIds.size} Tagged Qs" else "${paper.questionIds.size} Curated PYQs"
+                    "${paper.questionIds.size} PYQs"
                 )
                 LabelIconPair(Icons.Rounded.Timer, "${paper.sectionMinutes}m / Sec")
                 LabelIconPair(
-                    if (sourceBadgeLabel != null) Icons.Rounded.Verified else Icons.Rounded.LockClock,
-                    sourceBadgeLabel ?: "CBT Ready"
+                    if (badgeLabel == "CBT Ready") Icons.Rounded.LockClock else Icons.Rounded.Verified,
+                    badgeLabel
                 )
             }
         }

@@ -1,9 +1,17 @@
 package com.medexam.app.data.local
 
 import androidx.room.Entity
+import androidx.room.Index
 import androidx.room.PrimaryKey
 
-@Entity(tableName = "questions_cache")
+@Entity(
+    tableName = "questions_cache",
+    indices = [
+        Index(value = ["subjectId"]),
+        Index(value = ["examName", "year"]),
+        Index(value = ["topicId"])
+    ]
+)
 data class CachedQuestionEntity(
     @PrimaryKey val id: String,
     val subjectId: String,

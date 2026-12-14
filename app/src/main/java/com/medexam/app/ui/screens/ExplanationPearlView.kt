@@ -1,5 +1,6 @@
 package com.medexam.app.ui.screens
 
+import android.net.Uri
 import android.speech.tts.TextToSpeech
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
@@ -16,14 +17,107 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.LinkAnnotation
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLinkStyles
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import com.medexam.app.domain.*
 import com.medexam.app.ui.components.formatScoreNumber
 import com.medexam.app.ui.theme.LocalMedExamColors
 import java.util.Locale
+
+private val EXPLANATION_URL_REGEX = Regex("""(?i)\bhttps?://[^\s<>"']+""")
+private val TRAILING_URL_PUNCTUATION = setOf('.', ',', ';', ':', '!', '?', ']', '}', ')', '\'', '"')
+private val VALID_HOST_REGEX = Regex("""^[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$""")
+
+internal fun stripUrlsForSpeech(text: String): String {
+    return EXPLANATION_URL_REGEX.replace(text, "")
+        .replace(Regex("""(?i)\bRef\s*[:\-]?\s*(?=\s|$|[.)])"""), "")
+        .replace(Regex("""\s{2,}"""), " ")
+        .trim()
+}
+
+private fun sanitizeCandidateUrl(raw: String): String {
+    var url = raw
+    while (url.isNotEmpty() && url.last() in TRAILING_URL_PUNCTUATION) {
+        if (url.last() == ')' && url.count { it == '(' } >= url.count { it == ')' }) {
+            break
+        }
+        url = url.dropLast(1)
+    }
+    return url
+}
+
+private fun isNavigableWebUrl(url: String): Boolean {
+    val parsed = runCatching { Uri.parse(url) }.getOrNull() ?: return false
+    val scheme = parsed.scheme?.lowercase(Locale.US) ?: return false
+    if (scheme != "http" && scheme != "https") return false
+    val host = parsed.host?.trim() ?: return false
+    return VALID_HOST_REGEX.matches(host)
+}
+
+@Composable
+internal fun LinkifiedText(
+    text: String,
+    style: TextStyle,
+    color: Color,
+    modifier: Modifier = Modifier,
+    linkColor: Color = MaterialTheme.colorScheme.primary
+) {
+    val uriHandler = LocalUriHandler.current
+    val annotated: AnnotatedString = remember(text, linkColor) {
+        buildAnnotatedString {
+            var lastIndex = 0
+            for (match in EXPLANATION_URL_REGEX.findAll(text)) {
+                val start = match.range.first
+                val cleanUrl = sanitizeCandidateUrl(match.value)
+                val end = start + cleanUrl.length
+                if (cleanUrl.isEmpty() || !isNavigableWebUrl(cleanUrl)) {
+                    continue
+                }
+                if (start > lastIndex) {
+                    append(text.substring(lastIndex, start))
+                }
+                val link = LinkAnnotation.Url(
+                    url = cleanUrl,
+                    styles = TextLinkStyles(
+                        style = SpanStyle(
+                            color = linkColor,
+                            textDecoration = TextDecoration.Underline,
+                            fontWeight = FontWeight.Medium
+                        )
+                    ),
+                    linkInteractionListener = {
+                        runCatching { uriHandler.openUri(cleanUrl) }
+                    }
+                )
+                pushLink(link)
+                append(cleanUrl)
+                pop()
+                lastIndex = end
+            }
+            if (lastIndex < text.length) {
+                append(text.substring(lastIndex))
+            }
+        }
+    }
+
+    Text(
+        text = annotated,
+        style = style,
+        color = color,
+        modifier = modifier
+    )
+}
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -191,7 +285,22 @@ fun ExplanationPearlView(
                                             isSpeaking = false
                                         } else {
                                             tts?.setSpeechRate(speechRate)
-                                            val script = "${question.explanationSummary}. High-yield pearl: ${question.pearl.title}. ${question.pearl.keyPoints.joinToString(". ")}"
+                                            val cleanExplanation = stripUrlsForSpeech(question.explanationSummary)
+                                            val cleanPoints = question.pearl.keyPoints
+                                                .map { stripUrlsForSpeech(it) }
+                                                .filter { it.isNotBlank() }
+                                                .joinToString(". ")
+                                            val script = buildString {
+                                                append(cleanExplanation)
+                                                if (question.pearl.title.isNotBlank() || cleanPoints.isNotBlank()) {
+                                                    append(". High-yield pearl: ")
+                                                    append(question.pearl.title)
+                                                    if (cleanPoints.isNotBlank()) {
+                                                        append(". ")
+                                                        append(cleanPoints)
+                                                    }
+                                                }
+                                            }
                                             tts?.speak(script, TextToSpeech.QUEUE_FLUSH, null, "medexam_${question.id}")
                                             isSpeaking = true
                                         }
@@ -235,7 +344,7 @@ fun ExplanationPearlView(
                     }
                 }
 
-                Text(
+                LinkifiedText(
                     text = question.explanationSummary,
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurface
@@ -254,7 +363,7 @@ fun ExplanationPearlView(
                             verticalAlignment = Alignment.Top
                         ) {
                             Text("•", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.error)
-                            Text(
+                            LinkifiedText(
                                 text = excl,
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -342,7 +451,12 @@ fun ExplanationPearlView(
                 question.pearl.keyPoints.forEach { pt ->
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text("★", style = MaterialTheme.typography.labelMedium)
-                        Text(pt, style = MaterialTheme.typography.bodySmall)
+                        LinkifiedText(
+                            text = pt,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onTertiaryContainer,
+                            linkColor = MaterialTheme.colorScheme.onTertiaryContainer
+                        )
                     }
                 }
             }
@@ -388,7 +502,7 @@ fun ExplanationPearlView(
         }
 
         // 5. Reference Citation + Quick Actions Row
-        Text(
+        LinkifiedText(
             text = "Ref: ${question.referenceCitation}",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -413,7 +527,8 @@ fun ExplanationPearlView(
             AssistChip(
                 onClick = { onReportError(question.id) },
                 label = { Text("Report Error") },
-                leadingIcon = { Icon(Icons.Rounded.Flag, contentDescription = null, modifier = Modifier.size(16.dp)) }
+                leadingIcon = { Icon(Icons.Rounded.Flag, contentDescription = null, modifier = Modifier.size(16.dp)) },
+                modifier = Modifier.testTag("report_error_chip")
             )
         }
     }
@@ -448,7 +563,7 @@ fun ExplanationPearlView(
 
 private data class QuadVerdict(
     val title: String,
-    val bg: androidx.compose.ui.graphics.Color,
-    val fg: androidx.compose.ui.graphics.Color,
+    val bg: Color,
+    val fg: Color,
     val icon: androidx.compose.ui.graphics.vector.ImageVector
 )

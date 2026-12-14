@@ -49,13 +49,12 @@ fun MistakeNotebookScreen(
     onSolveSingleMistake: (Question) -> Unit
 ) {
     val semantic = LocalMedExamColors.current
-    val activeMistakes = remember(uiState.attemptsByQuestionId, uiState.questions) {
-        val byId = uiState.questionById
-        uiState.attemptsByQuestionId.values
-            .filter { it.isMistakeActive }
-            .mapNotNull { attempt ->
-                byId[attempt.questionId]?.let { q -> q to attempt }
+    val activeMistakes = remember(uiState.attemptsByQuestionId, uiState.activeMistakeQuestions) {
+        uiState.activeMistakeQuestions.mapNotNull { q ->
+            uiState.attemptsByQuestionId[q.id]?.takeIf { it.isMistakeActive }?.let { attempt ->
+                q to attempt
             }
+        }
     }
     val totalMistakes = (uiState.activeMistakeCount + uiState.clearedMistakeCount).coerceAtLeast(1)
     val clearedProgress = uiState.clearedMistakeCount.toFloat() / totalMistakes

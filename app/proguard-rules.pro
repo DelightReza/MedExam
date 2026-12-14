@@ -5,8 +5,9 @@
 -keep class * extends androidx.room.RoomDatabase
 -dontwarn androidx.room.paging.**
 
-# Keep domain models & JSON mapping helpers
+# Keep domain & remote data models
 -keep class com.medexam.app.domain.** { *; }
+-keep class com.medexam.app.data.remote.** { *; }
 
 # Keep Kotlin coroutines & metadata
 -keep class kotlinx.coroutines.** { *; }

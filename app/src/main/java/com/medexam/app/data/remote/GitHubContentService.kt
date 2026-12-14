@@ -50,6 +50,21 @@ data class ExamIndexSpec(
     val examSha: String
 )
 
+data class QuestionBundleSpec(
+    val id: String,
+    val path: String,
+    val sha: String,
+    val count: Int,
+    val subjectId: String = "",
+    val exam: String = ""
+)
+
+data class SplitIndexPayload(
+    val pointers: List<QuestionIndexPointer>,
+    val bundles: List<QuestionBundleSpec>,
+    val bundleChunkSize: Int = 500
+)
+
 data class RemoteQBankCatalog(
     val owner: String,
     val repo: String,
@@ -285,31 +300,31 @@ class GitHubContentService {
 
     /**
      * Streams ONLY the requested subject's compact split index (`content/indexes/subjects/{subject}.json`)
-     * directly through [JsonReader], using minimal memory even for 10,000+ questions.
+     * including both its fast 500-Q chunked [QuestionBundleSpec] list and per-question SHA pointers.
      */
-    suspend fun fetchSubjectPointers(
+    suspend fun fetchSubjectIndex(
         catalog: RemoteQBankCatalog,
         subjectId: String,
         forceRefresh: Boolean = false
-    ): Result<List<QuestionIndexPointer>> = withContext(Dispatchers.IO) {
+    ): Result<SplitIndexPayload> = withContext(Dispatchers.IO) {
         try {
             val spec = catalog.subjectSpecs[subjectId]
             if (spec == null) {
                 val fallback = catalog.pointers.filter { it.subjectId == subjectId }
-                return@withContext Result.success(fallback)
+                return@withContext Result.success(SplitIndexPayload(pointers = fallback, bundles = emptyList()))
             }
             val cacheKey = if (forceRefresh) {
                 System.currentTimeMillis().toString()
             } else {
                 spec.subjectSha.ifBlank { catalog.revisionKey }
             }
-            val pointers = fetchQuestionPointersStreaming(
+            val payload = fetchSplitIndexStreaming(
                 url = "${catalog.rawBase}/${spec.indexPath}",
                 defaultSourceType = "QBANK",
                 defaultSubjectId = subjectId,
                 cacheKey = cacheKey
             )
-            Result.success(pointers)
+            Result.success(payload)
         } catch (ce: CancellationException) {
             throw ce
         } catch (t: Throwable) {
@@ -317,35 +332,48 @@ class GitHubContentService {
         }
     }
 
+    suspend fun fetchSubjectPointers(
+        catalog: RemoteQBankCatalog,
+        subjectId: String,
+        forceRefresh: Boolean = false
+    ): Result<List<QuestionIndexPointer>> = fetchSubjectIndex(catalog, subjectId, forceRefresh).map { it.pointers }
+
     /**
-     * Streams a single per-exam compact split index (`content/indexes/exams/{slug}.json`).
+     * Streams a single per-exam compact split index (`content/indexes/exams/{slug}.json`)
+     * including its chunked PYQ bundles and per-question SHA pointers.
      */
-    suspend fun fetchExamPointers(
+    suspend fun fetchExamIndex(
         catalog: RemoteQBankCatalog,
         examSlug: String,
         forceRefresh: Boolean = false
-    ): Result<List<QuestionIndexPointer>> = withContext(Dispatchers.IO) {
+    ): Result<SplitIndexPayload> = withContext(Dispatchers.IO) {
         try {
             val spec = catalog.examSpecs[examSlug.trim().lowercase()]
-                ?: return@withContext Result.success(emptyList())
+                ?: return@withContext Result.success(SplitIndexPayload(emptyList(), emptyList()))
             val cacheKey = if (forceRefresh) {
                 System.currentTimeMillis().toString()
             } else {
                 spec.examSha.ifBlank { catalog.revisionKey }
             }
-            val pointers = fetchQuestionPointersStreaming(
+            val payload = fetchSplitIndexStreaming(
                 url = "${catalog.rawBase}/${spec.indexPath}",
                 defaultSourceType = "PYQ",
                 defaultSubjectId = "",
                 cacheKey = cacheKey
             )
-            Result.success(pointers)
+            Result.success(payload)
         } catch (ce: CancellationException) {
             throw ce
         } catch (t: Throwable) {
             Result.failure(t)
         }
     }
+
+    suspend fun fetchExamPointers(
+        catalog: RemoteQBankCatalog,
+        examSlug: String,
+        forceRefresh: Boolean = false
+    ): Result<List<QuestionIndexPointer>> = fetchExamIndex(catalog, examSlug, forceRefresh).map { it.pointers }
 
     /**
      * Fetches lightweight papers, flashcards, and explicit image bank files (~24 small JSONs).
@@ -628,46 +656,259 @@ class GitHubContentService {
                 throw IOException("GitHub HTTP ${response.code} for $url")
             }
             val body = response.body ?: throw IOException("Empty response body from $url")
-            val result = ArrayList<QuestionIndexPointer>(512)
-            var indexSource = defaultSourceType.uppercase()
-            var indexSubject = defaultSubjectId
-
-            JsonReader(BufferedReader(InputStreamReader(body.byteStream(), Charsets.UTF_8), 16 * 1024)).use { reader ->
-                reader.isLenient = true
-                if (reader.peek() != JsonToken.BEGIN_OBJECT) return emptyList()
-                reader.beginObject()
-                while (reader.hasNext()) {
-                    when (reader.nextName()) {
-                        "sourceType" -> {
-                            val s = readNullableString(reader)
-                            if (s.isNotBlank()) indexSource = s.uppercase()
-                        }
-                        "subjectId" -> {
-                            val s = readNullableString(reader)
-                            if (s.isNotBlank()) indexSubject = normalizeSubjectId(s)
-                        }
-                        "questions" -> {
-                            if (reader.peek() == JsonToken.BEGIN_ARRAY) {
-                                reader.beginArray()
-                                while (reader.hasNext()) {
-                                    if (reader.peek() == JsonToken.BEGIN_OBJECT) {
-                                        readQuestionPointerObject(reader, indexSource, indexSubject)?.let { result.add(it) }
-                                    } else {
-                                        reader.skipValue()
-                                    }
-                                }
-                                reader.endArray()
-                            } else {
-                                reader.skipValue()
-                            }
-                        }
-                        else -> reader.skipValue()
-                    }
-                }
-                reader.endObject()
-            }
-            return result
+            return parseSplitIndexStream(body.byteStream(), defaultSourceType, defaultSubjectId).pointers
         }
+    }
+
+    private fun fetchSplitIndexStreaming(
+        url: String,
+        defaultSourceType: String,
+        defaultSubjectId: String,
+        cacheKey: String? = null
+    ): SplitIndexPayload {
+        val cacheBustedUrl = buildCacheBustedUrl(url, cacheKey)
+        val request = Request.Builder()
+            .url(cacheBustedUrl)
+            .header("Accept", "application/json")
+            .header("User-Agent", "MedExam-Android/1.3")
+            .build()
+
+        client.newCall(request).execute().use { response ->
+            if (!response.isSuccessful) {
+                throw IOException("GitHub HTTP ${response.code} for $url")
+            }
+            val body = response.body ?: throw IOException("Empty response body from $url")
+            return parseSplitIndexStream(body.byteStream(), defaultSourceType, defaultSubjectId)
+        }
+    }
+
+    private fun parseSplitIndexStream(
+        inputStream: java.io.InputStream,
+        defaultSourceType: String,
+        defaultSubjectId: String
+    ): SplitIndexPayload {
+        val pointers = ArrayList<QuestionIndexPointer>(512)
+        val bundles = ArrayList<QuestionBundleSpec>(16)
+        var indexSource = defaultSourceType.uppercase()
+        var indexSubject = defaultSubjectId
+        var chunkSize = 500
+
+        JsonReader(BufferedReader(InputStreamReader(inputStream, Charsets.UTF_8), 16 * 1024)).use { reader ->
+            reader.isLenient = true
+            if (reader.peek() != JsonToken.BEGIN_OBJECT) {
+                return SplitIndexPayload(emptyList(), emptyList(), chunkSize)
+            }
+            reader.beginObject()
+            while (reader.hasNext()) {
+                when (reader.nextName()) {
+                    "sourceType" -> {
+                        val s = readNullableString(reader)
+                        if (s.isNotBlank()) indexSource = s.uppercase()
+                    }
+                    "subjectId" -> {
+                        val s = readNullableString(reader)
+                        if (s.isNotBlank()) indexSubject = normalizeSubjectId(s)
+                    }
+                    "bundleChunkSize" -> {
+                        val parsed = readNullableString(reader).toIntOrNull()
+                        if (parsed != null && parsed > 0) chunkSize = parsed
+                    }
+                    "bundles" -> {
+                        if (reader.peek() == JsonToken.BEGIN_ARRAY) {
+                            reader.beginArray()
+                            while (reader.hasNext()) {
+                                if (reader.peek() == JsonToken.BEGIN_OBJECT) {
+                                    readBundleSpecObject(reader, indexSubject)?.let { bundles.add(it) }
+                                } else {
+                                    reader.skipValue()
+                                }
+                            }
+                            reader.endArray()
+                        } else {
+                            reader.skipValue()
+                        }
+                    }
+                    "questions" -> {
+                        if (reader.peek() == JsonToken.BEGIN_ARRAY) {
+                            reader.beginArray()
+                            while (reader.hasNext()) {
+                                if (reader.peek() == JsonToken.BEGIN_OBJECT) {
+                                    readQuestionPointerObject(reader, indexSource, indexSubject)?.let { pointers.add(it) }
+                                } else {
+                                    reader.skipValue()
+                                }
+                            }
+                            reader.endArray()
+                        } else {
+                            reader.skipValue()
+                        }
+                    }
+                    else -> reader.skipValue()
+                }
+            }
+            reader.endObject()
+        }
+        return SplitIndexPayload(pointers = pointers, bundles = bundles, bundleChunkSize = chunkSize)
+    }
+
+    private fun readBundleSpecObject(
+        reader: JsonReader,
+        fallbackSubject: String
+    ): QuestionBundleSpec? {
+        var id = ""
+        var path = ""
+        var sha = ""
+        var count = 0
+        var subject = fallbackSubject
+        var exam = ""
+
+        reader.beginObject()
+        while (reader.hasNext()) {
+            when (reader.nextName()) {
+                "id" -> id = readNullableString(reader)
+                "path" -> path = readNullableString(reader).trimStart('/')
+                "sha", "hash" -> sha = readNullableString(reader)
+                "count", "totalQuestions" -> count = readNullableString(reader).toIntOrNull() ?: 0
+                "subjectId" -> {
+                    val s = readNullableString(reader)
+                    if (s.isNotBlank()) subject = normalizeSubjectId(s)
+                }
+                "exam" -> exam = readNullableString(reader)
+                else -> reader.skipValue()
+            }
+        }
+        reader.endObject()
+        if (path.isBlank()) return null
+        return QuestionBundleSpec(
+            id = id.ifBlank { path.substringAfterLast('/').substringBeforeLast('.') },
+            path = path,
+            sha = sha,
+            count = count,
+            subjectId = subject,
+            exam = exam
+        )
+    }
+
+    /**
+     * High-speed bundle-first downloader: fetches 500-question chunk bundles (1 HTTP request per 500 Qs)
+     * whenever many questions need downloading, falling back cleanly to per-pointer fetches for tiny deltas
+     * or if a chunk bundle is unavailable.
+     */
+    suspend fun downloadSplitPayloadIncrementally(
+        catalog: RemoteQBankCatalog,
+        payload: SplitIndexPayload,
+        neededQidsUpper: Set<String>,
+        alreadyDownloadedCount: Int,
+        totalTargetCount: Int,
+        forceRefresh: Boolean = false,
+        onBatchReady: suspend (List<CachedQuestionEntity>, List<CachedImageBankEntity>) -> Unit,
+        onProgress: (downloadedCount: Int, totalCount: Int, currentSubjectId: String?) -> Unit
+    ): Int = withContext(Dispatchers.IO) {
+        val pointersToFetch = if (forceRefresh) {
+            payload.pointers
+        } else {
+            payload.pointers.filter { it.qid.trim().uppercase() in neededQidsUpper }
+        }
+        if (pointersToFetch.isEmpty()) {
+            onProgress(alreadyDownloadedCount.coerceAtMost(totalTargetCount), totalTargetCount, payload.pointers.firstOrNull()?.subjectId)
+            return@withContext 0
+        }
+
+        // For small delta updates (< 40 questions) or repos without bundles, fetch individual changed files directly.
+        if (payload.bundles.isEmpty() || pointersToFetch.size < 40) {
+            return@withContext downloadPointersIncrementally(
+                catalog = catalog,
+                pointersToDownload = pointersToFetch,
+                alreadyDownloadedCount = alreadyDownloadedCount,
+                totalTargetCount = totalTargetCount,
+                forceRefresh = forceRefresh,
+                onBatchReady = onBatchReady,
+                onProgress = onProgress
+            )
+        }
+
+        val chunkSize = payload.bundleChunkSize.coerceAtLeast(1)
+        val refreshNonce = if (forceRefresh) System.currentTimeMillis().toString() else null
+        var runningDone = alreadyDownloadedCount
+        var totalSaved = 0
+        val fallbackPointers = mutableListOf<QuestionIndexPointer>()
+
+        onProgress(runningDone.coerceAtMost(totalTargetCount), totalTargetCount, payload.pointers.firstOrNull()?.subjectId)
+
+        for ((bundleIndex, bundle) in payload.bundles.withIndex()) {
+            currentCoroutineContext().ensureActive()
+            val startIdx = bundleIndex * chunkSize
+            val endIdx = minOf(startIdx + chunkSize, payload.pointers.size)
+            val chunkPointers = if (startIdx < payload.pointers.size) {
+                payload.pointers.subList(startIdx, endIdx)
+            } else {
+                emptyList()
+            }
+            val missingInChunk = if (forceRefresh) {
+                chunkPointers
+            } else {
+                chunkPointers.filter { it.qid.trim().uppercase() in neededQidsUpper }
+            }
+            if (missingInChunk.isEmpty() && chunkPointers.isNotEmpty()) {
+                continue
+            }
+
+            val parsedEntities = try {
+                val cacheKey = refreshNonce ?: bundle.sha.ifBlank { catalog.revisionKey }
+                val rawJson = fetchRawString("${catalog.rawBase}/${bundle.path}", cacheKey = cacheKey)
+                val basePackId = "bundle_${bundle.id}@v${catalog.revisionKey}"
+                val defaultSource = if (bundle.exam.isNotBlank()) "PYQ" else "QBANK"
+                parseQuestionsJson(
+                    rawJson = rawJson,
+                    rawBase = catalog.rawBase,
+                    defaultPackId = basePackId,
+                    defaultSourceType = defaultSource
+                )
+            } catch (ce: CancellationException) {
+                throw ce
+            } catch (_: Throwable) {
+                emptyList()
+            }
+
+            if (parsedEntities.isNotEmpty()) {
+                withContext(NonCancellable) {
+                    val derivedImages = deriveImagesFromQuestions(parsedEntities)
+                    onBatchReady(parsedEntities, derivedImages)
+                }
+                val increment = if (missingInChunk.isNotEmpty()) missingInChunk.size else parsedEntities.size
+                runningDone = (runningDone + increment).coerceAtMost(totalTargetCount)
+                totalSaved += parsedEntities.size
+                onProgress(
+                    runningDone,
+                    totalTargetCount,
+                    bundle.subjectId.ifBlank { parsedEntities.firstOrNull()?.subjectId }
+                )
+            } else if (missingInChunk.isNotEmpty()) {
+                fallbackPointers.addAll(missingInChunk)
+            }
+        }
+
+        // Cover any trailing pointers beyond bundle coverage or failed bundles via per-file fallback
+        val coveredCount = payload.bundles.size * chunkSize
+        if (coveredCount < payload.pointers.size) {
+            val tail = payload.pointers.subList(coveredCount, payload.pointers.size)
+            val neededTail = if (forceRefresh) tail else tail.filter { it.qid.trim().uppercase() in neededQidsUpper }
+            fallbackPointers.addAll(neededTail)
+        }
+
+        if (fallbackPointers.isNotEmpty()) {
+            totalSaved += downloadPointersIncrementally(
+                catalog = catalog,
+                pointersToDownload = fallbackPointers,
+                alreadyDownloadedCount = runningDone,
+                totalTargetCount = totalTargetCount,
+                forceRefresh = forceRefresh,
+                onBatchReady = onBatchReady,
+                onProgress = onProgress
+            )
+        }
+
+        totalSaved
     }
 
     private fun readQuestionPointerObject(
@@ -775,6 +1016,15 @@ class GitHubContentService {
             "otorhinolaryngology" -> "ent"
             "" -> "medicine"
             else -> raw.trim().lowercase()
+        }
+    }
+
+    private fun normalizeExamName(raw: String): String {
+        return when (raw.trim().uppercase().replace("-", "_").replace(" ", "_")) {
+            "INI_CET", "INICET", "AIIMS", "AIIMS_PG", "AIIMSPG" -> "INI_CET"
+            "FMGE", "MCI", "FMGE_SCREENING" -> "FMGE"
+            "NEET_PG", "NEET", "NEETPG" -> "NEET_PG"
+            else -> "NEET_PG"
         }
     }
 
@@ -950,6 +1200,12 @@ class GitHubContentService {
                 val subjectRaw = obj.optString("subjectId").ifBlank { obj.optString("subject") }
                 val topicName = obj.optString("topicName").ifBlank { obj.optString("topic") }.ifBlank { "High-Yield Topic" }
                 val explanationSummary = obj.optString("explanationSummary").ifBlank { obj.optString("explanation") }
+                val embeddedSha = obj.optString("_sha").trim()
+                val resolvedPackId = if (embeddedSha.isNotBlank() && !defaultPackId.contains("@h")) {
+                    "${defaultPackId.substringBefore("@")}@h$embeddedSha"
+                } else {
+                    defaultPackId
+                }
 
                 add(
                     CachedQuestionEntity(
@@ -959,7 +1215,7 @@ class GitHubContentService {
                             topicName.lowercase().replace(Regex("[^a-z0-9]+"), "_").trim('_').ifBlank { "general" }
                         },
                         topicName = topicName,
-                        examName = obj.optString("exam", "NEET_PG").uppercase().replace("-", "_").replace(" ", "_"),
+                        examName = normalizeExamName(obj.optString("exam", "NEET_PG")),
                         year = obj.optInt("year", 0),
                         repeatTagsJson = obj.optJSONArray("repeatTags")?.toString() ?: "[]",
                         formatName = normalizedFormat,
@@ -981,7 +1237,7 @@ class GitHubContentService {
                         pearlComparisonRowsJson = pearlRows,
                         referenceCitation = obj.optString("referenceCitation", ""),
                         avgTimeSec = obj.optInt("avgTimeSec", 48),
-                        packId = defaultPackId,
+                        packId = resolvedPackId,
                         cachedAtMillis = now
                     )
                 )

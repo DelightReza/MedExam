@@ -120,6 +120,49 @@ object CachedContentMapper {
         )
     }
 
+    fun CachedQuestionSummaryRow.toSummaryDomain(): Question {
+        val exam = ExamType.entries.firstOrNull { it.name.equals(examName, ignoreCase = true) }
+            ?: ExamType.NEET_PG
+        val format = QuestionFormat.entries.firstOrNull { it.name.equals(formatName, ignoreCase = true) }
+            ?: QuestionFormat.CLINICAL_VIGNETTE
+        val difficulty = Difficulty.entries.firstOrNull { it.name.equals(difficultyName, ignoreCase = true) }
+            ?: Difficulty.MEDIUM
+
+        val mediaAsset = if (!imageUrl.isNullOrBlank()) {
+            val modality = ImageModality.entries.firstOrNull { it.name.equals(imageModalityName, ignoreCase = true) }
+                ?: ImageModality.RADIOLOGY
+            ClinicalMediaAsset(
+                imageUrl = imageUrl,
+                modality = modality,
+                caption = ""
+            )
+        } else null
+
+        return Question(
+            id = id,
+            subjectId = subjectId,
+            topicId = topicId,
+            topicName = topicName,
+            exam = exam,
+            year = year,
+            repeatTags = if (repeatTagsJson == "[]" || repeatTagsJson.isBlank()) emptyList() else decodeStringList(repeatTagsJson),
+            format = format,
+            difficulty = difficulty,
+            highYieldTags = if (highYieldTagsJson == "[]" || highYieldTagsJson.isBlank()) emptyList() else decodeStringList(highYieldTagsJson),
+            stem = "",
+            options = emptyList(),
+            correctOptionIndex = 0,
+            mtfStatements = emptyList(),
+            peerDistribution = emptyList(),
+            media = mediaAsset,
+            explanationSummary = "",
+            distractorExclusions = emptyList(),
+            pearl = HighYieldPearl(title = "", mnemonic = null, keyPoints = emptyList()),
+            referenceCitation = "",
+            avgTimeSec = avgTimeSec.coerceAtLeast(15)
+        )
+    }
+
     fun CachedPaperEntity.toDomain(): PreviousYearPaper {
         val exam = ExamType.entries.firstOrNull { it.name.equals(examName, ignoreCase = true) }
             ?: ExamType.NEET_PG

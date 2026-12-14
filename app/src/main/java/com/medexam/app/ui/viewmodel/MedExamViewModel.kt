@@ -14,11 +14,13 @@ import com.medexam.app.data.remote.RemoteQBankCatalog
 import com.medexam.app.data.seed.MedicalSubjectsData
 import com.medexam.app.domain.*
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
 import java.io.File
+import java.net.URLEncoder
 import java.util.Locale
 import kotlin.math.max
 import kotlin.math.roundToInt
@@ -71,8 +73,11 @@ data class MedExamUiState(
     val showQBankUpdateDialog: Boolean = false,
     val remoteCatalogVersion: String = "",
     val remoteCatalogTotal: Int = 0,
+    val examRemotePyqTotals: Map<ExamType, Int> = emptyMap(),
     val subjectDownloadProgress: Map<String, SubjectDownloadProgress> = emptyMap(),
-    val questionById: Map<String, Question> = emptyMap()
+    val questionById: Map<String, Question> = emptyMap(),
+    val activeMistakeQuestions: List<Question> = emptyList(),
+    val searchResults: List<Question> = emptyList()
 ) {
     val bookmarkedQuestionIds: Set<String>
         get() = bookmarkEntries.map { it.questionId }.toSet()
@@ -114,9 +119,15 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     private val repository = MedExamRepository(database.medExamDao(), prefsRepo)
     private val appUpdaterService = AppUpdaterService()
 
+    private data class RemoteCatalogMeta(
+        val version: String = "",
+        val total: Int = 0,
+        val examPyqTotals: Map<ExamType, Int> = emptyMap()
+    )
+
     private val _syncStatus = MutableStateFlow<SyncStatus>(SyncStatus.Idle)
     private val _showQBankUpdateDialog = MutableStateFlow(false)
-    private val _remoteCatalogMeta = MutableStateFlow<Pair<String, Int>>("" to 0)
+    private val _remoteCatalogMeta = MutableStateFlow(RemoteCatalogMeta())
     private val _subjectDownloadProgress = MutableStateFlow<Map<String, SubjectDownloadProgress>>(emptyMap())
     private val _globalFilter = MutableStateFlow(QuestionFilterState())
     private val _customConfig = MutableStateFlow(CustomModuleConfig())
@@ -125,8 +136,11 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     private val _snackbarMessage = MutableStateFlow<String?>(null)
     private val _appUpdateStatus = MutableStateFlow<AppUpdateStatus>(AppUpdateStatus.Idle)
     private val _showUpdateDialog = MutableStateFlow(false)
+    private val _searchResults = MutableStateFlow<List<Question>>(emptyList())
 
     private var timerJob: Job? = null
+    private var sessionLoadJob: Job? = null
+    private var searchJob: Job? = null
     private var updateDownloadJob: Job? = null
     private var contentSyncJob: Job? = null
     private var catalogCheckJob: Job? = null
@@ -150,15 +164,17 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val snackbarMessage: String?,
         val appUpdateStatus: AppUpdateStatus,
         val showUpdateDialog: Boolean,
-        val showQBankUpdateDialog: Boolean
+        val showQBankUpdateDialog: Boolean,
+        val searchResults: List<Question>
     )
 
     private data class RemoteCacheSnapshot(
         val questions: List<Question>,
+        val activeMistakeQuestions: List<Question>,
         val papers: List<PreviousYearPaper>,
         val images: List<ImageBankItem>,
         val syncStatus: SyncStatus,
-        val remoteCatalogMeta: Pair<String, Int>,
+        val remoteCatalogMeta: RemoteCatalogMeta,
         val subjectDownloadProgress: Map<String, SubjectDownloadProgress>
     )
 
@@ -174,13 +190,13 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
     )
 
     private val remoteCacheFlow: Flow<RemoteCacheSnapshot> = combine(
-        repository.cachedQuestionsFlow,
+        combine(repository.cachedQuestionsFlow, repository.activeMistakeQuestionsFlow) { qs, mistakes -> qs to mistakes },
         repository.cachedPapersFlow,
         repository.cachedImageBankFlow,
         _syncStatus,
         combine(_remoteCatalogMeta, _subjectDownloadProgress) { meta, subjProg -> meta to subjProg }
-    ) { qs, papers, imgs, status, catalogPair ->
-        RemoteCacheSnapshot(qs, papers, imgs, status, catalogPair.first, catalogPair.second)
+    ) { qPair, papers, imgs, status, catalogPair ->
+        RemoteCacheSnapshot(qPair.first, qPair.second, papers, imgs, status, catalogPair.first, catalogPair.second)
     }
 
     private val userDbFlow: Flow<UserDbSnapshot> = combine(
@@ -219,11 +235,11 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             _lastCompletedSession,
             _snackbarMessage,
             _appUpdateStatus,
-            combine(_showUpdateDialog, _showQBankUpdateDialog) { showAppUpd, showQBankUpd ->
-                showAppUpd to showQBankUpd
+            combine(_showUpdateDialog, _showQBankUpdateDialog, _searchResults) { showAppUpd, showQBankUpd, searchRes ->
+                Triple(showAppUpd, showQBankUpd, searchRes)
             }
-        ) { act, last, msg, updStatus, dialogPair ->
-            UiOverlaySnapshot(act, last, msg, updStatus, dialogPair.first, dialogPair.second)
+        ) { act, last, msg, updStatus, dialogTriple ->
+            UiOverlaySnapshot(act, last, msg, updStatus, dialogTriple.first, dialogTriple.second, dialogTriple.third)
         }
     ) { cache, db, filter, customCfg, overlay ->
         val activeSession = overlay.activeSession
@@ -260,6 +276,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         val clearedMistakes = db.attempts.count { it.isMistakeCleared }
         val uniqueBookmarks = db.bookmarks.map { it.questionId }.distinct().size
 
+        val dynamicPapers = buildAllDynamicPreviousYearPapers(questions)
         val pausedPaper = db.paperProgress.firstOrNull { it.status == "PAUSED" }
         val continueInfo: ContinueLearningInfo? = when {
             activeSession != null && !activeSession.isSubmitted -> ContinueLearningInfo(
@@ -272,7 +289,8 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
                 mode = activeSession.mode
             )
             pausedPaper != null -> {
-                val paper = cache.papers.firstOrNull { it.id == pausedPaper.paperId }
+                val paper = dynamicPapers.firstOrNull { it.id == pausedPaper.paperId }
+                    ?: cache.papers.firstOrNull { it.id == pausedPaper.paperId }
                 if (paper != null) {
                     ContinueLearningInfo(
                         title = paper.title,
@@ -305,7 +323,7 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             preferences = db.preferences,
             syncStatus = cache.syncStatus,
             questions = questions,
-            papers = cache.papers,
+            papers = dynamicPapers,
             imageBankItems = cache.images,
             attemptsByQuestionId = attemptsMap,
             flashcards = db.flashcards,
@@ -329,16 +347,53 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             appUpdateStatus = overlay.appUpdateStatus,
             showUpdateDialog = overlay.showUpdateDialog,
             showQBankUpdateDialog = overlay.showQBankUpdateDialog,
-            remoteCatalogVersion = cache.remoteCatalogMeta.first,
-            remoteCatalogTotal = cache.remoteCatalogMeta.second,
+            remoteCatalogVersion = cache.remoteCatalogMeta.version,
+            remoteCatalogTotal = cache.remoteCatalogMeta.total,
+            examRemotePyqTotals = cache.remoteCatalogMeta.examPyqTotals,
             subjectDownloadProgress = cache.subjectDownloadProgress,
-            questionById = questionsById
+            questionById = questionsById,
+            activeMistakeQuestions = cache.activeMistakeQuestions,
+            searchResults = overlay.searchResults
         )
-    }.stateIn(
+    }.flowOn(Dispatchers.Default).stateIn(
         scope = viewModelScope,
         started = SharingStarted.WhileSubscribed(5_000),
         initialValue = MedExamUiState()
     )
+
+    fun updateSearchQuery(query: String) {
+        searchJob?.cancel()
+        searchJob = viewModelScope.launch {
+            if (query.isNotBlank()) delay(140)
+            _searchResults.value = repository.searchQuestions(query, limit = 60)
+        }
+    }
+
+    fun buildErrorReportIssueUrl(questionId: String): String {
+        val state = uiState.value
+        val q = state.activeSession?.questions?.firstOrNull { it.question.id == questionId }?.question
+            ?: state.questionById[questionId]
+        val prefs = state.preferences
+        val owner = prefs.githubOwner.trim().ifBlank { "DelightReza" }
+        val repo = prefs.githubRepo.trim().ifBlank { "MedExam" }
+        val title = "[Question Error] ${q?.id ?: questionId}"
+        val body = buildString {
+            appendLine("### Question Details")
+            appendLine("- **Question ID:** `${q?.id ?: questionId}`")
+            if (q != null) {
+                appendLine("- **Subject:** ${q.subjectId}")
+                appendLine("- **Topic:** ${q.topicName}")
+                appendLine("- **Exam / Year:** ${q.exam.displayName}${if (q.year > 0) " ${q.year}" else ""}")
+            }
+            appendLine("- **App Version:** v${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})")
+            appendLine()
+            appendLine("### What seems incorrect?")
+            appendLine("<!-- Describe the error in the question stem, answer key, or explanation -->")
+        }
+        val encTitle = URLEncoder.encode(title, "UTF-8")
+        val encBody = URLEncoder.encode(body, "UTF-8")
+        return "https://github.com/$owner/$repo/issues/new?title=$encTitle&body=$encBody&labels=question-error"
+    }
 
     // --- Resumable GitHub QBank Catalog, Pause/Continue & Per-Subject Downloads ---
 
@@ -616,11 +671,104 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
         startOrResumeQBankDownload(subjectId = lastDownloadSubjectId)
     }
 
+    /**
+     * Streams ONLY the selected exam's PYQ index (`content/indexes/exams/{neetpg,inicet,fmge}.json`)
+     * and downloads all curated + MedMCQ PYQs for that exam without downloading all 100k QBank Qs.
+     */
+    fun downloadExamPyqs(exam: ExamType, forceRefresh: Boolean = false) {
+        if (contentSyncJob?.isActive == true) {
+            contentSyncJob?.cancel()
+        }
+        val slug = when (exam) {
+            ExamType.NEET_PG -> "neetpg"
+            ExamType.INI_CET -> "inicet"
+            ExamType.FMGE -> "fmge"
+        }
+        lastDownloadSubjectId = null
+        contentSyncJob = viewModelScope.launch {
+            try {
+                val catalog = if (forceRefresh || cachedCatalog == null) {
+                    _syncStatus.value = SyncStatus.Checking("Loading ${exam.displayName} PYQ catalog...")
+                    val fetched = repository.inspectRemoteCatalog().getOrElse {
+                        val msg = "Unable to check ${exam.displayName} PYQs. Check your internet connection."
+                        _syncStatus.value = SyncStatus.Error(msg)
+                        emitSnackbar(msg)
+                        return@launch
+                    }
+                    cachedCatalog = fetched.catalog
+                    applyCatalogSnapshot(fetched, activeDownloadingSubjectId = null)
+                    fetched.catalog
+                } else {
+                    cachedCatalog!!
+                }
+
+                val targetTotal = catalog.examSpecs[slug]?.totalQuestions ?: 0
+                _syncStatus.value = SyncStatus.Syncing(
+                    message = "Downloading ${exam.displayName} PYQs (0 / $targetTotal)...",
+                    downloadedCount = 0,
+                    totalCount = targetTotal,
+                    activeSubjectId = null
+                )
+
+                val result = repository.downloadExamPyqsIncremental(
+                    catalog = catalog,
+                    examSlug = slug,
+                    forceRefresh = forceRefresh,
+                    onProgress = { done, total, _ ->
+                        _syncStatus.value = SyncStatus.Syncing(
+                            message = "Downloading ${exam.displayName} PYQs ($done / $total)...",
+                            downloadedCount = done,
+                            totalCount = total,
+                            activeSubjectId = null
+                        )
+                    }
+                )
+
+                result.onSuccess { syncRes ->
+                    val postCheck = repository.computeCatalogCheck(catalog)
+                    applyCatalogSnapshot(postCheck, activeDownloadingSubjectId = null)
+                    if (postCheck.isFullyUpToDate) {
+                        _syncStatus.value = SyncStatus.Synced(
+                            version = catalog.version,
+                            questionCount = postCheck.downloadedTotalForVersion,
+                            label = "Synced · v${catalog.version}"
+                        )
+                    } else {
+                        _syncStatus.value = SyncStatus.Paused(
+                            version = catalog.version,
+                            downloadedCount = postCheck.downloadedTotalForVersion,
+                            totalCount = catalog.totalQuestions,
+                            activeSubjectId = null,
+                            message = "${postCheck.downloadedTotalForVersion} / ${catalog.totalQuestions} questions ready"
+                        )
+                    }
+                    emitSnackbar("${exam.displayName} PYQs ready (${syncRes.downloadedTotalForVersion} questions)")
+                }.onFailure {
+                    val postCheck = repository.computeCatalogCheck(catalog)
+                    applyCatalogSnapshot(postCheck, activeDownloadingSubjectId = null)
+                    _syncStatus.value = SyncStatus.Error("Unable to download ${exam.displayName} PYQs.")
+                    emitSnackbar("Unable to download ${exam.displayName} PYQs.")
+                }
+            } catch (ce: CancellationException) {
+                throw ce
+            }
+        }
+    }
+
     private fun applyCatalogSnapshot(
         check: MedExamRepository.CatalogSyncCheck,
         activeDownloadingSubjectId: String?
     ) {
-        _remoteCatalogMeta.value = check.catalog.version to check.catalog.totalQuestions
+        val examTotals = buildMap {
+            check.catalog.examSpecs["neetpg"]?.let { put(ExamType.NEET_PG, it.totalQuestions) }
+            check.catalog.examSpecs["inicet"]?.let { put(ExamType.INI_CET, it.totalQuestions) }
+            check.catalog.examSpecs["fmge"]?.let { put(ExamType.FMGE, it.totalQuestions) }
+        }
+        _remoteCatalogMeta.value = RemoteCatalogMeta(
+            version = check.catalog.version,
+            total = check.catalog.totalQuestions,
+            examPyqTotals = examTotals
+        )
         val map = LinkedHashMap<String, SubjectDownloadProgress>(MedicalSubjectsData.allSubjects.size)
         for (subject in MedicalSubjectsData.allSubjects) {
             val totalRemote = check.catalog.subjectTotals[subject.id] ?: 0
@@ -797,39 +945,72 @@ class MedExamViewModel(application: Application) : AndroidViewModel(application)
             emitSnackbar("No questions available for this selection yet.")
             return false
         }
-        val effectiveSections = if (mode == SessionMode.CBT_TIMED) {
-            sectionCount.coerceIn(1, max(1, questions.size / 3))
-        } else 1
-        val perSection = max(1, (questions.size + effectiveSections - 1) / effectiveSections)
 
-        val sessionQuestions = questions.mapIndexed { idx, q ->
-            SessionQuestionState(
-                question = randomizeSbaOptions(q),
-                sectionIndex = (idx / perSection).coerceAtMost(effectiveSections - 1),
-                visited = idx == 0
-            )
+        // Keep solver snappy even when tapping a 6,000+ question subject: prioritize unsolved questions up to 200 per session
+        val maxPerSession = 200
+        val cappedQuestions = if (questions.size > maxPerSession) {
+            val attempts = uiState.value.attemptsByQuestionId
+            val prioritized = questions.sortedBy { if (attempts.containsKey(it.id)) 1 else 0 }
+            emitSnackbar("Loaded $maxPerSession priority questions (out of ${questions.size}) for smooth practice.")
+            prioritized.take(maxPerSession)
+        } else {
+            questions
         }
 
-        val locked = if (mode == SessionMode.CBT_TIMED && effectiveSections > 1) {
-            (1 until effectiveSections).toSet()
-        } else emptySet()
+        fun publishSession(hydrated: List<Question>) {
+            if (hydrated.isEmpty()) {
+                emitSnackbar("Could not load selected questions.")
+                return
+            }
+            val effectiveSections = if (mode == SessionMode.CBT_TIMED) {
+                sectionCount.coerceIn(1, max(1, hydrated.size / 3))
+            } else 1
+            val perSection = max(1, (hydrated.size + effectiveSections - 1) / effectiveSections)
 
-        _activeSession.value = ActiveSessionState(
-            sessionId = "sess_${System.currentTimeMillis()}",
-            title = title,
-            exam = exam,
-            mode = mode,
-            paperId = paperId,
-            questions = sessionQuestions,
-            currentIndex = 0,
-            sectionCount = effectiveSections,
-            currentSectionIndex = 0,
-            lockedSections = locked,
-            sectionSecondsRemaining = if (mode == SessionMode.CBT_TIMED) minutesPerSection * 60 else 0,
-            isSubmitted = false,
-            isReviewMode = false
-        )
-        startSessionTimer()
+            val sessionQuestions = hydrated.mapIndexed { idx, q ->
+                SessionQuestionState(
+                    question = randomizeSbaOptions(q),
+                    sectionIndex = (idx / perSection).coerceAtMost(effectiveSections - 1),
+                    visited = idx == 0
+                )
+            }
+
+            val locked = if (mode == SessionMode.CBT_TIMED && effectiveSections > 1) {
+                (1 until effectiveSections).toSet()
+            } else emptySet()
+
+            _activeSession.value = ActiveSessionState(
+                sessionId = "sess_${System.currentTimeMillis()}",
+                title = title,
+                exam = exam,
+                mode = mode,
+                paperId = paperId,
+                questions = sessionQuestions,
+                currentIndex = 0,
+                sectionCount = effectiveSections,
+                currentSectionIndex = 0,
+                lockedSections = locked,
+                sectionSecondsRemaining = if (mode == SessionMode.CBT_TIMED) minutesPerSection * 60 else 0,
+                isSubmitted = false,
+                isReviewMode = false
+            )
+            startSessionTimer()
+        }
+
+        sessionLoadJob?.cancel()
+        val needsHydration = cappedQuestions.any { it.stem.isBlank() }
+        if (!needsHydration) {
+            publishSession(cappedQuestions)
+            return true
+        }
+
+        // Hydrate full stems/options/explanations from SQLite off the main thread (~10ms for up to 200 primary-key rows)
+        _activeSession.value = null
+        val targetIds = cappedQuestions.map { it.id }
+        sessionLoadJob = viewModelScope.launch {
+            val fullQuestions = repository.getQuestionsByIds(targetIds)
+            publishSession(fullQuestions)
+        }
         return true
     }
 

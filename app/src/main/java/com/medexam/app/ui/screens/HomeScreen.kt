@@ -61,6 +61,7 @@ fun HomeScreen(
     onPracticeSubject: (MedicalSubject) -> Unit,
     onQuickPractice: () -> Unit,
     onOpenProfileSync: () -> Unit,
+    onSearchQueryChange: (String) -> Unit,
     onOpenSearchQuestion: (Question) -> Unit
 ) {
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
@@ -466,7 +467,9 @@ fun HomeScreen(
 
     if (showFullScreenSearch) {
         HomeFullScreenSearchDialog(
-            questions = uiState.questions,
+            hasDownloadedQuestions = uiState.questions.isNotEmpty(),
+            searchResults = uiState.searchResults,
+            onSearchQueryChange = onSearchQueryChange,
             onDismiss = { showFullScreenSearch = false },
             onSelectQuestion = { q ->
                 showFullScreenSearch = false
@@ -1160,23 +1163,16 @@ private fun ImageBankHubCard(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun HomeFullScreenSearchDialog(
-    questions: List<Question>,
+    hasDownloadedQuestions: Boolean,
+    searchResults: List<Question>,
+    onSearchQueryChange: (String) -> Unit,
     onDismiss: () -> Unit,
     onSelectQuestion: (Question) -> Unit,
     onSyncNow: () -> Unit
 ) {
     var query by remember { mutableStateOf("") }
-    val results = remember(query, questions) {
-        if (query.isBlank()) questions.take(12)
-        else {
-            val lower = query.trim().lowercase()
-            questions.filter { q ->
-                q.stem.lowercase().contains(lower) ||
-                    q.topicName.lowercase().contains(lower) ||
-                    (MedicalSubjectsData.subjectById[q.subjectId]?.name?.lowercase()?.contains(lower) == true) ||
-                    q.highYieldTags.any { it.lowercase().contains(lower) }
-            }
-        }
+    LaunchedEffect(Unit) {
+        onSearchQueryChange("")
     }
 
     Dialog(
@@ -1204,13 +1200,21 @@ private fun HomeFullScreenSearchDialog(
                     }
                     OutlinedTextField(
                         value = query,
-                        onValueChange = { query = it },
+                        onValueChange = {
+                            query = it
+                            onSearchQueryChange(it)
+                        },
                         placeholder = { Text("Search questions, topics, or subjects...") },
                         singleLine = true,
                         shape = CircleShape,
                         trailingIcon = {
                             if (query.isNotEmpty()) {
-                                IconButton(onClick = { query = "" }) {
+                                IconButton(
+                                    onClick = {
+                                        query = ""
+                                        onSearchQueryChange("")
+                                    }
+                                ) {
                                     Icon(Icons.Rounded.Close, contentDescription = "Clear search")
                                 }
                             }
@@ -1221,7 +1225,7 @@ private fun HomeFullScreenSearchDialog(
                     )
                 }
                 HorizontalDivider()
-                if (results.isEmpty()) {
+                if (searchResults.isEmpty()) {
                     Box(
                         modifier = Modifier
                             .fillMaxSize()
@@ -1239,10 +1243,10 @@ private fun HomeFullScreenSearchDialog(
                                 modifier = Modifier.size(44.dp)
                             )
                             Text(
-                                text = if (questions.isEmpty()) "No questions available yet" else "No matching questions found",
+                                text = if (!hasDownloadedQuestions) "No questions available yet" else "No matching questions found",
                                 style = MaterialTheme.typography.titleMedium
                             )
-                            if (questions.isEmpty()) {
+                            if (!hasDownloadedQuestions) {
                                 FilledTonalButton(onClick = onSyncNow) {
                                     Icon(Icons.Rounded.Refresh, contentDescription = null, modifier = Modifier.size(18.dp))
                                     Spacer(Modifier.width(6.dp))
@@ -1256,7 +1260,7 @@ private fun HomeFullScreenSearchDialog(
                         contentPadding = PaddingValues(16.dp),
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        items(results, key = { it.id }) { q ->
+                        items(searchResults, key = { it.id }) { q ->
                             val subj = MedicalSubjectsData.subjectById[q.subjectId]?.shortName ?: q.subjectId
                             Card(
                                 onClick = { onSelectQuestion(q) },

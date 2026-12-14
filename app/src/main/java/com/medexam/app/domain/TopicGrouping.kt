@@ -128,3 +128,100 @@ fun buildSubjectTopicStats(
             .thenBy { it.name.lowercase(Locale.US) }
     )
 }
+
+enum class PyqSourceFilter(val label: String) {
+    ALL("All PYQs"),
+    CURATED("Curated Recall"),
+    MEDMCQ("MedMCQ PYQs")
+}
+
+fun Question.isPreviousYearQuestion(): Boolean = year in 2000..2030
+
+fun buildDynamicPreviousYearPapers(
+    questions: List<Question>,
+    exam: ExamType,
+    sourceFilter: PyqSourceFilter = PyqSourceFilter.ALL,
+    sortDescending: Boolean = true
+): List<PreviousYearPaper> {
+    val matching = questions.filter { q ->
+        q.exam == exam && q.isPreviousYearQuestion() && when (sourceFilter) {
+            PyqSourceFilter.ALL -> true
+            PyqSourceFilter.CURATED -> !q.isMedMcqQuestion()
+            PyqSourceFilter.MEDMCQ -> q.isMedMcqQuestion()
+        }
+    }
+    if (matching.isEmpty()) return emptyList()
+
+    val grouped = matching.groupBy { it.year }
+    val sortedYears = if (sortDescending) grouped.keys.sortedDescending() else grouped.keys.sorted()
+    val suffix = when (sourceFilter) {
+        PyqSourceFilter.ALL -> ""
+        PyqSourceFilter.CURATED -> "_curated"
+        PyqSourceFilter.MEDMCQ -> "_medmcq"
+    }
+
+    return sortedYears.map { year ->
+        val qs = grouped[year].orEmpty().sortedWith(
+            compareBy<Question> { it.isMedMcqQuestion() }
+                .thenBy { it.subjectId }
+                .thenBy { it.id }
+        )
+        val curatedCount = qs.count { !it.isMedMcqQuestion() }
+        val medMcqCount = qs.size - curatedCount
+        val hasAiimsTag = exam == ExamType.INI_CET && qs.any { q ->
+            q.repeatTags.any { it.startsWith("AIIMS", ignoreCase = true) }
+        }
+        val titlePrefix = if (hasAiimsTag) "INI-CET / AIIMS" else exam.displayName
+        val sessionLabel = when {
+            curatedCount > 0 && medMcqCount > 0 -> "${qs.size} PYQs · $curatedCount Curated + $medMcqCount MedMCQ"
+            curatedCount > 0 -> "${qs.size} PYQs · Curated Recall"
+            else -> "${qs.size} PYQs · MedMCQ Recall"
+        }
+        PreviousYearPaper(
+            id = "pyq_${exam.name.lowercase(Locale.US)}_${year}$suffix",
+            exam = exam,
+            title = "$titlePrefix $year",
+            year = year,
+            sessionLabel = sessionLabel,
+            questionIds = qs.map { it.id },
+            sectionMinutes = qs.size.coerceIn(10, 45)
+        )
+    }
+}
+
+fun buildCombinedExamPyqPaper(
+    exam: ExamType,
+    yearPapers: List<PreviousYearPaper>,
+    sourceFilter: PyqSourceFilter = PyqSourceFilter.ALL
+): PreviousYearPaper? {
+    if (yearPapers.size <= 1) return null
+    val allIds = yearPapers.flatMap { it.questionIds }.distinct()
+    if (allIds.isEmpty()) return null
+    val suffix = when (sourceFilter) {
+        PyqSourceFilter.ALL -> ""
+        PyqSourceFilter.CURATED -> "_curated"
+        PyqSourceFilter.MEDMCQ -> "_medmcq"
+    }
+    val label = if (sourceFilter == PyqSourceFilter.ALL) "PYQs" else sourceFilter.label
+    return PreviousYearPaper(
+        id = "pyq_${exam.name.lowercase(Locale.US)}_all$suffix",
+        exam = exam,
+        title = "All ${exam.displayName} $label",
+        year = yearPapers.maxOfOrNull { it.year } ?: 0,
+        sessionLabel = "${allIds.size} PYQs across ${yearPapers.size} years",
+        questionIds = allIds,
+        sectionMinutes = allIds.size.coerceIn(15, 60)
+    )
+}
+
+fun buildAllDynamicPreviousYearPapers(questions: List<Question>): List<PreviousYearPaper> {
+    return ExamType.entries.flatMap { exam ->
+        buildDynamicPreviousYearPapers(
+            questions = questions,
+            exam = exam,
+            sourceFilter = PyqSourceFilter.ALL,
+            sortDescending = true
+        )
+    }
+}
+

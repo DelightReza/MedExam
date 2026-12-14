@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
 """
-Rebuilds ONLY the lightweight split production index files under content/
-(and removes the obsolete monolithic content/qbank_index.json, content/pyqs_index.json,
-and any redundant nested sub-folder index.json files):
+Rebuilds lightweight split production indexes AND chunked 500-question delivery bundles
+under content/ (while removing obsolete monolithic indexes, static content/papers/, and
+redundant nested sub-folder index.json files):
 
-  - content/indexes/subjects/{subject}.json   (19 compact per-subject indexes with per-question sha)
-  - content/indexes/exams/{exam}.json         (3 compact per-exam indexes: neetpg, inicet, fmge)
-  - content/papers/index.json
+  - content/indexes/subjects/{subject}.json        (19 pretty-printed per-subject indexes + bundle manifests)
+  - content/indexes/exams/{exam}.json              (3 pretty-printed per-exam PYQ indexes + bundle manifests)
+  - content/bundles/subjects/{subject}/chunk_*.json (fast 500-Q subject download packs, ~70 KB gzipped each)
+  - content/bundles/exams/{exam}/chunk_*.json       (fast 500-Q per-exam PYQ download packs)
   - content/flashcards_index.json
-  - content/index.json                        (~6 KB root directory with per-subject & per-exam shas)
+  - content/index.json                             (~8 KB root directory with per-subject & per-exam shas)
   - content/manifest.json
   - content/{subject}/qbank/MedMCQ/metadata.json
+
+PYQ papers are built dynamically in the app from each question's `exam` and `year > 0`
+(combining both curated PYQs and exam+year-tagged MedMCQ questions), so static
+`content/papers/*.json` files are not used.
 
 Run from repository root:
     python3 scripts/rebuild_indexes.py
@@ -24,6 +29,7 @@ import glob
 import hashlib
 import json
 import os
+import shutil
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -31,6 +37,11 @@ CONTENT_DIR = "content"
 INDEXES_DIR = os.path.join(CONTENT_DIR, "indexes")
 SUBJECT_INDEXES_DIR = os.path.join(INDEXES_DIR, "subjects")
 EXAM_INDEXES_DIR = os.path.join(INDEXES_DIR, "exams")
+BUNDLES_DIR = os.path.join(CONTENT_DIR, "bundles")
+SUBJECT_BUNDLES_DIR = os.path.join(BUNDLES_DIR, "subjects")
+EXAM_BUNDLES_DIR = os.path.join(BUNDLES_DIR, "exams")
+
+BUNDLE_CHUNK_SIZE = 500
 
 EXAM_SLUGS = ("fmge", "inicet", "neetpg")
 EXAM_CODE_BY_SLUG = {
@@ -39,11 +50,10 @@ EXAM_CODE_BY_SLUG = {
     "neetpg": "NEET_PG",
 }
 SLUG_BY_EXAM_CODE = {v: k for k, v in EXAM_CODE_BY_SLUG.items()}
-NON_SUBJECT_DIRS = {"papers", "indexes"}
+NON_SUBJECT_DIRS = {"papers", "indexes", "bundles"}
 ACTIVE_ROOT_INDEX_FILES = {
     "content/index.json",
     "content/flashcards_index.json",
-    "content/papers/index.json",
 }
 OBSOLETE_MONOLITHIC_INDEXES = (
     "content/qbank_index.json",
@@ -58,7 +68,7 @@ def write_json(path: str, payload: dict, compact: bool = False) -> None:
             json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
         else:
             json.dump(payload, f, indent=2, ensure_ascii=False)
-        f.write("\n")
+            f.write("\n")
 
 
 def read_json(path: str) -> dict:
@@ -75,6 +85,17 @@ def read_json_with_sha(path: str) -> tuple[dict, str]:
 
 def norm_path(path: str) -> str:
     return path.replace("\\", "/")
+
+
+def normalize_exam_code(raw: str) -> str:
+    cleaned = str(raw or "").strip().upper().replace("-", "_").replace(" ", "_")
+    if cleaned in ("INI_CET", "INICET", "AIIMS", "AIIMS_PG", "AIIMSPG"):
+        return "INI_CET"
+    if cleaned in ("FMGE", "MCI", "FMGE_SCREENING"):
+        return "FMGE"
+    if cleaned in ("NEET_PG", "NEET", "NEETPG"):
+        return "NEET_PG"
+    return "NEET_PG"
 
 
 def compute_collection_sha(entries: list[dict]) -> str:
@@ -99,26 +120,21 @@ def discover_question_files(directory: str) -> list[str]:
     return sorted(set(files))
 
 
-def make_compact_question_entry(q_path: str, q: dict, default_source: str, content_sha: str) -> tuple[dict, bool]:
+def make_question_index_entry(
+    q_path: str, q: dict, default_source: str, content_sha: str
+) -> tuple[dict, dict, bool]:
     """
-    Returns (compact_index_entry, is_exam_tagged_pyq).
-    Keeps per-subject / per-exam index files minimal (~10x smaller than verbose indexes).
+    Returns (index_entry, normalized_question_payload, is_exam_year_pyq).
+    Any question with sourceType == 'PYQ' or a valid exam year (2000..2030) is included
+    in its corresponding per-exam index (content/indexes/exams/{fmge,inicet,neetpg}.json).
     """
     source_type = str(q.get("sourceType") or default_source).upper()
-    exam = str(q.get("exam") or "NEET_PG").upper()
-    year = int(q.get("year") or 0)
-    high_yield_tags = q.get("highYieldTags") or []
-    repeat_tags = q.get("repeatTags") or []
-    is_tagged_pyq = (
-        source_type == "PYQ"
-        or (
-            year > 0
-            and (
-                any(str(t).lower() == "#pyq" for t in high_yield_tags)
-                or bool(repeat_tags)
-            )
-        )
-    )
+    exam = normalize_exam_code(q.get("exam") or "NEET_PG")
+    try:
+        year = int(q.get("year") or 0)
+    except (ValueError, TypeError):
+        year = 0
+    is_exam_year_pyq = source_type == "PYQ" or (2000 <= year <= 2030)
     entry = {
         "qid": q["qid"],
         "sourceType": source_type,
@@ -128,18 +144,77 @@ def make_compact_question_entry(q_path: str, q: dict, default_source: str, conte
         "jsonPath": norm_path(q_path),
         "sha": content_sha,
     }
-    return entry, is_tagged_pyq
+    normalized_q = dict(q)
+    normalized_q["exam"] = exam
+    normalized_q["year"] = year
+    normalized_q["sourceType"] = source_type
+    normalized_q["_sha"] = content_sha
+    return entry, normalized_q, is_exam_year_pyq
 
 
-def read_question_entries(files: list[str], default_source: str, pool: ThreadPoolExecutor) -> list[tuple[dict, bool]]:
+def read_question_entries(
+    files: list[str], default_source: str, pool: ThreadPoolExecutor
+) -> list[tuple[dict, dict, bool]]:
     if not files:
         return []
     payloads = list(pool.map(read_json_with_sha, files))
-    return [make_compact_question_entry(f, q, default_source, sha) for f, (q, sha) in zip(files, payloads)]
+    return [make_question_index_entry(f, q, default_source, sha) for f, (q, sha) in zip(files, payloads)]
+
+
+def write_question_bundles(
+    bundle_dir: str,
+    bundle_prefix: str,
+    entries_with_payloads: list[tuple[dict, dict]],
+    subject_id: str | None = None,
+    exam_code: str | None = None,
+) -> tuple[list[dict], list[str]]:
+    """Writes compact 500-question bundle JSON files and returns (bundle_manifest_entries, written_paths)."""
+    os.makedirs(bundle_dir, exist_ok=True)
+    bundle_entries: list[dict] = []
+    written_paths: list[str] = []
+
+    for chunk_idx in range(0, len(entries_with_payloads), BUNDLE_CHUNK_SIZE):
+        chunk = entries_with_payloads[chunk_idx : chunk_idx + BUNDLE_CHUNK_SIZE]
+        chunk_entries = [pair[0] for pair in chunk]
+        chunk_payloads = [pair[1] for pair in chunk]
+        chunk_num = chunk_idx // BUNDLE_CHUNK_SIZE
+        bundle_id = f"{bundle_prefix}_{chunk_num:03d}"
+        bundle_sha = compute_collection_sha(chunk_entries)
+        bundle_path = norm_path(os.path.join(bundle_dir, f"chunk_{chunk_num:03d}.json"))
+
+        bundle_doc: dict = {
+            "bundleId": bundle_id,
+            "sha": bundle_sha,
+            "totalQuestions": len(chunk_payloads),
+            "questions": chunk_payloads,
+        }
+        if subject_id:
+            bundle_doc["subjectId"] = subject_id
+        if exam_code:
+            bundle_doc["exam"] = exam_code
+
+        write_json(bundle_path, bundle_doc, compact=True)
+        written_paths.append(bundle_path)
+
+        manifest_item: dict = {
+            "id": bundle_id,
+            "path": bundle_path,
+            "sha": bundle_sha,
+            "count": len(chunk_payloads),
+        }
+        if subject_id:
+            manifest_item["subjectId"] = subject_id
+        if exam_code:
+            manifest_item["exam"] = exam_code
+        bundle_entries.append(manifest_item)
+
+    return bundle_entries, written_paths
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Rebuild MedExam split per-subject and per-exam content index files.")
+    parser = argparse.ArgumentParser(
+        description="Rebuild MedExam split per-subject/per-exam content indexes and chunked download bundles."
+    )
     parser.add_argument("--bump-version", action="store_true", help="Increment patch version in manifest.json")
     parser.add_argument("--version", type=str, default="", help="Explicit manifest version override")
     args = parser.parse_args()
@@ -157,12 +232,17 @@ def main() -> None:
 
     io_pool = ThreadPoolExecutor(max_workers=32)
 
-    # 0. Remove obsolete monolithic indexes & any redundant nested sub-folder index.json files
+    # 0. Remove obsolete monolithic indexes, static content/papers/, & redundant nested index.json files
     removed_obsolete = 0
     for old_path in OBSOLETE_MONOLITHIC_INDEXES:
         if os.path.exists(old_path):
             os.remove(old_path)
             removed_obsolete += 1
+
+    papers_dir = os.path.join(CONTENT_DIR, "papers")
+    if os.path.isdir(papers_dir):
+        shutil.rmtree(papers_dir)
+        print("Removed obsolete static content/papers/ directory (PYPs are generated dynamically by exam + year).")
 
     existing_idx_files = [
         norm_path(p) for p in glob.glob(os.path.join(CONTENT_DIR, "**", "*index.json"), recursive=True)
@@ -178,9 +258,11 @@ def main() -> None:
     if removed_obsolete:
         print(f"Removed {removed_obsolete} obsolete monolithic index file(s).")
 
-    # Clean stale split index files before regenerating
+    # Clean stale split index & bundle files before regenerating
     for stale_split in glob.glob(os.path.join(INDEXES_DIR, "**", "*.json"), recursive=True):
         os.remove(stale_split)
+    if os.path.isdir(BUNDLES_DIR):
+        shutil.rmtree(BUNDLES_DIR)
 
     subject_dirs = sorted(
         name
@@ -190,7 +272,7 @@ def main() -> None:
         and not name.startswith(".")
     )
 
-    exam_buckets: dict[str, list[dict]] = {slug: [] for slug in EXAM_SLUGS}
+    exam_buckets: dict[str, list[tuple[dict, dict]]] = {slug: [] for slug in EXAM_SLUGS}
     exam_pyq_counts: dict[str, int] = {slug: 0 for slug in EXAM_SLUGS}
     exam_qbank_counts: dict[str, int] = {slug: 0 for slug in EXAM_SLUGS}
 
@@ -198,14 +280,15 @@ def main() -> None:
     all_flashcard_entries: list[dict] = []
     subject_summaries: list[dict] = []
     written_split_files: list[str] = []
+    written_bundle_files: list[str] = []
 
     total_pyqs_all = 0
     total_qbank_individual_all = 0
 
     for subj in subject_dirs:
         subj_root = os.path.join(CONTENT_DIR, subj)
-        subj_pyq_entries: list[dict] = []
-        subj_qbank_entries: list[dict] = []
+        subj_pyq_items: list[tuple[dict, dict]] = []
+        subj_qbank_items: list[tuple[dict, dict]] = []
         subj_pack_qbank_total = 0
         subj_fc_total = 0
         medmcq_meta_path: str | None = None
@@ -229,23 +312,23 @@ def main() -> None:
                 year_dir = os.path.join(exam_dir, year_str)
                 q_files = discover_question_files(year_dir)
                 parsed = read_question_entries(q_files, "PYQ", io_pool)
-                for entry, _ in parsed:
-                    subj_pyq_entries.append(entry)
+                for entry, q_payload, _ in parsed:
+                    subj_pyq_items.append((entry, q_payload))
                     bucket_slug = SLUG_BY_EXAM_CODE.get(entry["exam"], exam_slug)
                     if bucket_slug in exam_buckets:
-                        exam_buckets[bucket_slug].append(entry)
+                        exam_buckets[bucket_slug].append((entry, q_payload))
                         exam_pyq_counts[bucket_slug] += 1
 
         # 2. QBank -> content/{subject}/qbank/ (QID_*.json, collection subfolders like MedMCQ/, pack_*.json)
         qbank_dir = os.path.join(subj_root, "qbank")
         if os.path.isdir(qbank_dir):
             qb_files = discover_question_files(qbank_dir)
-            for entry, is_tagged_pyq in read_question_entries(qb_files, "QBANK", io_pool):
-                subj_qbank_entries.append(entry)
-                if is_tagged_pyq:
+            for entry, q_payload, is_exam_year_pyq in read_question_entries(qb_files, "QBANK", io_pool):
+                subj_qbank_items.append((entry, q_payload))
+                if is_exam_year_pyq:
                     bucket_slug = SLUG_BY_EXAM_CODE.get(entry["exam"])
                     if bucket_slug in exam_buckets:
-                        exam_buckets[bucket_slug].append(entry)
+                        exam_buckets[bucket_slug].append((entry, q_payload))
                         exam_qbank_counts[bucket_slug] += 1
 
             sub_dirs = sorted(
@@ -260,13 +343,13 @@ def main() -> None:
                 sub_q_files = discover_question_files(sub_dir)
                 sub_parsed = read_question_entries(sub_q_files, "QBANK", io_pool)
                 tagged_pyq_count = 0
-                for entry, is_tagged_pyq in sub_parsed:
-                    subj_qbank_entries.append(entry)
-                    if is_tagged_pyq:
+                for entry, q_payload, is_exam_year_pyq in sub_parsed:
+                    subj_qbank_items.append((entry, q_payload))
+                    if is_exam_year_pyq:
                         tagged_pyq_count += 1
                         bucket_slug = SLUG_BY_EXAM_CODE.get(entry["exam"])
                         if bucket_slug in exam_buckets:
-                            exam_buckets[bucket_slug].append(entry)
+                            exam_buckets[bucket_slug].append((entry, q_payload))
                             exam_qbank_counts[bucket_slug] += 1
 
                 sub_media_dir = os.path.join(sub_dir, "media")
@@ -306,18 +389,28 @@ def main() -> None:
                 all_qbank_packs.append(pack_entry)
                 subj_pack_qbank_total += p_count
 
-        # Deduplicate subject entries (PYQ priority over QBank) and write compact per-subject index
+        # Deduplicate subject entries (PYQ priority over QBank) and write chunked 500-Q bundles + pretty index
         seen_qids: set[str] = set()
-        subj_all_entries: list[dict] = []
-        subj_pyq_entries.sort(key=lambda e: (-e["year"], e["qid"]))
-        subj_qbank_entries.sort(key=lambda e: e["qid"])
-        for entry in subj_pyq_entries + subj_qbank_entries:
+        subj_deduped_items: list[tuple[dict, dict]] = []
+        subj_pyq_items.sort(key=lambda pair: (-pair[0]["year"], pair[0]["qid"]))
+        subj_qbank_items.sort(key=lambda pair: pair[0]["qid"])
+        for entry, q_payload in subj_pyq_items + subj_qbank_items:
             key = entry["qid"].strip().upper()
             if key and key not in seen_qids:
                 seen_qids.add(key)
-                subj_all_entries.append(entry)
+                subj_deduped_items.append((entry, q_payload))
 
+        subj_all_entries = [pair[0] for pair in subj_deduped_items]
         subj_sha = compute_collection_sha(subj_all_entries)
+
+        subj_bundles, subj_bundle_paths = write_question_bundles(
+            bundle_dir=os.path.join(SUBJECT_BUNDLES_DIR, subj),
+            bundle_prefix=f"subj_{subj}",
+            entries_with_payloads=subj_deduped_items,
+            subject_id=subj,
+        )
+        written_bundle_files.extend(subj_bundle_paths)
+
         write_json(
             subj_index_path,
             {
@@ -325,17 +418,19 @@ def main() -> None:
                 "updatedAt": updated_at,
                 "subjectId": subj,
                 "subjectSha": subj_sha,
-                "totalPyqs": len(subj_pyq_entries),
-                "totalQbank": len(subj_qbank_entries) + subj_pack_qbank_total,
+                "bundleChunkSize": BUNDLE_CHUNK_SIZE,
+                "totalBundles": len(subj_bundles),
+                "totalPyqs": len(subj_pyq_items),
+                "totalQbank": len(subj_qbank_items) + subj_pack_qbank_total,
                 "totalQuestions": len(subj_all_entries) + subj_pack_qbank_total,
+                "bundles": subj_bundles,
                 "questions": subj_all_entries,
             },
-            compact=True,
         )
         written_split_files.append(subj_index_path)
 
-        total_pyqs_all += len(subj_pyq_entries)
-        total_qbank_individual_all += len(subj_qbank_entries)
+        total_pyqs_all += len(subj_pyq_items)
+        total_qbank_individual_all += len(subj_qbank_items)
 
         # 3. Flashcards -> content/{subject}/flashcards/fc_*.json
         fc_dir = os.path.join(subj_root, "flashcards")
@@ -357,9 +452,10 @@ def main() -> None:
 
         subj_summary = {
             "subjectId": subj,
-            "totalPyqs": len(subj_pyq_entries),
-            "totalQbank": len(subj_qbank_entries) + subj_pack_qbank_total,
+            "totalPyqs": len(subj_pyq_items),
+            "totalQbank": len(subj_qbank_items) + subj_pack_qbank_total,
             "totalQuestions": len(subj_all_entries) + subj_pack_qbank_total,
+            "totalBundles": len(subj_bundles),
             "totalFlashcards": subj_fc_total,
             "indexPath": subj_index_path,
             "subjectSha": subj_sha,
@@ -368,22 +464,40 @@ def main() -> None:
             subj_summary["medMcqMetadataPath"] = medmcq_meta_path
         subject_summaries.append(subj_summary)
 
-    # 4. Write compact per-exam indexes -> content/indexes/exams/{slug}.json
+    # 4. Write pretty-printed per-exam PYQ indexes + chunked 500-Q exam bundles
     exam_summaries: list[dict] = []
     for exam_slug in EXAM_SLUGS:
         exam_code = EXAM_CODE_BY_SLUG[exam_slug]
         raw_bucket = exam_buckets[exam_slug]
         seen_exam_qids: set[str] = set()
-        deduped_exam: list[dict] = []
-        raw_bucket.sort(key=lambda e: (e["sourceType"] != "PYQ", -e["year"], e["subjectId"], e["qid"]))
-        for entry in raw_bucket:
+        deduped_exam_items: list[tuple[dict, dict]] = []
+        raw_bucket.sort(
+            key=lambda pair: (
+                pair[0]["sourceType"] != "PYQ",
+                -pair[0]["year"],
+                pair[0]["subjectId"],
+                pair[0]["qid"],
+            )
+        )
+        for entry, q_payload in raw_bucket:
             key = entry["qid"].strip().upper()
             if key and key not in seen_exam_qids:
                 seen_exam_qids.add(key)
-                deduped_exam.append(entry)
+                deduped_exam_items.append((entry, q_payload))
 
+        deduped_exam = [pair[0] for pair in deduped_exam_items]
+        years = sorted({e["year"] for e in deduped_exam if e.get("year", 0) > 0}, reverse=True)
         exam_index_path = norm_path(os.path.join(EXAM_INDEXES_DIR, f"{exam_slug}.json"))
         exam_sha = compute_collection_sha(deduped_exam)
+
+        exam_bundles, exam_bundle_paths = write_question_bundles(
+            bundle_dir=os.path.join(EXAM_BUNDLES_DIR, exam_slug),
+            bundle_prefix=f"exam_{exam_slug}",
+            entries_with_payloads=deduped_exam_items,
+            exam_code=exam_code,
+        )
+        written_bundle_files.extend(exam_bundle_paths)
+
         write_json(
             exam_index_path,
             {
@@ -392,65 +506,32 @@ def main() -> None:
                 "exam": exam_code,
                 "slug": exam_slug,
                 "examSha": exam_sha,
+                "bundleChunkSize": BUNDLE_CHUNK_SIZE,
+                "totalBundles": len(exam_bundles),
+                "years": years,
                 "totalPyqs": exam_pyq_counts[exam_slug],
                 "totalQbank": exam_qbank_counts[exam_slug],
                 "totalQuestions": len(deduped_exam),
+                "bundles": exam_bundles,
                 "questions": deduped_exam,
             },
-            compact=True,
         )
         written_split_files.append(exam_index_path)
         exam_summaries.append(
             {
                 "exam": exam_code,
                 "slug": exam_slug,
+                "years": years,
                 "totalPyqs": exam_pyq_counts[exam_slug],
                 "totalQbank": exam_qbank_counts[exam_slug],
                 "totalQuestions": len(deduped_exam),
+                "totalBundles": len(exam_bundles),
                 "indexPath": exam_index_path,
                 "examSha": exam_sha,
             }
         )
 
-    # 5. Papers index -> content/papers/index.json
-    papers_dir = os.path.join(CONTENT_DIR, "papers")
-    paper_exam_entries = []
-    paper_paths = []
-    total_papers = 0
-    if os.path.isdir(papers_dir):
-        for p_file in sorted(glob.glob(os.path.join(papers_dir, "*.json"))):
-            if os.path.basename(p_file) == "index.json":
-                continue
-            slug = os.path.splitext(os.path.basename(p_file))[0].lower()
-            pdata = read_json(p_file)
-            papers_list = pdata.get("papers", [])
-            years = sorted({p["year"] for p in papers_list}, reverse=True)
-            norm_p = norm_path(p_file)
-            paper_paths.append(norm_p)
-            total_papers += len(papers_list)
-            paper_exam_entries.append(
-                {
-                    "exam": EXAM_CODE_BY_SLUG.get(slug, slug.upper()),
-                    "slug": slug,
-                    "totalPapers": len(papers_list),
-                    "years": years,
-                    "paperIds": [p["id"] for p in papers_list],
-                    "jsonPath": norm_p,
-                }
-            )
-
-    papers_index_path = norm_path(os.path.join(papers_dir, "index.json"))
-    write_json(
-        papers_index_path,
-        {
-            "version": version,
-            "updatedAt": updated_at,
-            "totalPapers": total_papers,
-            "exams": paper_exam_entries,
-        },
-    )
-
-    # 6. Flashcards & lightweight root index
+    # 5. Flashcards & lightweight root index
     all_flashcard_entries.sort(key=lambda e: (e["subjectId"], e["id"]))
     write_json(
         norm_path(os.path.join(CONTENT_DIR, "flashcards_index.json")),
@@ -473,25 +554,26 @@ def main() -> None:
             "version": version,
             "updatedAt": updated_at,
             "indexSchema": "split_v2",
+            "bundleChunkSize": BUNDLE_CHUNK_SIZE,
             "totalSubjects": len(subject_summaries),
             "totalExams": len(exam_summaries),
+            "totalBundles": len(written_bundle_files),
             "totalPyqs": total_pyqs_all,
             "totalQbank": total_all_qbank,
             "totalQuestions": total_all_questions,
             "totalFlashcards": len(all_flashcard_entries),
-            "totalPapers": total_papers,
             "totalPacks": len(all_qbank_packs),
             "subjectIndexesDir": norm_path(SUBJECT_INDEXES_DIR),
             "examIndexesDir": norm_path(EXAM_INDEXES_DIR),
+            "bundlesDir": norm_path(BUNDLES_DIR),
             "flashcardsIndexPath": "content/flashcards_index.json",
-            "papersIndexPath": papers_index_path,
             "imageBankPath": "content/image_bank.json",
             "subjects": subject_summaries,
             "exams": exam_summaries,
         },
     )
 
-    # 7. Update manifest.json (remove obsolete monolithic pyqsIndexPath/qbankIndexPath)
+    # 6. Update manifest.json (clean split_v2 schema; no static papers or monolithic indexes)
     all_qbank_packs.sort(key=lambda p: (p["subjectId"], p["id"]))
     discovered_pack_paths = {p["path"] for p in all_qbank_packs}
     preserved_extra_packs = [
@@ -502,27 +584,27 @@ def main() -> None:
         and p.get("path")
         and os.path.exists(p["path"])
     ]
-    manifest.pop("pyqsIndexPath", None)
-    manifest.pop("qbankIndexPath", None)
+    for obsolete_key in ("pyqsIndexPath", "qbankIndexPath", "papersIndexPath", "papersPaths", "papersPath"):
+        manifest.pop(obsolete_key, None)
     manifest.update(
         {
             "version": version,
             "updatedAt": updated_at,
             "indexSchema": "split_v2",
+            "bundleChunkSize": BUNDLE_CHUNK_SIZE,
             "repository": manifest.get("repository", "DelightReza/MedExam"),
             "rootIndexPath": root_index_path,
             "subjectIndexesDir": norm_path(SUBJECT_INDEXES_DIR),
             "examIndexesDir": norm_path(EXAM_INDEXES_DIR),
+            "bundlesDir": norm_path(BUNDLES_DIR),
             "flashcardsIndexPath": "content/flashcards_index.json",
-            "papersIndexPath": papers_index_path,
-            "papersPaths": paper_paths,
             "questionPacks": all_qbank_packs + preserved_extra_packs,
             "imageBankPath": "content/image_bank.json",
         }
     )
     write_json(manifest_path, manifest)
 
-    # 8. Verify every pointer across root, manifest, papers, flashcards, and all split indexes exists on disk
+    # 7. Verify every pointer across root, manifest, flashcards, split indexes, and bundles exists on disk
     files_to_verify = sorted(
         set(
             list(ACTIVE_ROOT_INDEX_FILES)
@@ -541,18 +623,13 @@ def main() -> None:
             "medMcqMetadataPath",
             "jsonPath",
             "flashcardsIndexPath",
-            "papersIndexPath",
             "imageBankPath",
         ):
             val = data.get(key)
             if isinstance(val, str) and val:
                 paths_to_check.append((idx_file, key, val))
                 unique_paths.add(val)
-        for p in data.get("papersPaths", []) or []:
-            if isinstance(p, str) and p:
-                paths_to_check.append((idx_file, "papersPaths", p))
-                unique_paths.add(p)
-        for list_key in ("subjects", "exams", "questions", "flashcards", "packs", "questionPacks"):
+        for list_key in ("subjects", "exams", "questions", "bundles", "flashcards", "packs", "questionPacks"):
             items = data.get(list_key)
             if isinstance(items, list):
                 for item in items:
@@ -574,17 +651,19 @@ def main() -> None:
 
     split_total_kb = sum(os.path.getsize(p) for p in written_split_files) / 1024.0
     max_split_kb = max((os.path.getsize(p) for p in written_split_files), default=0) / 1024.0
+    bundle_total_mb = sum(os.path.getsize(p) for p in written_bundle_files) / (1024.0 * 1024.0)
     print(
         f"Rebuilt {len(written_split_files)} split indexes ({len(subject_summaries)} subjects + {len(exam_summaries)} exams) "
-        f"+ root/manifest cleanly (verified {len(unique_list):,} unique file pointers)."
+        f"+ {len(written_bundle_files)} chunked bundles ({bundle_total_mb:.2f} MB) + root/manifest cleanly "
+        f"(verified {len(unique_list):,} unique file pointers)."
     )
     print(
         f"Index sizes -> root index.json: {os.path.getsize(root_index_path)/1024.0:.1f} KB | "
         f"largest split file: {max_split_kb:.1f} KB | total all split files: {split_total_kb/1024.0:.2f} MB"
     )
     print(
-        f"Totals -> Subjects: {len(subject_summaries)}, Exams: {len(exam_summaries)}, PYQs: {total_pyqs_all:,}, "
-        f"QBank: {total_all_qbank:,}, Total Qs: {total_all_questions:,}, Flashcards: {len(all_flashcard_entries)}, Papers: {total_papers}"
+        f"Totals -> Subjects: {len(subject_summaries)}, Exams: {len(exam_summaries)}, Curated PYQs: {total_pyqs_all:,}, "
+        f"QBank: {total_all_qbank:,}, Total Qs: {total_all_questions:,}, Flashcards: {len(all_flashcard_entries)}"
     )
 
 

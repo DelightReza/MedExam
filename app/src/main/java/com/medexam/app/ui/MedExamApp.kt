@@ -233,6 +233,7 @@ fun MedExamApp(
                                         openSolverIfStarted(viewModel.startQuickPractice())
                                     },
                                     onOpenProfileSync = { navController.navigate(MedExamRoutes.PROFILE) },
+                                    onSearchQueryChange = viewModel::updateSearchQuery,
                                     onOpenSearchQuestion = { q ->
                                         openSolverIfStarted(
                                             viewModel.startQuestionSession(
@@ -282,6 +283,10 @@ fun MedExamApp(
                                     onStartPaper = { paper, mode ->
                                         openSolverIfStarted(viewModel.startPaper(paper, mode))
                                     },
+                                    onDownloadExamPyqs = { exam ->
+                                        viewModel.downloadExamPyqs(exam)
+                                    },
+                                    onPauseDownload = viewModel::pauseQBankDownload,
                                     onSyncFromGitHub = {
                                         viewModel.syncFromGitHub(silentOnError = false)
                                     }
@@ -392,10 +397,26 @@ fun MedExamApp(
                                         },
                                         onAddToFlashcards = viewModel::addQuestionToFlashcards,
                                         onTagMistakeReason = viewModel::tagMistakeReason,
-                                        onReportError = {
-                                            viewModel.emitSnackbar("Error report logged for clinical editorial review")
+                                        onReportError = { qId ->
+                                            val issueUrl = viewModel.buildErrorReportIssueUrl(qId)
+                                            val opened = runCatching {
+                                                context.startActivity(
+                                                    Intent(Intent.ACTION_VIEW, Uri.parse(issueUrl))
+                                                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                                                )
+                                            }.isSuccess
+                                            if (!opened) {
+                                                viewModel.emitSnackbar("Unable to open browser to report $qId")
+                                            }
                                         }
                                     )
+                                } else {
+                                    Box(
+                                        modifier = Modifier.fillMaxSize(),
+                                        contentAlignment = androidx.compose.ui.Alignment.Center
+                                    ) {
+                                        CircularProgressIndicator()
+                                    }
                                 }
                             }
 
